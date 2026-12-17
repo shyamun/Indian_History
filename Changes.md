@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 13):** Session 13 done on branch v0.2-session-3: reading tools in `assets/js/reader.js`. Text size (A− / A+) and dark mode in the layout menu, saved on the device; Save, Share (copy link, WhatsApp, or the phone's own share sheet), Read aloud (only when the device has a voice for the language) and Print buttons on chapter and event pages; "Continue reading" and saved pages on the chapter list; "Share this view" for map years; a print stylesheet. Not tested in a browser. Still open from section 4: people pages, glossary taps, offline app, today's states outline, quizzes; batch 2 events (94) not written.
+
 **Status, 17 December 2026 (Session 12):** Session 12 done on branch v0.2-session-3: "My state through time" (`#/state` and `#/state/<id>`, `assets/js/state.js`): 28 states and 8 union territories (`data/states.json`, names in six languages), each with the kingdoms and empires whose map shapes cover its places, century by century, the ruler list of its wider region (the map data misses some kingdoms, such as the Ahom kingdom), its events and a filter for one place. The point-in-polygon work is done ahead of time by `tools/build_states.py` (plain Python) instead of in the browser, so phones load one 100 KB file instead of 4 MB of shapes. Linked from the chapter list and search. Not tested in a browser. Next: batch 2 events (94 pages), then the rest of section 4.
 
 **Status, 17 December 2026 (Session 11):** Session 11 done on branch v0.2-session-3: region pages (`#/region/<id>`, `assets/js/region.js`) with the region's part of every chapter in order, its written events (the event index now copies each event's regions), "Who ruled here" from `dynasties.json`, chapter sources beside each section and Report buttons. Region names link to these pages from chapter pages, event pages and the map panel, and the chapter list has a "Read by region" block. Interface words in all six languages. Not tested in a browser. Next: "My state through time".
@@ -146,13 +148,13 @@ In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 3. [x] **Region pages** (`#/region/<id>`): one region's whole story in order, from its region stories in every chapter plus its events, so the south, the east and the northeast each read as one continuous history.
 4. [ ] **People pages** (`#/person/<id>`): rulers, saints, scholars and reformers with a short life, their events and places; linked from chapters, events and map popups.
 5. [x] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
-6. [ ] **Read aloud** with the browser's own speech (Web Speech API) in the chosen language, shown only when the device has a voice for it.
-7. [ ] **Bookmarks and "continue reading"** (saved on the device), and **share** buttons (copy link, WhatsApp) for chapters, events and map years.
-8. [ ] **Text size (A− / A+) and dark mode**, saved on the device.
+6. [x] **Read aloud** with the browser's own speech (Web Speech API) in the chosen language, shown only when the device has a voice for it.
+7. [x] **Bookmarks and "continue reading"** (saved on the device), and **share** buttons (copy link, WhatsApp) for chapters, events and map years.
+8. [x] **Text size (A− / A+) and dark mode**, saved on the device.
 9. [ ] **Glossary taps:** words such as janapada, dhamma, sultan, nayaka, zamindar and Doctrine of Lapse show a short definition in the chosen language.
 10. [ ] **Install as an app and read offline** (service worker caching the app, fonts and chapters already opened); "Add to home screen" on Android.
 11. [ ] **"Today's states" outline** on the map as a faint reference layer (Natural Earth India point-of-view states), off by default.
-12. [ ] **Print or save as PDF** for chapters and events (print stylesheet).
+12. [x] **Print or save as PDF** for chapters and events (print stylesheet).
 13. [ ] Later: quizzes and flashcards per chapter for students.
 
 ---
@@ -199,7 +201,7 @@ Each session ends with: `python3 tools/check_content.py`, a headless browser tes
 
 ### Definition of done for version 0.2
 
-- [ ] No `translate.google` links anywhere; each language shows its own text on chapter and event pages (except book and source titles).
+- [x] No `translate.google` links anywhere; each language shows its own text on chapter and event pages (except book and source titles).
 - [ ] Only Indian and connected powers are named on the map, in the panel, in the timeline and in the chapters.
 - [x] Every turning point links to an event page; batch 1 is written and translated.
 - [x] Search, region pages, "My state through time" and select-to-report work (not yet tested in a browser).

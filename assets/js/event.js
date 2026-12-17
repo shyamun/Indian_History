@@ -4,6 +4,7 @@
 // content/i18n/<lang>/events/<id>.json (same shape). Untranslated text shows the "English" chip.
 import { chapterById, eventById, eventsOfChapter, loadEvent, place } from './data.js';
 import { chapterField, eventTitle, getLang, localText, placeLabel, placeToday, plainText, regionName, t } from './i18n.js';
+import { pageTools } from './reader.js';
 import { esc } from './util.js';
 
 const REPORT_ICON = '<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>';
@@ -142,6 +143,7 @@ function renderFull(el, entry, ch, ev, tr) {
           <div class="btn-row">
             <a class="primary-btn" href="${mapHref}">${esc(t('ui.event.seeOnMap'))}</a>
             <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(at(t('ui.event.whole')))}">${esc(t('ui.report.button'))}</button>
+            ${pageTools('event', entry.id)}
           </div>
           ${section(t('ui.chapter.inBrief'), `<p>${txt(f('summary').v, f('summary').tr)}</p>`, at(t('ui.chapter.inBrief')))}
           ${section(t('ui.event.background'), paras('background'), at(t('ui.event.background')))}

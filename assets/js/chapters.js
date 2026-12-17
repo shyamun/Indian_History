@@ -2,6 +2,7 @@
 import { CONFIG } from './config.js';
 import { chapterById, chapters, neighbourChapter, place } from './data.js';
 import { chapterField, chapterTr, fmtSpan, fmtYear, getLang, placeLabel, regionName, t, localText, trHtml, trText } from './i18n.js';
+import { pageTools, readerHome } from './reader.js';
 import { regionLinks } from './region.js';
 import { esc } from './util.js';
 
@@ -45,6 +46,7 @@ export function renderChapterList(el) {
     <div class="page">
       <h1 class="page-title">${esc(t('ui.chapters.title'))}</h1>
       <p class="page-intro">${esc(t('ui.chapters.intro'))}</p>
+      ${readerHome()}
       <div class="chapter-grid">${cards}</div>
       <section class="by-region">
         <h2>${esc(t('ui.region.byRegion'))}</h2>
@@ -121,6 +123,7 @@ export function renderChapter(el, id) {
           <div class="btn-row">
             <a class="primary-btn" href="#/map?year=${mapYear(ch)}">${esc(t('ui.chapter.showOnMap'))}</a>
             <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(at(t('ui.chapter.whole')))}">${esc(t('ui.report.button'))}</button>
+            ${pageTools('chapter', ch.id)}
           </div>
           ${section(t('ui.chapter.inBrief'), `<p>${localText(summary.text, summary.translated)}</p>`, at(t('ui.chapter.inBrief')))}
           ${section(t('ui.chapter.bigPicture'), bigPicture, at(t('ui.chapter.bigPicture')))}

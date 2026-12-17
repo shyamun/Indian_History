@@ -271,6 +271,24 @@
       "modernNote": "Maps from 1947 onwards use Natural Earth's India point-of-view borders and are for illustration only; for official boundaries, see the Survey of India.",
       "back": "All states",
       "regionList": "Ruler list for the wider {region} region"
+    },
+    "reader": {
+      "textSize": "Text size",
+      "smaller": "Smaller text",
+      "bigger": "Bigger text",
+      "dark": "Dark mode",
+      "shareView": "Share this view",
+      "copy": "Copy link",
+      "whatsapp": "Share on WhatsApp",
+      "copied": "Link copied.",
+      "save": "Save",
+      "saved": "Saved",
+      "share": "Share",
+      "read": "Read aloud",
+      "stop": "Stop reading",
+      "print": "Print or save as PDF",
+      "continue": "Continue reading",
+      "savedList": "Saved on this device"
     }
   }
 }

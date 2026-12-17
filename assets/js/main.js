@@ -11,6 +11,7 @@ import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './
 import { initLayout, layoutMode } from './layout.js';
 import { closePopup, flyToPlace, initMap, relabelPlaces, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
 import { renderBrief, resetBrief } from './panel.js';
+import { initReader, remember } from './reader.js';
 import { initReport } from './report.js';
 import { initSearch, resetSearch } from './search.js';
 import { buildBands, initTimebar, setTimebarYear, stop as stopPlaying } from './timebar.js';
@@ -94,10 +95,12 @@ function route() {
   } else if (view === 'chapter') {
     showView('chapter');
     const ch = renderChapter($('view-chapter'), parts[1]);
+    remember('chapter', ch.id);
     document.title = `${chapterField(ch, 'title').text} · Itihāsa`;
   } else if (view === 'event') {
     showView('event');
     renderEvent($('view-event'), parts[1]).then((title) => {
+      if (title) remember('event', parts[1]);
       if (title && state.view === 'event') document.title = `${title} · Itihāsa`;
     });
   } else if (view === 'region') {
@@ -236,6 +239,7 @@ async function boot() {
   initTimebar(setYear);
   initReport(currentContext);
   initSearch();
+  initReader();
   bindEvents();
   window.addEventListener('hashchange', route);
   route();

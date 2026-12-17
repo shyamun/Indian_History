@@ -58,6 +58,7 @@ assets/js/                 plain JavaScript modules, no framework
   chapters.js, event.js     chapter pages and event pages (#/event/<id>)
   region.js, state.js      region pages and "My state through time"
   search.js                search (content/search/<lang>.json)
+  reader.js                text size, dark mode, saved pages, share, read aloud, print
   timeline.js, about.js
   report.js                Report a problem
   layout.js                desktop and phone layouts

@@ -63,6 +63,13 @@
       <button type="button" role="menuitemradio" data-layout="desktop" data-i18n="ui.layout.desktop">Desktop view</button>
       <button type="button" role="menuitemradio" data-layout="mobile" data-i18n="ui.layout.mobile">Phone view</button>
       <p class="menu-note" data-i18n="ui.layout.note">On a phone, Desktop view shows the full desktop layout; zoom and scroll to move around.</p>
+      <p class="menu-title" data-i18n="ui.reader.textSize">Text size</p>
+      <div class="size-row">
+        <button type="button" id="text-smaller" aria-label="Smaller text" data-i18n-aria="ui.reader.smaller">A−</button>
+        <button type="button" id="text-bigger" aria-label="Bigger text" data-i18n-aria="ui.reader.bigger">A+</button>
+      </div>
+      <button type="button" role="menuitemcheckbox" id="dark-toggle" aria-checked="false" data-i18n="ui.reader.dark">Dark mode</button>
+      <button type="button" id="share-view" data-i18n="ui.reader.shareView">Share this view</button>
     </div>
   </header>
 
@@ -144,6 +151,12 @@
   </nav>
 
   <!-- Report dialog -->
+  <div class="share-menu" id="share-menu" hidden>
+    <button type="button" data-share="copy" data-i18n="ui.reader.copy">Copy link</button>
+    <a data-share="whatsapp" href="#" target="_blank" rel="noopener" data-i18n="ui.reader.whatsapp">Share on WhatsApp</a>
+    <p class="hint" id="share-status" role="status"></p>
+  </div>
+
   <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
     <div class="search-box">
       <h2 class="visually-hidden" id="search-title" data-i18n="ui.search.button">Search</h2>
