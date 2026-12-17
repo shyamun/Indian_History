@@ -271,6 +271,25 @@ if os.path.exists(os.path.join(ROOT, 'data/polity_names.json')):
         n = sum(1 for v in names.values() if not v.get(lang))
         if n:
             warnings.append(f'polity_names.json: {n} of {len(names)} map names have no {lang} name yet (English is shown)')
+    # dynasties.json 'map' lists the map polities a dynasty appears as; where a map name carries
+    # 'dyn', it must read the same as that dynasty (without a trailing bracket) in every language.
+    dyns = {d['n']: d for d in load('data/dynasties.json')['dynasties']}
+    for d in dyns.values():
+        for m in d.get('map', []):
+            if m not in names:
+                errors.append(f"dynasties.json: {d['n']} lists map name {m!r}, which is not in polity_names.json")
+    strip_br = lambda s: re.sub(r'\s*\([^()]*\)\s*$', '', s or '')
+    for key, v in names.items():
+        if not v.get('dyn'):
+            continue
+        d = dyns.get(v['dyn'])
+        if not d or key not in d.get('map', []):
+            errors.append(f"polity_names.json: {key} names dynasty {v['dyn']!r}, which does not list it under 'map'")
+            continue
+        for lang in ['en'] + LANGS:
+            want = strip_br(d['n'] if lang == 'en' else d.get('names', {}).get(lang))
+            if want and v.get(lang) != want:
+                errors.append(f"polity_names.json: {key} ({lang}) reads {v.get(lang)!r} but dynasty {d['n']!r} reads {want!r}")
 
 # No links to Google Translate anywhere (translations live in the app itself).
 for folder in ['assets/js', 'assets/css', 'content', 'data']:

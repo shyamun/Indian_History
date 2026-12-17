@@ -68,6 +68,8 @@ Coastlines and land (1:50m), lakes (1:50m) and rivers (1:10m inside South Asia, 
 
 `data/dynasties.json` is a hand-made draft list of the main powers in each story region with approximate first and last years. Many dates are debated. It is not derived from Cliopatria, so its names and dates can differ from the map's. Since version 0.2 the regions outside the subcontinent (Iran, Central Asia, Tibet and China, Southeast Asia) list only powers directly connected to India, each with a sentence saying how.
 
+Since 17 December 2026 each entry in `data/dynasties.json` can carry `map`: the names it has on the map (keys of `data/polity_names.json`, which come from Cliopatria or Natural Earth). Where one map name stands for exactly one power in the list, its entry in `polity_names.json` carries `dyn` and the map shows the list's name in all six languages (for example "Satavahanas" in place of Cliopatria's "Satavahana Dynasty"; a trailing bracket such as "(Kashmir)" is left off the map). Cliopatria's own names are unchanged in the territory files, so a rebuild keeps working. `tools/check_content.py` checks that every `map` name exists and that every `dyn` name matches. Map names that stand for several powers in the list (for example "Mughal Empire", "British Raj", "India") keep their map name.
+
 ## Software and fonts
 
 - MapLibre GL JS 5.24.2, BSD-3-Clause licence ([`assets/vendor/maplibre-gl/LICENSE.txt`](../assets/vendor/maplibre-gl/LICENSE.txt)).

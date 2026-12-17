@@ -166,7 +166,7 @@ In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 ## 5. Other fixes found in review
 
 - [ ] Check every source link with a script on a machine with internet access (`tools/check_links.py`); replace the broken ones.
-- [ ] Make the names in `dynasties.json` match the map's names (via `polity_names.json`).
+- [x] Make the names in `dynasties.json` match the map's names (via `polity_names.json`). Session 14: 162 entries list their map names under `map`; 81 map names now read the same as the list (`dyn` in `polity_names.json`), checked by `check_content.py`.
 - [x] Add the missing post-1947 map changes: Pondicherry and the French settlements (1954), Dadra and Nagar Haveli (1954), Daman and Diu (with Goa, 1961).
 - [ ] Switch on the FormSubmit inbox (one test report, then "Activate Form"); optionally add GitHub issue templates for reports.
 - [ ] Recheck Indic rendering on a real Android phone and on Windows (fonts were added in 0.1).
