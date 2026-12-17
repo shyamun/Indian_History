@@ -1,0 +1,19 @@
+{
+  "_note": "Story regions are fixed geographic stages, so the story never projects modern borders backwards. 'core' regions are the subcontinent; the others are neighbouring zones shown for context.",
+  "regions": [
+    {"id": "northwest", "name": "Northwest", "today": "Eastern Afghanistan; Khyber Pakhtunkhwa, Punjab, Sindh and Balochistan in Pakistan; Indian Punjab", "core": true},
+    {"id": "himalaya", "name": "Kashmir and the Himalaya", "today": "Kashmir, Ladakh, Himachal, Uttarakhand, Nepal, Sikkim, Bhutan", "core": true},
+    {"id": "ganga", "name": "Ganga plain", "today": "Delhi, Haryana, Uttar Pradesh, Bihar", "core": true},
+    {"id": "east", "name": "East", "today": "West Bengal, Bangladesh, Jharkhand, Odisha", "core": true},
+    {"id": "northeast", "name": "Northeast", "today": "Assam and the other northeastern states", "core": true},
+    {"id": "west", "name": "West", "today": "Rajasthan, Gujarat", "core": true},
+    {"id": "central", "name": "Central India", "today": "Madhya Pradesh, Chhattisgarh, Vidarbha", "core": true},
+    {"id": "deccan", "name": "Deccan", "today": "Maharashtra, Goa, Karnataka, Telangana, Andhra Pradesh", "core": true},
+    {"id": "south", "name": "Far South", "today": "Tamil Nadu, Kerala", "core": true},
+    {"id": "lanka", "name": "Sri Lanka and the Maldives", "today": "Sri Lanka, Maldives", "core": true},
+    {"id": "iran", "name": "Iran", "today": "Iran", "core": false},
+    {"id": "centralasia", "name": "Central Asia", "today": "Uzbekistan, Tajikistan, Turkmenistan, Kyrgyzstan, Kazakhstan", "core": false},
+    {"id": "tibetchina", "name": "Tibet and China", "today": "Tibet, Xinjiang, China", "core": false},
+    {"id": "seasia", "name": "Southeast Asia", "today": "Myanmar, Thailand, Cambodia, Vietnam, Malaysia, Indonesia", "core": false}
+  ]
+}

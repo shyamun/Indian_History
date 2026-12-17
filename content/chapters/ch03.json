@@ -1,0 +1,85 @@
+{
+  "id": "ch03",
+  "num": 3,
+  "from": 320,
+  "to": 549,
+  "approx": true,
+  "span": "c. 320\u2013550",
+  "title": "The Gupta age",
+  "oneLine": "A northern empire presided over classical Sanskrit culture, mathematics and Nalanda, while the Deccan and the south went their own ways.",
+  "summary": "From about 320 CE the Guptas of Magadha built an empire across the Ganga plain, while the allied Vakatakas ruled the Deccan. Under Samudragupta and Chandragupta II, the age produced Kalidasa's plays, Aryabhata's astronomy, the Ajanta paintings and early stone temples. The Chinese monk Faxian found the north prosperous. In the south, the Pallavas, Kadambas and Gangas rose. From about 460, Huna invaders from Central Asia attacked the northwest, and by the mid-500s Gupta power had faded.",
+  "bigPicture": [
+    "Chandragupta I founded Gupta power in Magadha around 320 CE. His son Samudragupta campaigned across the north and as far as the Pallava capital Kanchipuram, as his [[event:samudragupta-campaigns|Allahabad pillar inscription]] boasts; many rulers became tributaries rather than subjects.",
+    "Under Chandragupta II (c. 375\u2013415), the Guptas defeated the Western Satraps and gained the ports of Gujarat. Sanskrit literature, sculpture, mathematics and astronomy flourished; temples began to take their classic stone forms, and the first monasteries of Nalanda were built.",
+    "Beyond the Gupta lands, the Vakatakas, linked to the Guptas by marriage, ruled the Deccan, and the finest caves of Ajanta were carved under them. From the 460s, Huna invaders pressed in from the northwest; Skandagupta held them back, but later Huna rulers such as Toramana and Mihirakula controlled parts of the north."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "Pataliputra, Ayodhya and Prayag were Gupta centres. Gold coins, the iron pillar now in Delhi, and the sculpture of Sarnath and Mathura show the wealth and skill of the age."},
+    {"r": "northwest", "text": "The Kushans were reduced to small kingdoms; the Kidarites and then the Alchon Huns took Gandhara. In the early 500s the Huna rulers Toramana and Mihirakula pushed into Punjab and central India."},
+    {"r": "west", "text": "Chandragupta II ended the Western Satraps around 400 CE, gaining Ujjain and the western ports. Ujjain became a great city of trade and astronomy."},
+    {"r": "deccan", "text": "The Vakatakas ruled the northern Deccan; the Gupta princess Prabhavatigupta governed as regent for her sons. Under King Harishena in the late 400s, patrons carved the finest caves at Ajanta."},
+    {"r": "south", "text": "The Pallavas ruled from Kanchipuram, while the Kalabhras held much of the Tamil country, a period with few records. In Karnataka, the Kadambas of Banavasi and the Western Gangas founded kingdoms; the Halmidi inscription of the Kadamba period is among the earliest known in Kannada."},
+    {"r": "east", "text": "Bengal came under the Guptas; copper-plate land grants from this period show how villages, temples and monasteries were endowed."},
+    {"r": "northeast", "text": "In Assam, the Varman dynasty of Kamarupa was founded around 350 and appears among Samudragupta's frontier tributaries."},
+    {"r": "lanka", "text": "Anuradhapura kept close ties with India; the Mahavamsa chronicle was composed around this time."},
+    {"r": "seasia", "text": "Sanskrit inscriptions appear across Southeast Asia, from Funan to Kutai in Borneo, showing Indian ideas of kingship travelling by sea."}
+  ],
+  "turningPoints": [
+    {"event": "rise-of-the-guptas", "y": 320, "when": "c. 320", "text": "Chandragupta I founds Gupta power.", "place": "pataliputra"},
+    {"event": "samudragupta-campaigns", "y": 360, "when": "c. 350\u2013375", "text": "Samudragupta's campaigns, recorded on the Allahabad pillar.", "place": "prayagraj"},
+    {"event": "chandragupta-ii-and-the-satraps", "y": 400, "when": "c. 400", "text": "Chandragupta II defeats the Western Satraps.", "place": "ujjain"},
+    {"event": "faxian-in-india", "y": 405, "when": "c. 400\u2013410", "text": "The Chinese monk Faxian travels in India.", "place": "pataliputra"},
+    {"event": "nalanda-founded", "y": 430, "when": "5th century", "text": "Nalanda monastery is founded under Kumaragupta I.", "place": "nalanda"},
+    {"event": "skandagupta-and-the-hunas", "y": 458, "when": "c. 455\u2013460", "text": "Skandagupta repels the Hunas."},
+    {"event": "aryabhatiya", "y": 499, "when": "499", "text": "Aryabhata completes the Aryabhatiya."},
+    {"event": "toramana-and-mihirakula", "y": 515, "when": "c. 500\u2013530", "text": "Huna rulers Toramana and Mihirakula hold parts of the north."}
+  ],
+  "people": [
+    {"name": "Samudragupta", "when": "r. c. 335\u2013375", "text": "Conqueror and patron of music, praised in the Allahabad pillar inscription."},
+    {"name": "Chandragupta II", "when": "r. c. 375\u2013415", "text": "Extended the empire to the western sea; Faxian travelled in his reign."},
+    {"name": "Kalidasa", "when": "c. 5th century", "text": "Poet and dramatist of Shakuntala and Meghaduta."},
+    {"name": "Aryabhata", "when": "476\u2013c. 550", "text": "Mathematician-astronomer who wrote the Aryabhatiya in 499."},
+    {"name": "Prabhavatigupta", "when": "c. 400", "text": "Gupta princess and Vakataka queen-regent."},
+    {"name": "Faxian", "when": "c. 337\u2013422", "text": "Chinese monk who walked to India for Buddhist texts and wrote an account of his travels."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Inscriptions such as Samudragupta's Allahabad pillar, and Skandagupta's records on the Bhitari pillar and the Girnar rock."},
+    {"label": "evidence", "text": "Gold coins showing Gupta kings as warriors, musicians and performers of the horse sacrifice."},
+    {"label": "evidence", "text": "Faxian's account of his travels, written around 414."},
+    {"label": "tradition", "text": "The Puranas and later literature, compiled over centuries."}
+  ],
+  "debates": [
+    "Whether this was a 'golden age' for everyone or mainly for courts and elites.",
+    "How far Gupta rule really reached beyond the Ganga plain."
+  ],
+  "connections": [
+    "The Chinese monk Faxian travelled in Gupta India around 400\u2013410 and described Pataliputra.",
+    "Huna groups from Central Asia invaded the north; Skandagupta fought them, and later Toramana and Mihirakula ruled parts of the north.",
+    "Sanskrit and Indian ideas of kingship travelled east by sea; the earliest Sanskrit inscriptions in Indonesia, at Kutai in Borneo, date from about 400."
+  ],
+  "readNext": [
+    {"level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"},
+    {"level": "deeper", "text": "Romila Thapar, Early India: From the Origins to AD 1300 (2002)"},
+    {"level": "deeper", "text": "Kim Plofker, Mathematics in India (2009)"},
+    {"level": "primary", "text": "Kalidasa, Abhijnanashakuntalam, in translation"},
+    {"level": "primary", "text": "Faxian, A Record of Buddhistic Kingdoms, translated by James Legge (1886)"}
+  ],
+  "goSee": [
+    {"name": "Ajanta caves (Maharashtra)", "place": "ajanta", "text": "Painted Buddhist caves, many from the Vakataka era; a UNESCO site."},
+    {"name": "Udayagiri caves, Vidisha (Madhya Pradesh)", "place": "udayagiri_mp", "text": "Gupta rock-cut shrines with the great Varaha panel."},
+    {"name": "The iron pillar, Mehrauli (Delhi)", "place": "mehrauli", "text": "A rust-resistant Gupta-era iron pillar, now in the Qutb complex."},
+    {"name": "Deogarh (Uttar Pradesh)", "place": "deogarh", "text": "The Dashavatara temple, one of the earliest surviving stone temples in north India."},
+    {"name": "Nalanda (Bihar)", "place": "nalanda", "text": "Ruins of the great monastic university; a UNESCO site."}
+  ],
+  "places": ["pataliputra", "prayagraj", "ujjain", "mathura", "sarnath", "nalanda", "ajanta", "udayagiri_mp", "deogarh", "kanchipuram", "banavasi", "mehrauli", "guwahati"],
+  "sources": [
+    {"title": "Gupta Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gupta_Empire"},
+    {"title": "Samudragupta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samudragupta"},
+    {"title": "Vakataka dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vakataka_dynasty"},
+    {"title": "Aryabhata (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aryabhata"},
+    {"title": "Alchon Huns (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alchon_Huns"},
+    {"title": "Faxian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Faxian"},
+    {"title": "Ajanta Caves (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"},
+    {"title": "Nalanda mahavihara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"}
+  ]
+}

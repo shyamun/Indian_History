@@ -1,0 +1,105 @@
+{
+  "id": "ch12",
+  "num": 12,
+  "from": 1947,
+  "to": 2026,
+  "approx": false,
+  "span": "1947\u20132026",
+  "title": "Independent South Asia",
+  "oneLine": "New nations, new borders and new democracies: South Asia rebuilt itself after Partition, through wars, reforms and fast change.",
+  "summary": "In 1947 India and Pakistan became independent; Sri Lanka and Burma followed in 1948. India integrated more than 500 princely states and adopted its Constitution in 1950. The region saw wars, including India and China in 1962 and India and Pakistan in 1947\u201348, 1965, 1971 and 1999, and Bangladesh was born in 1971. India's Emergency (1975\u201377), its economic reforms (1991), Sri Lanka's civil war (1983\u20132009) and Nepal's move to a republic (2008) shaped the decades since. Recent years appear as a short chronology.",
+  "bigPicture": [
+    "Independence in August 1947 came with Partition. Vallabhbhai Patel and V. P. Menon led the integration of more than 500 princely states into India, some by negotiation and some, like Hyderabad in 1948, by force. Kashmir's accession led to the first war between India and Pakistan (1947\u201348). India's Constitution, drafted by a committee chaired by B. R. Ambedkar, came into force on 26 January 1950.",
+    "The new states took different paths. India held regular elections, reorganised its states by language from 1956, and built dams, steel plants and universities; the Green Revolution from the late 1960s made it self-sufficient in grain. Pakistan alternated between civilian and military rule, and in 1971 East Pakistan broke away as Bangladesh after a war of liberation. Sri Lanka, Nepal, Bhutan, the Maldives and Myanmar each followed their own course.",
+    "Wars and crises marked the period: India and China fought in 1962, and India and Pakistan in 1965, 1971 and at Kargil in 1999. India's Emergency (1975\u201377) suspended civil liberties until elections restored them. From 1991, economic reforms opened India's economy, and the region's economies grew fast. For about the last twenty years, this chapter gives only a short, sourced chronology, as the editorial policy asks."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "Delhi became the capital of the republic, and the populous states of the Ganga plain, such as Uttar Pradesh and Bihar, shaped national politics through their many seats in Parliament."},
+    {"r": "northwest", "text": "Punjab was divided between India and Pakistan in 1947. Pakistan's capital moved from Karachi to the new city of Islamabad in the 1960s. Afghanistan passed through monarchy, a Soviet invasion (1979), civil war and Taliban rule."},
+    {"r": "himalaya", "text": "Kashmir remained disputed after 1947. Nepal saw a royal takeover (1960), a democracy movement (1990), a Maoist insurgency (1996\u20132006), and became a republic in 2008. Sikkim joined India in 1975, and Bhutan held its first parliamentary elections in 2008."},
+    {"r": "east", "text": "Bengal was divided in 1947. East Pakistan became Bangladesh in 1971 after a war of liberation in which India intervened; Bangladesh then alternated between civilian and military governments."},
+    {"r": "northeast", "text": "New states were created in the Northeast: Nagaland (1963); Meghalaya, Manipur and Tripura (1972); Mizoram and Arunachal Pradesh (1987). Insurgencies and peace accords, such as the Mizo Accord of 1986, shaped the region."},
+    {"r": "west", "text": "Gujarat and Maharashtra were created from Bombay State in 1960. Goa, Daman and Diu were taken from Portugal in 1961."},
+    {"r": "deccan", "text": "Hyderabad was integrated in 1948, and Andhra became the first state formed on language lines in 1953; Telangana was separated from Andhra Pradesh in 2014. Bengaluru and Hyderabad grew into technology centres."},
+    {"r": "south", "text": "Kerala elected one of the world's first Communist state governments in 1957 and led India in literacy. Pondicherry passed from France to India in 1954. Dravidian parties have governed Tamil Nadu since 1967."},
+    {"r": "lanka", "text": "Ceylon became independent in 1948 and was renamed Sri Lanka in 1972. Conflict between the state and Tamil militant groups became a civil war that lasted from 1983 to 2009."},
+    {"r": "seasia", "text": "Burma became independent in 1948 and was renamed Myanmar in 1989. Many people of Indian origin left Burma in the 1960s, and India and Myanmar share a long border along Arunachal Pradesh, Nagaland, Manipur and Mizoram."}
+  ],
+  "turningPoints": [
+    {"event": "independence-and-partition", "y": 1947, "when": "1947", "text": "Independence and Partition; the first war over Kashmir begins.", "place": "delhi"},
+    {"event": "gandhi-assassination-and-hyderabad", "y": 1948, "when": "1948", "text": "Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent.", "place": "hyderabad"},
+    {"event": "constitution-of-india", "y": 1950, "when": "1950", "text": "India's Constitution comes into force.", "place": "delhi"},
+    {"event": "states-reorganisation", "y": 1956, "when": "1956", "text": "India's states are reorganised by language."},
+    {"event": "india-china-war", "y": 1962, "when": "1962", "text": "War between India and China."},
+    {"event": "bangladesh-liberation-war", "y": 1971, "when": "1971", "text": "Bangladesh becomes independent.", "place": "dhaka"},
+    {"event": "the-emergency", "y": 1975, "when": "1975\u201377", "text": "The Emergency in India."},
+    {"event": "sri-lankan-civil-war", "y": 1983, "when": "1983", "text": "Civil war begins in Sri Lanka.", "place": "colombo"},
+    {"event": "economic-reforms-1991", "y": 1991, "when": "1991", "text": "India's economic reforms begin."},
+    {"event": "nuclear-tests-1998", "y": 1998, "when": "1998", "text": "India and Pakistan test nuclear weapons."},
+    {"event": "kargil-war", "y": 1999, "when": "1999", "text": "The Kargil war."},
+    {"event": "nepal-becomes-a-republic", "y": 2008, "when": "2008", "text": "Nepal becomes a republic.", "place": "kathmandu"}
+  ],
+  "recent": [
+    {"y": 2008, "text": "Terror attacks in Mumbai kill 166 people.", "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks"},
+    {"y": 2009, "text": "Sri Lanka's civil war ends.", "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"},
+    {"y": 2015, "text": "A major earthquake strikes Nepal; later that year Nepal adopts a new constitution.", "url": "https://en.wikipedia.org/wiki/April_2015_Nepal_earthquake"},
+    {"y": 2017, "text": "India introduces a nationwide goods and services tax (GST).", "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"},
+    {"y": 2019, "text": "India ends the special status of Jammu and Kashmir and divides it into two union territories.", "url": "https://en.wikipedia.org/wiki/Revocation_of_the_special_status_of_Jammu_and_Kashmir"},
+    {"y": 2020, "text": "The COVID-19 pandemic reaches South Asia.", "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India"},
+    {"y": 2021, "text": "The Taliban return to power in Afghanistan.", "url": "https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)"},
+    {"y": 2022, "text": "Sri Lanka's economic crisis brings mass protests and the president's resignation.", "url": "https://en.wikipedia.org/wiki/2022_Sri_Lankan_protests"},
+    {"y": 2023, "text": "India's Chandrayaan-3 lands near the Moon's south pole.", "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"},
+    {"y": 2024, "text": "Bangladesh's prime minister resigns and leaves the country after weeks of student-led protests; an interim government takes over.", "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"},
+    {"y": 2025, "text": "After an attack that kills 26 people near Pahalgam in April, India and Pakistan fight a short military conflict in May, ending in a ceasefire on 10 May.", "url": "https://www.usip.org/india-pakistan/"},
+    {"y": 2025, "text": "Youth-led protests in Nepal bring down the government in September; a former chief justice becomes interim prime minister.", "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"},
+    {"y": 2026, "text": "Nepal holds fresh elections, and a new government takes office in March.", "url": "https://www.aljazeera.com/news/2026/9/8/one-year-on-from-nepal-protests-have-gen-z-demands-been-met"}
+  ],
+  "people": [
+    {"name": "Jawaharlal Nehru", "when": "1889\u20131964", "text": "India's first prime minister (1947\u20131964)."},
+    {"name": "Vallabhbhai Patel", "when": "1875\u20131950", "text": "Deputy prime minister who led the integration of the princely states."},
+    {"name": "B. R. Ambedkar", "when": "1891\u20131956", "text": "Chaired the committee that drafted India's Constitution."},
+    {"name": "Sirimavo Bandaranaike", "when": "1916\u20132000", "text": "Sri Lankan leader who in 1960 became the world's first woman prime minister."},
+    {"name": "Sheikh Mujibur Rahman", "when": "1920\u20131975", "text": "Founding leader of Bangladesh."},
+    {"name": "Indira Gandhi", "when": "1917\u20131984", "text": "India's prime minister during the 1971 war and the Emergency."},
+    {"name": "A. P. J. Abdul Kalam", "when": "1931\u20132015", "text": "Aerospace scientist who later served as India's president."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Constitutions, parliamentary debates, government reports and census data."},
+    {"label": "evidence", "text": "Newspapers, memoirs and oral histories in many languages."},
+    {"label": "debated", "text": "Recent events are still being researched, and archives for many decisions remain closed."}
+  ],
+  "debates": [
+    "Who was responsible for the wars of 1947\u201348 and 1962; national histories on each side differ.",
+    "How far economic reforms reduced poverty, and for whom."
+  ],
+  "connections": [
+    "India helped found the Non-Aligned Movement in 1961 and stayed out of the Cold War blocs.",
+    "India and China fought a border war in 1962; in 1971 India signed a treaty of friendship with the Soviet Union.",
+    "Millions of South Asians work in the Gulf countries, and the money they send home matters a great deal to Kerala and the wider region."
+  ],
+  "readNext": [
+    {"level": "start", "text": "Ramachandra Guha, India After Gandhi (2007)"},
+    {"level": "deeper", "text": "Ian Talbot, Pakistan: A New History (2012)"},
+    {"level": "deeper", "text": "Srinath Raghavan, 1971: A Global History of the Creation of Bangladesh (2013)"},
+    {"level": "deeper", "text": "Granville Austin, The Indian Constitution: Cornerstone of a Nation (1966)"},
+    {"level": "primary", "text": "The Constitution of India and the Constituent Assembly debates, both available online"}
+  ],
+  "goSee": [
+    {"name": "Partition Museum, Amritsar (Punjab)", "place": "amritsar", "text": "Stories and objects from 1947."},
+    {"name": "Liberation War Museum, Dhaka (Bangladesh)", "place": "dhaka", "text": "The story of 1971."},
+    {"name": "Samvidhan Sadan, New Delhi", "place": "delhi", "text": "The old Parliament building, where the Constitution was debated."}
+  ],
+  "places": ["delhi", "karachi", "islamabad", "dhaka", "kathmandu", "colombo", "yangon", "hyderabad", "goa", "gangtok", "amritsar", "srinagar", "bengaluru", "bombay"],
+  "sources": [
+    {"title": "Political integration of India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Political_integration_of_India"},
+    {"title": "Constitution of India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Constitution_of_India"},
+    {"title": "Sino-Indian War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sino-Indian_War"},
+    {"title": "Bangladesh Liberation War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"},
+    {"title": "The Emergency (India) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_Emergency_(India)"},
+    {"title": "Economic liberalisation in India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India"},
+    {"title": "Sri Lankan civil war (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"},
+    {"title": "The May 2025 border conflict (United States Institute of Peace)", "url": "https://www.usip.org/india-pakistan/"},
+    {"title": "Nepal, September 2025 (International IDEA)", "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"},
+    {"title": "Bangladesh, August 2024 (International IDEA)", "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"}
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ch02",
+  "num": 2,
+  "from": -185,
+  "to": 319,
+  "approx": true,
+  "span": "c. 185 BCE\u2013320 CE",
+  "title": "Many kingdoms, many routes",
+  "oneLine": "After the Mauryas, rulers from Central Asia settled in the north, Deccan and Tamil kingdoms rose, and ships and caravans carried Indian goods and ideas abroad.",
+  "summary": "With the Mauryas gone, power split. The Shungas held the Ganga plain, the Satavahanas the Deccan, and Kharavela made Kalinga strong again. From the northwest came Indo-Greeks, Shakas, Parthians and then the Kushans, who built an empire from Central Asia to the Ganga and supported Buddhism and Gandhara art. In the south, the Chera, Chola and Pandya kings of the Sangam poems traded pepper and pearls with Rome. Buddhism travelled the Silk Road to China.",
+  "bigPicture": [
+    "For five centuries no single power held the whole subcontinent, yet this was a time of growth. Towns, guilds and long-distance trade flourished, and donors of every kind, from kings to merchants and nuns, paid for stupas, cave monasteries and shrines.",
+    "In the north, rulers who came from beyond the Hindu Kush settled and became part of Indian history: Indo-Greek kings such as Menander, then Shakas (Scythians), Parthians and the Kushans. Under Kanishka, the Kushan empire joined Central Asia, Afghanistan and the Ganga plain, and Gandhara and Mathura made some of the earliest images of the Buddha.",
+    "In the Deccan, the Satavahanas ruled for about three centuries. In the far south, Tamil poems of the Sangam collections describe Chera, Chola and Pandya kings, and Roman coins found in India show how rich the sea trade had become."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "Pushyamitra Shunga, who killed the last Maurya, founded a dynasty that ruled the Ganga plain and central India; the carved railings of the Bharhut stupa belong to this age. The Kanvas followed, and later the Kushans held Mathura and much of the Ganga plain."},
+    {"r": "northwest", "text": "Indo-Greek kings ruled Gandhara and Punjab; Menander (Milinda) appears in the Buddhist text Milindapanha, debating the monk Nagasena. Shakas and Parthians followed; Christian tradition links the Indo-Parthian king Gondophares with the apostle Thomas. Then the Kushans made Peshawar the heart of a great empire."},
+    {"r": "deccan", "text": "The Satavahanas ruled from Pratishthana (Paithan) and later the eastern Deccan. They issued coins with royal portraits, traded with Rome through western ports, and saw Buddhist monasteries carved at Nashik and Karla. Their long rivalry with the Western Satraps shaped the west."},
+    {"r": "east", "text": "In Kalinga, King Kharavela left the [[event:kharavela-hathigumpha|Hathigumpha inscription]] near Bhubaneswar, around the 1st century BCE, boasting of campaigns north and south and of his support for Jain monks."},
+    {"r": "west", "text": "The Western Satraps, of Shaka origin, ruled Gujarat and Malwa for centuries. Their ruler Rudradaman I left the first long royal inscription in Sanskrit, on the Girnar rock, around 150 CE."},
+    {"r": "south", "text": "Sangam poems describe the Chera, Chola and Pandya kings, their wars and their patronage of poets, and celebrate Karikala Chola. Ports such as Muziris, Puhar and Arikamedu sent pepper, pearls and cloth to the Roman world."},
+    {"r": "lanka", "text": "Anuradhapura's kings built great stupas such as the Ruwanwelisaya. Dutugemunu, who united the island in the 2nd century BCE, is a hero of the chronicles."},
+    {"r": "centralasia", "text": "Along the Silk Road, Buddhism travelled from Gandhara into Central Asia and reached China by the 1st century CE; monks from the Kushan lands helped translate Buddhist texts into Chinese."},
+    {"r": "seasia", "text": "Indian traders and priests sailed to Southeast Asia. Funan, in the Mekong delta, grew into one of the first kingdoms there to adopt Indian ideas of kingship."}
+  ],
+  "turningPoints": [
+    {"event": "shunga-dynasty", "y": -185, "when": "c. 185 BCE", "text": "Pushyamitra Shunga founds the Shunga dynasty.", "place": "pataliputra"},
+    {"event": "menander-of-sagala", "y": -150, "when": "c. 150 BCE", "text": "Menander rules the Indo-Greek kingdom from Sagala (Sialkot).", "place": "sagala"},
+    {"event": "kharavela-hathigumpha", "y": -60, "when": "c. 1st century BCE", "text": "Kharavela's Hathigumpha inscription in Kalinga.", "place": "udayagiri_odisha"},
+    {"event": "vikram-samvat", "y": -57, "when": "57 BCE", "text": "Start of the Vikram Samvat era, still used in many Indian calendars."},
+    {"event": "shaka-era", "y": 78, "when": "78 CE", "text": "Start of the Shaka era, today the base of India's national calendar."},
+    {"event": "kanishka", "y": 127, "when": "c. 127 CE", "text": "Kanishka becomes Kushan emperor (the date is debated).", "place": "peshawar"},
+    {"event": "rudradaman-girnar-inscription", "y": 150, "when": "c. 150 CE", "text": "Rudradaman's Sanskrit inscription at Girnar.", "place": "girnar"},
+    {"event": "end-of-the-satavahanas", "y": 225, "when": "c. 225 CE", "text": "The Satavahana kingdom breaks up into smaller states.", "place": "paithan"}
+  ],
+  "people": [
+    {"name": "Menander I (Milinda)", "when": "r. c. 165\u2013130 BCE", "text": "Indo-Greek king remembered in the Buddhist dialogue Milindapanha."},
+    {"name": "Kharavela", "when": "c. 1st century BCE", "text": "King of Kalinga known from his Hathigumpha inscription."},
+    {"name": "Gautamiputra Satakarni", "when": "early 2nd century CE", "text": "Satavahana king who defeated the Western Satraps, according to his mother's inscription at Nashik."},
+    {"name": "Kanishka", "when": "2nd century CE", "text": "Kushan emperor and patron of Buddhism, ruling from Peshawar to Mathura."},
+    {"name": "Rudradaman I", "when": "c. 130\u2013150 CE", "text": "Western Satrap who left the first long Sanskrit royal inscription."},
+    {"name": "Karikala Chola", "when": "c. 1st\u20132nd century CE", "text": "Early Chola king praised in Sangam poems; tradition credits him with an embankment on the Kaveri."},
+    {"name": "Nagarjuna", "when": "c. 2nd century CE", "text": "Buddhist philosopher of the Madhyamaka school, linked by tradition with Andhra."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Coins: Indo-Greek, Shaka and Kushan coins name dozens of kings known from nowhere else."},
+    {"label": "evidence", "text": "Inscriptions at Hathigumpha (Kalinga), Nashik (Satavahana) and Girnar (Rudradaman)."},
+    {"label": "tradition", "text": "Tamil Sangam poems, compiled later, describe kings, battles and trade."},
+    {"label": "evidence", "text": "Roman coins and pottery found at Arikamedu, Pattanam (Muziris) and other sites."},
+    {"label": "evidence", "text": "The Periplus of the Erythraean Sea, a 1st-century Greek guide to Indian Ocean ports."}
+  ],
+  "debates": [
+    "Kanishka's date and the start of his era.",
+    "When the Satavahanas began, and when the Sangam poems were composed."
+  ],
+  "connections": [
+    "Indo-Greek, Shaka, Parthian and Kushan rulers came from Bactria and Iran and ruled in the northwest; the Indo-Greek king Menander appears in the Buddhist text Milindapanha.",
+    "Sea trade with the Roman empire grew: Roman coins and pottery have been found at Arikamedu and in the south, and the Periplus of the Erythraean Sea describes Indian ports.",
+    "Buddhism travelled from the Kushan lands along the Silk Road to Central Asia and China."
+  ],
+  "readNext": [
+    {"level": "start", "text": "William Dalrymple, The Golden Road (2024)"},
+    {"level": "deeper", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008), chapters on c. 200 BCE\u2013300 CE"},
+    {"level": "deeper", "text": "Grant Parker and Carla Sinopoli (eds.), Ancient India in Its Wider World (2008)"},
+    {"level": "primary", "text": "The Periplus Maris Erythraei, translated by Lionel Casson (1989)"},
+    {"level": "primary", "text": "Poems of Love and War, Sangam poems translated by A. K. Ramanujan (1985)"}
+  ],
+  "goSee": [
+    {"name": "Sanchi gateways (Madhya Pradesh)", "place": "sanchi", "text": "Carved gateways telling Buddhist stories, from around the 1st century BCE."},
+    {"name": "Karla caves (Maharashtra)", "place": "karla", "text": "A great rock-cut Buddhist prayer hall near Lonavala."},
+    {"name": "Udayagiri and Khandagiri (Odisha)", "place": "udayagiri_odisha", "text": "Jain caves near Bhubaneswar with Kharavela's inscription."},
+    {"name": "Taxila (Pakistan)", "place": "taxila", "text": "Sirkap, a city laid out in the Indo-Greek period."},
+    {"name": "Arikamedu (Puducherry)", "place": "arikamedu", "text": "Indo-Roman trading site on the coast."}
+  ],
+  "places": ["pataliputra", "mathura", "peshawar", "taxila", "sagala", "paithan", "nashik", "karla", "udayagiri_odisha", "girnar", "ujjain", "muziris", "arikamedu", "puhar", "madurai", "anuradhapura", "amaravati", "nagarjunakonda"],
+  "sources": [
+    {"title": "Shunga Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shunga_Empire"},
+    {"title": "Satavahana dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"},
+    {"title": "Indo-Greek Kingdom (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom"},
+    {"title": "Kushan Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kushan_Empire"},
+    {"title": "Western Satraps (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Western_Satraps"},
+    {"title": "Kharavela (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kharavela"},
+    {"title": "Sangam period (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sangam_period"},
+    {"title": "Indo-Roman trade relations (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indo-Roman_trade_relations"}
+  ]
+}

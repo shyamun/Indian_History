@@ -1,0 +1,286 @@
+#!/usr/bin/env python3
+"""Check the app's content files for mistakes that would break the app.
+
+Run from the project folder:  python3 tools/check_content.py
+Exits with status 1 if it finds an error. Warnings do not fail the check.
+"""
+import json
+import os
+import sys
+
+missing_link = {}  # language -> number of connection sentences still in English
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LANGS = ['hi', 'kn', 'ta', 'te', 'ml']
+LABELS = {'evidence', 'tradition', 'debated'}
+LEVELS = {'start', 'deeper', 'primary'}
+errors = []
+warnings = []
+
+
+def load(rel):
+    with open(os.path.join(ROOT, rel), encoding='utf-8') as fh:
+        return json.load(fh)
+
+
+def keys(obj, prefix=''):
+    out = set()
+    for k, v in obj.items():
+        if k.startswith('_'):
+            continue
+        path = f'{prefix}.{k}' if prefix else k
+        if isinstance(v, dict):
+            out |= keys(v, path)
+        else:
+            out.add(path)
+    return out
+
+
+regions = {r['id'] for r in load('data/regions.json')['regions']}
+places = {p['id']: p for p in load('data/places.json')['places']}
+index = load('content/chapters/index.json')['chapters']
+
+for p in places.values():
+    if not (-180 <= p['lon'] <= 180 and -90 <= p['lat'] <= 90):
+        errors.append(f"places.json: {p['id']} has bad coordinates")
+
+prev_to = None
+english_texts = {}  # chapter id -> number of text fields (title, one line, summary, lists)
+for cid in index:
+    ch = load(f'content/chapters/{cid}.json')
+    where = f'{cid}.json'
+    for field in ['id', 'num', 'from', 'to', 'title', 'oneLine', 'summary', 'bigPicture', 'regions',
+                  'turningPoints', 'people', 'howWeKnow', 'connections', 'readNext', 'goSee', 'places', 'sources']:
+        if field not in ch:
+            errors.append(f'{where}: missing "{field}"')
+    if 'world' in ch:
+        errors.append(f'{where}: "world" was renamed "connections" (links between India and the outside world only)')
+    english_texts[cid] = (3 + len(ch.get('bigPicture', [])) + len(ch.get('regions', [])) + len(ch.get('turningPoints', []))
+                          + len(ch.get('people', [])) + len(ch.get('howWeKnow', [])) + len(ch.get('debates', []))
+                          + len(ch.get('connections', [])) + len(ch.get('recent', [])) + len(ch.get('goSee', [])))
+    if ch.get('id') != cid:
+        errors.append(f'{where}: id is {ch.get("id")!r}')
+    if ch.get('from', 0) > ch.get('to', 0):
+        errors.append(f'{where}: "from" is after "to"')
+    if cid != 'ch00' and prev_to is not None and ch.get('from') != prev_to + 1:
+        warnings.append(f'{where}: starts at {ch.get("from")}, previous chapter ended at {prev_to}')
+    if cid != 'ch00':
+        prev_to = ch.get('to')
+    for r in ch.get('regions', []):
+        if r.get('r') not in regions:
+            errors.append(f'{where}: unknown region {r.get("r")!r}')
+    for pid in ch.get('places', []):
+        if pid not in places:
+            errors.append(f'{where}: unknown place {pid!r} in "places"')
+    for tp in ch.get('turningPoints', []):
+        if not isinstance(tp.get('y'), int):
+            errors.append(f'{where}: turning point without a whole-number year: {tp.get("text", "")[:40]}')
+        if tp.get('place') and tp['place'] not in places:
+            errors.append(f'{where}: unknown place {tp["place"]!r} in a turning point')
+    for g in ch.get('goSee', []):
+        if g.get('place') and g['place'] not in places:
+            errors.append(f'{where}: unknown place {g["place"]!r} in "goSee"')
+    for h in ch.get('howWeKnow', []):
+        if h.get('label') not in LABELS:
+            errors.append(f'{where}: howWeKnow label {h.get("label")!r} is not one of {sorted(LABELS)}')
+    for r in ch.get('readNext', []):
+        if r.get('level') not in LEVELS:
+            errors.append(f'{where}: readNext level {r.get("level")!r} is not one of {sorted(LEVELS)}')
+    for s in ch.get('sources', []):
+        if not str(s.get('url', '')).startswith('https://'):
+            errors.append(f'{where}: source without an https link: {s.get("title")!r}')
+    if not ch.get('sources'):
+        errors.append(f'{where}: no sources')
+
+# ---------- Event pages (content/events) ----------
+import re
+EVENT_MARK = re.compile(r'\[\[event:([a-z0-9-]+)\|[^\]]+\]\]')
+EVENT_FIELDS = ['id', 'chapter', 'y', 'when', 'title', 'places', 'regions', 'focus', 'summary', 'background', 'story',
+                'people', 'aftermath', 'acrossRegions', 'howWeKnow', 'debates', 'timeline', 'goSee', 'readNext',
+                'related', 'sources']
+
+
+def words(value):
+    if isinstance(value, str):
+        return len(EVENT_MARK.sub(lambda m: m.group(0).split('|', 1)[1], value).split())
+    if isinstance(value, list):
+        return sum(words(v) for v in value)
+    if isinstance(value, dict):
+        return sum(words(v) for k, v in value.items() if k in ('heading', 'text', 'role'))
+    return 0
+
+
+def marked_events(value):
+    if isinstance(value, str):
+        return EVENT_MARK.findall(value)
+    if isinstance(value, list):
+        return [x for v in value for x in marked_events(v)]
+    if isinstance(value, dict):
+        return [x for v in value.values() for x in marked_events(v)]
+    return []
+
+
+event_ids = set()
+events_written = 0
+if not os.path.exists(os.path.join(ROOT, 'content/events/index.json')):
+    errors.append('content/events/index.json is missing')
+    ev_index = []
+else:
+    ev_index = load('content/events/index.json')['events']
+ev_by_id = {}
+for e in ev_index:
+    if e['id'] in ev_by_id:
+        errors.append(f"events/index.json: {e['id']} is listed twice")
+    ev_by_id[e['id']] = e
+    event_ids.add(e['id'])
+    if e.get('chapter') not in index:
+        errors.append(f"events/index.json: {e['id']} has unknown chapter {e.get('chapter')!r}")
+    if e.get('place') and e['place'] not in places:
+        errors.append(f"events/index.json: {e['id']} has unknown place {e['place']!r}")
+    if not isinstance(e.get('y'), int):
+        errors.append(f"events/index.json: {e['id']} has no whole-number year")
+    if e.get('batch') not in (1, 2):
+        errors.append(f"events/index.json: {e['id']} has batch {e.get('batch')!r}")
+    path = os.path.join(ROOT, 'content/events', e['id'] + '.json')
+    if e.get('written') != os.path.exists(path):
+        errors.append(f"events/index.json: {e['id']} says written={e.get('written')} but the file "
+                      f"{'is missing' if e.get('written') else 'exists'}")
+for i in range(1, len(ev_index)):
+    a, b = ev_index[i - 1], ev_index[i]
+    if a['chapter'] == b['chapter'] and a['y'] > b['y']:
+        warnings.append(f"events/index.json: {b['id']} comes before {a['id']} in time but after it in the list")
+
+# Every turning point links to an event page; [[event:…]] markup points to real events.
+for cid in index:
+    ch = load(f'content/chapters/{cid}.json')
+    for tp in ch.get('turningPoints', []):
+        if not tp.get('event'):
+            errors.append(f'{cid}.json: turning point without "event": {tp.get("text", "")[:40]}')
+        elif tp['event'] not in event_ids:
+            errors.append(f'{cid}.json: turning point links to unknown event {tp["event"]!r}')
+    for eid in marked_events(ch):
+        if eid not in event_ids:
+            errors.append(f'{cid}.json: [[event:{eid}|…]] points to an unknown event')
+
+for e in ev_index:
+    if not e.get('written') or not os.path.exists(os.path.join(ROOT, 'content/events', e['id'] + '.json')):
+        continue
+    events_written += 1
+    where = f"events/{e['id']}.json"
+    ev = load(f"content/events/{e['id']}.json")
+    for field in EVENT_FIELDS:
+        if field not in ev:
+            errors.append(f'{where}: missing "{field}"')
+    if ev.get('id') != e['id']:
+        errors.append(f'{where}: id is {ev.get("id")!r}')
+    if ev.get('chapter') != e['chapter']:
+        errors.append(f'{where}: chapter {ev.get("chapter")!r} differs from the index ({e["chapter"]})')
+    for pid in ev.get('places', []) + [ev.get('focus', {}).get('place')] + [g.get('place') for g in ev.get('goSee', [])]:
+        if pid and pid not in places:
+            errors.append(f'{where}: unknown place {pid!r}')
+    for r in ev.get('regions', []) + [a.get('r') for a in ev.get('acrossRegions', [])]:
+        if r not in regions:
+            errors.append(f'{where}: unknown region {r!r}')
+    for h in ev.get('howWeKnow', []):
+        if h.get('label') not in LABELS:
+            errors.append(f'{where}: howWeKnow label {h.get("label")!r} is not one of {sorted(LABELS)}')
+    for r in ev.get('readNext', []):
+        if r.get('level') not in LEVELS:
+            errors.append(f'{where}: readNext level {r.get("level")!r} is not one of {sorted(LEVELS)}')
+    for rid in ev.get('related', []) + marked_events(ev):
+        if rid not in event_ids:
+            errors.append(f'{where}: links to unknown event {rid!r}')
+    srcs = ev.get('sources', [])
+    for s in srcs:
+        if not str(s.get('url', '')).startswith('https://'):
+            errors.append(f'{where}: source without an https link: {s.get("title")!r}')
+    if len(srcs) < 3:
+        errors.append(f'{where}: {len(srcs)} sources (at least three are needed)')
+    if srcs and all('wikipedia.org' in s.get('url', '') for s in srcs):
+        errors.append(f'{where}: every source is Wikipedia (at least one must be a book, inscription, report, museum or university page)')
+    n_unverified = sum(1 for s in srcs if s.get('unverified'))
+    if n_unverified:
+        warnings.append(f'{where}: {n_unverified} of {len(srcs)} sources are marked unverified (not opened when written)')
+    for key, lo, hi in (('summary', 80, 120), ('background', 300, 600), ('story', 800, 1500), ('aftermath', 300, 600)):
+        n = words(ev.get(key, ''))
+        if n < lo or n > hi * 1.2:
+            warnings.append(f'{where}: {key} has {n} words (guide: {lo}-{hi})')
+    total = words([ev.get(k) for k in EVENT_FIELDS if k not in ('id', 'chapter', 'y', 'places', 'regions', 'focus', 'related', 'sources')])
+    if total < 2000:
+        warnings.append(f'{where}: about {total} words in all (guide: 2,000-3,500)')
+    untranslated = [lang for lang in LANGS if not os.path.exists(os.path.join(ROOT, f"content/i18n/{lang}/events/{e['id']}.json"))]
+    if untranslated:
+        warnings.append(f'{where}: no translation yet in {", ".join(untranslated)} (English is shown with the "English" chip)')
+    for lang in LANGS:
+        if lang not in untranslated and lang not in e.get('translated', []):
+            errors.append(f"events/index.json: {e['id']} has a {lang} translation file but 'translated' does not list {lang}")
+
+core = {r['id'] for r in load('data/regions.json')['regions'] if r.get('core')}
+for d in load('data/dynasties.json')['dynasties']:
+    if d['r'] in regions and d['r'] not in core:
+        link = d.get('link') or {}
+        if not link.get('en'):
+            errors.append(f"dynasties.json: {d['n']} is outside the subcontinent but has no 'link' sentence (connected powers only)")
+        for lang in LANGS:
+            if link.get('en') and not link.get(lang):
+                missing_link[lang] = missing_link.get(lang, 0) + 1
+    if d['r'] not in regions:
+        errors.append(f"dynasties.json: unknown region {d['r']!r} for {d['n']}")
+    if d['f'] > d['t']:
+        errors.append(f"dynasties.json: {d['n']} starts after it ends")
+
+# Connected powers on the map (tier B by a named link) and polity names.
+if os.path.exists(os.path.join(ROOT, 'data/connections.json')):
+    for c in load('data/connections.json')['connections']:
+        if not c.get('link', {}).get('en'):
+            errors.append(f"connections.json: {c.get('name')} has no English link sentence")
+        if not c.get('sources'):
+            errors.append(f"connections.json: {c.get('name')} has no source")
+        for lang in LANGS:
+            if c.get('link', {}).get('en') and not c['link'].get(lang):
+                missing_link[lang] = missing_link.get(lang, 0) + 1
+if os.path.exists(os.path.join(ROOT, 'data/polity_names.json')):
+    names = load('data/polity_names.json')['names']
+    for lang in LANGS:
+        n = sum(1 for v in names.values() if not v.get(lang))
+        if n:
+            warnings.append(f'polity_names.json: {n} of {len(names)} map names have no {lang} name yet (English is shown)')
+
+# No links to Google Translate anywhere (translations live in the app itself).
+for folder in ['assets/js', 'assets/css', 'content', 'data']:
+    for dirpath, _, files in os.walk(os.path.join(ROOT, folder)):
+        for fn in files:
+            if fn.endswith(('.js', '.css', '.json', '.html')):
+                with open(os.path.join(dirpath, fn), encoding='utf-8') as fh:
+                    if 'translate.google' in fh.read():
+                        errors.append(f'{os.path.relpath(os.path.join(dirpath, fn), ROOT)}: link to Google Translate')
+with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as fh:
+    if 'translate.google' in fh.read():
+        errors.append('index.html: link to Google Translate')
+
+en = load('content/i18n/en.json')
+en_keys = keys(en)
+for lang in LANGS:
+    tr = load(f'content/i18n/{lang}.json')
+    chapters = tr.pop('chapters', {})
+    missing = en_keys - keys(tr)
+    if missing:
+        warnings.append(f'{lang}.json: {len(missing)} keys fall back to English, e.g. {sorted(missing)[:3]}')
+    shown_en = 0
+    for cid in index:
+        done = 0
+        for field in ('title', 'oneLine', 'summary'):
+            if not chapters.get(cid, {}).get(field):
+                warnings.append(f'{lang}.json: no {field} for {cid} (English is shown)')
+            else:
+                done += 1
+        shown_en += english_texts.get(cid, 0) - done
+    warnings.append(f'{lang}: {shown_en} chapter texts are shown in English with the "English" chip; '
+                    f'{missing_link.get(lang, 0)} connection sentences have no {lang} text yet')
+
+for w in warnings:
+    print('warning:', w)
+for e in errors:
+    print('error:', e)
+print(f'{len(index)} chapters, {len(ev_index)} event pages ({events_written} written), {len(places)} places, {len(regions)} regions checked: '
+      f'{len(errors)} errors, {len(warnings)} warnings')
+sys.exit(1 if errors else 0)

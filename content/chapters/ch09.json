@@ -1,0 +1,87 @@
+{
+  "id": "ch09",
+  "num": 9,
+  "from": 1707,
+  "to": 1817,
+  "approx": false,
+  "span": "1707\u20131818",
+  "title": "The long 18th century",
+  "oneLine": "As Mughal power broke up, Marathas, Sikhs, Mysore, Hyderabad and others rose, invaders came from Iran and Afghanistan, and the East India Company turned trade into conquest.",
+  "summary": "After Aurangzeb died in 1707, Mughal governors in Hyderabad, Bengal and Awadh became almost independent, and the Marathas under the Peshwas spread across much of India. Nadir Shah of Iran sacked Delhi in 1739, and Ahmad Shah Durrani of Afghanistan defeated the Marathas at Panipat in 1761. Ranjit Singh united Punjab, Hyder Ali and Tipu Sultan made Mysore strong, and Prithvi Narayan Shah unified Nepal. Meanwhile the English East India Company won at Plassey (1757) and Buxar (1764), and by 1818 it was the strongest power in India.",
+  "bigPicture": [
+    "Aurangzeb's death in 1707 left an empire worn down by war. Successor states took shape: the Nizam in Hyderabad (1724), the Nawabs of Bengal and Awadh, and the Rohillas and Jats in the north. The Mughal emperor remained a symbol, but real power moved to the provinces.",
+    "The Marathas expanded fastest. Under the Peshwas, starting with Baji Rao I, Maratha armies reached Delhi, Bengal, Punjab and the Tamil country. Their advance was checked in 1761 at the third battle of Panipat by Ahmad Shah Durrani, though they recovered within a decade. Earlier, in 1739, Nadir Shah of Iran had sacked Delhi and carried off the Peacock Throne.",
+    "European companies turned from trade to war. The English East India Company defeated the Nawab of Bengal at Plassey in 1757 and, after victory at Buxar in 1764, won the right to collect Bengal's revenue. Wars with Mysore (1767\u20131799) and the Marathas (1775\u20131818) followed. By 1818 the Company ruled or controlled most of the subcontinent."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "Delhi was sacked by Nadir Shah in 1739 and raided by Durrani's armies several times. Awadh's Nawabs made Lucknow a cultural capital. From 1771 the Marathas escorted the emperor Shah Alam II back to Delhi, and the British took the city in 1803."},
+    {"r": "deccan", "text": "Pune, seat of the Peshwas, was the centre of the Maratha confederacy, whose great chiefs included the Holkars, Scindias, Gaekwads and Bhonsles. The Nizam ruled Hyderabad from 1724. Mysore under Hyder Ali and Tipu Sultan fought four wars with the British; Tipu died defending Srirangapatna in 1799."},
+    {"r": "south", "text": "In Travancore, Marthanda Varma defeated the Dutch East India Company at Colachel in 1741. Velu Nachiyar of Sivaganga fought the Company and won back her kingdom in 1780. British and French armies fought the Carnatic wars around Madras and Pondicherry."},
+    {"r": "east", "text": "Bengal's Nawab Siraj-ud-daulah lost at Plassey in 1757. The Bengal famine of 1770, under Company revenue rule, killed millions of people."},
+    {"r": "northwest", "text": "Ahmad Shah Durrani founded the Afghan Durrani empire in 1747. Sikh misls fought the Afghans and grew strong; Ranjit Singh took Lahore in 1799 and was proclaimed Maharaja of the Punjab in 1801."},
+    {"r": "central", "text": "The Holkars ruled from Indore, and Ahilyabai Holkar (r. 1767\u20131795) was celebrated for good government and for rebuilding temples and ghats across India."},
+    {"r": "himalaya", "text": "Prithvi Narayan Shah of Gorkha conquered the Kathmandu valley in 1768\u201369 and founded modern Nepal. Nepal later lost territory to the Company in the war of 1814\u20131816."},
+    {"r": "northeast", "text": "Ahom power weakened after civil wars, and Burmese armies invaded Assam from 1817."},
+    {"r": "lanka", "text": "The British took the Dutch possessions in Sri Lanka in 1796 and the kingdom of Kandy in 1815."}
+  ],
+  "turningPoints": [
+    {"event": "death-of-aurangzeb", "y": 1707, "when": "1707", "text": "Aurangzeb dies, and Mughal power begins to fragment."},
+    {"event": "nizams-of-hyderabad", "y": 1724, "when": "1724", "text": "Hyderabad becomes a separate state under the Nizam.", "place": "hyderabad"},
+    {"event": "nadir-shah-sacks-delhi", "y": 1739, "when": "1739", "text": "Nadir Shah sacks Delhi.", "place": "delhi"},
+    {"event": "battle-of-colachel", "y": 1741, "when": "1741", "text": "Travancore defeats the Dutch at Colachel.", "place": "colachel"},
+    {"event": "battle-of-plassey", "y": 1757, "when": "1757", "text": "Battle of Plassey.", "place": "plassey"},
+    {"event": "third-battle-of-panipat", "y": 1761, "when": "1761", "text": "Third battle of Panipat.", "place": "panipat"},
+    {"event": "battle-of-buxar", "y": 1764, "when": "1764", "text": "Battle of Buxar.", "place": "buxar"},
+    {"event": "gorkha-conquest-of-kathmandu", "y": 1768, "when": "1768\u201369", "text": "The Gorkha conquest of the Kathmandu valley.", "place": "kathmandu"},
+    {"event": "fall-of-srirangapatna", "y": 1799, "when": "1799", "text": "Tipu Sultan dies at Srirangapatna; Ranjit Singh takes Lahore.", "place": "srirangapatna"},
+    {"event": "end-of-the-maratha-wars", "y": 1818, "when": "1818", "text": "The last Anglo-Maratha war ends; the Company dominates India.", "place": "pune"}
+  ],
+  "people": [
+    {"name": "Baji Rao I", "when": "1700\u20131740", "text": "Peshwa whose campaigns carried Maratha power north."},
+    {"name": "Nadir Shah", "when": "1688\u20131747", "text": "Ruler of Iran who sacked Delhi in 1739."},
+    {"name": "Ahmad Shah Durrani", "when": "c. 1722\u20131772", "text": "Founder of the Afghan empire and victor at Panipat in 1761."},
+    {"name": "Ahilyabai Holkar", "when": "1725\u20131795", "text": "Ruler of Indore known for justice and temple building."},
+    {"name": "Velu Nachiyar", "when": "1730\u20131796", "text": "Queen of Sivaganga who fought the Company."},
+    {"name": "Tipu Sultan", "when": "1751\u20131799", "text": "Ruler of Mysore who fought the British and modernised his army."},
+    {"name": "Ranjit Singh", "when": "1780\u20131839", "text": "Maharaja who united Punjab."},
+    {"name": "Robert Clive", "when": "1725\u20131774", "text": "Company officer who won at Plassey."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Company records, letters and treaties, held in archives in India and Britain."},
+    {"label": "evidence", "text": "Persian histories such as Ghulam Husain Khan's Siyar-ul-Mutakherin, and the Peshwa state papers."},
+    {"label": "tradition", "text": "Ballads (powadas) and family chronicles that remember the wars from below."}
+  ],
+  "debates": [
+    "Was the 18th century a time of decline, or of regional growth after the Mughals?",
+    "How much the Company's conquest owed to Indian bankers, soldiers and allies."
+  ],
+  "connections": [
+    "Nadir Shah of Iran sacked Delhi in 1739, and Ahmad Shah Durrani of Afghanistan invaded several times and won at Panipat in 1761.",
+    "Britain and France fought for power in India as part of their wider wars; the Carnatic wars (1746\u20131763) were part of this.",
+    "Tipu Sultan sent envoys to France and to the Ottoman sultan to look for allies against the British."
+  ],
+  "readNext": [
+    {"level": "start", "text": "William Dalrymple, The Anarchy (2019)"},
+    {"level": "deeper", "text": "Stewart Gordon, The Marathas 1600\u20131818 (1993)"},
+    {"level": "deeper", "text": "C. A. Bayly, Indian Society and the Making of the British Empire (1988)"},
+    {"level": "deeper", "text": "Manu S. Pillai, The Ivory Throne (2015), on Travancore"},
+    {"level": "primary", "text": "Ghulam Husain Khan, Siyar-ul-Mutakherin (English translation, 1789)"}
+  ],
+  "goSee": [
+    {"name": "Shaniwar Wada, Pune (Maharashtra)", "place": "pune", "text": "Seat of the Peshwas."},
+    {"name": "Srirangapatna (Karnataka)", "place": "srirangapatna", "text": "Tipu Sultan's island fortress."},
+    {"name": "Maheshwar (Madhya Pradesh)", "place": "maheshwar", "text": "Ahilyabai's riverside capital on the Narmada."},
+    {"name": "Padmanabhapuram palace (Tamil Nadu)", "place": "colachel", "text": "Travancore's wooden palace, near Colachel."}
+  ],
+  "places": ["delhi", "hyderabad", "pune", "lucknow", "murshidabad", "plassey", "buxar", "panipat", "srirangapatna", "colachel", "kathmandu", "lahore", "indore", "maheshwar", "calcutta", "madras", "pondicherry", "kandy", "sivaganga"],
+  "sources": [
+    {"title": "Maratha Confederacy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maratha_Confederacy"},
+    {"title": "Third Battle of Panipat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"},
+    {"title": "Battle of Plassey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey"},
+    {"title": "Battle of Buxar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Battle_of_Buxar"},
+    {"title": "Tipu Sultan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"},
+    {"title": "Sikh Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sikh_Empire"},
+    {"title": "Battle of Colachel (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Battle_of_Colachel"},
+    {"title": "Unification of Nepal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Unification_of_Nepal"}
+  ]
+}

@@ -1,0 +1,1105 @@
+{
+ "_note": "Every event in order. written: true when content/events/<id>.json exists. Built from Changes.md Appendix A.",
+ "events": [
+  {
+   "id": "indus-cities",
+   "chapter": "ch00",
+   "y": -2600,
+   "when": "c. 2600 BCE",
+   "title": "The mature phase of the Indus cities begins.",
+   "place": "mohenjodaro",
+   "batch": 1,
+   "written": true
+  },
+  {
+   "id": "decline-of-indus-cities",
+   "chapter": "ch00",
+   "y": -1900,
+   "when": "c. 1900 BCE",
+   "title": "The large Indus cities decline.",
+   "place": "harappa",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "rigveda",
+   "chapter": "ch00",
+   "y": -1500,
+   "when": "c. 1500–1000 BCE",
+   "title": "The Rigveda's hymns are composed (dates are debated).",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "mahajanapadas",
+   "chapter": "ch00",
+   "y": -600,
+   "when": "c. 600 BCE",
+   "title": "Sixteen mahajanapadas appear in early texts.",
+   "place": "rajgir",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "persian-rule-in-indus-lands",
+   "chapter": "ch00",
+   "y": -518,
+   "when": "c. 518 BCE",
+   "title": "Darius I of Persia takes Gandhara and the Indus lands.",
+   "place": "taxila",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "buddha-and-mahavira",
+   "chapter": "ch00",
+   "y": -450,
+   "when": "5th century BCE",
+   "title": "The Buddha and Mahavira teach in the Ganga plain.",
+   "place": "bodhgaya",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "alexander-and-porus",
+   "chapter": "ch00",
+   "y": -326,
+   "when": "326 BCE",
+   "title": "Alexander fights Porus on the Jhelum, then turns back.",
+   "place": "hydaspes",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "chandragupta-takes-magadha",
+   "chapter": "ch01",
+   "y": -322,
+   "when": "c. 322 BCE",
+   "title": "Chandragupta Maurya takes power in Magadha.",
+   "place": "pataliputra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "treaty-with-seleucus",
+   "chapter": "ch01",
+   "y": -303,
+   "when": "c. 303 BCE",
+   "title": "A treaty with Seleucus passes lands west of the Indus to the Mauryas; Greek writers say 500 war elephants went west.",
+   "place": "kandahar",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "ashoka-becomes-king",
+   "chapter": "ch01",
+   "y": -268,
+   "when": "c. 268 BCE",
+   "title": "Ashoka becomes king.",
+   "place": "pataliputra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "kalinga-war",
+   "chapter": "ch01",
+   "y": -261,
+   "when": "c. 261 BCE",
+   "title": "The Kalinga war.",
+   "place": "dhauli",
+   "batch": 1,
+   "written": true
+  },
+  {
+   "id": "third-buddhist-council",
+   "chapter": "ch01",
+   "y": -250,
+   "when": "c. 250 BCE",
+   "title": "A Buddhist council at Pataliputra, according to Theravada tradition; missions go to Sri Lanka and beyond.",
+   "place": "pataliputra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "death-of-ashoka",
+   "chapter": "ch01",
+   "y": -232,
+   "when": "c. 232 BCE",
+   "title": "Ashoka dies, and the empire begins to weaken.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "end-of-the-mauryas",
+   "chapter": "ch01",
+   "y": -185,
+   "when": "c. 185 BCE",
+   "title": "The last Mauryan king, Brihadratha, is killed by his general Pushyamitra Shunga.",
+   "place": "pataliputra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "shunga-dynasty",
+   "chapter": "ch02",
+   "y": -185,
+   "when": "c. 185 BCE",
+   "title": "Pushyamitra Shunga founds the Shunga dynasty.",
+   "place": "pataliputra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "menander-of-sagala",
+   "chapter": "ch02",
+   "y": -150,
+   "when": "c. 150 BCE",
+   "title": "Menander rules the Indo-Greek kingdom from Sagala (Sialkot).",
+   "place": "sagala",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "kharavela-hathigumpha",
+   "chapter": "ch02",
+   "y": -60,
+   "when": "c. 1st century BCE",
+   "title": "Kharavela's Hathigumpha inscription in Kalinga.",
+   "place": "udayagiri_odisha",
+   "batch": 1,
+   "written": true
+  },
+  {
+   "id": "vikram-samvat",
+   "chapter": "ch02",
+   "y": -57,
+   "when": "57 BCE",
+   "title": "Start of the Vikram Samvat era, still used in many Indian calendars.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "shaka-era",
+   "chapter": "ch02",
+   "y": 78,
+   "when": "78 CE",
+   "title": "Start of the Shaka era, today the base of India's national calendar.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "kanishka",
+   "chapter": "ch02",
+   "y": 127,
+   "when": "c. 127 CE",
+   "title": "Kanishka becomes Kushan emperor (the date is debated).",
+   "place": "peshawar",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "rudradaman-girnar-inscription",
+   "chapter": "ch02",
+   "y": 150,
+   "when": "c. 150 CE",
+   "title": "Rudradaman's Sanskrit inscription at Girnar.",
+   "place": "girnar",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "end-of-the-satavahanas",
+   "chapter": "ch02",
+   "y": 225,
+   "when": "c. 225 CE",
+   "title": "The Satavahana kingdom breaks up into smaller states.",
+   "place": "paithan",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "rise-of-the-guptas",
+   "chapter": "ch03",
+   "y": 320,
+   "when": "c. 320",
+   "title": "Chandragupta I founds Gupta power.",
+   "place": "pataliputra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "samudragupta-campaigns",
+   "chapter": "ch03",
+   "y": 360,
+   "when": "c. 350–375",
+   "title": "Samudragupta's campaigns, recorded on the Allahabad pillar.",
+   "place": "prayagraj",
+   "batch": 1,
+   "written": true
+  },
+  {
+   "id": "chandragupta-ii-and-the-satraps",
+   "chapter": "ch03",
+   "y": 400,
+   "when": "c. 400",
+   "title": "Chandragupta II defeats the Western Satraps.",
+   "place": "ujjain",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "faxian-in-india",
+   "chapter": "ch03",
+   "y": 405,
+   "when": "c. 400–410",
+   "title": "The Chinese monk Faxian travels in India.",
+   "place": "pataliputra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "nalanda-founded",
+   "chapter": "ch03",
+   "y": 430,
+   "when": "5th century",
+   "title": "Nalanda monastery is founded under Kumaragupta I.",
+   "place": "nalanda",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "skandagupta-and-the-hunas",
+   "chapter": "ch03",
+   "y": 458,
+   "when": "c. 455–460",
+   "title": "Skandagupta repels the Hunas.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "aryabhatiya",
+   "chapter": "ch03",
+   "y": 499,
+   "when": "499",
+   "title": "Aryabhata completes the Aryabhatiya.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "toramana-and-mihirakula",
+   "chapter": "ch03",
+   "y": 515,
+   "when": "c. 500–530",
+   "title": "Huna rulers Toramana and Mihirakula hold parts of the north.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "harsha-comes-to-power",
+   "chapter": "ch04",
+   "y": 606,
+   "when": "606",
+   "title": "Harsha comes to power.",
+   "place": "kannauj",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "pulakeshin-stops-harsha",
+   "chapter": "ch04",
+   "y": 620,
+   "when": "c. 618–635",
+   "title": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated).",
+   "place": null,
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "aihole-inscription",
+   "chapter": "ch04",
+   "y": 634,
+   "when": "634",
+   "title": "The Aihole inscription records Pulakeshin II's victories.",
+   "place": "aihole",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "xuanzang-in-india",
+   "chapter": "ch04",
+   "y": 637,
+   "when": "c. 630–645",
+   "title": "Xuanzang travels in India and studies at Nalanda.",
+   "place": "nalanda",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "pallavas-take-badami",
+   "chapter": "ch04",
+   "y": 642,
+   "when": "642",
+   "title": "The Pallava king Narasimhavarman I takes Badami.",
+   "place": "badami",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "arab-conquest-of-sindh",
+   "chapter": "ch04",
+   "y": 712,
+   "when": "711–712",
+   "title": "Muhammad bin Qasim conquers Sindh.",
+   "place": "debal",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "chalukyas-take-kanchipuram",
+   "chapter": "ch04",
+   "y": 740,
+   "when": "c. 740",
+   "title": "The Chalukya king Vikramaditya II takes Kanchipuram.",
+   "place": "kanchipuram",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "gopala-and-the-palas",
+   "chapter": "ch05",
+   "y": 750,
+   "when": "c. 750",
+   "title": "Gopala becomes the first Pala king.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "rise-of-the-rashtrakutas",
+   "chapter": "ch05",
+   "y": 753,
+   "when": "c. 753",
+   "title": "The Rashtrakuta Dantidurga overthrows the Chalukyas.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "kailasa-temple-ellora",
+   "chapter": "ch05",
+   "y": 770,
+   "when": "c. 760s–780s",
+   "title": "The Kailasa temple at Ellora is carved.",
+   "place": "ellora",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "borobudur",
+   "chapter": "ch05",
+   "y": 800,
+   "when": "c. 800",
+   "title": "Borobudur, a Buddhist monument in a tradition that came from India, is built in Java.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "mihira-bhoja",
+   "chapter": "ch05",
+   "y": 836,
+   "when": "c. 836",
+   "title": "Mihira Bhoja becomes Pratihara king and rules much of the north.",
+   "place": "kannauj",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "vijayalaya-takes-thanjavur",
+   "chapter": "ch05",
+   "y": 848,
+   "when": "c. 848",
+   "title": "Vijayalaya Chola takes Thanjavur.",
+   "place": "thanjavur",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "battle-of-takkolam",
+   "chapter": "ch05",
+   "y": 949,
+   "when": "949",
+   "title": "Battle of Takkolam: the Rashtrakutas defeat the Cholas.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "rajaraja-becomes-king",
+   "chapter": "ch05",
+   "y": 985,
+   "when": "985",
+   "title": "Rajaraja I becomes Chola king.",
+   "place": "thanjavur",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "mahmud-of-ghazni-raids",
+   "chapter": "ch06",
+   "y": 1000,
+   "when": "c. 1000",
+   "title": "Mahmud of Ghazni begins his raids into India.",
+   "place": "ghazni",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "brihadishvara-temple",
+   "chapter": "ch06",
+   "y": 1010,
+   "when": "c. 1010",
+   "title": "The Brihadishvara temple at Thanjavur is completed.",
+   "place": "thanjavur",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "chola-raid-on-srivijaya",
+   "chapter": "ch06",
+   "y": 1025,
+   "when": "c. 1025",
+   "title": "Rajendra I's navy raids Srivijaya.",
+   "place": "gangaikonda",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "sack-of-somnath",
+   "chapter": "ch06",
+   "y": 1026,
+   "when": "1025–26",
+   "title": "Mahmud of Ghazni sacks Somnath.",
+   "place": "somnath",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "vijayabahu-ends-chola-rule-in-lanka",
+   "chapter": "ch06",
+   "y": 1070,
+   "when": "1070",
+   "title": "Vijayabahu I ends Chola rule in Sri Lanka.",
+   "place": "polonnaruwa",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "battle-of-kasahrada",
+   "chapter": "ch06",
+   "y": 1178,
+   "when": "1178",
+   "title": "Gujarat's army defeats Muhammad of Ghor near Mount Abu.",
+   "place": "mountabu",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "battles-of-tarain",
+   "chapter": "ch06",
+   "y": 1191,
+   "when": "1191–1192",
+   "title": "The two battles of Tarain: Prithviraj Chauhan and Muhammad of Ghor.",
+   "place": "tarain",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "delhi-sultanate-begins",
+   "chapter": "ch07",
+   "y": 1206,
+   "when": "1206",
+   "title": "Qutb-ud-din Aibak begins the Delhi Sultanate.",
+   "place": "delhi",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "ahom-kingdom-founded",
+   "chapter": "ch07",
+   "y": 1228,
+   "when": "1228",
+   "title": "The Ahom kingdom is founded in Assam.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "razia-sultan",
+   "chapter": "ch07",
+   "y": 1236,
+   "when": "1236",
+   "title": "Razia becomes sultan of Delhi.",
+   "place": "delhi",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "siege-of-chittor-1303",
+   "chapter": "ch07",
+   "y": 1303,
+   "when": "1303",
+   "title": "Alauddin Khalji takes Chittor.",
+   "place": "chittorgarh",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "malik-kafur-in-the-south",
+   "chapter": "ch07",
+   "y": 1311,
+   "when": "1310–11",
+   "title": "Malik Kafur's armies reach the far south.",
+   "place": "madurai",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "founding-of-vijayanagara",
+   "chapter": "ch07",
+   "y": 1336,
+   "when": "1336",
+   "title": "Vijayanagara is founded.",
+   "place": "hampi",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "bahmani-sultanate-founded",
+   "chapter": "ch07",
+   "y": 1347,
+   "when": "1347",
+   "title": "The Bahmani Sultanate is founded.",
+   "place": "gulbarga",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "timur-sacks-delhi",
+   "chapter": "ch07",
+   "y": 1398,
+   "when": "1398",
+   "title": "Timur sacks Delhi.",
+   "place": "delhi",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "vasco-da-gama-at-calicut",
+   "chapter": "ch07",
+   "y": 1498,
+   "when": "1498",
+   "title": "Vasco da Gama reaches Calicut.",
+   "place": "calicut",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "first-battle-of-panipat",
+   "chapter": "ch08",
+   "y": 1526,
+   "when": "1526",
+   "title": "Babur defeats Ibrahim Lodi at Panipat.",
+   "place": "panipat",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "sher-shah-suri",
+   "chapter": "ch08",
+   "y": 1540,
+   "when": "1540",
+   "title": "Sher Shah Suri drives Humayun out of India.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "second-battle-of-panipat",
+   "chapter": "ch08",
+   "y": 1556,
+   "when": "1556",
+   "title": "Akbar's forces win the second battle of Panipat.",
+   "place": "panipat",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "battle-of-talikota",
+   "chapter": "ch08",
+   "y": 1565,
+   "when": "1565",
+   "title": "Battle of Talikota; Vijayanagara's capital is sacked.",
+   "place": "talikota",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "battle-of-haldighati",
+   "chapter": "ch08",
+   "y": 1576,
+   "when": "1576",
+   "title": "Battle of Haldighati.",
+   "place": "haldighati",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "east-india-company-chartered",
+   "chapter": "ch08",
+   "y": 1600,
+   "when": "1600",
+   "title": "The English East India Company is chartered in London.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "taj-mahal",
+   "chapter": "ch08",
+   "y": 1632,
+   "when": "1632–1653",
+   "title": "The Taj Mahal is built.",
+   "place": "agra",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "battle-of-saraighat",
+   "chapter": "ch08",
+   "y": 1671,
+   "when": "1671",
+   "title": "The Ahoms win at Saraighat.",
+   "place": "guwahati",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "coronation-of-shivaji",
+   "chapter": "ch08",
+   "y": 1674,
+   "when": "1674",
+   "title": "Shivaji is crowned at Raigad.",
+   "place": "raigad",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "founding-of-the-khalsa",
+   "chapter": "ch08",
+   "y": 1699,
+   "when": "1699",
+   "title": "Guru Gobind Singh founds the Khalsa.",
+   "place": "anandpur",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "death-of-aurangzeb",
+   "chapter": "ch09",
+   "y": 1707,
+   "when": "1707",
+   "title": "Aurangzeb dies, and Mughal power begins to fragment.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "nizams-of-hyderabad",
+   "chapter": "ch09",
+   "y": 1724,
+   "when": "1724",
+   "title": "Hyderabad becomes a separate state under the Nizam.",
+   "place": "hyderabad",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "nadir-shah-sacks-delhi",
+   "chapter": "ch09",
+   "y": 1739,
+   "when": "1739",
+   "title": "Nadir Shah sacks Delhi.",
+   "place": "delhi",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "battle-of-colachel",
+   "chapter": "ch09",
+   "y": 1741,
+   "when": "1741",
+   "title": "Travancore defeats the Dutch at Colachel.",
+   "place": "colachel",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "battle-of-plassey",
+   "chapter": "ch09",
+   "y": 1757,
+   "when": "1757",
+   "title": "Battle of Plassey.",
+   "place": "plassey",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "third-battle-of-panipat",
+   "chapter": "ch09",
+   "y": 1761,
+   "when": "1761",
+   "title": "Third battle of Panipat.",
+   "place": "panipat",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "battle-of-buxar",
+   "chapter": "ch09",
+   "y": 1764,
+   "when": "1764",
+   "title": "Battle of Buxar.",
+   "place": "buxar",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "gorkha-conquest-of-kathmandu",
+   "chapter": "ch09",
+   "y": 1768,
+   "when": "1768–69",
+   "title": "The Gorkha conquest of the Kathmandu valley.",
+   "place": "kathmandu",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "fall-of-srirangapatna",
+   "chapter": "ch09",
+   "y": 1799,
+   "when": "1799",
+   "title": "Tipu Sultan dies at Srirangapatna; Ranjit Singh takes Lahore.",
+   "place": "srirangapatna",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "end-of-the-maratha-wars",
+   "chapter": "ch09",
+   "y": 1818,
+   "when": "1818",
+   "title": "The last Anglo-Maratha war ends; the Company dominates India.",
+   "place": "pune",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "treaty-of-yandabo",
+   "chapter": "ch10",
+   "y": 1826,
+   "when": "1826",
+   "title": "Treaty of Yandabo: the Company takes Assam.",
+   "place": "guwahati",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "ban-on-sati",
+   "chapter": "ch10",
+   "y": 1829,
+   "when": "1829",
+   "title": "Sati is banned in the Bengal Presidency.",
+   "place": "calcutta",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "conquest-of-sindh",
+   "chapter": "ch10",
+   "y": 1843,
+   "when": "1843",
+   "title": "Sindh is conquered.",
+   "place": "hyderabad_sindh",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "treaty-of-amritsar",
+   "chapter": "ch10",
+   "y": 1846,
+   "when": "1846",
+   "title": "The Treaty of Amritsar creates the princely state of Jammu and Kashmir.",
+   "place": "amritsar",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "phules-girls-school",
+   "chapter": "ch10",
+   "y": 1848,
+   "when": "1848",
+   "title": "The Phules open a school for girls in Pune.",
+   "place": "pune",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "annexation-of-punjab",
+   "chapter": "ch10",
+   "y": 1849,
+   "when": "1849",
+   "title": "Punjab is annexed.",
+   "place": "lahore",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "first-passenger-train",
+   "chapter": "ch10",
+   "y": 1853,
+   "when": "1853",
+   "title": "The first passenger train runs from Bombay to Thane.",
+   "place": "bombay",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "annexation-of-awadh",
+   "chapter": "ch10",
+   "y": 1856,
+   "when": "1856",
+   "title": "Awadh is annexed.",
+   "place": "lucknow",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "revolt-of-1857",
+   "chapter": "ch10",
+   "y": 1857,
+   "when": "1857",
+   "title": "The revolt begins at Meerut.",
+   "place": "meerut",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "crown-rule-begins",
+   "chapter": "ch11",
+   "y": 1858,
+   "when": "1858",
+   "title": "The Crown takes over from the Company.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "indian-national-congress-founded",
+   "chapter": "ch11",
+   "y": 1885,
+   "when": "1885",
+   "title": "The Indian National Congress is founded in Bombay.",
+   "place": "bombay",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "partition-of-bengal-and-swadeshi",
+   "chapter": "ch11",
+   "y": 1905,
+   "when": "1905",
+   "title": "The partition of Bengal sparks the swadeshi movement.",
+   "place": "calcutta",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "muslim-league-founded",
+   "chapter": "ch11",
+   "y": 1906,
+   "when": "1906",
+   "title": "The All-India Muslim League is founded in Dhaka.",
+   "place": "dhaka",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "jallianwala-bagh",
+   "chapter": "ch11",
+   "y": 1919,
+   "when": "1919",
+   "title": "The Jallianwala Bagh massacre.",
+   "place": "amritsar",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "salt-march",
+   "chapter": "ch11",
+   "y": 1930,
+   "when": "1930",
+   "title": "The Salt March to Dandi.",
+   "place": "dandi",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "quit-india",
+   "chapter": "ch11",
+   "y": 1942,
+   "when": "1942",
+   "title": "The Quit India movement begins.",
+   "place": "bombay",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "bengal-famine",
+   "chapter": "ch11",
+   "y": 1943,
+   "when": "1943",
+   "title": "The Bengal famine.",
+   "place": "calcutta",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "independence-and-partition",
+   "chapter": "ch11",
+   "y": 1947,
+   "when": "August 1947",
+   "title": "Independence and Partition.",
+   "place": "delhi",
+   "batch": 1,
+   "written": false
+  },
+  {
+   "id": "gandhi-assassination-and-hyderabad",
+   "chapter": "ch12",
+   "y": 1948,
+   "when": "1948",
+   "title": "Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent.",
+   "place": "hyderabad",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "constitution-of-india",
+   "chapter": "ch12",
+   "y": 1950,
+   "when": "1950",
+   "title": "India's Constitution comes into force.",
+   "place": "delhi",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "states-reorganisation",
+   "chapter": "ch12",
+   "y": 1956,
+   "when": "1956",
+   "title": "India's states are reorganised by language.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "india-china-war",
+   "chapter": "ch12",
+   "y": 1962,
+   "when": "1962",
+   "title": "War between India and China.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "bangladesh-liberation-war",
+   "chapter": "ch12",
+   "y": 1971,
+   "when": "1971",
+   "title": "Bangladesh becomes independent.",
+   "place": "dhaka",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "the-emergency",
+   "chapter": "ch12",
+   "y": 1975,
+   "when": "1975–77",
+   "title": "The Emergency in India.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "sri-lankan-civil-war",
+   "chapter": "ch12",
+   "y": 1983,
+   "when": "1983",
+   "title": "Civil war begins in Sri Lanka.",
+   "place": "colombo",
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "economic-reforms-1991",
+   "chapter": "ch12",
+   "y": 1991,
+   "when": "1991",
+   "title": "India's economic reforms begin.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "nuclear-tests-1998",
+   "chapter": "ch12",
+   "y": 1998,
+   "when": "1998",
+   "title": "India and Pakistan test nuclear weapons.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "kargil-war",
+   "chapter": "ch12",
+   "y": 1999,
+   "when": "1999",
+   "title": "The Kargil war.",
+   "place": null,
+   "batch": 2,
+   "written": false
+  },
+  {
+   "id": "nepal-becomes-a-republic",
+   "chapter": "ch12",
+   "y": 2008,
+   "when": "2008",
+   "title": "Nepal becomes a republic.",
+   "place": "kathmandu",
+   "batch": 2,
+   "written": false
+  }
+ ]
+}
