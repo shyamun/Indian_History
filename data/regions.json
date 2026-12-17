@@ -1,19 +1,19 @@
 {
   "_note": "Story regions are fixed geographic stages, so the story never projects modern borders backwards. 'core' regions are the subcontinent; the others are neighbouring zones shown for context.",
   "regions": [
-    {"id": "northwest", "name": "Northwest", "today": "Eastern Afghanistan; Khyber Pakhtunkhwa, Punjab, Sindh and Balochistan in Pakistan; Indian Punjab", "core": true, "todayTr": {"hi": "पूर्वी अफ़गानिस्तान; पाकिस्तान के ख़ैबर पख़्तूनख़्वा, पंजाब, सिंध और बलूचिस्तान; भारतीय पंजाब"}},
-    {"id": "himalaya", "name": "Kashmir and the Himalaya", "today": "Kashmir, Ladakh, Himachal, Uttarakhand, Nepal, Sikkim, Bhutan", "core": true, "todayTr": {"hi": "कश्मीर, लद्दाख, हिमाचल, उत्तराखंड, नेपाल, सिक्किम, भूटान"}},
-    {"id": "ganga", "name": "Ganga plain", "today": "Delhi, Haryana, Uttar Pradesh, Bihar", "core": true, "todayTr": {"hi": "दिल्ली, हरियाणा, उत्तर प्रदेश, बिहार"}},
-    {"id": "east", "name": "East", "today": "West Bengal, Bangladesh, Jharkhand, Odisha", "core": true, "todayTr": {"hi": "पश्चिम बंगाल, बांग्लादेश, झारखंड, ओडिशा"}},
-    {"id": "northeast", "name": "Northeast", "today": "Assam and the other northeastern states", "core": true, "todayTr": {"hi": "असम और पूर्वोत्तर के अन्य राज्य"}},
-    {"id": "west", "name": "West", "today": "Rajasthan, Gujarat", "core": true, "todayTr": {"hi": "राजस्थान, गुजरात"}},
-    {"id": "central", "name": "Central India", "today": "Madhya Pradesh, Chhattisgarh, Vidarbha", "core": true, "todayTr": {"hi": "मध्य प्रदेश, छत्तीसगढ़, विदर्भ"}},
-    {"id": "deccan", "name": "Deccan", "today": "Maharashtra, Goa, Karnataka, Telangana, Andhra Pradesh", "core": true, "todayTr": {"hi": "महाराष्ट्र, गोवा, कर्नाटक, तेलंगाना, आंध्र प्रदेश"}},
-    {"id": "south", "name": "Far South", "today": "Tamil Nadu, Kerala", "core": true, "todayTr": {"hi": "तमिलनाडु, केरल"}},
-    {"id": "lanka", "name": "Sri Lanka and the Maldives", "today": "Sri Lanka, Maldives", "core": true, "todayTr": {"hi": "श्रीलंका, मालदीव"}},
-    {"id": "iran", "name": "Iran", "today": "Iran", "core": false, "todayTr": {"hi": "ईरान"}},
-    {"id": "centralasia", "name": "Central Asia", "today": "Uzbekistan, Tajikistan, Turkmenistan, Kyrgyzstan, Kazakhstan", "core": false, "todayTr": {"hi": "उज़्बेकिस्तान, ताजिकिस्तान, तुर्कमेनिस्तान, किर्गिस्तान, कज़ाख़स्तान"}},
-    {"id": "tibetchina", "name": "Tibet and China", "today": "Tibet, Xinjiang, China", "core": false, "todayTr": {"hi": "तिब्बत, शिनजियांग, चीन"}},
-    {"id": "seasia", "name": "Southeast Asia", "today": "Myanmar, Thailand, Cambodia, Vietnam, Malaysia, Indonesia", "core": false, "todayTr": {"hi": "म्यांमार, थाईलैंड, कंबोडिया, वियतनाम, मलेशिया, इंडोनेशिया"}}
+    {"id": "northwest", "name": "Northwest", "today": "Eastern Afghanistan; Khyber Pakhtunkhwa, Punjab, Sindh and Balochistan in Pakistan; Indian Punjab", "core": true, "todayTr": {"hi": "पूर्वी अफ़गानिस्तान; पाकिस्तान के ख़ैबर पख़्तूनख़्वा, पंजाब, सिंध और बलूचिस्तान; भारतीय पंजाब", "kn": "ಪೂರ್ವ ಅಫ್ಘಾನಿಸ್ತಾನ; ಪಾಕಿಸ್ತಾನದ ಖೈಬರ್ ಪಖ್ತುಂಖ್ವಾ, ಪಂಜಾಬ್, ಸಿಂಧ್ ಮತ್ತು ಬಲೂಚಿಸ್ತಾನ; ಭಾರತದ ಪಂಜಾಬ್"}},
+    {"id": "himalaya", "name": "Kashmir and the Himalaya", "today": "Kashmir, Ladakh, Himachal, Uttarakhand, Nepal, Sikkim, Bhutan", "core": true, "todayTr": {"hi": "कश्मीर, लद्दाख, हिमाचल, उत्तराखंड, नेपाल, सिक्किम, भूटान", "kn": "ಕಾಶ್ಮೀರ, ಲಡಾಖ್, ಹಿಮಾಚಲ, ಉತ್ತರಾಖಂಡ, ನೇಪಾಳ, ಸಿಕ್ಕಿಂ, ಭೂತಾನ್"}},
+    {"id": "ganga", "name": "Ganga plain", "today": "Delhi, Haryana, Uttar Pradesh, Bihar", "core": true, "todayTr": {"hi": "दिल्ली, हरियाणा, उत्तर प्रदेश, बिहार", "kn": "ದೆಹಲಿ, ಹರಿಯಾಣ, ಉತ್ತರ ಪ್ರದೇಶ, ಬಿಹಾರ"}},
+    {"id": "east", "name": "East", "today": "West Bengal, Bangladesh, Jharkhand, Odisha", "core": true, "todayTr": {"hi": "पश्चिम बंगाल, बांग्लादेश, झारखंड, ओडिशा", "kn": "ಪಶ್ಚಿಮ ಬಂಗಾಳ, ಬಾಂಗ್ಲಾದೇಶ, ಜಾರ್ಖಂಡ್, ಒಡಿಶಾ"}},
+    {"id": "northeast", "name": "Northeast", "today": "Assam and the other northeastern states", "core": true, "todayTr": {"hi": "असम और पूर्वोत्तर के अन्य राज्य", "kn": "ಅಸ್ಸಾಂ ಮತ್ತು ಇತರ ಈಶಾನ್ಯ ರಾಜ್ಯಗಳು"}},
+    {"id": "west", "name": "West", "today": "Rajasthan, Gujarat", "core": true, "todayTr": {"hi": "राजस्थान, गुजरात", "kn": "ರಾಜಸ್ಥಾನ, ಗುಜರಾತ್"}},
+    {"id": "central", "name": "Central India", "today": "Madhya Pradesh, Chhattisgarh, Vidarbha", "core": true, "todayTr": {"hi": "मध्य प्रदेश, छत्तीसगढ़, विदर्भ", "kn": "ಮಧ್ಯ ಪ್ರದೇಶ, ಛತ್ತೀಸ್‌ಗಢ, ವಿದರ್ಭ"}},
+    {"id": "deccan", "name": "Deccan", "today": "Maharashtra, Goa, Karnataka, Telangana, Andhra Pradesh", "core": true, "todayTr": {"hi": "महाराष्ट्र, गोवा, कर्नाटक, तेलंगाना, आंध्र प्रदेश", "kn": "ಮಹಾರಾಷ್ಟ್ರ, ಗೋವಾ, ಕರ್ನಾಟಕ, ತೆಲಂಗಾಣ, ಆಂಧ್ರ ಪ್ರದೇಶ"}},
+    {"id": "south", "name": "Far South", "today": "Tamil Nadu, Kerala", "core": true, "todayTr": {"hi": "तमिलनाडु, केरल", "kn": "ತಮಿಳುನಾಡು, ಕೇರಳ"}},
+    {"id": "lanka", "name": "Sri Lanka and the Maldives", "today": "Sri Lanka, Maldives", "core": true, "todayTr": {"hi": "श्रीलंका, मालदीव", "kn": "ಶ್ರೀಲಂಕಾ, ಮಾಲ್ಡೀವ್ಸ್"}},
+    {"id": "iran", "name": "Iran", "today": "Iran", "core": false, "todayTr": {"hi": "ईरान", "kn": "ಇರಾನ್"}},
+    {"id": "centralasia", "name": "Central Asia", "today": "Uzbekistan, Tajikistan, Turkmenistan, Kyrgyzstan, Kazakhstan", "core": false, "todayTr": {"hi": "उज़्बेकिस्तान, ताजिकिस्तान, तुर्कमेनिस्तान, किर्गिस्तान, कज़ाख़स्तान", "kn": "ಉಜ್ಬೇಕಿಸ್ತಾನ, ತಜಿಕಿಸ್ತಾನ, ತುರ್ಕಮೆನಿಸ್ತಾನ, ಕಿರ್ಗಿಸ್ತಾನ, ಕಜಕಿಸ್ತಾನ"}},
+    {"id": "tibetchina", "name": "Tibet and China", "today": "Tibet, Xinjiang, China", "core": false, "todayTr": {"hi": "तिब्बत, शिनजियांग, चीन", "kn": "ಟಿಬೆಟ್, ಷಿನ್‌ಜಿಯಾಂಗ್, ಚೀನಾ"}},
+    {"id": "seasia", "name": "Southeast Asia", "today": "Myanmar, Thailand, Cambodia, Vietnam, Malaysia, Indonesia", "core": false, "todayTr": {"hi": "म्यांमार, थाईलैंड, कंबोडिया, वियतनाम, मलेशिया, इंडोनेशिया", "kn": "ಮ್ಯಾನ್ಮಾರ್, ಥಾಯ್ಲೆಂಡ್, ಕಾಂಬೋಡಿಯಾ, ವಿಯೆಟ್ನಾಂ, ಮಲೇಷ್ಯಾ, ಇಂಡೋನೇಷ್ಯಾ"}}
   ]
 }
