@@ -53,7 +53,15 @@
     "northwest",
     "west",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "सिंधु घाटी के बड़े नगरों का पतन"
+    }
+   }
   },
   {
    "id": "rigveda",
@@ -67,7 +75,15 @@
    "regions": [
     "northwest",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "ऋग्वेद के सूक्तों की रचना (तिथियाँ विवादित हैं)"
+    }
+   }
   },
   {
    "id": "mahajanapadas",
@@ -84,7 +100,15 @@
     "central",
     "east",
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "आरंभिक ग्रंथों में सोलह महाजनपद दिखाई देते हैं"
+    }
+   }
   },
   {
    "id": "persian-rule-in-indus-lands",
@@ -98,7 +122,15 @@
    "regions": [
     "northwest",
     "iran"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "फ़ारस के दारा प्रथम गांधार और सिंधु क्षेत्र को जीतते हैं"
+    }
+   }
   },
   {
    "id": "buddha-and-mahavira",
@@ -112,7 +144,15 @@
    "regions": [
     "ganga",
     "himalaya"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बुद्ध और महावीर गंगा के मैदान में उपदेश देते हैं"
+    }
+   }
   },
   {
    "id": "alexander-and-porus",
@@ -125,7 +165,15 @@
    "written": true,
    "regions": [
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "सिकंदर झेलम के किनारे पोरस से लड़ता है, फिर लौट जाता है"
+    }
+   }
   },
   {
    "id": "chandragupta-takes-magadha",
@@ -139,7 +187,15 @@
    "regions": [
     "ganga",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "चंद्रगुप्त मौर्य मगध में सत्ता संभालते हैं"
+    }
+   }
   },
   {
    "id": "treaty-with-seleucus",
@@ -153,7 +209,15 @@
    "regions": [
     "northwest",
     "iran"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "सेल्यूकस के साथ संधि से सिंधु के पश्चिम के प्रदेश मौर्यों को मिलते हैं"
+    }
+   }
   },
   {
    "id": "ashoka-becomes-king",
@@ -167,7 +231,15 @@
    "regions": [
     "ganga",
     "central"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अशोक राजा बनते हैं"
+    }
+   }
   },
   {
    "id": "kalinga-war",
@@ -219,7 +291,15 @@
    "regions": [
     "ganga",
     "lanka"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "थेरवाद परंपरा के अनुसार पाटलिपुत्र में बौद्ध संगीति; धर्म-प्रचारक श्रीलंका और उससे आगे जाते हैं"
+    }
+   }
   },
   {
    "id": "death-of-ashoka",
@@ -235,7 +315,15 @@
     "northwest",
     "central",
     "himalaya"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अशोक की मृत्यु, और साम्राज्य का कमज़ोर होना"
+    }
+   }
   },
   {
    "id": "end-of-the-mauryas",
@@ -250,7 +338,15 @@
     "ganga",
     "central",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अंतिम मौर्य राजा बृहद्रथ की उनके सेनापति पुष्यमित्र शुंग द्वारा हत्या"
+    }
+   }
   },
   {
    "id": "shunga-dynasty",
@@ -264,7 +360,15 @@
    "regions": [
     "ganga",
     "central"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पुष्यमित्र शुंग द्वारा शुंग वंश की स्थापना"
+    }
+   }
   },
   {
    "id": "menander-of-sagala",
@@ -279,7 +383,15 @@
     "northwest",
     "centralasia",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "मिनांडर सागल (सियालकोट) से हिंद-यवन राज्य पर शासन करते हैं"
+    }
+   }
   },
   {
    "id": "kharavela-hathigumpha",
@@ -336,7 +448,15 @@
     "ganga",
     "himalaya",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "विक्रम संवत का आरंभ, जो आज भी कई भारतीय पंचांगों में प्रयोग होता है"
+    }
+   }
   },
   {
    "id": "shaka-era",
@@ -351,7 +471,15 @@
     "west",
     "central",
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "शक संवत का आरंभ, जो आज भारत के राष्ट्रीय पंचांग का आधार है।"
+    }
+   }
   },
   {
    "id": "kanishka",
@@ -366,7 +494,15 @@
     "northwest",
     "ganga",
     "centralasia"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "कनिष्क कुषाण सम्राट बनते हैं (तिथि पर बहस है)।"
+    }
+   }
   },
   {
    "id": "rudradaman-girnar-inscription",
@@ -381,7 +517,15 @@
     "west",
     "central",
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "गिरनार में रुद्रदामन का संस्कृत अभिलेख।"
+    }
+   }
   },
   {
    "id": "end-of-the-satavahanas",
@@ -397,7 +541,15 @@
     "central",
     "south",
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "सातवाहन राज्य छोटे-छोटे राज्यों में बँट जाता है।"
+    }
+   }
   },
   {
    "id": "rise-of-the-guptas",
@@ -411,7 +563,15 @@
    "regions": [
     "ganga",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "चंद्रगुप्त प्रथम गुप्त सत्ता की नींव रखते हैं।"
+    }
+   }
   },
   {
    "id": "samudragupta-campaigns",
@@ -471,7 +631,15 @@
     "west",
     "central",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "चंद्रगुप्त द्वितीय ने पश्चिमी क्षत्रपों को हराया"
+    }
+   }
   },
   {
    "id": "faxian-in-india",
@@ -490,7 +658,15 @@
     "centralasia",
     "tibetchina",
     "seasia"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "चीनी भिक्षु फ़ाह्यान की भारत यात्रा"
+    }
+   }
   },
   {
    "id": "nalanda-founded",
@@ -504,7 +680,15 @@
    "regions": [
     "ganga",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "कुमारगुप्त प्रथम के समय नालंदा विहार की स्थापना"
+    }
+   }
   },
   {
    "id": "skandagupta-and-the-hunas",
@@ -520,7 +704,15 @@
     "northwest",
     "west",
     "centralasia"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "स्कंदगुप्त ने हूणों को पीछे धकेला"
+    }
+   }
   },
   {
    "id": "aryabhatiya",
@@ -534,7 +726,15 @@
    "regions": [
     "ganga",
     "south"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "आर्यभट ने आर्यभटीय पूरा किया"
+    }
+   }
   },
   {
    "id": "toramana-and-mihirakula",
@@ -549,7 +749,15 @@
     "northwest",
     "central",
     "himalaya"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "हूण शासक तोरमाण और मिहिरकुल उत्तर के कुछ भागों पर अधिकार रखते हैं"
+    }
+   }
   },
   {
    "id": "harsha-comes-to-power",
@@ -565,7 +773,15 @@
     "central",
     "east",
     "northeast"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "हर्ष सत्ता में आते हैं"
+    }
+   }
   },
   {
    "id": "pulakeshin-stops-harsha",
@@ -621,7 +837,15 @@
     "south",
     "west",
     "central"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "ऐहोल अभिलेख पुलकेशिन द्वितीय की विजयों को दर्ज करता है"
+    }
+   }
   },
   {
    "id": "xuanzang-in-india",
@@ -641,7 +865,15 @@
     "south",
     "west",
     "northeast"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "ह्वेनसांग भारत की यात्रा करते हैं और नालंदा में अध्ययन करते हैं"
+    }
+   }
   },
   {
    "id": "pallavas-take-badami",
@@ -656,7 +888,15 @@
     "deccan",
     "south",
     "lanka"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पल्लव राजा नरसिंहवर्मन प्रथम बादामी जीत लेते हैं"
+    }
+   }
   },
   {
    "id": "arab-conquest-of-sindh",
@@ -670,7 +910,15 @@
    "regions": [
     "northwest",
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "मुहम्मद बिन क़ासिम ने सिंध जीता"
+    }
+   }
   },
   {
    "id": "chalukyas-take-kanchipuram",
@@ -684,7 +932,15 @@
    "regions": [
     "deccan",
     "south"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "चालुक्य राजा विक्रमादित्य द्वितीय ने कांचीपुरम जीता"
+    }
+   }
   },
   {
    "id": "gopala-and-the-palas",
@@ -698,7 +954,15 @@
    "regions": [
     "east",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "गोपाल पहले पाल राजा बने"
+    }
+   }
   },
   {
    "id": "rise-of-the-rashtrakutas",
@@ -712,7 +976,15 @@
    "regions": [
     "deccan",
     "central"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "राष्ट्रकूट दंतिदुर्ग ने चालुक्यों को अपदस्थ किया"
+    }
+   }
   },
   {
    "id": "kailasa-temple-ellora",
@@ -764,7 +1036,15 @@
    "regions": [
     "seasia",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "जावा में बोरोबुदुर बना, भारत से आई परंपरा का एक बौद्ध स्मारक"
+    }
+   }
   },
   {
    "id": "mihira-bhoja",
@@ -779,7 +1059,15 @@
     "ganga",
     "west",
     "central"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "मिहिर भोज प्रतिहार राजा बनते हैं और उत्तर के बड़े हिस्से पर शासन करते हैं"
+    }
+   }
   },
   {
    "id": "vijayalaya-takes-thanjavur",
@@ -792,7 +1080,15 @@
    "written": true,
    "regions": [
     "south"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "विजयालय चोल तंजावुर जीत लेते हैं"
+    }
+   }
   },
   {
    "id": "battle-of-takkolam",
@@ -806,7 +1102,15 @@
    "regions": [
     "south",
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "तक्कोलम का युद्ध: राष्ट्रकूट चोलों को हराते हैं"
+    }
+   }
   },
   {
    "id": "rajaraja-becomes-king",
@@ -821,7 +1125,15 @@
     "south",
     "lanka",
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "राजराज प्रथम चोल राजा बनते हैं"
+    }
+   }
   },
   {
    "id": "mahmud-of-ghazni-raids",
@@ -835,7 +1147,15 @@
    "regions": [
     "northwest",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "महमूद ग़ज़नवी भारत पर अपने धावे शुरू करते हैं"
+    }
+   }
   },
   {
    "id": "brihadishvara-temple",
@@ -848,7 +1168,15 @@
    "written": true,
    "regions": [
     "south"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "तंजावुर का बृहदीश्वर मंदिर पूरा होता है"
+    }
+   }
   },
   {
    "id": "chola-raid-on-srivijaya",
@@ -901,7 +1229,15 @@
    "regions": [
     "west",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "महमूद ग़ज़नवी द्वारा सोमनाथ की लूट"
+    }
+   }
   },
   {
    "id": "vijayabahu-ends-chola-rule-in-lanka",
@@ -915,7 +1251,15 @@
    "regions": [
     "lanka",
     "south"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "विजयबाहु प्रथम श्रीलंका में चोल शासन का अंत करते हैं"
+    }
+   }
   },
   {
    "id": "battle-of-kasahrada",
@@ -929,7 +1273,15 @@
    "regions": [
     "west",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "गुजरात की सेना माउंट आबू के पास मुहम्मद ग़ोरी को हराती है"
+    }
+   }
   },
   {
    "id": "battles-of-tarain",
@@ -983,7 +1335,15 @@
    "regions": [
     "ganga",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "क़ुतुबुद्दीन ऐबक दिल्ली सल्तनत की शुरुआत करता है"
+    }
+   }
   },
   {
    "id": "ahom-kingdom-founded",
@@ -996,7 +1356,15 @@
    "written": true,
    "regions": [
     "northeast"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "असम में अहोम राज्य की स्थापना हुई।"
+    }
+   }
   },
   {
    "id": "razia-sultan",
@@ -1010,7 +1378,15 @@
    "regions": [
     "ganga",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "रज़िया दिल्ली की सुल्तान बनीं।"
+    }
+   }
   },
   {
    "id": "siege-of-chittor-1303",
@@ -1024,7 +1400,15 @@
    "regions": [
     "west",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अलाउद्दीन ख़िलजी ने चित्तौड़ ले लिया।"
+    }
+   }
   },
   {
    "id": "malik-kafur-in-the-south",
@@ -1038,7 +1422,15 @@
    "regions": [
     "south",
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "मलिक काफ़ूर की सेनाएँ सुदूर दक्षिण तक पहुँचीं।"
+    }
+   }
   },
   {
    "id": "founding-of-vijayanagara",
@@ -1089,7 +1481,15 @@
    "written": true,
    "regions": [
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बहमनी सल्तनत की स्थापना हुई।"
+    }
+   }
   },
   {
    "id": "timur-sacks-delhi",
@@ -1104,7 +1504,15 @@
     "ganga",
     "northwest",
     "centralasia"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "तैमूर द्वारा दिल्ली की लूट"
+    }
+   }
   },
   {
    "id": "vasco-da-gama-at-calicut",
@@ -1118,7 +1526,15 @@
    "regions": [
     "south",
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "वास्को द गामा कालीकट पहुँचा"
+    }
+   }
   },
   {
    "id": "first-battle-of-panipat",
@@ -1133,7 +1549,15 @@
     "ganga",
     "northwest",
     "centralasia"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पानीपत में बाबर ने इब्राहिम लोदी को हराया"
+    }
+   }
   },
   {
    "id": "sher-shah-suri",
@@ -1148,7 +1572,15 @@
     "ganga",
     "east",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "शेरशाह सूरी ने हुमायूँ को भारत से बाहर खदेड़ा"
+    }
+   }
   },
   {
    "id": "second-battle-of-panipat",
@@ -1163,7 +1595,15 @@
     "ganga",
     "northwest",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पानीपत के दूसरे युद्ध में अकबर की सेना की जीत"
+    }
+   }
   },
   {
    "id": "battle-of-talikota",
@@ -1215,7 +1655,15 @@
    "regions": [
     "west",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "हल्दीघाटी का युद्ध"
+    }
+   }
   },
   {
    "id": "east-india-company-chartered",
@@ -1231,7 +1679,15 @@
     "ganga",
     "south",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "लंदन में अंग्रेज़ी ईस्ट इंडिया कंपनी को अधिकार-पत्र मिलता है"
+    }
+   }
   },
   {
    "id": "taj-mahal",
@@ -1245,7 +1701,15 @@
    "regions": [
     "ganga",
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "ताजमहल का निर्माण"
+    }
+   }
   },
   {
    "id": "battle-of-saraighat",
@@ -1297,7 +1761,15 @@
    "regions": [
     "deccan",
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "रायगढ़ में शिवाजी का राज्याभिषेक"
+    }
+   }
   },
   {
    "id": "founding-of-the-khalsa",
@@ -1311,7 +1783,15 @@
    "regions": [
     "northwest",
     "himalaya"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "गुरु गोबिंद सिंह द्वारा ख़ालसा की स्थापना"
+    }
+   }
   },
   {
    "id": "death-of-aurangzeb",
@@ -1325,7 +1805,15 @@
    "regions": [
     "deccan",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "औरंगज़ेब की मृत्यु, और मुग़ल सत्ता का बिखरना शुरू"
+    }
+   }
   },
   {
    "id": "nizams-of-hyderabad",
@@ -1338,7 +1826,15 @@
    "written": true,
    "regions": [
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "निज़ाम के अधीन हैदराबाद एक अलग राज्य बनता है"
+    }
+   }
   },
   {
    "id": "nadir-shah-sacks-delhi",
@@ -1353,7 +1849,15 @@
     "ganga",
     "northwest",
     "iran"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नादिरशाह ने दिल्ली लूटी"
+    }
+   }
   },
   {
    "id": "battle-of-colachel",
@@ -1442,7 +1946,15 @@
     "ganga",
     "deccan",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पानीपत की तीसरी लड़ाई"
+    }
+   }
   },
   {
    "id": "battle-of-buxar",
@@ -1456,7 +1968,15 @@
    "regions": [
     "east",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बक्सर का युद्ध"
+    }
+   }
   },
   {
    "id": "gorkha-conquest-of-kathmandu",
@@ -1470,7 +1990,15 @@
    "regions": [
     "himalaya",
     "tibetchina"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "गोरखा द्वारा काठमांडू घाटी की विजय"
+    }
+   }
   },
   {
    "id": "fall-of-srirangapatna",
@@ -1485,7 +2013,15 @@
     "deccan",
     "south",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "श्रीरंगपट्टन में टीपू सुल्तान की मृत्यु; रणजीत सिंह ने लाहौर लिया"
+    }
+   }
   },
   {
    "id": "end-of-the-maratha-wars",
@@ -1500,7 +2036,15 @@
     "deccan",
     "central",
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अंतिम आंग्ल-मराठा युद्ध की समाप्ति; भारत पर कंपनी का प्रभुत्व"
+    }
+   }
   },
   {
    "id": "treaty-of-yandabo",
@@ -1515,7 +2059,15 @@
     "northeast",
     "seasia",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "यंदाबू की संधि: कंपनी ने असम लिया"
+    }
+   }
   },
   {
    "id": "ban-on-sati",
@@ -1529,7 +2081,15 @@
    "regions": [
     "east",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बंगाल प्रेसीडेंसी में सती पर प्रतिबंध"
+    }
+   }
   },
   {
    "id": "conquest-of-sindh",
@@ -1542,7 +2102,15 @@
    "written": true,
    "regions": [
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "सिंध की विजय"
+    }
+   }
   },
   {
    "id": "treaty-of-amritsar",
@@ -1556,7 +2124,15 @@
    "regions": [
     "himalaya",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अमृतसर की संधि से जम्मू और कश्मीर रियासत बनी"
+    }
+   }
   },
   {
    "id": "phules-girls-school",
@@ -1569,7 +2145,15 @@
    "written": true,
    "regions": [
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "फुले दंपती ने पुणे में लड़कियों का विद्यालय खोला"
+    }
+   }
   },
   {
    "id": "annexation-of-punjab",
@@ -1582,7 +2166,15 @@
    "written": true,
    "regions": [
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पंजाब का विलय"
+    }
+   }
   },
   {
    "id": "first-passenger-train",
@@ -1595,7 +2187,15 @@
    "written": true,
    "regions": [
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पहली यात्री रेलगाड़ी बंबई से ठाणे तक चली"
+    }
+   }
   },
   {
    "id": "annexation-of-awadh",
@@ -1609,7 +2209,15 @@
    "regions": [
     "ganga",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अवध का विलय"
+    }
+   }
   },
   {
    "id": "revolt-of-1857",
@@ -1667,7 +2275,15 @@
    "regions": [
     "ganga",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "कंपनी की जगह ब्रिटिश ताज का शासन"
+    }
+   }
   },
   {
    "id": "indian-national-congress-founded",
@@ -1683,7 +2299,15 @@
     "east",
     "south",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बंबई में भारतीय राष्ट्रीय कांग्रेस की स्थापना"
+    }
+   }
   },
   {
    "id": "partition-of-bengal-and-swadeshi",
@@ -1697,7 +2321,15 @@
    "regions": [
     "east",
     "northeast"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बंगाल विभाजन और स्वदेशी आंदोलन"
+    }
+   }
   },
   {
    "id": "muslim-league-founded",
@@ -1711,7 +2343,15 @@
    "regions": [
     "east",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "ढाका में अखिल भारतीय मुस्लिम लीग की स्थापना"
+    }
+   }
   },
   {
    "id": "jallianwala-bagh",
@@ -1729,7 +2369,15 @@
     "east",
     "south",
     "himalaya"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "जलियाँवाला बाग़ हत्याकांड"
+    }
+   }
   },
   {
    "id": "salt-march",
@@ -1791,7 +2439,15 @@
     "south",
     "northwest",
     "seasia"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भारत छोड़ो आंदोलन की शुरुआत"
+    }
+   }
   },
   {
    "id": "bengal-famine",
@@ -1809,7 +2465,15 @@
     "northwest",
     "northeast",
     "south"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बंगाल का अकाल"
+    }
+   }
   },
   {
    "id": "independence-and-partition",
@@ -1873,7 +2537,15 @@
     "northwest",
     "west",
     "east"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "1948: गांधी की हत्या, हैदराबाद का विलय, श्रीलंका (सीलोन) और बर्मा की स्वतंत्रता"
+    }
+   }
   },
   {
    "id": "constitution-of-india",
@@ -1891,7 +2563,15 @@
     "deccan",
     "south",
     "west"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भारत का संविधान लागू हुआ"
+    }
+   }
   },
   {
    "id": "states-reorganisation",
@@ -1912,7 +2592,15 @@
     "east",
     "northeast",
     "himalaya"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भाषा के आधार पर भारत के राज्यों का पुनर्गठन होता है।"
+    }
+   }
   },
   {
    "id": "india-china-war",
@@ -1928,7 +2616,15 @@
     "northeast",
     "tibetchina",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भारत और चीन के बीच युद्ध।"
+    }
+   }
   },
   {
    "id": "bangladesh-liberation-war",
@@ -1948,7 +2644,15 @@
     "himalaya",
     "deccan",
     "lanka"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बांग्लादेश स्वतंत्र होता है।"
+    }
+   }
   },
   {
    "id": "the-emergency",
@@ -1966,7 +2670,15 @@
     "deccan",
     "east",
     "northwest"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भारत में आपातकाल।"
+    }
+   }
   },
   {
    "id": "sri-lankan-civil-war",
@@ -1982,7 +2694,15 @@
     "south",
     "ganga",
     "himalaya"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "श्रीलंका में गृहयुद्ध शुरू होता है।"
+    }
+   }
   },
   {
    "id": "economic-reforms-1991",
@@ -1998,7 +2718,15 @@
     "deccan",
     "west",
     "south"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भारत के 1991 के आर्थिक सुधार"
+    }
+   }
   },
   {
    "id": "nuclear-tests-1998",
@@ -2014,7 +2742,15 @@
     "ganga",
     "northwest",
     "deccan"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भारत और पाकिस्तान के परमाणु परीक्षण"
+    }
+   }
   },
   {
    "id": "kargil-war",
@@ -2029,7 +2765,15 @@
     "himalaya",
     "northwest",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "करगिल युद्ध"
+    }
+   }
   },
   {
    "id": "nepal-becomes-a-republic",
@@ -2043,7 +2787,15 @@
    "regions": [
     "himalaya",
     "ganga"
-   ]
+   ],
+   "translated": [
+    "hi"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नेपाल गणराज्य बनता है"
+    }
+   }
   }
  ]
 }
