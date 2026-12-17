@@ -5,6 +5,7 @@ import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
 import { renderEvent } from './event.js';
 import { renderRegion } from './region.js';
+import { renderState, renderStateList } from './state.js';
 import { chapterForYear, loadData } from './data.js';
 import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './i18n.js';
 import { initLayout, layoutMode } from './layout.js';
@@ -103,6 +104,16 @@ function route() {
     showView('region');
     const name = renderRegion($('view-region'), parts[1]);
     document.title = `${name || t('ui.region.kicker')} · Itihāsa`;
+  } else if (view === 'state') {
+    showView('state');
+    if (parts[1]) {
+      renderState($('view-state'), parts[1], params.get('place')).then((name) => {
+        if (state.view === 'state') document.title = `${name || t('ui.state.title')} · Itihāsa`;
+      });
+    } else {
+      renderStateList($('view-state'));
+      document.title = `${t('ui.state.title')} · Itihāsa`;
+    }
   } else if (view === 'timeline') {
     showView('timeline');
     renderTimeline($('view-timeline'), { year: state.year, phone: isPhone() });

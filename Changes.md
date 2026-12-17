@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 12):** Session 12 done on branch v0.2-session-3: "My state through time" (`#/state` and `#/state/<id>`, `assets/js/state.js`): 28 states and 8 union territories (`data/states.json`, names in six languages), each with the kingdoms and empires whose map shapes cover its places, century by century, the ruler list of its wider region (the map data misses some kingdoms, such as the Ahom kingdom), its events and a filter for one place. The point-in-polygon work is done ahead of time by `tools/build_states.py` (plain Python) instead of in the browser, so phones load one 100 KB file instead of 4 MB of shapes. Linked from the chapter list and search. Not tested in a browser. Next: batch 2 events (94 pages), then the rest of section 4.
+
 **Status, 17 December 2026 (Session 11):** Session 11 done on branch v0.2-session-3: region pages (`#/region/<id>`, `assets/js/region.js`) with the region's part of every chapter in order, its written events (the event index now copies each event's regions), "Who ruled here" from `dynasties.json`, chapter sources beside each section and Report buttons. Region names link to these pages from chapter pages, event pages and the map panel, and the chapter list has a "Read by region" block. Interface words in all six languages. Not tested in a browser. Next: "My state through time".
 
 **Status, 17 December 2026 (Session 10):** Session 10 done on branch v0.2-session-3: search (header button, or the / key) over chapters, events, people, places, dynasties and regions in all six languages, from `content/search/<lang>.json` built by `tools/build_search.py` (English titles match in every language; `check_content.py` reports a stale list). Select text to report: selecting words on a chapter or event page, or in the map panel, shows a "Report this" button that opens the form with the words filled in. Not tested in a browser. Next: region pages and "My state through time".
@@ -140,7 +142,7 @@ Length guide (English, before translation): summary 80–120 words; background 3
 In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 
 1. [x] **Search** (header box): chapters, events, people, places and polities, in all six languages, from a small prebuilt index (`content/search/<lang>.json`, built by a script).
-2. [ ] **"My state through time"** (`#/state/<id>`): pick a modern Indian state (or a city) and see who ruled that area century by century, from the map shapes (point-in-polygon in the browser) and `dynasties.json`, with links to the chapters and events. Strongly India-centric and personal.
+2. [x] **"My state through time"** (`#/state/<id>`): pick a modern Indian state (or a city) and see who ruled that area century by century, from the map shapes (point-in-polygon in the browser) and `dynasties.json`, with links to the chapters and events. Strongly India-centric and personal.
 3. [x] **Region pages** (`#/region/<id>`): one region's whole story in order, from its region stories in every chapter plus its events, so the south, the east and the northeast each read as one continuous history.
 4. [ ] **People pages** (`#/person/<id>`): rulers, saints, scholars and reformers with a short life, their events and places; linked from chapters, events and map popups.
 5. [x] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
@@ -200,7 +202,7 @@ Each session ends with: `python3 tools/check_content.py`, a headless browser tes
 - [ ] No `translate.google` links anywhere; each language shows its own text on chapter and event pages (except book and source titles).
 - [ ] Only Indian and connected powers are named on the map, in the panel, in the timeline and in the chapters.
 - [x] Every turning point links to an event page; batch 1 is written and translated.
-- [ ] Search, region pages, "My state through time" and select-to-report work.
+- [x] Search, region pages, "My state through time" and select-to-report work (not yet tested in a browser).
 - [ ] Desktop and phone tests pass in all six languages.
 
 ---

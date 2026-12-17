@@ -3,7 +3,7 @@
 dynasties and regions. Run it after changing any of them; tools/check_content.py warns
 when an index is out of date.
 
-Each entry: k = kind (chapter, event, person, place, dynasty, region), t = title in the
+Each entry: k = kind (chapter, event, person, place, dynasty, region, state), t = title in the
 language, s = a short second line, h = the link, a = the English title (so a reader can
 search in English whatever the language)."""
 import json, os, re
@@ -77,6 +77,9 @@ def build(lang):
         name = (d.get('names') or {}).get(lang) or d['n']
         mid = (max(d['f'], -322) + max(d['t'], -322)) // 2
         add('dynasty', name, f"{year(d['f'], lang, ui)} – {year(d['t'], lang, ui)}", f'#/map?year={mid}', d['n'])
+
+    for st in load('data/states.json')['states']:
+        add('state', (st.get('names') or {}).get(lang) or st['n'], '', f"#/state/{st['id']}", st['n'])
 
     for r in load('data/regions.json')['regions']:
         if not r.get('core'):

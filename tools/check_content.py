@@ -359,6 +359,22 @@ for lang in ['en'] + LANGS:
     elif load(path).get('entries') != build_search.build(lang):
         errors.append(f'{path} is out of date: run python3 tools/build_search.py')
 
+# States for "My state through time" (data/states.json) and the list built from them.
+import build_states
+region_ids = {r['id'] for r in load('data/regions.json')['regions']}
+for st in load('data/states.json')['states']:
+    for pid in st['places']:
+        if pid not in places:
+            errors.append(f"states.json: {st['id']} names unknown place {pid}")
+    if st.get('r') and st['r'] not in region_ids:
+        errors.append(f"states.json: {st['id']} has unknown region {st['r']}")
+    for lang in LANGS:
+        if not (st.get('names') or {}).get(lang):
+            warnings.append(f"states.json: {st['id']} has no {lang} name")
+built = {k: v for k, v in build_states.build().items()}
+if load('data/state_rulers.json').get('points') != built:
+    errors.append('data/state_rulers.json is out of date: run python3 tools/build_states.py')
+
 for w in warnings:
     print('warning:', w)
 for e in errors:

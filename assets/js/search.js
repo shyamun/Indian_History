@@ -34,7 +34,7 @@ function score(e, q) {
   return Math.max(at(e.nt, 9), at(e.na, 6), at(e.ns, 2));
 }
 
-const KIND_ORDER = { chapter: 0, event: 1, region: 2, person: 3, dynasty: 4, place: 5 };
+const KIND_ORDER = { chapter: 0, event: 1, region: 2, state: 3, person: 4, dynasty: 5, place: 6 };
 
 async function runSearch() {
   const q = norm($('search-input').value.trim());

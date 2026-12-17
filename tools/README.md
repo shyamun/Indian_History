@@ -16,6 +16,14 @@ Builds the search lists in `content/search/<lang>.json` (chapters, events, peopl
 python3 tools/build_search.py
 ```
 
+## build_states.py
+
+Works out which map shapes cover each place of `data/states.json` and writes `data/state_rulers.json` for the "My state through time" pages. Plain Python, no extra packages; it takes a few seconds. Run it after changing `data/states.json`, `data/places.json` or the map files.
+
+```sh
+python3 tools/build_states.py
+```
+
 ## build_map_data.py
 
 Rebuilds the map files in `data/` from the original datasets. You only need this to change how the map data is made; the built files are already in the repository.

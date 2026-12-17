@@ -269,7 +269,8 @@
       "notFound": "State not found.",
       "events": "Events here",
       "modernNote": "Maps from 1947 onwards use Natural Earth's India point-of-view borders and are for illustration only; for official boundaries, see the Survey of India.",
-      "back": "All states"
+      "back": "All states",
+      "regionList": "Ruler list for the wider {region} region"
     }
   }
 }
