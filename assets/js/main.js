@@ -4,6 +4,7 @@ import { renderAbout } from './about.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
 import { renderEvent } from './event.js';
+import { renderRegion } from './region.js';
 import { chapterForYear, loadData } from './data.js';
 import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './i18n.js';
 import { initLayout, layoutMode } from './layout.js';
@@ -63,7 +64,7 @@ function showView(name) {
   state.view = name;
   document.body.dataset.view = name;
   document.querySelectorAll('main > .view').forEach((v) => { v.hidden = v.dataset.view !== name; });
-  const navName = name === 'chapter' || name === 'event' ? 'chapters' : name;
+  const navName = name === 'chapter' || name === 'event' || name === 'region' || name === 'state' ? 'chapters' : name;
   document.querySelectorAll('.topnav a, .bottomnav a').forEach((a) => {
     const on = a.dataset.view === navName;
     a.classList.toggle('active', on);
@@ -98,6 +99,10 @@ function route() {
     renderEvent($('view-event'), parts[1]).then((title) => {
       if (title && state.view === 'event') document.title = `${title} · Itihāsa`;
     });
+  } else if (view === 'region') {
+    showView('region');
+    const name = renderRegion($('view-region'), parts[1]);
+    document.title = `${name || t('ui.region.kicker')} · Itihāsa`;
   } else if (view === 'timeline') {
     showView('timeline');
     renderTimeline($('view-timeline'), { year: state.year, phone: isPhone() });
@@ -128,6 +133,10 @@ function currentContext() {
   if (state.view === 'chapter') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return `Chapter page · ${id}`;
+  }
+  if (state.view === 'region' || state.view === 'state') {
+    const id = (location.hash.split('/')[2] || '').split('?')[0];
+    return `${state.view === 'region' ? 'Region' : 'State'} page · ${id}`;
   }
   if (state.view === 'event') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];

@@ -1,5 +1,5 @@
 {
- "_note": "Every event in order. written: true when content/events/<id>.json exists; translated lists the languages with a file in content/i18n/<lang>/events/<id>.json, and tr holds the translated titles for lists and map markers. Built from Changes.md Appendix A.",
+ "_note": "Every event in order. written: true when content/events/<id>.json exists; translated lists the languages with a file in content/i18n/<lang>/events/<id>.json, regions copies the event file's regions (for region pages), and tr holds the translated titles for lists and map markers. Built from Changes.md Appendix A.",
  "events": [
   {
    "id": "indus-cities",
@@ -33,7 +33,12 @@
     "ml": {
      "title": "സിന്ധുനദീതട നഗരങ്ങൾ വികസിതഘട്ടത്തിലെത്തുന്നു"
     }
-   }
+   },
+   "regions": [
+    "northwest",
+    "west",
+    "ganga"
+   ]
   },
   {
    "id": "decline-of-indus-cities",
@@ -157,7 +162,11 @@
     "ml": {
      "title": "കലിംഗയുദ്ധം"
     }
-   }
+   },
+   "regions": [
+    "east",
+    "ganga"
+   ]
   },
   {
    "id": "third-buddhist-council",
@@ -241,7 +250,13 @@
     "ml": {
      "title": "ഖാരവേലനും ഹാഥിഗുംഫ ലിഖിതവും"
     }
-   }
+   },
+   "regions": [
+    "east",
+    "deccan",
+    "south",
+    "ganga"
+   ]
   },
   {
    "id": "vikram-samvat",
@@ -335,7 +350,18 @@
     "ml": {
      "title": "സമുദ്രഗുപ്തന്റെ പടനീക്കങ്ങളും അലഹബാദ് സ്തംഭവും"
     }
-   }
+   },
+   "regions": [
+    "ganga",
+    "central",
+    "deccan",
+    "south",
+    "east",
+    "northeast",
+    "himalaya",
+    "west",
+    "lanka"
+   ]
   },
   {
    "id": "chandragupta-ii-and-the-satraps",
@@ -439,7 +465,13 @@
     "ml": {
      "title": "പുലികേശി രണ്ടാമൻ ഹർഷനെ തടയുന്നു"
     }
-   }
+   },
+   "regions": [
+    "deccan",
+    "ganga",
+    "central",
+    "west"
+   ]
   },
   {
    "id": "aihole-inscription",
@@ -543,7 +575,11 @@
     "ml": {
      "title": "എല്ലോറയിലെ കൈലാസക്ഷേത്രം"
     }
-   }
+   },
+   "regions": [
+    "deccan",
+    "south"
+   ]
   },
   {
    "id": "borobudur",
@@ -647,7 +683,12 @@
     "ml": {
      "title": "ശ്രീവിജയത്തിനെതിരായ ചോള ആക്രമണം"
     }
-   }
+   },
+   "regions": [
+    "south",
+    "seasia",
+    "lanka"
+   ]
   },
   {
    "id": "sack-of-somnath",
@@ -711,7 +752,13 @@
     "ml": {
      "title": "രണ്ടു തരായിൻ യുദ്ധങ്ങൾ: പൃഥ്വിരാജ് ചൗഹാനും മുഹമ്മദ് ഗോറിയും"
     }
-   }
+   },
+   "regions": [
+    "ganga",
+    "west",
+    "northwest",
+    "centralasia"
+   ]
   },
   {
    "id": "delhi-sultanate-begins",
@@ -795,7 +842,11 @@
     "ml": {
      "title": "വിജയനഗരത്തിന്റെ സ്ഥാപനം"
     }
-   }
+   },
+   "regions": [
+    "deccan",
+    "south"
+   ]
   },
   {
    "id": "bahmani-sultanate-founded",
@@ -889,7 +940,11 @@
     "ml": {
      "title": "തളിക്കോട്ട യുദ്ധവും വിജയനഗരത്തിന്റെ കൊള്ളയും"
     }
-   }
+   },
+   "regions": [
+    "deccan",
+    "south"
+   ]
   },
   {
    "id": "battle-of-haldighati",
@@ -953,7 +1008,11 @@
     "ml": {
      "title": "സരായ്ഘാട്ട് യുദ്ധം"
     }
-   }
+   },
+   "regions": [
+    "northeast",
+    "east"
+   ]
   },
   {
    "id": "coronation-of-shivaji",
@@ -1037,7 +1096,10 @@
     "ml": {
      "title": "കുളച്ചൽ യുദ്ധം"
     }
-   }
+   },
+   "regions": [
+    "south"
+   ]
   },
   {
    "id": "battle-of-plassey",
@@ -1071,7 +1133,10 @@
     "ml": {
      "title": "പ്ലാസി യുദ്ധം"
     }
-   }
+   },
+   "regions": [
+    "east"
+   ]
   },
   {
    "id": "third-battle-of-panipat",
@@ -1235,7 +1300,17 @@
     "ml": {
      "title": "1857-ലെ കലാപം"
     }
-   }
+   },
+   "regions": [
+    "ganga",
+    "central",
+    "east",
+    "northwest",
+    "deccan",
+    "south",
+    "northeast",
+    "west"
+   ]
   },
   {
    "id": "crown-rule-begins",
@@ -1319,7 +1394,15 @@
     "ml": {
      "title": "ഉപ്പുസത്യാഗ്രഹ യാത്രയും നിയമലംഘന പ്രസ്ഥാനവും"
     }
-   }
+   },
+   "regions": [
+    "west",
+    "south",
+    "northwest",
+    "east",
+    "deccan",
+    "ganga"
+   ]
   },
   {
    "id": "quit-india",
@@ -1373,7 +1456,17 @@
     "ml": {
      "title": "സ്വാതന്ത്ര്യവും വിഭജനവും"
     }
-   }
+   },
+   "regions": [
+    "ganga",
+    "northwest",
+    "east",
+    "himalaya",
+    "northeast",
+    "west",
+    "deccan",
+    "south"
+   ]
   },
   {
    "id": "gandhi-assassination-and-hyderabad",

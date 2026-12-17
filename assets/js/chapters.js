@@ -2,6 +2,7 @@
 import { CONFIG } from './config.js';
 import { chapterById, chapters, neighbourChapter, place } from './data.js';
 import { chapterField, chapterTr, fmtSpan, fmtYear, getLang, placeLabel, regionName, t, localText, trHtml, trText } from './i18n.js';
+import { regionLinks } from './region.js';
 import { esc } from './util.js';
 
 const REPORT_ICON = '<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>';
@@ -45,6 +46,12 @@ export function renderChapterList(el) {
       <h1 class="page-title">${esc(t('ui.chapters.title'))}</h1>
       <p class="page-intro">${esc(t('ui.chapters.intro'))}</p>
       <div class="chapter-grid">${cards}</div>
+      <section class="by-region">
+        <h2>${esc(t('ui.region.byRegion'))}</h2>
+        <p class="hint">${esc(t('ui.region.byRegionNote'))}</p>
+        <p class="region-links">${regionLinks()}</p>
+        <p><a class="ghost-btn" href="#/state">${esc(t('ui.state.open'))}</a></p>
+      </section>
     </div>`;
 }
 
@@ -68,7 +75,7 @@ export function renderChapter(el, id) {
   const bigPicture = ch.bigPicture.map((p, i) => `<p>${trHtml(p, (tr.bigPicture || [])[i])}</p>`).join('');
   const regionsHtml = ch.regions.map((s, i) => `
     <div class="region-story">
-      <h3>${esc(regionName(s.r))} ${miniReport('story', at(regionName(s.r)))}</h3>
+      <h3><a href="#/region/${s.r}">${esc(regionName(s.r))}</a> ${miniReport('story', at(regionName(s.r)))}</h3>
       <p>${trHtml(s.text, at$('regions', i).text)}</p>
     </div>`).join('');
   const tps = ch.turningPoints.map((tp, i) => {

@@ -658,3 +658,27 @@ a.event-link { text-decoration: underline dotted; text-underline-offset: 3px; }
   background: #fdf1e8; box-shadow: var(--shadow); cursor: pointer;
 }
 .selection-report[hidden] { display: none; }
+
+/* ---------- Region and state pages ---------- */
+.region-chapter { margin-top: 28px; }
+.region-chapter h2 a { color: inherit; text-decoration: none; }
+.region-chapter h2 a:hover { text-decoration: underline; }
+.region-links { display: flex; flex-wrap: wrap; gap: 8px; }
+a.region-chip { text-decoration: none; color: inherit; }
+a.region-chip:hover { background: var(--paper-2); }
+.region-chip.current { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.by-region { margin-top: 32px; }
+h3 a, h4 a, a.region-name { color: inherit; text-decoration: none; }
+h3 a:hover, h4 a:hover, a.region-name:hover { text-decoration: underline; }
+.state-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin: 8px 0 20px; }
+.state-grid a { display: block; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: inherit; text-decoration: none; font-weight: 600; }
+.state-grid a:hover { background: var(--paper-2); }
+.state-rows { list-style: none; padding: 0; margin: 0; }
+.state-rows > li { display: grid; grid-template-columns: 9.5em 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.state-rows .powers { display: flex; flex-wrap: wrap; gap: 6px; }
+.state-rows .power { display: inline-flex; flex-direction: column; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: inherit; text-decoration: none; }
+.state-rows .power:hover { background: var(--paper-2); }
+.state-rows .power small { color: var(--muted); font-size: 12px; }
+.state-rows .power.tier-b { border-style: dashed; }
+.state-places { display: flex; flex-wrap: wrap; gap: 6px; }
+html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }

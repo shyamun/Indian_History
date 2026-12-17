@@ -108,7 +108,7 @@ function renderFull(el, entry, ch, ev, tr) {
   const across = f('acrossRegions');
   const acrossHtml = (across.v || []).map((a) => `
       <div class="region-story">
-        <h3>${esc(regionName(a.r))} ${miniReport('story', at(regionName(a.r)))}</h3>
+        <h3><a href="#/region/${a.r}">${esc(regionName(a.r))}</a> ${miniReport('story', at(regionName(a.r)))}</h3>
         <p>${txt(a.text, across.tr)}</p>
       </div>`).join('');
   const how = f('howWeKnow');
@@ -124,7 +124,7 @@ function renderFull(el, entry, ch, ev, tr) {
     const r = eventById(id);
     return r ? `<li><span class="when">${esc(r.when)}</span><a href="#/event/${r.id}">${esc(eventTitle(r))}</a></li>` : '';
   }).join('');
-  const regionChips = (ev.regions || []).map((r) => `<span class="chip region-chip">${esc(regionName(r))}</span>`).join('');
+  const regionChips = (ev.regions || []).map((r) => `<a class="chip region-chip" href="#/region/${r}">${esc(regionName(r))}</a>`).join('');
   const focus = ev.focus || { year: entry.y, place: entry.place, zoom: 5.5 };
   const mapHref = mapLink(focus.year, focus.place, focus.zoom);
 

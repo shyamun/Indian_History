@@ -237,8 +237,39 @@
         "person": "Person",
         "place": "Place",
         "dynasty": "Dynasty",
-        "region": "Region"
+        "region": "Region",
+        "state": "State"
       }
+    },
+    "region": {
+      "kicker": "Region",
+      "today": "Today: {today}",
+      "note": "This page gathers what every chapter says about this region, in order. It is a draft and has not been checked by a historian.",
+      "empty": "No chapter has a section on this region yet.",
+      "others": "Other regions",
+      "rulers": "Who ruled here",
+      "rulersNote": "Dates are approximate. Each name opens the map in that period.",
+      "notFound": "Region not found.",
+      "byRegion": "Read by region",
+      "byRegionNote": "Follow one region's story through every chapter."
+    },
+    "state": {
+      "open": "My state through time",
+      "title": "My state through time",
+      "intro": "Pick a state or union territory of today's India to see which kingdoms and empires held that land, century by century, on this map.",
+      "kicker": "State",
+      "statesHeading": "States",
+      "utHeading": "Union territories",
+      "places": "Places used",
+      "allPlaces": "All of them",
+      "note": "Worked out from the map's approximate shapes at a few places in the state, so it can miss small kingdoms and border areas. Borders before 1947 were not today's borders.",
+      "none": "No kingdom on this map covers these places in this period.",
+      "since1947": "From 1947",
+      "connected": "connected power",
+      "notFound": "State not found.",
+      "events": "Events here",
+      "modernNote": "Maps from 1947 onwards use Natural Earth's India point-of-view borders and are for illustration only; for official boundaries, see the Survey of India.",
+      "back": "All states"
     }
   }
 }

@@ -13,7 +13,7 @@ function regionRows(list, y) {
     const powers = ds.length
       ? ds.map((d) => `<span class="region-swatch"></span>${esc(dynastyName(d))}`).join('<br>')
       : `<span class="none">${esc(t('ui.panel.noPower'))}</span>`;
-    return `<li><span class="region-name">${esc(regionName(r.id, r.name))}</span><span class="powers">${powers}</span></li>`;
+    return `<li><a class="region-name" href="#/region/${r.id}">${esc(regionName(r.id, r.name))}</a><span class="powers">${powers}</span></li>`;
   }).join('');
 }
 
@@ -35,7 +35,7 @@ function buildChapterPart(el, ch) {
   const tr = chapterTr(ch);
   const stories = ch.regions.map((s, i) => `
       <div class="story">
-        <h4>${esc(regionName(s.r))}</h4>
+        <h4><a href="#/region/${s.r}">${esc(regionName(s.r))}</a></h4>
         <p>${trHtml(s.text, ((tr.regions || [])[i] || {}).text)}</p>
       </div>`);
   const firstStories = stories.slice(0, 3).join('');
