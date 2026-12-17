@@ -1,0 +1,205 @@
+{
+ "_note": "Shared terms: English term -> the word used in each language. Translators use these so the same term reads the same everywhere.",
+ "terms": {
+  "empire": {
+   "en": "empire",
+   "hi": "साम्राज्य"
+  },
+  "kingdom": {
+   "en": "kingdom",
+   "hi": "राज्य"
+  },
+  "dynasty": {
+   "en": "dynasty",
+   "hi": "वंश"
+  },
+  "king": {
+   "en": "king",
+   "hi": "राजा"
+  },
+  "queen": {
+   "en": "queen",
+   "hi": "रानी"
+  },
+  "emperor": {
+   "en": "emperor",
+   "hi": "सम्राट"
+  },
+  "inscription": {
+   "en": "inscription",
+   "hi": "अभिलेख"
+  },
+  "rock edict": {
+   "en": "rock edict",
+   "hi": "शिलालेख"
+  },
+  "pillar": {
+   "en": "pillar",
+   "hi": "स्तंभ"
+  },
+  "stupa": {
+   "en": "stupa",
+   "hi": "स्तूप"
+  },
+  "monastery": {
+   "en": "monastery",
+   "hi": "विहार"
+  },
+  "temple": {
+   "en": "temple",
+   "hi": "मंदिर"
+  },
+  "cave temple": {
+   "en": "cave temple",
+   "hi": "गुफा मंदिर"
+  },
+  "janapada": {
+   "en": "janapada",
+   "hi": "जनपद"
+  },
+  "mahajanapada": {
+   "en": "mahajanapada",
+   "hi": "महाजनपद"
+  },
+  "dhamma": {
+   "en": "dhamma",
+   "hi": "धम्म"
+  },
+  "sultan": {
+   "en": "sultan",
+   "hi": "सुल्तान"
+  },
+  "sultanate": {
+   "en": "sultanate",
+   "hi": "सल्तनत"
+  },
+  "nayaka": {
+   "en": "nayaka",
+   "hi": "नायक"
+  },
+  "zamindar": {
+   "en": "zamindar",
+   "hi": "ज़मींदार"
+  },
+  "Doctrine of Lapse": {
+   "en": "Doctrine of Lapse",
+   "hi": "व्यपगत का सिद्धांत"
+  },
+  "East India Company": {
+   "en": "East India Company",
+   "hi": "ईस्ट इंडिया कंपनी"
+  },
+  "Crown rule": {
+   "en": "Crown rule",
+   "hi": "ब्रिटिश ताज का शासन"
+  },
+  "Governor-General": {
+   "en": "Governor-General",
+   "hi": "गवर्नर-जनरल"
+  },
+  "Viceroy": {
+   "en": "Viceroy",
+   "hi": "वायसराय"
+  },
+  "princely state": {
+   "en": "princely state",
+   "hi": "रियासत"
+  },
+  "satyagraha": {
+   "en": "satyagraha",
+   "hi": "सत्याग्रह"
+  },
+  "civil disobedience": {
+   "en": "civil disobedience",
+   "hi": "सविनय अवज्ञा"
+  },
+  "partition": {
+   "en": "partition",
+   "hi": "विभाजन"
+  },
+  "refugee": {
+   "en": "refugee",
+   "hi": "शरणार्थी"
+  },
+  "Constitution": {
+   "en": "Constitution",
+   "hi": "संविधान"
+  },
+  "treaty": {
+   "en": "treaty",
+   "hi": "संधि"
+  },
+  "revolt": {
+   "en": "revolt",
+   "hi": "विद्रोह"
+  },
+  "navy": {
+   "en": "navy",
+   "hi": "नौसेना"
+  },
+  "trade route": {
+   "en": "trade route",
+   "hi": "व्यापार मार्ग"
+  },
+  "coin": {
+   "en": "coin",
+   "hi": "सिक्का"
+  },
+  "evidence": {
+   "en": "evidence",
+   "hi": "प्रमाण"
+  },
+  "tradition": {
+   "en": "tradition",
+   "hi": "परंपरा"
+  },
+  "debated": {
+   "en": "debated",
+   "hi": "विवादित"
+  },
+  "century": {
+   "en": "century",
+   "hi": "सदी"
+  },
+  "archaeologist": {
+   "en": "archaeologist",
+   "hi": "पुरातत्वविद्"
+  },
+  "excavation": {
+   "en": "excavation",
+   "hi": "उत्खनन"
+  },
+  "chronicle": {
+   "en": "chronicle",
+   "hi": "इतिवृत्त"
+  },
+  "copper-plate grant": {
+   "en": "copper-plate grant",
+   "hi": "ताम्रपत्र दान"
+  },
+  "port": {
+   "en": "port",
+   "hi": "बंदरगाह"
+  },
+  "fort": {
+   "en": "fort",
+   "hi": "किला"
+  },
+  "siege": {
+   "en": "siege",
+   "hi": "घेराबंदी"
+  },
+  "battle": {
+   "en": "battle",
+   "hi": "युद्ध"
+  },
+  "alliance": {
+   "en": "alliance",
+   "hi": "गठबंधन"
+  },
+  "tribute": {
+   "en": "tribute",
+   "hi": "नज़राना"
+  }
+ }
+}

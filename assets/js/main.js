@@ -7,7 +7,7 @@ import { renderEvent } from './event.js';
 import { chapterForYear, loadData } from './data.js';
 import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './i18n.js';
 import { initLayout, layoutMode } from './layout.js';
-import { closePopup, flyToPlace, initMap, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
+import { closePopup, flyToPlace, initMap, relabelPlaces, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
 import { renderBrief, resetBrief } from './panel.js';
 import { initReport } from './report.js';
 import { buildBands, initTimebar, setTimebarYear, stop as stopPlaying } from './timebar.js';
@@ -150,6 +150,7 @@ function initDisclaimer() {
 function bindEvents() {
   $('lang-select').addEventListener('change', async (e) => {
     await loadLanguage(e.target.value);
+    relabelPlaces();
     applyStatic();
     buildBands();
     resetBrief();

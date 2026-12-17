@@ -3,7 +3,7 @@
 // English text comes from content/events/<id>.json; a translation, when one exists, from
 // content/i18n/<lang>/events/<id>.json (same shape). Untranslated text shows the "English" chip.
 import { chapterById, eventById, eventsOfChapter, loadEvent, place } from './data.js';
-import { chapterField, getLang, localText, plainText, regionName, t } from './i18n.js';
+import { chapterField, getLang, localText, placeLabel, placeToday, plainText, regionName, t } from './i18n.js';
 import { esc } from './util.js';
 
 const REPORT_ICON = '<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>';
@@ -44,7 +44,7 @@ function header(entry, ch, titleHtml, whenText) {
     <h1>${titleHtml}</h1>
     <p class="event-chips">
       <span class="chip date-chip">${esc(whenText)}</span>
-      ${p ? `<a class="chip place-chip" href="${mapLink(entry.y, p.id, 6)}">${esc(p.n)}${p.today ? ` · ${esc(p.today)}` : ''}</a>` : ''}
+      ${p ? `<a class="chip place-chip" href="${mapLink(entry.y, p.id, 6)}">${esc(placeLabel(p))}${p.today ? ` · ${esc(placeToday(p))}` : ''}</a>` : ''}
     </p>`;
 }
 

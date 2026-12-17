@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 5):** Session 5 done on branch v0.2-session-3: full Hindi translation of all 13 chapters (`content/i18n/hi/chapters/`), Hindi names of places, map polities and dynasties, connection sentences, regions and the missing interface words, and the shared glossary (`content/i18n/glossary.json`). The app now loads full chapter translations (listed under `translated` in `content/chapters/index.json`) and shows translated place and dynasty names; `tools/check_content.py` checks that translated arrays line up with the English ones. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 6 (Kannada).
+
 **Status, 17 December 2026 (Session 4):** Session 4 done on branch v0.2-session-3: batch 1 events 11–16 written in English (`battle-of-saraighat`, `battle-of-colachel`, `battle-of-plassey`, `revolt-of-1857`, `salt-march`, `independence-and-partition`). All 16 batch 1 events now exist in English; sources marked unverified. Not tested in a browser. Next: Sessions 5–8 (full chapter translations).
 
 **Status, 17 December 2026 (Session 3):** Session 3 done on branch v0.2-session-3: batch 1 events 5–10 written in English (`pulakeshin-stops-harsha`, `kailasa-temple-ellora`, `chola-raid-on-srivijaya`, `battles-of-tarain`, `founding-of-vijayanagara`, `battle-of-talikota`). Sources marked unverified (the sites could not be opened here). Not tested in a browser. Next: Session 4 (events 11–16).

@@ -4,7 +4,7 @@
 // then other place names, then mountains, seas and passes.
 /* global maplibregl */
 import { allPlaces, connection, eventsNear, place, polityName, territoryFileFor } from './data.js';
-import { fmtYear, getLang, localText, pick, plainText, t } from './i18n.js';
+import { fmtYear, getLang, localText, pick, placeLabel, placeToday, plainText, t } from './i18n.js';
 import { PALETTE, esc, fetchJSON, wikiUrl } from './util.js';
 
 let map = null;
@@ -284,9 +284,16 @@ function addPhysicalLabels() {
   physMarkers = allPlaces().filter((p) => p.type === 'physical').map((p) => {
     const el = document.createElement('div');
     el.className = 'phys-label';
-    el.textContent = p.n;
+    el.textContent = placeLabel(p);
     return new maplibregl.Marker({ element: el }).setLngLat([p.lon, p.lat]).addTo(map);
   });
+}
+
+// After a language change: redraw place and mountain labels in the new language.
+export function relabelPlaces() {
+  if (!map) return;
+  addPhysicalLabels();
+  lastPlaces = { ids: null, highlight: null };
 }
 
 // Chapter places; the highlighted one is the turning point nearest the chosen year.
@@ -303,8 +310,8 @@ export function setPlaces(ids, highlightId) {
     const el = document.createElement('button');
     el.type = 'button';
     el.className = `place-marker ${p.type}${id === highlightId ? ' event' : ''}`;
-    el.innerHTML = `<span class="dot"></span><span class="name">${esc(p.n)}</span>`;
-    el.setAttribute('aria-label', p.n);
+    el.innerHTML = `<span class="dot"></span><span class="name">${esc(placeLabel(p))}</span>`;
+    el.setAttribute('aria-label', placeLabel(p));
     el.addEventListener('click', (e) => {
       e.stopPropagation();
       showPlacePopup(p);
@@ -355,8 +362,8 @@ function showPlacePopup(p) {
   const where = `${t('ui.report.types.map')} · ${p.n} · ${fmtYear(currentYear)}`;
   openPopup([p.lon, p.lat], `
     <div class="map-popup">
-      <h3>${esc(p.n)}</h3>
-      ${p.today ? `<p>${esc(t('ui.map.today', { place: p.today }))}</p>` : ''}
+      <h3>${esc(placeLabel(p))}</h3>
+      ${p.today ? `<p>${esc(t('ui.map.today', { place: placeToday(p) }))}</p>` : ''}
       <div class="actions">
         <button type="button" class="chip-btn" data-report="map" data-where="${esc(where)}">${esc(t('ui.map.reportPlace'))}</button>
       </div>

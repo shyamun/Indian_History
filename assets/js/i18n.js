@@ -13,6 +13,7 @@ export const LANGS = {
 };
 
 const cache = {};
+const chapterCache = {}; // lang -> { chNN: full chapter translation from content/i18n/<lang>/chapters/ }
 let lang = 'en';
 let dict = {};
 let en = {};
@@ -33,11 +34,45 @@ export async function loadLanguage(code) {
       code = 'en';
     }
   }
+  if (code !== 'en' && !chapterCache[code]) chapterCache[code] = await loadChapterTranslations(code);
   lang = code;
   dict = code === 'en' ? en : cache[code];
   document.documentElement.lang = code;
   try { localStorage.setItem('itihasa.lang', code); } catch (e) { /* private mode */ }
   return code;
+}
+
+// Full chapter translations listed in content/chapters/index.json ("translated": { lang: [ids] }).
+async function loadChapterTranslations(code) {
+  const out = {};
+  try {
+    const index = await fetchJSON('content/chapters/index.json');
+    const ids = (index.translated && index.translated[code]) || [];
+    await Promise.all(ids.map((id) => fetchJSON(`content/i18n/${code}/chapters/${id}.json`)
+      .then((c) => { out[id] = c; })
+      .catch((err) => console.warn(err))));
+  } catch (err) {
+    console.warn(err);
+  }
+  return out;
+}
+
+// The full translation of a chapter in the current language, or an empty object.
+export function chapterTr(ch) {
+  return (lang !== 'en' && chapterCache[lang] && chapterCache[lang][ch.id]) || {};
+}
+
+// The translated text if there is one, else the English text (marked untranslated outside English).
+export function trText(enText, trValue) {
+  if (lang === 'en') return { text: enText, translated: true };
+  if (trValue) return { text: trValue, translated: true };
+  return { text: enText, translated: false };
+}
+
+// Shorthand: localText of the translated text or the English one.
+export function trHtml(enText, trValue) {
+  const x = trText(enText, trValue);
+  return localText(x.text, x.translated);
 }
 
 export function getLang() {
@@ -62,6 +97,8 @@ export function applyStatic(root = document) {
 // translated is false when the English text is shown instead.
 export function chapterField(ch, field) {
   if (lang !== 'en') {
+    const full = chapterTr(ch)[field];
+    if (full) return { text: full, translated: true };
     const v = lookup(dict, `chapters.${ch.id}.${field}`);
     if (v) return { text: v, translated: true };
     return { text: ch[field], translated: false };
@@ -75,6 +112,23 @@ export function pick(obj) {
   if (typeof obj === 'string') return { text: obj, translated: lang === 'en' };
   if (obj[lang]) return { text: obj[lang], translated: true };
   return { text: obj.en || '', translated: lang === 'en' };
+}
+
+// A place's name in the current language (data/places.json "names"), or its English name.
+export function placeLabel(p) {
+  if (!p) return '';
+  return (lang !== 'en' && p.names && p.names[lang]) || p.n;
+}
+
+// Where a place is today, in the current language ("todayTr"), or in English.
+export function placeToday(p) {
+  if (!p || !p.today) return '';
+  return (lang !== 'en' && p.todayTr && p.todayTr[lang]) || p.today;
+}
+
+// A dynasty's name in the current language (data/dynasties.json "names"), or its English name.
+export function dynastyName(d) {
+  return (lang !== 'en' && d.names && d.names[lang]) || d.n;
 }
 
 export function regionName(id, fallback) {
