@@ -1,0 +1,144 @@
+{
+  "id": "kargil-war",
+  "chapter": "ch12",
+  "y": 1999,
+  "when": "May–July 1999",
+  "title": "The Kargil war",
+  "places": ["srinagar", "delhi", "islamabad"],
+  "regions": ["himalaya", "northwest", "ganga"],
+  "focus": { "year": 1999, "place": "srinagar", "zoom": 6 },
+  "summary": "In the winter and spring of 1999, Pakistani soldiers, at first described by Pakistan as Kashmiri fighters, crossed the Line of Control and took mountain heights in the Kargil district of Ladakh, overlooking the road from Srinagar to Leh. India found them in early May and spent about two months driving them out, in hard fighting at heights of up to about 5,000 metres, with artillery and air power. Under international pressure, Pakistan withdrew in July. The war came a year after both countries tested nuclear weapons, and it reshaped politics and defence in both.",
+  "background": [
+    "Since the first war over Kashmir in 1947–48, the former princely state of Jammu and Kashmir has been divided between India and Pakistan. After the [[event:bangladesh-liberation-war|1971 war]], the two countries signed the Simla Agreement in 1972 and turned the old ceasefire line into the Line of Control (LoC). Both agreed not to change it by force.",
+    "In the far north, the LoC runs across some of the highest and coldest mountains on earth. Kargil, a district of Ladakh, lies on the main road between Srinagar in the Kashmir valley and Leh in Ladakh. This road was the main land route for supplying Indian troops in Ladakh and on the Siachen glacier, where Indian and Pakistani forces had faced each other since 1984. From the ridges north of the road, an enemy could watch and shell the traffic below.",
+    "In winter, temperatures on these ridges fall far below freezing, snow blocks the passes, and avalanches are common. For years both armies had pulled back from some of their highest posts in winter and returned in spring. This habit left gaps along the line.",
+    "In May 1998 India and Pakistan had both carried out [[event:nuclear-tests-1998|nuclear tests]]. In February 1999 Prime Minister Atal Bihari Vajpayee travelled by bus to Lahore, where he and Nawaz Sharif signed the Lahore Declaration, promising to resolve disputes, including Kashmir, by peaceful means. The armed revolt in the Kashmir valley, which had begun in 1989, was still going on.",
+    "Pakistan's army chief since October 1998 was General Pervez Musharraf. Many accounts, including Pakistani ones, say that a small group of senior officers planned an operation to occupy the empty heights across the LoC in Kargil, perhaps to cut the road, to put pressure on India in Siachen and to draw world attention to Kashmir. How much Prime Minister Sharif knew, and when, is still disputed."
+  ],
+  "story": [
+    {
+      "heading": "Crossing in the snow",
+      "when": "winter 1998–spring 1999",
+      "text": [
+        "During the winter, soldiers of Pakistan's Northern Light Infantry, a force recruited mostly from the mountain areas north of the LoC, crossed into the Indian side and set up positions on ridges in several sectors: Mushkoh, Dras, Kargil, Batalik and further east towards Turtuk. They built sangars, small stone fortifications, stocked supplies and placed machine guns and other weapons. The area they held stretched over a front of well over a hundred kilometres.",
+        "Pakistan at first said that the men were Kashmiri 'mujahideen', freedom fighters acting on their own, and that its army was not involved. India said from the start that they were regular Pakistani troops. Later evidence, including identity papers recovered by India, statements by Pakistani leaders and General Musharraf's own memoir, showed that most of them were Pakistani soldiers, with some irregular fighters among them."
+      ]
+    },
+    {
+      "heading": "Discovery",
+      "when": "early May 1999",
+      "text": [
+        "In early May 1999 local shepherds looking for their yaks in the Batalik area saw armed men on the heights and told the Indian Army. Patrols sent to check came under fire. On or about 15 May a patrol led by Captain Saurabh Kalia was captured. The bodies of the patrol were returned weeks later, and India said they showed signs of torture; Pakistan denied this.",
+        "At first the Indian Army underestimated the size of the intrusion. Over the next two weeks it became clear that there were many positions across several sectors, and that the intruders could fire on the Srinagar–Leh road. Kargil town was shelled, and many of its residents left their homes."
+      ]
+    },
+    {
+      "heading": "Operation Vijay and the air war",
+      "when": "late May 1999",
+      "text": [
+        "India's response was named Operation Vijay. Troops were moved into the area from the Kashmir valley and from other parts of India. On 26 May the Indian Air Force began strikes on the positions, an operation called Safed Sagar. The government ordered that no aircraft and no soldier should cross the LoC; this limited the options but helped India's case abroad.",
+        "The first days were costly. On 27 May India lost two fighter aircraft: one pilot, Flight Lieutenant K. Nachiketa, was captured and later returned by Pakistan, and another, Squadron Leader Ajay Ahuja, was killed. On 28 May a helicopter was shot down with the loss of its crew. The air force changed its tactics, flying higher and using precision bombs against supply dumps and positions."
+      ]
+    },
+    {
+      "heading": "Climbing the heights",
+      "when": "June 1999",
+      "text": [
+        "The heaviest fighting was done by infantry, who had to climb steep, open slopes at night, in thin air and cold, against enemies dug in above them. Artillery, including the Bofors howitzers bought in the 1980s, fired many thousands of shells to support them.",
+        "On 13 June Indian troops took Tololing, a ridge above Dras, after weeks of fighting and heavy losses. Its capture was a turning point: it opened the way to other peaks nearby. One after another, heights with names or only numbers, such as Point 5140 and the 'Hump', were recaptured during June.",
+        "Conditions were extreme. Many soldiers had come straight from the warmer valleys and plains, and had little time to get used to the thin air; altitude sickness and frostbite caused casualties as well as enemy fire. Food, water and ammunition had to be carried up by soldiers, mules and local porters, often under shelling. Wounded men had to be brought down the same slopes, sometimes over many hours.",
+        "Inside Pakistan, the government still described the fighters as mujahideen. Inside India, the war was shown on television almost daily, the first time Indian viewers followed a war so closely. Funerals of soldiers in their home villages across the country drew large crowds."
+      ]
+    },
+    {
+      "heading": "Tiger Hill and Point 4875",
+      "when": "early July 1999",
+      "text": [
+        "In the first week of July Indian troops captured Tiger Hill, the highest point in the Dras sector, after a night climb up a near-vertical cliff. Nearby, Point 4875 was taken after days of fighting. Captain Vikram Batra was killed there on 7 July. In the Batalik sector, Lieutenant Manoj Kumar Pandey was killed while capturing positions on Khalubar ridge.",
+        "Four soldiers received the Param Vir Chakra, India's highest award for bravery in war: Captain Vikram Batra and Lieutenant Manoj Kumar Pandey, after their deaths, and Grenadier Yogendra Singh Yadav and Rifleman Sanjay Kumar, who survived."
+      ]
+    },
+    {
+      "heading": "Diplomacy and withdrawal",
+      "when": "June–July 1999",
+      "text": [
+        "Abroad, Pakistan found little support. The United States and the Group of Eight (G8) countries called for respect for the LoC, and China, Pakistan's close ally, advised a peaceful solution rather than taking its side. The Indian Navy moved ships into the northern Arabian Sea, a signal of pressure.",
+        "On 4 July 1999 Nawaz Sharif met US President Bill Clinton in Washington. Afterwards a joint statement said that steps would be taken to restore the LoC. Pakistani forces began to withdraw in the following days, while fighting continued on some heights. India announced on 26 July 1999 that all positions had been cleared. The day is marked in India as Kargil Vijay Diwas."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Atal Bihari Vajpayee", "role": "Prime minister of India, 1998–2004", "text": "He had gone to Lahore in February 1999 to seek peace. During the war he kept Indian forces on India's side of the LoC, which strengthened India's position abroad, and he refused talks until the intrusion ended." },
+    { "name": "Nawaz Sharif", "role": "Prime minister of Pakistan, 1997–1999", "text": "He signed the Lahore Declaration and then faced the crisis that followed. He agreed in Washington to withdraw, a decision unpopular with parts of the army. He was overthrown by General Musharraf in October 1999." },
+    { "name": "Pervez Musharraf", "role": "Chief of Pakistan's army from 1998; ruler of Pakistan, 1999–2008", "text": "Widely seen as the main planner of the Kargil operation. He defended it in his memoir In the Line of Fire (2006). He took power in a coup in October 1999." },
+    { "name": "V. P. Malik", "role": "Chief of India's army, 1997–2000", "text": "Led the army during the war and later wrote an account of it, Kargil: From Surprise to Victory, which also discusses the failures that allowed the intrusion." },
+    { "name": "Vikram Batra", "role": "Captain, 13th Battalion, Jammu and Kashmir Rifles, 1974–1999", "text": "A young officer from Palampur in Himachal Pradesh who led the capture of Point 5140 and was killed at Point 4875. He was awarded the Param Vir Chakra and became one of the best-known faces of the war." },
+    { "name": "The people of Kargil and Dras", "role": "", "text": "Residents of the district, which has mainly Shia Muslim and Buddhist communities, lived under shelling for weeks. Shepherds gave the first warning, and local porters carried supplies to troops on the heights." }
+  ],
+  "aftermath": [
+    "India's government said that 527 Indian soldiers were killed and more than a thousand wounded. Pakistan's figures were lower than Indian estimates of Pakistani losses, and remain disputed; Pakistan's own leaders later gave different numbers. Many of Pakistan's dead were from the Northern Areas, now Gilgit-Baltistan, where the war left lasting bitterness about how the soldiers had been treated and acknowledged.",
+    "In India, the government set up the Kargil Review Committee, chaired by the strategic analyst K. Subrahmanyam. Its report, made public in 2000, found serious failures in intelligence and in sharing information between agencies. It led to a wider review of national security by a group of ministers, and to new bodies, including a Defence Intelligence Agency and an Integrated Defence Staff. Debate about whether these changes went far enough continued for years.",
+    "In Pakistan, the withdrawal deepened mistrust between Nawaz Sharif and the army. On 12 October 1999 Sharif tried to remove General Musharraf, and the army took power instead. Pakistan was under military rule until 2008. Sharif later said publicly that he had not been fully told about the operation; Musharraf said that he had been. A full official account has not been published in Pakistan.",
+    "Between the two countries, the hopes of Lahore were lost. Talks resumed only slowly: Vajpayee and Musharraf met at Agra in July 2001 without agreement, and after an attack on India's Parliament in December 2001 the two armies were mobilised on the border for months. A ceasefire on the LoC was agreed in 2003, and a peace process followed for some years.",
+    "Kargil also showed that two nuclear-armed states could still fight a limited war. Many analysts argue that nuclear weapons made both sides keep the war local; others argue that they gave Pakistan's planners confidence that India would not widen it. The war became an important case study in how such conflicts can be started and stopped."
+  ],
+  "acrossRegions": [
+    { "r": "himalaya", "text": "The fighting took place in the Kargil district of Ladakh, around Dras, Kargil, Batalik and Mushkoh, along the Srinagar–Leh road. Kargil town was shelled, and villagers were displaced for weeks." },
+    { "r": "northwest", "text": "In Pakistan the operation was planned by the army in Rawalpindi. Many of the soldiers came from the Northern Areas (Gilgit-Baltistan), and the political crisis it caused led to the coup of October 1999." },
+    { "r": "ganga", "text": "Decisions in India were taken in Delhi. Many of the soldiers killed came from villages in the north Indian plains and the hill states, where memorials and named roads now remember them." },
+    { "r": "deccan", "text": "The Indian Navy, with its western fleet based at Mumbai, moved ships into the northern Arabian Sea during the war." },
+    { "r": "west", "text": "Forces along the international border in Rajasthan and Gujarat were placed on alert, though no fighting took place there." },
+    { "r": "tibetchina", "text": "China did not support Pakistan's position and urged both sides to respect the LoC and settle matters peacefully, a stance noticed in both capitals." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The Kargil Review Committee report, published as a book in 2000, and Indian parliamentary statements." },
+    { "label": "evidence", "text": "Memoirs and accounts by commanders and leaders on both sides, including V. P. Malik and Pervez Musharraf, which sometimes contradict each other." },
+    { "label": "evidence", "text": "The joint statement after the Sharif–Clinton meeting of 4 July 1999, and later accounts by US officials." },
+    { "label": "evidence", "text": "Reporting by journalists on the ground, and studies by historians and analysts in India, Pakistan and elsewhere." },
+    { "label": "tradition", "text": "Regimental histories, soldiers' stories and films about the war, which keep memory alive but also simplify and dramatise." },
+    { "label": "debated", "text": "Who in Pakistan planned and approved the operation, the true casualty figures on both sides, and why Indian intelligence missed the intrusion." }
+  ],
+  "debates": [
+    "How much did Nawaz Sharif know about the operation, and when? He and Musharraf gave different accounts.",
+    "What were the planners' aims: to cut the Srinagar–Leh road, to gain leverage over Siachen, to draw international attention to Kashmir, or something else?",
+    "Why did Indian intelligence and the army fail to detect the intrusion for weeks?",
+    "How many soldiers did Pakistan lose? Figures given in Pakistan and estimates made in India differ widely.",
+    "Did nuclear weapons make the war more likely, or keep it from growing into a wider war?"
+  ],
+  "timeline": [
+    { "y": 1972, "when": "1972", "text": "The Simla Agreement turns the ceasefire line into the Line of Control." },
+    { "y": 1984, "when": "1984", "text": "Indian and Pakistani forces begin their standoff on the Siachen glacier." },
+    { "y": 1998, "when": "May 1998", "text": "India and Pakistan test nuclear weapons." },
+    { "y": 1999, "when": "February 1999", "text": "Vajpayee travels to Lahore; the Lahore Declaration is signed." },
+    { "y": 1999, "when": "early May 1999", "text": "Shepherds report intruders; Indian patrols come under fire." },
+    { "y": 1999, "when": "26 May 1999", "text": "The Indian Air Force begins strikes." },
+    { "y": 1999, "when": "13 June 1999", "text": "Indian troops capture Tololing." },
+    { "y": 1999, "when": "4 July 1999", "text": "Tiger Hill is captured; Sharif meets Clinton in Washington." },
+    { "y": 1999, "when": "7 July 1999", "text": "Point 4875 is captured; Captain Vikram Batra is killed." },
+    { "y": 1999, "when": "26 July 1999", "text": "India declares the operation complete: Kargil Vijay Diwas." },
+    { "y": 1999, "when": "12 October 1999", "text": "General Musharraf takes power in Pakistan." },
+    { "y": 2000, "when": "2000", "text": "The Kargil Review Committee report is made public." },
+    { "y": 2001, "when": "July 2001", "text": "The Agra summit ends without agreement." }
+  ],
+  "goSee": [
+    { "name": "Kargil War Memorial, Dras (Ladakh)", "text": "A memorial built by the Indian Army below Tololing and Tiger Hill, with the names of those killed and a small museum." },
+    { "name": "National War Memorial, New Delhi", "place": "delhi", "text": "India's memorial to soldiers killed since independence, near India Gate, including those of 1999." },
+    { "name": "The Srinagar–Leh road via Zoji La", "place": "srinagar", "text": "The road the intrusion threatened; it passes Dras and Kargil and is open in the summer months." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "V. P. Malik, Kargil: From Surprise to Victory (2006)" },
+    { "level": "start", "text": "Nasim Zehra, From Kargil to the Coup: Events that Shook Pakistan (2018)" },
+    { "level": "deeper", "text": "Peter R. Lavoy (ed.), Asymmetric Warfare in South Asia: The Causes and Consequences of the Kargil Conflict (2009)" },
+    { "level": "deeper", "text": "Strobe Talbott, Engaging India: Diplomacy, Democracy, and the Bomb (2004)" },
+    { "level": "primary", "text": "Kargil Review Committee, From Surprise to Reckoning: The Kargil Review Committee Report (2000)" },
+    { "level": "primary", "text": "Pervez Musharraf, In the Line of Fire: A Memoir (2006)" }
+  ],
+  "related": ["nuclear-tests-1998", "independence-and-partition", "bangladesh-liberation-war", "india-china-war"],
+  "sources": [
+    { "title": "Kargil War (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/Kargil-War", "unverified": true },
+    { "title": "Indian Army", "url": "https://indianarmy.nic.in/", "unverified": true },
+    { "title": "Kargil War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kargil_War", "unverified": true },
+    { "title": "Lahore Declaration (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lahore_Declaration", "unverified": true },
+    { "title": "Line of Control (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Line_of_Control", "unverified": true }
+  ]
+}

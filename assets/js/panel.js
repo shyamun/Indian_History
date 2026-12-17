@@ -2,7 +2,7 @@
 // The chapter part is rebuilt only when the chapter or language changes;
 // the year, the regions list and the turning-point highlight update on every year.
 import { chapterForYear, connectedAt, dynastiesAt, regions } from './data.js';
-import { chapterField, fmtSpan, fmtYear, getLang, localText, pick, regionName, t } from './i18n.js';
+import { chapterField, chapterTr, fmtSpan, fmtYear, dynastyName, getLang, localText, pick, regionName, t, trHtml } from './i18n.js';
 import { esc } from './util.js';
 
 let built = { chapter: null, lang: null };
@@ -11,9 +11,9 @@ function regionRows(list, y) {
   return list.map((r) => {
     const ds = dynastiesAt(r.id, y);
     const powers = ds.length
-      ? ds.map((d) => `<span class="region-swatch"></span>${esc(d.n)}`).join('<br>')
+      ? ds.map((d) => `<span class="region-swatch"></span>${esc(dynastyName(d))}`).join('<br>')
       : `<span class="none">${esc(t('ui.panel.noPower'))}</span>`;
-    return `<li><span class="region-name">${esc(regionName(r.id, r.name))}</span><span class="powers">${powers}</span></li>`;
+    return `<li><a class="region-name" href="#/region/${r.id}">${esc(regionName(r.id, r.name))}</a><span class="powers">${powers}</span></li>`;
   }).join('');
 }
 
@@ -23,7 +23,7 @@ function connectedRows(y) {
   if (!list.length) return `<li><span class="none">${esc(t('ui.panel.noConnected'))}</span></li>`;
   return list.map((d) => {
     const link = pick(d.link);
-    return `<li class="connected"><span class="region-name"><i>${esc(d.n)}</i></span><span class="powers">${localText(link.text, link.translated)}</span></li>`;
+    return `<li class="connected"><span class="region-name"><i>${esc(dynastyName(d))}</i></span><span class="powers">${localText(link.text, link.translated)}</span></li>`;
   }).join('');
 }
 
@@ -32,10 +32,11 @@ function buildChapterPart(el, ch) {
   const oneLine = chapterField(ch, 'oneLine');
   const summary = chapterField(ch, 'summary');
   const where = `${t('ui.panel.chapter', { n: ch.num })} · ${title.text}`;
-  const stories = ch.regions.map((s) => `
+  const tr = chapterTr(ch);
+  const stories = ch.regions.map((s, i) => `
       <div class="story">
-        <h4>${esc(regionName(s.r))}</h4>
-        <p>${localText(s.text, getLang() === 'en')}</p>
+        <h4><a href="#/region/${s.r}">${esc(regionName(s.r))}</a></h4>
+        <p>${trHtml(s.text, ((tr.regions || [])[i] || {}).text)}</p>
       </div>`);
   const firstStories = stories.slice(0, 3).join('');
   const moreStories = stories.length > 3
@@ -44,7 +45,7 @@ function buildChapterPart(el, ch) {
   const tps = ch.turningPoints.map((tp, i) => `
       <li data-year="${tp.y}" data-tp="${i}"${tp.place ? ` data-place="${esc(tp.place)}"` : ''} tabindex="0" role="button">
         <span class="tp-when">${esc(getLang() === 'en' ? tp.when : fmtYear(tp.y))}</span>
-        <span>${localText(tp.text, getLang() === 'en')}${tp.event ? ` <a class="tp-read" href="#/event/${esc(tp.event)}">${esc(t('ui.panel.read'))}</a>` : ''}</span>
+        <span>${trHtml(tp.text, ((tr.turningPoints || [])[i] || {}).text)}${tp.event ? ` <a class="tp-read" href="#/event/${esc(tp.event)}">${esc(t('ui.panel.read'))}</a>` : ''}</span>
       </li>`).join('');
 
   el.innerHTML = `

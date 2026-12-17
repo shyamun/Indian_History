@@ -1,0 +1,132 @@
+{
+  "id": "first-battle-of-panipat",
+  "chapter": "ch08",
+  "y": 1526,
+  "when": "1526",
+  "title": "Babur defeats Ibrahim Lodi at Panipat",
+  "places": ["panipat", "delhi", "agra", "lahore", "kabul", "gwalior"],
+  "regions": ["ganga", "northwest", "centralasia"],
+  "focus": { "year": 1526, "place": "panipat", "zoom": 6 },
+  "summary": "On 21 April 1526, on the plain of Panipat north of Delhi, Babur, a Timurid prince who ruled Kabul, defeated Ibrahim Lodi, the Afghan sultan of Delhi. Babur's army was much smaller, but he chained carts together into a barrier, used cannon and matchlocks behind them, and sent horse archers round both flanks. Ibrahim was killed in the battle. Within weeks Babur held Delhi and Agra. Panipat did not yet make him master of north India, but it began the Mughal empire, which lasted in some form until 1857.",
+  "background": [
+    "Babur was born in 1483 in the Fergana valley, in today's Uzbekistan. On his father's side he was a descendant of Timur, the conqueror who had sacked Delhi in 1398; on his mother's side he was descended from Genghis Khan. He became ruler of the small kingdom of Fergana at the age of eleven. For years he fought his own relatives and the Uzbeks under Shaybani Khan for Samarkand, Timur's old capital. He took it three times and lost it each time.",
+    "In 1504 Babur seized Kabul, and it became his base. From there, between 1519 and 1524, he led several raids and expeditions into the lands along the Indus and into the Punjab. In his memoirs he says that he always had the conquest of Hindustan in mind, and that it belonged to him because Timur had conquered it.",
+    "Delhi was then ruled by the Lodis, an Afghan dynasty that had come to power in 1451. Bahlul Lodi and his son Sikandar Lodi (r. 1489–1517) had rebuilt a strong sultanate across the upper Ganga plain, and Sikandar made Agra his capital. Ibrahim Lodi, Sikandar's son, came to the throne in 1517. He tried to make the proud Afghan nobles obey the sultan more strictly, and he imprisoned or put to death several of them. Many turned against him. In Bihar, Afghan nobles rebelled and set up their own ruler. In the west, Rana Sanga of Mewar defeated Ibrahim's armies.",
+    "Two discontented Lodi nobles looked to Kabul. Daulat Khan Lodi, governor of the Punjab, feared Ibrahim, and Alam Khan, Ibrahim's uncle, wanted the throne for himself. According to Babur, both invited him to India. Babur also says that Rana Sanga sent word that he would attack Agra while Babur attacked Delhi; Rajput tradition does not accept this. In 1524 Babur took Lahore, but Daulat Khan turned against him, and Babur went back to Kabul to prepare a larger campaign."
+  ],
+  "story": [
+    {
+      "heading": "The march from Kabul",
+      "when": "November 1525–March 1526",
+      "text": [
+        "Babur left Kabul in November 1525. His son Humayun, then seventeen, joined him with troops from Badakhshan. Babur writes that when he crossed the Indus his army counted about 12,000 men, servants included; more joined him in the Punjab. Daulat Khan Lodi, besieged in his fort at Malot, submitted and died soon after.",
+        "Babur then marched southeast towards Delhi. In February 1526 Humayun fought his first battle and defeated a force of Ibrahim's near Hisar. Ibrahim came north from Delhi with his army. Babur says that it was reckoned at 100,000 men and about 1,000 elephants. These are his estimates, and modern historians think they may be too high, but Ibrahim's army was certainly much larger than Babur's."
+      ]
+    },
+    {
+      "heading": "Building the line at Panipat",
+      "when": "12–20 April 1526",
+      "text": [
+        "Babur reached Panipat, a town about 90 kilometres north of Delhi, on 12 April. He chose to wait for Ibrahim in a strong position rather than attack. The town and its houses protected his right flank. On his left, his men dug a ditch and piled up felled trees. In front, he had about 700 carts collected and tied together with ropes of rawhide, with gaps between groups of carts through which a hundred or two hundred horsemen could ride out. Behind the carts stood men with matchlocks and the cannon of his gunners, Ustad Ali Quli and Mustafa. Babur writes that he learned this arrangement from the Ottomans ('Rumi' in his words), who had used it against the Safavids.",
+        "For about a week the two armies faced each other. There were skirmishes, and a night attack by Babur's men failed. Babur's officers were anxious. He himself writes frankly in his memoirs that some of his men were afraid."
+      ]
+    },
+    {
+      "heading": "The battle",
+      "when": "21 April 1526",
+      "text": [
+        "Early on the morning of 21 April 1526, Ibrahim's army advanced. When its front reached Babur's line of carts and guns, it slowed and bunched together. Babur himself commanded the centre, and Humayun led the right wing. Babur then sent his flanking parties, a tactic his people called tulughma, round both wings to attack from the sides and from behind, while the centre fired from behind the carts. Horse archers poured arrows into the crowded ranks. The elephants, frightened by the noise of the guns and wounded by arrows, added to the confusion.",
+        "Babur's matchlock men and gunners fired into the dense mass of men and animals in front of the carts. The guns were slow to load and fired only a few times, but their noise and smoke, new to many in Ibrahim's army, added to the panic.",
+        "The fighting lasted until about midday. Ibrahim Lodi was killed in the battle, one of the very few sultans of Delhi to die on the battlefield. Among the dead was also Raja Vikramajit of Gwalior, who fought on Ibrahim's side. Babur writes that 15,000 to 16,000 men lay dead in one part of the field, and that people of Hindustan later said that 40,000 to 50,000 had died. These figures, like the others, cannot be checked."
+      ]
+    },
+    {
+      "heading": "Delhi and Agra",
+      "when": "late April–May 1526",
+      "text": [
+        "Babur sent Humayun at once to take Agra, where Ibrahim's treasury was kept, and went himself to Delhi. There he visited the tombs and shrines of earlier sultans and saints, and on Friday 27 April the khutba was read in his name. Then he went on to Agra, which became his capital.",
+        "At Agra, the family of the dead Raja of Gwalior gave Humayun a large collection of jewels. Among them, Babur writes, was a famous diamond so valuable that experts said it could pay for the whole world's needs for half a day. Many writers have identified this stone with the Koh-i-Noor, but that identification is not certain. Babur gave most of Ibrahim's treasure away to his officers, soldiers and family, and sent gifts to Kabul and to holy places in Mecca, Medina and Central Asia."
+      ]
+    },
+    {
+      "heading": "Staying in Hindustan",
+      "when": "summer 1526",
+      "text": [
+        "Many of Babur's officers wanted to go home. The summer heat of the Ganga plain was hard for men from the mountains, and many had become rich. Babur called them together and told them that it would be shameful to give up a land won with such effort. Most stayed. Some, with his permission, returned to Kabul.",
+        "In his memoirs Babur describes Hindustan with curiosity and some complaint. He writes that it had no good horses, no grapes or melons, no ice or cold water, few good baths and little polite company. But he also praises its size, its great wealth in gold and silver, its rivers and rains, and its countless workers and craftsmen of every kind. He describes its animals, birds, fruits and flowers in great detail. He also lists the great powers of Hindustan at the time: five Muslim rulers, of Delhi, Gujarat, the Deccan, Malwa and Bengal, and two non-Muslim ones, the Raja of Vijayanagara and Rana Sanga of Mewar.",
+        "Not everyone accepted the new ruler. In December 1526, Babur writes, Ibrahim Lodi's mother bribed cooks in the royal kitchen to poison him. He fell ill but recovered, and those involved were punished."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Babur (Zahir-ud-din Muhammad)", "role": "founder of the Mughal empire, 1483–1530", "text": "A Timurid prince from Fergana who lost his homeland, ruled Kabul from 1504, and won Delhi and Agra in 1526. His memoir, the Baburnama, written in Chaghatai Turkic, is one of the most personal autobiographies of any ruler." },
+    { "name": "Ibrahim Lodi", "role": "sultan of Delhi, r. 1517–1526", "text": "The last sultan of the Lodi dynasty. His attempts to control the Afghan nobles turned many of them against him. He was killed at Panipat; his tomb stands in the town." },
+    { "name": "Humayun", "role": "Babur's son, 1508–1556", "text": "Fought his first battle in this campaign and took Agra after Panipat. He succeeded his father in 1530." },
+    { "name": "Daulat Khan Lodi", "role": "governor of the Punjab, died 1526", "text": "A powerful Afghan noble who, by Babur's account, first invited him to India, then turned against him. He submitted to Babur before the final campaign." },
+    { "name": "Ustad Ali Quli", "role": "Babur's master gunner", "text": "Commanded Babur's cannon at Panipat and later at Khanwa. Babur mentions him often and describes the great guns he cast." }
+  ],
+  "aftermath": [
+    "Panipat gave Babur Delhi and Agra, but not yet north India. A year later he faced a much more dangerous enemy: Rana Sanga of Mewar, at the head of a large alliance of Rajput chiefs, joined by Afghan leaders such as Mahmud Lodi, Ibrahim's brother, and Hasan Khan Mewati. On 17 March 1527, at Khanwa near Fatehpur Sikri, Babur won again, using the same arrangement of carts and guns. Before that battle he publicly gave up wine and called the war a holy war, to steady his frightened army. In 1528 he took the fort of Chanderi in central India, and in 1529 he defeated the Afghans of Bihar and Bengal on the Ghaghra river.",
+    "Babur died at Agra on 26 December 1530, only four and a half years after Panipat. As he wished, his body was later taken to Kabul and buried in a garden there. His son Humayun inherited a new and unsettled kingdom, and within ten years lost it to the Afghan leader [[event:sher-shah-suri|Sher Shah Suri]]. Only after Humayun's return in 1555 and the [[event:second-battle-of-panipat|second battle of Panipat]] in 1556 did Mughal rule become secure.",
+    "The battle is often remembered as the moment when gunpowder weapons changed warfare in India. Babur's guns mattered, especially in frightening elephants. But cannon were already known in India: Gujarat, the Bahmani successor states and Vijayanagara had used firearms before 1526. Babur's victory came as much from his choice of ground, his field defences, his well-trained horse archers and the divisions in Ibrahim's camp.",
+    "The dynasty that Babur founded called itself Timurid or Gurkani. Europeans and later Indians called it 'Mughal', from the Persian word for Mongol. It would give India Akbar, the Taj Mahal and a long period of a single large state across much of the subcontinent. Panipat itself became a name of decisive battles: it saw another in 1556 and a third in 1761."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "Delhi and Agra passed from the Lodis to Babur. Agra, already Sikandar Lodi's capital, became the first Mughal capital." },
+    { "r": "northwest", "text": "The Punjab, with Lahore, was Babur's road into India. Kabul remained his home base and, until the 1580s, the most loyal Mughal province." },
+    { "r": "centralasia", "text": "Babur had lost his homeland, Fergana, and Samarkand to the Uzbeks. His conquest of India was in part a search for a kingdom he could keep." },
+    { "r": "west", "text": "Rana Sanga of Mewar was the strongest ruler in Rajasthan and had already defeated Ibrahim. His defeat by Babur at Khanwa in 1527 decided who would rule the north. Gujarat's sultan Bahadur Shah came to the throne the same year as Panipat." },
+    { "r": "central", "text": "Gwalior's raja died fighting for Ibrahim at Panipat. Malwa and Chanderi were the next targets of Mughal armies." },
+    { "r": "east", "text": "Afghan nobles in Bihar, and Sultan Nusrat Shah of Bengal, remained independent of Babur. The Afghans of the east would later rise again under Sher Shah." },
+    { "r": "south", "text": "Vijayanagara, under Krishnadevaraya (r. 1509–1529), was at the height of its power. Babur named its king as one of the two great non-Muslim rulers of Hindustan." },
+    { "r": "deccan", "text": "The Bahmani sultanate had broken up into the five Deccan sultanates. Babur mentions the Deccan's rulers, but his empire did not reach that far." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Babur's own memoirs, the Baburnama, written in Chaghatai Turkic. They give a detailed account of the march, the battle line and the battle, from the winner's side." },
+    { "label": "evidence", "text": "Later Persian histories of Akbar's reign, such as the Tabaqat-i Akbari and the Akbarnama, and Afghan histories such as those of Ahmad Yadgar and Abdullah, which give the Lodi side." },
+    { "label": "evidence", "text": "The tomb of Ibrahim Lodi and the Kabuli Bagh mosque, built by Babur in 1527, both at Panipat." },
+    { "label": "tradition", "text": "Stories in Rajasthan and in later chronicles about Rana Sanga's dealings with Babur before the battle." },
+    { "label": "debated", "text": "The size of both armies and the number of dead, all of which come mainly from Babur." },
+    { "label": "debated", "text": "Whether the diamond that Humayun received at Agra was the Koh-i-Noor." }
+  ],
+  "debates": [
+    "How important were Babur's guns compared with his cavalry tactics and his field defences?",
+    "Did Rana Sanga really invite Babur, as Babur claims, or is this Babur's way of blaming his later enemy for breaking a promise?",
+    "Was Ibrahim Lodi a weak ruler, as Mughal sources say, or a sultan trying to strengthen royal power against over-mighty nobles?",
+    "Should 1526 be treated as the start of a new age, or was the real founding of the Mughal state the work of Akbar after 1556?"
+  ],
+  "timeline": [
+    { "y": 1483, "when": "1483", "text": "Babur is born in Fergana." },
+    { "y": 1504, "when": "1504", "text": "Babur takes Kabul." },
+    { "y": 1517, "when": "1517", "text": "Ibrahim Lodi becomes sultan of Delhi." },
+    { "y": 1519, "when": "1519", "text": "Babur's first expedition into the lands of the Indus." },
+    { "y": 1524, "when": "1524", "text": "Babur takes Lahore but returns to Kabul." },
+    { "y": 1525, "when": "November 1525", "text": "Babur leaves Kabul on his last campaign." },
+    { "y": 1526, "when": "21 April 1526", "text": "Battle of Panipat; Ibrahim Lodi is killed." },
+    { "y": 1527, "when": "17 March 1527", "text": "Babur defeats Rana Sanga at Khanwa." },
+    { "y": 1529, "when": "1529", "text": "Babur defeats the Afghans on the Ghaghra." },
+    { "y": 1530, "when": "26 December 1530", "text": "Babur dies at Agra; Humayun succeeds him." }
+  ],
+  "goSee": [
+    { "name": "Tomb of Ibrahim Lodi, Panipat (Haryana)", "place": "panipat", "text": "A simple tomb of the last Lodi sultan, near the old battlefield." },
+    { "name": "Kabuli Bagh mosque, Panipat", "place": "panipat", "text": "A mosque built by Babur in 1527 to mark his victory, named after his wife Kabuli Begum." },
+    { "name": "Lodi Garden (Delhi)", "place": "delhi", "text": "Tombs of the Sayyid and Lodi sultans, including that of Sikandar Lodi, Ibrahim's father." },
+    { "name": "Ram Bagh (Aram Bagh), Agra", "place": "agra", "text": "A riverside garden traditionally linked with Babur, among the earliest Mughal gardens in India." },
+    { "name": "Bagh-e Babur (Kabul)", "place": "kabul", "text": "The terraced garden where Babur is buried." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Babur, The Baburnama: Memoirs of Babur, Prince and Emperor, translated by Wheeler M. Thackston (1996)" },
+    { "level": "start", "text": "John F. Richards, The Mughal Empire (The New Cambridge History of India, 1993)" },
+    { "level": "deeper", "text": "Stephen F. Dale, Babur: Timurid Prince and Mughal Emperor, 1483–1530 (2018)" },
+    { "level": "deeper", "text": "Iqtidar Alam Khan, Gunpowder and Firearms: Warfare in Medieval India (2004)" },
+    { "level": "deeper", "text": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part Two (1999)" }
+  ],
+  "related": ["timur-sacks-delhi", "sher-shah-suri", "second-battle-of-panipat", "third-battle-of-panipat", "battles-of-tarain"],
+  "sources": [
+    { "title": "Battles of Panipat (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/Battles-of-Panipat", "unverified": true },
+    { "title": "Babur (Encyclopaedia Britannica)", "url": "https://www.britannica.com/biography/Babur", "unverified": true },
+    { "title": "First Battle of Panipat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat", "unverified": true },
+    { "title": "Baburnama (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Baburnama", "unverified": true },
+    { "title": "Ibrahim Lodi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibrahim_Lodi", "unverified": true }
+  ]
+}

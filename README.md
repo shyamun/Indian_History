@@ -51,10 +51,14 @@ To change the inbox, edit `reportEmail` and `reportEndpoint` in the same file.
 index.html                 the single page
 assets/css/app.css         styles for both layouts
 assets/js/                 plain JavaScript modules, no framework
-  main.js                  start-up and routing (#/map, #/chapters, #/chapter/ch03, #/event/kalinga-war, #/timeline, #/about)
+  main.js                  start-up and routing (#/map, #/chapters, #/chapter/ch03, #/event/kalinga-war,
+                           #/region/south, #/state/karnataka, #/timeline, #/about)
   map.js                   MapLibre map, labels, places, popups
   panel.js, timebar.js     brief panel and time slider
   chapters.js, event.js     chapter pages and event pages (#/event/<id>)
+  region.js, state.js      region pages and "My state through time"
+  search.js                search (content/search/<lang>.json)
+  reader.js                text size, dark mode, saved pages, share, read aloud, print
   timeline.js, about.js
   report.js                Report a problem
   layout.js                desktop and phone layouts
@@ -68,6 +72,9 @@ content/i18n/              interface text and chapter briefs, one file per langu
 data/territories/          territories by century (1947 onwards: modern.geojson)
 data/basemap/              coast, lakes, rivers
 data/places.json           places shown on the map
+data/states.json           today's states and union territories ("My state through time")
+data/state_rulers.json     built by tools/build_states.py: map shapes covering each state's places
+content/search/            search lists, built by tools/build_search.py
 data/regions.json          the 14 story regions
 data/dynasties.json        who ruled each region, for the panel and the timeline
 tools/                     scripts that build the map data and check the content

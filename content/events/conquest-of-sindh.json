@@ -1,0 +1,308 @@
+{
+  "id": "conquest-of-sindh",
+  "chapter": "ch10",
+  "y": 1843,
+  "when": "1843",
+  "title": "Sindh is conquered",
+  "places": [
+    "hyderabad_sindh",
+    "karachi",
+    "multan",
+    "kabul"
+  ],
+  "regions": [
+    "northwest"
+  ],
+  "focus": {
+    "year": 1843,
+    "place": "hyderabad_sindh",
+    "zoom": 6
+  },
+  "summary": "In 1843 the East India Company conquered Sindh, the lower Indus valley ruled by the Talpur Mirs. The Company had used Sindh as a road and a supply base for its disastrous war in Afghanistan, and afterwards its general, Charles Napier, demanded new land and rights from the Mirs. When Baloch fighters attacked the British Residency at Hyderabad, Napier defeated their armies at Miani and Dubba in February and March 1843. Sindh was annexed, the Mirs were sent into exile, and Karachi began to grow into a great port. Even at the time, many in Britain called the conquest unjust.",
+  "background": [
+    "Sindh is the lower valley of the Indus, from the desert edges near Multan down to the delta on the Arabian Sea. Its towns lived on river trade and on fields watered by inundation canals that filled when the Indus flooded. Since the [[event:arab-conquest-of-sindh|Arab conquest]] of the eighth century it had been ruled by many dynasties, sometimes independent, sometimes tied to Delhi, Kandahar or Kabul.",
+    "In 1783 the Talpurs, a Baloch family who had served the earlier Kalhora rulers, defeated them and took power. The Talpur Mirs divided Sindh among branches of the family: the senior Mirs ruled from Hyderabad, others from Khairpur in upper Sindh and Mirpur Khas in the east. They paid a loose allegiance to the Afghan rulers in Kabul, but in practice they were independent.",
+    "The Company first made treaties with the Mirs in 1809 and 1832. The second treaty opened the Indus to merchants, on the condition that no military stores would travel on the river. British officials hoped the Indus would become a highway for trade into Central Asia, and they feared that Russia, advancing south through Central Asia, might one day reach the river first.",
+    "In 1838 the Company decided to replace Dost Muhammad, ruler of Kabul, with the exiled Shah Shuja. The 'Army of the Indus' marched through Sindh on its way to Afghanistan, against the wishes of the Mirs. The Company forced new treaties on them in 1839: they had to accept British troops, pay for them, and let the British hold Karachi, which had been occupied in February 1839.",
+    "The First Anglo-Afghan War ended in disaster. In January 1842 the British force retreating from Kabul was destroyed in the passes. The Company sent another army to recover its prestige, then withdrew from Afghanistan altogether. Many officers believed that British power in the region had to be shown somewhere, and Sindh lay close at hand."
+  ],
+  "story": [
+    {
+      "heading": "Napier arrives",
+      "when": "1842",
+      "text": [
+        "Lord Ellenborough became Governor-General in February 1842. Later that year he sent Major-General Sir Charles Napier, an experienced soldier then about sixty years old, to command the troops in Sindh, with full political as well as military power. The political agent who had dealt with the Mirs until then, Major James Outram, was placed under Napier.",
+        "Napier collected reports that some of the Mirs had written letters hostile to the British during the Afghan war. The Mirs denied it, and historians still argue over whether the letters were genuine and what they showed. Napier treated them as proof of bad faith."
+      ]
+    },
+    {
+      "heading": "The new treaty",
+      "when": "late 1842 – February 1843",
+      "text": [
+        "Napier presented a draft treaty that asked the Mirs to give up Karachi, Sukkur, Bhakkar and Shikarpur, and other lands, to stop coining their own money, and to supply fuel for British steamers on the Indus. To the Mirs this meant giving up their sovereignty piece by piece.",
+        "The quarrel was made worse by a dispute inside the Talpur family at Khairpur. Napier backed Ali Murad, a younger Mir who sided with the British, against the elderly Mir Rustam. Rustam fled into the desert, and Napier led a small force to the desert fort of Imamgarh in January 1843 and blew it up.",
+        "At Hyderabad, the senior Mirs finally put their seals to the treaty in February 1843. Outram had argued for patience and believed a peaceful settlement was still possible. But the Baloch chiefs and fighters who served the Mirs were angry at the terms, and armed men gathered around the capital."
+      ]
+    },
+    {
+      "heading": "The attack on the Residency",
+      "when": "15 February 1843",
+      "text": [
+        "On 15 February 1843 a large Baloch force attacked the British Residency at Hyderabad, where Outram had a small escort. After several hours the defenders withdrew to armed steamers on the Indus and escaped. Whether the senior Mirs ordered the attack or could not stop their followers is not clear."
+      ]
+    },
+    {
+      "heading": "The battle of Miani",
+      "when": "17 February 1843",
+      "text": [
+        "Two days later Napier attacked the army of the Mirs at Miani, a few miles north of Hyderabad, where the Baloch had taken up a position along the dry bed of the Fuleli river. Napier had fewer than 3,000 men, most of them sepoys of the Bombay Army, with one British regiment and artillery. The Baloch force was much larger; British accounts give figures of 20,000 or more, which cannot be checked.",
+        "The fighting was hand to hand along the river bank for several hours. British artillery and musket fire, and a cavalry charge on the flank, finally broke the Baloch line. Losses on the Sindhi side were very heavy; British losses were a few hundred killed and wounded. Soon afterwards the senior Mirs of Hyderabad surrendered, and Napier entered the city and its fort."
+      ]
+    },
+    {
+      "heading": "Dubba and the end of resistance",
+      "when": "24 March 1843",
+      "text": [
+        "Mir Sher Muhammad Talpur of Mirpur Khas, remembered in Sindh as the 'Lion of Sindh', had not surrendered. He gathered a new army and advanced on Hyderabad. On 24 March 1843 Napier defeated him at Dubba, close to the city, in a battle sometimes called the battle of Hyderabad.",
+        "Sindhi tradition remembers Hosh Muhammad Sheedi, a commander of African descent in the Mirs' service, who was killed in this battle. A rallying cry is credited to him: that the Sindhis would die rather than give up Sindh. The words come to us through later memory, not through records made at the time.",
+        "Sher Muhammad escaped and kept up resistance for some months before he went into exile. By the summer of 1843 the Company held all of Sindh except Khairpur, which Ali Murad kept as a princely state because he had sided with the British."
+      ]
+    },
+    {
+      "heading": "Annexation",
+      "when": "1843",
+      "text": [
+        "Ellenborough announced that Sindh was annexed to British India. Napier became its first governor and ruled it until 1847, with Karachi as his headquarters. The Mirs of Hyderabad and Mirpur Khas were deported as state prisoners and their lands taken. Napier and his troops received large sums of prize money from the Mirs' treasuries, a fact that critics noted.",
+        "A famous joke grew up around the conquest. It was said that Napier announced his victory with a one-word Latin message, 'Peccavi', meaning 'I have sinned', a pun on 'I have Sindh'. In fact the pun first appeared in the British magazine Punch in 1844, and it was not Napier's. It became popular because many people felt that the conquest really had been a sin.",
+        "Napier himself wrote in his journal, as it is often quoted, that the British had no right to seize Sindh but would do so anyway, and that it would be 'a very advantageous, useful, humane piece of rascality'. Outram became one of the sharpest critics of the conquest and wrote a long book against Napier's account. In Parliament and in the press the annexation was attacked, but it was not reversed."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Sir Charles Napier",
+      "role": "Company general and governor of Sindh, 1782–1853",
+      "text": "A veteran of wars in Europe who was given full power in Sindh in 1842. He forced a new treaty on the Mirs, won the battles of Miani and Dubba, and governed Sindh until 1847. He later served briefly as commander-in-chief in India."
+    },
+    {
+      "name": "The Talpur Mirs",
+      "role": "rulers of Sindh, 1783–1843",
+      "text": "A Baloch family that shared power among branches at Hyderabad, Khairpur and Mirpur Khas. The Mirs of Hyderabad and Mirpur Khas lost their lands in 1843 and were exiled; the Khairpur branch kept a princely state until the 1950s."
+    },
+    {
+      "name": "Mir Sher Muhammad Talpur",
+      "role": "ruler of Mirpur Khas",
+      "text": "Known in Sindh as the 'Lion of Sindh'. He fought on after the senior Mirs surrendered, was defeated at Dubba in March 1843, and resisted for some months before going into exile."
+    },
+    {
+      "name": "Hosh Muhammad Sheedi",
+      "role": "commander in the Mirs' army",
+      "text": "A commander of African descent, from the Sheedi community of Sindh, who died fighting at Dubba in 1843. Sindhi tradition remembers him as a hero of the resistance; little about him is recorded in documents of the time."
+    },
+    {
+      "name": "James Outram",
+      "role": "Company political agent, 1803–1863",
+      "text": "The British officer who dealt with the Mirs before Napier. He argued for a peaceful settlement, defended the Residency at Hyderabad, and later wrote a strong criticism of the conquest. He became famous again in the revolt of 1857."
+    },
+    {
+      "name": "Lord Ellenborough",
+      "role": "Governor-General, 1842–1844",
+      "text": "He sent Napier to Sindh with wide powers and approved the annexation. The Company's directors recalled him in 1844, partly because of how he had acted."
+    }
+  ],
+  "aftermath": [
+    "Sindh became part of British India. In 1847 it was attached to the Bombay Presidency and governed by a commissioner, a link that lasted until 1936, when Sindh became a separate province. Khairpur remained a princely state under its own Talpur Mir until it was merged into Pakistan in the 1950s.",
+    "Karachi grew from a small fortified trading town into a major port. The British built harbour works, and later a railway from Karachi up the Indus valley, which opened in stages from the 1860s. Cotton and wheat from Sindh and Punjab came to be shipped from Karachi, and the city's population grew quickly. Hyderabad lost its place as the capital. Napier also organised a new police force for Sindh, separate from the army and run by its own officers, which later served as one model for the police in other parts of British India.",
+    "British rule changed land and water in Sindh. Officials surveyed land, fixed revenue in cash and slowly enlarged the canals. The greatest change came long after the conquest, with the Sukkur Barrage, opened in 1932, which turned large areas of desert into irrigated farmland.",
+    "With Sindh in British hands, the Sikh kingdom of Punjab was now enclosed by Company territory on the south as well as the east. Within six years Punjab too was conquered after two wars, and the Company's frontier reached the mountains of Afghanistan. The conquest of Sindh was part of the same push to the northwest.",
+    "In Sindhi memory the conquest is remembered as a loss of independence and as an act of bad faith. The battles of Miani and Dubba, the 'Lion of Sindh' and Hosh Muhammad Sheedi have places in Sindhi song, poetry and school history in Pakistan. Since 1947 Sindh has been a province of Pakistan, and many Sindhi Hindus who left in 1947 carried the same memories to India."
+  ],
+  "acrossRegions": [
+    {
+      "r": "northwest",
+      "text": "Sindh was annexed in 1843 and the Talpur Mirs lost power, except at Khairpur. Punjab, still ruled by the Sikh state, was now surrounded by Company territory and was annexed in 1849."
+    },
+    {
+      "r": "centralasia",
+      "text": "The First Anglo-Afghan War of 1839–42 was the reason the Company first forced its armies through Sindh. The defeat at Kabul made British officers eager to show their power in the Indus valley."
+    },
+    {
+      "r": "west",
+      "text": "Most of Napier's soldiers were sepoys of the Bombay Army. From 1847 Sindh was governed as part of the Bombay Presidency, and Bombay merchants traded through Karachi."
+    },
+    {
+      "r": "east",
+      "text": "Decisions were made in Calcutta, the Company's capital, by the Governor-General Lord Ellenborough. The Company's directors in London later recalled him."
+    },
+    {
+      "r": "iran",
+      "text": "Baloch tribes lived on both sides of the mountains between Sindh, Kalat and Iran. The Talpurs themselves were of Baloch origin, and Baloch fighters formed the core of their armies."
+    }
+  ],
+  "howWeKnow": [
+    {
+      "label": "evidence",
+      "text": "The treaties of 1809, 1832 and 1839 between the Company and the Mirs, and the draft treaty of 1842–43, kept in Company records."
+    },
+    {
+      "label": "evidence",
+      "text": "Official dispatches, Napier's letters and journals published by his brother William Napier, and James Outram's rival account, all written by people involved."
+    },
+    {
+      "label": "evidence",
+      "text": "British parliamentary papers on Sindh, published because the conquest was attacked in Britain."
+    },
+    {
+      "label": "tradition",
+      "text": "Sindhi stories, songs and poetry about the Mirs, Mir Sher Muhammad and Hosh Muhammad Sheedi, including the rallying cry credited to Hosh Muhammad."
+    },
+    {
+      "label": "tradition",
+      "text": "The 'Peccavi' message credited to Napier, which was really a joke printed in Punch in 1844."
+    },
+    {
+      "label": "debated",
+      "text": "Whether the Mirs really plotted against the British, and whether Napier pushed them into war on purpose."
+    }
+  ],
+  "debates": [
+    "Were the letters used against the Mirs genuine, and did they show a real plot or only ordinary diplomacy?",
+    "Did Napier deliberately provoke the war, as Outram argued, or did the Mirs bring it on by refusing the treaty and by the attack on the Residency?",
+    "How large was the Mirs' army at Miani? British figures cannot be checked and may be exaggerated.",
+    "Was the conquest mainly about trade on the Indus, about defence against Russia, or about restoring British prestige after Afghanistan?",
+    "Did the Mirs order the attack on the Residency, or were they unable to control their followers?"
+  ],
+  "timeline": [
+    {
+      "y": 1783,
+      "when": "1783",
+      "text": "The Talpurs take power in Sindh from the Kalhoras."
+    },
+    {
+      "y": 1809,
+      "when": "1809",
+      "text": "First treaty between the Company and the Mirs."
+    },
+    {
+      "y": 1832,
+      "when": "1832",
+      "text": "A treaty opens the Indus to trade."
+    },
+    {
+      "y": 1839,
+      "when": "1839",
+      "text": "The Army of the Indus passes through Sindh; the British occupy Karachi."
+    },
+    {
+      "y": 1842,
+      "when": "1842",
+      "text": "Disaster in Afghanistan; Napier is sent to Sindh with full powers."
+    },
+    {
+      "y": 1843,
+      "when": "15 February 1843",
+      "text": "Baloch fighters attack the British Residency at Hyderabad."
+    },
+    {
+      "y": 1843,
+      "when": "17 February 1843",
+      "text": "Battle of Miani; the senior Mirs surrender."
+    },
+    {
+      "y": 1843,
+      "when": "24 March 1843",
+      "text": "Battle of Dubba; Sindh is annexed."
+    },
+    {
+      "y": 1847,
+      "when": "1847",
+      "text": "Napier leaves; Sindh is joined to the Bombay Presidency."
+    },
+    {
+      "y": 1936,
+      "when": "1936",
+      "text": "Sindh becomes a separate province."
+    },
+    {
+      "y": 1947,
+      "when": "1947",
+      "text": "Sindh becomes part of Pakistan."
+    }
+  ],
+  "goSee": [
+    {
+      "name": "Tombs of the Talpur Mirs, Hyderabad (Sindh, Pakistan)",
+      "place": "hyderabad_sindh",
+      "text": "Domed tombs of the Talpur rulers, and the old fort of Hyderabad, the Mirs' capital."
+    },
+    {
+      "name": "Karachi (Pakistan)",
+      "place": "karachi",
+      "text": "The port that grew under British rule after 1843; the old city and harbour show its growth."
+    },
+    {
+      "name": "Kot Diji fort (Khairpur district, Pakistan)",
+      "text": "A hilltop fort built by the Talpur Mirs of Khairpur."
+    },
+    {
+      "name": "Miani battlefield (near Hyderabad, Pakistan)",
+      "text": "The site of the battle of 1843, near the Fuleli canal."
+    }
+  ],
+  "readNext": [
+    {
+      "level": "start",
+      "text": "Sekhar Bandyopadhyay, From Plassey to Partition: A History of Modern India (2004)"
+    },
+    {
+      "level": "deeper",
+      "text": "Hamida Khuhro, The Making of Modern Sind: British Policy and Social Change in the Nineteenth Century (1978)"
+    },
+    {
+      "level": "deeper",
+      "text": "Sarah Ansari, Sufi Saints and State Power: The Pirs of Sind, 1843–1947 (1992)"
+    },
+    {
+      "level": "primary",
+      "text": "William Napier, The Conquest of Scinde (1845), the general's side; James Outram, The Conquest of Scinde: A Commentary (1846), the critic's side"
+    },
+    {
+      "level": "primary",
+      "text": "Richard F. Burton, Sindh, and the Races that Inhabit the Valley of the Indus (1851)"
+    }
+  ],
+  "related": [
+    "arab-conquest-of-sindh",
+    "annexation-of-punjab",
+    "treaty-of-amritsar",
+    "annexation-of-awadh",
+    "revolt-of-1857"
+  ],
+  "sources": [
+    {
+      "title": "Charles James Napier (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/biography/Charles-James-Napier",
+      "unverified": true
+    },
+    {
+      "title": "Sindh (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/place/Sindh",
+      "unverified": true
+    },
+    {
+      "title": "British conquest of Sindh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_conquest_of_Sindh",
+      "unverified": true
+    },
+    {
+      "title": "Battle of Miani (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Miani",
+      "unverified": true
+    },
+    {
+      "title": "Talpur dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talpur_dynasty",
+      "unverified": true
+    }
+  ]
+}

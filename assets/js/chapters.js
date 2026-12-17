@@ -1,7 +1,9 @@
 // The chapter list and the chapter pages, with sources beside every chapter.
 import { CONFIG } from './config.js';
 import { chapterById, chapters, neighbourChapter, place } from './data.js';
-import { chapterField, fmtSpan, fmtYear, getLang, regionName, t, localText } from './i18n.js';
+import { chapterField, chapterTr, fmtSpan, fmtYear, getLang, placeLabel, regionName, t, localText, trHtml, trText } from './i18n.js';
+import { pageTools, readerHome } from './reader.js';
+import { regionLinks } from './region.js';
 import { esc } from './util.js';
 
 const REPORT_ICON = '<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>';
@@ -11,7 +13,8 @@ function miniReport(type, where) {
 }
 
 function sourceList(ch) {
-  return ch.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('');
+  const tr = chapterTr(ch).sources || [];
+  return ch.sources.map((s, i) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(trText(s.title, tr[i] && tr[i].title).text)}</a></li>`).join('');
 }
 
 function mapYear(ch) {
@@ -43,7 +46,14 @@ export function renderChapterList(el) {
     <div class="page">
       <h1 class="page-title">${esc(t('ui.chapters.title'))}</h1>
       <p class="page-intro">${esc(t('ui.chapters.intro'))}</p>
+      ${readerHome()}
       <div class="chapter-grid">${cards}</div>
+      <section class="by-region">
+        <h2>${esc(t('ui.region.byRegion'))}</h2>
+        <p class="hint">${esc(t('ui.region.byRegionNote'))}</p>
+        <p class="region-links">${regionLinks()}</p>
+        <p><a class="ghost-btn" href="#/state">${esc(t('ui.state.open'))}</a></p>
+      </section>
     </div>`;
 }
 
@@ -62,34 +72,46 @@ export function renderChapter(el, id) {
   const prev = neighbourChapter(ch, -1);
   const next = neighbourChapter(ch, 1);
 
-  const bigPicture = ch.bigPicture.map((p) => `<p>${localText(p, en)}</p>`).join('');
-  const regionsHtml = ch.regions.map((s) => `
+  const tr = chapterTr(ch);
+  const at$ = (key, i) => (tr[key] && tr[key][i]) || {};
+  const bigPicture = ch.bigPicture.map((p, i) => `<p>${trHtml(p, (tr.bigPicture || [])[i])}</p>`).join('');
+  const regionsHtml = ch.regions.map((s, i) => `
     <div class="region-story">
-      <h3>${esc(regionName(s.r))} ${miniReport('story', at(regionName(s.r)))}</h3>
-      <p>${localText(s.text, en)}</p>
+      <h3><a href="#/region/${s.r}">${esc(regionName(s.r))}</a> ${miniReport('story', at(regionName(s.r)))}</h3>
+      <p>${trHtml(s.text, at$('regions', i).text)}</p>
     </div>`).join('');
-  const tps = ch.turningPoints.map((tp) => {
+  const tps = ch.turningPoints.map((tp, i) => {
     const p = tp.place ? place(tp.place) : null;
     const when = en ? tp.when : fmtYear(tp.y);
     const yearLink = tp.y >= CONFIG.minYear ? `<a href="#/map?year=${tp.y}">${esc(when)}</a>` : esc(when);
     const read = tp.event ? ` <a class="read-event" href="#/event/${esc(tp.event)}">${esc(t('ui.chapter.readStory'))} →</a>` : '';
-    return `<li><span class="when">${yearLink}</span>${localText(tp.text, en)}${p ? ` <span class="hint">(${esc(p.n)})</span>` : ''}${read}</li>`;
+    return `<li><span class="when">${yearLink}</span>${trHtml(tp.text, at$('turningPoints', i).text)}${p ? ` <span class="hint">(${esc(placeLabel(p))})</span>` : ''}${read}</li>`;
   }).join('');
-  const people = ch.people.map((p) => `<li><span class="name">${esc(p.name)}</span> <span class="hint">${esc(p.when)}</span><br>${localText(p.text, en)}</li>`).join('');
-  const how = ch.howWeKnow.map((h) => `<li><span class="label-chip label-${esc(h.label)}">${esc(t(`ui.labels.${h.label}`))}</span>${localText(h.text, en)}</li>`).join('');
-  const debates = ch.debates.map((d) => `<li>${localText(d, en)}</li>`).join('');
+  const people = ch.people.map((p, i) => {
+    const x = at$('people', i);
+    return `<li><span class="name">${esc(x.name || p.name)}</span> <span class="hint">${esc(x.when || p.when)}</span><br>${trHtml(p.text, x.text)}</li>`;
+  }).join('');
+  const how = ch.howWeKnow.map((h, i) => `<li><span class="label-chip label-${esc(h.label)}">${esc(t(`ui.labels.${h.label}`))}</span>${trHtml(h.text, at$('howWeKnow', i).text)}</li>`).join('');
+  const debates = ch.debates.map((d, i) => `<li>${trHtml(d, (tr.debates || [])[i])}</li>`).join('');
   // Only links between India and the outside world: trade, missions, invasions, ideas going out and coming in.
-  const connections = (ch.connections || []).map((w) => `<li>${localText(w, en)}</li>`).join('');
-  const recent = (ch.recent || []).map((r) => `<li><span class="when">${esc(fmtYear(r.y))}</span>${localText(r.text, en)} <a href="${esc(r.url)}" target="_blank" rel="noopener" class="hint">[${esc(t('ui.chapter.source'))}]</a></li>`).join('');
-  const readNext = ch.readNext.map((r) => `<li><span class="level-chip">${esc(t(`ui.levels.${r.level}`))}</span>${esc(r.text)}</li>`).join('');
-  const goSee = ch.goSee.map((g) => `<li><span class="name">${esc(g.name)}</span>: ${localText(g.text, en)}${g.place ? ` <a class="hint" href="#/map?year=${mapYear(ch)}&place=${esc(g.place)}">${esc(t('ui.chapter.onMap'))}</a>` : ''}</li>`).join('');
+  const connections = (ch.connections || []).map((w, i) => `<li>${trHtml(w, (tr.connections || [])[i])}</li>`).join('');
+  const recent = (ch.recent || []).map((r, i) => `<li><span class="when">${esc(fmtYear(r.y))}</span>${trHtml(r.text, at$('recent', i).text)} <a href="${esc(r.url)}" target="_blank" rel="noopener" class="hint">[${esc(t('ui.chapter.source'))}]</a></li>`).join('');
+  // Book titles stay in their original language; a translated note may follow.
+  const readNext = ch.readNext.map((r, i) => {
+    const note = at$('readNext', i).note;
+    return `<li><span class="level-chip">${esc(t(`ui.levels.${r.level}`))}</span>${esc(r.text)}${note ? ` <span class="hint">${esc(note)}</span>` : ''}</li>`;
+  }).join('');
+  const goSee = ch.goSee.map((g, i) => {
+    const x = at$('goSee', i);
+    return `<li><span class="name">${esc(x.name || g.name)}</span>: ${trHtml(g.text, x.text)}${g.place ? ` <a class="hint" href="#/map?year=${mapYear(ch)}&place=${esc(g.place)}">${esc(t('ui.chapter.onMap'))}</a>` : ''}</li>`;
+  }).join('');
 
   el.innerHTML = `
     <div class="page">
       <div class="chapter-layout">
         <article class="chapter-article">
           <p><a href="#/chapters">← ${esc(t('ui.chapter.backToList'))}</a></p>
-          <p class="kicker">${esc(label)} <span class="status-chip">${esc(t('ui.draft'))}</span></p>
+          <p class="kicker">${esc(label)} <span class="status-chip">${esc(t('ui.draft'))}</span>${Object.keys(tr).length ? ` <span class="status-chip">${esc(t('ui.draftTranslation'))}</span>` : ''}</p>
           <h1>${localText(title.text, title.translated)}</h1>
           <p class="span">${esc(fmtSpan(ch))}</p>
           <p class="one-line">${localText(oneLine.text, oneLine.translated)}</p>
@@ -101,6 +123,7 @@ export function renderChapter(el, id) {
           <div class="btn-row">
             <a class="primary-btn" href="#/map?year=${mapYear(ch)}">${esc(t('ui.chapter.showOnMap'))}</a>
             <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(at(t('ui.chapter.whole')))}">${esc(t('ui.report.button'))}</button>
+            ${pageTools('chapter', ch.id)}
           </div>
           ${section(t('ui.chapter.inBrief'), `<p>${localText(summary.text, summary.translated)}</p>`, at(t('ui.chapter.inBrief')))}
           ${section(t('ui.chapter.bigPicture'), bigPicture, at(t('ui.chapter.bigPicture')))}

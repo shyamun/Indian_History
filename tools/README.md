@@ -8,6 +8,22 @@ Checks chapters, places, regions, the ruler list and the translation files for m
 python3 tools/check_content.py
 ```
 
+## build_search.py
+
+Builds the search lists in `content/search/<lang>.json` (chapters, events, people, places, dynasties and regions, in each language). Run it after changing chapters, events, places, dynasties or regions; `check_content.py` reports a list that is out of date.
+
+```sh
+python3 tools/build_search.py
+```
+
+## build_states.py
+
+Works out which map shapes cover each place of `data/states.json` and writes `data/state_rulers.json` for the "My state through time" pages. Plain Python, no extra packages; it takes a few seconds. Run it after changing `data/states.json`, `data/places.json` or the map files.
+
+```sh
+python3 tools/build_states.py
+```
+
 ## build_map_data.py
 
 Rebuilds the map files in `data/` from the original datasets. You only need this to change how the map data is made; the built files are already in the repository.

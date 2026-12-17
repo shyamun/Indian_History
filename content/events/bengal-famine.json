@@ -1,0 +1,126 @@
+{
+  "id": "bengal-famine",
+  "chapter": "ch11",
+  "y": 1943,
+  "when": "1943–1944",
+  "title": "The Bengal famine",
+  "places": ["calcutta", "dhaka", "yangon"],
+  "regions": ["east", "seasia", "ganga", "northwest", "northeast", "south"],
+  "focus": { "year": 1943, "place": "calcutta", "zoom": 5.5 },
+  "summary": "In 1943 and 1944, during the Second World War, famine and the diseases that came with it killed somewhere between one and a half and three million people in Bengal. The province's harvest had been hurt by a cyclone and crop disease, but there was no sudden total failure of food. Wartime prices, the loss of rice from Burma, military needs, hoarding, the removal of boats and rice from coastal districts, trade barriers between provinces and slow official action all played a part. Landless labourers, fishermen and artisans died in the greatest numbers. Historians still argue over the weight of each cause.",
+  "background": [
+    "Bengal in 1943 was a province of about sixty million people, covering today's Bangladesh and the Indian state of West Bengal. Most of its people lived from rice, and most of the rice came from the aman crop harvested in early winter. Many families owned little or no land: they worked as labourers or sharecroppers, or lived by fishing, weaving, pottery and other crafts, and bought rice with what they earned. A bad year could push them into debt; a sharp rise in the price of rice could leave them with nothing to eat.",
+    "The Second World War brought both money and pressure. Calcutta became a base for the war against Japan, with soldiers, war factories and a growing population of workers. The government and the army bought large amounts of food, and prices rose steadily as money flowed into the economy faster than goods.",
+    "In early 1942 Japan conquered Burma. Rangoon fell in March. Bengal had bought some rice from Burma; the amount was not large compared with its own harvest, but it had helped in lean years, and its loss also meant that other places that had relied on Burmese rice now looked to India for food.",
+    "Fearing a Japanese invasion by sea, the government carried out a 'denial policy' in the coastal districts of Bengal from the spring of 1942. Rice judged to be surplus was bought up and moved away, and tens of thousands of boats were removed or destroyed so that an invader could not use them. In the delta, boats were the means of fishing, of trade and of getting to markets and work. The policy hurt boatmen, fishermen and the people of the coast badly.",
+    "On 16 October 1942 a severe cyclone struck the coast of Midnapore and the 24 Parganas, with a storm surge that flooded villages and fields and killed thousands of people. The same year, a fungal disease known as brown spot damaged the aman crop. Political tension was high as well: the Quit India rising of August 1942 had been strongest in Midnapore, where the government was repressing it with force."
+  ],
+  "story": [
+    {
+      "heading": "Prices rise",
+      "when": "late 1942–early 1943",
+      "text": [
+        "After the poor aman harvest of late 1942, the price of rice began to climb. Traders, landholders and better-off farmers held back stocks, expecting prices to rise further; some did so to make money, others to keep their own families safe. Wartime inflation added to the pressure: the government paid for the war largely by printing money, and those who earned in cash, such as soldiers, contractors and factory workers, could pay more for food than village labourers could. Other provinces, worried about their own supply, restricted the movement of grain across their borders, so Bengal could not easily buy from surplus regions such as Punjab.",
+        "The government's first concern was to keep Calcutta and the war effort supplied. It bought rice for the army, for war industries and for 'priority' groups of workers in the city. These purchases, made in the same markets on which the rural poor depended, pushed prices higher still. By the spring of 1943 the price of rice in many places was several times what it had been a year before."
+      ]
+    },
+    {
+      "heading": "Changing governments",
+      "when": "March–May 1943",
+      "text": [
+        "In March 1943, the Bengal ministry of A. K. Fazlul Huq fell after clashes with the Governor, Sir John Herbert. In April a new ministry under Khawaja Nazimuddin of the Muslim League took office, with H. S. Suhrawardy in charge of civil supplies. The new ministry at first insisted that there was enough food in the province and blamed hoarders. For a short time in May, the central government allowed free trade in grain across eastern India, which drew more rice towards Bengal's markets but did little for people who could not afford it.",
+        "Neither the provincial nor the central government formally declared a famine. That mattered, because the Famine Codes drawn up after the famines of the nineteenth century laid down what must be done once a famine was declared: relief works, free kitchens and the suspension of land revenue. Without the declaration, much of this did not happen in time."
+      ]
+    },
+    {
+      "heading": "Hunger in the villages",
+      "when": "spring–summer 1943",
+      "text": [
+        "In the countryside, the first to suffer were those with no land and no store of grain: agricultural labourers, fishermen, boatmen, weavers and other craft workers. They sold what they had, their cattle, their tools, their land if they had any, and then ate whatever they could find. Families broke up as men left in search of work and food. Village relief, where it existed, was small: a few gruel kitchens run by local committees, landholders or charities, and loans that most of the poor could not repay. Many villagers did not understand why rice was in the market but beyond their reach. The districts of the east and south, including Chittagong, Noakhali, Tippera, Dacca and Faridpur, and Midnapore and the 24 Parganas in the west, were among the worst affected.",
+        "Women and children suffered especially. Many women were abandoned or forced into prostitution to survive. Death came slowly, from hunger and weakness, and then from cholera, dysentery, malaria and smallpox among people too weak to resist."
+      ]
+    },
+    {
+      "heading": "Calcutta's streets",
+      "when": "July–October 1943",
+      "text": [
+        "From the middle of 1943, tens of thousands of starving people walked from the villages into Calcutta. They lay on the pavements and gathered outside kitchens, asking not for rice but for phan, the starchy water in which rice is boiled. Many died in the streets; carts collected the bodies each morning. Relief kitchens were run by charities, religious bodies, political parties of every kind and the city corporation, but they could not feed everyone.",
+        "Wartime censorship limited the news, but the Calcutta newspaper The Statesman, under its British editor Ian Stephens, published photographs of the dying in August 1943 and wrote strong editorials. The images reached the wider world and the British Parliament. Artists also recorded the famine: Zainul Abedin's ink sketches, Chittaprosad's drawings and the photographs of Sunil Janah became some of its lasting records."
+      ]
+    },
+    {
+      "heading": "Relief, late",
+      "when": "October 1943–1944",
+      "text": [
+        "In October 1943 Lord Wavell replaced Lord Linlithgow as Viceroy. Within days he visited Calcutta and the districts, and ordered the army to help move and distribute food and to set up relief camps and medical care. Supplies to the countryside improved, and the winter aman harvest of 1943 was good.",
+        "Wavell, supported by the Secretary of State for India, Leopold Amery, asked the War Cabinet for large imports of grain. Churchill's War Cabinet, short of ships and giving priority to the war in Europe and the needs of Britain, refused much of what was asked and approved only part of it. How much more could have been sent, and how much difference it would have made, is one of the main debates about the famine.",
+        "Even after food became available, deaths continued well into 1944, mostly from disease. Malaria in particular killed many people whose bodies had been weakened by months of hunger, and medical services in the countryside were too thin to cope. Survivors returning to their villages often found that their land, cattle and tools had been sold. Rationing was introduced in Calcutta, and in 1944 the government appointed a Famine Inquiry Commission under Sir John Woodhead."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "The people of rural Bengal", "role": "", "text": "Most of those who died were landless labourers, fishermen, boatmen and craft workers, Hindu and Muslim alike. Their deaths were rarely recorded by name; their story survives mainly in reports, photographs, novels and the memories of families." },
+    { "name": "Khawaja Nazimuddin", "role": "Premier of Bengal, 1943–1945", "text": "Muslim League leader who formed the Bengal ministry in April 1943, during the famine. He later became Governor-General and then Prime Minister of Pakistan." },
+    { "name": "Lord Wavell", "role": "Viceroy of India, 1943–1947", "text": "Soldier who became Viceroy in October 1943, visited Bengal at once, used the army for relief and pressed London for more grain." },
+    { "name": "Zainul Abedin", "role": "artist, 1914–1976", "text": "Bengali painter whose ink sketches of the starving in Calcutta made his name. He later helped found the art college in Dhaka and is honoured as a founder of modern art in Bangladesh." },
+    { "name": "Amartya Sen", "role": "economist, born 1933", "text": "Saw the famine as a child in Santiniketan. In Poverty and Famines (1981) he argued that the famine was caused less by a lack of food than by the collapse of poor people's ability to buy it." }
+  ],
+  "aftermath": [
+    "The Famine Inquiry Commission reported in 1945. It estimated about one and a half million deaths from famine and disease and laid much of the blame on the Government of Bengal, while also criticising the central government and the trade barriers between provinces. Later scholars, using population and death records, have given higher figures, mostly between about two and three million. Because many deaths in the villages were never registered, no exact number will ever be known.",
+    "The famine changed rural Bengal. Many poor families sold their land in 1943, and land passed to richer farmers, traders and moneylenders. In 1946–47, sharecroppers in many districts joined the Tebhaga movement, demanding a larger share of the crop; memories of the famine were part of its anger. Peasant and women's organisations that had run relief in 1943 grew in strength in the same years.",
+    "The famine also shaped politics. Nationalists saw it as proof that foreign rule had failed India at its moment of greatest need, and it added to the bitterness of the last years before independence. In Bengal, each party blamed the others, and the province entered 1946 and 1947, the years of the Calcutta killings and Partition, deeply shaken.",
+    "In art and literature the famine left a deep mark. Bijon Bhattacharya's play Nabanna (1944), staged by the Indian People's Theatre Association, told the story of a village family. Bibhutibhushan Bandyopadhyay's novel Ashani Sanket became Satyajit Ray's film Distant Thunder (1973). Mrinal Sen's film Akaler Sandhane (1980) is about a film crew trying to recreate the famine in a village.",
+    "Independent India built a public food system, with procurement, buffer stocks and ration shops, partly in the shadow of 1943. Amartya Sen later argued that democracies with a free press and opposition rarely suffer great famines, because governments cannot ignore them; India has not had a famine on the scale of 1943 since independence."
+  ],
+  "acrossRegions": [
+    { "r": "east", "text": "Bengal, from Midnapore to Chittagong, was the centre of the famine. Neighbouring Orissa also suffered from high prices and shortages, though on a smaller scale." },
+    { "r": "seasia", "text": "The Japanese conquest of Burma in 1942 cut off rice from Rangoon and brought the war to Bengal's eastern border. Japanese aircraft raided Calcutta in December 1942." },
+    { "r": "ganga", "text": "Bihar and the United Provinces, which also faced rising prices, limited the movement of grain out of their territory, as other provinces did." },
+    { "r": "northwest", "text": "Punjab, with a surplus of wheat, was one of the regions from which grain could have come more quickly if trade between provinces had been freer." },
+    { "r": "northeast", "text": "Assam and the frontier with Burma were the main front against Japan. The army's needs for food and transport there competed with civilian supply." },
+    { "r": "south", "text": "Parts of the Madras Presidency and the states of Travancore and Cochin also faced serious food shortages and high prices in the war years." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The report of the Famine Inquiry Commission (Woodhead Commission, 1945), and government papers in Indian and British archives, including Wavell's journal." },
+    { "label": "evidence", "text": "Newspapers, especially The Statesman's reports and photographs of 1943, and the drawings and photographs of Zainul Abedin, Chittaprosad and Sunil Janah." },
+    { "label": "evidence", "text": "Surveys of famine-hit villages made soon afterwards, and population and death records, used by later scholars to estimate the number of deaths." },
+    { "label": "tradition", "text": "Family memories and oral histories of survivors in West Bengal and Bangladesh." },
+    { "label": "debated", "text": "The number of deaths, and how much the famine was caused by a shortage of food, by wartime policy, or by the market and the failure to act." }
+  ],
+  "debates": [
+    "How many people died? Estimates range from about 1.5 million to about 3 million or more.",
+    "Was there a real shortage of rice in Bengal in 1943, or was there enough food that the poor could not afford? Amartya Sen argued the second; others think crop losses were larger than he allowed.",
+    "How much responsibility lies with the Bengal government, the Government of India, and Churchill's War Cabinet in London?",
+    "Could more imports of grain in 1943 have saved many lives, given the shortage of shipping in wartime?"
+  ],
+  "timeline": [
+    { "y": 1942, "when": "March 1942", "text": "Rangoon falls to Japan; rice from Burma is cut off." },
+    { "y": 1942, "when": "spring 1942", "text": "The 'denial policy' removes boats and rice from coastal Bengal." },
+    { "y": 1942, "when": "16 October 1942", "text": "A cyclone strikes Midnapore and the 24 Parganas." },
+    { "y": 1943, "when": "March–April 1943", "text": "Fazlul Huq's ministry falls; Nazimuddin's ministry takes office." },
+    { "y": 1943, "when": "July–October 1943", "text": "Starving people crowd into Calcutta; deaths peak." },
+    { "y": 1943, "when": "August 1943", "text": "The Statesman publishes photographs of the famine." },
+    { "y": 1943, "when": "October 1943", "text": "Wavell becomes Viceroy and sends the army to help with relief." },
+    { "y": 1944, "when": "1944", "text": "Deaths from disease continue; the Famine Inquiry Commission is appointed." },
+    { "y": 1945, "when": "1945", "text": "The commission's report on Bengal is published." }
+  ],
+  "goSee": [
+    { "name": "Bangladesh National Museum, Dhaka", "place": "dhaka", "text": "Holds works by Zainul Abedin, whose sketches of 1943 are among the best-known images of the famine. A museum devoted to him is in Mymensingh." },
+    { "name": "Calcutta (Kolkata)", "place": "calcutta", "text": "The city where the starving gathered in 1943; there is no single memorial, but the famine is remembered in its literature, theatre and film." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Janam Mukherjee, Hungry Bengal: War, Famine and the End of Empire (2015)" },
+    { "level": "start", "text": "Madhusree Mukerjee, Churchill's Secret War: The British Empire and the Ravaging of India during World War II (2010)" },
+    { "level": "deeper", "text": "Amartya Sen, Poverty and Famines: An Essay on Entitlement and Deprivation (1981)" },
+    { "level": "deeper", "text": "Paul R. Greenough, Prosperity and Misery in Modern Bengal: The Famine of 1943–1944 (1982)" },
+    { "level": "primary", "text": "Famine Inquiry Commission, Report on Bengal (1945)" }
+  ],
+  "related": ["quit-india", "independence-and-partition", "partition-of-bengal-and-swadeshi", "bangladesh-liberation-war"],
+  "sources": [
+    { "title": "Bengal famine of 1943 (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/Bengal-famine-of-1943", "unverified": true },
+    { "title": "National Archives of India", "url": "https://nationalarchives.nic.in/", "unverified": true },
+    { "title": "Bengal famine of 1943 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943", "unverified": true },
+    { "title": "Zainul Abedin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Zainul_Abedin", "unverified": true },
+    { "title": "Poverty and Famines (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Poverty_and_Famines", "unverified": true }
+  ]
+}

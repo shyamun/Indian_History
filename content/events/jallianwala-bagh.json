@@ -1,0 +1,130 @@
+{
+  "id": "jallianwala-bagh",
+  "chapter": "ch11",
+  "y": 1919,
+  "when": "13 April 1919",
+  "title": "The Jallianwala Bagh massacre",
+  "places": ["amritsar", "lahore", "delhi", "ahmedabad", "bombay", "calcutta", "madras"],
+  "regions": ["northwest", "ganga", "west", "east", "south", "himalaya"],
+  "focus": { "year": 1919, "place": "amritsar", "zoom": 6 },
+  "summary": "On the afternoon of 13 April 1919, the Baisakhi festival, thousands of people gathered in the Jallianwala Bagh, a walled garden in Amritsar. Brigadier-General Reginald Dyer marched in with fifty riflemen and, without warning, ordered them to fire into the crowd for about ten minutes. The government's own inquiry counted 379 dead; Indian inquiries put the number at around a thousand or more. Martial law, floggings and humiliating orders followed across Punjab. The massacre turned many moderate Indians against British rule and helped to make Gandhi's next campaign, non-cooperation, a mass movement.",
+  "background": [
+    "During the First World War, India sent more than a million soldiers abroad and paid heavily in money, grain and men. Punjab gave a large share of the recruits, often under pressure from local officials. Many Indians expected a reward of self-government when the war ended. Instead, prices had risen sharply, an influenza epidemic in 1918 killed millions across India, and the government prepared new laws against political dissent.",
+    "In 1918 a committee chaired by the judge Sidney Rowlatt recommended keeping some wartime powers in peacetime. The result, passed in March 1919 over the opposition of every elected Indian member of the Imperial Legislative Council, was the Anarchical and Revolutionary Crimes Act, known as the Rowlatt Act. It allowed political cases to be tried by special courts without juries and allowed people to be detained without trial. Indians called it the 'black act'. Several Indian members, including Muhammad Ali Jinnah, resigned from the council in protest.",
+    "Mohandas Karamchand Gandhi, then known for his campaigns in South Africa and at Champaran and Kheda, formed a Satyagraha Sabha and called on people to break the new law peacefully. He proposed a day of hartal, a general stoppage of work with fasting and prayer, in every town. The date was set first for 30 March and then moved to 6 April, which led some cities to observe both. It was the first time anyone had tried to bring the whole country out on a single day of protest.",
+    "In Punjab, the Lieutenant-Governor, Sir Michael O'Dwyer, was known for his hard line against political agitation. In Amritsar, a busy trading city and the home of the Harmandir Sahib (the Golden Temple), two local leaders worked together to organise the protests: Dr Saifuddin Kitchlew, a Muslim lawyer, and Dr Satyapal, a Hindu physician. On 9 April Hindus and Muslims in Amritsar celebrated the Ram Navami festival together, with shared processions, which officials read as a sign of dangerous unity.",
+    "That same day, Gandhi, travelling towards Delhi and Punjab, was stopped near Palwal, taken off the train and sent back to Bombay. News of his arrest spread quickly and helped to set off unrest in several cities at once."
+  ],
+  "story": [
+    {
+      "heading": "Hartal and arrests",
+      "when": "30 March–10 April 1919",
+      "text": [
+        "On 30 March, Delhi observed the hartal. Shops closed, and when crowds gathered at the railway station, police and troops opened fire; several people were killed. The Arya Samaj leader Swami Shraddhanand led a procession through the city afterwards. On 6 April, the hartal was observed in Bombay, Lahore, Amritsar, Madras and many other towns, mostly peacefully.",
+        "On the morning of 10 April, the Deputy Commissioner of Amritsar called Kitchlew and Satyapal to his house, arrested them and sent them secretly out of the district. When the news spread, a large crowd set out to ask for their release and was stopped near a railway bridge. Troops fired, and several people were killed. In the violence that followed, crowds attacked banks, government buildings and the railway goods yard, and five Europeans were killed. An English missionary teacher, Marcella Sherwood, was beaten in a narrow lane and left for dead; local people later helped her to safety.",
+        "Unrest also broke out in Lahore, and in Gujarat, in Ahmedabad and Viramgam, after news of Gandhi's arrest. Gandhi, released in Bombay, went to Ahmedabad, fasted for three days, and on 18 April suspended the satyagraha. He later called his decision to launch it before people were trained in non-violence a 'Himalayan miscalculation'."
+      ]
+    },
+    {
+      "heading": "Dyer takes command",
+      "when": "11–13 April 1919",
+      "text": [
+        "On the evening of 11 April, Brigadier-General Reginald Dyer arrived in Amritsar from Jalandhar and took charge of the city. Martial law had not yet been formally declared, but the civil officials handed control to the army. On the morning of 13 April, Dyer marched through parts of the city with a drummer, announcing that meetings were banned and that anyone found in the streets at night could be shot. The proclamation was read at some places only, and many people, especially those who had come in from the villages, did not hear it.",
+        "The 13th was Baisakhi, the spring harvest festival and an important day for Sikhs. Large numbers of pilgrims and villagers were in the city, many for the festival and a cattle fair. In the afternoon, local organisers held a meeting in the Jallianwala Bagh to protest against the arrests and the Rowlatt Act. The Bagh was an open ground of a few acres, surrounded on all sides by the walls of houses, with only a few narrow ways in and out. Estimates of the crowd vary widely, from about ten thousand to twenty thousand or more. Not everyone there had come for the meeting; some were resting after visiting the Golden Temple."
+      ]
+    },
+    {
+      "heading": "The firing",
+      "when": "13 April 1919, late afternoon",
+      "text": [
+        "Dyer arrived at the Bagh at about half past four with fifty riflemen, Gurkha and Baluch soldiers of the Indian Army, and forty more Gurkhas armed only with knives. Two armoured cars with machine guns could not pass through the narrow entrance and stayed outside. He placed the riflemen on raised ground near the main entrance and, without giving any warning to disperse, ordered them to fire.",
+        "The firing lasted about ten minutes. By Dyer's own account to the later inquiry, his men fired 1,650 rounds, and he stopped only when the ammunition was nearly finished. He directed the fire to where the crowd was thickest, including towards the exits where people were trying to escape. Some people climbed the walls; others jumped into a well inside the garden. Dyer then marched his troops away. He made no arrangement to help the wounded, and the curfew he had announced kept families from reaching them through the night.",
+        "He later told the inquiry that his purpose was not only to disperse the meeting but to produce a 'moral effect' throughout Punjab. That statement, more than any other, shaped how the event was judged in India and in Britain."
+      ]
+    },
+    {
+      "heading": "Martial law in Punjab",
+      "when": "14 April–June 1919",
+      "text": [
+        "On 14 April, aircraft dropped bombs and fired machine guns on crowds in and around Gujranwala. On 15 April, martial law was formally declared in Lahore and Amritsar districts, and soon after in Gujranwala, Gujrat and Lyallpur. Michael O'Dwyer approved Dyer's action.",
+        "Under martial law, people were flogged in public, and special tribunals tried hundreds of people quickly; many were sentenced to death or transportation, though many sentences were later reduced. In Amritsar, Dyer issued what became known as the 'crawling order': for several days, any Indian who wanted to pass through the lane where Marcella Sherwood had been attacked had to crawl along it on their stomach. Students were made to attend roll calls, and Indians were ordered to salute British officers. Strict censorship meant that news of what had happened at the Bagh reached the rest of India only slowly. Martial law was lifted in June."
+      ]
+    },
+    {
+      "heading": "Inquiries and judgement",
+      "when": "October 1919–July 1920",
+      "text": [
+        "In October 1919, the Government of India appointed a Disorders Inquiry Committee under Lord Hunter, a Scottish judge. It had three Indian members, among them the Bombay lawyer Chimanlal Setalvad. Dyer gave evidence openly and did not hide his intentions. The committee's report, published in 1920, criticised him for firing without warning and for continuing too long. Its Indian members wrote a separate minority report that went further in condemning the martial-law regime as a whole. The government accepted a figure of 379 dead and about three times as many wounded.",
+        "The Indian National Congress held its own inquiry, led by Gandhi, Motilal Nehru, C. R. Das, Abbas Tyabji and M. R. Jayakar. It took statements from hundreds of witnesses and estimated that around a thousand people had been killed. Neither figure can be checked exactly, because no full list of the dead was ever made at the time.",
+        "Dyer was removed from his command and retired from the army. In July 1920, the British House of Commons supported the government's decision against him, and Winston Churchill, then Secretary of State for War, called the massacre 'monstrous'. The House of Lords, however, passed a motion in Dyer's favour, and a newspaper fund in Britain raised a large sum for him. For many Indians, the praise Dyer received in Britain was as shocking as the firing itself."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Reginald Dyer", "role": "British Indian Army officer, 1864–1927", "text": "Brigadier-General who commanded troops in Amritsar in April 1919 and ordered the firing at the Jallianwala Bagh. Removed from command after the Hunter inquiry, he retired to England, where some praised him and others condemned him." },
+    { "name": "Michael O'Dwyer", "role": "Lieutenant-Governor of Punjab, 1913–1919", "text": "Head of the Punjab government, known for his hard line against political agitation. He approved Dyer's action. In March 1940 he was shot dead in London by Udham Singh." },
+    { "name": "Saifuddin Kitchlew and Satyapal", "role": "Amritsar leaders", "text": "A lawyer and a physician who led the Rowlatt protests in Amritsar and stood for Hindu–Muslim unity. Their arrest on 10 April set off the events that led to the massacre." },
+    { "name": "Rabindranath Tagore", "role": "poet, 1861–1941", "text": "On 30 May 1919 he wrote to the Viceroy, Lord Chelmsford, giving up the knighthood he had received in 1915, saying that badges of honour had become shameful in the context of such humiliation." },
+    { "name": "Udham Singh", "role": "revolutionary, 1899–1940", "text": "A Punjabi revolutionary who shot Michael O'Dwyer in London in 1940 and was hanged for it. Tradition says he was at the Bagh on 13 April 1919; this cannot be confirmed." }
+  ],
+  "aftermath": [
+    "The massacre changed Indian politics. Many Indians who had believed in British fair play lost that belief. Gandhi, who had supported recruitment for the war only a year earlier, now spoke of the government as 'satanic'. In August 1920 he returned the Kaiser-i-Hind medal he had received for his ambulance work in South Africa, and in 1920 the Congress adopted his programme of non-cooperation: giving up titles, boycotting courts, councils, schools and foreign cloth. Together with the Khilafat movement, it became the first truly national mass movement against British rule.",
+    "The Congress held its annual session in Amritsar in December 1919, with Motilal Nehru as president, as a mark of solidarity with Punjab. The Government of India Act of December 1919 gave Indians a limited share in provincial government, but in the shadow of Amritsar it seemed to many a small and grudging step. The Rowlatt Act itself was never actually used, and it was repealed in 1922.",
+    "In Punjab, the memory of the massacre shaped a generation. The young Bhagat Singh is said to have visited the Bagh soon after and taken some of its soil home. Punjabi poets wrote about it, among them Nanak Singh, whose long poem Khooni Vaisakhi was banned by the government. In 1940, Udham Singh's killing of O'Dwyer in London was celebrated by some in India and disowned by Gandhi and Nehru.",
+    "The site was bought by a public trust after a national appeal, and after independence the Jallianwala Bagh National Memorial Trust was set up by law in 1951. A memorial designed by the American architect Benjamin Polk was inaugurated by President Rajendra Prasad on 13 April 1961. The bullet marks on the walls and the Martyrs' Well were kept. A redesign of the site, reopened in 2021, was criticised by some historians for changing the narrow entrance lane.",
+    "In Britain, the massacre remains a subject of discussion about the meaning of empire. Visiting British prime ministers have expressed regret, calling it 'deeply shameful' in 2013 and a 'shameful scar' in 2019, but the British government has not made a formal apology."
+  ],
+  "acrossRegions": [
+    { "r": "northwest", "text": "Punjab bore the force of the crisis: the massacre at Amritsar, the bombing of Gujranwala, and martial law in five districts. In May 1919 the Third Anglo-Afghan War broke out on the frontier, which officials used to justify keeping a tight grip on Punjab." },
+    { "r": "ganga", "text": "Delhi observed the first hartal on 30 March, and police fired on crowds at the railway station. Swami Shraddhanand led Hindus and Muslims in protest; he was even invited to speak at the Jama Masjid." },
+    { "r": "west", "text": "Gandhi's arrest set off violence in Ahmedabad and Viramgam. Gandhi fasted in Ahmedabad and suspended the satyagraha on 18 April. In Bombay, the hartal of 6 April was large and peaceful." },
+    { "r": "east", "text": "In Calcutta, Rabindranath Tagore gave up his knighthood in protest. Bengali newspapers, though censored, helped to spread news of what had happened in Punjab." },
+    { "r": "south", "text": "Gandhi was in Madras in March 1919 when, by his own account, the idea of a nationwide hartal came to him. Madras observed the hartal of 6 April." },
+    { "r": "himalaya", "text": "Kitchlew and Satyapal were sent away from Amritsar under detention, reportedly to Dharamsala in the Kangra hills." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The report of the Disorders Inquiry Committee (Hunter Committee, 1920), with its minority report, and the printed evidence, including Dyer's own testimony." },
+    { "label": "evidence", "text": "The report of the Congress Punjab inquiry (1920), based on statements from hundreds of witnesses." },
+    { "label": "evidence", "text": "The site itself, with bullet marks on the walls and the well, and photographs taken soon after." },
+    { "label": "tradition", "text": "Family memories and stories told in Punjab, including that Bhagat Singh took soil from the Bagh and that Udham Singh was present on the day." },
+    { "label": "debated", "text": "The number of people killed and wounded, the size of the crowd, and whether Dyer acted on his own or as part of a wider policy in Punjab." }
+  ],
+  "debates": [
+    "How many people died? The official figure of 379 is widely thought too low; Indian estimates of around a thousand or more could not be fully checked.",
+    "Did Dyer act alone, or did the Punjab government's hard line under O'Dwyer encourage him?",
+    "Was there a real danger of a wider uprising in Punjab in April 1919, as officials claimed, or was the danger exaggerated?",
+    "Should the redesign of the memorial have changed the narrow lane through which Dyer's troops entered?"
+  ],
+  "timeline": [
+    { "y": 1918, "when": "1918", "text": "The Rowlatt Committee recommends keeping wartime powers." },
+    { "y": 1919, "when": "March 1919", "text": "The Rowlatt Act is passed over Indian opposition." },
+    { "y": 1919, "when": "6 April 1919", "text": "Nationwide hartal against the Rowlatt Act." },
+    { "y": 1919, "when": "10 April 1919", "text": "Kitchlew and Satyapal are arrested; violence in Amritsar." },
+    { "y": 1919, "when": "13 April 1919", "text": "The massacre at the Jallianwala Bagh." },
+    { "y": 1919, "when": "15 April 1919", "text": "Martial law is declared in parts of Punjab." },
+    { "y": 1919, "when": "30 May 1919", "text": "Tagore gives up his knighthood." },
+    { "y": 1920, "when": "1920", "text": "The Hunter and Congress reports are published; non-cooperation begins." },
+    { "y": 1940, "when": "13 March 1940", "text": "Udham Singh shoots Michael O'Dwyer in London." },
+    { "y": 1961, "when": "13 April 1961", "text": "The national memorial at the Bagh is inaugurated." }
+  ],
+  "goSee": [
+    { "name": "Jallianwala Bagh, Amritsar (Punjab)", "place": "amritsar", "text": "The memorial, the Martyrs' Well, the bullet marks on the walls and a small museum." },
+    { "name": "Partition Museum, Amritsar", "place": "amritsar", "text": "In the old Town Hall near the Golden Temple; it tells the later story of Punjab at Partition in 1947." },
+    { "name": "Sabarmati Ashram, Ahmedabad (Gujarat)", "place": "ahmedabad", "text": "Gandhi's base in 1919, from where he followed the Rowlatt satyagraha." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Bipan Chandra and others, India's Struggle for Independence (1989)" },
+    { "level": "start", "text": "Kim A. Wagner, Amritsar 1919: An Empire of Fear and the Making of a Massacre (2019)" },
+    { "level": "deeper", "text": "Nigel Collett, The Butcher of Amritsar: General Reginald Dyer (2005)" },
+    { "level": "deeper", "text": "V. N. Datta, Jallianwala Bagh (1969)" },
+    { "level": "primary", "text": "Report of the Committee appointed by the Government of India to investigate the Disturbances in the Punjab (Hunter Committee, 1920); Congress Punjab inquiry report (1920)" }
+  ],
+  "related": ["salt-march", "quit-india", "indian-national-congress-founded", "independence-and-partition"],
+  "sources": [
+    { "title": "Jallianwala Bagh Massacre (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/Jallianwala-Bagh-Massacre", "unverified": true },
+    { "title": "National Archives of India", "url": "https://nationalarchives.nic.in/", "unverified": true },
+    { "title": "Jallianwala Bagh massacre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre", "unverified": true },
+    { "title": "Rowlatt Act (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rowlatt_Act", "unverified": true },
+    { "title": "Udham Singh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Udham_Singh", "unverified": true }
+  ]
+}

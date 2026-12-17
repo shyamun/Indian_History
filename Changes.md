@@ -1,5 +1,29 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (batch 2, English):** all 94 batch 2 events written in English on branch v0.2-session-3 (about 2,260–2,900 words each), marked written in `content/events/index.json`, search rebuilt. Every source is marked unverified. Some places named in the events are not in `data/places.json` yet (for example Pokhran, Kargil, Tawang, Jaffna, Kushinagar, Samarkand), so they are left off the map. Translations next.
+
+**Status, 17 December 2026 (Session 13):** Session 13 done on branch v0.2-session-3: reading tools in `assets/js/reader.js`. Text size (A− / A+) and dark mode in the layout menu, saved on the device; Save, Share (copy link, WhatsApp, or the phone's own share sheet), Read aloud (only when the device has a voice for the language) and Print buttons on chapter and event pages; "Continue reading" and saved pages on the chapter list; "Share this view" for map years; a print stylesheet. Not tested in a browser. Still open from section 4: people pages, glossary taps, offline app, today's states outline, quizzes; batch 2 events (94) not written.
+
+**Status, 17 December 2026 (Session 12):** Session 12 done on branch v0.2-session-3: "My state through time" (`#/state` and `#/state/<id>`, `assets/js/state.js`): 28 states and 8 union territories (`data/states.json`, names in six languages), each with the kingdoms and empires whose map shapes cover its places, century by century, the ruler list of its wider region (the map data misses some kingdoms, such as the Ahom kingdom), its events and a filter for one place. The point-in-polygon work is done ahead of time by `tools/build_states.py` (plain Python) instead of in the browser, so phones load one 100 KB file instead of 4 MB of shapes. Linked from the chapter list and search. Not tested in a browser. Next: batch 2 events (94 pages), then the rest of section 4.
+
+**Status, 17 December 2026 (Session 11):** Session 11 done on branch v0.2-session-3: region pages (`#/region/<id>`, `assets/js/region.js`) with the region's part of every chapter in order, its written events (the event index now copies each event's regions), "Who ruled here" from `dynasties.json`, chapter sources beside each section and Report buttons. Region names link to these pages from chapter pages, event pages and the map panel, and the chapter list has a "Read by region" block. Interface words in all six languages. Not tested in a browser. Next: "My state through time".
+
+**Status, 17 December 2026 (Session 10):** Session 10 done on branch v0.2-session-3: search (header button, or the / key) over chapters, events, people, places, dynasties and regions in all six languages, from `content/search/<lang>.json` built by `tools/build_search.py` (English titles match in every language; `check_content.py` reports a stale list). Select text to report: selecting words on a chapter or event page, or in the map panel, shows a "Report this" button that opens the form with the words filled in. Not tested in a browser. Next: region pages and "My state through time".
+
+**Status, 17 December 2026 (Session 9):** Session 9 done on branch v0.2-session-3: all 16 batch 1 events translated into Hindi, Kannada, Tamil, Telugu and Malayalam (80 files in `content/i18n/<lang>/events/`). `content/events/index.json` now lists the translated languages and the translated titles (used in the next/previous links, related events and map markers). Event pages show the "Draft translation" chip and translated source labels. A few terms differ between the glossary and the earlier chapter translations (Kannada ಕದನ/ಯುದ್ಧ, ಸುಲ್ತಾನಶಾಹಿ/ಸುಲ್ತಾನರ ರಾಜ್ಯ; Tamil கம்பெனி/நிறுவனம்) and need a native speaker to settle. Not tested in a browser. Next: section 4 features (search, state pages, region pages), then batch 2 events.
+
+**Status, 17 December 2026 (Session 8):** Session 8 done on branch v0.2-session-3: full Telugu and Malayalam translations of all 13 chapters, names, connection sentences, interface words and glossary. All five languages now show every chapter text in their own language (no "English" chips on chapter pages), with a "Draft translation" chip until a native speaker checks them. The About page explains this in all six languages. Still open in section 3: sources in the reader's language (needs `tools/wiki_sitelinks.py` run on a machine with internet access). Not tested in a browser. Next: Session 9 (translate batch 1 events).
+
+**Status, 17 December 2026 (Session 7):** Session 7 done on branch v0.2-session-3: full Tamil translation of all 13 chapters (`content/i18n/ta/chapters/`), Tamil names of places, map polities and dynasties, connection sentences, regions, the missing interface words and the glossary. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 8 (Telugu and Malayalam).
+
+**Status, 17 December 2026 (Session 6):** Session 6 done on branch v0.2-session-3: full Kannada translation of all 13 chapters (`content/i18n/kn/chapters/`), Kannada names of places, map polities and dynasties, connection sentences, regions, the missing interface words and the glossary. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 7 (Tamil).
+
+**Status, 17 December 2026 (Session 5):** Session 5 done on branch v0.2-session-3: full Hindi translation of all 13 chapters (`content/i18n/hi/chapters/`), Hindi names of places, map polities and dynasties, connection sentences, regions and the missing interface words, and the shared glossary (`content/i18n/glossary.json`). The app now loads full chapter translations (listed under `translated` in `content/chapters/index.json`) and shows translated place and dynasty names; `tools/check_content.py` checks that translated arrays line up with the English ones. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 6 (Kannada).
+
+**Status, 17 December 2026 (Session 4):** Session 4 done on branch v0.2-session-3: batch 1 events 11–16 written in English (`battle-of-saraighat`, `battle-of-colachel`, `battle-of-plassey`, `revolt-of-1857`, `salt-march`, `independence-and-partition`). All 16 batch 1 events now exist in English; sources marked unverified. Not tested in a browser. Next: Sessions 5–8 (full chapter translations).
+
+**Status, 17 December 2026 (Session 3):** Session 3 done on branch v0.2-session-3: batch 1 events 5–10 written in English (`pulakeshin-stops-harsha`, `kailasa-temple-ellora`, `chola-raid-on-srivijaya`, `battles-of-tarain`, `founding-of-vijayanagara`, `battle-of-talikota`). Sources marked unverified (the sites could not be opened here). Not tested in a browser. Next: Session 4 (events 11–16).
+
 **Status, 17 December 2026 (Session 2):** Session 2 done on branch mvp-v0.1: route `#/event/<id>`, event page (`assets/js/event.js`), "Read the full story" links in chapters, "Read" links in the map panel, `[[event:…]]` markup, `content/events/index.json` (110 pages, each turning point has an `event` id), event markers on the map (± 25 years), event checks in `tools/check_content.py`, and batch 1 events 1–4 in English (`indus-cities`, `kalinga-war`, `kharavela-hathigumpha`, `samudragupta-campaigns`). Unwritten events open a short "not written yet" page. Their sources are marked unverified (the sites could not be opened here). Not yet tested in a browser. The new interface words are in English only. Next: Session 3 (batch 1 events 5–10 in English).
 
 **Status, 17 December 2026:** Session 1 done on branch mvp-v0.1 (section 1 and the first item of section 3). Connection sentences and map names are in English only so far; their sources are marked unverified. Not yet tested in a browser. Next: Session 2 (event pages).
@@ -36,16 +60,16 @@ Every polity gets one of three tiers, decided once at build time and used everyw
 - [x] Build a **subcontinent mask** from Natural Earth's India point-of-view countries (IND, PAK, BGD, NPL, BTN, LKA, MDV) plus Afghanistan east of 68°E (Kabul valley and Gandhara).
 - [x] For each Cliopatria shape: tier A if at least half of its area lies inside the mask; tier B if it covers at least 1 square degree (or 10 % of its area) inside the mask, or if it is listed in the new `data/connections.json`; otherwise tier C.
 - [x] Drop tier C shapes from the output files (this also makes the century files smaller). Write the tier into each feature (`k: "a"` or `"b"`).
-- [ ] New file `data/connections.json`: `{ "name": "Seleucid Empire", "wikidata": "Q93180", "tier": "b", "from": -312, "to": -63, "link": { "en": "Seleucus I fought Chandragupta Maurya; their treaty of c. 303 BCE gave the Mauryas lands west of the Indus, and Megasthenes came to Pataliputra as envoy.", "hi": "…", "kn": "…", "ta": "…", "te": "…", "ml": "…" } }`. Every tier B entry needs a link sentence in all six languages and a source. *(English done in Session 1; the five other languages still to do.)*
+- [x] New file `data/connections.json`: `{ "name": "Seleucid Empire", "wikidata": "Q93180", "tier": "b", "from": -312, "to": -63, "link": { "en": "Seleucus I fought Chandragupta Maurya; their treaty of c. 303 BCE gave the Mauryas lands west of the Indus, and Megasthenes came to Pataliputra as envoy.", "hi": "…", "kn": "…", "ta": "…", "te": "…", "ml": "…" } }`. Every tier B entry needs a link sentence in all six languages and a source.
 - [x] Modern map (1947 onwards): colour and name India and its neighbours (Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives, China, Myanmar, Afghanistan); draw every other country as plain land without a name. Keep the India point-of-view borders and the note.
-- [ ] New file `data/polity_names.json`: names of every tier A and tier B polity in all six languages, keyed by Cliopatria name (with the Wikidata id). The build script prints the list of names still missing. *(English done in Session 1; the five other languages still to do.)*
+- [x] New file `data/polity_names.json`: names of every tier A and tier B polity in all six languages, keyed by Cliopatria name (with the Wikidata id). The build script prints the list of names still missing.
 - [x] Map labels (`assets/js/map.js`) use `polity_names.json` in the chosen language. Tier B labels in italic; tier B popups show the connection sentence and source.
 - [x] Map view: keep the current bounds, centre on India; at the first zoom level show only tier A names unless a tier B power covers part of India in that year.
 
 ### 1.3 Panel, timeline and chapters
 
 - [x] Rename the panel's "Neighbouring regions" to **"Connected powers"**: list only tier B powers active in that year, each with its one-line connection.
-- [ ] `data/dynasties.json`: add a `link` (connection sentence, six languages) to every entry in the neighbouring regions (Iran, Central Asia, Tibet and China, Southeast Asia); delete entries without a real link (for example Qin, Song, Ming, Ayutthaya). *(English done in Session 1; the five other languages still to do.)*
+- [x] `data/dynasties.json`: add a `link` (connection sentence, six languages) to every entry in the neighbouring regions (Iran, Central Asia, Tibet and China, Southeast Asia); delete entries without a real link (for example Qin, Song, Ming, Ayutthaya).
 - [x] Timeline: the neighbour lanes show only connected powers; the checkbox becomes "Show connected powers".
 - [x] Chapter section "Meanwhile in the world" becomes **"Connections"**: only links between India and the outside world (trade, missions, invasions, ideas going out and coming in).
 - [x] Re-read all 13 chapters: name a foreign ruler or state only where it acts in or on India, and say how.
@@ -97,23 +121,23 @@ Length guide (English, before translation): summary 80–120 words; background 3
 
 - [x] `content/events/index.json`: `{ "id", "chapter", "y", "title", "place", "batch" }` for every event, in order. Appendix A has the first list: 112 turning points, which make 110 pages.
 - [x] Two turning points that are one story share one page: the 1191 and 1192 battles of Tarain (`battles-of-tarain`); "Independence and Partition" in chapters 11 and 12 (`independence-and-partition`).
-- [ ] Translations of events: `content/i18n/<lang>/events/<id>.json`, same shape (see section 3).
-- [ ] Batch 1 (16 events, chosen for regional balance) is marked in Appendix A. Write batch 1 in English first, then translate each into the five languages before starting batch 2.
-  - Written in English so far: events 1–4 (Session 2). Events 5–16 next.
+- [x] Translations of events: `content/i18n/<lang>/events/<id>.json`, same shape (see section 3).
+- [x] Batch 1 (16 events, chosen for regional balance) is marked in Appendix A. Write batch 1 in English first, then translate each into the five languages before starting batch 2.
+  - All 16 written in English: events 1–4 (Session 2), 5–10 (Session 3), 11–16 (Session 4). Translations next.
 
 ---
 
 ## 3. Full translations in place
 
 - [x] **Remove the Google Translate links:** delete `translateLink()` and the link part of `textWithLink()` in `assets/js/i18n.js`, the `.tr-note` paragraph and the "open the main text" link in `assets/js/chapters.js`, and the `ui.translate.*` keys. If a text has no translation yet, show the English text with a small grey **"English"** chip (no external link), and count it in the content check.
-- [ ] **Store full translations** of every chapter: `content/i18n/<lang>/chapters/chNN.json` with exactly the same structure as the English file. Arrays keep the same length and order; ids, years and place ids are not translated, only text. The loader (`assets/js/data.js`) merges the translation over the English chapter.
-- [ ] Translate every text field: `bigPicture`, `regions`, `turningPoints`, `people`, `howWeKnow`, `debates`, `world`/connections, `recent`, `goSee` (names and text), `readNext` descriptions. Book titles stay in their original language with a translated description; source titles get a translated label (for example "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ (ವಿಕಿಪೀಡಿಯ)").
-- [ ] Translate the data names: places (`data/places.json` gets `names: { hi, kn, ta, te, ml }` and translated `today`), dynasties (`names` per language), regions' `today` text, and the polity names of section 1.2.
+- [x] **Store full translations** of every chapter: `content/i18n/<lang>/chapters/chNN.json` with exactly the same structure as the English file. Arrays keep the same length and order; ids, years and place ids are not translated, only text. The loader (`assets/js/data.js`) merges the translation over the English chapter.
+- [x] Translate every text field: `bigPicture`, `regions`, `turningPoints`, `people`, `howWeKnow`, `debates`, `world`/connections, `recent`, `goSee` (names and text), `readNext` descriptions. Book titles stay in their original language with a translated description; source titles get a translated label (for example "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ (ವಿಕಿಪೀಡಿಯ)").
+- [x] Translate the data names: places (`data/places.json` gets `names: { hi, kn, ta, te, ml }` and translated `today`), dynasties (`names` per language), regions' `today` text, and the polity names of section 1.2.
 - [ ] **Sources in the reader's language:** where a Wikipedia source has an article in the chosen language (found through Wikidata sitelinks, for example `kn.wikipedia.org`), link to it as well, marked with the language. Build this list with a script run on a machine with internet access (`tools/wiki_sitelinks.py`).
-- [ ] Keep terms consistent with a shared glossary `content/i18n/glossary.json` (term → six languages). Examples already used: Doctrine of Lapse = hi "व्यपगत का सिद्धांत", kn "ದತ್ತು ಮಕ್ಕಳಿಗೆ ಹಕ್ಕಿಲ್ಲ ನೀತಿ", ta "வாரிசு இழப்புக் கொள்கை", te "రాజ్య సంక్రమణ సిద్ధాంతం", ml "ദത്തവകാശ നിരോധന നയം". Era formats: ई.पू./ई., ಕ್ರಿ.ಪೂ./ಕ್ರಿ.ಶ., கி.மு./கி.பி., క్రీ.పూ./క్రీ.శ., ക്രി.മു./ക്രി.വ.
-- [ ] Style: plain, everyday language in each script, the words used in state school textbooks; no word-for-word English.
-- [ ] Keep the "Draft translation" chip on non-English pages until a native speaker has checked a chapter; Report → "A translation" already exists for corrections.
-- [ ] `tools/check_content.py`: fail if any `translate.google` link remains; warn for every English text field without a translation, per language and per file; check that translated arrays line up with the English ones.
+- [x] Keep terms consistent with a shared glossary `content/i18n/glossary.json` (term → six languages). Examples already used: Doctrine of Lapse = hi "व्यपगत का सिद्धांत", kn "ದತ್ತು ಮಕ್ಕಳಿಗೆ ಹಕ್ಕಿಲ್ಲ ನೀತಿ", ta "வாரிசு இழப்புக் கொள்கை", te "రాజ్య సంక్రమణ సిద్ధాంతం", ml "ദത്തവകാശ നിരോധന നയം". Era formats: ई.पू./ई., ಕ್ರಿ.ಪೂ./ಕ್ರಿ.ಶ., கி.மு./கி.பி., క్రీ.పూ./క్రీ.శ., ക്രി.മു./ക്രി.വ.
+- [x] Style: plain, everyday language in each script, the words used in state school textbooks; no word-for-word English.
+- [x] Keep the "Draft translation" chip on non-English pages until a native speaker has checked a chapter; Report → "A translation" already exists for corrections.
+- [x] `tools/check_content.py`: fail if any `translate.google` link remains; warn for every English text field without a translation, per language and per file; check that translated arrays line up with the English ones.
 
 ---
 
@@ -121,18 +145,18 @@ Length guide (English, before translation): summary 80–120 words; background 3
 
 In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 
-1. [ ] **Search** (header box): chapters, events, people, places and polities, in all six languages, from a small prebuilt index (`content/search/<lang>.json`, built by a script).
-2. [ ] **"My state through time"** (`#/state/<id>`): pick a modern Indian state (or a city) and see who ruled that area century by century, from the map shapes (point-in-polygon in the browser) and `dynasties.json`, with links to the chapters and events. Strongly India-centric and personal.
-3. [ ] **Region pages** (`#/region/<id>`): one region's whole story in order, from its region stories in every chapter plus its events, so the south, the east and the northeast each read as one continuous history.
+1. [x] **Search** (header box): chapters, events, people, places and polities, in all six languages, from a small prebuilt index (`content/search/<lang>.json`, built by a script).
+2. [x] **"My state through time"** (`#/state/<id>`): pick a modern Indian state (or a city) and see who ruled that area century by century, from the map shapes (point-in-polygon in the browser) and `dynasties.json`, with links to the chapters and events. Strongly India-centric and personal.
+3. [x] **Region pages** (`#/region/<id>`): one region's whole story in order, from its region stories in every chapter plus its events, so the south, the east and the northeast each read as one continuous history.
 4. [ ] **People pages** (`#/person/<id>`): rulers, saints, scholars and reformers with a short life, their events and places; linked from chapters, events and map popups.
-5. [ ] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
-6. [ ] **Read aloud** with the browser's own speech (Web Speech API) in the chosen language, shown only when the device has a voice for it.
-7. [ ] **Bookmarks and "continue reading"** (saved on the device), and **share** buttons (copy link, WhatsApp) for chapters, events and map years.
-8. [ ] **Text size (A− / A+) and dark mode**, saved on the device.
+5. [x] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
+6. [x] **Read aloud** with the browser's own speech (Web Speech API) in the chosen language, shown only when the device has a voice for it.
+7. [x] **Bookmarks and "continue reading"** (saved on the device), and **share** buttons (copy link, WhatsApp) for chapters, events and map years.
+8. [x] **Text size (A− / A+) and dark mode**, saved on the device.
 9. [ ] **Glossary taps:** words such as janapada, dhamma, sultan, nayaka, zamindar and Doctrine of Lapse show a short definition in the chosen language.
 10. [ ] **Install as an app and read offline** (service worker caching the app, fonts and chapters already opened); "Add to home screen" on Android.
 11. [ ] **"Today's states" outline** on the map as a faint reference layer (Natural Earth India point-of-view states), off by default.
-12. [ ] **Print or save as PDF** for chapters and events (print stylesheet).
+12. [x] **Print or save as PDF** for chapters and events (print stylesheet).
 13. [ ] Later: quizzes and flashcards per chapter for students.
 
 ---
@@ -179,10 +203,10 @@ Each session ends with: `python3 tools/check_content.py`, a headless browser tes
 
 ### Definition of done for version 0.2
 
-- [ ] No `translate.google` links anywhere; each language shows its own text on chapter and event pages (except book and source titles).
+- [x] No `translate.google` links anywhere; each language shows its own text on chapter and event pages (except book and source titles).
 - [ ] Only Indian and connected powers are named on the map, in the panel, in the timeline and in the chapters.
-- [ ] Every turning point links to an event page; batch 1 is written and translated.
-- [ ] Search, region pages, "My state through time" and select-to-report work.
+- [x] Every turning point links to an event page; batch 1 is written and translated.
+- [x] Search, region pages, "My state through time" and select-to-report work (not yet tested in a browser).
 - [ ] Desktop and phone tests pass in all six languages.
 
 ---

@@ -1,0 +1,144 @@
+{
+  "id": "aryabhatiya",
+  "chapter": "ch03",
+  "y": 499,
+  "when": "499",
+  "title": "Aryabhata completes the Aryabhatiya",
+  "places": ["pataliputra", "ujjain"],
+  "regions": ["ganga", "south"],
+  "focus": { "year": 499, "place": "pataliputra", "zoom": 5 },
+  "summary": "In 499 CE, when he was twenty-three years old, the astronomer and mathematician Aryabhata wrote the Aryabhatiya, a short work of 121 Sanskrit verses. He says he set out knowledge honoured at Kusumapura, usually identified with Pataliputra. In very compressed form, the book covers place-value arithmetic, a value of pi correct to four decimal places, a table of sines, methods for solving equations, and a complete system for calculating the movements of the sun, moon and planets. It also says that the earth turns on its axis and explains eclipses by shadows. It shaped Indian astronomy for more than a thousand years.",
+  "background": [
+    "Astronomy in India had old roots. Vedic ritual needed a calendar, and a short text called the Vedanga Jyotisha, perhaps from the late first millennium BCE, gives rules for the moon and sun over a five-year cycle. Mathematics grew alongside it, in the rules for building altars in the Shulba Sutras.",
+    "In the first centuries CE, Indian scholars came into contact with Greek astronomy, which had developed in Alexandria and reached western India through trade. Sanskrit texts adapted Greek ideas, such as the twelve signs of the zodiac and the use of geometric models for planets. The astronomer Varahamihira, writing at Ujjain in the sixth century, summarised five older systems (siddhantas), including one named after the Romans (Romaka) and one after the Greek-influenced Paulisha. Indian astronomers did not simply copy; they built their own methods on these foundations.",
+    "Another tool was already in use: the decimal place-value system, in which the value of a digit depends on its position. Its exact origins are debated, but by Aryabhata's time it was well established among Indian mathematicians. Sanskrit had words for very large powers of ten, and calculations were done on a board or in the dust.",
+    "Aryabhata wrote at the end of the Gupta age. The empire was weakening under pressure from the Hunas, but the cities of the Ganga plain, such as Pataliputra, and the western city of Ujjain were still centres of learning. Scholars wrote in Sanskrit, often in verse, because verse was easy to memorise and to pass on by teaching.",
+    "Mathematics and astronomy were closely linked. Astronomers needed arithmetic, geometry and early trigonometry to predict the positions of the planets, the dates of festivals and the times of eclipses.",
+    "Almost nothing is known about Aryabhata's life apart from what he says in his own book. He tells us his age and that he wrote at Kusumapura. Later writers add other details, some of which are uncertain."
+  ],
+  "story": [
+    {
+      "heading": "A date written into the book",
+      "when": "499",
+      "text": [
+        "In one verse Aryabhata says that when sixty times sixty years (3,600 years) of the Kali age had passed, he was twenty-three years old. By the standard reckoning that the Kali age began in 3102 BCE, this year is 499 CE, so he was born in 476. Most scholars take 499 as the year the book was written. Some think the verse gives the date of a reference point for calculation rather than the date of writing, but the two are probably close.",
+        "Aryabhata also says that he sets out the knowledge honoured at Kusumapura. Kusumapura, 'city of flowers', was a name for Pataliputra. Whether he was born there or only studied there is not known."
+      ]
+    },
+    {
+      "heading": "The shape of the book",
+      "when": "499",
+      "text": [
+        "The Aryabhatiya has four parts. The first, of thirteen verses, introduces Aryabhata's way of writing numbers and gives the basic figures of his astronomy. The second, of thirty-three verses, covers mathematics. The third, of twenty-five verses, deals with the reckoning of time and the motions of the planets. The fourth, of fifty verses, treats the sphere: the shape of the earth, the heavens, and eclipses. That makes 121 verses in all.",
+        "The book is extremely brief. Each verse packs in a rule or a set of numbers, without proofs or examples. It was meant to be learnt by heart and explained by a teacher. Without commentaries, much of it would be hard to understand. The oldest surviving commentary, by Bhaskara I, was written in 629."
+      ]
+    },
+    {
+      "heading": "Writing numbers with letters",
+      "when": "499",
+      "text": [
+        "To fit large numbers into verse, Aryabhata invented a system in which consonants stand for numbers and vowels show their place by powers of a hundred. With it he could write a number such as the 4,320,000 revolutions of the sun in his great cycle in a single short word. The system assumes a decimal place-value notation. Aryabhata's own words for the places, from units to ten thousand millions, show that he worked with place value as a matter of course.",
+        "Whether Aryabhata used a written symbol for zero is not known. His alphabetic system did not need one. The earliest clear Indian inscriptions with a zero symbol are later, from the seventh century onwards, though the idea of an empty place is older."
+      ]
+    },
+    {
+      "heading": "Mathematics",
+      "when": "499",
+      "text": [
+        "The mathematical part gives rules for square and cube roots, for the areas of triangles and circles, and for volumes. One verse says: add four to a hundred, multiply by eight, add sixty-two thousand; this is the approximate circumference of a circle with a diameter of twenty thousand. That gives 62,832 divided by 20,000, or 3.1416, a value of pi correct to four decimal places. Aryabhata calls it approximate (asanna), and some scholars think this shows he knew the true value could not be reached exactly.",
+        "He gives a method for making a table of sines (jya, half-chords), and his table gives twenty-four values at intervals of 3¾ degrees. The modern word 'sine' comes, through Arabic and Latin, from this Sanskrit term. He also gives rules for sums of series, such as the sums of squares and cubes, for interest, and for the rule of three.",
+        "One of his most important methods is the kuttaka, 'pulveriser', for finding whole-number solutions to equations of the form ax − by = c. Such problems arise in astronomy when one asks, for example, when several planetary cycles will meet. Aryabhata's method, explained further by his commentators, was developed by later Indian mathematicians into powerful techniques."
+      ]
+    },
+    {
+      "heading": "Astronomy: the turning earth",
+      "when": "499",
+      "text": [
+        "In the part on time and the planets, Aryabhata sets out a great cycle of 4,320,000 years in which the planets complete whole numbers of revolutions. Unlike the Puranas, which divide this cycle into four ages of unequal length, he divides it into four equal parts. He gives the number of revolutions of each planet in the cycle and uses epicycles, circles moving on circles, to model their uneven motion.",
+        "In the part on the sphere he makes his most famous statement. Just as a man in a moving boat sees the trees on the bank move backwards, so the fixed stars appear to people at Lanka (the place on the equator used as a reference point) to move westward. In other words, the daily turning of the sky is caused by the earth turning on its axis. Most later Indian astronomers did not accept this. Some of his own commentators reinterpreted the verse so that it did not say the earth moves."
+      ]
+    },
+    {
+      "heading": "Eclipses and the shining moon",
+      "when": "499",
+      "text": [
+        "Aryabhata explains that the moon and the planets are dark and shine by reflected sunlight. He says that a lunar eclipse happens when the moon enters the shadow of the earth, and a solar eclipse when the moon covers the sun. He gives methods for calculating the size and duration of eclipses. In popular belief, eclipses were caused by the demon Rahu swallowing the sun or moon. Aryabhata does not attack this belief directly, but his explanation leaves no work for Rahu to do.",
+        "The earth, in his book, is a sphere at the centre of the universe, surrounded by the orbits of the moon, the planets and the stars. He also gives a value for the length of the year, a little over 365 days and 6 hours, which is close to the sidereal year."
+      ]
+    },
+    {
+      "heading": "Another system, at midnight",
+      "when": "early 6th century",
+      "text": [
+        "Later writers say that Aryabhata also wrote a second work, in which the day was counted from midnight rather than from sunrise as in the Aryabhatiya. That work is lost, but its methods survive through later texts, especially the Khandakhadyaka of Brahmagupta (665) and the writings of Bhaskara I. The midnight system was widely used in practical calendar-making."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Aryabhata", "role": "astronomer and mathematician, 476–c. 550", "text": "Author of the Aryabhatiya, written at Kusumapura (Pataliputra) at the age of twenty-three. Almost nothing else is known of his life. His name is sometimes spelled Aryabhatta, but the older form is Aryabhata." },
+    { "name": "Bhaskara I", "role": "astronomer, 7th century", "text": "Wrote the oldest surviving commentary on the Aryabhatiya in 629, explaining its terse rules with examples. He calls Aryabhata 'Ashmaka', a name that has fuelled debate about where Aryabhata came from." },
+    { "name": "Varahamihira", "role": "astronomer, 6th century", "text": "Worked at Ujjain and wrote the Panchasiddhantika, a summary of five older astronomical systems, and the Brihat Samhita. He was a younger contemporary of Aryabhata." },
+    { "name": "Brahmagupta", "role": "mathematician and astronomer, 598–after 665", "text": "Wrote the Brahmasphutasiddhanta in 628. He criticised several of Aryabhata's ideas, including the turning earth, yet also preserved his midnight system in a later work." },
+    { "name": "Nilakantha Somayaji", "role": "astronomer of Kerala, 1444–c. 1545", "text": "Wrote a long commentary on the Aryabhatiya and proposed a revised planetary model. He belonged to the Kerala school, which kept the study of Aryabhata alive for centuries." }
+  ],
+  "aftermath": [
+    "The Aryabhatiya became the founding text of a school of Indian astronomy, the Aryapaksha. Other schools followed other texts, and astronomers argued among themselves. Brahmagupta, in the seventh century, criticised Aryabhata on several points; Lalla and Bhaskara I explained and extended his methods. Later astronomers, such as Bhaskara II in the twelfth century, built on the whole tradition.",
+    "In south India Aryabhata's influence was especially strong. In Kerala, from the fourteenth to the sixteenth century, a line of astronomer-mathematicians beginning with Madhava of Sangamagrama developed infinite series for pi and for the sine and cosine. Nilakantha Somayaji and others wrote commentaries on the Aryabhatiya, and calendars in Kerala and Tamil Nadu long followed the Aryapaksha. This strong southern tradition is one reason some scholars think Aryabhata himself came from the south, though the evidence is slight.",
+    "Indian astronomy also travelled west. In the eighth century, at the court of the Abbasid caliphs in Baghdad, Sanskrit astronomical texts were translated into Arabic, and the resulting tables, known as the Zij al-Sindhind, were widely used. Arabic writers knew Aryabhata's name, which they wrote as Arjabhar. The scholar al-Biruni, who studied in India in the early eleventh century, discussed his work. Through Arabic, Indian numerals and the sine reached Europe.",
+    "The Aryabhatiya was first printed in Europe in 1874, edited by Hendrik Kern at Leiden. An English translation by W. E. Clark followed in 1930, and a critical edition with translation by K. S. Shukla and K. V. Sarma in 1976.",
+    "In modern India, Aryabhata became a symbol of scientific heritage. India's first satellite, launched in 1975, was named Aryabhata. Some popular claims made about him, for example that he invented zero or was head of Nalanda, go beyond the evidence. His real achievements are remarkable enough: a compact, original system of mathematics and astronomy that served for a thousand years."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "Aryabhata wrote at Kusumapura, usually identified with Pataliputra, still a centre of learning at the end of the Gupta age." },
+    { "r": "west", "text": "Ujjain, where Varahamihira worked, was the other great centre of astronomy. Indian astronomers long used its meridian as their zero line of longitude." },
+    { "r": "south", "text": "Kerala astronomers kept Aryabhata's school alive, wrote major commentaries on his work, and went on to discover infinite series in the fourteenth to sixteenth centuries." },
+    { "r": "deccan", "text": "Bhaskara I called Aryabhata 'Ashmaka', after a region of the Deccan around the Godavari; some take this to mean his family came from there." },
+    { "r": "iran", "text": "Indian astronomy reached the Persian-speaking world and, in the eighth century, the Abbasid court in Baghdad, where Sanskrit texts were translated into Arabic." },
+    { "r": "centralasia", "text": "Al-Biruni, from Khwarazm in Central Asia, came to India in the early eleventh century, learned Sanskrit and wrote about Aryabhata in his book on India." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The text of the Aryabhatiya itself, preserved in manuscripts, especially in south India, and its own statement of the author's age and place." },
+    { "label": "evidence", "text": "Commentaries by Bhaskara I (629) and later writers, and discussions of Aryabhata's ideas by Varahamihira, Brahmagupta and al-Biruni." },
+    { "label": "tradition", "text": "Later claims about his life, such as that he came from Kerala or headed a centre of learning, which are not found in his own work." },
+    { "label": "debated", "text": "Where Aryabhata was born, whether Kusumapura was Pataliputra, how far he was influenced by Greek astronomy, and whether 499 is the year of writing or a reference date." }
+  ],
+  "debates": [
+    "Was Kusumapura, where Aryabhata worked, Pataliputra or some other city?",
+    "Did Aryabhata come from the Ganga plain, from the Ashmaka country in the Deccan, or from Kerala?",
+    "How much did his methods owe to Greek astronomy, and how much were his own?",
+    "Does his statement that pi is 'approximate' show that he knew it could not be expressed exactly?",
+    "Did Aryabhata really believe the earth rotates, as his boat verse suggests, or did he mean something else, as some of his commentators argued?"
+  ],
+  "timeline": [
+    { "y": 476, "when": "476", "text": "Aryabhata is born, according to his own statement of his age." },
+    { "y": 499, "when": "499", "text": "He writes the Aryabhatiya at Kusumapura, aged twenty-three." },
+    { "y": 505, "when": "6th century", "text": "Varahamihira writes the Panchasiddhantika at Ujjain." },
+    { "y": 628, "when": "628", "text": "Brahmagupta writes the Brahmasphutasiddhanta, criticising Aryabhata." },
+    { "y": 629, "when": "629", "text": "Bhaskara I writes the oldest surviving commentary on the Aryabhatiya." },
+    { "y": 770, "when": "c. 770s", "text": "Sanskrit astronomy is translated into Arabic in Baghdad." },
+    { "y": 1030, "when": "c. 1030", "text": "Al-Biruni discusses Aryabhata in his book on India." },
+    { "y": 1500, "when": "c. 1500", "text": "Nilakantha Somayaji writes his commentary on the Aryabhatiya in Kerala." },
+    { "y": 1874, "when": "1874", "text": "Hendrik Kern publishes the first printed edition." },
+    { "y": 1975, "when": "1975", "text": "India's first satellite, Aryabhata, is launched." }
+  ],
+  "goSee": [
+    { "name": "Patna (ancient Pataliputra, Bihar)", "place": "pataliputra", "text": "The city where Aryabhata most likely worked; the Bihar Museum shows the history of Magadha." },
+    { "name": "Jantar Mantar, Ujjain (Madhya Pradesh)", "place": "ujjain", "text": "An eighteenth-century observatory in the city that was the reference meridian of Indian astronomy." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Kim Plofker, Mathematics in India (2009)" },
+    { "level": "start", "text": "George Gheverghese Joseph, The Crest of the Peacock: Non-European Roots of Mathematics (1991)" },
+    { "level": "deeper", "text": "David Pingree, Jyotihsastra: Astral and Mathematical Literature (1981)" },
+    { "level": "deeper", "text": "S. N. Sen and K. S. Shukla (eds), A History of Indian Astronomy (1985)" },
+    { "level": "primary", "text": "The Aryabhatiya of Aryabhata, translated by Walter Eugene Clark (1930)" },
+    { "level": "primary", "text": "K. S. Shukla and K. V. Sarma (eds and trans), Aryabhatiya of Aryabhata (1976)" }
+  ],
+  "related": ["nalanda-founded", "skandagupta-and-the-hunas", "toramana-and-mihirakula", "chandragupta-ii-and-the-satraps"],
+  "sources": [
+    { "title": "Aryabhata (Encyclopaedia Britannica)", "url": "https://www.britannica.com/biography/Aryabhata-I", "unverified": true },
+    { "title": "Aryabhata (MacTutor History of Mathematics, University of St Andrews)", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/", "unverified": true },
+    { "title": "Aryabhata (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aryabhata", "unverified": true },
+    { "title": "Aryabhatiya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aryabhatiya", "unverified": true },
+    { "title": "W. E. Clark, The Aryabhatiya of Aryabhata (library search, WorldCat)", "url": "https://search.worldcat.org/search?q=Aryabhatiya+of+Aryabhata+Clark", "unverified": true }
+  ]
+}

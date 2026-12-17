@@ -1,0 +1,153 @@
+{
+  "id": "crown-rule-begins",
+  "chapter": "ch11",
+  "y": 1858,
+  "when": "1858",
+  "title": "The Crown takes over from the Company",
+  "places": ["prayagraj", "calcutta", "delhi", "yangon"],
+  "regions": ["ganga", "east"],
+  "focus": { "year": 1858, "place": "prayagraj", "zoom": 5 },
+  "summary": "After the revolt of 1857, the British Parliament ended the rule of the East India Company. The Government of India Act of August 1858 placed India directly under the British Crown, governed from London by a Secretary of State and in India by a Governor-General who was now also called the Viceroy. On 1 November 1858 a proclamation in the name of Queen Victoria was read at Allahabad and across India. It promised no more annexations, respect for the princes, religious toleration and equal protection of the law. The period of the British Raj had begun.",
+  "background": [
+    "For a century the East India Company had been both a trading company and a ruler. After its victories at [[event:battle-of-plassey|Plassey]] in 1757 and [[event:battle-of-buxar|Buxar]] in 1764, it collected the revenue of Bengal, Bihar and Orissa, and by 1818 it was the strongest power in India. Its rule was never fully its own: from 1773 and 1784 the British Parliament passed acts that placed the Company under a Board of Control in London. Each time the Company's charter came up for renewal, Parliament cut its powers further. In 1833 it lost its last trade monopoly, and from 1853 entry to its civil service was by open competitive examination instead of by the directors' patronage.",
+    "By the 1850s many in Britain thought that a company should not govern millions of people. The [[event:revolt-of-1857|revolt of 1857]] made the question urgent. Sepoys in the Company's own army had risen, Delhi and Lucknow had been lost for months, and thousands had died on both sides. In Britain, critics blamed the Company's policies, such as the [[event:annexation-of-awadh|annexation of Awadh]] and the doctrine of lapse, and its failure to understand Indian opinion. The Company defended its record, but the government of Lord Palmerston, and then that of Lord Derby, prepared to take India under the Crown.",
+    "At the same time, the last Mughal emperor, Bahadur Shah Zafar, whom the rebels had made their leader, was put on trial by the British in Delhi in early 1858. He was found guilty and sent into exile in Rangoon in Burma, where he died in 1862. With him the line of the Mughal emperors, which had lasted since 1526, came to an end.",
+    "In India, the Governor-General was Lord Canning. He had been criticised in Britain for being too lenient, and was nicknamed 'Clemency Canning', because he tried to stop indiscriminate revenge against Indians during the suppression of the revolt."
+  ],
+  "story": [
+    {
+      "heading": "The debate in London",
+      "when": "early 1858",
+      "text": [
+        "In February 1858 Palmerston's government brought a bill into Parliament to transfer the government of India to the Crown. The Company sent a petition, said to have been drafted by John Stuart Mill, who worked in its London office, defending its rule and arguing that a government department would know less about India. Palmerston's government fell over an unrelated matter, and Lord Derby's government brought in its own bill.",
+        "After debate, Parliament passed the Government of India Act, and it received royal assent on 2 August 1858. The Company kept its existence as a company for some years, but it no longer governed anything."
+      ]
+    },
+    {
+      "heading": "The new system",
+      "when": "August 1858",
+      "text": [
+        "The Act gave all the Company's powers and territories to the Crown. In London a new minister, the Secretary of State for India, took over the work of the Company's directors and the Board of Control. He was a member of the British cabinet and answered to Parliament. Lord Stanley was the first. He was advised by a Council of India of fifteen members, most of them men who had served or lived in India.",
+        "In India, the Governor-General remained the head of government, with his council in Calcutta. Because he now also represented the monarch in dealings with the princely states, he was given the further title of Viceroy. Canning became the first Viceroy. The Company's armies, its civil service and its debts all passed to the Crown. No Indian had any say in these arrangements."
+      ]
+    },
+    {
+      "heading": "The Queen's proclamation",
+      "when": "1 November 1858",
+      "text": [
+        "On 1 November 1858 Canning held a durbar at Allahabad, where he read out a proclamation in the name of Queen Victoria. On the same day and in the following weeks it was read out in towns across India and printed in English and in Indian languages.",
+        "The proclamation announced that the Queen had taken over the government of India. It promised that all treaties made by the Company with the princes would be honoured, and that the government would not seek to extend its territories. It promised to respect the rights, dignity and honour of the princes as the Queen's own. It declared that the government would not interfere with the religious beliefs or worship of any of its subjects, and that all would enjoy the equal and impartial protection of the law. It said that Indians of any race or creed would be admitted to offices in the government service for which they were qualified by education, ability and integrity, and that ancient rights and customs would be respected when laws were made.",
+        "It also offered a pardon to rebels who laid down their arms by a set date, except those found guilty of murdering British subjects or of directly helping such killings, and those who had led the revolt."
+      ]
+    },
+    {
+      "heading": "A reply from Awadh",
+      "when": "late 1858",
+      "text": [
+        "Not everyone accepted the Queen's words. In Awadh, where fighting was still going on, a counter-proclamation was issued in the name of Begum Hazrat Mahal and her son Birjis Qadr. It warned people not to trust British promises, pointing to past annexations and broken treaties, and argued that the offers of pardon were meant to divide the rebels. By the end of 1858 most rebel forces had been defeated, and the Begum soon went into exile in Nepal."
+      ]
+    },
+    {
+      "heading": "Peace declared",
+      "when": "1859",
+      "text": [
+        "Fighting went on in central India and in parts of the Ganga plain into 1859. Tantia Tope, one of the last major rebel commanders, was captured and hanged in April 1859. Later that year the government formally declared that peace had been restored.",
+        "The army was then reorganised. A commission recommended that a larger share of the troops in India should be British, and that the artillery should be almost entirely in British hands. Regiments were mixed so that men of one caste or region would not dominate a unit. Over the next decades recruitment shifted towards Punjab, the northwest frontier and Nepal, from groups the British called 'martial races', and away from Awadh and Bihar, which had supplied many of the rebels."
+      ]
+    },
+    {
+      "heading": "Princes as allies",
+      "when": "1859–1862",
+      "text": [
+        "Most princely states had stayed loyal or neutral in 1857, and the British now treated them as pillars of their rule. The doctrine of lapse was given up. Between 1860 and 1862 Canning gave many rulers written assurances (sanads) that they could adopt heirs if they had no sons, so that their states would continue. Some loyal rulers were rewarded with land or honours. The princely states, more than five hundred of them, covering about two-fifths of the subcontinent, kept their own rulers under the 'paramountcy' of the Crown, with a British Resident or political agent at most courts."
+      ]
+    },
+    {
+      "heading": "New laws and councils",
+      "when": "1860–1862",
+      "text": [
+        "The early years of Crown rule saw a burst of lawmaking. The Indian Penal Code, first drafted in the 1830s by a commission led by Thomas Babington Macaulay, was enacted in 1860 and came into force in 1862. A Code of Criminal Procedure followed in 1861. The Indian High Courts Act of 1861 led to High Courts at Calcutta, Bombay and Madras in 1862, replacing the older Company and Crown courts.",
+        "The Indian Councils Act of 1861 added a few non-official members to the Viceroy's council when it made laws, and some of them were Indians, usually princes or great landholders nominated by the government. The councils of Bombay and Madras regained the power to make laws. These were small steps, and the councils had no elected members, but they were the starting point for later demands for representation."
+      ]
+    },
+    {
+      "heading": "The Company dissolved; an empress proclaimed",
+      "when": "1874–1877",
+      "text": [
+        "The East India Company lingered on as a body that paid dividends to its shareholders from Indian revenue. It was finally dissolved in 1874. In 1876 the British Parliament passed the Royal Titles Act, and on 1 January 1877 Viceroy Lytton held a great assemblage at Delhi at which Queen Victoria was proclaimed Empress of India (Kaiser-i-Hind). The assemblage took place while a severe famine was spreading in the Deccan and south India, a contrast that Indian critics pointed out at the time."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Queen Victoria", "role": "British monarch, 1837–1901", "text": "India was governed in her name from 1858, and she took the title Empress of India in 1876–1877. She never visited India. The proclamation of 1858 was issued in her name and was later quoted by Indian leaders to hold the government to its promises." },
+    { "name": "Lord Canning", "role": "Governor-General 1856–1862, first Viceroy", "text": "He led the government through the revolt and read the Queen's proclamation at Allahabad. He tried to restrain revenge after 1857, gave adoption sanads to the princes and restored many Awadh taluqdars to their estates." },
+    { "name": "Lord Stanley", "role": "first Secretary of State for India, 1858–1859", "text": "A Conservative politician who took charge of Indian affairs in London when the Company's directors lost their powers, at the head of the new India Office and the Council of India." },
+    { "name": "Bahadur Shah Zafar", "role": "last Mughal emperor, 1837–1857", "text": "Tried by the British in 1858 for his part in the revolt, he was exiled to Rangoon, where he died in 1862. His exile marked the formal end of the Mughal dynasty." },
+    { "name": "Satyendranath Tagore", "role": "civil servant, 1842–1923", "text": "In 1863 he became the first Indian to pass the competitive examination for the Indian Civil Service, held only in London. He was an elder brother of Rabindranath Tagore." }
+  ],
+  "aftermath": [
+    "Crown rule lasted until 1947. For ordinary people the change from Company to Crown was not sudden: the same officials, laws and taxes continued, and the same army, reorganised, kept order. What changed was the aim of government. The British became more cautious about reform of Indian social customs, more reliant on princes and landholders as allies, and more determined to keep firm military control. Historians often describe the years after 1858 as a time when British rule became more conservative and more openly racial in its outlook, with British and Indians living more separately.",
+    "The promises of the 1858 proclamation had a long life. Indian leaders of the later nineteenth century, such as Dadabhai Naoroji, quoted them again and again, especially the promise that Indians of any race or creed could hold office. They argued that the government was failing to keep its own word, since the civil service examination was held only in London and the age limit was set low. These arguments shaped the early demands of the [[event:indian-national-congress-founded|Indian National Congress]] after 1885.",
+    "The decision to keep the princely states also shaped modern India. More than five hundred states survived under the Crown until 1947, when they had to join India or Pakistan. Their integration, including the difficult cases of Hyderabad, Junagadh and Kashmir, was one of the first tasks of independent India (see [[event:independence-and-partition|Independence and Partition]]).",
+    "Economically, India was now tied more tightly to Britain. The Crown took on the Company's debts, including the cost of the revolt, and these were paid from Indian revenue. Railways, telegraphs, canals and ports grew fast, often with British capital whose returns were guaranteed by the Indian government. Critics later argued that this system drained wealth from India, while its defenders pointed to new infrastructure. The debate about the economic effects of British rule began in these decades."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "The proclamation was read at Allahabad. The middle Ganga plain, the heart of the revolt, saw the hardest repression and lost its place as the main recruiting ground of the army." },
+    { "r": "east", "text": "Calcutta remained the capital of British India until 1911. The new High Court and the University of Calcutta (founded 1857) made it the centre of a growing educated class." },
+    { "r": "northwest", "text": "Punjab, recently conquered, had stayed largely loyal in 1857. Under the Crown it became the main recruiting ground of the Indian Army, and canal colonies were opened there from the 1880s." },
+    { "r": "west", "text": "Bombay grew as a port and centre of cotton trade and industry. Its council regained law-making powers in 1861, and a High Court was set up there in 1862." },
+    { "r": "south", "text": "The Madras Presidency had seen little fighting in 1857. Its council regained law-making powers and its High Court opened in 1862. The great famine of 1876–1878 struck the south and the Deccan as Victoria was proclaimed Empress." },
+    { "r": "central", "text": "Gwalior, Indore and other states of central India kept their rulers. Fighting with rebel forces under Tantia Tope continued here into 1859." },
+    { "r": "deccan", "text": "The Nizam of Hyderabad, who had stayed loyal in 1857, remained the largest princely ruler, in alliance with the Crown." },
+    { "r": "himalaya", "text": "Nepal, which sent troops to help the British in 1857–1858, was rewarded in 1860 with the return of lands in the western Terai that it had lost in 1816." },
+    { "r": "seasia", "text": "Lower Burma, conquered by the Company in 1852, passed to the Crown as part of British India. The last Mughal emperor was exiled to Rangoon, where his grave can still be visited." },
+    { "r": "lanka", "text": "Ceylon was a separate Crown colony from 1802 and was never ruled by the Company or the government of India; the change of 1858 did not affect it directly." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The Government of India Act of 1858 and the text of the Queen's proclamation, printed in English and in Indian languages and widely reproduced." },
+    { "label": "evidence", "text": "Parliamentary debates, the Company's petition, official correspondence of Canning and the India Office, and the report on the reorganisation of the army." },
+    { "label": "evidence", "text": "Indian newspapers, petitions and speeches of the following decades, which show how Indians read and used the proclamation." },
+    { "label": "tradition", "text": "The popular memory of the proclamation as a kind of charter of rights for Indians, a view that later nationalists both used and questioned." },
+    { "label": "debated", "text": "How much changed in practice in 1858, and whether the new caution of British rule was a softening or a hardening of control." }
+  ],
+  "debates": [
+    "Was 1858 a real turning point, or only a change of name for a government that went on much as before?",
+    "Were the promises of the proclamation sincere, or mainly meant to calm India after the revolt? How far were they kept?",
+    "Did the decision to keep the princely states protect Indian traditions, or freeze in place rulers who depended on Britain and slowed political change?",
+    "How should the economic effects of Crown rule, from railways to the cost of debt and the army, be weighed?"
+  ],
+  "timeline": [
+    { "y": 1853, "when": "1853", "text": "Charter Act: the Company's civil service is opened to competitive examination." },
+    { "y": 1857, "when": "May 1857", "text": "The revolt begins at Meerut." },
+    { "y": 1858, "when": "early 1858", "text": "Bahadur Shah Zafar is tried in Delhi and later exiled to Rangoon." },
+    { "y": 1858, "when": "2 August 1858", "text": "The Government of India Act receives royal assent." },
+    { "y": 1858, "when": "1 November 1858", "text": "The Queen's proclamation is read at Allahabad." },
+    { "y": 1859, "when": "1859", "text": "Tantia Tope is captured and executed; peace is declared." },
+    { "y": 1860, "when": "1860", "text": "The Indian Penal Code is enacted." },
+    { "y": 1861, "when": "1861", "text": "The Indian Councils Act and the High Courts Act are passed." },
+    { "y": 1863, "when": "1863", "text": "Satyendranath Tagore becomes the first Indian to enter the Indian Civil Service." },
+    { "y": 1874, "when": "1874", "text": "The East India Company is dissolved." },
+    { "y": 1877, "when": "1 January 1877", "text": "Victoria is proclaimed Empress of India at Delhi." }
+  ],
+  "goSee": [
+    { "name": "Minto Park (Madan Mohan Malaviya Park), Prayagraj", "place": "prayagraj", "text": "A memorial marks the place where the Queen's proclamation was read in 1858." },
+    { "name": "Victoria Memorial, Kolkata", "place": "calcutta", "text": "A museum built in the early twentieth century in memory of Queen Victoria, with galleries on the history of Calcutta and of British rule." },
+    { "name": "Bahadur Shah Zafar's tomb (Yangon)", "place": "yangon", "text": "The grave of the last Mughal emperor, who died in exile in 1862, rediscovered in the twentieth century." },
+    { "name": "National Archives of India, New Delhi", "place": "delhi", "text": "The records of the Government of India from Company times onwards." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Sekhar Bandyopadhyay, From Plassey to Partition: A History of Modern India (2004)" },
+    { "level": "start", "text": "William Dalrymple, The Last Mughal: The Fall of a Dynasty, Delhi, 1857 (2006)" },
+    { "level": "deeper", "text": "Thomas R. Metcalf, The Aftermath of Revolt: India, 1857–1870 (1964)" },
+    { "level": "deeper", "text": "Thomas R. Metcalf, Ideologies of the Raj (1995)" },
+    { "level": "deeper", "text": "Barbara N. Ramusack, The Indian Princes and their States (2004)" },
+    { "level": "primary", "text": "The Queen's proclamation of 1858 and the Government of India Act 1858, reprinted in collections of constitutional documents of British India" }
+  ],
+  "related": ["revolt-of-1857", "annexation-of-awadh", "east-india-company-chartered", "indian-national-congress-founded", "independence-and-partition"],
+  "sources": [
+    { "title": "British raj (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/British-raj", "unverified": true },
+    { "title": "Government of India Act 1858 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1858", "unverified": true },
+    { "title": "British Raj (Wikipedia)", "url": "https://en.wikipedia.org/wiki/British_Raj", "unverified": true },
+    { "title": "Indian Councils Act 1861 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1861", "unverified": true }
+  ]
+}

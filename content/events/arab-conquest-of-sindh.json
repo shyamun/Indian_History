@@ -1,0 +1,147 @@
+{
+  "id": "arab-conquest-of-sindh",
+  "chapter": "ch04",
+  "y": 712,
+  "when": "711–712",
+  "title": "Muhammad bin Qasim conquers Sindh",
+  "places": ["debal", "multan", "hyderabad_sindh"],
+  "regions": ["northwest", "west"],
+  "focus": { "year": 712, "place": "debal", "zoom": 5.5 },
+  "summary": "In 711–712 an Arab army sent by al-Hajjaj ibn Yusuf, the Umayyad governor of Iraq, and led by his young relative Muhammad bin Qasim, marched through Makran and took the port of Debal at the mouth of the Indus. In the following months it crossed the river, defeated and killed King Dahir of Sindh, and took Brahmanabad, Aror and, by about 713, Multan. Sindh became a province of the caliphate. The conquest did not spread far east, but it brought Sindh into the Arabic-speaking world and opened a new chapter in the history of the subcontinent's northwest.",
+  "background": [
+    "Sindh is the lower valley of the Indus, from the delta on the Arabian Sea up to Multan in the south of today's Punjab. It was a land of irrigated fields, river towns and ports, and it lay between the Iranian plateau to the west and the deserts of Rajasthan to the east. Its ports traded with the Persian Gulf, the Arabian coast and western India.",
+    "In the early 7th century Sindh was ruled by a king named Chach, who, according to later tradition, had been a brahmana minister of the earlier Rai dynasty and took the throne after the last Rai king died. His son Dahir ruled from Aror (Alor), near today's Rohri. Sindh had a mixed population: Buddhist monasteries were still active in many towns, there were Shaiva and other Hindu temples, and pastoral and farming communities such as the Jats and the Meds lived along the river and the coast.",
+    "Arab Muslims had conquered the Sasanian empire of Iran in the 630s and 640s, and Arab governors now ruled from Iraq to the borders of Makran, the dry coastal land west of Sindh. Arab sources describe naval raids on Thane, Bharuch and Debal as early as the 630s, and several land expeditions into Makran and the hill country of Kikan (Qiqan) in the following decades. Some of these ended in defeat. By the end of the 7th century, much of Makran was under Arab control.",
+    "Under the Umayyad caliph al-Walid I (r. 705–715), Arab armies were advancing at both ends of their world, into Spain in the west and into Central Asia in the east. In the east the driving force was al-Hajjaj ibn Yusuf, the powerful governor of Iraq, who also oversaw the eastern provinces.",
+    "Arab writers give a specific reason for the attack on Sindh. Ships carrying gifts and Muslim women, the families of merchants who had died in Sri Lanka, were seized by pirates near Debal. When al-Hajjaj demanded their release, Dahir is said to have replied that he had no control over the pirates. Whether this story is the full reason or a justification written later is uncertain; control of the trade route and the ambitions of the Umayyad state were surely part of it."
+  ],
+  "story": [
+    {
+      "heading": "Two failed expeditions",
+      "when": "c. 708–710",
+      "text": [
+        "According to the 9th-century historian al-Baladhuri, al-Hajjaj first sent smaller forces against Debal. Their leaders, named as Ubaydullah and then Budail, were killed. Al-Hajjaj then prepared a much larger expedition and gave command to Muhammad bin Qasim, a young member of his own clan, the Thaqif. Later tradition says he was only about seventeen years old; his exact age is not certain.",
+        "The army gathered at Shiraz in Fars. Arab accounts describe a force of Syrian and Iraqi soldiers, cavalry and camel riders, with siege engines and supplies sent separately by sea to meet them on the coast. The numbers given in later sources vary and cannot be checked."
+      ]
+    },
+    {
+      "heading": "The siege of Debal",
+      "when": "711–712",
+      "text": [
+        "Muhammad bin Qasim marched along the coast through Makran and reached Debal, a port near the mouth of the Indus. The town had a large temple, which Arab writers call a 'budd' (a word they used for Buddhist and other image shrines), with a tall pole and banner above it. Al-Baladhuri says the Arabs used a great catapult, and that when its stones brought down the banner, the defenders lost heart. The town was stormed, many of its defenders were killed, and the Arabs settled a garrison and built a mosque there.",
+        "Where Debal was is not certain. Many archaeologists identify it with Banbhore, a ruined port on the Gharo creek east of Karachi. Excavations there since 1958 have found a walled town, a mosque, and Arabic inscriptions, one of which is reported to carry a date in the early 8th century. Other scholars place Debal elsewhere in the delta."
+      ]
+    },
+    {
+      "heading": "Up the Indus",
+      "when": "712",
+      "text": [
+        "From Debal the army moved north. The Chachnama, a Persian history written about five hundred years later, says that the town of Nerun, whose governor was a Buddhist, came to terms without a fight. Nerun is often placed at or near today's Hyderabad in Sindh, though this too is uncertain. Sehwan, further up the river, was taken after a short siege. Several local chiefs and communities made agreements with the invaders; others resisted.",
+        "The Chachnama gives many speeches and letters exchanged between Muhammad bin Qasim and al-Hajjaj, who is shown directing the campaign closely from Iraq. Whether these letters are real copies or later literary creations is debated."
+      ]
+    },
+    {
+      "heading": "The death of Dahir",
+      "when": "712",
+      "text": [
+        "Dahir gathered his army on the eastern bank of the Indus. The Arabs crossed the river, after some delay, on a bridge of boats. In the battle that followed, near a place called Rawar, Dahir fought from an elephant and was killed. Arab sources place the battle in the month of Ramadan of the Hijri year 93, which corresponds to the summer of 712.",
+        "The Chachnama says that Dahir's widow then defended the fort of Rawar, and that when it could no longer hold out, the women of the fort burned themselves to avoid capture. This story fits a pattern found in later Rajput traditions, and it cannot be confirmed from other sources."
+      ]
+    },
+    {
+      "heading": "Brahmanabad and the terms of rule",
+      "when": "712",
+      "text": [
+        "The army then took Brahmanabad, an important city in central Sindh, after a siege. Dahir's son Jaisiah escaped and continued to resist for some years. Here the conquerors had to decide how to govern a land whose people were not Muslims.",
+        "Al-Baladhuri reports that Muhammad bin Qasim, with al-Hajjaj's approval, allowed the people of Brahmanabad to keep their temples, which were treated like the churches of Christians and the fire temples of Zoroastrians. They were to pay a tax called jizya, and in return they were protected. Brahmanas were allowed to continue collecting their dues, and local officials were kept in their posts. This arrangement, often called the 'Brahmanabad settlement', became a model for Arab rule in Sindh. At the same time, the sources describe killings of defenders, the capture of many prisoners, and the sending of slaves and treasure to Iraq."
+      ]
+    },
+    {
+      "heading": "Aror and Multan",
+      "when": "712–713",
+      "text": [
+        "Aror, Dahir's capital, surrendered after a siege. The army then moved north along the river to Multan, a rich city famous for its sun temple, to which pilgrims brought offerings. Multan held out for some time before it fell, probably in 713. According to al-Baladhuri, the conquerors found great wealth there. The temple was not destroyed; later Arab governors kept it, and Arab writers of the 9th and 10th centuries describe it still standing and still visited by pilgrims.",
+        "With Multan, the Arabs held the whole lower and middle Indus valley. Muhammad bin Qasim is said to have prepared further campaigns, towards Kannauj in the east and the land of the Gurjaras, but these did not happen."
+      ]
+    },
+    {
+      "heading": "Recall and death",
+      "when": "714–715",
+      "text": [
+        "In 714 al-Hajjaj died, and in 715 the caliph al-Walid died too. The new caliph, Sulayman, was hostile to al-Hajjaj and his family. Muhammad bin Qasim was recalled, imprisoned in Iraq, and died there, probably in 715. Al-Baladhuri says he was tortured to death at Wasit by a governor who had a feud with al-Hajjaj's family.",
+        "The Chachnama tells a different story: that two daughters of Dahir, sent to the caliph's court, falsely accused Muhammad bin Qasim of having dishonoured them, and that the caliph ordered him to be sewn into a raw hide, in which he died. This tale is not found in the earlier Arabic sources and is usually treated as a later legend."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Muhammad bin Qasim", "role": "Arab commander, c. 695–715", "text": "A young member of al-Hajjaj's clan, the Thaqif, from Ta'if in Arabia. He led the conquest of Sindh in 711–713 and set up its first Arab administration, then was recalled and died in prison in Iraq after a change of caliph." },
+    { "name": "Dahir", "role": "king of Sindh, died 712", "text": "Son of Chach, ruling from Aror. Arab sources blame him for not punishing the pirates of Debal. He was killed in battle near Rawar in 712. In modern Sindh he is remembered by many as a defender of his land." },
+    { "name": "Al-Hajjaj ibn Yusuf", "role": "Umayyad governor of Iraq, died 714", "text": "The most powerful official in the eastern caliphate. He planned the Sindh campaign, chose its commander, and according to the sources directed it closely from Iraq by letter." },
+    { "name": "Jaisiah", "role": "son of Dahir", "text": "Escaped from Brahmanabad and resisted the Arabs for some years. Al-Baladhuri says he later accepted Islam for a time and was killed in a later conflict; the details are uncertain." },
+    { "name": "Ali Kufi", "role": "author of the Chachnama, c. 1216", "text": "Wrote the Persian Chachnama at Uch, saying he had translated it from an older Arabic book. It is the fullest account of the conquest, but it was written about five centuries after the events." }
+  ],
+  "aftermath": [
+    "Sindh became a province of the Umayyad and then the Abbasid caliphate. Its governors tried to push further east. Under Junayd ibn Abd al-Rahman in the 720s, Arab forces raided towns in Gujarat, Rajasthan and Malwa, and al-Baladhuri names places as far as Ujjain. These raids were turned back. A copper-plate grant from Navsari in Gujarat, dated 739, records that Avanijanashraya Pulakeshin, a Chalukya prince governing the Gujarat coast for his overlord at Badami, defeated the 'Tajikas' (Arabs) after they had attacked several kingdoms. A later inscription of the Gurjara-Pratiharas credits their founder Nagabhata I with crushing the armies of a powerful foreign king. For the next three centuries, the Arab domain stayed in the Indus valley.",
+    "A new capital, al-Mansura, was founded near Brahmanabad, according to al-Baladhuri by Muhammad bin Qasim's son Amr. In the 9th century, as the caliphs' power weakened, Sindh split into two local Arab states: one ruled from al-Mansura, the other from Multan. In the 10th century Multan came under rulers of the Ismaili branch of Islam. Both were conquered by Mahmud of Ghazni in the early 11th century.",
+    "Islam spread in Sindh slowly, over centuries, through settlers, traders, Sufi teachers and local conversions, not in one stroke. Buddhist monasteries declined during these centuries, though historians debate how much this was caused by the conquest and how much by older trends. Many Hindu communities and temples survived under Arab rule.",
+    "Sindh also became a bridge. Arab geographers wrote about the Indus valley and the kingdoms beyond it. Scholars and physicians travelled between India and Baghdad, and Arabic writers say that an Indian astronomical work reached the Abbasid court in the 770s with a visitor from Sindh, where it was translated into Arabic. Indian numerals and methods of calculation spread west through such contacts.",
+    "In later memory, the conquest became a story told in many ways: as the first arrival of Islam in the subcontinent (although Arab traders had already been settled on the Malabar coast and elsewhere), as a heroic conquest, or as a foreign invasion resisted by Dahir. All these versions draw on the same few sources, especially the Chachnama."
+  ],
+  "acrossRegions": [
+    { "r": "northwest", "text": "The lower and middle Indus valley, from Debal to Multan, became a province of the caliphate. Mosques were built in its towns, and Arab garrisons settled among the local people." },
+    { "r": "west", "text": "Arab raids from Sindh reached Gujarat and Rajasthan in the 720s and 730s. The Chalukya governor of the Gujarat coast defeated one such raid at Navsari, as his grant of 739 records." },
+    { "r": "central", "text": "Arab sources name Ujjain among the targets of raids in the 720s. Kings of Malwa and Rajasthan, including the early Gurjara-Pratiharas, turned them back." },
+    { "r": "deccan", "text": "The Chalukyas of Badami claimed credit for stopping the Arabs, through the success of their governor in Gujarat. The Rashtrakutas, who replaced them, later kept friendly trade ties with the Arab world." },
+    { "r": "ganga", "text": "Kannauj, ruled by Yashovarman, was far from the fighting. Arab plans to march there were never carried out." },
+    { "r": "south", "text": "Arab and Persian traders had long visited the Malabar and Coromandel coasts peacefully. Their communities grew in the following centuries, quite separately from the conquest of Sindh." },
+    { "r": "lanka", "text": "Arab writers link the war to ships sent from Sri Lanka, which they call the Island of Rubies, carrying the families of Muslim merchants who had died there." },
+    { "r": "iran", "text": "The army marched from Shiraz in Fars through Makran. Iran had been under Arab rule since the 640s, and its roads, soldiers and officials made the campaign possible." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Al-Baladhuri's Futuh al-Buldan (Conquests of the Lands), written in Iraq in the 9th century, about 150 years after the events: the earliest detailed Arabic account, short and fairly matter-of-fact." },
+    { "label": "evidence", "text": "Excavations at Banbhore near Karachi, often identified with Debal: town walls, houses, a mosque and early Arabic inscriptions." },
+    { "label": "evidence", "text": "Indian inscriptions that mention the Arabs, such as the Navsari copper-plate grant of 739 and the later Gwalior inscription of the Gurjara-Pratihara king Mihira Bhoja." },
+    { "label": "tradition", "text": "The Chachnama, a Persian history written about 1216 at Uch, which says it translates an earlier Arabic work. Its speeches, letters, and stories about Dahir's family are probably partly literary." },
+    { "label": "tradition", "text": "Later stories of Dahir's daughters and of Muhammad bin Qasim's death sewn in a hide, which are not in the earlier Arabic sources." },
+    { "label": "debated", "text": "The site of Debal, the reasons for the attack, and how much the Chachnama can be trusted as history." }
+  ],
+  "debates": [
+    "Was the seizure of ships near Debal the real reason for the war, or a justification for a campaign that the Umayyad state wanted anyway?",
+    "How reliable is the Chachnama? Some historians read it as a source that preserves older Arabic material; others, such as Manan Ahmed Asif, read it mainly as a 13th-century work about kingship and politics.",
+    "Was Debal at Banbhore, or somewhere else in the Indus delta?",
+    "Why did some Buddhist and local communities make terms with the invaders: dislike of Dahir's rule, the protection of trade, or simple prudence?",
+    "Why did Arab rule stop at the edge of Sindh: the strength of the kingdoms to the east, the distance from Iraq, or the political troubles of the caliphate?"
+  ],
+  "timeline": [
+    { "y": 636, "when": "c. 636", "text": "Early Arab naval raids on Thane, Bharuch and Debal, according to later Arab historians." },
+    { "y": 705, "when": "705", "text": "Al-Walid I becomes Umayyad caliph; al-Hajjaj governs Iraq and the east." },
+    { "y": 711, "when": "711–712", "text": "Muhammad bin Qasim marches through Makran and takes Debal." },
+    { "y": 712, "when": "712", "text": "Dahir is killed in battle near Rawar; Brahmanabad and Aror fall." },
+    { "y": 713, "when": "c. 713", "text": "Multan is taken." },
+    { "y": 715, "when": "715", "text": "After the deaths of al-Hajjaj and al-Walid, Muhammad bin Qasim is recalled and dies in prison in Iraq." },
+    { "y": 739, "when": "739", "text": "The Navsari grant records the defeat of an Arab raid in Gujarat." },
+    { "y": 855, "when": "9th century", "text": "Sindh splits into Arab states centred on al-Mansura and Multan." },
+    { "y": 1216, "when": "c. 1216", "text": "The Chachnama is written in Persian at Uch." }
+  ],
+  "goSee": [
+    { "name": "Banbhore (near Karachi, Sindh)", "place": "debal", "text": "The ruins of a walled port, often identified with Debal, with the remains of one of the earliest mosques in South Asia." },
+    { "name": "Multan (Punjab, Pakistan)", "place": "multan", "text": "One of the oldest cities of the region, later famous for its Sufi shrines; nothing is left above ground of the old sun temple." },
+    { "name": "National Museum of Pakistan, Karachi", "text": "Finds from Banbhore and other sites of early Sindh." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "John Keay, India: A History (2000)" },
+    { "level": "start", "text": "Romila Thapar, The Penguin History of Early India: From the Origins to AD 1300 (2002)" },
+    { "level": "deeper", "text": "Manan Ahmed Asif, A Book of Conquest: The Chachnama and Muslim Origins in South Asia (2016)" },
+    { "level": "deeper", "text": "Derryl N. MacLean, Religion and Society in Arab Sind (1989)" },
+    { "level": "deeper", "text": "André Wink, Al-Hind: The Making of the Indo-Islamic World, Volume 1 (1990)" },
+    { "level": "primary", "text": "The Chachnamah, an Ancient History of Sind, translated by Mirza Kalichbeg Fredunbeg (1900); and al-Baladhuri, The Origins of the Islamic State, translated by P. K. Hitti and F. C. Murgotten (1916–1924)" }
+  ],
+  "related": ["pallavas-take-badami", "chalukyas-take-kanchipuram", "mihira-bhoja", "mahmud-of-ghazni-raids"],
+  "sources": [
+    { "title": "Muhammad ibn Qasim (Encyclopaedia Britannica)", "url": "https://www.britannica.com/biography/Muhammad-ibn-Qasim", "unverified": true },
+    { "title": "Muhammad ibn al-Qasim (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim", "unverified": true },
+    { "title": "Umayyad campaigns in India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Umayyad_campaigns_in_India", "unverified": true },
+    { "title": "Chach Nama (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chach_Nama", "unverified": true },
+    { "title": "Banbhore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Banbhore", "unverified": true }
+  ]
+}

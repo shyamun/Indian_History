@@ -1,0 +1,134 @@
+{
+  "id": "second-battle-of-panipat",
+  "chapter": "ch08",
+  "y": 1556,
+  "when": "1556",
+  "title": "Akbar's forces win the second battle of Panipat",
+  "places": ["panipat", "delhi", "agra"],
+  "regions": ["ganga", "northwest", "east"],
+  "focus": { "year": 1556, "place": "panipat", "zoom": 6 },
+  "summary": "On 5 November 1556, thirty years after Babur's victory, a second battle was fought at Panipat. On one side was the Mughal army of the thirteen-year-old Akbar, led by his guardian Bairam Khan. On the other was Hemu, a commander of humble origins who had risen to lead the armies of the Sur dynasty, had just taken Agra and Delhi, and had taken the title Raja Vikramaditya. Hemu's elephants were close to winning when an arrow struck him in the eye. His army broke, and he was captured and killed. The victory settled the Mughals in north India for good.",
+  "background": [
+    "In July 1555 Humayun had returned from exile and retaken Delhi from the Sur Afghans, who had ruled north India since [[event:sher-shah-suri|Sher Shah]] drove him out in 1540. But Mughal control was thin. It covered Delhi, Agra and the Punjab, and even there the countryside was unsettled. Several members of the Sur family still claimed the throne: Sikandar Shah in the Punjab hills, Ibrahim Shah in the Doab, and Muhammad Adil Shah in the east, with his base at Chunar.",
+    "In January 1556 Humayun fell down the steep stairs of his library in Delhi's Purana Qila and died a few days later. His son Akbar, born in 1542 during his father's exile, was then in the Punjab with his guardian Bairam Khan, campaigning against Sikandar Shah Sur. On 14 February 1556, at Kalanaur near Gurdaspur, Akbar was enthroned on a simple brick platform. He was thirteen. Bairam Khan, a Turkman noble who had shared Humayun's exile in Iran, became regent in all but name.",
+    "On the Afghan side, the real power behind Adil Shah was his minister and general, Hemu (Hemachandra). Hemu came from a Hindu family of modest means, traditionally linked with Rewari in today's Haryana; some accounts say he began as a trader, perhaps in saltpetre. Under Sher Shah's son Islam Shah he rose to be superintendent of the markets, and under Adil Shah he became chief minister and commander of the army. Adil Shah himself, by the accounts of both Mughal and Afghan historians, cared little for government and left its business to Hemu. Afghan and Mughal historians alike agree that he was an able general. Later writers say that he won more than twenty battles against Adil Shah's Afghan rivals.",
+    "When Hemu heard of Humayun's death, he was in the east. He saw a chance to drive the Mughals out of India before the young king could gather strength."
+  ],
+  "story": [
+    {
+      "heading": "Hemu marches west",
+      "when": "autumn 1556",
+      "text": [
+        "Hemu led a large army, with many elephants and guns, west along the Ganga. Mughal commanders in the towns of the Doab fell back before him, and garrisons that had held small towns for the Mughals either fled or went over to his side. The Mughal governor of Agra abandoned the city without a serious fight, and Hemu took it, with its treasure.",
+        "He then marched on Delhi. Its Mughal governor, Tardi Beg Khan, gathered the nearby commanders and gave battle at Tughlaqabad, just south of the city, in early October 1556. Hemu won. Tardi Beg fled to join Akbar and Bairam Khan in the Punjab, and Hemu entered Delhi."
+      ]
+    },
+    {
+      "heading": "Raja Vikramaditya",
+      "when": "October 1556",
+      "text": [
+        "In Delhi, according to several accounts, Hemu took the title Raja Vikramaditya (or Vikramajit), the name of a legendary king of ancient India, and ruled in his own name. He is said to have rewarded his Afghan officers generously to keep their loyalty. Whether he formally broke with his master Adil Shah, who remained in the east, is not clear from the sources, and historians differ on how far he acted as an independent king. Either way, for about a month he was the most powerful ruler in north India."
+      ]
+    },
+    {
+      "heading": "The Mughal council",
+      "when": "October 1556",
+      "text": [
+        "The news of the loss of Delhi reached Akbar's camp in the Punjab. Many Mughal nobles advised a retreat to Kabul, where they would be safe, to return later with a larger army. Bairam Khan argued for marching at once to fight, and Akbar supported him. Bairam Khan's argument was that retreat would mean giving up Hindustan, perhaps for good, as had happened in 1540. The decision was risky: the Mughal army was smaller, and many of its men were demoralised.",
+        "When Tardi Beg Khan reached the camp, Bairam Khan had him put to death for abandoning Delhi. Mughal historians say Bairam acted while Akbar was away, and that the boy king was later told it had been necessary. The execution removed a rival of Bairam's, and also warned the other commanders that retreat would not be forgiven."
+      ]
+    },
+    {
+      "heading": "The lost guns",
+      "when": "early November 1556",
+      "text": [
+        "The two armies moved towards each other along the road between Delhi and the Punjab, and both came to the plain of Panipat, where Babur had won in 1526. A few days before the battle, Hemu's artillery train, which was moving ahead with a small guard, was attacked by the Mughal advance guard under Ali Quli Khan Shaibani and captured. This loss weakened Hemu badly, but he still had a larger army, and above all a large force of war elephants. Without his guns, he would have to rely on his elephants and his cavalry. Mughal sources speak of about 1,500 elephants, a number that may be inflated."
+      ]
+    },
+    {
+      "heading": "The battle",
+      "when": "5 November 1556",
+      "text": [
+        "Akbar and Bairam Khan stayed some distance behind the lines, as was usual to keep the young king safe, while experienced commanders led the Mughal army. Hemu himself led his army from the back of an elephant, named Hawai in the sources. His elephants and cavalry charged and broke both Mughal wings, and for a time the battle seemed to be going his way. The Mughal horsemen kept moving, shooting arrows at the elephants and their drivers and cutting at their legs. The fighting was fierce, and for some hours the result was in doubt.",
+        "Then an arrow struck Hemu in the eye. He fell back senseless in his howdah. When his men saw that their commander had fallen, the army lost heart and began to flee. Without a leader, the elephants and soldiers scattered, and the Mughals won the field."
+      ]
+    },
+    {
+      "heading": "The death of Hemu",
+      "when": "5 November 1556",
+      "text": [
+        "Hemu's elephant was led away by its driver and captured by a Mughal officer, Shah Quli Khan Mahram. The wounded Hemu was brought before Akbar and Bairam Khan. What happened next is told in different ways. Abul Fazl, Akbar's official historian, says that Bairam Khan urged Akbar to kill Hemu with his own sword and so earn the title of ghazi (warrior for the faith), but that Akbar refused to strike a helpless prisoner, and Bairam killed Hemu himself. Some other writers say that Akbar did strike, at Bairam's urging. Abul Fazl wrote many years later and wished to show Akbar as merciful, so the matter remains uncertain.",
+        "Hemu's head was sent to Kabul and his body displayed at a gate of Delhi. According to the historian Badauni, a tower of the heads of the dead was built on the battlefield, as was the grim custom of the time. Accounts also say that Hemu's elderly father was later captured and killed when he refused to convert. On the day after the battle the Mughal army entered Delhi, and Akbar followed soon after. Hemu's family and treasure had been sent away from Delhi towards Mewat, to the southwest; Mughal troops pursued them, and much of the treasure was captured."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Akbar", "role": "Mughal emperor, r. 1556–1605", "text": "Son of Humayun, enthroned at thirteen at Kalanaur. He watched the battle from the rear. In later years he built a large empire on alliances, a measured land revenue and open debate among faiths." },
+    { "name": "Hemu (Hemachandra, Raja Vikramaditya)", "role": "general and minister of the Sur dynasty, died 1556", "text": "A commander of humble origins who rose to lead the Afghan armies of Adil Shah Sur, took Agra and Delhi in 1556 and assumed a royal title. He was captured at Panipat after an arrow wounded him, and killed." },
+    { "name": "Bairam Khan", "role": "regent of Akbar, died 1561", "text": "A Turkman noble and poet who had shared Humayun's exile. He chose to fight at Panipat and governed for Akbar until 1560. Dismissed by Akbar, he was killed on his way to Mecca in 1561." },
+    { "name": "Ali Quli Khan Shaibani (Khan Zaman)", "role": "Mughal commander", "text": "Led the advance guard that captured Hemu's guns before the battle, and fought at Panipat. He later rebelled against Akbar and was killed in 1567." },
+    { "name": "Muhammad Adil Shah Sur", "role": "Sur claimant, died 1557", "text": "The Afghan king whom Hemu served. He stayed in the east during the campaign and was killed in a battle in Bengal the next year." }
+  ],
+  "aftermath": [
+    "Panipat did not end all fighting, but it decided who would rule north India. In 1557 Sikandar Shah Sur surrendered at Mankot in the Punjab hills, and Adil Shah was killed fighting in Bengal. The Sur family's claims came to an end. Unlike in 1526, there was now no other army in the north able to challenge the Mughals at once.",
+    "For four years Bairam Khan governed for Akbar. Mughal power spread to Gwalior, Ajmer and Jaunpur. In 1560 Akbar, now eighteen, took power into his own hands and dismissed Bairam Khan, who was killed at Patan in Gujarat in 1561 on his way to Mecca. Akbar then built the empire that his grandfather and father had not been able to secure. He made marriage alliances and partnerships with Rajput rulers, beginning with Amber in 1562, conquered Malwa, Gujarat, Bengal, Kashmir and much of the Deccan, and, with Raja Todar Mal, built a system of land revenue that drew on Sher Shah's work. At Fatehpur Sikri and in his later years he held discussions among scholars of many faiths.",
+    "In Delhi, the great tomb of Humayun was built during the 1560s, the first of the large garden tombs that would lead to the Taj Mahal. Agra's fort was rebuilt from 1565. The Mughal state that came out of Panipat would last, in strength, for another century and a half.",
+    "Hemu has been remembered in different ways. Mughal historians called him a usurper and spoke of him with contempt, though they admitted his courage and skill. In modern times, especially in Haryana and in Rewari, he has been remembered as a Hindu who ruled Delhi, if briefly. Historians point out that he rose in the service of Afghan Muslim rulers and that most of his army was Afghan, so his story fits poorly into later ideas of religious struggle. It is a story of a gifted man who rose through ability in a time of civil war. Panipat itself would see a third great battle in 1761."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "Agra and Delhi changed hands twice in a few weeks. After Panipat, the Doab and the cities of the Ganga plain became the core of Akbar's empire." },
+    { "r": "northwest", "text": "The Punjab was the Mughal base: Akbar was enthroned at Kalanaur, and Sikandar Shah Sur held out in the Siwalik hills until 1557. Kabul, held for the young emperor, was the fallback that many nobles wanted." },
+    { "r": "east", "text": "Adil Shah Sur held the east from Chunar, and Bengal had its own Afghan rulers. Bihar and Bengal remained outside Mughal rule until the 1570s." },
+    { "r": "west", "text": "The Rajput kingdoms were independent. From 1562 Akbar began alliances with Amber and other houses, but Mewar, under Udai Singh and later Rana Pratap, resisted." },
+    { "r": "central", "text": "Malwa was ruled by Baz Bahadur, remembered for his music and for his love of Rupmati. Mughal armies took Malwa in 1561." },
+    { "r": "deccan", "text": "The Deccan sultanates and Vijayanagara were busy with their own rivalries, which led to the battle of Talikota in 1565, nine years after Panipat." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The Akbarnama of Abul Fazl, Akbar's official history, completed in the 1590s, which describes the campaign, the battle and Hemu's death in detail and in Akbar's favour." },
+    { "label": "evidence", "text": "Other histories of Akbar's reign: Nizamuddin Ahmad's Tabaqat-i Akbari and Badauni's Muntakhab-ut-Tawarikh, the latter often critical of Akbar's later policies." },
+    { "label": "evidence", "text": "Afghan histories written in the late 1500s and 1600s, such as that of Ahmad Yadgar, which give details from the Sur side." },
+    { "label": "tradition", "text": "Stories about Hemu's early life as a trader in Rewari, and later memories of him in Haryana." },
+    { "label": "debated", "text": "Whether Akbar himself struck Hemu, and whether Hemu declared himself an independent king or ruled for Adil Shah." },
+    { "label": "debated", "text": "The size of the two armies and the number of elephants." }
+  ],
+  "debates": [
+    "Did Hemu proclaim himself king in his own right, or did he still act as Adil Shah's minister while using a royal title?",
+    "Who killed Hemu: Bairam Khan, as Abul Fazl says, or Akbar, as some other writers say?",
+    "Was the Mughal victory mainly luck, the arrow that struck Hemu, or the result of the earlier capture of his guns and of better Mughal tactics?",
+    "How should Hemu be remembered: as a usurper, as Mughal writers saw him, or as a capable general and ruler cut short?"
+  ],
+  "timeline": [
+    { "y": 1540, "when": "1540", "text": "Sher Shah drives Humayun out of India." },
+    { "y": 1545, "when": "1545", "text": "Sher Shah dies; under his son Islam Shah, Hemu begins to rise." },
+    { "y": 1555, "when": "July 1555", "text": "Humayun retakes Delhi." },
+    { "y": 1556, "when": "January 1556", "text": "Humayun dies in Delhi." },
+    { "y": 1556, "when": "14 February 1556", "text": "Akbar is enthroned at Kalanaur." },
+    { "y": 1556, "when": "October 1556", "text": "Hemu takes Agra, defeats Tardi Beg at Tughlaqabad and enters Delhi." },
+    { "y": 1556, "when": "5 November 1556", "text": "Second battle of Panipat; Hemu is captured and killed." },
+    { "y": 1557, "when": "1557", "text": "Sikandar Shah Sur surrenders; Adil Shah is killed in Bengal." },
+    { "y": 1560, "when": "1560", "text": "Akbar takes power from Bairam Khan." },
+    { "y": 1562, "when": "1562", "text": "Akbar's alliance with the ruling house of Amber." }
+  ],
+  "goSee": [
+    { "name": "Panipat (Haryana)", "place": "panipat", "text": "The town that gave its name to three battles, with Babur's Kabuli Bagh mosque, the tomb of Ibrahim Lodi, and a museum on the battles of Panipat." },
+    { "name": "Humayun's Tomb (Delhi)", "place": "delhi", "text": "The garden tomb of Akbar's father, built in the 1560s, a UNESCO World Heritage Site." },
+    { "name": "Purana Qila (Delhi)", "place": "delhi", "text": "The citadel with the Sher Mandal, where Humayun fell in January 1556, setting these events in motion." },
+    { "name": "Takht-i Akbari, Kalanaur (Gurdaspur, Punjab)", "text": "The platform on which Akbar was enthroned in February 1556." },
+    { "name": "Agra Fort", "place": "agra", "text": "Rebuilt by Akbar from 1565, the first great fortress of his reign." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Ira Mukhoty, Akbar: The Great Mughal (2020)" },
+    { "level": "start", "text": "John F. Richards, The Mughal Empire (The New Cambridge History of India, 1993)" },
+    { "level": "deeper", "text": "Abul Fazl, The Akbarnama, translated by H. Beveridge (3 volumes, 1897–1921)" },
+    { "level": "deeper", "text": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part Two (1999)" }
+  ],
+  "related": ["first-battle-of-panipat", "sher-shah-suri", "third-battle-of-panipat", "battle-of-talikota", "battle-of-haldighati"],
+  "sources": [
+    { "title": "Battles of Panipat (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/Battles-of-Panipat", "unverified": true },
+    { "title": "Akbar (Encyclopaedia Britannica)", "url": "https://www.britannica.com/biography/Akbar", "unverified": true },
+    { "title": "Humayun's Tomb, Delhi (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/232", "unverified": true },
+    { "title": "Second Battle of Panipat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat", "unverified": true },
+    { "title": "Hemu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hemu", "unverified": true },
+    { "title": "Bairam Khan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bairam_Khan", "unverified": true }
+  ]
+}

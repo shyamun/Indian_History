@@ -4,12 +4,16 @@ import { renderAbout } from './about.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
 import { renderEvent } from './event.js';
+import { renderRegion } from './region.js';
+import { renderState, renderStateList } from './state.js';
 import { chapterForYear, loadData } from './data.js';
 import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './i18n.js';
 import { initLayout, layoutMode } from './layout.js';
-import { closePopup, flyToPlace, initMap, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
+import { closePopup, flyToPlace, initMap, relabelPlaces, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
 import { renderBrief, resetBrief } from './panel.js';
+import { initReader, remember } from './reader.js';
 import { initReport } from './report.js';
+import { initSearch, resetSearch } from './search.js';
 import { buildBands, initTimebar, setTimebarYear, stop as stopPlaying } from './timebar.js';
 import { closeTimelinePopup, renderTimeline } from './timeline.js';
 import { clamp, debounce, normYear } from './util.js';
@@ -62,7 +66,7 @@ function showView(name) {
   state.view = name;
   document.body.dataset.view = name;
   document.querySelectorAll('main > .view').forEach((v) => { v.hidden = v.dataset.view !== name; });
-  const navName = name === 'chapter' || name === 'event' ? 'chapters' : name;
+  const navName = name === 'chapter' || name === 'event' || name === 'region' || name === 'state' ? 'chapters' : name;
   document.querySelectorAll('.topnav a, .bottomnav a').forEach((a) => {
     const on = a.dataset.view === navName;
     a.classList.toggle('active', on);
@@ -91,12 +95,28 @@ function route() {
   } else if (view === 'chapter') {
     showView('chapter');
     const ch = renderChapter($('view-chapter'), parts[1]);
+    remember('chapter', ch.id);
     document.title = `${chapterField(ch, 'title').text} · Itihāsa`;
   } else if (view === 'event') {
     showView('event');
     renderEvent($('view-event'), parts[1]).then((title) => {
+      if (title) remember('event', parts[1]);
       if (title && state.view === 'event') document.title = `${title} · Itihāsa`;
     });
+  } else if (view === 'region') {
+    showView('region');
+    const name = renderRegion($('view-region'), parts[1]);
+    document.title = `${name || t('ui.region.kicker')} · Itihāsa`;
+  } else if (view === 'state') {
+    showView('state');
+    if (parts[1]) {
+      renderState($('view-state'), parts[1], params.get('place')).then((name) => {
+        if (state.view === 'state') document.title = `${name || t('ui.state.title')} · Itihāsa`;
+      });
+    } else {
+      renderStateList($('view-state'));
+      document.title = `${t('ui.state.title')} · Itihāsa`;
+    }
   } else if (view === 'timeline') {
     showView('timeline');
     renderTimeline($('view-timeline'), { year: state.year, phone: isPhone() });
@@ -128,6 +148,10 @@ function currentContext() {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return `Chapter page · ${id}`;
   }
+  if (state.view === 'region' || state.view === 'state') {
+    const id = (location.hash.split('/')[2] || '').split('?')[0];
+    return `${state.view === 'region' ? 'Region' : 'State'} page · ${id}`;
+  }
   if (state.view === 'event') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return `Event page · ${id}`;
@@ -150,6 +174,8 @@ function initDisclaimer() {
 function bindEvents() {
   $('lang-select').addEventListener('change', async (e) => {
     await loadLanguage(e.target.value);
+    relabelPlaces();
+    resetSearch();
     applyStatic();
     buildBands();
     resetBrief();
@@ -212,6 +238,8 @@ async function boot() {
   state.dataReady = true;
   initTimebar(setYear);
   initReport(currentContext);
+  initSearch();
+  initReader();
   bindEvents();
   window.addEventListener('hashchange', route);
   route();

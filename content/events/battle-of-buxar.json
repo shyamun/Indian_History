@@ -1,0 +1,319 @@
+{
+  "id": "battle-of-buxar",
+  "chapter": "ch09",
+  "y": 1764,
+  "when": "1764",
+  "title": "The battle of Buxar",
+  "places": [
+    "buxar",
+    "pataliputra",
+    "murshidabad",
+    "calcutta",
+    "prayagraj",
+    "plassey",
+    "delhi"
+  ],
+  "regions": [
+    "east",
+    "ganga"
+  ],
+  "focus": {
+    "year": 1764,
+    "place": "buxar",
+    "zoom": 6
+  },
+  "summary": "On 22 October 1764, at Buxar on the Ganga in western Bihar, a small East India Company army under Major Hector Munro defeated the combined forces of Mir Qasim, the deposed Nawab of Bengal, Shuja-ud-daula, the Nawab of Awadh, and the Mughal emperor Shah Alam II. Unlike Plassey seven years earlier, Buxar was a hard-fought battle between real armies. Its result was decisive. In 1765, by the treaties of Allahabad, the emperor granted the Company the diwani of Bengal, Bihar and Orissa, the right to collect their revenue. A trading company had become the government of India's richest province.",
+  "background": [
+    "After the [[event:battle-of-plassey|battle of Plassey]] in 1757 the East India Company placed Mir Jafar on the throne of Bengal. He paid the Company and its officers huge sums and soon ran out of money. In 1760 the Company replaced him with his son-in-law, Mir Qasim, who gave the Company the revenue of the districts of Burdwan, Midnapore and Chittagong in return.",
+    "Mir Qasim was an able ruler who wanted to be more than a puppet. He moved his capital from Murshidabad to Monghyr (Munger) in Bihar, away from the Company's base at Calcutta. He reorganised the revenue, paid off his debts and built a new army trained in the European manner, with gunsmiths making muskets at Monghyr. Among his commanders were the Armenian Gurgin Khan and a German soldier, Walter Reinhardt, known in India as Sumru.",
+    "The main quarrel was over trade. Under a grant of the Mughal emperor Farrukhsiyar in 1717, the Company's goods for export could pass through Bengal without paying duties, on the strength of a pass called a dastak. After Plassey, the Company's servants used these passes for their own private trade inside Bengal, in salt, betel nut and tobacco, and even sold them to Indian merchants. Local traders who paid duties could not compete, and the Nawab lost revenue. Some Company officials, including the governor Henry Vansittart and Warren Hastings, admitted the abuse, but the Calcutta council rejected their attempts at compromise.",
+    "In 1763 Mir Qasim took a radical step: he abolished internal duties for everyone, so that Indian merchants could trade on the same terms as the Company's servants. The Company saw this as an attack on its privileges. Meanwhile the Mughal emperor Shah Alam II, who had spent years as a fugitive prince in Bihar and Awadh after quarrelling with the powerful minister at Delhi, had become emperor in exile in 1759 and was looking for a kingdom. Shuja-ud-daula, Nawab of Awadh and wazir of the empire, had his own reasons to fear the Company's growth on his eastern border."
+  ],
+  "story": [
+    {
+      "heading": "War with Mir Qasim",
+      "when": "June – December 1763",
+      "text": [
+        "In June 1763 William Ellis, the head of the Company's factory at Patna, seized the city of Patna. Mir Qasim's troops soon took it back, and war began. The Company declared Mir Jafar Nawab again. Its armies, under Major Thomas Adams, defeated Mir Qasim's forces in a series of battles in the summer and autumn of 1763, at Katwa, Giria and Udhua Nala, and took Monghyr.",
+        "As he retreated, Mir Qasim ordered the killing of the English prisoners he held at Patna. In October 1763 Sumru's men killed Ellis and dozens of other Company servants and soldiers. Earlier Mir Qasim had also had some of his own officials and former allies put to death. In December 1763 he crossed the Karmanasa river into Awadh and sought help from Shuja-ud-daula and Shah Alam."
+      ]
+    },
+    {
+      "heading": "Three allies",
+      "when": "early 1764",
+      "text": [
+        "Mir Qasim, Shuja-ud-daula and Shah Alam agreed to fight the Company together. Each hoped for something different: Mir Qasim wanted Bengal back, Shuja wanted Bihar and wealth, and the emperor wanted an army and a share of Bengal's revenue. Their alliance was uneasy from the start, and Mir Qasim, who had little money left, quarrelled with Shuja over paying for the war.",
+        "In the spring of 1764 the allied army advanced into Bihar and attacked the Company's force at Patna in May, but failed to break it. As the rains approached, the allies withdrew to the area around Buxar, near the border between Bihar and Awadh."
+      ]
+    },
+    {
+      "heading": "Mutiny and discipline",
+      "when": "May – September 1764",
+      "text": [
+        "The Company's army had its own troubles. Its sepoys, the Indian soldiers who made up most of the force, were owed pay and promised rewards, and some of them mutinied; some European soldiers deserted to the other side. In August Major Hector Munro took command. He had the ringleaders of a sepoy mutiny tied to the mouths of cannon and blown apart in front of the army. Order was restored by fear.",
+        "Munro then advanced up the Ganga with an army of about 7,000 men: a few hundred European soldiers, several thousand sepoys and some Indian cavalry, with field guns. The allied army was much larger. Estimates in the sources range around 40,000 or more, but they are not reliable."
+      ]
+    },
+    {
+      "heading": "The battle",
+      "when": "22 October 1764",
+      "text": [
+        "On the morning of 22 October (some accounts say 23 October), Munro's army approached the allied camp outside Buxar. The allies came out to fight. Shuja-ud-daula's troops, with his Afghan and Rohilla cavalry, made the main attacks, and Mir Qasim's infantry, under Sumru, fought on one flank. Shah Alam and his small force took little part.",
+        "For about three hours the fighting was hard. The Company's line was pressed, and at one point its left wing was in danger. But the disciplined fire of the sepoy battalions and the artillery held, and the allied attacks lost their force. Munro then advanced, and the allied army broke and retreated. In the confusion many fleeing soldiers are said to have drowned when a bridge of boats over a stream behind the camp was cut or broke.",
+        "The Company lost more than 800 men killed and wounded, a high proportion of its small army. The allies' losses were much larger, perhaps a few thousand, but again the figures vary from source to source. The Company captured the allied camp, guns and stores."
+      ]
+    },
+    {
+      "heading": "The allies go separate ways",
+      "when": "October 1764 – May 1765",
+      "text": [
+        "The alliance broke up at once. Shah Alam wrote to Munro within days and soon placed himself under the Company's protection. Mir Qasim fled west with what he could carry; he never regained power and died in poverty near Delhi in 1777.",
+        "Shuja-ud-daula fought on. Company troops took his forts at Chunar and Allahabad, and in May 1765 a Company army defeated him again near Kora, in the doab. With no allies left, Shuja surrendered to the Company. In Bengal, Mir Jafar died in February 1765, and his young son became Nawab with even less power than his father."
+      ]
+    },
+    {
+      "heading": "The treaties of Allahabad",
+      "when": "August 1765",
+      "text": [
+        "Robert Clive, the victor of Plassey, returned to India as governor of Bengal in May 1765. He decided not to conquer Awadh or to take Delhi, which would have stretched the Company too far, but to secure Bengal.",
+        "In August 1765, at Allahabad, two agreements were made. By the first, Shah Alam granted the Company the diwani of Bengal, Bihar and Orissa: the right to collect their land revenue and administer civil justice. In return the Company promised the emperor an annual payment of 26 lakh rupees and gave him the districts of Kora and Allahabad. By the second, Shuja-ud-daula got Awadh back, paid the Company 50 lakh rupees for its costs and became its ally. Awadh was to be a buffer between the Company's lands and the powers of the north.",
+        "The emperor held his court at Allahabad, under Company protection, until 1771, when he left to return to Delhi with the help of the Marathas."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Mir Qasim",
+      "role": "Nawab of Bengal, 1760–1763",
+      "text": "Placed on the throne by the Company, he tried to rule independently: he moved his capital to Monghyr, built a modern army and abolished inland duties. Defeated in 1763 and again at Buxar, he died in obscurity in 1777."
+    },
+    {
+      "name": "Shuja-ud-daula",
+      "role": "Nawab of Awadh, 1754–1775",
+      "text": "Son of Safdar Jang, and through his mother a grandson of Saadat Khan, founder of the Awadh nawabs. He led the main allied army at Buxar. After his defeat he became the Company's ally, and Awadh remained under his family until the British annexed it in 1856."
+    },
+    {
+      "name": "Shah Alam II",
+      "role": "Mughal emperor, 1759–1806",
+      "text": "A Mughal prince who spent years in exile in the east. He fought the Company, then joined it after Buxar and granted it the diwani. He later returned to Delhi, where he lived under Maratha and then British protection."
+    },
+    {
+      "name": "Hector Munro",
+      "role": "Company commander, 1726–1805",
+      "text": "A Scottish officer who restored discipline in the Company's Bengal army by harsh punishment and won the battle of Buxar. He later commanded in the wars in the south."
+    },
+    {
+      "name": "Walter Reinhardt (Sumru)",
+      "role": "soldier in Indian service, died 1778",
+      "text": "A German mercenary who commanded part of Mir Qasim's army and carried out the killing of the prisoners at Patna. He later served other Indian rulers; his wife, Begum Samru, ruled the small state of Sardhana."
+    }
+  ],
+  "aftermath": [
+    "Many historians see Buxar, more than Plassey, as the real foundation of British power in India. Plassey had been won mostly by conspiracy; Buxar was won against the armies of the leading powers of northern India, including the emperor himself. It showed that the Company's trained infantry and artillery could defeat much larger Indian armies in open battle.",
+    "The diwani of 1765 changed the Company's nature. It now collected the land revenue of Bengal, Bihar and Orissa, the richest provinces of India, and used it to pay for its armies, its administration and the goods it shipped to Europe. The Nawab kept the nizamat, the duty of defence and criminal justice, but had neither money nor power. This 'dual government' left the Company with the revenue and the Nawab with the responsibility. In the great famine of 1769–70 millions died in Bengal while revenue collection went on. In 1772 the Company, under Warren Hastings, took over the administration directly.",
+    "Awadh became the first of many states bound to the Company by treaties. Over the next decades it was drawn into the Company's wars, paid for Company troops and lost territory, until it was annexed in 1856. The emperor became a pensioner. When the Company stopped paying his tribute in the 1770s, he turned to the Marathas.",
+    "For people in Bengal and Bihar the change was felt most in the revenue. Collection under the Company was stricter, and more of the money left the province instead of being spent at local courts. Ghulam Husain Khan, writing in the 1780s, lamented that the new rulers took wealth out of the country and had little contact with the people they governed.",
+    "Buxar also marked a change in Britain. The Company's wealth from Bengal, and the fortunes its servants brought home, led to anxious debate in Parliament about how a trading company could govern millions of people. Laws from 1773 onwards began to put the Company's government in India under the control of the British state."
+  ],
+  "acrossRegions": [
+    {
+      "r": "east",
+      "text": "Bengal, Bihar and Orissa passed under the Company's revenue control. The Nawab at Murshidabad became a figurehead, and Calcutta became the real capital of eastern India."
+    },
+    {
+      "r": "ganga",
+      "text": "Awadh was defeated and bound to the Company as an ally. The emperor stayed at Allahabad under Company protection until 1771."
+    },
+    {
+      "r": "deccan",
+      "text": "The Marathas, recovering from Panipat under the young Peshwa Madhavrao I, were not involved; they later escorted Shah Alam back to Delhi."
+    },
+    {
+      "r": "south",
+      "text": "The Company's Madras army was fighting in the Carnatic and would soon face Hyder Ali of Mysore in the first Anglo-Mysore war (1767–69)."
+    },
+    {
+      "r": "northwest",
+      "text": "The Sikh chiefs took Lahore in 1765, the year after Buxar, as Afghan power in the Punjab faded."
+    },
+    {
+      "r": "himalaya",
+      "text": "In Nepal, Prithvi Narayan Shah of Gorkha was closing in on the Kathmandu valley; a Company expedition sent to help the valley's kings in 1767 failed."
+    }
+  ],
+  "howWeKnow": [
+    {
+      "label": "evidence",
+      "text": "East India Company records: letters, council minutes and military reports, kept in the British Library and in Indian archives."
+    },
+    {
+      "label": "evidence",
+      "text": "The texts of the treaties of Allahabad (1765) and the emperor's grant of the diwani."
+    },
+    {
+      "label": "evidence",
+      "text": "Persian histories, especially Ghulam Husain Khan's Siyar-ul-Mutakherin, written in the 1780s by a noble who knew many of the people involved."
+    },
+    {
+      "label": "evidence",
+      "text": "Accounts by Company officials, such as Henry Vansittart's Narrative of the Transactions in Bengal (1766)."
+    },
+    {
+      "label": "tradition",
+      "text": "Stories in Bihar and Awadh about the battle and about Mir Qasim's last years."
+    },
+    {
+      "label": "debated",
+      "text": "The sizes of the armies and the numbers killed, the exact date (22 or 23 October), and who was most to blame for the war of 1763."
+    }
+  ],
+  "debates": [
+    "Was Buxar more important than Plassey in making the Company a ruling power?",
+    "Was Mir Qasim a reformer forced into war by the Company's abuses, or a ruler who overreached?",
+    "Why did the allied army lose? Divided command, the emperor's reluctance, the quality of the Company's infantry, or simply the course of the fight?",
+    "Was Clive's decision to take the diwani rather than conquer outright a clever compromise, or the start of the 'dual government' that failed Bengal in the famine of 1769–70?"
+  ],
+  "timeline": [
+    {
+      "y": 1757,
+      "when": "June 1757",
+      "text": "Battle of Plassey; Mir Jafar becomes Nawab."
+    },
+    {
+      "y": 1759,
+      "when": "1759",
+      "text": "Shah Alam II is proclaimed emperor in exile."
+    },
+    {
+      "y": 1760,
+      "when": "1760",
+      "text": "Mir Qasim replaces Mir Jafar."
+    },
+    {
+      "y": 1763,
+      "when": "1763",
+      "text": "Mir Qasim abolishes inland duties; war with the Company; he is defeated."
+    },
+    {
+      "y": 1763,
+      "when": "October 1763",
+      "text": "English prisoners are killed at Patna."
+    },
+    {
+      "y": 1764,
+      "when": "May 1764",
+      "text": "The allies attack the Company at Patna."
+    },
+    {
+      "y": 1764,
+      "when": "22 October 1764",
+      "text": "Battle of Buxar."
+    },
+    {
+      "y": 1765,
+      "when": "May 1765",
+      "text": "Shuja-ud-daula is defeated again near Kora and surrenders."
+    },
+    {
+      "y": 1765,
+      "when": "August 1765",
+      "text": "Treaties of Allahabad; the Company receives the diwani."
+    },
+    {
+      "y": 1770,
+      "when": "1769–1770",
+      "text": "Great famine in Bengal."
+    },
+    {
+      "y": 1771,
+      "when": "1771",
+      "text": "Shah Alam II leaves Allahabad for Delhi."
+    },
+    {
+      "y": 1772,
+      "when": "1772",
+      "text": "The Company takes over Bengal's administration directly."
+    }
+  ],
+  "goSee": [
+    {
+      "name": "Buxar battlefield memorial (Bihar)",
+      "place": "buxar",
+      "text": "A memorial outside the town marks the site of the battle beside the Ganga."
+    },
+    {
+      "name": "Munger fort (Bihar)",
+      "text": "The riverside fort of Mir Qasim's capital at Monghyr."
+    },
+    {
+      "name": "Allahabad fort, Prayagraj (Uttar Pradesh)",
+      "place": "prayagraj",
+      "text": "Akbar's fort at the meeting of the Ganga and Yamuna, in the city where the treaties of 1765 were made."
+    },
+    {
+      "name": "Hazarduari palace museum, Murshidabad (West Bengal)",
+      "place": "murshidabad",
+      "text": "A later palace of the Nawabs of Bengal, with collections from the period of the Nawabs and the Company."
+    }
+  ],
+  "readNext": [
+    {
+      "level": "start",
+      "text": "William Dalrymple, The Anarchy: The Relentless Rise of the East India Company (2019)"
+    },
+    {
+      "level": "start",
+      "text": "Sekhar Bandyopadhyay, From Plassey to Partition: A History of Modern India (2004)"
+    },
+    {
+      "level": "deeper",
+      "text": "P. J. Marshall, Bengal: The British Bridgehead, Eastern India 1740–1828 (1987)"
+    },
+    {
+      "level": "deeper",
+      "text": "Richard B. Barnett, North India Between Empires: Awadh, the Mughals, and the British, 1720–1801 (1980)"
+    },
+    {
+      "level": "primary",
+      "text": "Ghulam Husain Khan Tabatabai, Siyar-ul-Mutakhkherin, English translation as A Translation of the Sëir Mutaqharin (1789)"
+    },
+    {
+      "level": "primary",
+      "text": "Henry Vansittart, A Narrative of the Transactions in Bengal (1766)"
+    }
+  ],
+  "related": [
+    "battle-of-plassey",
+    "east-india-company-chartered",
+    "third-battle-of-panipat",
+    "gorkha-conquest-of-kathmandu",
+    "fall-of-srirangapatna"
+  ],
+  "sources": [
+    {
+      "title": "Battle of Buxar (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/event/Battle-of-Buxar",
+      "unverified": true
+    },
+    {
+      "title": "Shah Alam II (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/biography/Shah-Alam-II",
+      "unverified": true
+    },
+    {
+      "title": "Battle of Buxar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Buxar",
+      "unverified": true
+    },
+    {
+      "title": "Treaty of Allahabad (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad",
+      "unverified": true
+    },
+    {
+      "title": "Mir Qasim (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mir_Qasim",
+      "unverified": true
+    }
+  ]
+}

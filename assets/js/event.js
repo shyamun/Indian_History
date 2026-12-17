@@ -3,7 +3,8 @@
 // English text comes from content/events/<id>.json; a translation, when one exists, from
 // content/i18n/<lang>/events/<id>.json (same shape). Untranslated text shows the "English" chip.
 import { chapterById, eventById, eventsOfChapter, loadEvent, place } from './data.js';
-import { chapterField, getLang, localText, plainText, regionName, t } from './i18n.js';
+import { chapterField, eventTitle, getLang, localText, placeLabel, placeToday, plainText, regionName, t } from './i18n.js';
+import { pageTools } from './reader.js';
 import { esc } from './util.js';
 
 const REPORT_ICON = '<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>';
@@ -17,8 +18,8 @@ function section(title, body, where) {
   return `<h2>${esc(title)} ${miniReport('claim', where)}</h2>${body}`;
 }
 
-function sourceList(sources) {
-  return (sources || []).map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>${s.unverified ? ` <span class="hint">(${esc(t('ui.event.unverified'))})</span>` : ''}</li>`).join('');
+function sourceList(sources, tr) {
+  return (sources || []).map((s, i) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc((tr && tr[i] && tr[i].title) || s.title)}</a>${s.unverified ? ` <span class="hint">(${esc(t('ui.event.unverified'))})</span>` : ''}</li>`).join('');
 }
 
 function mapLink(year, placeId, zoom) {
@@ -32,19 +33,19 @@ function chapterLabel(ch) {
   return ch.id === 'ch00' ? t('ui.chapters.prologue') : t('ui.panel.chapter', { n: ch.num });
 }
 
-function header(entry, ch, titleHtml, whenText) {
+function header(entry, ch, titleHtml, whenText, translated) {
   const p = entry.place ? place(entry.place) : null;
   return `
     <nav class="breadcrumb" aria-label="${esc(t('ui.event.breadcrumb'))}">
       <a href="#/chapters">${esc(t('ui.nav.chapters'))}</a> ›
       <a href="#/chapter/${ch.id}">${esc(chapterLabel(ch))}: ${esc(chapterField(ch, 'title').text)}</a> ›
-      <span>${esc(plainText(entry.title))}</span>
+      <span>${esc(eventTitle(entry))}</span>
     </nav>
-    <p class="kicker">${esc(t('ui.event.kicker'))} <span class="status-chip">${esc(t('ui.draft'))}</span></p>
+    <p class="kicker">${esc(t('ui.event.kicker'))} <span class="status-chip">${esc(t('ui.draft'))}</span>${translated ? ` <span class="status-chip">${esc(t('ui.draftTranslation'))}</span>` : ''}</p>
     <h1>${titleHtml}</h1>
     <p class="event-chips">
       <span class="chip date-chip">${esc(whenText)}</span>
-      ${p ? `<a class="chip place-chip" href="${mapLink(entry.y, p.id, 6)}">${esc(p.n)}${p.today ? ` · ${esc(p.today)}` : ''}</a>` : ''}
+      ${p ? `<a class="chip place-chip" href="${mapLink(entry.y, p.id, 6)}">${esc(placeLabel(p))}${p.today ? ` · ${esc(placeToday(p))}` : ''}</a>` : ''}
     </p>`;
 }
 
@@ -54,8 +55,8 @@ function prevNext(entry) {
   const prev = list[i - 1];
   const next = list[i + 1];
   return `<nav class="chapter-nav">
-      ${prev ? `<a class="ghost-btn" href="#/event/${prev.id}">← ${esc(plainText(prev.title))}</a>` : '<span></span>'}
-      ${next ? `<a class="ghost-btn" href="#/event/${next.id}">${esc(plainText(next.title))} →</a>` : ''}
+      ${prev ? `<a class="ghost-btn" href="#/event/${prev.id}">← ${esc(eventTitle(prev))}</a>` : '<span></span>'}
+      ${next ? `<a class="ghost-btn" href="#/event/${next.id}">${esc(eventTitle(next))} →</a>` : ''}
     </nav>`;
 }
 
@@ -108,7 +109,7 @@ function renderFull(el, entry, ch, ev, tr) {
   const across = f('acrossRegions');
   const acrossHtml = (across.v || []).map((a) => `
       <div class="region-story">
-        <h3>${esc(regionName(a.r))} ${miniReport('story', at(regionName(a.r)))}</h3>
+        <h3><a href="#/region/${a.r}">${esc(regionName(a.r))}</a> ${miniReport('story', at(regionName(a.r)))}</h3>
         <p>${txt(a.text, across.tr)}</p>
       </div>`).join('');
   const how = f('howWeKnow');
@@ -122,9 +123,9 @@ function renderFull(el, entry, ch, ev, tr) {
   const readNextHtml = (ev.readNext || []).map((r) => `<li><span class="level-chip">${esc(t(`ui.levels.${r.level}`))}</span>${esc(r.text)}</li>`).join('');
   const relatedHtml = (ev.related || []).map((id) => {
     const r = eventById(id);
-    return r ? `<li><span class="when">${esc(r.when)}</span><a href="#/event/${r.id}">${esc(plainText(r.title))}</a></li>` : '';
+    return r ? `<li><span class="when">${esc(r.when)}</span><a href="#/event/${r.id}">${esc(eventTitle(r))}</a></li>` : '';
   }).join('');
-  const regionChips = (ev.regions || []).map((r) => `<span class="chip region-chip">${esc(regionName(r))}</span>`).join('');
+  const regionChips = (ev.regions || []).map((r) => `<a class="chip region-chip" href="#/region/${r}">${esc(regionName(r))}</a>`).join('');
   const focus = ev.focus || { year: entry.y, place: entry.place, zoom: 5.5 };
   const mapHref = mapLink(focus.year, focus.place, focus.zoom);
 
@@ -132,16 +133,17 @@ function renderFull(el, entry, ch, ev, tr) {
     <div class="page">
       <div class="chapter-layout">
         <article class="chapter-article event-article">
-          ${header(entry, ch, txt(title.v, title.tr), ev.when)}
+          ${header(entry, ch, txt(title.v, title.tr), (tr && tr.when) || ev.when, !!tr)}
           ${regionChips ? `<p class="event-chips">${regionChips}</p>` : ''}
           <div class="notice">${esc(t('ui.event.notVerified'))}</div>
           <details class="sources-inline">
             <summary>${esc(t('ui.chapter.sourcesCount', { n: ev.sources.length }))}</summary>
-            <ol>${sourceList(ev.sources)}</ol>
+            <ol>${sourceList(ev.sources, tr && tr.sources)}</ol>
           </details>
           <div class="btn-row">
             <a class="primary-btn" href="${mapHref}">${esc(t('ui.event.seeOnMap'))}</a>
             <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(at(t('ui.event.whole')))}">${esc(t('ui.report.button'))}</button>
+            ${pageTools('event', entry.id)}
           </div>
           ${section(t('ui.chapter.inBrief'), `<p>${txt(f('summary').v, f('summary').tr)}</p>`, at(t('ui.chapter.inBrief')))}
           ${section(t('ui.event.background'), paras('background'), at(t('ui.event.background')))}
@@ -159,7 +161,7 @@ function renderFull(el, entry, ch, ev, tr) {
         </article>
         <aside class="sources-box" aria-labelledby="event-sources-title">
           <h2 id="event-sources-title">${esc(t('ui.chapter.sources'))}</h2>
-          <ol>${sourceList(ev.sources)}</ol>
+          <ol>${sourceList(ev.sources, tr && tr.sources)}</ol>
           <div class="box-actions">
             <button type="button" class="ghost-btn" data-report="claim" data-where="${esc(at(t('ui.chapter.sources')))}">${esc(t('ui.chapter.reportSource'))}</button>
             <a class="ghost-btn" href="${mapHref}">${esc(t('ui.event.seeOnMap'))}</a>

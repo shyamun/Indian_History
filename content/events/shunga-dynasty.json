@@ -1,0 +1,143 @@
+{
+  "id": "shunga-dynasty",
+  "chapter": "ch02",
+  "y": -185,
+  "when": "c. 185 BCE",
+  "title": "Pushyamitra Shunga founds the Shunga dynasty",
+  "places": ["pataliputra", "sanchi", "ujjain", "mathura", "kausambi"],
+  "regions": ["ganga", "central"],
+  "focus": { "year": -185, "place": "pataliputra", "zoom": 5 },
+  "summary": "After killing the last Mauryan king around 185 BCE, the general Pushyamitra founded the Shunga dynasty. The Shungas ruled the Ganga plain and Malwa from Pataliputra and Vidisha for about 112 years, according to the Puranas. Pushyamitra performed Vedic horse sacrifices, his son Agnimitra fought the kingdom of Vidarbha, and his grandson Vasumitra is said to have defeated the Greeks. Buddhist texts remember Pushyamitra as a persecutor, yet the great stupas at Sanchi and Bharhut were built or enlarged in this period. Around 73 BCE the last Shunga king was overthrown by his minister, who founded the short-lived Kanva dynasty.",
+  "background": [
+    "The Mauryan empire had weakened steadily after [[event:death-of-ashoka|Ashoka's death]] around 232 BCE. By the early 2nd century BCE it had lost the northwest to Greek kings from Bactria, Kalinga had become independent, and new powers were rising in the Deccan. Around 185 BCE the commander of the army, Pushyamitra, [[event:end-of-the-mauryas|killed the last Maurya, Brihadratha]], at a review of the troops and took the throne.",
+    "The name Shunga is old. A brahmana family or clan called Shunga appears in Vedic and grammatical literature, and most historians accept that Pushyamitra came from a brahmana family, perhaps of the Bharadvaja lineage, though this rests on later texts. Kalidasa's play Malavikagnimitra calls Agnimitra's family the Baimbikas, which has led to some debate about whether Shunga was a family name or the name of a larger group.",
+    "The Shunga kingdom was smaller than the Mauryan empire. Its heart was Magadha and the middle Ganga plain, with Pataliputra as the capital. Malwa, with the cities of Vidisha and Ujjain, was the second centre; Agnimitra governed from Vidisha as viceroy. How far Shunga rule reached beyond this is uncertain. Ayodhya (Kosala), Kausambi, Panchala and Mathura had local rulers in these centuries who issued their own coins, and it is not clear whether they were Shunga governors, allies or independent kings.",
+    "The Shungas faced rivals on several sides. In the northwest, Indo-Greek kings such as Demetrius and later [[event:menander-of-sagala|Menander]] ruled Gandhara and Punjab and raided further east. To the south lay Vidarbha (eastern Maharashtra) and, beyond it, the rising Satavahanas of the Deccan. To the southeast, Kalinga would soon become powerful under Kharavela.",
+    "Our sources for the Shungas are scattered: a few inscriptions, the king lists of the Puranas, a play by Kalidasa written several centuries later, grammatical examples in Patanjali, the Yuga Purana, and hostile Buddhist legends. Coins once attributed to the Shungas are now mostly thought to belong to local rulers. The result is an outline with many gaps."
+  ],
+  "story": [
+    {
+      "heading": "Pushyamitra takes the throne",
+      "when": "c. 185 BCE",
+      "text": [
+        "Pushyamitra began his reign at Pataliputra after the coup. An inscription found at Ayodhya, set up by a later ruler named Dhanadeva, describes him as 'senapati Pushyamitra, who performed two horse sacrifices'. The use of the title senapati, commander, even after he became king, is unusual, and historians have suggested several reasons: modesty, a wish to appear as a protector rather than a usurper, or simply habit. The Puranas give him a reign of thirty-six years."
+      ]
+    },
+    {
+      "heading": "Horse sacrifices",
+      "when": "c. 185–150 BCE",
+      "text": [
+        "The ashvamedha, or horse sacrifice, was one of the grandest Vedic rituals. A chosen horse was set free to wander for a year, followed by the king's soldiers. Any ruler whose land it entered had to submit or fight. At the end of the year the horse was sacrificed, and the king's supremacy was proclaimed. Ashoka had discouraged animal sacrifice; Pushyamitra's two horse sacrifices announced a different style of kingship, rooted in Vedic ritual.",
+        "Patanjali, the grammarian, gives the sentence 'Here we perform sacrifices for Pushyamitra' as an example of the present tense, which suggests that he knew of or even took part in such a ritual. Kalidasa's play Malavikagnimitra, written perhaps in the 4th or 5th century CE, includes a letter from Pushyamitra to his son Agnimitra. In it the old king says that the sacrificial horse, guarded by his grandson Vasumitra, was seized by a force of Yavanas (Greeks) on the southern bank of the Sindhu river, and that Vasumitra defeated them and brought the horse back.",
+        "Which river this Sindhu was is debated. Some scholars think it was the Indus, which would put the fight in the northwest; others think it was the Kali Sindh in Malwa, or another river of the same name in central India. Either way, the story reflects real conflict between the Shungas and the Indo-Greeks."
+      ]
+    },
+    {
+      "heading": "War with the Greeks and with Vidarbha",
+      "when": "2nd century BCE",
+      "text": [
+        "Patanjali gives two more examples that point to Greek raids in his own lifetime: 'The Yavana besieged Saketa' and 'The Yavana besieged Madhyamika'. Saketa was near Ayodhya, and Madhyamika (Nagari) near Chittorgarh. The Yuga Purana, a text in the form of a prophecy, says that the Yavanas reached Saketa, Panchala and Mathura and even Pataliputra, but withdrew because of a fierce war among themselves. Historians do not agree on whether these raids came just before or during Pushyamitra's reign, or which Greek king led them.",
+        "In the south, Kalidasa's play describes a war between Agnimitra at Vidisha and Yajnasena, king of Vidarbha. In the play, Agnimitra's army wins, and Vidarbha is divided between Yajnasena and his cousin Madhavasena, who rule the two banks of the Varada (Wardha) river. The play is a romance, written centuries later, but it is the only source for this war, and many historians accept that it keeps a memory of real events."
+      ]
+    },
+    {
+      "heading": "Later Shunga kings",
+      "when": "c. 149–73 BCE",
+      "text": [
+        "The Puranas list ten Shunga kings in all, ruling for 112 years. After Pushyamitra come Agnimitra, Vasujyeshtha (or Sujyeshtha), Vasumitra, and then several less known kings, among them Bhadraka or Andhraka, Pulindaka, Ghosha, Vajramitra and Bhagavata, and finally Devabhuti. The reign lengths vary between manuscripts, and some of these names may be wrong or out of order.",
+        "One of the later kings may appear in a famous inscription at Besnagar, near Vidisha. A stone column there, now called the Heliodorus pillar, records that it was set up as a Garuda standard in honour of Vasudeva, 'god of gods', by Heliodorus, son of Dion, a Yavana from Taxila. Heliodorus came as envoy of the Indo-Greek king Antialcidas to King Kasiputra Bhagabhadra, the Saviour, in the fourteenth year of his reign. Many historians identify Bhagabhadra with the Shunga king Bhadraka or with Bhagavata of the Puranas; others think he was a local ruler of Vidisha. The pillar is usually dated to the late 2nd century BCE.",
+        "The Heliodorus pillar is important for two reasons. It shows that the Shungas, or the rulers of Vidisha, had diplomatic relations with the Greek kings of the northwest, not only wars. And it is one of the earliest pieces of evidence for devotion to Vasudeva Krishna, which later grew into Vaishnavism; here a Greek visitor calls himself a devotee (bhagavata)."
+      ]
+    },
+    {
+      "heading": "Building at Sanchi and Bharhut",
+      "when": "2nd–1st century BCE",
+      "text": [
+        "Buddhist texts, especially the Ashokavadana, accuse Pushyamitra of destroying monasteries and killing monks. Yet the period of Shunga rule saw a great deal of Buddhist building in central India. At Sanchi, the brick stupa of Ashoka's time was doubled in size and covered with stone, and given terraces, stairways and a stone railing. Stupas 2 and 3 there were built or decorated in the same period.",
+        "At Bharhut, in today's Satna district of Madhya Pradesh, a stupa was surrounded by a stone railing and gateways carved with scenes from the Buddha's past lives (jatakas), yakshas and yakshis, and hundreds of short inscriptions naming the donors: monks, nuns, merchants and townspeople from many places. One gateway inscription says it was made 'in the reign of the Shungas' (suganam raje) by Dhanabhuti. The railing and gateway were found by Alexander Cunningham in 1873 and are now mostly in the Indian Museum, Kolkata.",
+        "Most of these gifts came from ordinary donors rather than from kings. The Shunga period shows how Buddhism had put down roots in towns and among traders, so that it could grow even without royal patronage. Whether the Shunga kings themselves supported, tolerated or opposed it is still debated."
+      ]
+    },
+    {
+      "heading": "The end of the Shungas",
+      "when": "c. 73 BCE",
+      "text": [
+        "According to the Puranas, the last Shunga king, Devabhuti, was overthrown by his minister Vasudeva, who founded the Kanva dynasty. Banabhatta's Harshacharita adds a story: that the pleasure-loving Devabhuti was killed by a slave girl disguised as the queen, at the bidding of his minister Vasudeva. The Kanvas, also a brahmana family, ruled for about 45 years with four kings. The Puranas say their rule was ended by a king of the Andhra line, usually taken to mean the Satavahanas, around 28 BCE. Some historians think that Shunga princes may have continued to rule in Vidisha for a time after losing Pataliputra."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Pushyamitra Shunga", "role": "founder, r. c. 185–149 BCE", "text": "Mauryan general who killed the last Maurya and took the throne. The Ayodhya inscription says he performed two horse sacrifices. Buddhist legends call him a persecutor; the archaeology of the period gives a more mixed picture." },
+    { "name": "Agnimitra", "role": "king, c. 149–141 BCE", "text": "Son of Pushyamitra and viceroy at Vidisha during his father's reign. He is the hero of Kalidasa's play Malavikagnimitra, which describes his war with Vidarbha and his love for the maid Malavika." },
+    { "name": "Vasumitra", "role": "grandson of Pushyamitra, later king", "text": "In Kalidasa's play, he guarded the sacrificial horse and defeated the Yavanas on the banks of the Sindhu. The Puranas list him as a later Shunga king." },
+    { "name": "Heliodorus", "role": "Greek envoy, late 2nd century BCE", "text": "Son of Dion, from Taxila, sent by the Indo-Greek king Antialcidas to King Bhagabhadra at Vidisha. His pillar at Besnagar honours Vasudeva and calls him a devotee, a bhagavata." },
+    { "name": "Devabhuti", "role": "last Shunga king, d. c. 73 BCE", "text": "According to the Puranas, overthrown by his minister Vasudeva, who founded the Kanva dynasty. Banabhatta says he was killed by a slave girl disguised as the queen." }
+  ],
+  "aftermath": [
+    "The Shunga period is a bridge between the Mauryan empire and the many kingdoms that followed. Politically, it shows the Ganga plain no longer able to dominate the subcontinent. Power was shared with the Indo-Greeks in the northwest, the Satavahanas in the Deccan, Kharavela in Kalinga and many smaller rulers. After the Kanvas, Magadha lost its place as the centre of north Indian politics until the rise of the Guptas in the 4th century CE.",
+    "In religion, the period saw both a revival of Vedic sacrifice at court and a great expansion of Buddhist building among ordinary people. The Heliodorus pillar shows that devotion to Vasudeva Krishna was already established in central India. The Shungas are often described as patrons of a brahmanical revival, and Patanjali's great commentary on Sanskrit grammar was probably composed in this period.",
+    "In art, the carvings of Sanchi and Bharhut are among the earliest large groups of stone sculpture in India after the Mauryan pillars. They tell the Buddha's story without showing him in human form, using symbols such as the empty seat, the footprints, the tree and the wheel. Their style, sometimes called 'Shunga art', is better seen as the art of a period and of many donors than as the art of one dynasty.",
+    "The memory of Pushyamitra remained divided. Buddhist texts made him a villain; later brahmanical tradition remembered his horse sacrifices. Modern historians have often used him as a test case in larger debates about religion and politics in early India, and the question of how he treated Buddhists remains open.",
+    "The Shunga age also shows how much early Indian history depends on chance finds. A single line on the Bharhut gateway, a pillar at Besnagar raised by a Greek visitor and an inscription from Ayodhya are among the few direct witnesses to the dynasty. New excavations at Vidisha, Pataliputra and other sites could still change the picture considerably."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "Pataliputra was the Shunga capital. Ayodhya, Kausambi, Panchala and Mathura had local rulers whose coins survive; how they related to the Shungas is uncertain." },
+    { "r": "central", "text": "Vidisha was the second Shunga centre, governed by Agnimitra. Nearby Sanchi and Bharhut were enlarged and carved, and the Heliodorus pillar was set up at Besnagar." },
+    { "r": "northwest", "text": "Indo-Greek kings ruled Gandhara and Punjab and raided the Ganga plain. Later, the Indo-Greek king Antialcidas of Taxila sent his envoy Heliodorus to Vidisha." },
+    { "r": "west", "text": "Patanjali mentions a Yavana siege of Madhyamika, near Chittorgarh, showing that Greek raids reached Rajasthan." },
+    { "r": "deccan", "text": "Agnimitra fought Vidarbha, according to Kalidasa. The Satavahanas, who later ended Kanva rule, were growing in strength in the western Deccan." },
+    { "r": "east", "text": "Kalinga was independent and soon powerful under Kharavela, whose inscription claims a campaign against a king of Magadha." },
+    { "r": "south", "text": "The far south remained under Chera, Chola and Pandya kings, beyond the reach of the Shungas." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The Ayodhya inscription of Dhanadeva, naming senapati Pushyamitra and his two horse sacrifices." },
+    { "label": "evidence", "text": "The Heliodorus pillar at Besnagar, naming the Indo-Greek king Antialcidas and King Kasiputra Bhagabhadra." },
+    { "label": "evidence", "text": "The Bharhut gateway inscription 'in the reign of the Shungas', and the stupas and railings at Sanchi and Bharhut." },
+    { "label": "evidence", "text": "Patanjali's Mahabhashya, with examples mentioning Pushyamitra's sacrifices and Yavana sieges." },
+    { "label": "tradition", "text": "The Puranas' list of ten Shunga kings ruling 112 years, and of four Kanva kings ruling 45 years." },
+    { "label": "tradition", "text": "Kalidasa's Malavikagnimitra, Banabhatta's Harshacharita, the Yuga Purana, and the Ashokavadana's story of persecution." },
+    { "label": "debated", "text": "The extent of Shunga rule, the identity of Bhagabhadra, the river where Vasumitra fought the Greeks, and Pushyamitra's treatment of Buddhists." }
+  ],
+  "debates": [
+    "Did Pushyamitra persecute Buddhists, or do the Buddhist legends exaggerate? Sanchi and Bharhut flourished in Shunga times.",
+    "How far did Shunga rule reach? Were the rulers of Ayodhya, Kausambi and Mathura Shunga governors or independent kings?",
+    "Was King Bhagabhadra of the Heliodorus pillar a Shunga king, and which one?",
+    "Was the Sindhu river where Vasumitra fought the Greeks the Indus or a river in central India?",
+    "Were the Shungas and the Baimbikas named by Kalidasa the same family?"
+  ],
+  "timeline": [
+    { "y": -185, "when": "c. 185 BCE", "text": "Pushyamitra kills the last Maurya and founds the Shunga dynasty." },
+    { "y": -170, "when": "2nd century BCE", "text": "Pushyamitra performs horse sacrifices; Vasumitra defeats the Yavanas, according to Kalidasa." },
+    { "y": -150, "when": "c. 150 BCE", "text": "Sanchi's Great Stupa is enlarged and cased in stone (date approximate)." },
+    { "y": -149, "when": "c. 149 BCE", "text": "Agnimitra succeeds Pushyamitra." },
+    { "y": -110, "when": "late 2nd century BCE", "text": "Heliodorus sets up his pillar at Besnagar, near Vidisha." },
+    { "y": -100, "when": "c. 100 BCE", "text": "The Bharhut gateway is made 'in the reign of the Shungas' (date approximate)." },
+    { "y": -73, "when": "c. 73 BCE", "text": "Devabhuti, the last Shunga, is overthrown; Vasudeva founds the Kanva dynasty." },
+    { "y": -28, "when": "c. 28 BCE", "text": "The Kanvas are overthrown, according to the Puranas by a king of the Andhra (Satavahana) line." },
+    { "y": 1873, "when": "1873", "text": "Alexander Cunningham finds the remains of the Bharhut stupa." }
+  ],
+  "goSee": [
+    { "name": "Sanchi (Madhya Pradesh)", "place": "sanchi", "text": "The Great Stupa with its Shunga-period stone casing and railing, Stupas 2 and 3, and the site museum." },
+    { "name": "Heliodorus pillar, Besnagar (near Vidisha)", "text": "The Garuda pillar set up by the Greek envoy Heliodorus, still standing where it was raised." },
+    { "name": "Indian Museum, Kolkata", "text": "The Bharhut gallery, with the railing, the gateway and their inscriptions." },
+    { "name": "Allahabad Museum, Prayagraj", "text": "Early sculpture, coins and finds from Kausambi and the region." },
+    { "name": "Kumrahar, Patna", "place": "pataliputra", "text": "Remains of ancient Pataliputra, the Shunga capital." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)" },
+    { "level": "start", "text": "Vidya Dehejia, Indian Art (1997)" },
+    { "level": "deeper", "text": "K. A. Nilakanta Sastri (ed.), A Comprehensive History of India, Vol. 2: The Mauryas and Satavahanas (1957)" },
+    { "level": "deeper", "text": "John Marshall and Alfred Foucher, The Monuments of Sanchi (1940)" },
+    { "level": "primary", "text": "Alexander Cunningham, The Stupa of Bharhut (1879)" },
+    { "level": "primary", "text": "Kalidasa, Malavikagnimitra (many translations)" }
+  ],
+  "related": ["end-of-the-mauryas", "menander-of-sagala", "kharavela-hathigumpha", "vikram-samvat", "death-of-ashoka"],
+  "sources": [
+    { "title": "Buddhist Monuments at Sanchi (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/524", "unverified": true },
+    { "title": "Shunga Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shunga_Empire", "unverified": true },
+    { "title": "Pushyamitra Shunga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pushyamitra_Shunga", "unverified": true },
+    { "title": "Heliodorus pillar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar", "unverified": true },
+    { "title": "Bharhut (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bharhut", "unverified": true },
+    { "title": "Kanva dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kanva_dynasty", "unverified": true }
+  ]
+}

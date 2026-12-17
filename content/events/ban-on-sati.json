@@ -1,0 +1,139 @@
+{
+  "id": "ban-on-sati",
+  "chapter": "ch10",
+  "y": 1829,
+  "when": "1829",
+  "title": "Sati is banned in the Bengal Presidency",
+  "places": ["calcutta", "eran", "madras", "bombay"],
+  "regions": ["east", "ganga"],
+  "focus": { "year": 1829, "place": "calcutta", "zoom": 6 },
+  "summary": "On 4 December 1829 the Governor-General, Lord William Bentinck, and his council in Calcutta passed Regulation XVII, which made sati illegal in the Bengal Presidency. Sati was the custom in which a widow was burned on her husband's funeral pyre, or soon after his death. The ban followed years of debate in which Indian reformers, above all Ram Mohan Roy, argued that Hindu scripture did not require the practice, while orthodox leaders defended it as a religious right. Madras and Bombay followed in 1830. Opponents appealed to London, and lost in 1832.",
+  "background": [
+    "The word sati (in older English 'suttee') comes from the Sanskrit for a good or faithful woman. In the custom, a widow died with her husband, usually by being burned on his funeral pyre, or later on a pyre of her own. It was never practised by all communities or in all regions, and most widows were never expected to follow it. Where it was honoured, the woman who died was often worshipped afterwards, and memorial stones were set up for her.",
+    "The custom is old. A Greek historian, Diodorus, describes the widow of an Indian officer burning herself in 316 BCE, in the army of one of Alexander's successors. An inscription of 510 CE at Eran in central India records that the wife of a commander named Goparaja followed him into the fire; it is the oldest dated record of sati in India. From the early medieval period onwards, hundreds of memorial stones, especially in Rajasthan, Karnataka and other regions, commemorate women who died this way.",
+    "Rulers before the British tried at times to limit it. Some Mughal emperors, especially Akbar, required permission from officials and tried to stop women from being forced. European travellers from the sixteenth century onwards described the custom, often with horror and fascination, and their accounts shaped European ideas about India.",
+    "When the East India Company took over the government of Bengal in the late eighteenth century, it at first avoided interfering, out of caution about religious feeling. From 1813 its rules allowed sati that was judged 'voluntary', and forbade it if the widow was under sixteen, pregnant or drugged. Police were to be present to check. From 1815 officials began to count reported cases. The figures for the Bengal Presidency ran to several hundred a year, more than eight hundred at their highest in 1818, and most cases were in the districts around Calcutta. Critics argued that the rules made the state appear to approve the custom."
+  ],
+  "story": [
+    {
+      "heading": "Ram Mohan Roy's campaign",
+      "when": "1818–1820",
+      "text": [
+        "Ram Mohan Roy, born in 1772 into a Brahmin family in Bengal, had served the Company as a revenue official and had studied Sanskrit, Persian and Arabic texts. He settled in Calcutta in 1814. His biographers tell that he was moved to act after seeing the sati of his brother's widow; the story is not certain, but his commitment is clear from his writings.",
+        "In 1818 he published, in Bengali and in English, a dialogue called A Conference between an Advocate for, and an Opponent of, the Practice of Burning Widows Alive. A second tract followed in 1820. His argument was based on the texts that the defenders themselves respected. The most authoritative law-books, such as the code of Manu, he said, praised a life of restraint and devotion for widows and did not command them to die. He also pointed out that many widows were pressed by relatives who stood to gain from their deaths, and that some were tied down or held with poles once the fire was lit.",
+        "In 1822 he went further. In a tract on the inheritance rights of women under Hindu law, he argued that the law as practised in Bengal left widows with little property and dependent on their husbands' relatives, and so exposed them to pressure.",
+        "He was not alone. A Sanskrit scholar at the Company's Fort William College, Mrityunjay Vidyalankar, had already given an opinion that the shastras did not make sati a duty. Christian missionaries at Serampore, near Calcutta, campaigned against it in their newspapers and in Britain."
+      ]
+    },
+    {
+      "heading": "Petitions on both sides",
+      "when": "1818–1828",
+      "text": [
+        "The debate became public. In 1818 orthodox Hindus of Calcutta petitioned the government to remove the restrictions of 1813, which they saw as interference in their religion. They argued that sati was an ancient and meritorious practice supported by the shastras, and that sending police to watch was already an insult. Ram Mohan and his supporters sent a counter-petition asking for stronger action. Bengali newspapers, which had only recently begun, carried the argument; Ram Mohan's Sambad Kaumudi supported reform, and its rival, Samachar Chandrika, defended the custom.",
+        "In London, the Company's directors and members of Parliament discussed the question too. But successive Governors-General hesitated. They feared that a ban would anger Hindu sepoys in the army and the landholding families on whom Company rule depended."
+      ]
+    },
+    {
+      "heading": "Bentinck decides",
+      "when": "1828–1829",
+      "text": [
+        "Lord William Bentinck arrived as Governor-General in July 1828. He had been Governor of Madras in 1806, when the rising at Vellore had shown how dangerous religious anxieties in the army could be. He moved carefully. He asked senior judges, magistrates and army officers whether a ban would cause unrest. Most replied that it would not, or that the risk was small. Some officials warned that a ban would drive the practice into hiding. Others argued that the rules of 1813 had made things worse by giving sati official recognition.",
+        "On 8 November 1829 Bentinck wrote a long minute setting out his reasons. He wrote that he could not, as a ruler, allow a practice that he believed was murder to go on under his government, and that he expected Indians themselves to accept the change once it was made."
+      ]
+    },
+    {
+      "heading": "Regulation XVII",
+      "when": "4 December 1829",
+      "text": [
+        "On 4 December 1829 the Governor-General in Council passed Regulation XVII of 1829. It declared the practice of sati, of burning or burying alive the widows of Hindus, illegal and punishable by the criminal courts. Those who took part, whether the widow had consented or not, could be tried for culpable homicide, and cases involving force could be punished more severely. Officials and landholders had to report any planned sati to the police.",
+        "Unlike the earlier rules, the regulation did not try to decide whether a sati was 'voluntary'. It treated every case as a crime. Early in 1830 Ram Mohan Roy and others presented Bentinck with an address of thanks."
+      ]
+    },
+    {
+      "heading": "The appeal to London",
+      "when": "1830–1832",
+      "text": [
+        "The opponents of the ban organised as well. In January 1830 leading men of Calcutta, among them Radhakanta Deb, formed the Dharma Sabha to defend religious custom. They collected signatures for a petition to the Privy Council in London, arguing that the ban broke the Company's promise not to interfere with its subjects' religion.",
+        "In 1830 Ram Mohan Roy sailed for England, as envoy of the Mughal emperor Akbar II, who gave him the title Raja. While there, he argued for the ban. In 1832 the Privy Council rejected the appeal, and the regulation stood. Ram Mohan died the next year, in Bristol."
+      ]
+    },
+    {
+      "heading": "Madras, Bombay and the princely states",
+      "when": "1830 onwards",
+      "text": [
+        "The Madras and Bombay governments passed similar regulations in 1830. The princely states, which the Company did not govern directly, were not covered. Under British pressure, many of them banned sati over the following decades, but cases continued in some places, especially in Rajasthan, into the twentieth century."
+      ]
+    }
+  ],
+  "people": [
+    {"name": "Ram Mohan Roy", "role": "reformer, 1772–1833", "text": "Scholar of Sanskrit, Persian and English, founder of the Brahmo Sabha in 1828 and of newspapers in Bengali and Persian. His tracts against sati, based on Hindu scripture, gave the campaign its most powerful Indian voice."},
+    {"name": "Lord William Bentinck", "role": "Governor-General, 1828–1835", "text": "He made the decision to ban sati after consulting judges and army officers. His government also acted against thagi and began the move towards English-language education."},
+    {"name": "Radhakanta Deb", "role": "Calcutta scholar and leader, 1784–1867", "text": "A learned and wealthy leader of Calcutta's orthodox Hindus and a founder of the Dharma Sabha, which opposed the ban. He also supported education, including the education of girls, and compiled a large Sanskrit encyclopedia."},
+    {"name": "Mrityunjay Vidyalankar", "role": "pandit at Fort William College", "text": "A Sanskrit scholar whose opinion that the shastras did not require sati was used by those arguing for reform."},
+    {"name": "The women themselves", "role": "", "text": "Almost none of the women who died, or who were saved, left their own words. The debate was carried on by men, Indian and British, about women, and historians today try to recover what the women may have thought and felt."}
+  ],
+  "aftermath": [
+    "Recorded cases in British territory fell sharply after 1829, although some continued in secret or were reported as accidents. The ban became one of the most remembered acts of Company rule, held up in Britain as proof that British rule was improving India, and in India as the first major victory of social reform.",
+    "It opened a long period of debate on the lives of women, and especially widows. Ishwar Chandra Vidyasagar, using arguments from scripture as Ram Mohan had done, campaigned for the remarriage of Hindu widows, which was made legal by the Hindu Widows' Remarriage Act of 1856. Later reformers across India, among them Savitribai and Jyotirao Phule in Pune and Pandita Ramabai in western India, worked for the education and support of widows and girls.",
+    "The question of whether the government should change religious custom did not go away. Some of the anger that fed the [[event:revolt-of-1857|revolt of 1857]] came from fears that the British meant to interfere with faith, and after 1858 the Crown promised not to interfere with its subjects' religious beliefs.",
+    "Sati did not disappear completely. In 1987 Roop Kanwar, an eighteen-year-old widow, died on her husband's pyre at Deorala in Rajasthan. The case led to nationwide protests by women's groups and to a new law, the Commission of Sati (Prevention) Act, which made it a crime not only to help with sati but also to glorify it, for example by building shrines or holding ceremonies in honour of a sati.",
+    "Historians have since asked how the debate of the 1820s was framed. Lata Mani has argued that both sides argued mainly about scripture and tradition, and that the women at the centre of the debate were treated as objects of argument rather than as people with their own views. Others stress the courage and originality of reformers like Ram Mohan Roy, who changed the terms of debate within Hindu society itself."
+  ],
+  "acrossRegions": [
+    {"r": "east", "text": "Most recorded cases in the Bengal Presidency came from the districts around Calcutta, and the debate was fought in Calcutta's newspapers, petitions and societies."},
+    {"r": "ganga", "text": "The Bengal Presidency then reached up the Ganga to Bihar and Banaras, where cases were also recorded and the ban also applied."},
+    {"r": "central", "text": "The Eran inscription of 510 CE, in today's Madhya Pradesh, is the oldest dated record of a sati in India."},
+    {"r": "west", "text": "Rajput states, outside Company rule, saw sati continue longer, and many memorials survive in Rajasthan. Bombay Presidency passed its own ban in 1830."},
+    {"r": "deccan", "text": "Karnataka has many medieval memorial stones, called mastikal, for women who died as satis."},
+    {"r": "south", "text": "Madras Presidency passed a regulation like Bengal's in 1830."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "The text of Regulation XVII of 1829 and Bentinck's minute of 8 November 1829."},
+    {"label": "evidence", "text": "Company records of reported cases from 1815 to 1828, the replies of officials consulted in 1829, and the petitions for and against the ban."},
+    {"label": "evidence", "text": "Ram Mohan Roy's tracts of 1818 and 1820, and Bengali newspapers of the 1820s."},
+    {"label": "evidence", "text": "The Eran inscription of 510 CE and the many sati memorial stones of medieval India."},
+    {"label": "tradition", "text": "The story that Ram Mohan Roy turned against sati after witnessing the death of his brother's widow."},
+    {"label": "debated", "text": "How accurate the official counts were, why the custom was more common around Calcutta, and how far the women involved acted by their own choice."}
+  ],
+  "debates": [
+    "Why were cases so much more numerous in the districts around Calcutta than elsewhere? Historians have pointed to inheritance law in Bengal, social change and the very act of counting.",
+    "Was the ban mainly the result of Indian reform, British missionary pressure or colonial policy?",
+    "Did the official system of 1813–1829, which allowed 'voluntary' sati, reduce the practice or give it the appearance of approval?",
+    "How should historians recover the experience of the women, who left almost no words of their own?"
+  ],
+  "timeline": [
+    {"y": -316, "when": "316 BCE", "text": "A Greek historian records a widow's death on her husband's pyre."},
+    {"y": 510, "when": "510", "text": "The Eran inscription records the sati of Goparaja's wife."},
+    {"y": 1813, "when": "1813", "text": "Company rules permit sati judged 'voluntary' and forbid other cases."},
+    {"y": 1815, "when": "1815", "text": "Officials begin counting cases in the Bengal Presidency."},
+    {"y": 1818, "when": "1818", "text": "Ram Mohan Roy publishes his first tract against sati; recorded cases reach their peak."},
+    {"y": 1828, "when": "1828", "text": "Bentinck becomes Governor-General; Ram Mohan Roy founds the Brahmo Sabha."},
+    {"y": 1829, "when": "4 December 1829", "text": "Regulation XVII bans sati in the Bengal Presidency."},
+    {"y": 1830, "when": "1830", "text": "The Dharma Sabha is founded; Madras and Bombay ban sati."},
+    {"y": 1832, "when": "1832", "text": "The Privy Council rejects the appeal against the ban."},
+    {"y": 1833, "when": "1833", "text": "Ram Mohan Roy dies in Bristol."},
+    {"y": 1856, "when": "1856", "text": "The Hindu Widows' Remarriage Act is passed."},
+    {"y": 1987, "when": "1987", "text": "After the death of Roop Kanwar, a new law against sati is passed."}
+  ],
+  "goSee": [
+    {"name": "Raja Rammohun Roy Memorial Museum, Kolkata", "place": "calcutta", "text": "Ram Mohan Roy's former house in north Kolkata, now a museum about his life and work."},
+    {"name": "Victoria Memorial, Kolkata", "place": "calcutta", "text": "Galleries on Calcutta in the Company period, including the age of reform."},
+    {"name": "Eran (Sagar district, Madhya Pradesh)", "place": "eran", "text": "The site of the inscription of 510 CE, along with the great stone boar and the pillar of the Gupta age."},
+    {"name": "Arnos Vale cemetery, Bristol (England)", "text": "The tomb of Ram Mohan Roy, built in an Indian style."}
+  ],
+  "readNext": [
+    {"level": "start", "text": "Sekhar Bandyopadhyay, From Plassey to Partition: A History of Modern India (2004)"},
+    {"level": "deeper", "text": "Lata Mani, Contentious Traditions: The Debate on Sati in Colonial India (1998)"},
+    {"level": "deeper", "text": "Andrea Major, Pious Flames: European Encounters with Sati, 1500–1830 (2006)"},
+    {"level": "primary", "text": "Andrea Major (ed.), Sati: A Historical Anthology (2007), a collection of sources from many centuries"},
+    {"level": "primary", "text": "The English Works of Raja Rammohun Roy (several editions), including his tracts on the burning of widows"}
+  ],
+  "related": ["battle-of-plassey", "treaty-of-yandabo", "phules-girls-school", "revolt-of-1857"],
+  "sources": [
+    {"title": "Suttee (Encyclopaedia Britannica)", "url": "https://www.britannica.com/topic/suttee", "unverified": true},
+    {"title": "Ram Mohan Roy (Encyclopaedia Britannica)", "url": "https://www.britannica.com/biography/Ram-Mohan-Roy", "unverified": true},
+    {"title": "Sati (practice) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sati_(practice)", "unverified": true},
+    {"title": "Bengal Sati Regulation, 1829 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bengal_Sati_Regulation,_1829", "unverified": true},
+    {"title": "Ram Mohan Roy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy", "unverified": true}
+  ]
+}

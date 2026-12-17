@@ -53,6 +53,10 @@ Coastlines and land (1:50m), lakes (1:50m) and rivers (1:10m inside South Asia, 
 
 `data/places.json` lists about 150 places with approximate coordinates, typed in by hand for this project. Please report wrong positions.
 
+## States through time
+
+`data/states.json` lists today's states and union territories with their names in the six languages, the places from `data/places.json` inside each, and, for states with no place yet, one city point with approximate coordinates typed in by hand. `data/state_rulers.json` is built from it by `tools/build_states.py`, which checks which map shapes (Cliopatria before 1947, Natural Earth from 1947, as above) contain each point. It adds nothing to the Cliopatria data. Because the map data has gaps (for example, it has no shape for the Ahom kingdom in Assam), the state page also shows the hand-made ruler list of the wider story region.
+
 ## Who ruled where (panel and timeline)
 
 `data/dynasties.json` is a hand-made draft list of the main powers in each story region with approximate first and last years. Many dates are debated. It is not derived from Cliopatria, so its names and dates can differ from the map's. Since version 0.2 the regions outside the subcontinent (Iran, Central Asia, Tibet and China, Southeast Asia) list only powers directly connected to India, each with a sentence saying how.

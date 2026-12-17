@@ -1,0 +1,144 @@
+{
+  "id": "nalanda-founded",
+  "chapter": "ch03",
+  "y": 430,
+  "when": "5th century",
+  "title": "Nalanda monastery is founded under Kumaragupta I",
+  "places": ["nalanda", "rajgir", "pataliputra", "bodhgaya", "vikramashila", "paharpur", "valabhi"],
+  "regions": ["ganga", "east"],
+  "focus": { "year": 430, "place": "nalanda", "zoom": 6 },
+  "summary": "Some time in the fifth century, a Buddhist monastery was founded at Nalanda, a village a short way north of Rajgir in Bihar. According to the Chinese pilgrim Xuanzang, its first founder was a king called Shakraditya, usually identified with the Gupta emperor Kumaragupta I (c. 415–455). Later kings added more monasteries and temples, and by the seventh century Nalanda had become the most famous centre of Buddhist learning in Asia, drawing students from China, Korea, Tibet and Southeast Asia. Its exact founding date is not known, and the story of its beginnings rests mainly on later accounts.",
+  "background": [
+    "Nalanda lies in the plain of south Bihar, close to Rajagriha (Rajgir), the old capital of Magadha, and not far from Bodh Gaya and Pataliputra. The area was full of memories of the Buddha and of Mahavira. Pali texts say the Buddha stayed at Nalanda in a mango grove, and that his disciple Shariputra was born and died in a nearby village. Jain texts say that Mahavira spent many rainy seasons at Nalanda and Rajagriha.",
+    "By the Gupta period, Buddhism in India was organised around monasteries (viharas) where monks lived, studied and taught. Large monasteries were supported by gifts of land and villages from kings, merchants and lay followers, recorded in inscriptions on stone and copper plates. Some, such as the monasteries at Sarnath, Mathura and in Gandhara, were already famous for their scholars.",
+    "Buddhist thought had grown into several schools. The Mahayana traditions, with their philosophies of emptiness (Madhyamaka) and of consciousness (Yogachara), produced great teachers such as Nagarjuna, Asanga and Vasubandhu. Buddhist logic and debate were developing too. Learning was carried on in Sanskrit, the language of scholars across India.",
+    "The Gupta kings were themselves devotees of Vishnu, but they and their officers also gave to Buddhist and Jain communities. An officer of [[event:chandragupta-ii-and-the-satraps|Chandragupta II]] made a gift to the monks of Sanchi around 412. Kumaragupta I, Chandragupta's son, ruled a large and wealthy empire for about forty years; his many coins show him performing the horse sacrifice and riding a peacock like the god Kartikeya.",
+    "Copper-plate grants from Bengal, such as those found at Damodarpur, show how Kumaragupta's officials recorded land sales and gifts in this period. The same kind of grant would later support Nalanda.",
+    "When [[event:faxian-in-india|Faxian]] passed near the spot around 405–410, he mentioned the village of Nala, birthplace of Shariputra, and a stupa there, but no great monastery. This is one reason historians place the founding after his visit, in Kumaragupta's reign or later."
+  ],
+  "story": [
+    {
+      "heading": "A village with a long memory",
+      "when": "before the 5th century",
+      "text": [
+        "Long before the monastery, Nalanda appears in Buddhist and Jain texts as a prosperous place near Rajagriha. Later Tibetan tradition, especially the history written by Taranatha in 1608, goes further: it says Ashoka built a temple at Nalanda and that Nagarjuna, the great philosopher of the second or third century, studied there. These stories were written down more than a thousand years later, and no archaeological evidence confirms them. Excavated levels at the site so far go back to the Gupta period."
+      ]
+    },
+    {
+      "heading": "Shakraditya, the founder",
+      "when": "c. 415–455",
+      "text": [
+        "Our main account of the founding comes from Xuanzang, who studied at Nalanda in the 630s. He was told that after the Buddha's death a king named Shakraditya, out of respect for the Buddha, built a monastery there. His son Buddhagupta built another monastery to the south of it, his successor Tathagatagupta one to the east, and Baladitya one to the north-east. Later, Baladitya's son Vajra built one more to the west, and a king of central India built another to the north and a high wall around them all.",
+        "Shakra is another name of Indra, king of the gods, and Mahendra means the same: 'great Indra'. Kumaragupta I used the title Mahendraditya on his coins. Most historians therefore identify Shakraditya with Kumaragupta I, and date the founding to his reign, about 415–455. The other names in Xuanzang's list, Buddhagupta and Baladitya, look like later Gupta kings, Budhagupta and Narasimhagupta Baladitya. But the list mixes names in an order that does not quite match the known Gupta succession, and Tathagatagupta and Vajra are not known from other sources.",
+        "So the identification of the founder is reasonable but not certain. Some historians think the first monastery could be a little later, in the late fifth century. No foundation inscription of Kumaragupta has been found at the site."
+      ]
+    },
+    {
+      "heading": "The first buildings",
+      "when": "5th–6th century",
+      "text": [
+        "Excavations show that the monasteries at Nalanda were built of brick in a regular plan: a square courtyard surrounded by small cells for monks, with a shrine facing the entrance, a well, and a veranda. The monasteries stood in a long row, with temples and stupas facing them across a wide open space. Many buildings were rebuilt again and again on the same spot; the great stupa now called Temple 3 shows seven phases of construction, one on top of another.",
+        "The earliest levels belong to the Gupta period, but it is hard to date individual buildings exactly. Clay seals found in great numbers carry the emblem of the monastery, a wheel of the dharma flanked by two deer, and the legend 'of the community of venerable monks of the great monastery of Shri Nalanda'. Other seals belong to Gupta and later kings, and to villages and officials who sent letters or gifts."
+      ]
+    },
+    {
+      "heading": "Kings add to the foundation",
+      "when": "late 5th – 7th century",
+      "text": [
+        "Nalanda grew because each generation of patrons added to it. Inscriptions found at the site record gifts by later Gupta kings, by the Maukharis and by Harsha of Kannauj in the seventh century. An inscription of the eighth century, from the time of King Yashovarman of Kannauj, describes the rows of monasteries rising like clouds.",
+        "The monastery lived on the income of villages granted to it. Xuanzang says that a hundred villages had been given for its support, and that two hundred families in them supplied rice, butter and milk each day, so that the students did not have to go begging. His biographer adds that the king had granted the revenue of these villages. These figures come from a visitor and may be rounded, but they show how a great monastery was supported by land."
+      ]
+    },
+    {
+      "heading": "Nalanda at its height",
+      "when": "7th century",
+      "text": [
+        "By the time Xuanzang arrived around 637, Nalanda was the leading Buddhist centre of India. Its head was the aged teacher Shilabhadra, who taught Xuanzang the Yogachara philosophy. Xuanzang's biographer, Huili, says that there were ten thousand monks and students; many historians think this figure is too high. The Chinese monk Yijing, who studied there for about ten years in the 670s and 680s, gives a smaller number, a little over three thousand monks.",
+        "Students studied not only Buddhist philosophy but also grammar, logic, medicine and the Vedas, since debate with other schools required knowing their texts. According to Xuanzang, entry was hard: the gatekeepers questioned newcomers, and most failed. Famous teachers associated with Nalanda in this period include Dharmapala, Shilabhadra and Chandrakirti, though some links between particular scholars and Nalanda rest on later tradition.",
+        "Foreign students came from China, Korea, Central Asia and Southeast Asia. Yijing describes the daily routine of the monks, their rules on food and bathing, and the bells that marked the hours. Nalanda had libraries of manuscripts; later Tibetan tradition names three library buildings, but their size is not known."
+      ]
+    },
+    {
+      "heading": "Under the Palas",
+      "when": "8th–12th century",
+      "text": [
+        "From the mid-eighth century, the Buddhist Pala kings of Bengal and Bihar became Nalanda's main patrons. A copper-plate inscription of the Pala king Devapala, found at Nalanda, records that Balaputradeva, a king of the Shailendra dynasty of Suvarnadvipa (Sumatra and Java), built a monastery at Nalanda, and that Devapala granted villages to support it. The Palas also founded new monasteries, such as Vikramashila and Somapura (Paharpur), which later shared Nalanda's fame.",
+        "Teachers from Nalanda and these other monasteries travelled to Tibet. Tibetan tradition holds that Shantarakshita, a scholar of Nalanda, helped to found the first Tibetan monastery at Samye in the late eighth century. Much of the Indian Buddhist learning of this period survives today mainly in Tibetan and Chinese translation."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Kumaragupta I", "role": "Gupta emperor, c. 415–455", "text": "Son of Chandragupta II. He ruled a large and stable empire and used the title Mahendraditya. He is usually identified with Shakraditya, the founder of Nalanda in Xuanzang's account, though no inscription at the site names him as founder." },
+    { "name": "Xuanzang", "role": "Chinese monk and pilgrim, c. 602–664", "text": "He studied at Nalanda for several years in the 630s and 640s and recorded the story of its founding. His account and his biography by Huili are the main sources for Nalanda in the seventh century." },
+    { "name": "Shilabhadra", "role": "head of Nalanda, 7th century", "text": "An elderly teacher of the Yogachara school when Xuanzang arrived. Xuanzang studied under him, and calls him the most learned man at Nalanda." },
+    { "name": "Yijing", "role": "Chinese monk, 635–713", "text": "He sailed to India by way of Sumatra and studied at Nalanda for about ten years. His book on Buddhist practice in India describes the rules and daily life of the monastery." },
+    { "name": "Balaputradeva", "role": "Shailendra king of Suvarnadvipa, 9th century", "text": "A ruler in Southeast Asia who built a monastery at Nalanda, as recorded in a copper plate of the Pala king Devapala. He shows how far Nalanda's fame reached across the sea." }
+  ],
+  "aftermath": [
+    "For about seven centuries Nalanda was one of the great centres of learning in Asia. Its graduates and texts shaped Buddhism in Tibet, China, Korea, Japan and Southeast Asia. The Buddhist philosophy and logic studied there influenced Hindu and Jain thinkers too, who debated with Buddhist scholars and answered their arguments.",
+    "Nalanda was not unique. Valabhi in Gujarat was also famous for its monks; Yijing compares the two. Under the Palas, Vikramashila became an even more important centre for teachers going to Tibet, such as Atisha in the eleventh century. Learning moved between these monasteries.",
+    "Around 1200, the monasteries of Bihar suffered heavy damage during the campaigns of Bakhtiyar Khalji, a commander in the service of the Ghurid rulers. A Persian chronicle written a few decades later, the Tabaqat-i Nasiri, describes the capture of a fortified place full of books and shaven-headed men that turned out to be a vihara; most historians think this refers to Odantapuri rather than Nalanda. How and when Nalanda itself was abandoned is debated. Royal patronage had already shifted, and the decline of Buddhism in India had several causes. The Tibetan monk Dharmasvamin, who visited in 1235, found most buildings damaged and deserted, but an old teacher still instructing a small group of students.",
+    "The site was forgotten for centuries. In the nineteenth century, Alexander Cunningham identified the ruins near the village of Bargaon as Nalanda, using Xuanzang's descriptions. The Archaeological Survey of India excavated there from 1915 to 1937, and again later. In 2016 the archaeological site of Nalanda Mahavihara was inscribed as a UNESCO World Heritage Site.",
+    "In 2010 the Indian Parliament passed an act to set up a new Nalanda University near the old site, supported by several Asian countries; it began teaching in 2014. Nalanda's name has become a symbol of India's tradition of learning and of its ties with the rest of Asia."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "Nalanda stood in the old heartland of Magadha, near Rajgir, Bodh Gaya and Pataliputra, supported first by Gupta kings and later by the rulers of Kannauj." },
+    { "r": "east", "text": "The Pala kings of Bengal and Bihar were Nalanda's great patrons from the eighth century, and founded the sister monasteries of Vikramashila and Somapura (Paharpur)." },
+    { "r": "west", "text": "Valabhi in Saurashtra was another famous centre of Buddhist learning; Yijing says students from all over India went to both Nalanda and Valabhi." },
+    { "r": "south", "text": "Xuanzang says that the scholar Dharmapala, a head of Nalanda, came from Kanchipuram; learned monks from the south took part in Nalanda's life." },
+    { "r": "tibetchina", "text": "Chinese monks such as Xuanzang and Yijing studied at Nalanda and wrote the main accounts of it. Tibetan tradition holds that Nalanda scholars helped to found Buddhism in Tibet." },
+    { "r": "seasia", "text": "Yijing studied Sanskrit in Srivijaya (Sumatra) on his way, and the Shailendra king Balaputradeva built a monastery at Nalanda in the ninth century." },
+    { "r": "centralasia", "text": "Students and monks from Central Asia came to Nalanda, and texts from India travelled back along the Silk Roads." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Excavations by the Archaeological Survey of India since 1915, which uncovered rows of monasteries, temples and the great stupa (Temple 3), with many building phases from the Gupta period onwards." },
+    { "label": "evidence", "text": "Clay seals of the monastery and of kings, and inscriptions found at the site, such as those of the time of Yashovarman and the copper plate of Devapala." },
+    { "label": "evidence", "text": "The accounts of Xuanzang, his biographer Huili, and Yijing, who all knew Nalanda in the seventh century." },
+    { "label": "tradition", "text": "Xuanzang's list of royal founders, from Shakraditya onwards, which he heard at Nalanda two centuries after the founding." },
+    { "label": "tradition", "text": "Tibetan histories, such as Taranatha's, that link Nalanda with Ashoka, Nagarjuna and other early figures." },
+    { "label": "debated", "text": "Whether Shakraditya was Kumaragupta I, when exactly the first monastery was built, and how and when Nalanda was finally abandoned." }
+  ],
+  "debates": [
+    "Was Shakraditya, the founder named by Xuanzang, really Kumaragupta I, and was the first monastery built in his reign or later?",
+    "Was there a Buddhist establishment at Nalanda before the Guptas, as Tibetan tradition says?",
+    "How many monks lived at Nalanda at its height: ten thousand, as Huili says, or about three thousand, as Yijing suggests?",
+    "Was Nalanda destroyed in Bakhtiyar Khalji's campaigns around 1200, or did it decline over a longer period for several reasons?",
+    "Should Nalanda be called a 'university' in the modern sense, or a great monastery where learning was part of religious life?"
+  ],
+  "timeline": [
+    { "y": 405, "when": "c. 405–410", "text": "Faxian passes the village of Nala and mentions no great monastery." },
+    { "y": 415, "when": "c. 415", "text": "Kumaragupta I becomes Gupta emperor." },
+    { "y": 430, "when": "5th century", "text": "The first monastery at Nalanda is founded, according to Xuanzang by Shakraditya." },
+    { "y": 455, "when": "c. 455", "text": "Kumaragupta I dies; later Gupta kings add monasteries." },
+    { "y": 637, "when": "c. 637", "text": "Xuanzang arrives and studies under Shilabhadra." },
+    { "y": 675, "when": "c. 675–685", "text": "Yijing studies at Nalanda for about ten years." },
+    { "y": 850, "when": "9th century", "text": "Devapala's copper plate records the monastery of Balaputradeva." },
+    { "y": 1200, "when": "c. 1200", "text": "The monasteries of Bihar are attacked during Bakhtiyar Khalji's campaigns." },
+    { "y": 1235, "when": "1235", "text": "Dharmasvamin finds Nalanda mostly ruined, with a few students." },
+    { "y": 1915, "when": "1915", "text": "The Archaeological Survey of India begins excavations." },
+    { "y": 2016, "when": "2016", "text": "Nalanda Mahavihara becomes a UNESCO World Heritage Site." }
+  ],
+  "goSee": [
+    { "name": "Nalanda Mahavihara (Nalanda, Bihar)", "place": "nalanda", "text": "The excavated monasteries and temples, including the great stupa known as Temple 3; a UNESCO site." },
+    { "name": "Nalanda Archaeological Museum", "place": "nalanda", "text": "Seals, sculptures, inscriptions and other finds from the excavations." },
+    { "name": "Xuanzang Memorial Hall (Nalanda)", "place": "nalanda", "text": "A modern memorial to the Chinese pilgrim who described Nalanda." },
+    { "name": "Rajgir (Bihar)", "place": "rajgir", "text": "The old capital of Magadha nearby, with the Vulture Peak and other places linked with the Buddha." },
+    { "name": "Vikramashila (Bhagalpur, Bihar)", "place": "vikramashila", "text": "The ruins of the great Pala-era monastery that later rivalled Nalanda." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "William Dalrymple, The Golden Road: How Ancient India Transformed the World (2024)" },
+    { "level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)" },
+    { "level": "deeper", "text": "H. D. Sankalia, The University of Nalanda (1934)" },
+    { "level": "deeper", "text": "Sukumar Dutt, Buddhist Monks and Monasteries of India (1962)" },
+    { "level": "primary", "text": "Xuanzang, Si-Yu-Ki: Buddhist Records of the Western World, translated by Samuel Beal (1884)" },
+    { "level": "primary", "text": "Yijing, A Record of the Buddhist Religion as Practised in India and the Malay Archipelago, translated by J. Takakusu (1896)" }
+  ],
+  "related": ["faxian-in-india", "xuanzang-in-india", "gopala-and-the-palas", "harsha-comes-to-power", "buddha-and-mahavira"],
+  "sources": [
+    { "title": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/1502/", "unverified": true },
+    { "title": "Nalanda mahavihara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara", "unverified": true },
+    { "title": "Kumaragupta I (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kumaragupta_I", "unverified": true },
+    { "title": "Nalanda (Encyclopaedia Britannica)", "url": "https://www.britannica.com/place/Nalanda", "unverified": true },
+    { "title": "Xuanzang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Xuanzang", "unverified": true }
+  ]
+}

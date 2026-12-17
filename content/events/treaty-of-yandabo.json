@@ -1,0 +1,139 @@
+{
+  "id": "treaty-of-yandabo",
+  "chapter": "ch10",
+  "y": 1826,
+  "when": "1826",
+  "title": "Treaty of Yandabo: the Company takes Assam",
+  "places": ["guwahati", "sivasagar", "imphal", "yangon", "calcutta"],
+  "regions": ["northeast", "seasia", "east"],
+  "focus": { "year": 1826, "place": "guwahati", "zoom": 5 },
+  "summary": "On 24 February 1826, at the village of Yandabo on the Irrawaddy river, not far from the Burmese capital Ava, the kingdom of Burma made peace with the East India Company after two years of war. Burma gave up its claims to Assam, Manipur, Cachar and Jaintia, ceded the coastal provinces of Arakan and Tenasserim, and agreed to pay a large indemnity. For the Brahmaputra valley it marked the end of six centuries of Ahom rule and the start of British rule over the Northeast, which soon brought tea gardens, new migrants and new borders.",
+  "background": [
+    "For nearly six hundred years the Ahom kings had ruled the Brahmaputra valley, which they had defended against the Mughals at [[event:battle-of-saraighat|Saraighat]] in 1671. In the later eighteenth century the kingdom was weakened from within. The Moamoria rebellion, a rising led by followers of a Vaishnava sattra against the Ahom court and its officials, lasted from 1769 into the 1800s and left much of Upper Assam ruined and depopulated. In 1792 the Ahom king even asked the Company for help, and a small Company force under Captain Thomas Welsh briefly restored order.",
+    "The court then split between rival ministers. In about 1816 Badan Chandra Borphukan, the Ahom viceroy of Lower Assam, fled to Burma and asked its king for help. Burma, under the Konbaung dynasty, was at the height of its power. It had conquered Arakan on the Bay of Bengal in 1784 and repeatedly fought Manipur. The Ahom kings themselves were now often young or weak, and real power lay with the great ministers.",
+    "Burmese armies entered Assam in 1817 and again in 1819, putting their own choice of Ahom princes on the throne. By about 1821 they ruled Assam directly. Assamese chronicles and memory describe these years as a time of great cruelty, with killings, burnings and many people carried off as captives; the period is remembered in Assamese as the time of the Maan, the Burmese. In 1819 Burmese forces also overran Manipur, beginning what Manipuris call the 'seven years' devastation'.",
+    "Burma's advance brought it to the edge of the Company's Bengal. Refugees from Arakan had crossed into Chittagong for years, and the Burmese demanded their return. Princes from Assam, Manipur and Cachar sought shelter in Company territory. In 1823 Burmese troops occupied Shahpuri, a small island at the mouth of the Naf river claimed by the Company, and in early 1824 they moved into Cachar. The Company declared war in March 1824."
+  ],
+  "story": [
+    {
+      "heading": "War on two fronts",
+      "when": "1824",
+      "text": [
+        "The Burmese commander Maha Bandula, Burma's most famous general, advanced from Arakan towards Chittagong and in May 1824 defeated a Company force at Ramu. There was alarm in Calcutta. But the Company did not try to fight its way through the hills and jungles of the frontier alone. It sent an expedition by sea.",
+        "The court at Ava was confident. Burmese armies had won many wars against Siam, Manipur and Arakan, and few at court knew much about the Company's strength. According to later accounts, some at court even talked of marching on Bengal.",
+        "On 11 May 1824 a fleet from Calcutta and Madras landed troops under Sir Archibald Campbell at Rangoon, the main port of lower Burma. The people of Rangoon had fled, taking food with them, and the invaders found the town almost empty. The Burmese court recalled Bandula and his army to defend the heartland. Campbell's army held Rangoon, but through the monsoon it suffered terribly from fever and dysentery, and short supplies of fresh food."
+      ]
+    },
+    {
+      "heading": "Trouble at Barrackpore",
+      "when": "November 1824",
+      "text": [
+        "Many sepoys of the Bengal army, recruited largely from Awadh and Bihar, did not want to go to Burma. Some feared that crossing the sea would break caste rules; there were also complaints about pay and about the lack of bullocks to carry their baggage overland. At Barrackpore near Calcutta in November 1824, men of the 47th Bengal Native Infantry refused to march. Artillery was turned on them, many were killed, and the regiment was struck off the army's list. It was an early sign of tensions that would return in 1857."
+      ]
+    },
+    {
+      "heading": "The Burmese leave Assam and Manipur",
+      "when": "1824–1825",
+      "text": [
+        "In the Northeast, Company troops advanced up the Brahmaputra from Goalpara in 1824 and occupied Guwahati. Moving slowly upriver, they reached the old Ahom capital of Rangpur, near today's Sivasagar, where the Burmese garrison surrendered in January 1825. By the middle of the year the Burmese had left the valley.",
+        "Gambhir Singh, a prince of Manipur's ruling family, raised a force known as the Manipur Levy with Company arms and officers. In 1825 it drove the Burmese out of Manipur. Cachar was cleared of Burmese troops as well."
+      ]
+    },
+    {
+      "heading": "Danubyu and the march up the Irrawaddy",
+      "when": "1825",
+      "text": [
+        "Bandula brought a large army south and attacked Campbell's lines around Rangoon and the Shwedagon pagoda in December 1824. After days of fighting he was beaten back and withdrew up the river. He then held the fortified town of Danubyu on the Irrawaddy. On 1 April 1825 he was killed there by a shell, and his army broke up. Arakan was taken by another Company force, though fever killed many of its men.",
+        "Campbell moved up the river and occupied Prome. Talks with Burmese envoys late in 1825 failed, because the court at Ava would not accept the Company's terms. Fighting resumed, and early in 1826 the Company's army advanced further, until it was only a few days' march from Ava. Burmese forces made a last stand at Pagan, the old royal city, and were defeated there in February 1826."
+      ]
+    },
+    {
+      "heading": "The treaty",
+      "when": "24 February 1826",
+      "text": [
+        "At Yandabo, King Bagyidaw's envoys accepted the Company's terms. The treaty said that Burma would give up all claims on Assam and its dependencies and on Cachar and Jaintia, and would recognise Gambhir Singh as ruler of Manipur if he wished to return there. Burma ceded Arakan and Tenasserim, its coastal provinces to the west and south, and agreed to pay one crore rupees in instalments. It also agreed to receive a British resident at Ava and to negotiate a commercial treaty.",
+        "The Company's army withdrew towards Rangoon only after the first instalment of the indemnity had been paid. Later in 1826 a Company envoy, John Crawfurd, went to Ava to negotiate the promised commercial treaty, but the agreement he obtained gave the Company little.",
+        "The war had been long and costly. Thousands of soldiers on the Company's side died, far more of them from disease than in battle, and its expense strained the Company's finances. For Burma, the loss of territory and the indemnity were a heavy blow to a kingdom that had seen itself as the strongest in the region."
+      ]
+    },
+    {
+      "heading": "Deciding Assam's future",
+      "when": "1826–1838",
+      "text": [
+        "Scott tried at first to govern through Assamese officials and some of the old Ahom institutions. But the Company ended the old system in which free men, called paiks, owed the state regular labour and service, and replaced it with taxes paid in money. This changed the basis of Assamese society.",
+        "The treaty did not say who would rule Assam itself. David Scott, the Company's agent for the North-East Frontier, governed it at first. Lower Assam, around Guwahati, was placed under direct Company administration. In 1833 Upper Assam was handed to an Ahom prince, Purandar Singha, as a tributary ruler, but in 1838 it was annexed too, and the Ahom kingdom came to an end."
+      ]
+    }
+  ],
+  "people": [
+    {"name": "Maha Bandula", "role": "Burmese general, died 1825", "text": "Burma's leading commander. He conquered parts of Manipur and Assam for the Konbaung kings, won at Ramu in 1824 and was killed defending Danubyu. He is honoured as a national hero in Myanmar."},
+    {"name": "Archibald Campbell", "role": "Company general", "text": "He led the sea-borne expedition to Rangoon in 1824 and the advance up the Irrawaddy that forced Burma to make peace at Yandabo."},
+    {"name": "Gambhir Singh", "role": "ruler of Manipur, died 1834", "text": "A prince of Manipur who raised the Manipur Levy, freed his kingdom from Burmese rule in 1825 and was recognised as its ruler by the treaty."},
+    {"name": "Purandar Singha", "role": "Ahom king", "text": "An Ahom prince placed on the throne of Upper Assam by the Company in 1833. He was removed in 1838 when the Company annexed his territory."},
+    {"name": "David Scott", "role": "Company agent for the North-East Frontier", "text": "He managed relations with Assam, the hill peoples and Burma before and after the war, and set up the first Company administration in Assam. He died in 1831."},
+    {"name": "Bagyidaw", "role": "king of Burma, 1819–1837", "text": "The Konbaung king in whose reign Burma reached its widest extent and then lost Assam, Manipur, Arakan and Tenasserim."}
+  ],
+  "aftermath": [
+    "The treaty brought the Brahmaputra valley into British India for the first time. Assam was at first attached to the Bengal Presidency and governed from Calcutta. Bengali officials and clerks came with the new administration, and in 1836 Bengali replaced Assamese as the language of courts and schools in Assam. Assamese was restored in 1873, after long protests, but the episode left a lasting memory.",
+    "Resistance continued for years. Gomdhar Konwar, an Ahom prince, led a rising in 1828, and Ahom nobles plotted another in 1830; their leaders were executed or exiled. In the hills above the Brahmaputra and Surma valleys, U Tirot Sing of the Khasi Hills fought the Company from 1829 until his capture in 1833. Cachar was annexed in 1832 and Jaintia in 1835.",
+    "Tea changed Assam's economy. Wild tea plants grown by the Singpho people of Upper Assam were brought to British attention in the 1820s, with help from Assamese such as Maniram Dewan. The Assam Company was founded in 1839, and tea gardens spread across the valley. Their workers were brought in large numbers from Chota Nagpur, Bihar and other regions under harsh contracts, and their descendants are a large part of Assam's population today. Maniram Dewan himself was hanged in 1858 for his part in plans for a rising during the revolt of 1857.",
+    "Manipur remained a separate kingdom under its own rulers, linked to the British by treaty, until it was taken under British control after a war in 1891. In 1834 the Company returned the Kabaw valley to Burma in exchange for compensation to Manipur, a decision that still affects the border between India and Myanmar.",
+    "For Burma, Yandabo was the first of three wars. The Company and then the British Crown annexed lower Burma in 1852 and the rest of the kingdom in 1885, ruling it as part of British India until 1937."
+  ],
+  "acrossRegions": [
+    {"r": "northeast", "text": "The Ahom kingdom, already weakened, came under Company rule: Lower Assam from the 1820s and Upper Assam in 1838. Manipur regained its independence under Gambhir Singh, and Cachar and Jaintia were soon annexed."},
+    {"r": "seasia", "text": "The war was fought mostly in Burma, at Rangoon, Danubyu and Prome. Burma lost Arakan and Tenasserim, and paid a large indemnity."},
+    {"r": "east", "text": "Calcutta organised the war. Chittagong faced the Burmese advance from Arakan, and the sepoys at Barrackpore refused to march in 1824."},
+    {"r": "ganga", "text": "Many Bengal army sepoys came from Awadh and Bihar. Their fears about crossing the sea and their complaints over pay lay behind the Barrackpore mutiny."},
+    {"r": "south", "text": "Troops from the Madras army, more willing to travel by sea, made up a large part of the Rangoon expedition."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "The text of the Treaty of Yandabo, and Company despatches and records of the war."},
+    {"label": "evidence", "text": "Narratives by Company officers, such as Major John Snodgrass's account of the campaign in Burma, published in 1827."},
+    {"label": "evidence", "text": "Burmese royal chronicles, which record the war from the Konbaung court's side."},
+    {"label": "tradition", "text": "Assamese buranjis (chronicles) and popular memory of the Burmese occupation, the time of the Maan."},
+    {"label": "tradition", "text": "Manipuri chronicles, such as the Cheitharol Kumbaba, and the memory of the 'seven years' devastation'."},
+    {"label": "debated", "text": "Whether the Company went to war to defend its frontier or to expand, and how many people Assam lost during the Burmese occupation."}
+  ],
+  "debates": [
+    "Did the Company fight to protect Bengal from a Burmese threat, or did it use the frontier crisis to expand?",
+    "How many people did Assam lose to killings, captivity and flight during the Burmese invasions? Figures given in later accounts vary widely and are uncertain.",
+    "Should the Company's take-over of Assam be seen as a liberation from Burmese rule, a conquest, or both?",
+    "Was the Company justified in giving the Kabaw valley to Burma in 1834?"
+  ],
+  "timeline": [
+    {"y": 1769, "when": "1769", "text": "The Moamoria rebellion begins in Assam."},
+    {"y": 1784, "when": "1784", "text": "Burma conquers Arakan."},
+    {"y": 1817, "when": "1817", "text": "The first Burmese army enters Assam."},
+    {"y": 1819, "when": "1819", "text": "Burmese forces invade Assam again and overrun Manipur."},
+    {"y": 1824, "when": "March 1824", "text": "The Company declares war on Burma."},
+    {"y": 1824, "when": "May 1824", "text": "Bandula wins at Ramu; Campbell takes Rangoon."},
+    {"y": 1824, "when": "November 1824", "text": "Sepoys at Barrackpore refuse to march and are fired on."},
+    {"y": 1825, "when": "1825", "text": "The Burmese leave Assam and Manipur; Bandula is killed at Danubyu."},
+    {"y": 1826, "when": "24 February 1826", "text": "Treaty of Yandabo."},
+    {"y": 1833, "when": "1833", "text": "Purandar Singha is made ruler of Upper Assam."},
+    {"y": 1838, "when": "1838", "text": "Upper Assam is annexed; Ahom rule ends."},
+    {"y": 1839, "when": "1839", "text": "The Assam Company is founded to grow tea."}
+  ],
+  "goSee": [
+    {"name": "Sivasagar (Assam)", "place": "sivasagar", "text": "The Rang Ghar, the Kareng Ghar and the Ahom tanks and temples of the last Ahom capitals."},
+    {"name": "Assam State Museum, Guwahati", "place": "guwahati", "text": "Sculptures, manuscripts and objects from the Ahom period."},
+    {"name": "Kangla Fort, Imphal", "place": "imphal", "text": "The old seat of Manipur's kings, at the heart of Imphal, with its temples and gateways."},
+    {"name": "Shwedagon Pagoda, Yangon (Myanmar)", "place": "yangon", "text": "The great pagoda of Rangoon, which Company troops used as a fortified post in 1824."}
+  ],
+  "readNext": [
+    {"level": "start", "text": "Edward Gait, A History of Assam (1906; later revised editions)"},
+    {"level": "start", "text": "Thant Myint-U, The River of Lost Footsteps: Histories of Burma (2006)"},
+    {"level": "deeper", "text": "S. L. Baruah, A Comprehensive History of Assam (1985)"},
+    {"level": "deeper", "text": "Amalendu Guha, Planter Raj to Swaraj: Freedom Struggle and Electoral Politics in Assam, 1826–1947 (1977)"},
+    {"level": "primary", "text": "John Snodgrass, Narrative of the Burmese War (1827)"}
+  ],
+  "related": ["ahom-kingdom-founded", "battle-of-saraighat", "end-of-the-maratha-wars", "revolt-of-1857"],
+  "sources": [
+    {"title": "Anglo-Burmese Wars (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/Anglo-Burmese-Wars", "unverified": true},
+    {"title": "Assam: history (Encyclopaedia Britannica)", "url": "https://www.britannica.com/place/Assam", "unverified": true},
+    {"title": "Treaty of Yandabo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo", "unverified": true},
+    {"title": "First Anglo-Burmese War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War", "unverified": true},
+    {"title": "Burmese invasions of Assam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam", "unverified": true}
+  ]
+}

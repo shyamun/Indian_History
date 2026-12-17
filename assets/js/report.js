@@ -35,6 +35,46 @@ export function initReport(getContext) {
   const dialog = $('report-dialog');
   dialog.addEventListener('click', (e) => { if (e.target === dialog) closeReport(); });
   dialog.addEventListener('close', () => { if (lastOpener && document.contains(lastOpener)) lastOpener.focus(); });
+  initSelectionReport();
+}
+
+// Select text to report: selecting words in a chapter or event page shows a small
+// "Report this" button that opens the form with the selected words filled in.
+function initSelectionReport() {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'selection-report';
+  btn.hidden = true;
+  document.body.append(btn);
+  let picked = '';
+  const hide = () => { btn.hidden = true; };
+  const update = () => {
+    const sel = window.getSelection();
+    const text = sel && !sel.isCollapsed ? sel.toString().replace(/\s+/g, ' ').trim() : '';
+    const node = sel && sel.anchorNode;
+    const article = node && (node.nodeType === 1 ? node : node.parentElement)?.closest('.chapter-article, .brief-panel');
+    if (text.length < 3 || !article || document.querySelector('dialog[open]')) { hide(); return; }
+    picked = text.length > 400 ? `${text.slice(0, 400)}…` : text;
+    const rect = sel.getRangeAt(0).getBoundingClientRect();
+    btn.textContent = t('ui.report.selection');
+    btn.hidden = false;
+    const w = btn.offsetWidth || 120;
+    const left = Math.min(Math.max(8, rect.left + rect.width / 2 - w / 2), window.innerWidth - w - 8);
+    // Below the selection on phones, where the system's own menu sits above it.
+    const below = layoutMode() === 'mobile' || rect.top < 60;
+    const top = below ? rect.bottom + 10 : rect.top - 44;
+    btn.style.left = `${left}px`;
+    btn.style.top = `${Math.min(Math.max(8, top), window.innerHeight - 48)}px`;
+  };
+  let timer = null;
+  document.addEventListener('selectionchange', () => { clearTimeout(timer); timer = setTimeout(update, 250); });
+  window.addEventListener('scroll', hide, true);
+  btn.addEventListener('mousedown', (e) => e.preventDefault()); // keep the selection
+  btn.addEventListener('click', () => {
+    hide();
+    lastOpener = null;
+    openReport('claim', `${contextFn()} · “${picked}”`);
+  });
 }
 
 export function openReport(type, where) {

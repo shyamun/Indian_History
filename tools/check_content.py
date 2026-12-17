@@ -91,6 +91,31 @@ for cid in index:
     if not ch.get('sources'):
         errors.append(f'{where}: no sources')
 
+# Full chapter translations: content/i18n/<lang>/chapters/<id>.json, same structure as the English file.
+STRUCT_KEYS = {'id', 'num', 'from', 'to', 'approx', 'r', 'event', 'y', 'place', 'label', 'level', 'url'}
+EVENT_STRUCT_KEYS = STRUCT_KEYS | {'chapter', 'places', 'regions', 'focus', 'related'}
+COUNTED = ['bigPicture', 'regions', 'turningPoints', 'people', 'howWeKnow', 'debates', 'connections', 'recent', 'goSee']
+
+
+def same_shape(en_v, tr_v, path, where, struct=STRUCT_KEYS):
+    """Arrays keep their length and order; ids, years, places, labels and links are not changed."""
+    if isinstance(en_v, list):
+        if not isinstance(tr_v, list) or len(tr_v) != len(en_v):
+            errors.append(f'{where}: {path} has {len(tr_v) if isinstance(tr_v, list) else "no"} items, English has {len(en_v)}')
+            return
+        for i, (a, b) in enumerate(zip(en_v, tr_v)):
+            same_shape(a, b, f'{path}[{i}]', where, struct)
+    elif isinstance(en_v, dict):
+        if not isinstance(tr_v, dict):
+            errors.append(f'{where}: {path} should be an object')
+            return
+        for k, v in en_v.items():
+            if k in struct and k in tr_v and tr_v[k] != v:
+                errors.append(f'{where}: {path}.{k} is {tr_v[k]!r}, English has {v!r} (ids, years, places and links are not translated)')
+            elif k in tr_v:
+                same_shape(v, tr_v[k], f'{path}.{k}', where, struct)
+
+
 # ---------- Event pages (content/events) ----------
 import re
 EVENT_MARK = re.compile(r'\[\[event:([a-z0-9-]+)\|[^\]]+\]\]')
@@ -211,6 +236,8 @@ for e in ev_index:
     if untranslated:
         warnings.append(f'{where}: no translation yet in {", ".join(untranslated)} (English is shown with the "English" chip)')
     for lang in LANGS:
+        if lang not in untranslated:
+            same_shape(ev, load(f"content/i18n/{lang}/events/{e['id']}.json"), e['id'], f"i18n/{lang}/events/{e['id']}.json", EVENT_STRUCT_KEYS)
         if lang not in untranslated and lang not in e.get('translated', []):
             errors.append(f"events/index.json: {e['id']} has a {lang} translation file but 'translated' does not list {lang}")
 
@@ -257,6 +284,48 @@ with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as fh:
     if 'translate.google' in fh.read():
         errors.append('index.html: link to Google Translate')
 
+def translated_count(en_ch, tr_ch):
+    n = sum(1 for f in ('title', 'oneLine', 'summary') if tr_ch.get(f) and tr_ch.get(f) != en_ch.get(f))
+    for key in COUNTED:
+        for a, b in zip(en_ch.get(key, []), tr_ch.get(key, [])):
+            ta = a if isinstance(a, str) else a.get('text')
+            tb = b if isinstance(b, str) else (b or {}).get('text')
+            if tb and tb != ta:
+                n += 1
+    return n
+
+
+ch_index = load('content/chapters/index.json')
+full_tr = {}  # lang -> {chapter id -> number of translated texts}
+for lang in LANGS:
+    listed = set((ch_index.get('translated') or {}).get(lang, []))
+    full_tr[lang] = {}
+    for cid in index:
+        path = os.path.join(ROOT, f'content/i18n/{lang}/chapters/{cid}.json')
+        exists = os.path.exists(path)
+        if exists != (cid in listed):
+            errors.append(f"chapters/index.json: 'translated.{lang}' {'lacks' if exists else 'lists'} {cid}, "
+                          f"but the file {'exists' if exists else 'is missing'}")
+        if not exists:
+            continue
+        en_ch = load(f'content/chapters/{cid}.json')
+        tr_ch = load(f'content/i18n/{lang}/chapters/{cid}.json')
+        where = f'i18n/{lang}/chapters/{cid}.json'
+        if tr_ch.get('id') != cid:
+            errors.append(f'{where}: id is {tr_ch.get("id")!r}')
+        same_shape(en_ch, tr_ch, cid, where)
+        full_tr[lang][cid] = translated_count(en_ch, tr_ch)
+        left = english_texts[cid] - full_tr[lang][cid]
+        if left:
+            warnings.append(f'{where}: {left} texts are still the English ones')
+
+if os.path.exists(os.path.join(ROOT, 'content/i18n/glossary.json')):
+    terms = load('content/i18n/glossary.json').get('terms', {})
+    for lang in LANGS:
+        n = sum(1 for tr in terms.values() if not tr.get(lang))
+        if n:
+            warnings.append(f'glossary.json: {n} of {len(terms)} terms have no {lang} word yet')
+
 en = load('content/i18n/en.json')
 en_keys = keys(en)
 for lang in LANGS:
@@ -268,6 +337,9 @@ for lang in LANGS:
     shown_en = 0
     for cid in index:
         done = 0
+        if cid in full_tr[lang]:
+            shown_en += english_texts.get(cid, 0) - full_tr[lang][cid]
+            continue
         for field in ('title', 'oneLine', 'summary'):
             if not chapters.get(cid, {}).get(field):
                 warnings.append(f'{lang}.json: no {field} for {cid} (English is shown)')
@@ -276,6 +348,32 @@ for lang in LANGS:
         shown_en += english_texts.get(cid, 0) - done
     warnings.append(f'{lang}: {shown_en} chapter texts are shown in English with the "English" chip; '
                     f'{missing_link.get(lang, 0)} connection sentences have no {lang} text yet')
+
+# The search index must match the content it was built from (tools/build_search.py).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_search
+for lang in ['en'] + LANGS:
+    path = f'content/search/{lang}.json'
+    if not os.path.exists(os.path.join(ROOT, path)):
+        errors.append(f'{path} is missing: run python3 tools/build_search.py')
+    elif load(path).get('entries') != build_search.build(lang):
+        errors.append(f'{path} is out of date: run python3 tools/build_search.py')
+
+# States for "My state through time" (data/states.json) and the list built from them.
+import build_states
+region_ids = {r['id'] for r in load('data/regions.json')['regions']}
+for st in load('data/states.json')['states']:
+    for pid in st['places']:
+        if pid not in places:
+            errors.append(f"states.json: {st['id']} names unknown place {pid}")
+    if st.get('r') and st['r'] not in region_ids:
+        errors.append(f"states.json: {st['id']} has unknown region {st['r']}")
+    for lang in LANGS:
+        if not (st.get('names') or {}).get(lang):
+            warnings.append(f"states.json: {st['id']} has no {lang} name")
+built = {k: v for k, v in build_states.build().items()}
+if load('data/state_rulers.json').get('points') != built:
+    errors.append('data/state_rulers.json is out of date: run python3 tools/build_states.py')
 
 for w in warnings:
     print('warning:', w)

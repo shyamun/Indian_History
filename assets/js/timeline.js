@@ -2,7 +2,7 @@
 // Reading down a column shows who ruled where at the same moment.
 import { CONFIG } from './config.js';
 import { dynastiesIn, mainChapters, regions } from './data.js';
-import { chapterField, fmtYear, localText, pick, regionName, t } from './i18n.js';
+import { chapterField, dynastyName, fmtYear, localText, pick, regionName, t } from './i18n.js';
 import { PALETTE, clamp, colorIndex, esc, wikiUrl } from './util.js';
 
 const START = -350;
@@ -63,10 +63,10 @@ export function renderTimeline(el, { year, phone }) {
       const connected = !lane.r.core;
       const color = connected ? '#7f96b2' : PALETTE[colorIndex(d.n)];
       const i = bars.push({ d, region: lane.r }) - 1;
-      const label = w >= textWidth(d.n) ? `<text class="bar-text${connected ? ' connected' : ''}" x="${x + 5}" y="${by + 13}">${esc(d.n)}</text>` : '';
-      svgBody += `<g class="bar" data-i="${i}" tabindex="0" role="button" aria-label="${esc(`${d.n}, ${fmtYear(d.f)} – ${fmtYear(d.t)}`)}">
+      const label = w >= textWidth(dynastyName(d)) ? `<text class="bar-text${connected ? ' connected' : ''}" x="${x + 5}" y="${by + 13}">${esc(dynastyName(d))}</text>` : '';
+      svgBody += `<g class="bar" data-i="${i}" tabindex="0" role="button" aria-label="${esc(`${dynastyName(d)}, ${fmtYear(d.f)} – ${fmtYear(d.t)}`)}">
         <rect x="${x}" y="${by}" width="${w}" height="${ROW - 4}" rx="4" fill="${color}" fill-opacity="${connected ? 0.22 : 0.32}" stroke="${color}" stroke-opacity="0.9"${connected ? ' stroke-dasharray="4 3"' : ''}/>
-        ${label}<title>${esc(d.n)} · ${esc(fmtYear(d.f))} – ${esc(fmtYear(d.t))}</title></g>`;
+        ${label}<title>${esc(dynastyName(d))} · ${esc(fmtYear(d.f))} – ${esc(fmtYear(d.t))}</title></g>`;
     }
     y0 += h;
   });
@@ -143,7 +143,7 @@ function showPopup({ d, region }, x, y) {
   popupEl.className = 'lanes-popup';
   popupEl.setAttribute('role', 'dialog');
   popupEl.innerHTML = `
-    <h3>${esc(d.n)}</h3>
+    <h3>${esc(dynastyName(d))}</h3>
     <p>${esc(regionName(region.id, region.name))} · ${esc(years)}</p>
     ${d.link ? `<p class="connection"><b>${esc(t('ui.map.connection'))}</b> ${localText(pick(d.link).text, pick(d.link).translated)}</p>` : ''}
     <p class="hint">${esc(t('ui.timeline.approx'))}</p>

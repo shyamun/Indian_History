@@ -1,0 +1,331 @@
+{
+  "id": "battle-of-plassey",
+  "chapter": "ch09",
+  "y": 1757,
+  "when": "1757",
+  "title": "The battle of Plassey",
+  "places": [
+    "plassey",
+    "murshidabad",
+    "calcutta"
+  ],
+  "regions": [
+    "east"
+  ],
+  "focus": {
+    "year": 1757,
+    "place": "plassey",
+    "zoom": 6
+  },
+  "summary": "On 23 June 1757, near the village of Palashi (Plassey) on the Bhagirathi river in Bengal, a small army of the English East India Company under Robert Clive met the much larger army of Siraj-ud-daulah, the young Nawab of Bengal. Before the battle the Company had made a secret agreement with the Nawab's commander Mir Jafar and with leading bankers of Murshidabad. In the battle much of the Nawab's army did not fight. Siraj-ud-daulah fled and was killed, and Mir Jafar became Nawab with Company support. Plassey gave the Company a hold over Bengal's wealth and politics, and began its rise to power in India.",
+  "background": [
+    "In the mid-1700s the Mughal province of Bengal, which also included Bihar and Orissa, was one of the richest regions in the world. Its farmers grew rice, sugar and jute; its weavers made fine cotton and silk cloth sold across Asia and Europe; Bihar produced saltpetre for gunpowder. The Nawabs of Bengal still sent tribute to the Mughal emperor in Delhi, but since the time of Murshid Quli Khan, who made Murshidabad the capital in the early 1700s, they ruled in practice on their own.",
+    "Great banking houses worked closely with the Nawabs. The most powerful was the house of Jagat Seth, which handled the government's revenue, ran the mint and lent money to everyone, the European companies included.",
+    "European trading companies had settlements along the Hughli river, the western branch of the Ganga delta: the English at Calcutta (Kolkata), founded in 1690, with Fort William; the French at Chandernagore; the Dutch at Chinsurah. A Mughal farman (order) issued by the emperor Farrukhsiyar in 1717 allowed the English Company to trade in Bengal without paying customs duties, using passes called dastaks. Company servants also used these passes for their own private trade, which the Nawabs saw as an abuse.",
+    "Alivardi Khan seized power in Bengal in 1740. For ten years he fought Maratha armies from Nagpur that raided western Bengal, until in 1751 he agreed to give up Orissa's revenue to them. He kept the European companies under firm control. When he died in April 1756, his young grandson Siraj-ud-daulah, then in his early twenties, succeeded him. Siraj had rivals within the family: his aunt Ghaseti Begum, and his cousin Shaukat Jang, governor of Purnea, whom he defeated and killed in October 1756.",
+    "Siraj-ud-daulah quarrelled with the English from the start. They were strengthening the fortifications of Calcutta without his permission, because they expected war with the French; Britain and France went to war in Europe in 1756 (the Seven Years' War). They had given shelter to Krishnadas, the son of an official, who had fled to Calcutta with treasure the Nawab claimed. And they would not stop the misuse of the dastaks. When the Calcutta council refused his demands, he decided to act."
+  ],
+  "story": [
+    {
+      "heading": "The fall of Calcutta",
+      "when": "June 1756",
+      "text": [
+        "In early June 1756 the Nawab's forces seized the English factory at Kasimbazar, near Murshidabad. He then marched south with a large army. Calcutta's defences were weak and its garrison small. On 19 June the governor, Roger Drake, and many of the leading English residents escaped down the river on ships, leaving the rest behind. On 20 June the fort surrendered. The Nawab renamed the town Alinagar."
+      ]
+    },
+    {
+      "heading": "The 'Black Hole'",
+      "when": "20–21 June 1756",
+      "text": [
+        "That night a number of European prisoners were locked in the fort's small punishment cell, known to the soldiers as the 'Black Hole'. In the heat of June, many died before morning. The best-known account was written by John Zephaniah Holwell, one of the survivors. He said that 146 people were shut in and only 23 came out alive.",
+        "Historians have long questioned these numbers. The room was too small to hold 146 people, and Holwell's lists of names cannot support them. Later studies suggest that perhaps around 60 people were imprisoned and about 40 died. Most historians also think that Siraj-ud-daulah did not order the imprisonment and may not have known of it. But the story, told and retold in Britain, became a powerful argument for revenge and later for British rule."
+      ]
+    },
+    {
+      "heading": "Clive and Watson retake Calcutta",
+      "when": "December 1756 – February 1757",
+      "text": [
+        "When the news reached Madras, the Company sent a force by sea under Robert Clive, an officer who had made his name in the wars in the Carnatic, with a squadron of Royal Navy ships under Admiral Charles Watson. They reached Bengal in December 1756 and retook Calcutta on 2 January 1757. They then attacked and plundered the town of Hughli.",
+        "Siraj-ud-daulah marched south again. On 5 February Clive made a surprise attack on the Nawab's camp outside Calcutta in a morning fog. The fight was confused and neither side won clearly, but the Nawab decided to make peace. By the Treaty of Alinagar on 9 February he restored the Company's privileges, promised compensation, and allowed it to fortify Calcutta."
+      ]
+    },
+    {
+      "heading": "Chandernagore",
+      "when": "March 1757",
+      "text": [
+        "Because Britain and France were now at war, Clive and Watson wanted to remove the French from Bengal. Siraj-ud-daulah did not want the Europeans fighting their wars in his province, but he was also worried by news from the west: Ahmad Shah Durrani, the Afghan ruler, had taken Delhi in January 1757 and plundered Mathura, and might march further east. The Nawab gave unclear answers. On 23 March the English captured Chandernagore. Some French officers and soldiers, under Jean Law, escaped and took service with the Nawab."
+      ]
+    },
+    {
+      "heading": "The plot",
+      "when": "April–June 1757",
+      "text": [
+        "Many powerful people at Murshidabad had turned against the young Nawab. Some had lost offices; some feared his temper; the bankers worried about their wealth and the disorder of the province. The leaders of the plot were Mir Jafar, the bakhshi (paymaster and commander of much of the army), the banker Jagat Seth Mahtab Rai and his cousin Swarup Chand, the official Rai Durlabh, and the merchant Amir Chand (called Omichund by the English). The Company's agent at Murshidabad, William Watts, carried messages between them and Clive.",
+        "In early June 1757 Mir Jafar signed a secret treaty with the Company. If he became Nawab, he would confirm all the Company's privileges, give it land south of Calcutta, and pay very large sums to the Company, to its army and navy, and to the people of Calcutta.",
+        "Amir Chand threatened to reveal the plot unless he was promised a large share of the money. Clive had two versions of the treaty drawn up: a real one, and a false one on red paper that included Amir Chand's share. Admiral Watson refused to sign the false one, so his signature was copied onto it by another hand. Clive later admitted this before a committee of the British Parliament."
+      ]
+    },
+    {
+      "heading": "The battle",
+      "when": "23 June 1757",
+      "text": [
+        "Clive marched north from Chandernagore on 13 June with about 3,000 men: some 800 to 1,000 European soldiers and about 2,000 Indian sepoys, with a few light guns. Unsure whether Mir Jafar would keep his word, he called a council of war, which voted against going on. He decided to go on all the same, crossed the river near Katwa, and on the night of 22 June reached a mango grove beside the river at Palashi.",
+        "The Nawab's army was already there. Most sources put it at about 50,000 men, with a large cavalry, many heavy guns, war elephants, and a small group of French gunners under an officer named St Frais. In the morning it spread out in a great arc in front of the grove. The two sides exchanged artillery fire for hours. The Company's troops kept low behind the banks of the grove.",
+        "Around midday heavy rain fell. The Company's gunners covered their powder, but much of the Nawab's got wet. When the Nawab's cavalry commander Mir Madan led a charge, he was killed by a cannon shot. Siraj-ud-daulah, shaken, asked Mir Jafar for advice. Mir Jafar told him to pull his troops back to the camp and fight again the next day. The Nawab ordered his loyal general Mohanlal to fall back, even though Mohanlal's troops were still fighting.",
+        "Through all this, the large divisions under Mir Jafar, Rai Durlabh and Yar Latif Khan stood aside and did not fight. As the Nawab's front line withdrew, the Company's troops advanced, took the French gun positions, and in the late afternoon stormed the Nawab's camp. The army broke up. The Company lost about 22 killed and some 50 wounded. The Nawab's losses were perhaps about 500."
+      ]
+    },
+    {
+      "heading": "The end of Siraj-ud-daulah",
+      "when": "June–July 1757",
+      "text": [
+        "Siraj-ud-daulah rode back to Murshidabad on a camel and then left the city in disguise with his wife Lutfunnisa and a few followers, hoping to reach Patna and join Jean Law's French troops. He was recognised and captured near Rajmahal and brought back to Murshidabad. On 2 July 1757 he was killed by Muhammadi Beg on the orders of Miran, Mir Jafar's son. He was buried at Khushbagh, across the river from Murshidabad, beside his grandfather Alivardi Khan.",
+        "On 29 June Clive led Mir Jafar to the throne at Murshidabad and saluted him as Nawab of Bengal, Bihar and Orissa."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Siraj-ud-daulah",
+      "role": "Nawab of Bengal (r. 1756–1757)",
+      "text": "The grandson and chosen heir of Alivardi Khan, he became Nawab in his early twenties. English writers described him as cruel and reckless; Indian writers of the time were also critical, but later Bengali writers and playwrights made him a tragic hero who tried to defend his province against a foreign company. He ruled for only fifteen months and was killed at about twenty-four."
+    },
+    {
+      "name": "Robert Clive",
+      "role": "Company commander, later Governor of Bengal (1725–1774)",
+      "text": "He joined the East India Company as a clerk at Madras in 1744, became a soldier, and won fame by holding Arcot in 1751. After Plassey he received huge gifts from Mir Jafar and later a large estate income in Bengal. He was made Baron Clive of Plassey. Questioned by Parliament in 1772–1773 about his fortune, he was cleared, but died in 1774."
+    },
+    {
+      "name": "Mir Jafar",
+      "role": "Commander, then Nawab of Bengal (r. 1757–1760, 1763–1765)",
+      "text": "A senior commander under Alivardi Khan, he was bakhshi of the army when he joined the plot against Siraj-ud-daulah. As Nawab he depended on the Company and could not pay all he had promised. He was replaced by Mir Qasim in 1760 and restored in 1763. In Bengali his name became a byword for a traitor."
+    },
+    {
+      "name": "Jagat Seth Mahtab Rai",
+      "role": "Banker of Murshidabad",
+      "text": "Head of the great banking house of Jagat Seth, which managed the Nawabs' finances and the mint. The bankers' support was essential to the plot: they had the money and the contacts at court. Their power declined after Plassey; Mahtab Rai and his cousin Swarup Chand were killed in 1763 on the orders of Mir Qasim."
+    },
+    {
+      "name": "Mir Madan and Mohanlal",
+      "role": "Loyal commanders of Siraj-ud-daulah",
+      "text": "Mir Madan, commander of the Nawab's household cavalry, and Mohanlal, a trusted general and minister, were among the few leaders who fought hard at Plassey. Mir Madan's death in the afternoon shook the Nawab and led to the order to retreat. Both are remembered in Bengal as men who stayed loyal."
+    }
+  ],
+  "aftermath": [
+    "Mir Jafar paid the Company and its officers enormous sums, together worth millions of pounds; Clive's personal share alone made him one of the richest men in Britain. The Company received the zamindari (landlord rights) of the Twenty-Four Parganas south of Calcutta. The Nawab's treasury was soon empty, and Mir Jafar struggled to pay his own army.",
+    "In 1759 the Dutch at Chinsurah, encouraged by Mir Jafar, brought troops from Batavia to challenge the English; they were defeated near Chinsurah that November. In 1760 the Company replaced Mir Jafar with his son-in-law Mir Qasim, who gave it the revenue of Burdwan, Midnapore and Chittagong. Mir Qasim tried to rebuild the Nawab's power: he moved his capital to Monghyr, trained a new army, and tried to stop the Company's servants from trading without duties. War broke out in 1763.",
+    "Mir Qasim fled to Awadh and joined its Nawab, Shuja-ud-daula, and the Mughal emperor Shah Alam II. Their combined army was defeated by the Company at the [[event:battle-of-buxar|battle of Buxar]] in October 1764. In August 1765 Shah Alam granted the Company the diwani of Bengal, Bihar and Orissa: the right to collect the land revenue. The Nawab remained, but real power lay with the Company. This arrangement, the 'dual government', left no one responsible for the people's welfare, and the great famine of 1769–1770 killed millions in Bengal.",
+    "Historians see Plassey as the start of a process rather than a single conquest. The battle itself was short and few men died, but it showed that the Company could make and unmake Nawabs. Bengal's revenue then paid for Company armies elsewhere in India, against Mysore and the Marathas, and for the goods the Company shipped to Europe.",
+    "Plassey also lived on in memory. The Bengali poet Nabinchandra Sen's long poem Palashir Yuddha (The Battle of Plassey, 1875) and Girish Chandra Ghosh's play Siraj-ud-daulah (1905) made the battle a symbol of loss for Bengalis. In 1940 a campaign led by Subhas Chandra Bose demanded the removal of the monument to the Black Hole in Calcutta, and it was moved to the churchyard of St John's Church."
+  ],
+  "acrossRegions": [
+    {
+      "r": "east",
+      "text": "Bengal, Bihar and Orissa were ruled from Murshidabad. After Plassey the Company became the real power in the province, and Calcutta grew into its capital in India."
+    },
+    {
+      "r": "ganga",
+      "text": "The Mughal emperor Alamgir II ruled in name from Delhi. Early in 1757 Ahmad Shah Durrani of Afghanistan took Delhi and plundered Mathura, Vrindavan and Agra, which kept the Nawab looking west. Awadh, under Shuja-ud-daula from 1754, would face the Company at Buxar."
+    },
+    {
+      "r": "south",
+      "text": "Clive's troops came from Madras. The English and the French had been fighting each other and backing rival claimants in the Carnatic since 1746. Wealth from Bengal would help the English win that struggle at Wandiwash in 1760."
+    },
+    {
+      "r": "deccan",
+      "text": "The Marathas under Peshwa Balaji Bajirao were expanding north. In 1758 their armies reached Lahore and Attock, which led to their clash with Durrani at the [[event:third-battle-of-panipat|third battle of Panipat]] in 1761."
+    }
+  ],
+  "howWeKnow": [
+    {
+      "label": "evidence",
+      "text": "Company records: letters of Clive, Watson and Watts, the council records of Fort William, and the reports of the parliamentary select committees of 1772–1773, where Clive gave evidence. Many are kept in the British Library in London."
+    },
+    {
+      "label": "evidence",
+      "text": "Persian histories written in Bengal and Bihar soon after the events, especially Ghulam Husain Khan Tabatabai's Siyar-ul-Mutakhkherin (1781) and Ghulam Husain Salim's Riyaz-us-Salatin (1788). They show how Indian observers saw the Nawabs and the Company."
+    },
+    {
+      "label": "evidence",
+      "text": "Robert Orme's History of the Military Transactions of the British Nation in Indostan (1763–1778), written by a Company official who knew Clive, and the memoir of the French officer Jean Law."
+    },
+    {
+      "label": "tradition",
+      "text": "The story of the Black Hole as told by Holwell, and later Bengali poems, plays and popular stories about Siraj-ud-daulah and Mir Jafar."
+    },
+    {
+      "label": "debated",
+      "text": "The numbers in the Black Hole; who started the plot; whether Plassey was a real battle or mainly a purchase of the Nawab's commanders."
+    }
+  ],
+  "debates": [
+    "How many people were in the Black Hole, and how many died? Holwell's figures of 146 and 123 are widely doubted; careful studies give far lower numbers.",
+    "Who started the conspiracy? Some historians, such as Sushil Chaudhury, argue that the Company drew the Murshidabad elite into a plot to serve its own trade. Others, such as P. J. Marshall, stress the nobles' and bankers' own quarrels with Siraj-ud-daulah, which the Company used.",
+    "Was Siraj-ud-daulah a rash and cruel ruler, as English writers said, or a young Nawab defending his authority against a company that broke its agreements?",
+    "Was Plassey a battle at all? The rain, the small losses and the troops who stood aside suggest that the result was decided before the fighting began.",
+    "Did British rule in India begin at Plassey, or only after Buxar and the grant of the diwani in 1764–1765?"
+  ],
+  "timeline": [
+    {
+      "y": 1690,
+      "when": "1690",
+      "text": "The English found Calcutta."
+    },
+    {
+      "y": 1717,
+      "when": "1717",
+      "text": "Farrukhsiyar's farman allows the English duty-free trade in Bengal."
+    },
+    {
+      "y": 1740,
+      "when": "1740",
+      "text": "Alivardi Khan becomes Nawab of Bengal."
+    },
+    {
+      "y": 1756,
+      "when": "April 1756",
+      "text": "Alivardi Khan dies; Siraj-ud-daulah becomes Nawab."
+    },
+    {
+      "y": 1756,
+      "when": "20 June 1756",
+      "text": "The Nawab captures Calcutta; the 'Black Hole' that night."
+    },
+    {
+      "y": 1757,
+      "when": "2 January 1757",
+      "text": "Clive and Watson retake Calcutta."
+    },
+    {
+      "y": 1757,
+      "when": "9 February 1757",
+      "text": "Treaty of Alinagar."
+    },
+    {
+      "y": 1757,
+      "when": "23 March 1757",
+      "text": "The English take French Chandernagore."
+    },
+    {
+      "y": 1757,
+      "when": "23 June 1757",
+      "text": "Battle of Plassey."
+    },
+    {
+      "y": 1757,
+      "when": "2 July 1757",
+      "text": "Siraj-ud-daulah is killed at Murshidabad; Mir Jafar is Nawab."
+    },
+    {
+      "y": 1760,
+      "when": "1760",
+      "text": "Mir Qasim replaces Mir Jafar."
+    },
+    {
+      "y": 1764,
+      "when": "October 1764",
+      "text": "Battle of Buxar."
+    },
+    {
+      "y": 1765,
+      "when": "August 1765",
+      "text": "The Company receives the diwani of Bengal, Bihar and Orissa."
+    },
+    {
+      "y": 1770,
+      "when": "1769–1770",
+      "text": "Great famine in Bengal."
+    }
+  ],
+  "goSee": [
+    {
+      "name": "Palashi (Nadia district, West Bengal)",
+      "place": "plassey",
+      "text": "The battlefield beside the Bhagirathi, with a memorial obelisk; the river has since changed its course and the mango grove is gone."
+    },
+    {
+      "name": "Hazarduari Palace Museum, Murshidabad",
+      "place": "murshidabad",
+      "text": "A nineteenth-century palace of the Nawabs, now a museum with weapons, paintings and objects from the Nawabi period."
+    },
+    {
+      "name": "Khushbagh, Murshidabad",
+      "place": "murshidabad",
+      "text": "The garden cemetery across the river where Siraj-ud-daulah and Alivardi Khan are buried."
+    },
+    {
+      "name": "St John's Church, Kolkata",
+      "place": "calcutta",
+      "text": "The churchyard holds the Black Hole monument, moved here in 1940, and the tomb of Job Charnock."
+    },
+    {
+      "name": "Victoria Memorial, Kolkata",
+      "place": "calcutta",
+      "text": "Galleries on the history of Calcutta and the Company period."
+    }
+  ],
+  "readNext": [
+    {
+      "level": "start",
+      "text": "Sekhar Bandyopadhyay, From Plassey to Partition: A History of Modern India (2004)"
+    },
+    {
+      "level": "start",
+      "text": "William Dalrymple, The Anarchy: The Relentless Rise of the East India Company (2019)"
+    },
+    {
+      "level": "deeper",
+      "text": "P. J. Marshall, Bengal: The British Bridgehead, Eastern India 1740–1828 (1987)"
+    },
+    {
+      "level": "deeper",
+      "text": "Sushil Chaudhury, The Prelude to Empire: Plassey Revolution of 1757 (2000)"
+    },
+    {
+      "level": "deeper",
+      "text": "Brijen K. Gupta, Sirajuddaullah and the East India Company, 1756–1757 (1962)"
+    },
+    {
+      "level": "primary",
+      "text": "Ghulam Husain Khan Tabatabai, Siyar-ul-Mutakhkherin, English translation as A Translation of the Sëir Mutaqharin (1789)"
+    },
+    {
+      "level": "primary",
+      "text": "Robert Orme, A History of the Military Transactions of the British Nation in Indostan (1763–1778)"
+    }
+  ],
+  "related": [
+    "east-india-company-chartered",
+    "death-of-aurangzeb",
+    "battle-of-colachel",
+    "third-battle-of-panipat",
+    "battle-of-buxar"
+  ],
+  "sources": [
+    {
+      "title": "Battle of Plassey (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/event/Battle-of-Plassey",
+      "unverified": true
+    },
+    {
+      "title": "Black Hole of Calcutta (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/event/Black-Hole-of-Calcutta",
+      "unverified": true
+    },
+    {
+      "title": "Robert Clive (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/biography/Robert-Clive",
+      "unverified": true
+    },
+    {
+      "title": "Battle of Plassey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey",
+      "unverified": true
+    },
+    {
+      "title": "Siraj ud-Daulah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah",
+      "unverified": true
+    }
+  ]
+}

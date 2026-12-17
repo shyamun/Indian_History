@@ -32,6 +32,10 @@
 
     <div class="topbar-tools">
       <span class="draft-badge" data-i18n="ui.draftBadge">Draft · not verified</span>
+      <button type="button" class="tool-btn" id="search-btn" aria-label="Search" data-i18n-aria="ui.search.button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <span class="tool-label" data-i18n="ui.search.button">Search</span>
+      </button>
       <label class="lang-picker">
         <span class="visually-hidden" data-i18n="ui.language">Language</span>
         <select id="lang-select" aria-label="Language" data-i18n-aria="ui.language">
@@ -59,6 +63,13 @@
       <button type="button" role="menuitemradio" data-layout="desktop" data-i18n="ui.layout.desktop">Desktop view</button>
       <button type="button" role="menuitemradio" data-layout="mobile" data-i18n="ui.layout.mobile">Phone view</button>
       <p class="menu-note" data-i18n="ui.layout.note">On a phone, Desktop view shows the full desktop layout; zoom and scroll to move around.</p>
+      <p class="menu-title" data-i18n="ui.reader.textSize">Text size</p>
+      <div class="size-row">
+        <button type="button" id="text-smaller" aria-label="Smaller text" data-i18n-aria="ui.reader.smaller">A−</button>
+        <button type="button" id="text-bigger" aria-label="Bigger text" data-i18n-aria="ui.reader.bigger">A+</button>
+      </div>
+      <button type="button" role="menuitemcheckbox" id="dark-toggle" aria-checked="false" data-i18n="ui.reader.dark">Dark mode</button>
+      <button type="button" id="share-view" data-i18n="ui.reader.shareView">Share this view</button>
     </div>
   </header>
 
@@ -110,6 +121,10 @@
     <!-- Great timeline -->
     <section class="view view-event" id="view-event" data-view="event" hidden></section>
 
+    <section class="view view-region" id="view-region" data-view="region" hidden></section>
+
+    <section class="view view-state" id="view-state" data-view="state" hidden></section>
+
     <section class="view view-timeline" id="view-timeline" data-view="timeline" hidden></section>
 
     <!-- About -->
@@ -136,6 +151,23 @@
   </nav>
 
   <!-- Report dialog -->
+  <div class="share-menu" id="share-menu" hidden>
+    <button type="button" data-share="copy" data-i18n="ui.reader.copy">Copy link</button>
+    <a data-share="whatsapp" href="#" target="_blank" rel="noopener" data-i18n="ui.reader.whatsapp">Share on WhatsApp</a>
+    <p class="hint" id="share-status" role="status"></p>
+  </div>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="search-box">
+      <h2 class="visually-hidden" id="search-title" data-i18n="ui.search.button">Search</h2>
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+      <input type="search" id="search-input" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="search-results" aria-autocomplete="list" aria-label="Search" data-i18n-aria="ui.search.button" placeholder="Search chapters, events, people and places" data-i18n-placeholder="ui.search.placeholder">
+      <button type="button" class="icon-btn" id="search-close" aria-label="Close" data-i18n-aria="ui.close">×</button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Results" data-i18n-aria="ui.search.results"></ul>
+    <p class="search-hint hint" data-i18n="ui.search.hint">Type in any of the six languages or in English.</p>
+  </dialog>
+
   <dialog class="report-dialog" id="report-dialog" aria-labelledby="report-title">
     <form method="dialog" class="report-form" id="report-form" novalidate>
       <header class="dialog-head">
