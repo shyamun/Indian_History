@@ -689,7 +689,7 @@
    "title": "The Ahoms win at Saraighat.",
    "place": "guwahati",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "coronation-of-shivaji",
@@ -749,7 +749,7 @@
    "title": "Travancore defeats the Dutch at Colachel.",
    "place": "colachel",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "battle-of-plassey",
@@ -759,7 +759,7 @@
    "title": "Battle of Plassey.",
    "place": "plassey",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "third-battle-of-panipat",
@@ -899,7 +899,7 @@
    "title": "The revolt begins at Meerut.",
    "place": "meerut",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "crown-rule-begins",
@@ -959,7 +959,7 @@
    "title": "The Salt March to Dandi.",
    "place": "dandi",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "quit-india",
@@ -989,7 +989,7 @@
    "title": "Independence and Partition.",
    "place": "delhi",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "gandhi-assassination-and-hyderabad",

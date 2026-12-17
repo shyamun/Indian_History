@@ -1,0 +1,155 @@
+{
+  "id": "revolt-of-1857",
+  "chapter": "ch10",
+  "y": 1857,
+  "when": "1857–1858",
+  "title": "The revolt of 1857",
+  "places": ["meerut", "delhi", "kanpur", "lucknow", "jhansi", "gwalior", "jagdishpur"],
+  "regions": ["ganga", "central", "east", "northwest", "deccan", "south", "northeast", "west"],
+  "focus": { "year": 1857, "place": "meerut", "zoom": 5 },
+  "summary": "On the evening of 10 May 1857, Indian soldiers (sepoys) of the East India Company's army at Meerut rose against their British officers. The next day they reached Delhi and asked the old Mughal emperor, Bahadur Shah Zafar, to lead them. Within weeks the revolt had spread across the Ganga plain and central India, and soldiers were joined by landholders, peasants, princes and townspeople. Leaders such as Begum Hazrat Mahal, Nana Sahib, Rani Lakshmibai, Kunwar Singh and Tatya Tope fought on into 1858. The British put the revolt down with great force, and in 1858 the Crown took over India from the Company.",
+  "background": [
+    "By 1857 the East India Company ruled most of the subcontinent, directly or through princely states bound by treaties. Its army was mostly Indian. The Bengal Army, the largest of its three armies, recruited many of its sepoys from Awadh and the nearby districts of the Ganga plain, often from landholding families of high caste. Many of them had fought for the Company in Burma, Afghanistan and Punjab.",
+    "In the years before the revolt, the Company took over many states. Under Lord Dalhousie, governor-general from 1848 to 1856, the 'doctrine of lapse' let the Company annex a state whose ruler died without a natural heir; Satara (1848), Jhansi (1854) and Nagpur (1854) were taken this way. The pension of Nana Sahib, the adopted son of the last Peshwa, was stopped. In February 1856 [[event:annexation-of-awadh|Awadh was annexed]] on the ground of misrule, and its king, Wajid Ali Shah, was sent to Calcutta. Awadh was the home of many sepoys, and its annexation touched their families directly.",
+    "Changes on the land also caused anger. New revenue settlements in the north took estates from many taluqdars (large landholders) and made the land tax heavy for peasants. Old courts, offices and patrons disappeared, and craftsmen and soldiers of the old states lost their living.",
+    "Inside the army there were grievances about pay, promotion and service overseas. The General Service Enlistment Act of 1856 required new recruits to serve wherever they were sent, including across the sea, which many high-caste sepoys believed would break caste rules. Missionary activity and some reforms made people fear that the government meant to change their religion.",
+    "The spark was a new rifle, the Enfield, introduced in 1856–57. Its paper cartridges were greased, and soldiers had to bite them open. A rumour spread that the grease was made from the fat of cows and pigs, which would offend both Hindus and Muslims. The army changed the drill and allowed soldiers to tear the cartridges by hand, but the rumour was not stopped. Early in 1857, small cakes called chapatis were passed from village to village across the north; no one has explained what they meant, but officials took them as a sign of unrest."
+  ],
+  "story": [
+    {
+      "heading": "Warning signs",
+      "when": "February–April 1857",
+      "text": [
+        "In February 1857 the 19th Bengal Native Infantry at Berhampore in Bengal refused to take the new cartridges and was disbanded. On 29 March, at Barrackpore near Calcutta, a sepoy of the 34th Native Infantry named Mangal Pandey attacked his officers on the parade ground. He was tried and hanged on 8 April, and his regiment was disbanded. Fires were set in cantonments at Ambala and elsewhere in April."
+      ]
+    },
+    {
+      "heading": "Meerut rises",
+      "when": "24 April–10 May 1857",
+      "text": [
+        "At Meerut, a large cantonment north-east of Delhi, 85 troopers of the 3rd Bengal Light Cavalry refused the cartridges on 24 April. They were court-martialled and sentenced to long terms of hard labour. On 9 May they were stripped of their uniforms and put in chains in front of the whole garrison.",
+        "The next evening, Sunday 10 May, sepoys of the cavalry and two infantry regiments rose. They broke open the jail and freed their comrades, and crowds from the town and the bazaar joined them. British officers and some civilians, including women and children, were killed. The British troops in Meerut did not pursue them, and that night the rebels set out for Delhi, about 60 kilometres away."
+      ]
+    },
+    {
+      "heading": "Delhi and the Mughal emperor",
+      "when": "11 May 1857",
+      "text": [
+        "On the morning of 11 May the Meerut troopers crossed the Yamuna and entered Delhi. The sepoys in the city joined them. Bahadur Shah Zafar, aged 82, was the last Mughal emperor; he had no real power and lived on a Company pension inside the Red Fort. After some hesitation he agreed to be their leader. His name gave the revolt a centre and a symbol: a king whose family had ruled India for three centuries.",
+        "Over the following weeks thousands of soldiers from other stations marched to Delhi. In July Bakht Khan, an artillery officer from Bareilly, became the commander of the rebel forces. A court of soldiers and officials tried to run the city, collect money and feed the army, often with difficulty."
+      ]
+    },
+    {
+      "heading": "The revolt spreads",
+      "when": "May–July 1857",
+      "text": [
+        "Regiment after regiment rose across the Ganga plain and central India: at Aligarh, Bareilly, Lucknow, Kanpur, Allahabad, Benares, Azamgarh and many smaller stations. In many districts the revolt became more than a mutiny. Taluqdars took back estates they had lost, peasants refused to pay revenue, and villages attacked court and revenue records.",
+        "At Bareilly, Khan Bahadur Khan set up a government in the emperor's name. In Awadh, Begum Hazrat Mahal, one of the wives of the exiled king, declared her young son Birjis Qadr ruler and led the resistance from Lucknow. In Bihar, Kunwar Singh, the elderly zamindar of Jagdishpur, joined the sepoys from Danapur and besieged the British at Arrah. In Faizabad, Maulvi Ahmadullah Shah became a leading commander."
+      ]
+    },
+    {
+      "heading": "Kanpur and Lucknow",
+      "when": "June–November 1857",
+      "text": [
+        "At Kanpur, the British garrison and its families held out for three weeks in a poorly defended entrenchment against forces led by Nana Sahib. On 27 June they surrendered on the promise of safe passage by river to Allahabad, but at Satichaura Ghat firing broke out and most of the men were killed. Women and children who survived were held at a house called the Bibighar; in mid-July, as British troops approached, they were killed. The British soldiers who retook Kanpur on 17 July carried out harsh reprisals there and along the route of their march, punishing whole villages. On both sides, many who died had taken no part in the fighting.",
+        "At Lucknow, the British and loyal Indian soldiers held out in the Residency from the end of June. A first relief force under Henry Havelock and James Outram reached it in late September but was itself trapped. A larger force under Colin Campbell got the survivors out in November. Lucknow itself was retaken only in March 1858."
+      ]
+    },
+    {
+      "heading": "The fall of Delhi",
+      "when": "June–September 1857",
+      "text": [
+        "From early June a British force, with many Sikh, Punjabi Muslim, Pathan and Gurkha soldiers, camped on the Ridge north of Delhi. Through the summer, attacks and counter-attacks went on in the heat and disease. Reinforced from Punjab, the British stormed the city on 14 September and took it after a week of street fighting. Many residents were killed and most of the population was driven out of the city for months.",
+        "Bahadur Shah surrendered at Humayun's tomb on 21 September. The next day a British officer, William Hodson, shot three of the Mughal princes. The emperor was tried in 1858 and exiled to Rangoon, where he died in 1862."
+      ]
+    },
+    {
+      "heading": "Jhansi, Gwalior and the last campaigns",
+      "when": "1858–1859",
+      "text": [
+        "In central India, Rani Lakshmibai of Jhansi, whose state had been annexed under the doctrine of lapse, defended her fort against a British force under Hugh Rose. When Jhansi fell in April 1858 she escaped to Kalpi and joined Tatya Tope, Nana Sahib's general. Together they took the fortress of Gwalior on 1 June. The British retook it within weeks, and the Rani died fighting near Gwalior on 17 or 18 June 1858.",
+        "Kunwar Singh fought across Bihar and Awadh and returned to Jagdishpur in April 1858, where he died of his wounds. Begum Hazrat Mahal and Nana Sahib withdrew into the Nepal Terai. Tatya Tope kept up a moving war across central India and Rajputana until he was betrayed and captured; he was hanged in April 1859. The British declared peace in July 1859."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Mangal Pandey", "role": "sepoy, 34th Bengal Native Infantry, died 1857", "text": "A soldier at Barrackpore who attacked his British officers on 29 March 1857 and was hanged on 8 April. His exact motives are not clear from the trial records. He became a symbol of the revolt, and the British began to call all rebel sepoys 'Pandies'." },
+    { "name": "Bahadur Shah Zafar", "role": "last Mughal emperor, 1837–1857", "text": "A poet and calligrapher who ruled only the Red Fort. The rebels made him their leader, and proclamations went out in his name. After Delhi fell he was tried by the British and exiled to Rangoon, where he died in 1862. His Urdu ghazals are still read." },
+    { "name": "Begum Hazrat Mahal", "role": "leader in Awadh, c. 1820–1879", "text": "A wife of Wajid Ali Shah, the deposed king of Awadh. She proclaimed her son Birjis Qadr ruler and led the resistance at Lucknow for almost a year. She rejected British offers of a pension, withdrew to Nepal and died in Kathmandu." },
+    { "name": "Rani Lakshmibai", "role": "queen of Jhansi, c. 1828–1858", "text": "Widow of Jhansi's raja, whose adopted son the Company refused to recognise. She at first negotiated with the British, then defended Jhansi in 1858 and fought with Tatya Tope at Kalpi and Gwalior, where she died in battle. Ballads and later poems made her one of India's best-known heroines." },
+    { "name": "Kunwar Singh", "role": "zamindar of Jagdishpur, Bihar, died 1858", "text": "Already about eighty years old, he joined the sepoys from Danapur in July 1857 and led a long campaign across Bihar and Awadh. Wounded while crossing the Ganga, he reached Jagdishpur in April 1858 and died there. Bhojpuri songs still remember him." },
+    { "name": "Nana Sahib and Tatya Tope", "role": "leaders at Kanpur and in central India", "text": "Nana Sahib was the adopted son of the last Peshwa, Baji Rao II, whose pension the Company had stopped. He led the rising at Kanpur and later vanished into Nepal. His general, Tatya Tope (Ramchandra Pandurang), fought on in central India until his capture and execution in 1859." }
+  ],
+  "aftermath": [
+    "The revolt changed how India was governed. In August 1858 the British Parliament passed the Government of India Act, which ended the rule of the East India Company. [[event:crown-rule-begins|The Crown took over]], and a secretary of state in London and a viceroy in India now ruled in its name. Queen Victoria's proclamation, read at Allahabad on 1 November 1858, promised to respect Indian religions, to honour treaties with the princes and to end annexations.",
+    "The army was rebuilt. The number of British soldiers was raised compared with Indian soldiers, and artillery was kept mostly in British hands. Recruitment shifted towards Punjab, Nepal and the northwest, regions whose soldiers had fought for the British in 1857. British officials began to speak of 'martial races', an idea that shaped the army for almost a century.",
+    "The princely states, many of which had stayed loyal, were now treated as allies to be kept. The British also tried to win over large landholders in Awadh, returning estates to taluqdars who submitted. Some historians see in these policies a turn towards caution: the government became slower to change Indian society, and more ready to work through established elites.",
+    "The cost in human life was very high. About six thousand Britons, soldiers and civilians, are thought to have died. Far more Indians died in battle, in reprisals, by execution and from hunger and disease, but there is no reliable count; estimates vary widely. Delhi lost much of its old city and many of its people, and its Mughal court culture came to an end.",
+    "The memory of 1857 has been argued over ever since. British writers of the time called it the 'Indian Mutiny' and told stories of Kanpur and Lucknow. In 1909 V. D. Savarkar called it 'The Indian War of Independence', and many Indian nationalists saw it as the first war of independence. On its hundredth anniversary in 1957 the Government of India commissioned an official history from S. N. Sen. Today historians use several names, and most agree that it was much more than a mutiny but less than a single, planned national war."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "The heart of the revolt: Meerut, Delhi, Rohilkhand, Awadh, Kanpur, Allahabad and Benares. In Awadh it became a wide popular rising of taluqdars and peasants alongside the sepoys." },
+    { "r": "east", "text": "In Bihar, Kunwar Singh led the revolt around Arrah and Jagdishpur. In Bengal, there were risings at Barrackpore and Berhampore early in the year, and sepoys at Chittagong and Dhaka rose in November 1857, but Calcutta and most of Bengal stayed under British control." },
+    { "r": "central", "text": "Jhansi, Kalpi and Gwalior were centres of the fighting in 1858. Troops of the Holkar state at Indore rose, though the Maharaja did not join them. In the Gond country around Jabalpur, Raja Shankar Shah and his son Raghunath Shah were executed for planning revolt." },
+    { "r": "northwest", "text": "Punjab, annexed only in 1849, stayed mostly quiet. Officials there disarmed suspect regiments quickly, and Sikh, Punjabi Muslim and Pathan soldiers and many chiefs fought for the British. Some had bitter memories of the Bengal Army that had helped conquer Punjab. A few regiments that rose were crushed harshly." },
+    { "r": "west", "text": "The Bombay Army mostly stayed loyal. There were outbreaks at Kolhapur and plots at Satara and elsewhere, and in Rajputana sepoys rose at Nasirabad and Neemuch, and the thakur of Auwa resisted the British." },
+    { "r": "deccan", "text": "The Nizam of Hyderabad and his minister Salar Jung stayed loyal to the British. In July 1857 a group attacked the British Residency in Hyderabad and was driven off. Historians count the Nizam's loyalty as one reason the revolt did not spread south." },
+    { "r": "south", "text": "The Madras Army, recruited from many castes and communities, with soldiers who often lived with their families near their cantonments, did not rise. The south had not seen an annexation like Awadh's in those years, and the rumours that moved the northern sepoys had less force there." },
+    { "r": "northeast", "text": "In Assam, Maniram Dewan, a tea pioneer and noble of the old Ahom court, was accused of planning a rising to restore Ahom rule. He and Piyali Barua were hanged at Jorhat in February 1858." },
+    { "r": "himalaya", "text": "Jang Bahadur Rana of Nepal sent Gurkha troops to help the British retake Lucknow, and Nepal was given back part of the Terai in return. Leaders of the revolt later took refuge in the Nepal Terai." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "The records of the Company and the British army: court martials, letters, reports and trials, many kept at the National Archives of India in New Delhi and the British Library in London." },
+    { "label": "evidence", "text": "The 'Mutiny Papers': thousands of Urdu and Persian documents captured from the rebel court in Delhi, with petitions, orders and accounts that show how the city was run." },
+    { "label": "evidence", "text": "Proclamations issued in the names of Bahadur Shah, Birjis Qadr and others, such as the Azamgarh proclamation of August 1857, and the Delhi newspaper Dehli Urdu Akhbar, whose editor Maulvi Muhammad Baqar was executed after the city fell." },
+    { "label": "evidence", "text": "Eyewitness writings by Indians, such as the poet Ghalib's diary of Delhi, Dastanbuy, and the Marathi travel account of Vishnubhatt Godse, as well as many British memoirs and early photographs." },
+    { "label": "tradition", "text": "Folk songs and ballads about Rani Lakshmibai, Kunwar Singh and other leaders, and local stories of places and battles, many first written down long afterwards." },
+    { "label": "debated", "text": "How far the revolt was planned, how much was about religion and how much about land and power, and how many people died." }
+  ],
+  "debates": [
+    "Was it a military mutiny that drew in others, a set of regional revolts, or a war of independence? Historians use different names for it and mean different things by them.",
+    "Was the revolt planned in advance, as some British officials claimed when they pointed to the chapatis, or did it spread from regiment to regiment and district to district?",
+    "How important were the greased cartridges compared with deeper causes such as annexation, land revenue and the loss of old patrons?",
+    "Why did Punjab, Bengal, the Deccan and the south stay largely quiet, and how much did that decide the outcome?",
+    "How many Indians died? There is no reliable figure, and estimates differ very widely."
+  ],
+  "timeline": [
+    { "y": 1854, "when": "1854", "text": "Jhansi and Nagpur are annexed under the doctrine of lapse." },
+    { "y": 1856, "when": "February 1856", "text": "Awadh is annexed." },
+    { "y": 1857, "when": "29 March 1857", "text": "Mangal Pandey attacks his officers at Barrackpore." },
+    { "y": 1857, "when": "10 May 1857", "text": "Sepoys rise at Meerut and march to Delhi." },
+    { "y": 1857, "when": "11 May 1857", "text": "Bahadur Shah Zafar is proclaimed leader in Delhi." },
+    { "y": 1857, "when": "June–July 1857", "text": "Risings across Awadh, Rohilkhand and Bihar; sieges of Kanpur and the Lucknow Residency." },
+    { "y": 1857, "when": "September 1857", "text": "The British retake Delhi; Bahadur Shah surrenders." },
+    { "y": 1858, "when": "March–April 1858", "text": "Lucknow and Jhansi are retaken; Kunwar Singh dies at Jagdishpur." },
+    { "y": 1858, "when": "June 1858", "text": "Rani Lakshmibai dies near Gwalior." },
+    { "y": 1858, "when": "August–November 1858", "text": "The Government of India Act ends Company rule; Queen Victoria's proclamation is read at Allahabad." },
+    { "y": 1859, "when": "April 1859", "text": "Tatya Tope is captured and executed." },
+    { "y": 1862, "when": "1862", "text": "Bahadur Shah Zafar dies in exile in Rangoon." }
+  ],
+  "goSee": [
+    { "name": "Meerut", "place": "meerut", "text": "The cantonment where the revolt began, the Shaheed Smarak memorial, and a government museum on the freedom struggle." },
+    { "name": "The Ridge and the Red Fort, Delhi", "place": "delhi", "text": "The Ridge, where the British camped during the siege, with the memorial now called Ajitgarh; and the Red Fort, Bahadur Shah's palace." },
+    { "name": "The Residency, Lucknow", "place": "lucknow", "text": "The ruined buildings of the British Residency, still marked by the siege of 1857." },
+    { "name": "Jhansi Fort", "place": "jhansi", "text": "The hill fort Rani Lakshmibai defended in 1858." },
+    { "name": "Kanpur", "place": "kanpur", "text": "Satichaura Ghat on the Ganga and Nana Rao Park, on the site of the Bibighar." },
+    { "name": "Jagdishpur (Bhojpur district, Bihar)", "place": "jagdishpur", "text": "Kunwar Singh's home, with memorials to him." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "William Dalrymple, The Last Mughal: The Fall of a Dynasty, Delhi, 1857 (2006)" },
+    { "level": "start", "text": "Rudrangshu Mukherjee, Mangal Pandey: Brave Martyr or Accidental Hero? (2005)" },
+    { "level": "deeper", "text": "Rudrangshu Mukherjee, Awadh in Revolt, 1857–1858: A Study of Popular Resistance (1984)" },
+    { "level": "deeper", "text": "Eric Stokes, The Peasant Armed: The Indian Revolt of 1857 (1986)" },
+    { "level": "deeper", "text": "S. N. Sen, Eighteen Fifty-Seven (1957)" },
+    { "level": "primary", "text": "Mahmood Farooqui (trans.), Besieged: Voices from Delhi 1857 (2010), translations from the Mutiny Papers" },
+    { "level": "primary", "text": "Mirza Ghalib, Dastanbuy, in English translation; and Vishnubhatt Godse's Marathi account of his travels in 1857, in translation" }
+  ],
+  "related": ["annexation-of-awadh", "annexation-of-punjab", "crown-rule-begins", "indian-national-congress-founded"],
+  "sources": [
+    { "title": "Indian Mutiny (Encyclopaedia Britannica)", "url": "https://www.britannica.com/event/Indian-Mutiny", "unverified": true },
+    { "title": "National Archives of India", "url": "https://nationalarchives.nic.in/", "unverified": true },
+    { "title": "Indian Rebellion of 1857 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857", "unverified": true },
+    { "title": "Siege of Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Siege_of_Delhi", "unverified": true },
+    { "title": "Rani of Jhansi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi", "unverified": true }
+  ]
+}

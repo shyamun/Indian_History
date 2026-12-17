@@ -1,0 +1,312 @@
+{
+  "id": "battle-of-saraighat",
+  "chapter": "ch08",
+  "y": 1671,
+  "when": "1671",
+  "title": "The battle of Saraighat",
+  "places": [
+    "guwahati",
+    "sivasagar",
+    "dhaka"
+  ],
+  "regions": [
+    "northeast",
+    "east"
+  ],
+  "focus": {
+    "year": 1671,
+    "place": "guwahati",
+    "zoom": 6
+  },
+  "summary": "In March 1671 the Ahom kingdom of Assam defeated a large Mughal army and fleet on the Brahmaputra at Saraighat, near Guwahati. The Mughal commander was Raja Ram Singh of Amber, sent by the emperor Aurangzeb to win back western Assam. The Ahom commander was Lachit Borphukan, who, according to the Ahom chronicles, led the decisive river battle while seriously ill. The victory kept Guwahati and the Brahmaputra valley under Ahom rule. The Ahoms lost Guwahati again in 1679 but won it back in 1682, and after that the Mughals never advanced beyond the Manas river.",
+  "background": [
+    "The Ahoms were a Tai-speaking people. According to their own chronicles, a prince named Sukaphaa led them across the Patkai hills from the east in 1228 and settled in the upper Brahmaputra valley (see [[event:ahom-kingdom-founded|the founding of the Ahom kingdom]]). Over the next four centuries the Ahom kings brought many neighbouring peoples under their rule. Their court slowly took up the Assamese language and Hindu religious practice, while keeping many older Tai customs. They also kept a habit that is rare in Indian history: their officials wrote court chronicles called buranjis, year by year.",
+    "The Ahom state rested on the paik system. Every adult man who was not a noble or a priest was a paik, who owed the state some months of work or military service each year, in turn with others of his group (khel). This gave the king a large body of trained men for building roads, embankments and forts, and for war. The Ahoms built ramparts of earth and bamboo across valleys, and they were skilled at fighting from boats on the Brahmaputra and its many channels.",
+    "To the west lay the Koch kingdoms. In the early 1600s the Mughals, who ruled Bengal, took over the western Koch kingdom (Koch Hajo, in today's lower Assam). This brought the Mughal frontier up to the Ahom border, and Guwahati became a Mughal frontier post. Wars followed from 1615, and the Treaty of Asurar Ali in 1639 fixed a boundary that left Guwahati with the Mughals.",
+    "During the war of succession among Shah Jahan's sons (1657–1658), the Ahom king Jayadhwaj Singha took Guwahati and pushed further west. Once Aurangzeb had won the throne, his governor of Bengal, Mir Jumla, invaded Assam in 1662 with a large army and a river fleet. He captured Guwahati and then the Ahom capital Garhgaon, near today's Sivasagar. But the monsoon, disease, shortage of food and constant Ahom attacks wore down his army.",
+    "By the Treaty of Ghilajharighat in January 1663 the Ahoms gave up western Assam, promised a large payment and elephants, and sent a princess to the Mughal court. Mir Jumla died on his way back to Bengal a few weeks later. The Ahoms remembered this treaty as a humiliation, and the next king, Chakradhwaj Singha (r. 1663–1669), set out to undo it."
+  ],
+  "story": [
+    {
+      "heading": "The Ahoms take back Guwahati",
+      "when": "1667",
+      "text": [
+        "Chakradhwaj Singha chose Lachit, son of the senior official Momai Tamuli Borbarua, as his commander, with the title Borphukan: the officer in charge of lower Assam and of war in the west. The buranjis describe two years of preparation: men were called up, boats were built, and weapons and food were collected.",
+        "In the autumn of 1667 the Ahom army moved down the Brahmaputra. In November it captured the Mughal fort at Itakhuli in Guwahati, and the Mughal garrison was pushed back west towards the Manas river. In a few months the Ahoms had regained everything they had lost in 1663."
+      ]
+    },
+    {
+      "heading": "Ram Singh is sent to Assam",
+      "when": "1668–1669",
+      "text": [
+        "Aurangzeb chose Raja Ram Singh of Amber, the son of the great Mughal general Mirza Raja Jai Singh, to recover Guwahati. Ram Singh set out at the end of 1667 and reached the Assam frontier, at Rangamati, early in 1669, after collecting more troops and boats in Bengal. His army included Rajput horsemen, Mughal infantry and artillery, and a fleet of war boats. The buranjis give very large figures for its size; these cannot be checked, but all sources agree that it was much larger than the Ahom field army.",
+        "It is often said that this posting was a kind of punishment. In 1666 Shivaji had escaped from Agra while Ram Singh was responsible for guarding him, and Aurangzeb had been angry with him. Sikh tradition adds that Guru Tegh Bahadur travelled with Ram Singh's army to Assam and helped to make peace at the end of the war; a gurdwara at Dhubri marks the place where he is said to have stayed."
+      ]
+    },
+    {
+      "heading": "Lachit prepares the defence",
+      "when": "1669",
+      "text": [
+        "Guwahati lies where the Brahmaputra passes between ranges of hills. Lachit used this. The Ahoms built earth ramparts and stockades across the gaps between the hills on both banks of the river, so that a Mughal army could not easily march round the city. Their plan was to make the Mughals fight where the land and the river gave the defenders the advantage, and especially to make them fight on the water, where the Mughal cavalry was of no use.",
+        "A story from Assamese tradition belongs to these months. Lachit put his maternal uncle in charge of building a rampart at Amingaon, on the north bank, and ordered it finished in one night. When he found the work going slowly, he is said to have beheaded his uncle, saying, 'My uncle is not greater than my country.' The story is famous in Assam today, but it comes from later retellings and cannot be checked against a contemporary source."
+      ]
+    },
+    {
+      "heading": "Defeat at Alaboi",
+      "when": "August 1669",
+      "text": [
+        "Chakradhwaj Singha died in 1669, and his brother Udayaditya Singha became king. In August that year, an Ahom force left its defences and fought the Mughals in the open plain at Alaboi, north of the river. The Mughal cavalry broke the Ahom ranks. The buranjis record very heavy Ahom losses; the figure usually given is about ten thousand men.",
+        "Alaboi taught a hard lesson. After it the Ahoms went back to their first plan: stay behind the ramparts, harass the enemy, and wait for a fight on the river."
+      ]
+    },
+    {
+      "heading": "Talks and waiting",
+      "when": "1669–1670",
+      "text": [
+        "For more than a year the two armies faced each other around Guwahati. There were skirmishes and long rounds of letters. Ram Singh demanded the boundary of 1663; the Ahoms would not give up Guwahati.",
+        "The buranjis tell of Mughal attempts to divide the Ahom leaders. In one well-known story, Ram Singh sent an arrow into the Ahom camp carrying a letter that claimed Lachit had agreed to give up Guwahati for a large sum of money. The king grew suspicious, but the chief minister, Atan Burhagohain, persuaded him that it was a trick, and Lachit kept his command. Whether every detail happened as told is uncertain, but the story shows how the court remembered the strain of these months."
+      ]
+    },
+    {
+      "heading": "The battle on the river",
+      "when": "March 1671",
+      "text": [
+        "Early in 1671 Ram Singh decided to force his way to Guwahati by water. His fleet, commanded by Munnawar Khan, sailed up the Brahmaputra towards Saraighat, where the river runs through its narrowest stretch near the city, about a kilometre wide. Mughal troops also pressed the Ahom positions on land.",
+        "The buranjis say that Lachit was so ill that he could not stand, and that he was lying in his camp when the Ahom boats began to fall back. He had himself carried onto a boat and went out into the river, telling his men that he would not leave while his country was in danger. The Ahom boats were small and quick. Attacking from the front and from both sides, they rammed and boarded the larger Mughal vessels in the narrow channel. Munnawar Khan was killed, and the Mughal fleet broke up and fled downstream. The exact day of the battle is not certain; it is usually placed in March 1671."
+      ]
+    },
+    {
+      "heading": "Ram Singh withdraws; Lachit dies",
+      "when": "1671–1672",
+      "text": [
+        "After the defeat Ram Singh pulled back to Rangamati, near the old frontier, and later returned to Bengal. The Mughals did not attack Guwahati again during his command.",
+        "Lachit did not live long after his victory. He died about a year later, in 1672, apparently of the illness he had fought with. His remains were placed in a maidam, an Ahom burial mound, at Hoolungapara near Jorhat."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Lachit Borphukan",
+      "role": "Ahom commander (d. 1672)",
+      "text": "The son of a senior Ahom official, he was made Borphukan by Chakradhwaj Singha and led the recapture of Guwahati in 1667 and its defence until 1671. The buranjis show him as a careful planner who used hills, ramparts and the river against a larger army. Many stories about his strictness and courage come from later tradition. In Assam today he is remembered as the hero of Saraighat."
+    },
+    {
+      "name": "Chakradhwaj Singha",
+      "role": "Ahom king (r. 1663–1669)",
+      "text": "He came to the throne just after the Treaty of Ghilajharighat and refused to accept it as final. He chose Lachit as commander and ordered the campaign that won back Guwahati in 1667. He died in 1669, before the decisive battle, and his brother Udayaditya Singha ruled during the last stage of the war."
+    },
+    {
+      "name": "Atan Burhagohain",
+      "role": "Ahom chief minister",
+      "text": "The Burhagohain was one of the three great ministers of the Ahom state. The buranjis show Atan Burhagohain advising the king during the war, supporting Lachit when his loyalty was questioned, and helping to manage the long stand-off at Guwahati. He remained powerful in the troubled years at court after the battle."
+    },
+    {
+      "name": "Raja Ram Singh",
+      "role": "Mughal commander, ruler of Amber (d. 1688)",
+      "text": "The Kachhwaha ruler of Amber, in today's Rajasthan, and son of Mirza Raja Jai Singh, he served Aurangzeb as a high Mughal noble. He led the Mughal campaign in Assam from 1669 to 1671. Ahom and Persian sources both suggest that he found the war hard and slow, far from home, in a land of rivers, hills and heavy rain."
+    },
+    {
+      "name": "Mir Jumla",
+      "role": "Mughal governor of Bengal (d. 1663)",
+      "text": "A Persian-born merchant and soldier who had served the Golconda sultan before joining the Mughals, he became Aurangzeb's governor of Bengal. His invasion of Assam in 1662–1663 captured the Ahom capital and forced a harsh treaty on the Ahoms. He died on the way back, and the treaty he made was the cause of the war that ended at Saraighat."
+    }
+  ],
+  "aftermath": [
+    "Saraighat kept Guwahati and the whole Brahmaputra valley east of the Manas river under Ahom rule. The Mughals had other wars to fight in these years: Shivaji's campaigns in the Deccan, and uprisings among the Afghan tribes of the northwest from 1672. They did not send another army on the scale of Ram Singh's.",
+    "The Ahom court, however, went through a troubled decade. Several kings were raised and removed in quick succession by rival ministers. In 1679 the Ahom commander at Guwahati, Laluk Sola Borphukan, handed the city over to the Mughals. The buranjis say that he hoped for Mughal help to make himself king; he was killed soon after. In 1681 Gadadhar Singha became king and restored order. In 1682 an Ahom army defeated the Mughals at Itakhuli and took back Guwahati. From then on the Manas river was the lasting boundary between the Mughal province of Bengal and the Ahom kingdom.",
+    "The Ahom kingdom lasted for another 140 years. Under Rudra Singha and his successors in the 1700s it built many of the brick temples and palaces that still stand around Sivasagar. A long uprising, the Moamoria rebellion (1769–1805), weakened it badly. Then Burmese armies invaded from 1817. The British East India Company drove them out, and by the [[event:treaty-of-yandabo|Treaty of Yandabo]] in 1826 Assam passed under Company rule.",
+    "In the twentieth century Lachit Borphukan became a central figure in Assamese memory. The historian S. K. Bhuyan's book Lachit Barphukan and His Times (1947), based on the buranjis, did much to make his story known. Assam observes Lachit Divas on 24 November, and since 1999 the best cadet passing out of the National Defence Academy receives a Lachit Borphukan gold medal. The first bridge across the Brahmaputra in Assam, opened in 1962 near the battlefield, is called the Saraighat Bridge.",
+    "Historians also stress causes beyond one man. The Ahoms had a well-organised state that could call up and feed large numbers of men; they knew the river and the land; and they learned from their defeats in 1662 and at Alaboi. The Mughal army, strong in open country, was weak on narrow waters in the monsoon country of Assam."
+  ],
+  "acrossRegions": [
+    {
+      "r": "northeast",
+      "text": "The Ahom kingdom held the Brahmaputra valley from Sadiya down to Guwahati. Saraighat confirmed its western border and its independence from the Mughals."
+    },
+    {
+      "r": "east",
+      "text": "Bengal was the Mughal base for the war. Its governors, ruling from Dhaka, supplied men, money and boats. Shaista Khan, governor from 1664, was also busy fighting the Arakanese and Portuguese pirates on the Bengal coast, and took Chittagong in 1666."
+    },
+    {
+      "r": "ganga",
+      "text": "Aurangzeb ruled from Delhi and Agra. Assam was a distant frontier for him; the court histories give it little space compared with the Deccan and the northwest."
+    },
+    {
+      "r": "west",
+      "text": "Ram Singh's home was Amber, the Kachhwaha kingdom near today's Jaipur. Rajput nobles like him led Mughal armies far from their own lands."
+    },
+    {
+      "r": "deccan",
+      "text": "In the same years Shivaji, after his escape from Agra in 1666, won back the forts he had given up, took Sinhagad in 1670 and raided Surat again. He was crowned at Raigad in 1674 (see [[event:coronation-of-shivaji|the coronation of Shivaji]])."
+    }
+  ],
+  "howWeKnow": [
+    {
+      "label": "evidence",
+      "text": "The buranjis, the Ahom court chronicles in the Ahom language and in Assamese, written by officials close to the events. They give dates, names and many details of the campaign, though from the Ahom court's point of view."
+    },
+    {
+      "label": "evidence",
+      "text": "Persian accounts of the Mughal side, especially Shihabuddin Talish's eyewitness account of Mir Jumla's invasion of 1662–1663. Mughal court histories mention the later war with Ram Singh only briefly."
+    },
+    {
+      "label": "tradition",
+      "text": "The story of Lachit beheading his uncle at Amingaon, his words about his country while ill, and many details of his life come from later Assamese retellings, ballads and popular histories."
+    },
+    {
+      "label": "tradition",
+      "text": "Sikh tradition that Guru Tegh Bahadur accompanied Ram Singh to Assam and helped to bring about peace, remembered at the gurdwara at Dhubri."
+    },
+    {
+      "label": "debated",
+      "text": "The size of the armies, the exact date of the battle, and how far the Ahom victory, rather than changing Mughal priorities, stopped Mughal expansion in the northeast."
+    }
+  ],
+  "debates": [
+    "How large were the two armies? The buranjis and Persian sources give large figures that cannot be checked.",
+    "Was Ram Singh sent to Assam as a punishment for Shivaji's escape from Agra, as is often said, or simply because he was a senior general available for the task?",
+    "How much of Lachit's story, such as his illness at the battle and the beheading of his uncle, is history, and how much was added in later retellings?",
+    "Was Saraighat decisive? The Ahoms lost Guwahati again in 1679, and some historians give equal weight to the victory at Itakhuli in 1682 and to the Mughals' wars elsewhere."
+  ],
+  "timeline": [
+    {
+      "y": 1228,
+      "when": "1228",
+      "text": "Sukaphaa leads the Ahoms into the upper Brahmaputra valley (traditional date)."
+    },
+    {
+      "y": 1615,
+      "when": "1615",
+      "text": "Wars between the Ahoms and the Mughals begin after the Mughals take western Assam."
+    },
+    {
+      "y": 1639,
+      "when": "1639",
+      "text": "The Treaty of Asurar Ali leaves Guwahati with the Mughals."
+    },
+    {
+      "y": 1662,
+      "when": "1662",
+      "text": "Mir Jumla invades Assam and takes the Ahom capital Garhgaon."
+    },
+    {
+      "y": 1663,
+      "when": "January 1663",
+      "text": "Treaty of Ghilajharighat: the Ahoms give up western Assam."
+    },
+    {
+      "y": 1667,
+      "when": "November 1667",
+      "text": "The Ahoms under Lachit Borphukan take back Guwahati."
+    },
+    {
+      "y": 1669,
+      "when": "1669",
+      "text": "Ram Singh reaches Assam; the Ahoms lose a battle at Alaboi in August."
+    },
+    {
+      "y": 1671,
+      "when": "March 1671",
+      "text": "The Ahoms defeat the Mughal fleet at Saraighat."
+    },
+    {
+      "y": 1672,
+      "when": "1672",
+      "text": "Lachit Borphukan dies."
+    },
+    {
+      "y": 1679,
+      "when": "1679",
+      "text": "Guwahati is handed over to the Mughals."
+    },
+    {
+      "y": 1682,
+      "when": "1682",
+      "text": "Gadadhar Singha's army wins at Itakhuli and takes Guwahati back for good."
+    },
+    {
+      "y": 1826,
+      "when": "1826",
+      "text": "Treaty of Yandabo: Assam passes to the East India Company."
+    }
+  ],
+  "goSee": [
+    {
+      "name": "Saraighat and the Brahmaputra at Guwahati",
+      "place": "guwahati",
+      "text": "The narrow stretch of the river where the battle was fought, crossed today by the Saraighat Bridge."
+    },
+    {
+      "name": "Assam State Museum, Guwahati",
+      "place": "guwahati",
+      "text": "Sculpture, inscriptions, weapons and manuscripts from Assam's past, including the Ahom period."
+    },
+    {
+      "name": "Lachit Maidam, Hoolungapara (near Jorhat)",
+      "text": "The burial mound of Lachit Borphukan, now a memorial."
+    },
+    {
+      "name": "Sivasagar",
+      "place": "sivasagar",
+      "text": "The Ahom capital area of the 1700s: the Rang Ghar, the Talatal Ghar, and the temples beside the Sivasagar tank."
+    },
+    {
+      "name": "Charaideo maidams (near Sivasagar)",
+      "text": "The burial mounds of Ahom kings and queens, a UNESCO World Heritage Site since 2024."
+    }
+  ],
+  "readNext": [
+    {
+      "level": "start",
+      "text": "S. K. Bhuyan, Lachit Barphukan and His Times (1947)"
+    },
+    {
+      "level": "start",
+      "text": "Edward Gait, A History of Assam (1906; later revised editions)"
+    },
+    {
+      "level": "deeper",
+      "text": "S. L. Baruah, A Comprehensive History of Assam (1985)"
+    },
+    {
+      "level": "deeper",
+      "text": "Amalendu Guha, Medieval and Early Colonial Assam (1991)"
+    },
+    {
+      "level": "deeper",
+      "text": "Jadunath Sarkar, History of Aurangzib (5 volumes, 1912–1924), the chapters on Assam"
+    },
+    {
+      "level": "primary",
+      "text": "Golap Chandra Barua (translator), Ahom-Buranji (1930): an Ahom chronicle in English translation"
+    }
+  ],
+  "related": [
+    "ahom-kingdom-founded",
+    "coronation-of-shivaji",
+    "death-of-aurangzeb",
+    "treaty-of-yandabo"
+  ],
+  "sources": [
+    {
+      "title": "Assam: history (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/place/Assam",
+      "unverified": true
+    },
+    {
+      "title": "Battle of Saraighat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+      "unverified": true
+    },
+    {
+      "title": "Lachit Borphukan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+      "unverified": true
+    },
+    {
+      "title": "Ahom kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "unverified": true
+    }
+  ]
+}
