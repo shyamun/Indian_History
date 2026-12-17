@@ -47,10 +47,13 @@ def build(lang):
         title = tr.get('title') or ch['title']
         span = f"{year(ch['from'], lang, ui)} – {year(ch['to'], lang, ui)}"
         add('chapter', title, span, f'#/chapter/{cid}', ch['title'])
-        people_tr = tr.get('people') or []
-        for i, p in enumerate(ch.get('people', [])):
-            name = (people_tr[i].get('name') if i < len(people_tr) else None) or p['name']
-            add('person', name, title, f'#/chapter/{cid}', p['name'])
+
+    # People pages (content/people/index.json, built by tools/build_people.py).
+    if os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
+        for p in load('content/people/index.json')['people']:
+            name = (p.get('names') or {}).get(lang) or p['name']
+            when = (p.get('whenTr') or {}).get(lang) or p.get('when', '')
+            add('person', name, when, f"#/person/{p['id']}", p['name'])
 
     for e in load('content/events/index.json')['events']:
         title = ((e.get('tr') or {}).get(lang) or {}).get('title') or plain(e['title'])

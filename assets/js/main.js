@@ -1,9 +1,12 @@
 // Starts the app and routes between the map, chapters, timeline and about pages.
-// Routes: #/map?year=-250&place=dhauli&zoom=5.5, #/chapters, #/chapter/ch03, #/event/kalinga-war, #/timeline, #/about
+// Routes: #/map?year=-250&place=dhauli&zoom=5.5, #/chapters, #/chapter/ch03, #/event/kalinga-war,
+// #/region/south, #/state/karnataka, #/people, #/person/ashoka, #/timeline, #/about
 import { renderAbout } from './about.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
 import { renderEvent } from './event.js';
+import { initGlossary, renderGlossaryList } from './glossary.js';
+import { renderPeopleList, renderPerson } from './person.js';
 import { renderRegion } from './region.js';
 import { renderState, renderStateList } from './state.js';
 import { chapterForYear, loadData } from './data.js';
@@ -66,7 +69,7 @@ function showView(name) {
   state.view = name;
   document.body.dataset.view = name;
   document.querySelectorAll('main > .view').forEach((v) => { v.hidden = v.dataset.view !== name; });
-  const navName = name === 'chapter' || name === 'event' || name === 'region' || name === 'state' ? 'chapters' : name;
+  const navName = ['chapter', 'event', 'region', 'state', 'person'].includes(name) ? 'chapters' : name;
   document.querySelectorAll('.topnav a, .bottomnav a').forEach((a) => {
     const on = a.dataset.view === navName;
     a.classList.toggle('active', on);
@@ -117,10 +120,24 @@ function route() {
       renderStateList($('view-state'));
       document.title = `${t('ui.state.title')} · Itihāsa`;
     }
+  } else if (view === 'people' || view === 'person') {
+    showView('person');
+    if (view === 'person' && parts[1]) {
+      renderPerson($('view-person'), parts[1]).then((name) => {
+        if (state.view === 'person') document.title = `${name || t('ui.person.list')} · Itihāsa`;
+      });
+    } else {
+      renderPeopleList($('view-person'));
+      document.title = `${t('ui.person.list')} · Itihāsa`;
+    }
   } else if (view === 'timeline') {
     showView('timeline');
     renderTimeline($('view-timeline'), { year: state.year, phone: isPhone() });
     document.title = `${t('ui.nav.timeline')} · Itihāsa`;
+  } else if (view === 'glossary') {
+    showView('about');
+    renderGlossaryList($('view-about'));
+    document.title = `${t('ui.gloss.list')} · Itihāsa`;
   } else if (view === 'about') {
     showView('about');
     renderAbout($('view-about'));
@@ -147,6 +164,10 @@ function currentContext() {
   if (state.view === 'chapter') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return `Chapter page · ${id}`;
+  }
+  if (state.view === 'person') {
+    const id = (location.hash.split('/')[2] || '').split('?')[0];
+    return id ? `Person page · ${id}` : 'People list';
   }
   if (state.view === 'region' || state.view === 'state') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
@@ -240,6 +261,7 @@ async function boot() {
   initReport(currentContext);
   initSearch();
   initReader();
+  initGlossary();
   bindEvents();
   window.addEventListener('hashchange', route);
   route();

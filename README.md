@@ -58,6 +58,8 @@ assets/js/                 plain JavaScript modules, no framework
   chapters.js, event.js     chapter pages and event pages (#/event/<id>)
   region.js, state.js      region pages and "My state through time"
   search.js                search (content/search/<lang>.json)
+  person.js                people pages (#/people, #/person/<id>)
+  glossary.js              glossary taps on chapter and event pages, and #/glossary
   reader.js                text size, dark mode, saved pages, share, read aloud, print
   timeline.js, about.js
   report.js                Report a problem
@@ -75,6 +77,7 @@ data/places.json           places shown on the map
 data/states.json           today's states and union territories ("My state through time")
 data/state_rulers.json     built by tools/build_states.py: map shapes covering each state's places
 content/search/            search lists, built by tools/build_search.py
+content/people/index.json  people pages, built by tools/build_people.py
 data/regions.json          the 14 story regions
 data/dynasties.json        who ruled each region, for the panel and the timeline
 tools/                     scripts that build the map data and check the content

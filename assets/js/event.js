@@ -2,8 +2,10 @@
 // sources, a Report button on every section and a "See it on the map" button.
 // English text comes from content/events/<id>.json; a translation, when one exists, from
 // content/i18n/<lang>/events/<id>.json (same shape). Untranslated text shows the "English" chip.
-import { chapterById, eventById, eventsOfChapter, loadEvent, place } from './data.js';
+import { chapterById, eventById, eventsOfChapter, loadEvent, personFor, place } from './data.js';
 import { chapterField, eventTitle, getLang, localText, placeLabel, placeToday, plainText, regionName, t } from './i18n.js';
+import { applyGlossary } from './glossary.js';
+import { personLink } from './person.js';
 import { pageTools } from './reader.js';
 import { esc } from './util.js';
 
@@ -105,7 +107,7 @@ function renderFull(el, entry, ch, ev, tr) {
         ${(s.text || []).map((p) => `<p>${txt(p, story.tr)}</p>`).join('')}
       </div>`).join('');
   const people = f('people');
-  const peopleHtml = (people.v || []).map((p) => `<li><span class="name">${esc(p.name)}</span>${p.role ? ` <span class="hint">${txt(p.role, people.tr)}</span>` : ''}<br>${txt(p.text, people.tr)}</li>`).join('');
+  const peopleHtml = (people.v || []).map((p, i) => `<li><span class="name">${personLink(personFor(entry.id, i), p.name)}</span>${p.role ? ` <span class="hint">${txt(p.role, people.tr)}</span>` : ''}<br>${txt(p.text, people.tr)}</li>`).join('');
   const across = f('acrossRegions');
   const acrossHtml = (across.v || []).map((a) => `
       <div class="region-story">
@@ -171,6 +173,7 @@ function renderFull(el, entry, ch, ev, tr) {
         </aside>
       </div>
     </div>`;
+  applyGlossary(el, JSON.stringify(ev));
   return titleText;
 }
 

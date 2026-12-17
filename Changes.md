@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 14):** Session 14 on branch v0.2-session-14 (pull request #2 was already merged into main): glossary words now match in the Kannada and Tamil chapters and interface (ಕದನ, ಸುಲ್ತಾನಶಾಹಿ, ಶಿಲಾಶಾಸನ; கம்பெனி). People pages (`#/people`, `#/person/<id>`, 487 people built by `tools/build_people.py` from the chapters and events) linked from chapters, events, map popups and search. Glossary taps: 20 terms explained in all six languages (`def` in `content/i18n/glossary.json`), marked on chapter and event pages, listed at `#/glossary`. Not tested in a browser (no browser can be downloaded here). Work continues in this session.
+
 **Status, 17 December 2026 (batch 2, English):** all 94 batch 2 events written in English on branch v0.2-session-3 (about 2,260–2,900 words each), marked written in `content/events/index.json`, search rebuilt. Every source is marked unverified. Some places named in the events are not in `data/places.json` yet (for example Pokhran, Kargil, Tawang, Jaffna, Kushinagar, Samarkand), so they are left off the map. Translations next.
 
 **Status, 17 December 2026 (Session 13):** Session 13 done on branch v0.2-session-3: reading tools in `assets/js/reader.js`. Text size (A− / A+) and dark mode in the layout menu, saved on the device; Save, Share (copy link, WhatsApp, or the phone's own share sheet), Read aloud (only when the device has a voice for the language) and Print buttons on chapter and event pages; "Continue reading" and saved pages on the chapter list; "Share this view" for map years; a print stylesheet. Not tested in a browser. Still open from section 4: people pages, glossary taps, offline app, today's states outline, quizzes; batch 2 events (94) not written.
@@ -148,12 +150,12 @@ In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 1. [x] **Search** (header box): chapters, events, people, places and polities, in all six languages, from a small prebuilt index (`content/search/<lang>.json`, built by a script).
 2. [x] **"My state through time"** (`#/state/<id>`): pick a modern Indian state (or a city) and see who ruled that area century by century, from the map shapes (point-in-polygon in the browser) and `dynasties.json`, with links to the chapters and events. Strongly India-centric and personal.
 3. [x] **Region pages** (`#/region/<id>`): one region's whole story in order, from its region stories in every chapter plus its events, so the south, the east and the northeast each read as one continuous history.
-4. [ ] **People pages** (`#/person/<id>`): rulers, saints, scholars and reformers with a short life, their events and places; linked from chapters, events and map popups.
+4. [x] **People pages** (`#/person/<id>`): rulers, saints, scholars and reformers with a short life, their events and places; linked from chapters, events and map popups.
 5. [x] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
 6. [x] **Read aloud** with the browser's own speech (Web Speech API) in the chosen language, shown only when the device has a voice for it.
 7. [x] **Bookmarks and "continue reading"** (saved on the device), and **share** buttons (copy link, WhatsApp) for chapters, events and map years.
 8. [x] **Text size (A− / A+) and dark mode**, saved on the device.
-9. [ ] **Glossary taps:** words such as janapada, dhamma, sultan, nayaka, zamindar and Doctrine of Lapse show a short definition in the chosen language.
+9. [x] **Glossary taps:** words such as janapada, dhamma, sultan, nayaka, zamindar and Doctrine of Lapse show a short definition in the chosen language.
 10. [ ] **Install as an app and read offline** (service worker caching the app, fonts and chapters already opened); "Add to home screen" on Android.
 11. [ ] **"Today's states" outline** on the map as a faint reference layer (Natural Earth India point-of-view states), off by default.
 12. [x] **Print or save as PDF** for chapters and events (print stylesheet).

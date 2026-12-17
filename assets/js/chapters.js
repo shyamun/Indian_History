@@ -1,8 +1,10 @@
 // The chapter list and the chapter pages, with sources beside every chapter.
 import { CONFIG } from './config.js';
-import { chapterById, chapters, neighbourChapter, place } from './data.js';
+import { chapterById, chapters, neighbourChapter, personFor, place } from './data.js';
 import { chapterField, chapterTr, fmtSpan, fmtYear, getLang, placeLabel, regionName, t, localText, trHtml, trText } from './i18n.js';
+import { applyGlossary } from './glossary.js';
 import { pageTools, readerHome } from './reader.js';
+import { personLink } from './person.js';
 import { regionLinks } from './region.js';
 import { esc } from './util.js';
 
@@ -52,7 +54,7 @@ export function renderChapterList(el) {
         <h2>${esc(t('ui.region.byRegion'))}</h2>
         <p class="hint">${esc(t('ui.region.byRegionNote'))}</p>
         <p class="region-links">${regionLinks()}</p>
-        <p><a class="ghost-btn" href="#/state">${esc(t('ui.state.open'))}</a></p>
+        <p><a class="ghost-btn" href="#/state">${esc(t('ui.state.open'))}</a> <a class="ghost-btn" href="#/glossary">${esc(t('ui.gloss.list'))}</a> <a class="ghost-btn" href="#/people">${esc(t('ui.person.list'))}</a></p>
       </section>
     </div>`;
 }
@@ -89,7 +91,7 @@ export function renderChapter(el, id) {
   }).join('');
   const people = ch.people.map((p, i) => {
     const x = at$('people', i);
-    return `<li><span class="name">${esc(x.name || p.name)}</span> <span class="hint">${esc(x.when || p.when)}</span><br>${trHtml(p.text, x.text)}</li>`;
+    return `<li><span class="name">${personLink(personFor(ch.id, i), x.name || p.name)}</span> <span class="hint">${esc(x.when || p.when)}</span><br>${trHtml(p.text, x.text)}</li>`;
   }).join('');
   const how = ch.howWeKnow.map((h, i) => `<li><span class="label-chip label-${esc(h.label)}">${esc(t(`ui.labels.${h.label}`))}</span>${trHtml(h.text, at$('howWeKnow', i).text)}</li>`).join('');
   const debates = ch.debates.map((d, i) => `<li>${trHtml(d, (tr.debates || [])[i])}</li>`).join('');
@@ -152,5 +154,6 @@ export function renderChapter(el, id) {
         </aside>
       </div>
     </div>`;
+  applyGlossary(el, JSON.stringify(ch));
   return ch;
 }

@@ -3,8 +3,8 @@
 // decides which labels fit: the turning-point place first, then kingdoms by size,
 // then other place names, then mountains, seas and passes.
 /* global maplibregl */
-import { allPlaces, connection, eventsNear, place, polityName, territoryFileFor } from './data.js';
-import { eventTitle, fmtYear, getLang, localText, pick, placeLabel, placeToday, plainText, t } from './i18n.js';
+import { allPlaces, connection, eventsNear, peopleAtPlace, place, polityName, territoryFileFor } from './data.js';
+import { eventTitle, fmtYear, getLang, localText, personName, pick, placeLabel, placeToday, plainText, t } from './i18n.js';
 import { PALETTE, esc, fetchJSON, wikiUrl } from './util.js';
 
 let map = null;
@@ -360,10 +360,16 @@ function openPopup(lngLat, html) {
 
 function showPlacePopup(p) {
   const where = `${t('ui.report.types.map')} · ${p.n} · ${fmtYear(currentYear)}`;
+  // People linked to this place, nearest in time to the chosen year first.
+  const near = peopleAtPlace(p.id).slice().sort((a, b) => Math.abs(a.y - currentYear) - Math.abs(b.y - currentYear)).slice(0, 4);
+  const peopleHtml = near.length
+    ? `<p class="popup-people"><b>${esc(t('ui.person.list'))}:</b> ${near.map((x) => `<a href="#/person/${esc(x.id)}">${esc(personName(x))}</a>`).join(', ')}</p>`
+    : '';
   openPopup([p.lon, p.lat], `
     <div class="map-popup">
       <h3>${esc(placeLabel(p))}</h3>
       ${p.today ? `<p>${esc(t('ui.map.today', { place: placeToday(p) }))}</p>` : ''}
+      ${peopleHtml}
       <div class="actions">
         <button type="button" class="chip-btn" data-report="map" data-where="${esc(where)}">${esc(t('ui.map.reportPlace'))}</button>
       </div>

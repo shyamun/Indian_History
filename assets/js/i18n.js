@@ -138,6 +138,15 @@ export function dynastyName(d) {
   return (lang !== 'en' && d.names && d.names[lang]) || d.n;
 }
 
+// A person's name and dates (or role) in the current language (content/people/index.json), or English.
+export function personName(p) {
+  return (lang !== 'en' && p.names && p.names[lang]) || p.name;
+}
+
+export function personWhen(p) {
+  return (lang !== 'en' && p.whenTr && p.whenTr[lang]) || p.when || '';
+}
+
 export function regionName(id, fallback) {
   return lookup(dict, `regions.${id}`) || lookup(en, `regions.${id}`) || fallback || id;
 }

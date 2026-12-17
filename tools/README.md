@@ -10,10 +10,18 @@ python3 tools/check_content.py
 
 ## build_search.py
 
-Builds the search lists in `content/search/<lang>.json` (chapters, events, people, places, dynasties and regions, in each language). Run it after changing chapters, events, places, dynasties or regions; `check_content.py` reports a list that is out of date.
+Builds the search lists in `content/search/<lang>.json` (chapters, events, people from `content/people/index.json`, places, dynasties and regions, in each language). Run it after changing chapters, events, places, dynasties or regions; `check_content.py` reports a list that is out of date.
 
 ```sh
 python3 tools/build_search.py
+```
+
+## build_people.py
+
+Builds the people list `content/people/index.json` for the people pages (`#/people`, `#/person/<id>`) from the "people" lists of the chapters and event pages, with their translated names. The same person named in several places is joined under one page (see `SAME` in the script for spellings that mean one person). Run it after changing a chapter's or an event's people, then run `build_search.py`; `check_content.py` reports a list that is out of date.
+
+```sh
+python3 tools/build_people.py
 ```
 
 ## build_states.py

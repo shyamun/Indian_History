@@ -325,6 +325,12 @@ if os.path.exists(os.path.join(ROOT, 'content/i18n/glossary.json')):
         n = sum(1 for tr in terms.values() if not tr.get(lang))
         if n:
             warnings.append(f'glossary.json: {n} of {len(terms)} terms have no {lang} word yet')
+    # Glossary taps: a term with a definition needs it in English and every language.
+    for term, tr in terms.items():
+        if 'def' in tr:
+            for lang in ['en'] + LANGS:
+                if not (tr['def'] or {}).get(lang):
+                    errors.append(f'glossary.json: "{term}" has a definition but none in {lang}')
 
 en = load('content/i18n/en.json')
 en_keys = keys(en)
@@ -374,6 +380,13 @@ for st in load('data/states.json')['states']:
 built = {k: v for k, v in build_states.build().items()}
 if load('data/state_rulers.json').get('points') != built:
     errors.append('data/state_rulers.json is out of date: run python3 tools/build_states.py')
+
+# People pages (content/people/index.json) must match the chapters and events they come from.
+import build_people
+if not os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
+    errors.append('content/people/index.json is missing: run python3 tools/build_people.py')
+elif load('content/people/index.json').get('people') != build_people.build():
+    errors.append('content/people/index.json is out of date: run python3 tools/build_people.py')
 
 for w in warnings:
     print('warning:', w)

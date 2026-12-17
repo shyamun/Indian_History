@@ -702,6 +702,35 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .reader-home { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 16px; margin-bottom: 16px; }
 .reader-home p { margin: 6px 0; }
 
+/* ---------- People pages ---------- */
+.person-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.person-link:hover { color: var(--accent-ink); text-decoration-color: var(--accent); }
+.people-filter { width: 100%; max-width: 420px; font: inherit; font-size: 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); margin: 6px 0 14px; }
+.people-list li { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.people-list li[hidden] { display: none; }
+.people-list .when { min-width: 7.5em; }
+.person-part { margin: 0 0 14px; padding-left: 12px; border-left: 3px solid var(--line); }
+.person-part h3 { font-size: 15px; margin: 0 0 4px; }
+.person-part p { font-size: 16px; }
+.map-popup .popup-people { font-size: 13px; }
+.map-popup .popup-people b { color: var(--accent-ink); }
+
+/* ---------- Glossary taps ---------- */
+.gloss-term {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: help;
+  text-decoration: underline dotted; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px;
+}
+.gloss-term:hover, .gloss-term[aria-expanded="true"] { background: var(--accent-soft); border-radius: 3px; }
+.gloss-term:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.gloss-pop {
+  position: absolute; z-index: 60; max-width: min(360px, calc(100vw - 16px)); background: var(--card); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); padding: 10px 14px; font-size: 15px;
+}
+.gloss-pop p { margin: 0 0 6px; }
+.gloss-pop .gloss-foot { margin: 0; font-size: 13px; }
+.gloss-list dt { font-weight: 700; margin-top: 14px; font-size: 17px; }
+.gloss-list dd { margin: 4px 0 0; padding-bottom: 10px; border-bottom: 1px dashed var(--line); font-size: 16px; }
+
 html.dark {
   --paper: #1b1814;
   --paper-2: #26221c;
@@ -733,4 +762,6 @@ html.dark a { color: var(--accent-ink); }
   details.sources-inline { display: none; }
   a { color: #000; }
   .notice { border: 1px solid #999; }
+  .gloss-pop { display: none !important; }
+  .gloss-term { text-decoration: none; }
 }
