@@ -48,16 +48,16 @@ Every polity gets one of three tiers, decided once at build time and used everyw
 - [x] Build a **subcontinent mask** from Natural Earth's India point-of-view countries (IND, PAK, BGD, NPL, BTN, LKA, MDV) plus Afghanistan east of 68°E (Kabul valley and Gandhara).
 - [x] For each Cliopatria shape: tier A if at least half of its area lies inside the mask; tier B if it covers at least 1 square degree (or 10 % of its area) inside the mask, or if it is listed in the new `data/connections.json`; otherwise tier C.
 - [x] Drop tier C shapes from the output files (this also makes the century files smaller). Write the tier into each feature (`k: "a"` or `"b"`).
-- [ ] New file `data/connections.json`: `{ "name": "Seleucid Empire", "wikidata": "Q93180", "tier": "b", "from": -312, "to": -63, "link": { "en": "Seleucus I fought Chandragupta Maurya; their treaty of c. 303 BCE gave the Mauryas lands west of the Indus, and Megasthenes came to Pataliputra as envoy.", "hi": "…", "kn": "…", "ta": "…", "te": "…", "ml": "…" } }`. Every tier B entry needs a link sentence in all six languages and a source. *(English done in Session 1; the five other languages still to do.)*
+- [x] New file `data/connections.json`: `{ "name": "Seleucid Empire", "wikidata": "Q93180", "tier": "b", "from": -312, "to": -63, "link": { "en": "Seleucus I fought Chandragupta Maurya; their treaty of c. 303 BCE gave the Mauryas lands west of the Indus, and Megasthenes came to Pataliputra as envoy.", "hi": "…", "kn": "…", "ta": "…", "te": "…", "ml": "…" } }`. Every tier B entry needs a link sentence in all six languages and a source.
 - [x] Modern map (1947 onwards): colour and name India and its neighbours (Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives, China, Myanmar, Afghanistan); draw every other country as plain land without a name. Keep the India point-of-view borders and the note.
-- [ ] New file `data/polity_names.json`: names of every tier A and tier B polity in all six languages, keyed by Cliopatria name (with the Wikidata id). The build script prints the list of names still missing. *(English done in Session 1; the five other languages still to do.)*
+- [x] New file `data/polity_names.json`: names of every tier A and tier B polity in all six languages, keyed by Cliopatria name (with the Wikidata id). The build script prints the list of names still missing.
 - [x] Map labels (`assets/js/map.js`) use `polity_names.json` in the chosen language. Tier B labels in italic; tier B popups show the connection sentence and source.
 - [x] Map view: keep the current bounds, centre on India; at the first zoom level show only tier A names unless a tier B power covers part of India in that year.
 
 ### 1.3 Panel, timeline and chapters
 
 - [x] Rename the panel's "Neighbouring regions" to **"Connected powers"**: list only tier B powers active in that year, each with its one-line connection.
-- [ ] `data/dynasties.json`: add a `link` (connection sentence, six languages) to every entry in the neighbouring regions (Iran, Central Asia, Tibet and China, Southeast Asia); delete entries without a real link (for example Qin, Song, Ming, Ayutthaya). *(English done in Session 1; the five other languages still to do.)*
+- [x] `data/dynasties.json`: add a `link` (connection sentence, six languages) to every entry in the neighbouring regions (Iran, Central Asia, Tibet and China, Southeast Asia); delete entries without a real link (for example Qin, Song, Ming, Ayutthaya).
 - [x] Timeline: the neighbour lanes show only connected powers; the checkbox becomes "Show connected powers".
 - [x] Chapter section "Meanwhile in the world" becomes **"Connections"**: only links between India and the outside world (trade, missions, invasions, ideas going out and coming in).
 - [x] Re-read all 13 chapters: name a foreign ruler or state only where it acts in or on India, and say how.
@@ -118,14 +118,14 @@ Length guide (English, before translation): summary 80–120 words; background 3
 ## 3. Full translations in place
 
 - [x] **Remove the Google Translate links:** delete `translateLink()` and the link part of `textWithLink()` in `assets/js/i18n.js`, the `.tr-note` paragraph and the "open the main text" link in `assets/js/chapters.js`, and the `ui.translate.*` keys. If a text has no translation yet, show the English text with a small grey **"English"** chip (no external link), and count it in the content check.
-- [ ] **Store full translations** of every chapter: `content/i18n/<lang>/chapters/chNN.json` with exactly the same structure as the English file. Arrays keep the same length and order; ids, years and place ids are not translated, only text. The loader (`assets/js/data.js`) merges the translation over the English chapter.
-- [ ] Translate every text field: `bigPicture`, `regions`, `turningPoints`, `people`, `howWeKnow`, `debates`, `world`/connections, `recent`, `goSee` (names and text), `readNext` descriptions. Book titles stay in their original language with a translated description; source titles get a translated label (for example "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ (ವಿಕಿಪೀಡಿಯ)").
-- [ ] Translate the data names: places (`data/places.json` gets `names: { hi, kn, ta, te, ml }` and translated `today`), dynasties (`names` per language), regions' `today` text, and the polity names of section 1.2.
+- [x] **Store full translations** of every chapter: `content/i18n/<lang>/chapters/chNN.json` with exactly the same structure as the English file. Arrays keep the same length and order; ids, years and place ids are not translated, only text. The loader (`assets/js/data.js`) merges the translation over the English chapter.
+- [x] Translate every text field: `bigPicture`, `regions`, `turningPoints`, `people`, `howWeKnow`, `debates`, `world`/connections, `recent`, `goSee` (names and text), `readNext` descriptions. Book titles stay in their original language with a translated description; source titles get a translated label (for example "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ (ವಿಕಿಪೀಡಿಯ)").
+- [x] Translate the data names: places (`data/places.json` gets `names: { hi, kn, ta, te, ml }` and translated `today`), dynasties (`names` per language), regions' `today` text, and the polity names of section 1.2.
 - [ ] **Sources in the reader's language:** where a Wikipedia source has an article in the chosen language (found through Wikidata sitelinks, for example `kn.wikipedia.org`), link to it as well, marked with the language. Build this list with a script run on a machine with internet access (`tools/wiki_sitelinks.py`).
-- [ ] Keep terms consistent with a shared glossary `content/i18n/glossary.json` (term → six languages). Examples already used: Doctrine of Lapse = hi "व्यपगत का सिद्धांत", kn "ದತ್ತು ಮಕ್ಕಳಿಗೆ ಹಕ್ಕಿಲ್ಲ ನೀತಿ", ta "வாரிசு இழப்புக் கொள்கை", te "రాజ్య సంక్రమణ సిద్ధాంతం", ml "ദത്തവകാശ നിരോധന നയം". Era formats: ई.पू./ई., ಕ್ರಿ.ಪೂ./ಕ್ರಿ.ಶ., கி.மு./கி.பி., క్రీ.పూ./క్రీ.శ., ക്രി.മു./ക്രി.വ.
-- [ ] Style: plain, everyday language in each script, the words used in state school textbooks; no word-for-word English.
-- [ ] Keep the "Draft translation" chip on non-English pages until a native speaker has checked a chapter; Report → "A translation" already exists for corrections.
-- [ ] `tools/check_content.py`: fail if any `translate.google` link remains; warn for every English text field without a translation, per language and per file; check that translated arrays line up with the English ones.
+- [x] Keep terms consistent with a shared glossary `content/i18n/glossary.json` (term → six languages). Examples already used: Doctrine of Lapse = hi "व्यपगत का सिद्धांत", kn "ದತ್ತು ಮಕ್ಕಳಿಗೆ ಹಕ್ಕಿಲ್ಲ ನೀತಿ", ta "வாரிசு இழப்புக் கொள்கை", te "రాజ్య సంక్రమణ సిద్ధాంతం", ml "ദത്തവകാശ നിരോധന നയം". Era formats: ई.पू./ई., ಕ್ರಿ.ಪೂ./ಕ್ರಿ.ಶ., கி.மு./கி.பி., క్రీ.పూ./క్రీ.శ., ക്രി.മു./ക്രി.വ.
+- [x] Style: plain, everyday language in each script, the words used in state school textbooks; no word-for-word English.
+- [x] Keep the "Draft translation" chip on non-English pages until a native speaker has checked a chapter; Report → "A translation" already exists for corrections.
+- [x] `tools/check_content.py`: fail if any `translate.google` link remains; warn for every English text field without a translation, per language and per file; check that translated arrays line up with the English ones.
 
 ---
 
