@@ -26,7 +26,7 @@
     {"r": "seasia", "text": "பிரிட்டிஷ் இந்தியாவின் ஒரு மாகாணமாக ஆளப்பட்ட பர்மா, 1937இல் அதிலிருந்து பிரிக்கப்பட்டது."}
   ],
   "turningPoints": [
-    {"event": "crown-rule-begins", "y": 1858, "when": "1858", "text": "நிறுவனத்திடமிருந்து மகுடம் ஆட்சியை ஏற்கிறது."},
+    {"event": "crown-rule-begins", "y": 1858, "when": "1858", "text": "கம்பெனியிடமிருந்து மகுடம் ஆட்சியை ஏற்கிறது."},
     {"event": "indian-national-congress-founded", "y": 1885, "when": "1885", "text": "பம்பாயில் இந்திய தேசிய காங்கிரஸ் நிறுவப்படுகிறது.", "place": "bombay"},
     {"event": "partition-of-bengal-and-swadeshi", "y": 1905, "when": "1905", "text": "வங்கப் பிரிவினை சுதேசி இயக்கத்தைத் தூண்டுகிறது.", "place": "calcutta"},
     {"event": "muslim-league-founded", "y": 1906, "when": "1906", "text": "டாக்காவில் அகில இந்திய முஸ்லிம் லீக் நிறுவப்படுகிறது.", "place": "dhaka"},
