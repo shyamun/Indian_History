@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026:** Session 1 done on branch mvp-v0.1 (section 1 and the first item of section 3). Connection sentences and map names are in English only so far; their sources are marked unverified. Not yet tested in a browser. Next: Session 2 (event pages).
+
 Plan written on 17 December 2026 after reviewing version 0.1 ([pull request #1](https://github.com/shyamun/Indian_History/pull/1)).
 **Status: plan only. None of these changes has been made yet.** Work through it session by session (section 7), tick the boxes, and commit at the end of each session.
 
@@ -29,22 +31,22 @@ Every polity gets one of three tiers, decided once at build time and used everyw
 
 ### 1.2 Map data (`tools/build_map_data.py`)
 
-- [ ] Build a **subcontinent mask** from Natural Earth's India point-of-view countries (IND, PAK, BGD, NPL, BTN, LKA, MDV) plus Afghanistan east of 68°E (Kabul valley and Gandhara).
-- [ ] For each Cliopatria shape: tier A if at least half of its area lies inside the mask; tier B if it covers at least 1 square degree (or 10 % of its area) inside the mask, or if it is listed in the new `data/connections.json`; otherwise tier C.
-- [ ] Drop tier C shapes from the output files (this also makes the century files smaller). Write the tier into each feature (`k: "a"` or `"b"`).
-- [ ] New file `data/connections.json`: `{ "name": "Seleucid Empire", "wikidata": "Q93180", "tier": "b", "from": -312, "to": -63, "link": { "en": "Seleucus I fought Chandragupta Maurya; their treaty of c. 303 BCE gave the Mauryas lands west of the Indus, and Megasthenes came to Pataliputra as envoy.", "hi": "…", "kn": "…", "ta": "…", "te": "…", "ml": "…" } }`. Every tier B entry needs a link sentence in all six languages and a source.
-- [ ] Modern map (1947 onwards): colour and name India and its neighbours (Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives, China, Myanmar, Afghanistan); draw every other country as plain land without a name. Keep the India point-of-view borders and the note.
-- [ ] New file `data/polity_names.json`: names of every tier A and tier B polity in all six languages, keyed by Cliopatria name (with the Wikidata id). The build script prints the list of names still missing.
-- [ ] Map labels (`assets/js/map.js`) use `polity_names.json` in the chosen language. Tier B labels in italic; tier B popups show the connection sentence and source.
-- [ ] Map view: keep the current bounds, centre on India; at the first zoom level show only tier A names unless a tier B power covers part of India in that year.
+- [x] Build a **subcontinent mask** from Natural Earth's India point-of-view countries (IND, PAK, BGD, NPL, BTN, LKA, MDV) plus Afghanistan east of 68°E (Kabul valley and Gandhara).
+- [x] For each Cliopatria shape: tier A if at least half of its area lies inside the mask; tier B if it covers at least 1 square degree (or 10 % of its area) inside the mask, or if it is listed in the new `data/connections.json`; otherwise tier C.
+- [x] Drop tier C shapes from the output files (this also makes the century files smaller). Write the tier into each feature (`k: "a"` or `"b"`).
+- [ ] New file `data/connections.json`: `{ "name": "Seleucid Empire", "wikidata": "Q93180", "tier": "b", "from": -312, "to": -63, "link": { "en": "Seleucus I fought Chandragupta Maurya; their treaty of c. 303 BCE gave the Mauryas lands west of the Indus, and Megasthenes came to Pataliputra as envoy.", "hi": "…", "kn": "…", "ta": "…", "te": "…", "ml": "…" } }`. Every tier B entry needs a link sentence in all six languages and a source. *(English done in Session 1; the five other languages still to do.)*
+- [x] Modern map (1947 onwards): colour and name India and its neighbours (Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives, China, Myanmar, Afghanistan); draw every other country as plain land without a name. Keep the India point-of-view borders and the note.
+- [ ] New file `data/polity_names.json`: names of every tier A and tier B polity in all six languages, keyed by Cliopatria name (with the Wikidata id). The build script prints the list of names still missing. *(English done in Session 1; the five other languages still to do.)*
+- [x] Map labels (`assets/js/map.js`) use `polity_names.json` in the chosen language. Tier B labels in italic; tier B popups show the connection sentence and source.
+- [x] Map view: keep the current bounds, centre on India; at the first zoom level show only tier A names unless a tier B power covers part of India in that year.
 
 ### 1.3 Panel, timeline and chapters
 
-- [ ] Rename the panel's "Neighbouring regions" to **"Connected powers"**: list only tier B powers active in that year, each with its one-line connection.
-- [ ] `data/dynasties.json`: add a `link` (connection sentence, six languages) to every entry in the neighbouring regions (Iran, Central Asia, Tibet and China, Southeast Asia); delete entries without a real link (for example Qin, Song, Ming, Ayutthaya).
-- [ ] Timeline: the neighbour lanes show only connected powers; the checkbox becomes "Show connected powers".
-- [ ] Chapter section "Meanwhile in the world" becomes **"Connections"**: only links between India and the outside world (trade, missions, invasions, ideas going out and coming in).
-- [ ] Re-read all 13 chapters: name a foreign ruler or state only where it acts in or on India, and say how.
+- [x] Rename the panel's "Neighbouring regions" to **"Connected powers"**: list only tier B powers active in that year, each with its one-line connection.
+- [ ] `data/dynasties.json`: add a `link` (connection sentence, six languages) to every entry in the neighbouring regions (Iran, Central Asia, Tibet and China, Southeast Asia); delete entries without a real link (for example Qin, Song, Ming, Ayutthaya). *(English done in Session 1; the five other languages still to do.)*
+- [x] Timeline: the neighbour lanes show only connected powers; the checkbox becomes "Show connected powers".
+- [x] Chapter section "Meanwhile in the world" becomes **"Connections"**: only links between India and the outside world (trade, missions, invasions, ideas going out and coming in).
+- [x] Re-read all 13 chapters: name a foreign ruler or state only where it acts in or on India, and say how.
 
 ---
 
@@ -100,7 +102,7 @@ Length guide (English, before translation): summary 80–120 words; background 3
 
 ## 3. Full translations in place
 
-- [ ] **Remove the Google Translate links:** delete `translateLink()` and the link part of `textWithLink()` in `assets/js/i18n.js`, the `.tr-note` paragraph and the "open the main text" link in `assets/js/chapters.js`, and the `ui.translate.*` keys. If a text has no translation yet, show the English text with a small grey **"English"** chip (no external link), and count it in the content check.
+- [x] **Remove the Google Translate links:** delete `translateLink()` and the link part of `textWithLink()` in `assets/js/i18n.js`, the `.tr-note` paragraph and the "open the main text" link in `assets/js/chapters.js`, and the `ui.translate.*` keys. If a text has no translation yet, show the English text with a small grey **"English"** chip (no external link), and count it in the content check.
 - [ ] **Store full translations** of every chapter: `content/i18n/<lang>/chapters/chNN.json` with exactly the same structure as the English file. Arrays keep the same length and order; ids, years and place ids are not translated, only text. The loader (`assets/js/data.js`) merges the translation over the English chapter.
 - [ ] Translate every text field: `bigPicture`, `regions`, `turningPoints`, `people`, `howWeKnow`, `debates`, `world`/connections, `recent`, `goSee` (names and text), `readNext` descriptions. Book titles stay in their original language with a translated description; source titles get a translated label (for example "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ (ವಿಕಿಪೀಡಿಯ)").
 - [ ] Translate the data names: places (`data/places.json` gets `names: { hi, kn, ta, te, ml }` and translated `today`), dynasties (`names` per language), regions' `today` text, and the polity names of section 1.2.

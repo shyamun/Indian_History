@@ -233,6 +233,12 @@ def build_historical(clio_path, out_dir, mask, linked, names):
     # Merge back-to-back rows of one polity whose shape did not change.
     rows.sort(key=lambda r: (r['n'], r['f']))
     merged = []
+    # A polity that is Indian (tier A) in any year stays tier A in every year,
+    # for example the Mughals while Humayun held only Kabul.
+    indian = {r['n'] for r in rows if r['k'] == 'a'}
+    for r in rows:
+        if r['n'] in indian:
+            r['k'], r['i'] = 'a', 0
     for r in rows:
         last = merged[-1] if merged else None
         if last and last['n'] == r['n'] and last['t'] + 1 >= r['f'] and last['wkb'] == r['wkb'] and last['k'] == r['k']:
