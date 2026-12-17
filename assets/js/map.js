@@ -115,6 +115,37 @@ async function loadChunk(file) {
   return chunkCache.get(file);
 }
 
+// ---------- "Today's states" outline (data/basemap/states.geojson), off by default ----------
+
+const STATES_KEY = 'itihasa.statesOutline';
+let statesOn = localStorage.getItem(STATES_KEY) === '1';
+let statesAdded = false;
+
+function setStatesOutline(show) {
+  if (!map) return;
+  if (show && !statesAdded) {
+    map.addSource('states', { type: 'geojson', data: 'data/basemap/states.geojson' });
+    map.addLayer({
+      id: 'states-line', type: 'line', source: 'states',
+      paint: { 'line-color': '#6b5a48', 'line-opacity': 0.45, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.5, 6, 1.1], 'line-dasharray': [2, 2] }
+    }, 'lakes');
+    statesAdded = true;
+  }
+  if (statesAdded) map.setLayoutProperty('states-line', 'visibility', show ? 'visible' : 'none');
+}
+
+function renderMapNote(note) {
+  note.innerHTML = `<span>${esc(t('ui.map.modernNote'))}</span>
+    <label class="states-toggle"><input type="checkbox" id="states-toggle"${statesOn ? ' checked' : ''}> ${esc(t('ui.map.states'))}</label>
+    ${statesOn ? `<span class="hint states-note">${esc(t('ui.map.statesNote'))}</span>` : ''}`;
+  note.querySelector('#states-toggle').addEventListener('change', (e) => {
+    statesOn = e.target.checked;
+    localStorage.setItem(STATES_KEY, statesOn ? '1' : '0');
+    setStatesOutline(statesOn && currentYear >= 1947);
+    renderMapNote(note);
+  });
+}
+
 export async function setMapYear(y) {
   if (!map) return;
   currentYear = y;
@@ -142,8 +173,11 @@ export async function setMapYear(y) {
   const note = document.getElementById('map-note');
   if (note) {
     note.hidden = y < 1947;
-    if (y >= 1947) note.textContent = t('ui.map.modernNote');
+    if (y >= 1947) renderMapNote(note);
   }
+  // "Today's states" is a modern reference layer, so it is only drawn on the 1947-2026 map
+  // (maps before 1947 show no modern borders).
+  setStatesOutline(statesOn && y >= 1947);
   // Load the next century ahead of time, for smooth playing.
   const next = territoryFileFor(Math.min(y + 100, 2026));
   if (next && next !== file) loadChunk(next).catch(() => {});

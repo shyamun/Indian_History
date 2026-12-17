@@ -26,7 +26,7 @@ Cliopatria shapes are approximations made by its authors, and our simplification
 
 ## Modern countries, 1947 to 2026
 
-**Source:** Natural Earth 1:10m Admin 0 countries, India point of view (`ne_10m_admin_0_countries_ind`), and Admin 1 states (for Goa and Sikkim). Natural Earth is in the public domain. <https://www.naturalearthdata.com/>
+**Source:** Natural Earth 1:10m Admin 0 countries, India point of view (`ne_10m_admin_0_countries_ind`), and Admin 1 states (for the territories that joined India after 1947, and the "Today's states" outline). Natural Earth is in the public domain. <https://www.naturalearthdata.com/>
 
 **Dated changes we added**, because Natural Earth shows today's borders only:
 
@@ -34,14 +34,21 @@ Cliopatria shapes are approximations made by its authors, and our simplification
 |---|---|
 | 1947–1970 | Pakistan includes East Pakistan (today's Bangladesh) |
 | 1971–2026 | Bangladesh separate |
-| 1947–1961 | Goa shown as Portuguese Goa |
+| 1947–1953 | Portuguese India: Goa, Daman, Diu, and Dadra and Nagar Haveli |
+| 1954–1961 | Portuguese India: Goa, Daman and Diu (until December 1961) |
+| 1954–1961 | Free Dadra and Nagar Haveli (taken from Portugal in July–August 1954; merged with India in 1961) |
+| 1947–1954 | French India: Pondicherry, Karaikal, Yanam and Mahé (de facto transfer on 1 November 1954) |
 | 1947–1974 | Sikkim shown separately |
 | 1947–1971 | Sri Lanka named Ceylon |
 | 1947–1988 | Myanmar named Burma |
 
 **Only India and its neighbours are coloured and named** (version 0.2): India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka and the Maldives (tier A), and China, Myanmar and Afghanistan (tier B, connected). All other countries are drawn as plain land, and the Soviet Union is no longer shown. Modern shapes keep the country code in `cc` and the tier in `k`.
 
-Other changes are not yet shown, for example the French settlements such as Pondicherry (transferred to India in 1954) and the Portuguese enclaves of Daman and Diu (1961). Please report what is missing.
+A change late in a year counts from the next year (Goa joined India in December 1961, so the 1961 map still shows Portuguese India). The shapes of these territories are today's Natural Earth Admin 1 shapes (Goa; Dadra and Nagar Haveli and Daman and Diu; Puducherry), kept at finer detail so the small enclaves are not lost. Chandernagore (French until 1950) is too small to show. Other changes are not shown; please report what is missing.
+
+## Today's states outline
+
+**Source:** Natural Earth 1:10m Admin 1 states and provinces (`ne_10m_admin_1_states_provinces`), public domain. `tools/build_map_data.py` keeps only the lines shared by two Indian states or union territories (36 in the source), joins and simplifies them (0.005°), and writes `data/basemap/states.geojson`. International borders and lines of control are not part of this layer. Readers can switch it on under the map note; it is drawn only on the 1947–2026 map, because maps before 1947 show no modern borders. For illustration only; for official boundaries, see the Survey of India.
 
 **Maps of India and the law.** India's Criminal Law Amendment Act, 1961, as amended in 1990, makes it an offence to publish a map of India that does not agree with the maps of the Survey of India. The modern map therefore uses Natural Earth's India point-of-view borders, and the app says the map is for illustration only and points readers to the Survey of India for official boundaries. Maps before 1947 show no modern international borders at all.
 

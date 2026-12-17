@@ -35,6 +35,7 @@ function offlineFiles(lang) {
     if (lang !== 'en' && (e.translated || []).includes(lang)) files.push(`content/i18n/${lang}/events/${e.id}.json`);
   }
   for (const f of territoryFiles()) files.push(`data/territories/${f}`);
+  files.push('data/basemap/states.geojson');
   if (FONTS[lang]) {
     files.push(`assets/fonts/noto-sans-${FONTS[lang]}-400.woff2`, `assets/fonts/noto-sans-${FONTS[lang]}-700.woff2`);
   }

@@ -231,6 +231,9 @@ main { flex: 1; min-height: 0; overflow: auto; position: relative; }
   background: rgba(255,253,248,0.94); border: 1px solid var(--line); border-radius: 8px;
   padding: 6px 10px; font-size: 12.5px; color: var(--ink-2);
 }
+.map-note .states-toggle { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-weight: 600; color: var(--ink); cursor: pointer; }
+.map-note .states-note { display: block; margin-top: 2px; }
+html.dark .map-note { background: rgba(34,30,25,0.94); }
 .brief-panel {
   border-left: 1px solid var(--line); background: var(--card); overflow-y: auto; padding: 16px 18px 28px;
 }

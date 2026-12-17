@@ -6,7 +6,9 @@ Inputs (see tools/README.md for where to download them):
   --ne      folder holding Natural Earth GeoJSON files (public domain):
               ne_50m_land, ne_50m_lakes, ne_50m_rivers_lake_centerlines,
               ne_10m_rivers_lake_centerlines, ne_10m_admin_0_countries_ind
-  --admin1  ne_10m_admin_1_states_provinces.geojson (for Goa and Sikkim)
+  --admin1  ne_10m_admin_1_states_provinces.geojson (for the territories that joined
+            India after 1947, and the "Today's states" outline)
+  --modern-only  rebuild only the 1947-2026 map and the states outline (no --clio needed)
   --out     the app's data/ folder
 
 Outputs:
@@ -17,8 +19,11 @@ Outputs:
       merging rows with identical shapes, dropping grouping rows)
   data/territories/modern.geojson
       1947 to 2026 from Natural Earth's India point-of-view countries,
-      with a few dated changes (East Pakistan, Goa, Sikkim, Soviet Union,
-      Ceylon, Burma)
+      with a few dated changes (East Pakistan, Portuguese India, Dadra and
+      Nagar Haveli, French India, Sikkim, Ceylon, Burma)
+  data/basemap/states.geojson
+      lines between today's Indian states (Natural Earth Admin 1), shown
+      only on the 1947-2026 map when the reader turns them on
 
   data/territories/index.json   which file covers which years
   data/polity_names.json        names of tier A and B polities (new names are added
@@ -306,8 +311,10 @@ def modern_colors(rows):
 
 # Modern map: only India and its neighbours are coloured and named (Changes.md 1.2);
 # every other country is drawn as plain land from the base map.
-MODERN_A = {'IND', 'GOA', 'SKM', 'PAK', 'BGD', 'NPL', 'BTN', 'LKA', 'MDV'}
+MODERN_A = {'IND', 'PTI', 'DNH', 'FRI', 'SKM', 'PAK', 'BGD', 'NPL', 'BTN', 'LKA', 'MDV'}
 MODERN_B = {'CHN', 'MMR', 'AFG'}
+# Small territories keep finer detail, so enclaves such as Mahe and Diu are not lost.
+SMALL_PIECES = {'PTI', 'DNH', 'FRI', 'SKM'}
 
 
 def build_modern(ne_dir, admin1_path, out_dir, names):
@@ -332,7 +339,7 @@ def build_modern(ne_dir, admin1_path, out_dir, names):
     states = {}
     for f in admin1:
         p = f['properties']
-        if p.get('adm0_a3') == 'IND' and p.get('name') in ('Goa', 'Sikkim'):
+        if p.get('adm0_a3') == 'IND':
             states[p['name']] = shape(f['geometry'])
 
     out = []
@@ -340,13 +347,32 @@ def build_modern(ne_dir, admin1_path, out_dir, names):
     def add(name, geom, f, t, key):
         out.append({'n': name, 'f': f, 't': t, 'geom': geom, 'k': key})
 
+    # Territories that joined India after 1947 (years inclusive; a change late in a year
+    # counts from the next year, as for Goa in December 1961):
+    #   Portuguese India: Goa, Daman and Diu until 1961, and Dadra and Nagar Haveli until 1953
+    #     (taken by local volunteers in July and August 1954);
+    #   Free Dadra and Nagar Haveli: 1954 to 1961 (merged with India in August 1961);
+    #   French India: Pondicherry, Karaikal, Yanam and Mahe until 1954 (de facto transfer on
+    #     1 November 1954; Chandernagore, 1950, is too small for the source data);
+    #   Sikkim: until 1974 (a state of India from 1975).
     india = countries.pop('IND')['geom']
-    goa, sikkim = states['Goa'], states['Sikkim']
-    add('India', india.difference(goa).difference(sikkim), MODERN_START, 1961, 'IND')
-    add('Portuguese Goa', goa, MODERN_START, 1961, 'GOA')
-    add('India', india.difference(sikkim), 1962, 1974, 'IND')
+    goa, sikkim, french = states['Goa'], states['Sikkim'], states['Puducherry']
+    dh = sorted(states['Dadra and Nagar Haveli and Daman and Diu'].geoms, key=lambda g: -g.area)
+    dnh = dh[0]  # the largest part is Dadra and Nagar Haveli
+    daman_diu = unary_union(dh[1:])
+    portuguese = unary_union([goa, daman_diu])
+    pieces = [  # (geometry, first year in India)
+        (portuguese, 1962), (dnh, 1962), (french, 1955), (sikkim, 1975),
+    ]
+    breaks = sorted({MODERN_START, NOW + 1} | {y for _, y in pieces})
+    for f, nxt in zip(breaks, breaks[1:]):
+        outside = [g for g, joined in pieces if joined > f]
+        add('India', india.difference(unary_union(outside)) if outside else india, f, nxt - 1, 'IND')
+    add('Portuguese India', unary_union([portuguese, dnh]), MODERN_START, 1953, 'PTI')
+    add('Portuguese India', portuguese, 1954, 1961, 'PTI')
+    add('Free Dadra and Nagar Haveli', dnh, 1954, 1961, 'DNH')
+    add('French India', french, MODERN_START, 1954, 'FRI')
     add('Sikkim', sikkim, MODERN_START, 1974, 'SKM')
-    add('India', india, 1975, NOW, 'IND')
 
     pak = countries.pop('PAK')['geom']
     bgd = countries.pop('BGD')['geom']
@@ -369,7 +395,8 @@ def build_modern(ne_dir, admin1_path, out_dir, names):
     colors = modern_colors(out)
     feats = []
     for i, r in enumerate(out):
-        g = tidy(polygons_only(r['geom']), 0.02)
+        small = r['k'] in SMALL_PIECES
+        g = tidy(polygons_only(r['geom']), 0.002 if small else 0.02, 0.001 if small else 0.01)
         if g.is_empty:
             continue
         x, y = label_point(g)
@@ -383,13 +410,41 @@ def build_modern(ne_dir, admin1_path, out_dir, names):
     write_json(os.path.join(out_dir, 'territories', 'modern.geojson'), collection(feats))
 
 
+def build_states_outline(admin1_path, out_dir):
+    """Lines between today's Indian states and union territories, for the faint "Today's
+    states" layer of the 1947-2026 map. Only boundaries shared by two Indian states are kept,
+    so no international border or line of control is drawn by this layer."""
+    from shapely import line_merge
+    with open(admin1_path, encoding='utf-8') as fh:
+        admin1 = [f for f in json.load(fh)['features'] if f['properties'].get('adm0_a3') == 'IND']
+    geoms = [(f['properties']['name'], shape(f['geometry']).buffer(0)) for f in admin1]
+    lines = []
+    for i, (_, a) in enumerate(geoms):
+        for _, b in geoms[i + 1:]:
+            if not a.intersects(b):
+                continue
+            shared = a.boundary.intersection(b.boundary)
+            parts = getattr(shared, 'geoms', [shared])
+            lines.extend(p for p in parts if p.geom_type in ('LineString', 'MultiLineString') and not p.is_empty)
+    merged = line_merge(unary_union(lines))
+    merged = set_precision(merged.simplify(0.005, preserve_topology=False), 0.001)
+    parts = [p for p in getattr(merged, 'geoms', [merged]) if p.length > 0.01]
+    feats = [feature(p, {}) for p in parts]
+    write_json(os.path.join(out_dir, 'basemap', 'states.geojson'), collection(feats))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--clio', required=True)
+    ap.add_argument('--clio', help='cliopatria.geojson (not needed with --modern-only)')
     ap.add_argument('--ne', required=True)
     ap.add_argument('--admin1', required=True)
     ap.add_argument('--out', required=True)
+    ap.add_argument('--modern-only', action='store_true',
+                    help='rebuild only the 1947-2026 map and the states outline; keep the base map, '
+                         'the historical maps and every name already in polity_names.json')
     args = ap.parse_args()
+    if not args.modern_only and not args.clio:
+        ap.error('--clio is required unless --modern-only is given')
     with open(os.path.join(args.out, 'connections.json'), encoding='utf-8') as fh:
         linked = {c['name'] for c in json.load(fh)['connections']}
     names_path = os.path.join(args.out, 'polity_names.json')
@@ -401,10 +456,14 @@ def main():
             names_doc = json.load(fh)
     old = names_doc['names']
     names = {}
-    mask = subcontinent_mask(args.ne)
-    build_basemap(args.ne, args.out)
-    build_historical(args.clio, args.out, mask, linked, names)
+    if args.modern_only:
+        names = {n: dict(e) for n, e in old.items()}
+    else:
+        mask = subcontinent_mask(args.ne)
+        build_basemap(args.ne, args.out)
+        build_historical(args.clio, args.out, mask, linked, names)
     build_modern(args.ne, args.admin1, args.out, names)
+    build_states_outline(args.admin1, args.out)
     for n, e in names.items():  # keep names already written by hand
         if n in old:
             e.update({k: v for k, v in old[n].items() if v})

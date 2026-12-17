@@ -1,6 +1,6 @@
 # Changes for version 0.2
 
-**Status, 17 December 2026 (Session 14):** Session 14 on branch v0.2-session-14 (pull request #2 was already merged into main): glossary words now match in the Kannada and Tamil chapters and interface (ಕದನ, ಸುಲ್ತಾನಶಾಹಿ, ಶಿಲಾಶಾಸನ; கம்பெனி). People pages (`#/people`, `#/person/<id>`, 487 people built by `tools/build_people.py` from the chapters and events) linked from chapters, events, map popups and search. Glossary taps: 20 terms explained in all six languages (`def` in `content/i18n/glossary.json`), marked on chapter and event pages, listed at `#/glossary`. Install as an app and read offline: `sw.js` saves the app and every page once it is read, PNG icons in the manifest, "Install as an app" and "Keep every chapter offline" in the layout menu, a note when the device is offline. Not tested in a browser (no browser can be downloaded here). Work continues in this session.
+**Status, 17 December 2026 (Session 14):** Session 14 on branch v0.2-session-14 (pull request #2 was already merged into main): glossary words now match in the Kannada and Tamil chapters and interface (ಕದನ, ಸುಲ್ತಾನಶಾಹಿ, ಶಿಲಾಶಾಸನ; கம்பெனி). People pages (`#/people`, `#/person/<id>`, 487 people built by `tools/build_people.py` from the chapters and events) linked from chapters, events, map popups and search. Glossary taps: 20 terms explained in all six languages (`def` in `content/i18n/glossary.json`), marked on chapter and event pages, listed at `#/glossary`. Install as an app and read offline: `sw.js` saves the app and every page once it is read, PNG icons in the manifest, "Install as an app" and "Keep every chapter offline" in the layout menu, a note when the device is offline. Map: Portuguese India (Goa, Daman, Diu, and Dadra and Nagar Haveli until 1953), Free Dadra and Nagar Haveli (1954–1961) and French India (until 1954) on the 1947–2026 map; a "Today's states" outline (off by default, only from 1947, since maps before 1947 show no modern borders) from Natural Earth Admin 1, built with `tools/build_map_data.py --modern-only`. Not tested in a browser (no browser can be downloaded here). Work continues in this session.
 
 **Status, 17 December 2026 (batch 2, English):** all 94 batch 2 events written in English on branch v0.2-session-3 (about 2,260–2,900 words each), marked written in `content/events/index.json`, search rebuilt. Every source is marked unverified. Some places named in the events are not in `data/places.json` yet (for example Pokhran, Kargil, Tawang, Jaffna, Kushinagar, Samarkand), so they are left off the map. Translations next.
 
@@ -157,7 +157,7 @@ In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 8. [x] **Text size (A− / A+) and dark mode**, saved on the device.
 9. [x] **Glossary taps:** words such as janapada, dhamma, sultan, nayaka, zamindar and Doctrine of Lapse show a short definition in the chosen language.
 10. [x] **Install as an app and read offline** (service worker caching the app, fonts and chapters already opened); "Add to home screen" on Android.
-11. [ ] **"Today's states" outline** on the map as a faint reference layer (Natural Earth India point-of-view states), off by default.
+11. [x] **"Today's states" outline** on the map as a faint reference layer (Natural Earth India point-of-view states), off by default.
 12. [x] **Print or save as PDF** for chapters and events (print stylesheet).
 13. [ ] Later: quizzes and flashcards per chapter for students.
 
@@ -167,7 +167,7 @@ In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 
 - [ ] Check every source link with a script on a machine with internet access (`tools/check_links.py`); replace the broken ones.
 - [ ] Make the names in `dynasties.json` match the map's names (via `polity_names.json`).
-- [ ] Add the missing post-1947 map changes: Pondicherry and the French settlements (1954), Dadra and Nagar Haveli (1954), Daman and Diu (with Goa, 1961).
+- [x] Add the missing post-1947 map changes: Pondicherry and the French settlements (1954), Dadra and Nagar Haveli (1954), Daman and Diu (with Goa, 1961).
 - [ ] Switch on the FormSubmit inbox (one test report, then "Activate Form"); optionally add GitHub issue templates for reports.
 - [ ] Recheck Indic rendering on a real Android phone and on Windows (fonts were added in 0.1).
 
