@@ -91,6 +91,31 @@ for cid in index:
     if not ch.get('sources'):
         errors.append(f'{where}: no sources')
 
+# Full chapter translations: content/i18n/<lang>/chapters/<id>.json, same structure as the English file.
+STRUCT_KEYS = {'id', 'num', 'from', 'to', 'approx', 'r', 'event', 'y', 'place', 'label', 'level', 'url'}
+EVENT_STRUCT_KEYS = STRUCT_KEYS | {'chapter', 'places', 'regions', 'focus', 'related'}
+COUNTED = ['bigPicture', 'regions', 'turningPoints', 'people', 'howWeKnow', 'debates', 'connections', 'recent', 'goSee']
+
+
+def same_shape(en_v, tr_v, path, where, struct=STRUCT_KEYS):
+    """Arrays keep their length and order; ids, years, places, labels and links are not changed."""
+    if isinstance(en_v, list):
+        if not isinstance(tr_v, list) or len(tr_v) != len(en_v):
+            errors.append(f'{where}: {path} has {len(tr_v) if isinstance(tr_v, list) else "no"} items, English has {len(en_v)}')
+            return
+        for i, (a, b) in enumerate(zip(en_v, tr_v)):
+            same_shape(a, b, f'{path}[{i}]', where, struct)
+    elif isinstance(en_v, dict):
+        if not isinstance(tr_v, dict):
+            errors.append(f'{where}: {path} should be an object')
+            return
+        for k, v in en_v.items():
+            if k in struct and k in tr_v and tr_v[k] != v:
+                errors.append(f'{where}: {path}.{k} is {tr_v[k]!r}, English has {v!r} (ids, years, places and links are not translated)')
+            elif k in tr_v:
+                same_shape(v, tr_v[k], f'{path}.{k}', where, struct)
+
+
 # ---------- Event pages (content/events) ----------
 import re
 EVENT_MARK = re.compile(r'\[\[event:([a-z0-9-]+)\|[^\]]+\]\]')
@@ -211,6 +236,8 @@ for e in ev_index:
     if untranslated:
         warnings.append(f'{where}: no translation yet in {", ".join(untranslated)} (English is shown with the "English" chip)')
     for lang in LANGS:
+        if lang not in untranslated:
+            same_shape(ev, load(f"content/i18n/{lang}/events/{e['id']}.json"), e['id'], f"i18n/{lang}/events/{e['id']}.json", EVENT_STRUCT_KEYS)
         if lang not in untranslated and lang not in e.get('translated', []):
             errors.append(f"events/index.json: {e['id']} has a {lang} translation file but 'translated' does not list {lang}")
 
@@ -256,30 +283,6 @@ for folder in ['assets/js', 'assets/css', 'content', 'data']:
 with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as fh:
     if 'translate.google' in fh.read():
         errors.append('index.html: link to Google Translate')
-
-# Full chapter translations: content/i18n/<lang>/chapters/<id>.json, same structure as the English file.
-STRUCT_KEYS = {'id', 'num', 'from', 'to', 'approx', 'r', 'event', 'y', 'place', 'label', 'level', 'url'}
-COUNTED = ['bigPicture', 'regions', 'turningPoints', 'people', 'howWeKnow', 'debates', 'connections', 'recent', 'goSee']
-
-
-def same_shape(en_v, tr_v, path, where):
-    """Arrays keep their length and order; ids, years, places, labels and links are not changed."""
-    if isinstance(en_v, list):
-        if not isinstance(tr_v, list) or len(tr_v) != len(en_v):
-            errors.append(f'{where}: {path} has {len(tr_v) if isinstance(tr_v, list) else "no"} items, English has {len(en_v)}')
-            return
-        for i, (a, b) in enumerate(zip(en_v, tr_v)):
-            same_shape(a, b, f'{path}[{i}]', where)
-    elif isinstance(en_v, dict):
-        if not isinstance(tr_v, dict):
-            errors.append(f'{where}: {path} should be an object')
-            return
-        for k, v in en_v.items():
-            if k in STRUCT_KEYS and k in tr_v and tr_v[k] != v:
-                errors.append(f'{where}: {path}.{k} is {tr_v[k]!r}, English has {v!r} (ids, years, places and links are not translated)')
-            elif k in tr_v:
-                same_shape(v, tr_v[k], f'{path}.{k}', where)
-
 
 def translated_count(en_ch, tr_ch):
     n = sum(1 for f in ('title', 'oneLine', 'summary') if tr_ch.get(f) and tr_ch.get(f) != en_ch.get(f))
