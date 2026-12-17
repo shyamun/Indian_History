@@ -75,6 +75,12 @@ export function trHtml(enText, trValue) {
   return localText(x.text, x.translated);
 }
 
+// An event's title for lists and markers: the translated one when content/events/index.json has it.
+export function eventTitle(e) {
+  const x = e && e.tr && e.tr[lang];
+  return x && x.title ? x.title : plainText(e && e.title);
+}
+
 export function getLang() {
   return lang;
 }

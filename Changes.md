@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 9):** Session 9 done on branch v0.2-session-3: all 16 batch 1 events translated into Hindi, Kannada, Tamil, Telugu and Malayalam (80 files in `content/i18n/<lang>/events/`). `content/events/index.json` now lists the translated languages and the translated titles (used in the next/previous links, related events and map markers). Event pages show the "Draft translation" chip and translated source labels. A few terms differ between the glossary and the earlier chapter translations (Kannada ಕದನ/ಯುದ್ಧ, ಸುಲ್ತಾನಶಾಹಿ/ಸುಲ್ತಾನರ ರಾಜ್ಯ; Tamil கம்பெனி/நிறுவனம்) and need a native speaker to settle. Not tested in a browser. Next: section 4 features (search, state pages, region pages), then batch 2 events.
+
 **Status, 17 December 2026 (Session 8):** Session 8 done on branch v0.2-session-3: full Telugu and Malayalam translations of all 13 chapters, names, connection sentences, interface words and glossary. All five languages now show every chapter text in their own language (no "English" chips on chapter pages), with a "Draft translation" chip until a native speaker checks them. The About page explains this in all six languages. Still open in section 3: sources in the reader's language (needs `tools/wiki_sitelinks.py` run on a machine with internet access). Not tested in a browser. Next: Session 9 (translate batch 1 events).
 
 **Status, 17 December 2026 (Session 7):** Session 7 done on branch v0.2-session-3: full Tamil translation of all 13 chapters (`content/i18n/ta/chapters/`), Tamil names of places, map polities and dynasties, connection sentences, regions, the missing interface words and the glossary. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 8 (Telugu and Malayalam).
@@ -109,8 +111,8 @@ Length guide (English, before translation): summary 80–120 words; background 3
 
 - [x] `content/events/index.json`: `{ "id", "chapter", "y", "title", "place", "batch" }` for every event, in order. Appendix A has the first list: 112 turning points, which make 110 pages.
 - [x] Two turning points that are one story share one page: the 1191 and 1192 battles of Tarain (`battles-of-tarain`); "Independence and Partition" in chapters 11 and 12 (`independence-and-partition`).
-- [ ] Translations of events: `content/i18n/<lang>/events/<id>.json`, same shape (see section 3).
-- [ ] Batch 1 (16 events, chosen for regional balance) is marked in Appendix A. Write batch 1 in English first, then translate each into the five languages before starting batch 2.
+- [x] Translations of events: `content/i18n/<lang>/events/<id>.json`, same shape (see section 3).
+- [x] Batch 1 (16 events, chosen for regional balance) is marked in Appendix A. Write batch 1 in English first, then translate each into the five languages before starting batch 2.
   - All 16 written in English: events 1–4 (Session 2), 5–10 (Session 3), 11–16 (Session 4). Translations next.
 
 ---
@@ -193,7 +195,7 @@ Each session ends with: `python3 tools/check_content.py`, a headless browser tes
 
 - [ ] No `translate.google` links anywhere; each language shows its own text on chapter and event pages (except book and source titles).
 - [ ] Only Indian and connected powers are named on the map, in the panel, in the timeline and in the chapters.
-- [ ] Every turning point links to an event page; batch 1 is written and translated.
+- [x] Every turning point links to an event page; batch 1 is written and translated.
 - [ ] Search, region pages, "My state through time" and select-to-report work.
 - [ ] Desktop and phone tests pass in all six languages.
 

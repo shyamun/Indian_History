@@ -1,5 +1,5 @@
 {
- "_note": "Every event in order. written: true when content/events/<id>.json exists. Built from Changes.md Appendix A.",
+ "_note": "Every event in order. written: true when content/events/<id>.json exists; translated lists the languages with a file in content/i18n/<lang>/events/<id>.json, and tr holds the translated titles for lists and map markers. Built from Changes.md Appendix A.",
  "events": [
   {
    "id": "indus-cities",
@@ -9,7 +9,31 @@
    "title": "The mature phase of the Indus cities begins.",
    "place": "mohenjodaro",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "सिंधु घाटी के नगर अपने परिपक्व चरण में पहुँचते हैं"
+    },
+    "kn": {
+     "title": "ಸಿಂಧೂ ನಗರಗಳು ತಮ್ಮ ಪ್ರೌಢ ಹಂತವನ್ನು ತಲುಪುತ್ತವೆ"
+    },
+    "ta": {
+     "title": "சிந்து நகரங்கள் முதிர்ந்த நிலையை அடைகின்றன"
+    },
+    "te": {
+     "title": "సింధూ నగరాలు పరిణత దశకు చేరుకోవడం"
+    },
+    "ml": {
+     "title": "സിന്ധുനദീതട നഗരങ്ങൾ വികസിതഘട്ടത്തിലെത്തുന്നു"
+    }
+   }
   },
   {
    "id": "decline-of-indus-cities",
@@ -109,7 +133,31 @@
    "title": "The Kalinga war.",
    "place": "dhauli",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "कलिंग युद्ध"
+    },
+    "kn": {
+     "title": "ಕಳಿಂಗ ಯುದ್ಧ"
+    },
+    "ta": {
+     "title": "கலிங்கப் போர்"
+    },
+    "te": {
+     "title": "కళింగ యుద్ధం"
+    },
+    "ml": {
+     "title": "കലിംഗയുദ്ധം"
+    }
+   }
   },
   {
    "id": "third-buddhist-council",
@@ -169,7 +217,31 @@
    "title": "Kharavela's Hathigumpha inscription in Kalinga.",
    "place": "udayagiri_odisha",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "खारवेल और हाथीगुम्फा अभिलेख"
+    },
+    "kn": {
+     "title": "ಖಾರವೇಲ ಮತ್ತು ಹಾಥಿಗುಂಫಾ ಶಾಸನ"
+    },
+    "ta": {
+     "title": "காரவேலரும் ஹாத்திகும்பா கல்வெட்டும்"
+    },
+    "te": {
+     "title": "ఖారవేలుడు, హాథీగుంఫా శాసనం"
+    },
+    "ml": {
+     "title": "ഖാരവേലനും ഹാഥിഗുംഫ ലിഖിതവും"
+    }
+   }
   },
   {
    "id": "vikram-samvat",
@@ -239,7 +311,31 @@
    "title": "Samudragupta's campaigns, recorded on the Allahabad pillar.",
    "place": "prayagraj",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "समुद्रगुप्त के अभियान और इलाहाबाद स्तंभ"
+    },
+    "kn": {
+     "title": "ಸಮುದ್ರಗುಪ್ತನ ದಂಡಯಾತ್ರೆಗಳು ಮತ್ತು ಅಲಹಾಬಾದ್ ಸ್ತಂಭ"
+    },
+    "ta": {
+     "title": "சமுத்திரகுப்தரின் படையெடுப்புகளும் அலகாபாத் தூணும்"
+    },
+    "te": {
+     "title": "సముద్రగుప్తుని దండయాత్రలు, అలహాబాద్ స్తంభం"
+    },
+    "ml": {
+     "title": "സമുദ്രഗുപ്തന്റെ പടനീക്കങ്ങളും അലഹബാദ് സ്തംഭവും"
+    }
+   }
   },
   {
    "id": "chandragupta-ii-and-the-satraps",
@@ -319,7 +415,31 @@
    "title": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated).",
    "place": null,
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पुलकेशिन द्वितीय ने हर्ष को रोका"
+    },
+    "kn": {
+     "title": "ಇಮ್ಮಡಿ ಪುಲಕೇಶಿ ಹರ್ಷನನ್ನು ತಡೆಯುತ್ತಾನೆ"
+    },
+    "ta": {
+     "title": "இரண்டாம் புலிகேசி ஹர்ஷரைத் தடுக்கிறார்"
+    },
+    "te": {
+     "title": "హర్షుణ్ణి అడ్డుకున్న రెండవ పులకేశి"
+    },
+    "ml": {
+     "title": "പുലികേശി രണ്ടാമൻ ഹർഷനെ തടയുന്നു"
+    }
+   }
   },
   {
    "id": "aihole-inscription",
@@ -399,7 +519,31 @@
    "title": "The Kailasa temple at Ellora is carved.",
    "place": "ellora",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "एलोरा का कैलास मंदिर"
+    },
+    "kn": {
+     "title": "ಎಲ್ಲೋರಾದ ಕೈಲಾಸ ದೇವಾಲಯ"
+    },
+    "ta": {
+     "title": "எல்லோராவின் கைலாசநாதர் கோயில்"
+    },
+    "te": {
+     "title": "ఎల్లోరాలోని కైలాస దేవాలయం"
+    },
+    "ml": {
+     "title": "എല്ലോറയിലെ കൈലാസക്ഷേത്രം"
+    }
+   }
   },
   {
    "id": "borobudur",
@@ -479,7 +623,31 @@
    "title": "Rajendra I's navy raids Srivijaya.",
    "place": "gangaikonda",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "श्रीविजय पर चोलों का धावा"
+    },
+    "kn": {
+     "title": "ಶ್ರೀವಿಜಯದ ಮೇಲೆ ಚೋಳರ ದಾಳಿ"
+    },
+    "ta": {
+     "title": "ஸ்ரீவிஜயத்தின் மீது சோழர் தாக்குதல்"
+    },
+    "te": {
+     "title": "శ్రీవిజయపై చోళుల దాడి"
+    },
+    "ml": {
+     "title": "ശ്രീവിജയത്തിനെതിരായ ചോള ആക്രമണം"
+    }
+   }
   },
   {
    "id": "sack-of-somnath",
@@ -519,7 +687,31 @@
    "title": "The two battles of Tarain: Prithviraj Chauhan and Muhammad of Ghor.",
    "place": "tarain",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "तराइन के दो युद्ध: पृथ्वीराज चौहान और मुहम्मद ग़ोरी"
+    },
+    "kn": {
+     "title": "ಎರಡು ತರೈನ್ ಕದನಗಳು: ಪೃಥ್ವಿರಾಜ ಚೌಹಾಣ ಮತ್ತು ಮಹಮ್ಮದ್ ಘೋರಿ"
+    },
+    "ta": {
+     "title": "இரண்டு தரைன் போர்கள்: பிருத்விராஜ் சௌகானும் முகமது கோரியும்"
+    },
+    "te": {
+     "title": "తరైన్ రెండు యుద్ధాలు: పృథ్వీరాజ్ చౌహాన్, మహమ్మద్ ఘోరీ"
+    },
+    "ml": {
+     "title": "രണ്ടു തരായിൻ യുദ്ധങ്ങൾ: പൃഥ്വിരാജ് ചൗഹാനും മുഹമ്മദ് ഗോറിയും"
+    }
+   }
   },
   {
    "id": "delhi-sultanate-begins",
@@ -579,7 +771,31 @@
    "title": "Vijayanagara is founded.",
    "place": "hampi",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "विजयनगर की स्थापना"
+    },
+    "kn": {
+     "title": "ವಿಜಯನಗರದ ಸ್ಥಾಪನೆ"
+    },
+    "ta": {
+     "title": "விஜயநகரம் நிறுவப்படுதல்"
+    },
+    "te": {
+     "title": "విజయనగర స్థాపన"
+    },
+    "ml": {
+     "title": "വിജയനഗരത്തിന്റെ സ്ഥാപനം"
+    }
+   }
   },
   {
    "id": "bahmani-sultanate-founded",
@@ -649,7 +865,31 @@
    "title": "Battle of Talikota; Vijayanagara's capital is sacked.",
    "place": "talikota",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "तालीकोटा का युद्ध और विजयनगर की लूट"
+    },
+    "kn": {
+     "title": "ತಾಳಿಕೋಟೆ ಕದನ ಮತ್ತು ವಿಜಯನಗರದ ಕೊಳ್ಳೆ"
+    },
+    "ta": {
+     "title": "தலைக்கோட்டைப் போரும் விஜயநகரம் சூறையாடப்படுதலும்"
+    },
+    "te": {
+     "title": "తళ్ళికోట యుద్ధం, విజయనగర దోపిడీ"
+    },
+    "ml": {
+     "title": "തളിക്കോട്ട യുദ്ധവും വിജയനഗരത്തിന്റെ കൊള്ളയും"
+    }
+   }
   },
   {
    "id": "battle-of-haldighati",
@@ -689,7 +929,31 @@
    "title": "The Ahoms win at Saraighat.",
    "place": "guwahati",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "सराईघाट का युद्ध"
+    },
+    "kn": {
+     "title": "ಸರಾಯ್‌ಘಾಟ್ ಕದನ"
+    },
+    "ta": {
+     "title": "சராய்காட் போர்"
+    },
+    "te": {
+     "title": "సరాయ్‌ఘాట్ యుద్ధం"
+    },
+    "ml": {
+     "title": "സരായ്ഘാട്ട് യുദ്ധം"
+    }
+   }
   },
   {
    "id": "coronation-of-shivaji",
@@ -749,7 +1013,31 @@
    "title": "Travancore defeats the Dutch at Colachel.",
    "place": "colachel",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "कोलाचल का युद्ध"
+    },
+    "kn": {
+     "title": "ಕೊಳಚೆಲ್ ಕದನ"
+    },
+    "ta": {
+     "title": "குளச்சல் போர்"
+    },
+    "te": {
+     "title": "కొలచెల్ యుద్ధం"
+    },
+    "ml": {
+     "title": "കുളച്ചൽ യുദ്ധം"
+    }
+   }
   },
   {
    "id": "battle-of-plassey",
@@ -759,7 +1047,31 @@
    "title": "Battle of Plassey.",
    "place": "plassey",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "प्लासी का युद्ध"
+    },
+    "kn": {
+     "title": "ಪ್ಲಾಸಿ ಕದನ"
+    },
+    "ta": {
+     "title": "பிளாசிப் போர்"
+    },
+    "te": {
+     "title": "ప్లాసీ యుద్ధం"
+    },
+    "ml": {
+     "title": "പ്ലാസി യുദ്ധം"
+    }
+   }
   },
   {
    "id": "third-battle-of-panipat",
@@ -899,7 +1211,31 @@
    "title": "The revolt begins at Meerut.",
    "place": "meerut",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "1857 का विद्रोह"
+    },
+    "kn": {
+     "title": "1857ರ ದಂಗೆ"
+    },
+    "ta": {
+     "title": "1857 கிளர்ச்சி"
+    },
+    "te": {
+     "title": "1857 తిరుగుబాటు"
+    },
+    "ml": {
+     "title": "1857-ലെ കലാപം"
+    }
+   }
   },
   {
    "id": "crown-rule-begins",
@@ -959,7 +1295,31 @@
    "title": "The Salt March to Dandi.",
    "place": "dandi",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नमक सत्याग्रह और सविनय अवज्ञा"
+    },
+    "kn": {
+     "title": "ಉಪ್ಪಿನ ಸತ್ಯಾಗ್ರಹ (ದಂಡಿ ಯಾತ್ರೆ) ಮತ್ತು ಕಾನೂನು ಭಂಗ ಚಳವಳಿ"
+    },
+    "ta": {
+     "title": "உப்பு யாத்திரையும் சட்ட மறுப்பு இயக்கமும்"
+    },
+    "te": {
+     "title": "ఉప్పు సత్యాగ్రహం (దండి యాత్ర), శాసనోల్లంఘనం"
+    },
+    "ml": {
+     "title": "ഉപ്പുസത്യാഗ്രഹ യാത്രയും നിയമലംഘന പ്രസ്ഥാനവും"
+    }
+   }
   },
   {
    "id": "quit-india",
@@ -989,7 +1349,31 @@
    "title": "Independence and Partition.",
    "place": "delhi",
    "batch": 1,
-   "written": true
+   "written": true,
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "स्वतंत्रता और विभाजन"
+    },
+    "kn": {
+     "title": "ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ದೇಶ ವಿಭಜನೆ"
+    },
+    "ta": {
+     "title": "விடுதலையும் பிரிவினையும்"
+    },
+    "te": {
+     "title": "స్వాతంత్ర్యం, దేశ విభజన"
+    },
+    "ml": {
+     "title": "സ്വാതന്ത്ര്യവും വിഭജനവും"
+    }
+   }
   },
   {
    "id": "gandhi-assassination-and-hyderabad",

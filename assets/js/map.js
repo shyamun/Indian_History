@@ -4,7 +4,7 @@
 // then other place names, then mountains, seas and passes.
 /* global maplibregl */
 import { allPlaces, connection, eventsNear, place, polityName, territoryFileFor } from './data.js';
-import { fmtYear, getLang, localText, pick, placeLabel, placeToday, plainText, t } from './i18n.js';
+import { eventTitle, fmtYear, getLang, localText, pick, placeLabel, placeToday, plainText, t } from './i18n.js';
 import { PALETTE, esc, fetchJSON, wikiUrl } from './util.js';
 
 let map = null;
@@ -342,7 +342,7 @@ export function setEventMarkers(y) {
     const el = document.createElement('a');
     el.href = `#/event/${e.id}`;
     el.className = `event-marker${e.written ? ' written' : ''}`;
-    const label = `${t('ui.event.open')}: ${plainText(e.title)} (${e.when})`;
+    const label = `${t('ui.event.open')}: ${eventTitle(e)} (${e.when})`;
     el.title = label;
     el.setAttribute('aria-label', label);
     el.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
