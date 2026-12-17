@@ -319,7 +319,7 @@
    "title": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated).",
    "place": null,
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "aihole-inscription",
@@ -399,7 +399,7 @@
    "title": "The Kailasa temple at Ellora is carved.",
    "place": "ellora",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "borobudur",
@@ -479,7 +479,7 @@
    "title": "Rajendra I's navy raids Srivijaya.",
    "place": "gangaikonda",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "sack-of-somnath",
@@ -519,7 +519,7 @@
    "title": "The two battles of Tarain: Prithviraj Chauhan and Muhammad of Ghor.",
    "place": "tarain",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "delhi-sultanate-begins",
@@ -579,7 +579,7 @@
    "title": "Vijayanagara is founded.",
    "place": "hampi",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "bahmani-sultanate-founded",
@@ -649,7 +649,7 @@
    "title": "Battle of Talikota; Vijayanagara's capital is sacked.",
    "place": "talikota",
    "batch": 1,
-   "written": false
+   "written": true
   },
   {
    "id": "battle-of-haldighati",

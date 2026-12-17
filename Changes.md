@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 3):** Session 3 done on branch v0.2-session-3: batch 1 events 5–10 written in English (`pulakeshin-stops-harsha`, `kailasa-temple-ellora`, `chola-raid-on-srivijaya`, `battles-of-tarain`, `founding-of-vijayanagara`, `battle-of-talikota`). Sources marked unverified (the sites could not be opened here). Not tested in a browser. Next: Session 4 (events 11–16).
+
 **Status, 17 December 2026 (Session 2):** Session 2 done on branch mvp-v0.1: route `#/event/<id>`, event page (`assets/js/event.js`), "Read the full story" links in chapters, "Read" links in the map panel, `[[event:…]]` markup, `content/events/index.json` (110 pages, each turning point has an `event` id), event markers on the map (± 25 years), event checks in `tools/check_content.py`, and batch 1 events 1–4 in English (`indus-cities`, `kalinga-war`, `kharavela-hathigumpha`, `samudragupta-campaigns`). Unwritten events open a short "not written yet" page. Their sources are marked unverified (the sites could not be opened here). Not yet tested in a browser. The new interface words are in English only. Next: Session 3 (batch 1 events 5–10 in English).
 
 **Status, 17 December 2026:** Session 1 done on branch mvp-v0.1 (section 1 and the first item of section 3). Connection sentences and map names are in English only so far; their sources are marked unverified. Not yet tested in a browser. Next: Session 2 (event pages).
@@ -99,7 +101,7 @@ Length guide (English, before translation): summary 80–120 words; background 3
 - [x] Two turning points that are one story share one page: the 1191 and 1192 battles of Tarain (`battles-of-tarain`); "Independence and Partition" in chapters 11 and 12 (`independence-and-partition`).
 - [ ] Translations of events: `content/i18n/<lang>/events/<id>.json`, same shape (see section 3).
 - [ ] Batch 1 (16 events, chosen for regional balance) is marked in Appendix A. Write batch 1 in English first, then translate each into the five languages before starting batch 2.
-  - Written in English so far: events 1–4 (Session 2). Events 5–16 next.
+  - Written in English so far: events 1–4 (Session 2), 5–10 (Session 3). Events 11–16 next.
 
 ---
 
