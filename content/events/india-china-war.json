@@ -1,0 +1,145 @@
+{
+  "id": "india-china-war",
+  "chapter": "ch12",
+  "y": 1962,
+  "when": "October–November 1962",
+  "title": "War between India and China.",
+  "places": ["phy_himalaya", "phy_tibet", "delhi", "guwahati"],
+  "regions": ["himalaya", "northeast", "tibetchina", "ganga"],
+  "focus": { "year": 1962, "place": "phy_himalaya", "zoom": 4.5 },
+  "summary": "In October and November 1962, India and China fought a short war along their Himalayan border. The two countries disagreed over two large areas: Aksai Chin in the west, which China held and India claimed, and the land up to the McMahon Line in the east, which India held and China claimed. Chinese forces attacked on 20 October in both sectors, and after a second offensive in mid-November they reached the foothills above the Assam plains. On 21 November China declared a ceasefire and later pulled back in the east, but kept Aksai Chin. The defeat shook India and changed its defence and foreign policy.",
+  "background": [
+    "India and China share a long border along the Himalaya, but for most of history the high, thinly peopled land between them had no fixed line. Under British rule, Tibet lay between British India and China. The British tried several times to define the border, but no line was ever accepted by all three sides.",
+    "In the west, the dispute was over Aksai Chin, a high, cold plateau between Ladakh and Xinjiang. Some British maps placed it inside Kashmir, others did not. Independent India's official maps showed it as part of Ladakh. China regarded it as part of Xinjiang and Tibet.",
+    "In the east, the dispute was over the land south of the crest of the Himalaya, in what India then called the North-East Frontier Agency (NEFA), today Arunachal Pradesh. At the Simla Conference of 1913–14, British and Tibetan representatives agreed a line along the high ridges, named after the British official Henry McMahon. China's representative did not accept the final convention, and later Chinese governments rejected the McMahon Line. India treated it as the border.",
+    "In 1950 the forces of the new People's Republic of China entered Tibet, and Tibet came under Chinese control. India had been among the first countries to recognise the People's Republic. In 1954 the two countries signed an agreement on trade with the Tibet region, whose preamble set out five principles of peaceful coexistence, known in India as Panchsheel. The slogan 'Hindi-Chini bhai bhai' (Indians and Chinese are brothers) became popular.",
+    "Trust broke down in the late 1950s. India learned that China had built a road across Aksai Chin, linking Xinjiang and Tibet. In March 1959 an uprising in Lhasa failed, and the Dalai Lama fled to India, where he was given asylum. That year there were clashes on the border at Longju in the east and near the Kongka Pass in Ladakh, where Indian police were killed. In April 1960 the Chinese premier Zhou Enlai came to Delhi to talk with Nehru, but they could not agree. Officials of both sides then compared their evidence and produced separate reports, which reached opposite conclusions."
+  ],
+  "story": [
+    {
+      "heading": "The forward policy",
+      "when": "1961–1962",
+      "text": [
+        "From late 1961 India followed what came to be called the 'forward policy'. Small Indian army and police posts were set up in areas that India claimed but did not yet hold, especially in Ladakh, to stop further Chinese advances and to show that India's claim was real. China set up posts too, and in places the two sides' posts stood close together.",
+        "Many Indian posts were small and hard to supply. Some military officers warned that the army was not ready for a larger conflict in the mountains. Political leaders in Delhi believed that China would not start a major war."
+      ]
+    },
+    {
+      "heading": "Thag La and the Namka Chu",
+      "when": "September–October 1962",
+      "text": [
+        "In June 1962 India set up a post at Dhola, near the Thag La ridge, close to the meeting point of India, Bhutan and Tibet. China said the post was north of the McMahon Line; India said the line ran along the ridge. In September Chinese troops surrounded the post.",
+        "The Indian government ordered the army to push the Chinese back. A new corps headquarters was formed under Lieutenant General B. M. Kaul, and troops of 7 Infantry Brigade were sent to the Namka Chu, a stream below Thag La. They were short of warm clothing, ammunition and heavy weapons, and had to be supplied over long mountain paths."
+      ]
+    },
+    {
+      "heading": "The first offensive",
+      "when": "20–25 October 1962",
+      "text": [
+        "Early on 20 October 1962 Chinese forces attacked in both the eastern and western sectors. At the Namka Chu, 7 Infantry Brigade was overrun within hours, and its commander, Brigadier John Dalvi, was taken prisoner. Chinese troops then moved south and took Tawang, the town of a large Buddhist monastery, a few days later.",
+        "In Ladakh, Chinese forces attacked many of the small Indian posts set up under the forward policy. Several fell after hard fighting; their defenders were killed or captured.",
+        "On 24 October Zhou Enlai proposed that both sides withdraw twenty kilometres from the 'line of actual control' and negotiate. India rejected this. On 26 October the President of India proclaimed a national emergency, the first in the country's history, and Parliament later passed the Defence of India Act."
+      ]
+    },
+    {
+      "heading": "A pause and changes in Delhi",
+      "when": "late October–mid-November 1962",
+      "text": [
+        "There was a lull of about three weeks. India rushed troops to the front. The defence minister, V. K. Krishna Menon, was widely blamed for the army's lack of readiness and left the defence ministry in early November.",
+        "Nehru asked Western countries for help, and the United States and Britain sent weapons and equipment by air. The crisis came at the same time as the Cuban Missile Crisis between the United States and the Soviet Union, which kept the great powers busy elsewhere."
+      ]
+    },
+    {
+      "heading": "The second offensive",
+      "when": "16–20 November 1962",
+      "text": [
+        "In mid-November China attacked again. In the east, Indian troops fought at Walong, near the border with Burma, but had to withdraw. Further west, the strong position at Se La pass, which was meant to stop any advance from Tawang, was abandoned when Chinese forces came round it, and Bomdila fell soon after. Retreating Indian units suffered heavy losses on the mountain tracks. By about 20 November Chinese troops were near the foothills, and people in Assam feared an invasion of the plains. In Tezpur, officials left and the town was partly evacuated.",
+        "In Ladakh, on 18 November, a company of the 13th Battalion of the Kumaon Regiment held Rezang La, near Chushul, against a much larger Chinese attack. Almost all of its men were killed. Its commander, Major Shaitan Singh, was awarded the Param Vir Chakra, India's highest award for bravery, after his death.",
+        "Around 19–20 November Nehru spoke to the nation on the radio, and wrote to the United States asking for air support. India's position in the east seemed close to collapse."
+      ]
+    },
+    {
+      "heading": "Ceasefire",
+      "when": "21 November 1962",
+      "text": [
+        "On the night of 20–21 November China declared a unilateral ceasefire, to take effect on 21 November. It said that its troops would withdraw in the east to positions twenty kilometres behind the line of actual control as it had been in November 1959, in effect north of the McMahon Line, and would do the same in the west. In the east, Chinese forces did pull back. In the west, China kept Aksai Chin.",
+        "India did not formally accept the Chinese terms, but there was no more fighting. In December six non-aligned countries met in Colombo, at the invitation of Sri Lanka's prime minister Sirimavo Bandaranaike, and put forward proposals for a settlement. India accepted them in principle; China did not fully accept them. The border remained unsettled.",
+        "According to Indian government figures, nearly 1,400 Indian soldiers were killed, about 1,700 were listed as missing and almost 4,000 were taken prisoner. Chinese figures put their own dead at several hundred. These numbers come from each government and have not been checked independently."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Jawaharlal Nehru", "role": "prime minister of India, 1947–1964", "text": "Nehru had worked for friendship with China and believed a major war unlikely. The defeat was the greatest crisis of his last years. He reshaped the defence ministry and asked for Western help, while trying to keep India non-aligned. He died in 1964." },
+    { "name": "Zhou Enlai", "role": "premier of the People's Republic of China", "text": "Zhou visited India several times in the 1950s and negotiated with Nehru in 1960. During the war he offered terms for a ceasefire and withdrawal, and China later announced its unilateral ceasefire." },
+    { "name": "V. K. Krishna Menon", "role": "India's defence minister, 1957–1962", "text": "A close ally of Nehru and a forceful speaker on non-alignment. Many in Parliament and the army blamed him for poor preparation, and he left the defence ministry during the war." },
+    { "name": "B. M. Kaul", "role": "lieutenant general, Indian Army", "text": "He was given command of the new corps formed for the eastern sector in October 1962. His handling of operations was heavily criticised after the war, and he resigned. He defended himself in his memoir, The Untold Story (1967)." },
+    { "name": "Major Shaitan Singh", "role": "company commander, 13 Kumaon", "text": "He led the defence of Rezang La in Ladakh on 18 November 1962 and was killed there. He was awarded the Param Vir Chakra after his death. His company's stand is one of the most remembered actions of the war." }
+  ],
+  "aftermath": [
+    "The defeat was a deep shock in India. Many people had trusted in friendship with China and in the strength of the army. Parliament held long debates, and the government ordered an internal review of the army's failures, the Henderson Brooks–Bhagat report. That report has never been officially released, although parts of it were later published unofficially. Its existence has kept arguments about responsibility alive.",
+    "India rebuilt its armed forces. Defence spending rose sharply, new mountain divisions were raised, and roads, airfields and supply systems were built in the border areas. These forces were better prepared when war came with Pakistan in 1965 and 1971. In 1967 Indian and Chinese troops clashed again at Nathu La and Cho La on the border of Sikkim, and this time the Indian positions held.",
+    "The war changed India's foreign relations. India kept its policy of non-alignment, but it moved closer for a time to the United States and later to the Soviet Union, which became a major supplier of weapons. China and Pakistan grew closer: in 1963 they signed a boundary agreement on the part of Kashmir held by Pakistan, which India rejected.",
+    "Inside India, the emergency proclaimed in October 1962 lasted until 1968. Many members of the Communist Party of India were detained under the Defence of India rules, and disagreements over China contributed to the party's split in 1964. On 27 January 1963, Lata Mangeshkar sang 'Ae Mere Watan Ke Logon', a song in memory of the soldiers who died, in Delhi in the presence of Nehru; it is still widely sung.",
+    "The border was never settled. India still claims Aksai Chin, and China still claims much of Arunachal Pradesh. Relations slowly improved after Prime Minister Rajiv Gandhi's visit to China in 1988, and in 1993 the two countries signed an agreement to keep peace along the line of actual control. Clashes have still happened, most seriously in the Galwan valley in Ladakh in 2020, when soldiers on both sides were killed."
+  ],
+  "acrossRegions": [
+    { "r": "himalaya", "text": "In Ladakh, Indian posts were attacked and Rezang La was defended; China kept Aksai Chin. Sikkim, then a protectorate of India, and Bhutan, between the two sectors, watched the war closely; the Thag La area lies near the meeting point of India, Bhutan and Tibet." },
+    { "r": "northeast", "text": "The main fighting in the east was in NEFA, today's Arunachal Pradesh, at the Namka Chu, Tawang, Se La, Bomdila and Walong. When Chinese troops neared the foothills, there was panic in Assam, and parts of Tezpur were evacuated." },
+    { "r": "tibetchina", "text": "China's control of Tibet from 1950, the Dalai Lama's flight in 1959, and its road across Aksai Chin lay behind the war. Chinese forces attacked from Tibet in both sectors." },
+    { "r": "ganga", "text": "Decisions were made in Delhi, where Parliament debated the war and Krishna Menon was replaced. Across the country people gave money and gold to the National Defence Fund." },
+    { "r": "northwest", "text": "Pakistan did not fight, but its relations with China grew closer after the war; the two signed a boundary agreement in 1963. India's need to guard two fronts shaped its planning from then on." },
+    { "r": "south", "text": "In Kerala, where the Communist Party was strong, the party's divided views on China were felt sharply; the party split in 1964, and the new CPI(M) became a major force in Kerala and West Bengal." },
+    { "r": "lanka", "text": "Sri Lanka's prime minister, Sirimavo Bandaranaike, hosted the Colombo Conference of six non-aligned states in December 1962, which proposed terms for an India–China settlement." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Government documents of the time: India's White Papers on its correspondence with China (from 1959), the 1960–61 reports of Indian and Chinese officials on the boundary, and Parliament's debates." },
+    { "label": "evidence", "text": "Accounts and memoirs by people who took part, such as Brigadier J. P. Dalvi's Himalayan Blunder (1969) and Lieutenant General B. M. Kaul's The Untold Story (1967)." },
+    { "label": "evidence", "text": "Casualty and prisoner figures published by both governments, and records of the prisoners' return." },
+    { "label": "tradition", "text": "Regimental memory and memorials, such as the Rezang La memorial at Chushul, and songs and films that shape how the war is remembered." },
+    { "label": "debated", "text": "Who was most responsible for the war and for India's defeat, and what the legal border should be in each sector. The Henderson Brooks–Bhagat report has not been officially released." }
+  ],
+  "debates": [
+    "Did India's forward policy provoke China into attacking, as the journalist Neville Maxwell argued, or was China pursuing its own aims whatever India did?",
+    "Which line is the true border in each sector, and how much weight should old British, Tibetan and Chinese maps and treaties carry?",
+    "How much of the defeat was due to political decisions in Delhi, and how much to military command, supply and preparation?",
+    "Why did China declare a ceasefire and withdraw in the east when its forces were winning?"
+  ],
+  "timeline": [
+    { "y": 1914, "when": "1914", "text": "The McMahon Line is agreed by British and Tibetan representatives at Simla; China does not accept it." },
+    { "y": 1950, "when": "1950", "text": "Chinese forces enter Tibet." },
+    { "y": 1954, "when": "April 1954", "text": "India and China sign an agreement on trade with Tibet, with the five principles of Panchsheel." },
+    { "y": 1959, "when": "March 1959", "text": "The Dalai Lama flees to India." },
+    { "y": 1959, "when": "August–October 1959", "text": "Border clashes at Longju and near the Kongka Pass." },
+    { "y": 1960, "when": "April 1960", "text": "Zhou Enlai and Nehru meet in Delhi but cannot agree." },
+    { "y": 1961, "when": "late 1961", "text": "India begins its forward policy." },
+    { "y": 1962, "when": "20 October 1962", "text": "Chinese forces attack in both sectors." },
+    { "y": 1962, "when": "26 October 1962", "text": "India proclaims a national emergency." },
+    { "y": 1962, "when": "18 November 1962", "text": "The battle of Rezang La in Ladakh; Se La and Bomdila fall in the east." },
+    { "y": 1962, "when": "21 November 1962", "text": "China's unilateral ceasefire takes effect." },
+    { "y": 1962, "when": "December 1962", "text": "The Colombo Conference proposes terms for a settlement." },
+    { "y": 1967, "when": "1967", "text": "Clashes at Nathu La and Cho La on the Sikkim border." },
+    { "y": 1993, "when": "1993", "text": "India and China sign an agreement to keep peace along the line of actual control." }
+  ],
+  "goSee": [
+    { "name": "Tawang War Memorial, Arunachal Pradesh", "text": "A memorial to the soldiers who died in the eastern sector in 1962." },
+    { "name": "Rezang La memorial, Chushul, Ladakh", "text": "A memorial to the men of 13 Kumaon who died defending Rezang La." },
+    { "name": "National War Memorial, New Delhi", "place": "delhi", "text": "India's memorial to soldiers killed in all its wars since independence, including 1962." },
+    { "name": "Tawang Monastery, Arunachal Pradesh", "text": "One of the largest Buddhist monasteries in India; Tawang was taken in October 1962 and given up after the ceasefire." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Ramachandra Guha, India After Gandhi: The History of the World's Largest Democracy (2007)" },
+    { "level": "start", "text": "Shiv Kunal Verma, 1962: The War That Wasn't (2016)" },
+    { "level": "deeper", "text": "Neville Maxwell, India's China War (1970)" },
+    { "level": "deeper", "text": "Srinath Raghavan, War and Peace in Modern India: A Strategic History of the Nehru Years (2010)" },
+    { "level": "deeper", "text": "John W. Garver, Protracted Contest: Sino-Indian Rivalry in the Twentieth Century (2001)" },
+    { "level": "primary", "text": "J. P. Dalvi, Himalayan Blunder (1969); B. M. Kaul, The Untold Story (1967)" }
+  ],
+  "related": ["independence-and-partition", "bangladesh-liberation-war", "kargil-war", "the-emergency"],
+  "sources": [
+    { "title": "Ministry of External Affairs, Government of India", "url": "https://www.mea.gov.in/", "unverified": true },
+    { "title": "Sino-Indian War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sino-Indian_War", "unverified": true },
+    { "title": "McMahon Line (Wikipedia)", "url": "https://en.wikipedia.org/wiki/McMahon_Line", "unverified": true },
+    { "title": "Aksai Chin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aksai_Chin", "unverified": true },
+    { "title": "The Sino-Indian War of 1962 (Office of the Historian, US Department of State)", "url": "https://history.state.gov/milestones/1961-1968/china-india", "unverified": true }
+  ]
+}

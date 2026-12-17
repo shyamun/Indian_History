@@ -1,0 +1,134 @@
+{
+  "id": "death-of-ashoka",
+  "chapter": "ch01",
+  "y": -232,
+  "when": "c. 232 BCE",
+  "title": "Ashoka dies, and the empire begins to weaken",
+  "places": ["pataliputra", "taxila", "ujjain", "sanchi", "sarnath", "kausambi", "srinagar"],
+  "regions": ["ganga", "northwest", "central", "himalaya"],
+  "focus": { "year": -232, "place": "pataliputra", "zoom": 5 },
+  "summary": "Ashoka, the Mauryan emperor who conquered Kalinga and then preached dhamma, died around 232 BCE after a reign of about 37 years. No inscription records his death, and his last dated edicts fall some ten years earlier. Buddhist legends describe a lonely old age, with ministers stopping his gifts to the monks. After him, the lists of kings disagree: several successors, some perhaps ruling at the same time in different parts of the empire, held power for about fifty years. Provinces in the northwest, the Deccan and Kalinga drifted away, and the empire shrank back towards Magadha.",
+  "background": [
+    "Ashoka came to the throne around 268 BCE and was consecrated a few years later. By the middle of his reign he ruled most of the subcontinent, from Kandahar in the west to Bengal in the east and from the Himalayan foothills to Karnataka in the south. Only the far south and Sri Lanka lay outside the empire. His inscriptions, carved on rocks and pillars at more than thirty places, are our main window on his rule.",
+    "The empire was held together from Pataliputra, on the Ganga, through provincial capitals. Ashoka's edicts name princes (kumaras) governing at Taxila in the northwest, at Ujjain in Malwa, at Tosali in Kalinga and at Suvarnagiri in the south. Below them were senior officials called mahamatras, and after about his thirteenth year a new class of officers, the dhamma-mahamatras, who travelled to look after the welfare of all sects.",
+    "Ashoka's later inscriptions are the Seven Pillar Edicts, carved on polished stone pillars in the Ganga plain and the Himalayan foothills. The seventh, found only on the pillar now standing in Delhi (brought from Topra in Haryana in the 14th century), is dated in the twenty-seventh year after his consecration, roughly 242 BCE. It looks back over his reign and lists what he had done to spread dhamma. After this, the inscriptions fall silent.",
+    "A few short inscriptions give glimpses of his family and of his concerns in later years. The so-called Queen's Edict, on the pillar now at Prayagraj, records gifts made by his second queen, Karuvaki, the mother of a prince named Tivara. Tivara is the only son of Ashoka named in any inscription. The Schism Edict, found at Sarnath, Sanchi and Kausambi, warns that monks or nuns who split the Buddhist sangha should be put out of the monastery. It suggests that quarrels within the sangha worried him.",
+    "Beyond the inscriptions, we depend on texts written much later. The Sanskrit Ashokavadana, put together in north India some centuries after Ashoka, and the Sri Lankan chronicles in Pali, the Dipavamsa and the Mahavamsa, tell many stories about his family and his last years. The Puranas, Sanskrit texts that include lists of kings, give the names of his successors. None of these was written by people who knew him, and they often disagree."
+  ],
+  "story": [
+    {
+      "heading": "The last dated words",
+      "when": "c. 242 BCE",
+      "text": [
+        "The Seventh Pillar Edict is the last of Ashoka's inscriptions that can be dated. In it he says that he has had banyan trees planted along the roads to give shade to people and animals, mango groves planted, wells dug at intervals along the roads, and rest houses and watering places built. He also explains why he has had his dhamma written on pillars and stone slabs: so that it would last long.",
+        "The edict also says that he has appointed dhamma-mahamatras to deal with the Buddhist sangha, with brahmanas, with the Ajivikas, with the Jains (Nirgranthas) and with other sects. This is one of the clearest statements that his policy reached beyond one faith. After this, roughly ten years of his reign pass without a single dated inscription."
+      ]
+    },
+    {
+      "heading": "Old age in the legends",
+      "when": "c. 240–232 BCE",
+      "text": [
+        "The Ashokavadana gives the best-known account of his last years. It says that the old king wished to give a vast sum to the Buddhist sangha and gave away treasure to the Kukkutarama monastery at Pataliputra. His ministers, worried that the treasury would be emptied, persuaded the heir, his grandson Sampadi, to stop the gifts. In the end, the story says, the king had nothing left to give but half of an amalaka (myrobalan) fruit, which he sent to the monks. The point of the tale is religious: even a great emperor ends with almost nothing, and a small gift given with a pure heart is worth much.",
+        "The same text tells of queen Tishyarakshita, a younger wife, who fell in love with Ashoka's son Kunala and, when he refused her, had him blinded while he was in Taxila. The Sri Lankan Mahavamsa gives a different story about a queen called Tissarakkha, who was jealous of the king's devotion to the Bodhi tree at Bodh Gaya and harmed it with thorns. These are later stories, and historians use them with great caution. They show how Buddhist writers remembered Ashoka: as a devoted patron whose life ended in sorrow and loss of power."
+      ]
+    },
+    {
+      "heading": "Death",
+      "when": "c. 232 BCE",
+      "text": [
+        "No inscription records Ashoka's death. The date of about 232 BCE is worked out by counting forward from his accession using the reign lengths in later texts: the Sri Lankan chronicles give him 37 years after his consecration, and the Puranas give him 36 or 37 years. Because his accession date is itself uncertain, different scholars place his death anywhere from about 238 to 231 BCE.",
+        "Where he died is not known from any reliable source. Pataliputra, his capital, is the most likely place, but no tomb, stupa or monument marks it. In the Buddhist tradition his remembrance lies elsewhere: in the many stupas that legend says he built for the Buddha's relics, and in the pillars and edicts he left across the land."
+      ]
+    },
+    {
+      "heading": "Who came next",
+      "when": "c. 232–200 BCE",
+      "text": [
+        "The Puranas list between about six and ten Mauryan kings after Ashoka, but the names, the order and the reign lengths differ from one text and one manuscript to another. Names that appear include Kunala, Bandhupalita, Indrapalita, Dasharatha, Samprati, Shalishuka, Devavarman, Shatadhanvan and finally Brihadratha. Taken together, the Puranas give the whole Mauryan dynasty about 137 years, which fits a fall around 185 BCE.",
+        "Only one successor is confirmed by his own inscriptions. In the Nagarjuni hills in Bihar, near the older Barabar caves, three caves carry short inscriptions saying that they were given to the Ajivika ascetics by Dasharatha, 'Beloved of the Gods', immediately after his consecration. The title Devanampiya, the same one that Ashoka used, links him to the dynasty. Dasharatha is usually taken to be a grandson of Ashoka.",
+        "Jain tradition remembers another grandson, Samprati, son of the blinded Kunala, as a great patron of Jainism who was taught by the monk Suhastin and built shrines across the land. Some Jain texts connect him with Ujjain. The Ashokavadana also names Sampadi as Ashoka's heir. Some historians suggest that after Ashoka's death the empire was divided, with Dasharatha ruling in the east and Samprati in the west; others think the two ruled one after the other. The evidence does not settle it."
+      ]
+    },
+    {
+      "heading": "Provinces drift away",
+      "when": "c. 230–185 BCE",
+      "text": [
+        "The edges of the empire were the first to go. In Kashmir, the 12th-century chronicle Rajatarangini of Kalhana says that Ashoka's son Jalauka ruled the valley as an independent king, defeating foreign invaders. Jalauka is not named in any other source, and this is a late tradition.",
+        "In the northwest, the Greek historian Polybius says that around 206 BCE the Seleucid king Antiochus III crossed the Hindu Kush into India, renewed his friendship with an Indian king called Sophagasenus, and received elephants from him. Sophagasenus (perhaps Subhagasena) is otherwise unknown, and whether he was a Mauryan prince or a local ruler is debated. Soon afterwards, Greek kings from Bactria began to cross the mountains and take over Gandhara and Punjab, the lands that would later be ruled by kings such as [[event:menander-of-sagala|Menander]].",
+        "In the south and the east, new powers appeared over the following generations. The Satavahanas rose in the Deccan, though when they began is debated. In Kalinga, the conquest that Ashoka regretted did not last: by the 1st century BCE it was the base of the Chedi king [[event:kharavela-hathigumpha|Kharavela]], who boasted of campaigns as far as Magadha.",
+        "By the time of Brihadratha, the last Maurya, the empire seems to have been reduced to Magadha and the central Ganga plain, with perhaps some hold on Malwa. Around 185 BCE he was [[event:end-of-the-mauryas|killed by his own general]], Pushyamitra Shunga."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Ashoka", "role": "Mauryan emperor, c. 268–232 BCE", "text": "Grandson of Chandragupta Maurya, conqueror of Kalinga and author of the edicts. His last dated inscription is the Seventh Pillar Edict, from about his twenty-seventh regnal year. No record of the time describes his death." },
+    { "name": "Dasharatha", "role": "Mauryan king, late 3rd century BCE", "text": "Usually taken to be Ashoka's grandson. He is the only successor known from his own inscriptions: three caves in the Nagarjuni hills given to the Ajivikas, in which he uses Ashoka's title, Beloved of the Gods." },
+    { "name": "Samprati", "role": "Mauryan king in Jain tradition", "text": "Remembered by Jain writers as a grandson of Ashoka and son of Kunala, who became a devoted Jain and supported monks and shrines across the land. The Ashokavadana calls him Sampadi and makes him Ashoka's heir. No inscription of his is known." },
+    { "name": "Kunala", "role": "son of Ashoka in tradition", "text": "In the Ashokavadana, the son whom a jealous queen had blinded while he was at Taxila. Some Puranas list a Kunala as Ashoka's successor. He is not named in Ashoka's inscriptions, so his story rests on tradition." },
+    { "name": "Karuvaki and Tivara", "role": "queen and prince", "text": "The Queen's Edict on the Prayagraj pillar names Karuvaki, Ashoka's second queen, and her son Tivara. They are the only members of his family named in his inscriptions. Nothing more is known of Tivara, who does not appear in the king lists." }
+  ],
+  "aftermath": [
+    "Historians have long asked why the empire broke up within fifty years of Ashoka's death. Early 20th-century writers offered two opposite answers. Haraprasad Shastri argued that brahmanas resented Ashoka's policies, such as limits on animal sacrifice, and that the Shunga takeover was a brahmanical reaction. H. C. Raychaudhuri argued instead that Ashoka's turn to non-violence left the army weak and the frontiers open. Both views have been criticised: Ashoka's edicts respect brahmanas, and he kept his army, as Edict XIII's warning to the forest peoples shows.",
+    "Later historians looked at the structure of the state. Romila Thapar, in her study of Ashoka and the decline, argued that the Mauryan government was highly centred on the king, that loyalty ran to the person of the ruler rather than to the state, and that a vast and varied empire could not be held together by weaker successors. D. D. Kosambi pointed to signs of financial strain, such as the debasement of later punch-marked silver coins. Most historians now see several causes working together, and also note that large empires in early history rarely lasted long.",
+    "Ashoka's memory took different paths. In Sri Lanka and in the Buddhist lands of Asia he became the model of a righteous Buddhist king, and his story was told in Pali, Sanskrit, Chinese and Tibetan. In India, Brahmi script fell out of use, his inscriptions could no longer be read, and his name survived mainly in the king lists of the Puranas. Only after James Prinsep deciphered Brahmi in 1837, and the Maski edict naming 'Asoka' was found in Karnataka in 1915, was the author of the edicts identified with certainty.",
+    "In the long run, the end of the Mauryan unity opened a period of many kingdoms. Between about 200 BCE and 300 CE, power was shared among the Shungas, the Satavahanas, Kharavela's Kalinga, Indo-Greek, Shaka and Kushan kings, and the Tamil kings of the south. Trade, towns and Buddhist and Jain building flourished in this age, which the next chapter describes."
+  ],
+  "acrossRegions": [
+    { "r": "ganga", "text": "Pataliputra remained the capital of the later Mauryas. Dasharatha's caves in the Nagarjuni hills, near Gaya, are the only dated monuments of Ashoka's successors." },
+    { "r": "northwest", "text": "Taxila had been a Mauryan provincial capital. Within a generation of Ashoka's death the region slipped away; Polybius mentions an Indian king Sophagasenus meeting Antiochus III around 206 BCE, and Greek kings from Bactria soon followed." },
+    { "r": "himalaya", "text": "Kalhana's Rajatarangini says Ashoka's son Jalauka ruled Kashmir as an independent king. This is a 12th-century tradition, not confirmed by earlier sources." },
+    { "r": "central", "text": "Ujjain, the old Mauryan seat of Malwa, is linked by Jain tradition with Samprati. Sanchi, near Vidisha, kept growing as a Buddhist centre after Ashoka's death." },
+    { "r": "east", "text": "Kalinga, conquered by Ashoka around 261 BCE, became independent again; by the 1st century BCE it was ruled by Kharavela." },
+    { "r": "deccan", "text": "The southern provinces around Suvarnagiri passed out of Mauryan control. The Satavahanas later rose in the Deccan, though the date of their beginning is debated." },
+    { "r": "lanka", "text": "The Sri Lankan chronicles, written centuries later, keep the fullest Buddhist memory of Ashoka and give him a reign of 37 years after his consecration." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Ashoka's Seven Pillar Edicts, the last dated in the twenty-seventh year after his consecration, and the Queen's Edict and Schism Edict." },
+    { "label": "evidence", "text": "The cave inscriptions of Dasharatha in the Nagarjuni hills, Bihar, giving caves to the Ajivikas." },
+    { "label": "evidence", "text": "Polybius's account of Antiochus III meeting the Indian king Sophagasenus around 206 BCE." },
+    { "label": "tradition", "text": "The king lists of the Puranas, which disagree on the names and order of Ashoka's successors but give the dynasty about 137 years." },
+    { "label": "tradition", "text": "The Ashokavadana, the Dipavamsa and Mahavamsa, Jain stories of Samprati, and Kalhana's Rajatarangini on Jalauka in Kashmir." },
+    { "label": "debated", "text": "The exact year of Ashoka's death, the order of his successors, whether the empire was divided between them, and the causes of the decline." }
+  ],
+  "debates": [
+    "In which year did Ashoka die? Estimates range from about 238 to 231 BCE, depending on how his accession is dated.",
+    "Who succeeded him first: Kunala, Dasharatha, Samprati or someone else? Were there two lines ruling east and west at the same time?",
+    "Did Ashoka's policy of dhamma weaken the army and the state, or did the empire fall for other reasons such as its structure and finances?",
+    "Who was Sophagasenus, the Indian king who met Antiochus III: a Mauryan prince or an independent ruler in the northwest?",
+    "How much truth lies behind the legends of Ashoka's last years in the Ashokavadana?"
+  ],
+  "timeline": [
+    { "y": -268, "when": "c. 268 BCE", "text": "Ashoka becomes king; his consecration follows a few years later." },
+    { "y": -261, "when": "c. 261 BCE", "text": "The Kalinga war." },
+    { "y": -242, "when": "c. 242 BCE", "text": "The Seventh Pillar Edict, Ashoka's last dated inscription." },
+    { "y": -232, "when": "c. 232 BCE", "text": "Ashoka dies, after a reign of about 37 years." },
+    { "y": -230, "when": "late 3rd century BCE", "text": "Dasharatha gives caves in the Nagarjuni hills to the Ajivikas." },
+    { "y": -206, "when": "c. 206 BCE", "text": "Antiochus III crosses the Hindu Kush and meets the Indian king Sophagasenus." },
+    { "y": -185, "when": "c. 185 BCE", "text": "Brihadratha, the last Maurya, is killed by Pushyamitra Shunga." },
+    { "y": 1837, "when": "1837", "text": "James Prinsep deciphers Brahmi, making Ashoka's edicts readable again." },
+    { "y": 1915, "when": "1915", "text": "The Maski edict, naming Asoka, is found in Karnataka." }
+  ],
+  "goSee": [
+    { "name": "Kumrahar, Patna", "place": "pataliputra", "text": "The remains of the Mauryan pillared hall in the old capital, where Ashoka and his successors ruled." },
+    { "name": "Barabar and Nagarjuni caves (Jehanabad district, Bihar)", "text": "Polished rock-cut caves given to the Ajivikas by Ashoka and by his grandson Dasharatha, with their inscriptions." },
+    { "name": "Ashoka's pillar on Feroz Shah Kotla (Delhi)", "text": "The pillar brought from Topra, the only one carrying the Seventh Pillar Edict." },
+    { "name": "Sanchi (Madhya Pradesh)", "place": "sanchi", "text": "The Great Stupa, first built in Ashoka's time, and a broken pillar with the Schism Edict." },
+    { "name": "Sarnath (near Varanasi)", "place": "sarnath", "text": "The pillar with the Schism Edict, and the lion capital in the site museum." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Nayanjot Lahiri, Ashoka in Ancient India (2015)" },
+    { "level": "start", "text": "Charles Allen, Ashoka: The Search for India's Lost Emperor (2012)" },
+    { "level": "deeper", "text": "Romila Thapar, Asoka and the Decline of the Mauryas (1961; revised edition 1997)" },
+    { "level": "deeper", "text": "John S. Strong, The Legend of King Asoka: A Study and Translation of the Asokavadana (1983)" },
+    { "level": "primary", "text": "E. Hultzsch, Inscriptions of Asoka (1925)" }
+  ],
+  "related": ["ashoka-becomes-king", "kalinga-war", "third-buddhist-council", "end-of-the-mauryas", "kharavela-hathigumpha"],
+  "sources": [
+    { "title": "Ashoka (Encyclopaedia Britannica)", "url": "https://www.britannica.com/biography/Ashoka", "unverified": true },
+    { "title": "The inscriptions of Ashoka (Presses de l'Inalco)", "url": "https://books.openedition.org/pressesinalco/25962", "unverified": true },
+    { "title": "Ashoka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ashoka", "unverified": true },
+    { "title": "Maurya Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maurya_Empire", "unverified": true },
+    { "title": "Dasharatha Maurya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dasharatha_Maurya", "unverified": true },
+    { "title": "Ashokavadana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ashokavadana", "unverified": true }
+  ]
+}

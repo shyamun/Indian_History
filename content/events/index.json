@@ -48,7 +48,12 @@
    "title": "The large Indus cities decline.",
    "place": "harappa",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "west",
+    "ganga"
+   ]
   },
   {
    "id": "rigveda",
@@ -58,7 +63,11 @@
    "title": "The Rigveda's hymns are composed (dates are debated).",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "ganga"
+   ]
   },
   {
    "id": "mahajanapadas",
@@ -68,7 +77,14 @@
    "title": "Sixteen mahajanapadas appear in early texts.",
    "place": "rajgir",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "central",
+    "east",
+    "deccan"
+   ]
   },
   {
    "id": "persian-rule-in-indus-lands",
@@ -78,7 +94,11 @@
    "title": "Darius I of Persia takes Gandhara and the Indus lands.",
    "place": "taxila",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "iran"
+   ]
   },
   {
    "id": "buddha-and-mahavira",
@@ -88,7 +108,11 @@
    "title": "The Buddha and Mahavira teach in the Ganga plain.",
    "place": "bodhgaya",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "himalaya"
+   ]
   },
   {
    "id": "alexander-and-porus",
@@ -98,7 +122,10 @@
    "title": "Alexander fights Porus on the Jhelum, then turns back.",
    "place": "hydaspes",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest"
+   ]
   },
   {
    "id": "chandragupta-takes-magadha",
@@ -108,7 +135,11 @@
    "title": "Chandragupta Maurya takes power in Magadha.",
    "place": "pataliputra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest"
+   ]
   },
   {
    "id": "treaty-with-seleucus",
@@ -118,7 +149,11 @@
    "title": "A treaty with Seleucus passes lands west of the Indus to the Mauryas; Greek writers say 500 war elephants went west.",
    "place": "kandahar",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "iran"
+   ]
   },
   {
    "id": "ashoka-becomes-king",
@@ -128,7 +163,11 @@
    "title": "Ashoka becomes king.",
    "place": "pataliputra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "central"
+   ]
   },
   {
    "id": "kalinga-war",
@@ -176,7 +215,11 @@
    "title": "A Buddhist council at Pataliputra, according to Theravada tradition; missions go to Sri Lanka and beyond.",
    "place": "pataliputra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "lanka"
+   ]
   },
   {
    "id": "death-of-ashoka",
@@ -186,7 +229,13 @@
    "title": "Ashoka dies, and the empire begins to weaken.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "central",
+    "himalaya"
+   ]
   },
   {
    "id": "end-of-the-mauryas",
@@ -196,7 +245,12 @@
    "title": "The last Mauryan king, Brihadratha, is killed by his general Pushyamitra Shunga.",
    "place": "pataliputra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "central",
+    "northwest"
+   ]
   },
   {
    "id": "shunga-dynasty",
@@ -206,7 +260,11 @@
    "title": "Pushyamitra Shunga founds the Shunga dynasty.",
    "place": "pataliputra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "central"
+   ]
   },
   {
    "id": "menander-of-sagala",
@@ -216,7 +274,12 @@
    "title": "Menander rules the Indo-Greek kingdom from Sagala (Sialkot).",
    "place": "sagala",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "centralasia",
+    "ganga"
+   ]
   },
   {
    "id": "kharavela-hathigumpha",
@@ -266,7 +329,14 @@
    "title": "Start of the Vikram Samvat era, still used in many Indian calendars.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "central",
+    "west",
+    "ganga",
+    "himalaya",
+    "northwest"
+   ]
   },
   {
    "id": "shaka-era",
@@ -276,7 +346,12 @@
    "title": "Start of the Shaka era, today the base of India's national calendar.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "central",
+    "deccan"
+   ]
   },
   {
    "id": "kanishka",
@@ -286,7 +361,12 @@
    "title": "Kanishka becomes Kushan emperor (the date is debated).",
    "place": "peshawar",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "ganga",
+    "centralasia"
+   ]
   },
   {
    "id": "rudradaman-girnar-inscription",
@@ -296,7 +376,12 @@
    "title": "Rudradaman's Sanskrit inscription at Girnar.",
    "place": "girnar",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "central",
+    "deccan"
+   ]
   },
   {
    "id": "end-of-the-satavahanas",
@@ -306,7 +391,13 @@
    "title": "The Satavahana kingdom breaks up into smaller states.",
    "place": "paithan",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "central",
+    "south",
+    "west"
+   ]
   },
   {
    "id": "rise-of-the-guptas",
@@ -316,7 +407,11 @@
    "title": "Chandragupta I founds Gupta power.",
    "place": "pataliputra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "east"
+   ]
   },
   {
    "id": "samudragupta-campaigns",
@@ -371,7 +466,12 @@
    "title": "Chandragupta II defeats the Western Satraps.",
    "place": "ujjain",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "central",
+    "ganga"
+   ]
   },
   {
    "id": "faxian-in-india",
@@ -381,7 +481,16 @@
    "title": "The Chinese monk Faxian travels in India.",
    "place": "pataliputra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "east",
+    "lanka",
+    "centralasia",
+    "tibetchina",
+    "seasia"
+   ]
   },
   {
    "id": "nalanda-founded",
@@ -391,7 +500,11 @@
    "title": "Nalanda monastery is founded under Kumaragupta I.",
    "place": "nalanda",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "east"
+   ]
   },
   {
    "id": "skandagupta-and-the-hunas",
@@ -401,7 +514,13 @@
    "title": "Skandagupta repels the Hunas.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "west",
+    "centralasia"
+   ]
   },
   {
    "id": "aryabhatiya",
@@ -411,7 +530,11 @@
    "title": "Aryabhata completes the Aryabhatiya.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "south"
+   ]
   },
   {
    "id": "toramana-and-mihirakula",
@@ -421,7 +544,12 @@
    "title": "Huna rulers Toramana and Mihirakula hold parts of the north.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "central",
+    "himalaya"
+   ]
   },
   {
    "id": "harsha-comes-to-power",
@@ -431,7 +559,13 @@
    "title": "Harsha comes to power.",
    "place": "kannauj",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "central",
+    "east",
+    "northeast"
+   ]
   },
   {
    "id": "pulakeshin-stops-harsha",
@@ -481,7 +615,13 @@
    "title": "The Aihole inscription records Pulakeshin II's victories.",
    "place": "aihole",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "south",
+    "west",
+    "central"
+   ]
   },
   {
    "id": "xuanzang-in-india",
@@ -491,7 +631,17 @@
    "title": "Xuanzang travels in India and studies at Nalanda.",
    "place": "nalanda",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "himalaya",
+    "east",
+    "deccan",
+    "south",
+    "west",
+    "northeast"
+   ]
   },
   {
    "id": "pallavas-take-badami",
@@ -501,7 +651,12 @@
    "title": "The Pallava king Narasimhavarman I takes Badami.",
    "place": "badami",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "south",
+    "lanka"
+   ]
   },
   {
    "id": "arab-conquest-of-sindh",
@@ -511,7 +666,11 @@
    "title": "Muhammad bin Qasim conquers Sindh.",
    "place": "debal",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "west"
+   ]
   },
   {
    "id": "chalukyas-take-kanchipuram",
@@ -521,7 +680,11 @@
    "title": "The Chalukya king Vikramaditya II takes Kanchipuram.",
    "place": "kanchipuram",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "south"
+   ]
   },
   {
    "id": "gopala-and-the-palas",
@@ -531,7 +694,11 @@
    "title": "Gopala becomes the first Pala king.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "east",
+    "ganga"
+   ]
   },
   {
    "id": "rise-of-the-rashtrakutas",
@@ -541,7 +708,11 @@
    "title": "The Rashtrakuta Dantidurga overthrows the Chalukyas.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "central"
+   ]
   },
   {
    "id": "kailasa-temple-ellora",
@@ -589,7 +760,11 @@
    "title": "Borobudur, a Buddhist monument in a tradition that came from India, is built in Java.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "seasia",
+    "east"
+   ]
   },
   {
    "id": "mihira-bhoja",
@@ -599,7 +774,12 @@
    "title": "Mihira Bhoja becomes Pratihara king and rules much of the north.",
    "place": "kannauj",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "central"
+   ]
   },
   {
    "id": "vijayalaya-takes-thanjavur",
@@ -609,7 +789,10 @@
    "title": "Vijayalaya Chola takes Thanjavur.",
    "place": "thanjavur",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "south"
+   ]
   },
   {
    "id": "battle-of-takkolam",
@@ -619,7 +802,11 @@
    "title": "Battle of Takkolam: the Rashtrakutas defeat the Cholas.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "south",
+    "deccan"
+   ]
   },
   {
    "id": "rajaraja-becomes-king",
@@ -629,7 +816,12 @@
    "title": "Rajaraja I becomes Chola king.",
    "place": "thanjavur",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "south",
+    "lanka",
+    "deccan"
+   ]
   },
   {
    "id": "mahmud-of-ghazni-raids",
@@ -639,7 +831,11 @@
    "title": "Mahmud of Ghazni begins his raids into India.",
    "place": "ghazni",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "ganga"
+   ]
   },
   {
    "id": "brihadishvara-temple",
@@ -649,7 +845,10 @@
    "title": "The Brihadishvara temple at Thanjavur is completed.",
    "place": "thanjavur",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "south"
+   ]
   },
   {
    "id": "chola-raid-on-srivijaya",
@@ -698,7 +897,11 @@
    "title": "Mahmud of Ghazni sacks Somnath.",
    "place": "somnath",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "northwest"
+   ]
   },
   {
    "id": "vijayabahu-ends-chola-rule-in-lanka",
@@ -708,7 +911,11 @@
    "title": "Vijayabahu I ends Chola rule in Sri Lanka.",
    "place": "polonnaruwa",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "lanka",
+    "south"
+   ]
   },
   {
    "id": "battle-of-kasahrada",
@@ -718,7 +925,11 @@
    "title": "Gujarat's army defeats Muhammad of Ghor near Mount Abu.",
    "place": "mountabu",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "northwest"
+   ]
   },
   {
    "id": "battles-of-tarain",
@@ -768,7 +979,11 @@
    "title": "Qutb-ud-din Aibak begins the Delhi Sultanate.",
    "place": "delhi",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest"
+   ]
   },
   {
    "id": "ahom-kingdom-founded",
@@ -778,7 +993,10 @@
    "title": "The Ahom kingdom is founded in Assam.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northeast"
+   ]
   },
   {
    "id": "razia-sultan",
@@ -788,7 +1006,11 @@
    "title": "Razia becomes sultan of Delhi.",
    "place": "delhi",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest"
+   ]
   },
   {
    "id": "siege-of-chittor-1303",
@@ -798,7 +1020,11 @@
    "title": "Alauddin Khalji takes Chittor.",
    "place": "chittorgarh",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "ganga"
+   ]
   },
   {
    "id": "malik-kafur-in-the-south",
@@ -808,7 +1034,11 @@
    "title": "Malik Kafur's armies reach the far south.",
    "place": "madurai",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "south",
+    "deccan"
+   ]
   },
   {
    "id": "founding-of-vijayanagara",
@@ -856,7 +1086,10 @@
    "title": "The Bahmani Sultanate is founded.",
    "place": "gulbarga",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan"
+   ]
   },
   {
    "id": "timur-sacks-delhi",
@@ -866,7 +1099,12 @@
    "title": "Timur sacks Delhi.",
    "place": "delhi",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "centralasia"
+   ]
   },
   {
    "id": "vasco-da-gama-at-calicut",
@@ -876,7 +1114,11 @@
    "title": "Vasco da Gama reaches Calicut.",
    "place": "calicut",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "south",
+    "west"
+   ]
   },
   {
    "id": "first-battle-of-panipat",
@@ -886,7 +1128,12 @@
    "title": "Babur defeats Ibrahim Lodi at Panipat.",
    "place": "panipat",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "centralasia"
+   ]
   },
   {
    "id": "sher-shah-suri",
@@ -896,7 +1143,12 @@
    "title": "Sher Shah Suri drives Humayun out of India.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "east",
+    "northwest"
+   ]
   },
   {
    "id": "second-battle-of-panipat",
@@ -906,7 +1158,12 @@
    "title": "Akbar's forces win the second battle of Panipat.",
    "place": "panipat",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "east"
+   ]
   },
   {
    "id": "battle-of-talikota",
@@ -954,7 +1211,11 @@
    "title": "Battle of Haldighati.",
    "place": "haldighati",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "ganga"
+   ]
   },
   {
    "id": "east-india-company-chartered",
@@ -964,7 +1225,13 @@
    "title": "The English East India Company is chartered in London.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "ganga",
+    "south",
+    "east"
+   ]
   },
   {
    "id": "taj-mahal",
@@ -974,7 +1241,11 @@
    "title": "The Taj Mahal is built.",
    "place": "agra",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "west"
+   ]
   },
   {
    "id": "battle-of-saraighat",
@@ -1022,7 +1293,11 @@
    "title": "Shivaji is crowned at Raigad.",
    "place": "raigad",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "west"
+   ]
   },
   {
    "id": "founding-of-the-khalsa",
@@ -1032,7 +1307,11 @@
    "title": "Guru Gobind Singh founds the Khalsa.",
    "place": "anandpur",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "himalaya"
+   ]
   },
   {
    "id": "death-of-aurangzeb",
@@ -1042,7 +1321,11 @@
    "title": "Aurangzeb dies, and Mughal power begins to fragment.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "ganga"
+   ]
   },
   {
    "id": "nizams-of-hyderabad",
@@ -1052,7 +1335,10 @@
    "title": "Hyderabad becomes a separate state under the Nizam.",
    "place": "hyderabad",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan"
+   ]
   },
   {
    "id": "nadir-shah-sacks-delhi",
@@ -1062,7 +1348,12 @@
    "title": "Nadir Shah sacks Delhi.",
    "place": "delhi",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "iran"
+   ]
   },
   {
    "id": "battle-of-colachel",
@@ -1146,7 +1437,12 @@
    "title": "Third battle of Panipat.",
    "place": "panipat",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "deccan",
+    "northwest"
+   ]
   },
   {
    "id": "battle-of-buxar",
@@ -1156,7 +1452,11 @@
    "title": "Battle of Buxar.",
    "place": "buxar",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "east",
+    "ganga"
+   ]
   },
   {
    "id": "gorkha-conquest-of-kathmandu",
@@ -1166,7 +1466,11 @@
    "title": "The Gorkha conquest of the Kathmandu valley.",
    "place": "kathmandu",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "himalaya",
+    "tibetchina"
+   ]
   },
   {
    "id": "fall-of-srirangapatna",
@@ -1176,7 +1480,12 @@
    "title": "Tipu Sultan dies at Srirangapatna; Ranjit Singh takes Lahore.",
    "place": "srirangapatna",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "south",
+    "northwest"
+   ]
   },
   {
    "id": "end-of-the-maratha-wars",
@@ -1186,7 +1495,12 @@
    "title": "The last Anglo-Maratha war ends; the Company dominates India.",
    "place": "pune",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "central",
+    "west"
+   ]
   },
   {
    "id": "treaty-of-yandabo",
@@ -1196,7 +1510,12 @@
    "title": "Treaty of Yandabo: the Company takes Assam.",
    "place": "guwahati",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northeast",
+    "seasia",
+    "east"
+   ]
   },
   {
    "id": "ban-on-sati",
@@ -1206,7 +1525,11 @@
    "title": "Sati is banned in the Bengal Presidency.",
    "place": "calcutta",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "east",
+    "ganga"
+   ]
   },
   {
    "id": "conquest-of-sindh",
@@ -1216,7 +1539,10 @@
    "title": "Sindh is conquered.",
    "place": "hyderabad_sindh",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest"
+   ]
   },
   {
    "id": "treaty-of-amritsar",
@@ -1226,7 +1552,11 @@
    "title": "The Treaty of Amritsar creates the princely state of Jammu and Kashmir.",
    "place": "amritsar",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "himalaya",
+    "northwest"
+   ]
   },
   {
    "id": "phules-girls-school",
@@ -1236,7 +1566,10 @@
    "title": "The Phules open a school for girls in Pune.",
    "place": "pune",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan"
+   ]
   },
   {
    "id": "annexation-of-punjab",
@@ -1246,7 +1579,10 @@
    "title": "Punjab is annexed.",
    "place": "lahore",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest"
+   ]
   },
   {
    "id": "first-passenger-train",
@@ -1256,7 +1592,10 @@
    "title": "The first passenger train runs from Bombay to Thane.",
    "place": "bombay",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west"
+   ]
   },
   {
    "id": "annexation-of-awadh",
@@ -1266,7 +1605,11 @@
    "title": "Awadh is annexed.",
    "place": "lucknow",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "east"
+   ]
   },
   {
    "id": "revolt-of-1857",
@@ -1320,7 +1663,11 @@
    "title": "The Crown takes over from the Company.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "east"
+   ]
   },
   {
    "id": "indian-national-congress-founded",
@@ -1330,7 +1677,13 @@
    "title": "The Indian National Congress is founded in Bombay.",
    "place": "bombay",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "east",
+    "south",
+    "ganga"
+   ]
   },
   {
    "id": "partition-of-bengal-and-swadeshi",
@@ -1340,7 +1693,11 @@
    "title": "The partition of Bengal sparks the swadeshi movement.",
    "place": "calcutta",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "east",
+    "northeast"
+   ]
   },
   {
    "id": "muslim-league-founded",
@@ -1350,7 +1707,11 @@
    "title": "The All-India Muslim League is founded in Dhaka.",
    "place": "dhaka",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "east",
+    "ganga"
+   ]
   },
   {
    "id": "jallianwala-bagh",
@@ -1360,7 +1721,15 @@
    "title": "The Jallianwala Bagh massacre.",
    "place": "amritsar",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "northwest",
+    "ganga",
+    "west",
+    "east",
+    "south",
+    "himalaya"
+   ]
   },
   {
    "id": "salt-march",
@@ -1412,7 +1781,17 @@
    "title": "The Quit India movement begins.",
    "place": "bombay",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "deccan",
+    "ganga",
+    "east",
+    "northeast",
+    "south",
+    "northwest",
+    "seasia"
+   ]
   },
   {
    "id": "bengal-famine",
@@ -1422,7 +1801,15 @@
    "title": "The Bengal famine.",
    "place": "calcutta",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "east",
+    "seasia",
+    "ganga",
+    "northwest",
+    "northeast",
+    "south"
+   ]
   },
   {
    "id": "independence-and-partition",
@@ -1476,7 +1863,17 @@
    "title": "Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent.",
    "place": "hyderabad",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "deccan",
+    "lanka",
+    "seasia",
+    "himalaya",
+    "northwest",
+    "west",
+    "east"
+   ]
   },
   {
    "id": "constitution-of-india",
@@ -1486,7 +1883,15 @@
    "title": "India's Constitution comes into force.",
    "place": "delhi",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "himalaya",
+    "northeast",
+    "deccan",
+    "south",
+    "west"
+   ]
   },
   {
    "id": "states-reorganisation",
@@ -1496,7 +1901,18 @@
    "title": "India's states are reorganised by language.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "deccan",
+    "south",
+    "west",
+    "central",
+    "ganga",
+    "northwest",
+    "east",
+    "northeast",
+    "himalaya"
+   ]
   },
   {
    "id": "india-china-war",
@@ -1506,7 +1922,13 @@
    "title": "War between India and China.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "himalaya",
+    "northeast",
+    "tibetchina",
+    "ganga"
+   ]
   },
   {
    "id": "bangladesh-liberation-war",
@@ -1516,7 +1938,17 @@
    "title": "Bangladesh becomes independent.",
    "place": "dhaka",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "east",
+    "northeast",
+    "ganga",
+    "northwest",
+    "west",
+    "himalaya",
+    "deccan",
+    "lanka"
+   ]
   },
   {
    "id": "the-emergency",
@@ -1526,7 +1958,15 @@
    "title": "The Emergency in India.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "south",
+    "deccan",
+    "east",
+    "northwest"
+   ]
   },
   {
    "id": "sri-lankan-civil-war",
@@ -1536,7 +1976,13 @@
    "title": "Civil war begins in Sri Lanka.",
    "place": "colombo",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "lanka",
+    "south",
+    "ganga",
+    "himalaya"
+   ]
   },
   {
    "id": "economic-reforms-1991",
@@ -1546,7 +1992,13 @@
    "title": "India's economic reforms begin.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "ganga",
+    "deccan",
+    "west",
+    "south"
+   ]
   },
   {
    "id": "nuclear-tests-1998",
@@ -1556,7 +2008,13 @@
    "title": "India and Pakistan test nuclear weapons.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "west",
+    "ganga",
+    "northwest",
+    "deccan"
+   ]
   },
   {
    "id": "kargil-war",
@@ -1566,7 +2024,12 @@
    "title": "The Kargil war.",
    "place": null,
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "himalaya",
+    "northwest",
+    "ganga"
+   ]
   },
   {
    "id": "nepal-becomes-a-republic",
@@ -1576,7 +2039,11 @@
    "title": "Nepal becomes a republic.",
    "place": "kathmandu",
    "batch": 2,
-   "written": false
+   "written": true,
+   "regions": [
+    "himalaya",
+    "ganga"
+   ]
   }
  ]
 }

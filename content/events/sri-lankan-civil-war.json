@@ -1,0 +1,141 @@
+{
+  "id": "sri-lankan-civil-war",
+  "chapter": "ch12",
+  "y": 1983,
+  "when": "July 1983",
+  "title": "Civil war begins in Sri Lanka.",
+  "places": ["colombo", "madras", "delhi"],
+  "regions": ["lanka", "south", "ganga", "himalaya"],
+  "focus": { "year": 1983, "place": "colombo", "zoom": 6 },
+  "summary": "In July 1983, after Tamil militants killed thirteen soldiers near Jaffna, mobs attacked Tamils in Colombo and other parts of Sri Lanka for about a week. Hundreds, perhaps thousands, were killed, and many thousands fled, some to India. These events, remembered as 'Black July', turned years of tension between the Sinhala-majority state and the Tamil minority into a civil war between the government and armed Tamil groups, above all the Liberation Tigers of Tamil Eelam (LTTE). India was drawn in deeply, sending a peacekeeping force from 1987 to 1990. The war lasted until 2009.",
+  "background": [
+    "Sri Lanka (called Ceylon until 1972) became independent in 1948. Most of its people are Sinhala-speaking and mostly Buddhist. The largest minority are Tamils: the Sri Lankan Tamils, who have lived for many centuries in the north and east of the island, and the Tamils of the central hills, whose ancestors were brought from southern India under British rule to work on the tea and coffee plantations. There are also Tamil-speaking Muslims and smaller communities.",
+    "Soon after independence, laws on citizenship in 1948 and 1949 left most of the plantation Tamils without citizenship. Their status was later negotiated between Sri Lanka and India: under agreements of 1964 and 1974, part of them were to go to India and part to receive Sri Lankan citizenship. The process was slow and many remained stateless for decades.",
+    "In 1956 the government of S. W. R. D. Bandaranaike passed the Official Language Act, which made Sinhala the only official language. Tamils protested that this shut them out of government jobs and public life. An agreement in 1957 between Bandaranaike and the Tamil leader S. J. V. Chelvanayakam, offering regional councils and the use of Tamil, was abandoned under pressure. There was serious violence against Tamils in 1958.",
+    "The republican constitution of 1972 gave Buddhism 'the foremost place' and confirmed Sinhala as the official language. In the early 1970s new rules for university admission reduced the share of places for Tamil students from the north. Many young Tamils felt that peaceful politics had failed. In 1976 the main Tamil parties, united as the Tamil United Liberation Front (TULF), adopted the Vaddukoddai Resolution, calling for a separate Tamil state, Tamil Eelam, in the north and east. In the 1977 election the TULF won most seats in the Tamil areas and became the main opposition in Parliament.",
+    "Small armed groups had also formed. The most determined was the Liberation Tigers of Tamil Eelam, founded in 1976 under the leadership of Velupillai Prabhakaran. Others included TELO, EPRLF, EROS and PLOTE. Attacks on police and politicians were met with harsh security laws, such as the Prevention of Terrorism Act of 1979. There was further violence against Tamils in 1977 and 1981. In 1981, during a period of unrest, the Jaffna Public Library, with tens of thousands of books and old manuscripts, was burnt, an act that many Tamils saw as an attack on their culture."
+  ],
+  "story": [
+    {
+      "heading": "The ambush at Thirunelveli",
+      "when": "23 July 1983",
+      "text": [
+        "On the night of 23 July 1983, LTTE fighters ambushed an army patrol at Thirunelveli, near Jaffna, and killed thirteen soldiers. It was the deadliest attack on the army up to that time. The bodies were brought to Colombo for burial, and crowds gathered at the cemetery."
+      ]
+    },
+    {
+      "heading": "Black July",
+      "when": "24–30 July 1983",
+      "text": [
+        "From 24 July, mobs attacked Tamils in Colombo and then in other towns. Houses, shops and factories owned by Tamils were looted and burnt. Many Tamils were beaten and killed. Survivors and later inquiries reported that some of the attackers carried voters' lists and other records that helped them find Tamil homes, which suggested organisation rather than only sudden anger. In many cases the police and armed forces did not stop the violence, and some members took part. At the same time, many Sinhala families hid and protected Tamil neighbours.",
+        "On 25 and 27 July, Tamil prisoners held at Welikada prison in Colombo were attacked by other prisoners, and more than fifty were killed.",
+        "The government's figures put the number of dead at several hundred; Tamil groups and some researchers put it much higher, at up to about three thousand. The exact number is not known. Tens of thousands of Tamils lost their homes, and many were moved to camps and then taken by ship to the north."
+      ]
+    },
+    {
+      "heading": "From riots to war",
+      "when": "1983–1985",
+      "text": [
+        "President J. R. Jayewardene's government blamed leftist parties for the violence and banned some of them. In August 1983 the Sixth Amendment to the Constitution required members of Parliament to take an oath rejecting separatism. The TULF members refused and lost their seats, so the main peaceful Tamil party was removed from Parliament.",
+        "After Black July, thousands of young Tamils joined the militant groups. Many Tamils left the country; some went to the West, and large numbers crossed the Palk Strait to Tamil Nadu, where camps were set up for refugees. Fighting between the security forces and the militants spread in the north and east. Civilians suffered from both sides: from attacks by militants, including on Sinhala and Muslim villages, and from army operations and reprisals against Tamil villages."
+      ]
+    },
+    {
+      "heading": "India's involvement",
+      "when": "1983–1987",
+      "text": [
+        "Black July caused great anger in Tamil Nadu, where people felt close ties of language and culture with Sri Lankan Tamils. Both the state government of M. G. Ramachandran and the opposition DMK supported the Tamil cause. The Indian government under Indira Gandhi, and after 1984 under Rajiv Gandhi, offered to mediate. At the same time, as has since been widely documented, Indian agencies gave training and arms to several Tamil militant groups in camps in India.",
+        "In 1985 India brought the Sri Lankan government and the Tamil groups to talks at Thimphu in Bhutan, but the talks broke down. In 1987 the Sri Lankan army launched a major offensive in the Vadamarachchi area near Jaffna. India sent boats with relief supplies, which were turned back, and on 4 June 1987 Indian air force planes dropped food over the Jaffna peninsula without Sri Lanka's permission."
+      ]
+    },
+    {
+      "heading": "The Indo-Sri Lanka Accord",
+      "when": "29 July 1987",
+      "text": [
+        "On 29 July 1987 Rajiv Gandhi and President Jayewardene signed the Indo-Sri Lanka Accord in Colombo. Sri Lanka agreed to devolve power to elected provincial councils, to join the Northern and Eastern provinces into one unit for the time being, subject to a later vote in the east, and to make Tamil an official language. The Tamil militants were to hand over their weapons. India agreed to guarantee the accord and to send a peacekeeping force. Sri Lanka also agreed to take account of India's security concerns in its foreign relations.",
+        "The Thirteenth Amendment to Sri Lanka's constitution created the provincial councils. The accord was opposed by many Sinhala nationalists, and by the leftist Sinhala movement Janatha Vimukthi Peramuna (JVP), which began a violent uprising in the south of the island. During the signing visit, a Sri Lankan sailor struck Rajiv Gandhi with his rifle butt at a guard of honour."
+      ]
+    },
+    {
+      "heading": "The Indian Peace Keeping Force",
+      "when": "1987–1990",
+      "text": [
+        "The Indian Peace Keeping Force (IPKF) arrived in the north and east in July 1987. The LTTE handed over some weapons but soon refused to go further. By October 1987 the IPKF was at war with the LTTE, first in a hard battle for Jaffna and then in a long counter-insurgency campaign in the jungles of the north and east.",
+        "The IPKF grew to a large force. More than a thousand Indian soldiers were killed. Civilians were killed in the fighting, and Tamil and human rights groups accused the IPKF of abuses, including killings of patients and staff at Jaffna Teaching Hospital in October 1987; Indian authorities disputed some of these accounts.",
+        "In 1989 the new Sri Lankan president, Ranasinghe Premadasa, asked India to withdraw. That year the LTTE killed the TULF leader A. Amirthalingam in Colombo. The last Indian troops left in March 1990, and the war between the Sri Lankan government and the LTTE began again."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "J. R. Jayewardene", "role": "president of Sri Lanka, 1978–1989", "text": "He led the government during Black July and was criticised for its slow response. He opened Sri Lanka's economy in the late 1970s, introduced the presidential constitution of 1978, and signed the Indo-Sri Lanka Accord with Rajiv Gandhi in 1987." },
+    { "name": "Velupillai Prabhakaran", "role": "leader of the LTTE, 1954–2009", "text": "From Valvettithurai in the Jaffna peninsula. He built the LTTE into a disciplined armed organisation that eliminated rival Tamil groups and controlled large areas of the north and east. It used suicide bombers and was banned in India and many other countries. He was killed in the final battle in May 2009." },
+    { "name": "A. Amirthalingam", "role": "leader of the TULF, 1927–1989", "text": "A lawyer and parliamentarian who led the Tamil United Liberation Front and was leader of the opposition from 1977. He lost his seat in 1983 after refusing the oath against separatism, supported the 1987 accord, and was killed by LTTE gunmen in Colombo in 1989." },
+    { "name": "Rajiv Gandhi", "role": "prime minister of India, 1984–1989", "text": "He signed the Indo-Sri Lanka Accord and sent the IPKF. On 21 May 1991, while campaigning at Sriperumbudur near Madras, he was killed by an LTTE suicide bomber." },
+    { "name": "M. G. Ramachandran", "role": "chief minister of Tamil Nadu, 1977–1987", "text": "A film star turned politician, founder of the AIADMK. He gave strong support to the Sri Lankan Tamil cause and to refugees in Tamil Nadu, and at times to the LTTE itself." }
+  ],
+  "aftermath": [
+    "The war that began in 1983 lasted twenty-six years, with several pauses. The LTTE built a de facto state in parts of the north and east, with its own police, courts and navy. It forced the Muslim population out of the Northern Province in 1990, carried out suicide bombings in Colombo and elsewhere, and killed political leaders, including President Premadasa in 1993. The government imposed long blockades on LTTE areas, and both sides were accused of grave abuses against civilians.",
+    "The assassination of Rajiv Gandhi by the LTTE at Sriperumbudur in Tamil Nadu on 21 May 1991 turned Indian opinion against the movement. India banned the LTTE in 1992 and from then on kept away from direct involvement in the war, while supporting a political settlement within a united Sri Lanka.",
+    "A ceasefire arranged with the help of Norway in 2002 raised hopes of peace, and the tsunami of December 2004 brought great suffering to both Tamil and Sinhala coastal communities. But the talks failed. The war resumed in 2006, and in 2009 the army defeated the LTTE in its last stronghold near Mullivaikkal, in the north-east. Prabhakaran and most of the LTTE leadership were killed. A United Nations panel later reported credible allegations of serious violations by both sides in the final months, and estimated that tens of thousands of civilians may have died then; the Sri Lankan government rejected its findings.",
+    "Over the whole war, by most estimates, between about 80,000 and 100,000 people were killed. Hundreds of thousands were displaced, and a large Tamil diaspora formed in India, Europe, Canada and Australia. Many refugees still live in camps in Tamil Nadu.",
+    "The provincial councils created after the 1987 accord still exist, though the joint North-East province was separated again by a court ruling in 2006. How much power the Tamil areas should have, and how the past should be investigated, remain open questions in Sri Lanka and in its relations with India."
+  ],
+  "acrossRegions": [
+    { "r": "lanka", "text": "The war was fought mostly in the north and east, with bombings in Colombo and elsewhere. In the south, the JVP uprising of 1987–89 and its violent suppression cost many lives. In 1988 Indian forces stopped an attempted coup in the Maldives in which mercenaries from a Sri Lankan Tamil group, PLOTE, took part." },
+    { "r": "south", "text": "Tamil Nadu received hundreds of thousands of refugees over the years and was a base for several Tamil militant groups in the 1980s. The state's parties took strong positions on the war, and Rajiv Gandhi was killed on its soil in 1991." },
+    { "r": "ganga", "text": "Policy was made in Delhi, from mediation and support for militant groups under Indira Gandhi to the accord and the IPKF under Rajiv Gandhi, and later to the ban on the LTTE." },
+    { "r": "himalaya", "text": "In 1985 India hosted the first talks between the Sri Lankan government and the Tamil groups at Thimphu in Bhutan. The Tamil side set out four principles there, including recognition of the Tamils as a nation, which shaped later negotiations." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Government records, the text of the Indo-Sri Lanka Accord, parliamentary debates in both countries, and reports of commissions of inquiry, including a Sri Lankan presidential commission on the 1983 violence that reported in 2002." },
+    { "label": "evidence", "text": "Reports by human rights groups, such as the University Teachers for Human Rights (Jaffna) and international organisations, and the 2011 report of the UN Secretary-General's Panel of Experts." },
+    { "label": "evidence", "text": "Memoirs of officials and soldiers, such as J. N. Dixit, India's high commissioner in Colombo, and journalists' accounts." },
+    { "label": "tradition", "text": "Community memory of Black July and of the war among Tamils, Sinhalese and Muslims, kept in commemorations, literature and diaspora organisations; each community remembers different events most strongly." },
+    { "label": "debated", "text": "The number killed in July 1983 and in the final months of the war, how far the 1983 riots were organised, and the record of the IPKF." }
+  ],
+  "debates": [
+    "Was the violence of July 1983 a spontaneous reaction to the Thirunelveli ambush, or was it planned and organised by people linked to the government?",
+    "Was India's support for Tamil militant groups in the early 1980s a mistake that made the war worse, or a way to gain influence over a settlement?",
+    "Could the 1987 accord have brought peace if it had been carried out differently, and was sending the IPKF the right decision?",
+    "How many civilians died in the final phase of the war in 2009, and who was responsible?"
+  ],
+  "timeline": [
+    { "y": 1948, "when": "February 1948", "text": "Ceylon becomes independent; citizenship laws soon leave most plantation Tamils stateless." },
+    { "y": 1956, "when": "1956", "text": "The Official Language Act makes Sinhala the only official language." },
+    { "y": 1972, "when": "1972", "text": "Ceylon becomes the Republic of Sri Lanka with a new constitution." },
+    { "y": 1976, "when": "1976", "text": "The Vaddukoddai Resolution calls for Tamil Eelam; the LTTE is founded." },
+    { "y": 1981, "when": "1981", "text": "The Jaffna Public Library is burnt." },
+    { "y": 1983, "when": "23 July 1983", "text": "LTTE fighters kill thirteen soldiers near Jaffna." },
+    { "y": 1983, "when": "24–30 July 1983", "text": "Black July: anti-Tamil violence in Colombo and elsewhere." },
+    { "y": 1985, "when": "1985", "text": "Talks at Thimphu, Bhutan, break down." },
+    { "y": 1987, "when": "29 July 1987", "text": "The Indo-Sri Lanka Accord is signed; the IPKF arrives." },
+    { "y": 1987, "when": "October 1987", "text": "Fighting begins between the IPKF and the LTTE." },
+    { "y": 1990, "when": "March 1990", "text": "The last Indian troops leave Sri Lanka." },
+    { "y": 1991, "when": "21 May 1991", "text": "Rajiv Gandhi is killed by an LTTE suicide bomber in Tamil Nadu." },
+    { "y": 2002, "when": "2002", "text": "A ceasefire is arranged with Norway's help." },
+    { "y": 2009, "when": "May 2009", "text": "The LTTE is defeated and the war ends." }
+  ],
+  "goSee": [
+    { "name": "Jaffna Public Library", "text": "Rebuilt after it was burnt in 1981, and reopened in the early 2000s." },
+    { "name": "IPKF Memorial, Sri Jayawardenepura Kotte", "text": "A memorial near Colombo to the Indian soldiers who died in Sri Lanka in 1987–90." },
+    { "name": "Rajiv Gandhi Memorial, Sriperumbudur", "text": "A memorial at the place near Chennai where Rajiv Gandhi was killed in 1991." },
+    { "name": "National War Memorial, New Delhi", "place": "delhi", "text": "India's memorial to soldiers killed since independence, including those of the IPKF." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "K. M. de Silva, A History of Sri Lanka (1981; later editions)" },
+    { "level": "start", "text": "Nira Wickramasinghe, Sri Lanka in the Modern Age: A History (2014)" },
+    { "level": "deeper", "text": "A. Jeyaratnam Wilson, Sri Lankan Tamil Nationalism: Its Origins and Development in the Nineteenth and Twentieth Centuries (2000)" },
+    { "level": "deeper", "text": "Rajan Hoole and others, The Broken Palmyra: The Tamil Crisis in Sri Lanka, an Inside Account (1990)" },
+    { "level": "deeper", "text": "Gordon Weiss, The Cage: The Fight for Sri Lanka and the Last Days of the Tamil Tigers (2011)" },
+    { "level": "primary", "text": "J. N. Dixit, Assignment Colombo (1998), the memoir of India's high commissioner" }
+  ],
+  "related": ["independence-and-partition", "bangladesh-liberation-war", "economic-reforms-1991"],
+  "sources": [
+    { "title": "Sri Lanka (Encyclopaedia Britannica)", "url": "https://www.britannica.com/place/Sri-Lanka", "unverified": true },
+    { "title": "University Teachers for Human Rights (Jaffna)", "url": "https://www.uthr.org/", "unverified": true },
+    { "title": "Sri Lankan civil war (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war", "unverified": true },
+    { "title": "Black July (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Black_July", "unverified": true },
+    { "title": "Indo-Sri Lanka Accord (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indo-Sri_Lanka_Accord", "unverified": true },
+    { "title": "Indian Peace Keeping Force (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force", "unverified": true }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "razia-sultan",
+  "chapter": "ch07",
+  "y": 1236,
+  "when": "1236",
+  "title": "Razia becomes sultan of Delhi.",
+  "places": [
+    "delhi",
+    "mehrauli",
+    "lahore",
+    "multan"
+  ],
+  "regions": [
+    "ganga",
+    "northwest"
+  ],
+  "focus": {
+    "year": 1236,
+    "place": "delhi",
+    "zoom": 6
+  },
+  "summary": "In 1236, a few months after the death of Sultan Iltutmish, his daughter Razia took the throne of Delhi with the support of the city's people and some of its nobles. She is the only woman to have ruled the Delhi Sultanate. For nearly four years she governed in her own name, held court openly, rode at the head of her armies and struck coins as sultan. Powerful Turkish nobles resented her and her trusted officers, and in 1240 a rebellion removed her. She was killed later that year while trying to win back her throne.",
+  "background": [
+    "The Delhi Sultanate was still young in the 1230s. It had begun in 1206, when Qutb-ud-din Aibak, a general of Muhammad of Ghor, took power in the conquered lands of northern India. Aibak died in 1210, and his son-in-law Iltutmish, who like Aibak had begun his career as a slave soldier, became sultan in 1211.",
+    "Iltutmish spent his reign holding the young state together. He defeated rival Turkish commanders in Punjab and Sindh, brought Bengal back under Delhi's control, and kept out of the path of the Mongol armies of Chinggis Khan, which reached the Indus in 1221 while pursuing the prince of Khwarazm. In 1229 he received a robe of investiture from the Abbasid caliph in Baghdad, which gave his rule religious recognition. He introduced silver and copper coins, the tanka and the jital, that became the standard money of the sultanate. He also completed the Qutb Minar, which Aibak had begun, and was buried in a tomb beside it at Mehrauli.",
+    "Around Iltutmish stood a powerful group of Turkish officers, most of them former slaves of his own household. Later historians, especially Ziauddin Barani writing over a century afterwards, called them 'the Forty' (chihalgani). Whether they were a formal body of exactly forty is uncertain, but they held the great offices and provinces and expected a say in who would rule.",
+    "Iltutmish's eldest son, Nasir-ud-din Mahmud, who had governed Bengal, died in 1229. According to the historian Minhaj-i Siraj, who lived in Delhi at the time, Iltutmish then chose his daughter Razia as his heir. Minhaj writes that she had managed affairs in Delhi while her father was away on campaign, and that he judged his surviving sons unfit to rule. Some of the nobles were unhappy with this choice, and when Iltutmish died in April 1236 they placed one of his sons, Rukn-ud-din Firuz, on the throne instead."
+  ],
+  "story": [
+    {
+      "heading": "The short reign of Rukn-ud-din",
+      "when": "April–November 1236",
+      "text": [
+        "Rukn-ud-din Firuz had been governor of Badaun and Lahore, but as sultan he showed little interest in government. Minhaj describes him as a pleasure-loving young man who spent the treasury freely. Real power was in the hands of his mother, Shah Turkan, a former slave woman of Iltutmish's household, who used it to settle old scores in the royal palace.",
+        "Within a few months, governors in several provinces rose against the new sultan. Rukn-ud-din marched out of Delhi to deal with them, leaving the capital open. Shah Turkan is said to have plotted against Razia while he was away."
+      ]
+    },
+    {
+      "heading": "The people of Delhi choose Razia",
+      "when": "November 1236",
+      "text": [
+        "According to the accounts, Razia appealed directly to the people of Delhi when they were gathered for Friday prayers, reminding them of her father's wishes and of the wrongs of Shah Turkan. The crowd rose in her support and attacked the palace. Shah Turkan was seized, and when Rukn-ud-din returned to the city he was captured and put to death. Razia was placed on the throne in November 1236.",
+        "Her accession was unusual. It was not arranged only by the great nobles, as most successions in the sultanate were, but was carried by the support of the city's people and the troops in the capital. Some nobles accepted her, while others held back.",
+        "Minhaj says that the people of Delhi agreed to her rule, and that the officers of the army in the capital took the oath of allegiance to her."
+      ]
+    },
+    {
+      "heading": "Securing the throne",
+      "when": "1237",
+      "text": [
+        "Razia's first challenge came from a group of provincial governors who had refused to accept her and marched on Delhi. She did not have the strength to defeat them all in battle, so she worked to divide them, winning some over with offers and turning them against the others. The alliance broke up; some of its leaders fled and were killed, and others submitted.",
+        "Having survived this test, Razia appointed her own men to key posts and confirmed others in their provinces. Minhaj, who served under her as head of a college in Delhi, says that the kingdom became calm and that her authority was accepted from Bengal to the Indus.",
+        "Razia also faced trouble inside Delhi itself. In 1237 a group of armed followers of an Ismaili preacher, whom Minhaj calls Qaramita, attacked the great mosque of Delhi during Friday prayers. The attack was put down by troops and armed citizens. Minhaj, who lived through these events, records it as one of the notable events of her reign."
+      ]
+    },
+    {
+      "heading": "A sultan in public",
+      "when": "1237–1239",
+      "text": [
+        "Razia governed openly. Minhaj writes that she put aside the clothing of women, came out from behind the screen, and wore a tunic and a cap like a man. She held court in public and rode out on an elephant at the head of her army, so that people could see her. Her coins named her as sultan and as the daughter of Iltutmish.",
+        "She also tried to build a circle of officers loyal to herself, not to the old Turkish nobles. Most famously, she gave the post of master of the stables to Jamal-ud-din Yaqut, an Abyssinian (Habshi) officer. Minhaj says that the Turkish nobles took offence at the favour shown to him. Later writers turned this into a romantic story; there is no evidence for it in the earliest account."
+      ]
+    },
+    {
+      "heading": "Revolts in the Punjab",
+      "when": "1238–1240",
+      "text": [
+        "In 1238 the governor of Lahore, Kabir Khan Ayaz, rebelled. Razia led her army north, and he submitted. Lahore and the Punjab were frontier lands, exposed to Mongol raids from across the Indus, and their governors had large armies of their own.",
+        "In 1240 a more serious rising began at Tabarhindh (today's Bathinda), where the governor Malik Ikhtiyar-ud-din Altunia rebelled with the secret support of nobles in Delhi. Razia marched against him with Yaqut at her side. On the way, the nobles in her own army turned against her. Yaqut was killed, and Razia was taken prisoner and handed over to Altunia."
+      ]
+    },
+    {
+      "heading": "The last campaign",
+      "when": "1240",
+      "text": [
+        "In Delhi the nobles placed Razia's half-brother, Muiz-ud-din Bahram Shah, on the throne. Altunia, who had hoped for a share of power, was left out of the new arrangement. He changed sides: he married Razia, and together they raised an army and marched on Delhi to restore her.",
+        "Bahram Shah's forces defeated them in battle. Razia and Altunia fled, and in October 1240 they were killed near Kaithal, in today's Haryana. Minhaj writes that they were killed after their own troops had deserted them; later writers tell different stories about who killed them and how. Razia had ruled for about three and a half years.",
+        "Her fall did not come from a defeat by a foreign enemy or a rival king. It came from the turning of the nobles in her own camp, the same men whose support any sultan of the time needed to govern the provinces and command the armies."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Razia (Raziyya, Raziyat-ud-din)",
+      "role": "sultan of Delhi, 1236–1240",
+      "text": "Daughter of Iltutmish and the only woman to rule the Delhi Sultanate. She took the throne with the support of the people of Delhi, governed in public, led her own armies and struck coins as sultan, before a revolt of the Turkish nobles brought her down."
+    },
+    {
+      "name": "Iltutmish",
+      "role": "sultan of Delhi, 1211–1236",
+      "text": "Razia's father, a former slave soldier who became sultan and made the young Delhi Sultanate stable. According to Minhaj, he chose Razia as his heir after his eldest son died."
+    },
+    {
+      "name": "Jamal-ud-din Yaqut",
+      "role": "master of the stables under Razia",
+      "text": "An Abyssinian (Habshi) officer whom Razia raised to high office. The Turkish nobles resented his rise. He was killed in 1240 when Razia's army turned against her on the march to Tabarhindh."
+    },
+    {
+      "name": "Malik Altunia",
+      "role": "governor of Tabarhindh",
+      "text": "A Turkish noble who rebelled against Razia in 1240 and took her prisoner, then married her and fought to restore her to the throne. Both were killed in October 1240."
+    },
+    {
+      "name": "Minhaj-i Siraj Juzjani",
+      "role": "historian, c. 1193–after 1260",
+      "text": "A scholar and judge from Afghanistan who came to Delhi and wrote the Tabaqat-i Nasiri around 1260. He knew Razia's court and is our main source for her reign."
+    }
+  ],
+  "aftermath": [
+    "After Razia's fall, the Turkish nobles kept their hold on power. Three weak sultans followed in six years, and the throne was often a prize in their struggles. During this time, in 1241, a Mongol army captured and sacked Lahore, showing how dangerous the divisions in Delhi were for the frontier.",
+    "In 1246 Iltutmish's youngest son, Nasir-ud-din Mahmud, became sultan, but the real power lay with his minister, Ghiyas-ud-din Balban, one of the old Turkish officers. Balban became sultan himself in 1266. He broke the power of the remaining nobles, insisted on the dignity of the throne and kept the Mongols at bay. In 1290 the Khaljis replaced his family, and the sultanate entered a new phase under [[event:siege-of-chittor-1303|Alauddin Khalji]].",
+    "No other woman ruled the Delhi Sultanate. But Razia was not the last woman to hold power in medieval India. In the south, Rudramadevi ruled the Kakatiya kingdom from Warangal for several decades in the later thirteenth century, and many queens governed as regents in other kingdoms.",
+    "Razia's reign also showed the importance of the city of Delhi itself. Its people, soldiers, merchants and religious scholars had helped to make a sultan, which happened rarely. Later sultans took care to keep the support of the capital, and the struggle between the throne and the great nobles became a recurring theme in the history of the sultanate for the rest of the century.",
+    "Razia's memory grew over time. Later chroniclers, including Ibn Battuta, who came to Delhi a century later, told her story, sometimes with new details. In modern times she has become the subject of novels, films and television serials, often built around the story of Yaqut. Her place of burial is uncertain: a tomb in Old Delhi is traditionally called hers, and places near Kaithal and in Rajasthan also claim her."
+  ],
+  "acrossRegions": [
+    {
+      "r": "ganga",
+      "text": "Delhi was the centre of the struggle. Razia's power rested on the people of the city and the troops in the capital, while the nobles held the provinces of the Ganga plain, such as Badaun and Awadh."
+    },
+    {
+      "r": "northwest",
+      "text": "The governors of Lahore, Multan and Tabarhindh held the frontier against the Mongols. Their revolts in 1238 and 1240 decided Razia's fate, and in 1241 a Mongol army sacked Lahore."
+    },
+    {
+      "r": "east",
+      "text": "Bengal, brought under Delhi by Iltutmish, accepted Razia's rule, according to Minhaj, but its governors were often close to independent."
+    },
+    {
+      "r": "deccan",
+      "text": "The Delhi Sultanate had not yet reached the Deccan. In the Telugu country, the Kakatiya kingdom of Warangal would soon be ruled by another woman, Rudramadevi."
+    },
+    {
+      "r": "centralasia",
+      "text": "The Mongol empire was expanding across Central Asia and Iran. Its armies raided Punjab and Sindh in these years, and the threat shaped politics in Delhi."
+    },
+    {
+      "r": "northeast",
+      "text": "In the same decade, the [[event:ahom-kingdom-founded|Ahoms]] were settling in the upper Brahmaputra valley, beyond the reach of Delhi."
+    }
+  ],
+  "howWeKnow": [
+    {
+      "label": "evidence",
+      "text": "The Tabaqat-i Nasiri of Minhaj-i Siraj Juzjani, written around 1260 by a scholar who lived in Delhi during Razia's reign and served at her court."
+    },
+    {
+      "label": "evidence",
+      "text": "Razia's silver and copper coins, which name her as sultan and as the daughter of Iltutmish."
+    },
+    {
+      "label": "tradition",
+      "text": "Later accounts, including those of Isami in the fourteenth century and Ibn Battuta, which add details about her appeal to the people, her relationship with Yaqut and her death."
+    },
+    {
+      "label": "tradition",
+      "text": "The tombs in Old Delhi and elsewhere that local tradition identifies as Razia's."
+    },
+    {
+      "label": "debated",
+      "text": "Why the nobles turned against her: because she was a woman, because she promoted outsiders like Yaqut, or because she tried to make the throne stronger than they wished."
+    }
+  ],
+  "debates": [
+    "Was Razia's fall mainly due to her being a woman, or to the nobles' fear of a strong ruler who chose her own officers?",
+    "What was the nature of Razia's relationship with Yaqut? The earliest source speaks only of royal favour; the romantic story appears later.",
+    "Did 'the Forty' exist as a formal group in Iltutmish's time, or did later historians give that name to a looser circle of nobles?",
+    "Where is Razia buried: in Old Delhi, near Kaithal, or elsewhere?"
+  ],
+  "timeline": [
+    {
+      "y": 1206,
+      "when": "1206",
+      "text": "Qutb-ud-din Aibak begins the Delhi Sultanate."
+    },
+    {
+      "y": 1211,
+      "when": "1211",
+      "text": "Iltutmish becomes sultan."
+    },
+    {
+      "y": 1229,
+      "when": "1229",
+      "text": "Iltutmish's eldest son dies; Iltutmish chooses Razia as heir, according to Minhaj."
+    },
+    {
+      "y": 1236,
+      "when": "April 1236",
+      "text": "Iltutmish dies; Rukn-ud-din Firuz is placed on the throne."
+    },
+    {
+      "y": 1236,
+      "when": "November 1236",
+      "text": "The people of Delhi rise in support of Razia, who becomes sultan."
+    },
+    {
+      "y": 1238,
+      "when": "1238",
+      "text": "Razia puts down a revolt by the governor of Lahore."
+    },
+    {
+      "y": 1240,
+      "when": "1240",
+      "text": "Altunia rebels at Tabarhindh; Yaqut is killed and Razia is captured."
+    },
+    {
+      "y": 1240,
+      "when": "October 1240",
+      "text": "Razia and Altunia are killed near Kaithal after a failed march on Delhi."
+    },
+    {
+      "y": 1241,
+      "when": "1241",
+      "text": "A Mongol army sacks Lahore."
+    },
+    {
+      "y": 1266,
+      "when": "1266",
+      "text": "Balban becomes sultan and breaks the power of the old nobles."
+    }
+  ],
+  "goSee": [
+    {
+      "name": "Qutb Minar complex (Mehrauli, Delhi)",
+      "place": "mehrauli",
+      "text": "The Qutb Minar, completed under Iltutmish, and Iltutmish's own tomb, beside the earlier iron pillar."
+    },
+    {
+      "name": "Sultan Ghari (Delhi)",
+      "place": "delhi",
+      "text": "The tomb that Iltutmish built for his eldest son, Nasir-ud-din Mahmud, near Vasant Kunj."
+    },
+    {
+      "name": "Tomb traditionally called Razia's (Bulbul-i-Khana, Old Delhi)",
+      "place": "delhi",
+      "text": "A simple grave in the lanes near Turkman Gate that local tradition holds to be Razia's."
+    },
+    {
+      "name": "National Museum, New Delhi",
+      "place": "delhi",
+      "text": "Coins of the early Delhi Sultanate, including the silver tanka introduced under Iltutmish."
+    }
+  ],
+  "readNext": [
+    {
+      "level": "start",
+      "text": "Abraham Eraly, The Age of Wrath: A History of the Delhi Sultanate (2014)"
+    },
+    {
+      "level": "start",
+      "text": "Rafiq Zakaria, Razia: Queen of India (1966)"
+    },
+    {
+      "level": "deeper",
+      "text": "Peter Jackson, The Delhi Sultanate: A Political and Military History (1999)"
+    },
+    {
+      "level": "deeper",
+      "text": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part I (1997)"
+    },
+    {
+      "level": "primary",
+      "text": "Minhaj-i Siraj Juzjani, Tabakat-i-Nasiri, translated by H. G. Raverty (1873–1881)"
+    }
+  ],
+  "related": [
+    "delhi-sultanate-begins",
+    "battles-of-tarain",
+    "siege-of-chittor-1303",
+    "ahom-kingdom-founded"
+  ],
+  "sources": [
+    {
+      "title": "Iltutmish (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/biography/Iltutmish",
+      "unverified": true
+    },
+    {
+      "title": "Delhi sultanate (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/place/Delhi-sultanate",
+      "unverified": true
+    },
+    {
+      "title": "Razia Sultana (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Razia_Sultana",
+      "unverified": true
+    },
+    {
+      "title": "Iltutmish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iltutmish",
+      "unverified": true
+    },
+    {
+      "title": "Tabaqat-i Nasiri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tabaqat-i_Nasiri",
+      "unverified": true
+    }
+  ]
+}

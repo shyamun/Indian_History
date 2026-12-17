@@ -1,0 +1,325 @@
+{
+  "id": "bahmani-sultanate-founded",
+  "chapter": "ch07",
+  "y": 1347,
+  "when": "1347",
+  "title": "The Bahmani Sultanate is founded.",
+  "places": [
+    "gulbarga",
+    "devagiri",
+    "bidar",
+    "delhi",
+    "hampi",
+    "warangal",
+    "goa",
+    "bijapur",
+    "golconda",
+    "ahmednagar"
+  ],
+  "regions": [
+    "deccan"
+  ],
+  "focus": {
+    "year": 1347,
+    "place": "gulbarga",
+    "zoom": 6
+  },
+  "summary": "In August 1347 officers of the Delhi Sultanate in the Deccan, who had rebelled against Sultan Muhammad bin Tughlaq, proclaimed one of their leaders, Hasan, as their sultan. Taking the title Alauddin Hasan Bahman Shah, he founded the Bahmani Sultanate and made Gulbarga his capital. For the next century and a half the Bahmanis ruled most of the Deccan between the Vindhya hills and the Krishna river, fought long wars with Vijayanagara, and drew scholars and soldiers from Iran and Central Asia. By the early sixteenth century the sultanate had broken into five Deccan sultanates that shaped the region for two centuries more.",
+  "background": [
+    "By the 1320s the Delhi Sultanate had conquered most of the Deccan. After [[event:malik-kafur-in-the-south|Malik Kafur's campaigns]], the Yadava kingdom of Devagiri was annexed in 1318, and in 1323 Ulugh Khan, the future Sultan Muhammad bin Tughlaq, took Warangal and ended the Kakatiya kingdom. Delhi's governors now ruled lands far from the capital.",
+    "Muhammad bin Tughlaq, who became sultan in 1325, wanted to rule this vast empire from a more central place. Around 1327 he made Devagiri, renamed Daulatabad, a second capital and ordered many people of Delhi, including officials, scholars and Sufis, to move there. Many later returned to Delhi, but a community of northern Muslims settled in the Deccan, among them soldiers, administrators and religious teachers.",
+    "Muhammad bin Tughlaq's reign was full of bold experiments and failures, including a token currency of copper and brass that was widely forged. From the 1330s, revolts broke out across his empire. In the south, the governor of Ma'bar declared the Madurai Sultanate in 1335, and in 1336 [[event:founding-of-vijayanagara|Vijayanagara]] was founded by Harihara and Bukka. Telugu chiefs drove out Delhi's officers from much of the eastern Deccan.",
+    "The Deccan plateau that these officers held was a land of black-soil plains, dry uplands and river valleys, where speakers of Marathi, Kannada and Telugu lived side by side. Local landholders and village headmen managed the countryside, and any ruler, from Delhi or elsewhere, needed their cooperation to collect revenue.",
+    "In the western Deccan, the sultan relied on officers called amiran-i sada, 'commanders of a hundred', who collected revenue and kept order in groups of villages. Many were Afghans, Turks and other soldiers who had come south from the north. In the 1340s the sultan tried to tighten control over them, and after harsh treatment of such officers elsewhere, those of the Deccan feared for their lives."
+  ],
+  "story": [
+    {
+      "heading": "The revolt of the centurions",
+      "when": "1345",
+      "text": [
+        "In 1345 Muhammad bin Tughlaq ordered the commanders of the Deccan to come to him. Fearing that they would be punished, they rebelled on the way, returned to Daulatabad and seized the fort and its treasury. They chose one of their number, an Afghan officer named Ismail Mukh, as their leader, and proclaimed him sultan with the title Nasir-ud-din Ismail Shah.",
+        "Among the rebel leaders was Hasan, an officer who had served in the Deccan for years. He was given the title Zafar Khan and became one of the most important commanders of the new state."
+      ]
+    },
+    {
+      "heading": "Muhammad bin Tughlaq strikes back",
+      "when": "1345–1346",
+      "text": [
+        "The sultan marched south himself, defeated the rebels in the field and besieged Daulatabad. Some rebels held out in the fort, while Hasan and others withdrew to the area around Gulbarga to gather forces.",
+        "Then news came of a serious revolt in Gujarat, led by an officer named Taghi. Muhammad bin Tughlaq left the Deccan to deal with it, leaving his commanders to finish the siege. He never returned. For the rest of his reign he was occupied with revolts in Gujarat and Sindh, and he died in Sindh in 1351."
+      ]
+    },
+    {
+      "heading": "Victory near Bidar",
+      "when": "1347",
+      "text": [
+        "With the sultan gone, Hasan moved against the Tughlaq forces left in the Deccan. In 1347 he defeated the royal army in a battle near Bidar, where its commander, Imad-ul-Mulk, was killed. The Tughlaq troops around Daulatabad withdrew to the north, and the siege of the fort was lifted.",
+        "Hasan's victory made him the real leader of the rebels. Ismail Mukh, who was older and had less support among the soldiers, agreed to step aside.",
+        "Historians point out that the rebels' success owed much to timing. Muhammad bin Tughlaq faced revolts on many sides and could not keep a large army in the Deccan for long, while local chiefs had little reason to support a distant sultan against officers who lived among them."
+      ]
+    },
+    {
+      "heading": "A new sultan",
+      "when": "3 August 1347",
+      "text": [
+        "On 3 August 1347 Hasan was proclaimed sultan with the title Alauddin Hasan Bahman Shah. The name of the new dynasty, Bahmani, comes from this title. Hasan claimed descent from Bahman, a king of ancient Iran in Persian legend, which linked his family to the prestige of Persian kingship.",
+        "The sixteenth-century historian Firishta tells another story: that as a young man in Delhi, Hasan had worked for a Brahmin astrologer named Gangu, who foretold that he would become king, and that he took the name Hasan Gangu in his honour. Modern historians generally treat this as a later tale; the name Gangu does not appear on Hasan's own coins or inscriptions."
+      ]
+    },
+    {
+      "heading": "Gulbarga, the first capital",
+      "when": "1347–1358",
+      "text": [
+        "Bahman Shah chose Gulbarga, in the black-soil plains of the northern Karnataka plateau, as his capital and named it Ahsanabad. It lay further from Delhi than Daulatabad, closer to the rich lands between the Krishna and Tungabhadra rivers, and closer to the new rival, Vijayanagara.",
+        "He divided the kingdom into four large provinces, called tarafs, centred on Gulbarga, Daulatabad, Berar and Bidar, each under a governor. He won over local chiefs, including Maratha and Telugu landholders, who kept their lands in return for service and tribute. By his death in February 1358, the Bahmani kingdom stretched roughly from Berar in the north to the Krishna river in the south.",
+        "The new court used Persian for government, and coins struck in the name of the new sultan announced that the Deccan no longer belonged to Delhi. Much of the work of collecting revenue in the villages, however, stayed with local officials and accountants, a practice that continued under the later Deccan sultanates.",
+        "Sufis of the Chishti order, some of whom had come south when Daulatabad became a capital, were honoured by the new rulers. Their shrines, such as those at Khuldabad near Daulatabad, became places of pilgrimage and lent religious prestige to the young state."
+      ]
+    },
+    {
+      "heading": "Rivalry with Vijayanagara",
+      "when": "from the 1350s",
+      "text": [
+        "The Bahmanis and Vijayanagara soon came into conflict over the Raichur doab, the fertile land between the Krishna and the Tungabhadra, and over the ports of the western coast and the horse trade that came through them. Under Bahman Shah's son Muhammad Shah I (r. 1358–1375), the two states fought a bitter war in the 1360s, with great loss of life among soldiers and civilians on both sides.",
+        "These wars, renewed again and again over the next two centuries, were fought over land, revenue, ports and prestige. Both sides made alliances across religious lines when it suited them, employed soldiers of every background, and borrowed ideas of court culture, dress and architecture from each other.",
+        "The wars also changed how armies fought. Both sides came to rely on cavalry mounted on horses imported by sea, and some historians think that gunpowder weapons were first used in the Deccan in these conflicts, though this is debated."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Alauddin Hasan Bahman Shah",
+      "role": "first Bahmani sultan, 1347–1358",
+      "text": "An officer of the Delhi Sultanate in the Deccan who led the rebels to victory over Muhammad bin Tughlaq's forces. He was proclaimed sultan in 1347, made Gulbarga his capital and organised the kingdom into four provinces."
+    },
+    {
+      "name": "Muhammad bin Tughlaq",
+      "role": "sultan of Delhi, 1325–1351",
+      "text": "The ruler whose transfer of officials and people to Daulatabad created a strong northern community in the Deccan, and whose attempts to control its officers led to the revolt that founded the Bahmani Sultanate."
+    },
+    {
+      "name": "Ismail Mukh",
+      "role": "rebel leader, proclaimed sultan in 1345",
+      "text": "An Afghan officer chosen as the first leader of the Deccan rebels, with the title Nasir-ud-din Ismail Shah. He stepped aside in favour of Hasan in 1347."
+    },
+    {
+      "name": "Mahmud Gawan",
+      "role": "chief minister, died 1481",
+      "text": "A merchant and scholar from Gilan in Iran who became the leading minister of the Bahmanis. He reformed the administration, took Goa in 1472 and built a great college at Bidar. He was executed in 1481 on a charge of treason that is widely thought to have been false."
+    },
+    {
+      "name": "Gesu Daraz (Bande Nawaz)",
+      "role": "Sufi master, died 1422",
+      "text": "A Chishti Sufi from Delhi who settled at Gulbarga around 1400. His shrine there is still visited by many thousands of people of all faiths every year."
+    }
+  ],
+  "aftermath": [
+    "The Bahmani Sultanate lasted, in name at least, for about 180 years. Around 1425 Sultan Ahmad Shah I moved the capital from Gulbarga to Bidar, a stronger and healthier site on a high plateau. Under Mahmud Gawan in the 1460s and 1470s, the kingdom reached its greatest extent, from the Konkan coast and Goa in the west to the Telugu coastal lands in the east.",
+    "The Bahmani court drew people from far away. Scholars, merchants, soldiers and Sufis came from Iran, Iraq and Central Asia; they were called Afaqis or 'westerners'. They often clashed with the Deccanis, the descendants of earlier settlers from the north and local converts, and the rivalry between the two groups weakened the state. The Russian merchant Afanasy Nikitin, from Tver, lived in Bidar around 1469–1472 and described its court and markets.",
+    "After Mahmud Gawan's execution in 1481, provincial governors became more and more independent. By the early sixteenth century five successor states had emerged: the Adil Shahis of Bijapur, the Nizam Shahis of Ahmadnagar, the Qutb Shahis of Golconda, the Imad Shahis of Berar and the Barid Shahis of Bidar. The last Bahmani sultans had no real power, and the line ended in the late 1520s.",
+    "Bahmani buildings mark a new style in the Deccan. The great mosque at Gulbarga, the fort and college at Bidar and the tombs of Ashtur blend Persian forms with local stonework and decoration, and they influenced the architecture of the Deccan sultanates that followed.",
+    "The Deccan sultanates continued the Bahmani legacy: a court culture that mixed Persian, Turkish, Arab and local traditions, the growth of the Dakhni language, and long rivalry with Vijayanagara. In 1565 four of them joined to defeat Vijayanagara at the [[event:battle-of-talikota|battle of Talikota]]. They remained powerful until the Mughals absorbed them in the seventeenth century."
+  ],
+  "acrossRegions": [
+    {
+      "r": "deccan",
+      "text": "The Bahmanis ruled the western and central Deccan from Gulbarga and later Bidar, with Daulatabad and Berar as major provinces. They brought together northern settlers, local Maratha, Kannada and Telugu chiefs, and newcomers from abroad."
+    },
+    {
+      "r": "south",
+      "text": "Vijayanagara, founded in 1336, became the Bahmanis' great rival. Their wars over the Raichur doab between the Krishna and Tungabhadra rivers went on for two centuries."
+    },
+    {
+      "r": "ganga",
+      "text": "Delhi lost the Deccan for good. Muhammad bin Tughlaq was drawn away by revolts in Gujarat and Sindh, and his successors never tried seriously to win it back."
+    },
+    {
+      "r": "west",
+      "text": "The Konkan ports, such as Chaul and Dabhol, and later Goa, linked the Bahmanis to the Arabian Sea. Through them came warhorses, merchants and newcomers from the Persian Gulf."
+    },
+    {
+      "r": "east",
+      "text": "In the fifteenth century the Gajapati kings of Odisha fought the Bahmanis for control of the coastal Telugu lands."
+    },
+    {
+      "r": "iran",
+      "text": "Persian was the language of the Bahmani court. Scholars, poets and administrators came from Iran, among them Mahmud Gawan, and the Bahmanis sought the friendship of rulers and religious teachers there."
+    }
+  ],
+  "howWeKnow": [
+    {
+      "label": "evidence",
+      "text": "Ziauddin Barani's Tarikh-i Firoz Shahi and Isami's Futuh-us-Salatin, written in the fourteenth century; Isami wrote his history at the Bahmani court and dedicated it to Bahman Shah."
+    },
+    {
+      "label": "evidence",
+      "text": "Bahmani coins and inscriptions, and buildings such as the Gulbarga fort and its great mosque, the Bidar fort and Mahmud Gawan's college."
+    },
+    {
+      "label": "evidence",
+      "text": "The account of Afanasy Nikitin, a Russian merchant who lived in Bidar around 1469–1472."
+    },
+    {
+      "label": "tradition",
+      "text": "Firishta's history, written around 1600 at Bijapur, which tells the story of Hasan and the Brahmin Gangu and much else about the Bahmanis; it is detailed but written more than two centuries later."
+    },
+    {
+      "label": "debated",
+      "text": "Hasan's family background, the origin of the name Bahman, and the scale of the early wars with Vijayanagara as described by later writers."
+    }
+  ],
+  "debates": [
+    "Who was Hasan Bahman Shah? Was he descended from Persian kings, as he claimed, or a soldier of humble origin, as Firishta's story suggests?",
+    "Was the revolt of 1345–47 mainly a reaction to Muhammad bin Tughlaq's harsh policies, or a sign that the Deccan could not be ruled from Delhi?",
+    "Were the wars between the Bahmanis and Vijayanagara mainly about religion, as some later writers presented them, or about land, revenue and trade?",
+    "Did the rivalry between Deccanis and Afaqis cause the break-up of the sultanate, or did the size of the kingdom make break-up likely in any case?"
+  ],
+  "timeline": [
+    {
+      "y": 1323,
+      "when": "1323",
+      "text": "Warangal falls to Ulugh Khan; most of the Deccan is under Delhi."
+    },
+    {
+      "y": 1327,
+      "when": "c. 1327",
+      "text": "Muhammad bin Tughlaq makes Daulatabad a second capital."
+    },
+    {
+      "y": 1336,
+      "when": "1336",
+      "text": "Vijayanagara is founded."
+    },
+    {
+      "y": 1345,
+      "when": "1345",
+      "text": "The commanders of the Deccan rebel and proclaim Ismail Mukh sultan at Daulatabad."
+    },
+    {
+      "y": 1347,
+      "when": "1347",
+      "text": "Hasan defeats the Tughlaq army near Bidar."
+    },
+    {
+      "y": 1347,
+      "when": "3 August 1347",
+      "text": "Hasan is proclaimed sultan as Alauddin Hasan Bahman Shah; Gulbarga becomes the capital."
+    },
+    {
+      "y": 1358,
+      "when": "1358",
+      "text": "Bahman Shah dies; Muhammad Shah I succeeds him."
+    },
+    {
+      "y": 1425,
+      "when": "c. 1425",
+      "text": "Ahmad Shah I moves the capital to Bidar."
+    },
+    {
+      "y": 1472,
+      "when": "1472",
+      "text": "Mahmud Gawan takes Goa and builds his college at Bidar."
+    },
+    {
+      "y": 1481,
+      "when": "1481",
+      "text": "Mahmud Gawan is executed."
+    },
+    {
+      "y": 1518,
+      "when": "c. 1518",
+      "text": "Golconda becomes independent; the sultanate has broken into five states."
+    },
+    {
+      "y": 1565,
+      "when": "1565",
+      "text": "The Deccan sultanates defeat Vijayanagara at Talikota."
+    }
+  ],
+  "goSee": [
+    {
+      "name": "Gulbarga (Kalaburagi) fort and Jama Masjid (Karnataka)",
+      "place": "gulbarga",
+      "text": "The first Bahmani capital, with its great mosque, roofed with domes over a vast prayer hall."
+    },
+    {
+      "name": "Haft Gumbaz and the dargah of Gesu Daraz (Kalaburagi)",
+      "place": "gulbarga",
+      "text": "The tombs of early Bahmani sultans and the shrine of the Sufi master Bande Nawaz."
+    },
+    {
+      "name": "Bidar fort and Mahmud Gawan's madrasa (Karnataka)",
+      "place": "bidar",
+      "text": "The later Bahmani capital and the ruins of the great college, with traces of its coloured tilework."
+    },
+    {
+      "name": "Ashtur tombs (near Bidar)",
+      "place": "bidar",
+      "text": "The domed tombs of the later Bahmani sultans, including the painted tomb of Ahmad Shah I."
+    },
+    {
+      "name": "Daulatabad fort (Maharashtra)",
+      "place": "devagiri",
+      "text": "The fort where the revolt of 1345 began, with its Chand Minar from the Bahmani period."
+    }
+  ],
+  "readNext": [
+    {
+      "level": "start",
+      "text": "Manu S. Pillai, Rebel Sultans: The Deccan from Khilji to Shivaji (2018)"
+    },
+    {
+      "level": "start",
+      "text": "Richard M. Eaton, A Social History of the Deccan, 1300–1761: Eight Indian Lives (2005)"
+    },
+    {
+      "level": "deeper",
+      "text": "H. K. Sherwani, The Bahmanis of the Deccan (1953)"
+    },
+    {
+      "level": "deeper",
+      "text": "Richard M. Eaton and Phillip B. Wagoner, Power, Memory, Architecture: Contested Sites on India's Deccan Plateau, 1300–1600 (2014)"
+    },
+    {
+      "level": "primary",
+      "text": "Muhammad Qasim Firishta, History of the Rise of the Mahomedan Power in India, translated by John Briggs (1829)"
+    },
+    {
+      "level": "primary",
+      "text": "R. H. Major (ed.), India in the Fifteenth Century (1857), which includes Afanasy Nikitin's account"
+    }
+  ],
+  "related": [
+    "founding-of-vijayanagara",
+    "malik-kafur-in-the-south",
+    "battle-of-talikota",
+    "timur-sacks-delhi"
+  ],
+  "sources": [
+    {
+      "title": "Bahmani sultanate (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/place/Bahmani-sultanate",
+      "unverified": true
+    },
+    {
+      "title": "Bahmani Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate",
+      "unverified": true
+    },
+    {
+      "title": "Muhammad bin Tughluq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq",
+      "unverified": true
+    },
+    {
+      "title": "Mahmud Gawan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+      "unverified": true
+    },
+    {
+      "title": "Afanasy Nikitin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Afanasy_Nikitin",
+      "unverified": true
+    }
+  ]
+}

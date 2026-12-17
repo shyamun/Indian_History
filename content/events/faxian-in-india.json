@@ -1,0 +1,163 @@
+{
+  "id": "faxian-in-india",
+  "chapter": "ch03",
+  "y": 405,
+  "when": "c. 400–410",
+  "title": "The Chinese monk Faxian travels in India",
+  "places": ["pataliputra", "taxila", "peshawar", "mathura", "kannauj", "sarnath", "bodhgaya", "rajgir", "vaishali", "lumbini", "anuradhapura"],
+  "regions": ["ganga", "northwest", "east", "lanka", "centralasia", "tibetchina", "seasia"],
+  "focus": { "year": 405, "place": "pataliputra", "zoom": 4.5 },
+  "summary": "Faxian (Fa-hsien) was a Chinese Buddhist monk who set out from Chang'an in 399, at about sixty years of age, to find complete copies of the rules for monks. He crossed Central Asia on foot, travelled through the northwest and the Ganga plain, studied Sanskrit for three years at Pataliputra, and sailed home by way of Sri Lanka and Southeast Asia, reaching China in 412. His short book, the Record of Buddhist Kingdoms, is the first eyewitness account of India by a Chinese visitor that survives. It describes Gupta India as peaceful and prosperous, but sees it through the eyes of a devout pilgrim.",
+  "background": [
+    "Buddhism had reached China by the first century CE, carried along the Silk Roads by merchants and monks from Central Asia and India. By the late fourth century there were many Chinese monasteries, and Chinese monks were translating Buddhist texts with the help of teachers from Kucha, Kashmir and India.",
+    "One problem worried serious Chinese monks: the Vinaya, the body of rules for monastic life, had reached China only in pieces. Without a complete code, monasteries could not be properly run. Faxian, who had been a monk since childhood, decided to go to the land of the Buddha himself to find it.",
+    "The India he travelled to was ruled in the north largely by [[event:chandragupta-ii-and-the-satraps|Chandragupta II]] of the Gupta dynasty, whose empire stretched from Bengal to the Arabian Sea. The northwest, Gandhara and the lands around Peshawar and Taxila, was outside Gupta rule, held by the successors of the Kushans. In the Deccan, the Vakatakas ruled; in Sri Lanka, the kings of Anuradhapura.",
+    "Buddhism in India at this time was one tradition among several. Brahmanical temples to Vishnu and Shiva were being built, Jain communities were strong in the west and south, and the Gupta kings themselves were devotees of Vishnu. Yet Buddhist monasteries were numerous and well endowed, and the great pilgrimage places connected with the life of the Buddha, at Lumbini, Bodh Gaya, Sarnath and Kushinagar, drew visitors from far away.",
+    "Travel between China and India was slow and dangerous. A journey by land took years and crossed deserts and some of the highest mountain passes in the world; a journey by sea depended on the monsoon winds and on merchant ships. Faxian would use both.",
+    "Faxian was not the first Chinese pilgrim to set out for India, but he is the first whose account has survived. He was followed by others, most famously Xuanzang in the seventh century and Yijing a little later. Their books, read together, are among the most important sources for Indian history between the fifth and the seventh centuries."
+  ],
+  "story": [
+    {
+      "heading": "Setting out",
+      "when": "399",
+      "text": [
+        "Faxian left Chang'an, then the capital of the Later Qin kingdom in northern China, in 399, together with four other monks; more joined along the way. He was already about sixty. The group went west to Dunhuang at the edge of the desert, and then crossed the desert itself, where, Faxian wrote, there were no birds above and no animals below, and the only guide was the dried bones of those who had died there.",
+        "They passed through the oasis kingdoms of the Tarim basin, including Shanshan and Khotan. At Khotan, a great Buddhist centre, Faxian watched a festival in which images of the Buddha were drawn through the city on carts. Then the travellers climbed into the Pamirs and the high passes of the Hindu Kush and Karakoram, where snow lay all year."
+      ]
+    },
+    {
+      "heading": "The northwest",
+      "when": "c. 401–403",
+      "text": [
+        "Faxian came down into Udyana (the Swat valley) and Gandhara, in what is now northern Pakistan. He visited Taxila and Purushapura (Peshawar), where he saw the great stupa built by the Kushan king [[event:kanishka|Kanishka]], which he called the most splendid in all the lands he had seen. He went on to Nagarahara, near today's Jalalabad in Afghanistan, where a bone said to be from the Buddha's skull was kept and shown to pilgrims.",
+        "Crossing the 'Little Snowy Mountains' south of Nagarahara, one of his companions, Huijing, died of cold in his arms. Others had already turned back or stayed behind. Faxian went on with the few who remained, down through the Punjab towards the Ganga plain."
+      ]
+    },
+    {
+      "heading": "The Middle Kingdom",
+      "when": "c. 403–405",
+      "text": [
+        "From Mathura onwards Faxian entered what he called the Middle Kingdom (Madhyadesha), the Gupta heartland. His description of it is often quoted. The people, he says, were numerous and happy. They did not have to register their households or answer to magistrates. Only those who farmed the king's land paid a share of its produce, and they were free to go or stay as they pleased. The king governed without the death penalty: criminals were fined, more or less heavily, and even those who rebelled repeatedly only had their right hand cut off. The king's guards and attendants received fixed salaries.",
+        "He also says that throughout the country no one killed living creatures, drank alcohol, or ate onions or garlic, except the Chandalas. The Chandalas, he writes, lived apart from others, and when they entered a town or market they struck a piece of wood to warn others to keep away from them. In the markets there were no butchers' shops or wine sellers, and people used cowrie shells as small change. This is the earliest outside description of the treatment of people considered outside caste, and it shows that such practices were already well established.",
+        "Faxian did not mention the king's name, and he says little about politics. He was interested in monasteries, relics and the rules of monks. At Sankasya, Kanyakubja (Kannauj), Shravasti and elsewhere he notes how many monasteries there were, how the monks lived, and what was told about each holy place."
+      ]
+    },
+    {
+      "heading": "The places of the Buddha",
+      "when": "c. 405",
+      "text": [
+        "Faxian went to the places linked with the Buddha's life. He visited Kapilavastu, which he found almost deserted, and Lumbini, where the Buddha was born. He went to Kushinagar, where the Buddha died, and to Vaishali. At Rajagriha (Rajgir) he climbed the Vulture Peak, where the Buddha had taught, and wept that he had been born too late to meet him. He went to Bodh Gaya, the place of the Buddha's enlightenment, and to the Deer Park at Sarnath, near Varanasi, where the first sermon was preached.",
+        "Near Rajagriha he passed the village of Nala, the birthplace of the Buddha's disciple Shariputra, and mentions a stupa there. He says nothing of a great monastery at the spot. Historians use this silence as one clue that the famous monastery of [[event:nalanda-founded|Nalanda]] had not yet been founded, or was still small."
+      ]
+    },
+    {
+      "heading": "Three years at Pataliputra",
+      "when": "c. 405–408",
+      "text": [
+        "At Pataliputra, the old Mauryan capital, Faxian saw the ruins of Ashoka's palace, whose great stones and carvings were so fine that people said spirits had built it. He describes a yearly festival in which about twenty tall, four-wheeled carts, decorated with images of the Buddha and of gods, were drawn through the city, with music and offerings. He also records that the leading merchant families of the city had set up houses where the poor, orphans, the disabled and the sick could receive free food and medicine.",
+        "Faxian stayed here about three years, learning Sanskrit and copying manuscripts. In a Mahayana monastery he found a copy of the Vinaya of the Mahasanghika school, one of the texts he had come for, and other works. He says that in the north he had found the rules passed on mainly by word of mouth, so that written copies were hard to find. His last remaining companion, Daozheng, decided to stay in India for good, moved by the discipline of its monks. Faxian went on alone, determined to take the texts back to China."
+      ]
+    },
+    {
+      "heading": "Bengal and the sea",
+      "when": "c. 408–410",
+      "text": [
+        "Faxian travelled east down the Ganga to Champa and then to Tamralipti, the great port of Bengal near today's Tamluk, at the mouth of the Hugli. He stayed two years there, copying more texts and drawing images. From Tamralipti he took passage on a large merchant ship that sailed south-west for fourteen days, with the winter monsoon behind it, to Sri Lanka."
+      ]
+    },
+    {
+      "heading": "Sri Lanka",
+      "when": "c. 410–411",
+      "text": [
+        "In Sri Lanka, Faxian stayed two years at the Abhayagiri monastery in Anuradhapura, which he says had five thousand monks. He saw the festival of the Buddha's tooth relic being carried through the city, and the sacred Bodhi tree, said to have grown from a branch of the tree at Bodh Gaya. Here he obtained more texts, including the Vinaya of the Mahishasaka school.",
+        "In a temple there he saw a merchant offer a white silk fan from China to an image of the Buddha. Faxian had been away from home for more than a decade, and the sight of something from his own land made him weep. It is one of the few moments in his book where he writes about his own feelings."
+      ]
+    },
+    {
+      "heading": "The voyage home",
+      "when": "411–412",
+      "text": [
+        "Faxian sailed east from Sri Lanka on a merchant ship carrying more than two hundred people. A storm struck, the ship began to leak, and the merchants threw goods overboard; Faxian feared they would throw his books too. After long weeks they reached a land he called Yepoti, probably in Java or Sumatra, where he says there were many Brahmins and little Buddhism. He stayed about five months.",
+        "On a second ship bound for Guangzhou, another storm drove them off course. The crew, he says, wanted to put him ashore on an island, blaming the monk for their bad luck, but a passenger defended him. In 412 the ship finally landed on the coast of Shandong in north China, far from where it had been heading. Faxian had been away for about thirteen years and was now in his seventies."
+      ]
+    },
+    {
+      "heading": "Writing and translating",
+      "when": "c. 414–422",
+      "text": [
+        "Faxian went to Jiankang (today's Nanjing), the capital of the Eastern Jin, and worked with the Indian monk Buddhabhadra to translate the texts he had brought, including the Mahasanghika Vinaya and a version of the Mahaparinirvana sutra. Around 414 he wrote down the account of his journey, a short book known in Chinese as the Foguoji, 'Record of Buddhist Kingdoms'. He died around 422, by tradition at the age of about eighty-six."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Faxian", "role": "Chinese Buddhist monk, c. 337–422", "text": "Born in northern China, he became a monk as a child. Seeking a complete Vinaya, he travelled overland to India in 399 and returned by sea in 412. His Record of Buddhist Kingdoms is the first surviving Chinese eyewitness account of India and Sri Lanka." },
+    { "name": "Huijing", "role": "travelling companion", "text": "One of the monks who set out with Faxian. He died of cold while crossing the mountains south of Nagarahara, a loss Faxian records with grief." },
+    { "name": "Daozheng", "role": "travelling companion", "text": "The last companion to reach Pataliputra with Faxian. Impressed by the discipline of Indian monks, he chose to stay in India rather than return to China." },
+    { "name": "Buddhabhadra", "role": "Indian monk in China, 359–429", "text": "A monk from north India who had travelled to China. He worked with Faxian in Jiankang to translate the texts Faxian had brought home." },
+    { "name": "Chandragupta II", "role": "Gupta emperor, c. 375–415", "text": "The ruler of most of the lands Faxian crossed in the Ganga plain. Faxian never names him, but his description of mild laws and fixed salaries is usually taken as a picture of Gupta government." }
+  ],
+  "aftermath": [
+    "Faxian's journey had a direct effect on Chinese Buddhism. The rules he brought back and translated gave Chinese monasteries fuller guidance, and his success encouraged others to make the same journey. Over the next three centuries dozens of Chinese monks went to India; the best known, Xuanzang and Yijing, both knew of Faxian and in some ways followed in his steps.",
+    "For historians of India, his book is precious because Indian sources of the period say so little about daily life. Gupta inscriptions celebrate kings and gifts; Sanskrit literature describes courts and ideals. Faxian gives an outsider's view of towns, roads, markets, festivals, hospitals and the treatment of Chandalas. His picture of light taxes and mild punishment helped to build the modern idea of a 'golden age' under the Guptas.",
+    "That picture must be read with care. Faxian was a pilgrim looking for holy places and good monks, and he wrote mainly about Buddhists. He spent most of his time in monasteries, he did not know Sanskrit well at first, and he describes only some regions. His remark that no one killed animals or drank wine is the ideal of a devout Buddhist, and cannot be true of a whole society. Still, on many points, such as the existence of charitable hospitals and the separation of Chandalas, he is our earliest clear witness.",
+    "His book was translated into French in 1836 and into English several times in the nineteenth century, by Samuel Beal (1869), Herbert Giles (1877) and James Legge (1886). Archaeologists of the nineteenth century, especially Alexander Cunningham, used Faxian's and Xuanzang's distances and descriptions to identify Buddhist sites in India that had been forgotten, including places linked with the life of the Buddha.",
+    "Faxian's journey is also a record of connections. He went to India by land and came back by sea, and both routes were busy with merchants and monks. His account shows the ports of Bengal and Sri Lanka, the sea lanes to Southeast Asia, and ships large enough to carry two hundred people, at a time when Indian ideas, scripts and religions were spreading across Southeast Asia."
+  ],
+  "acrossRegions": [
+    { "r": "centralasia", "text": "Faxian crossed the Tarim basin, through Shanshan and Khotan, and the Pamirs. Khotan's Buddhist festival with images on carts was one of the first scenes he described." },
+    { "r": "northwest", "text": "In Udyana, Gandhara, Taxila and Peshawar he found many monasteries and the great stupa of Kanishka. This region was outside Gupta rule." },
+    { "r": "ganga", "text": "Mathura, Kannauj, Shravasti, Vaishali, Pataliputra, Rajgir, Bodh Gaya and Sarnath: the Gupta heartland, described in his famous account of the Middle Kingdom." },
+    { "r": "east", "text": "At Tamralipti, the port of Bengal, he spent two years copying texts before taking ship." },
+    { "r": "lanka", "text": "He spent two years at the Abhayagiri monastery in Anuradhapura and described the tooth relic festival and the Bodhi tree." },
+    { "r": "seasia", "text": "Storms forced him to stay about five months in Yepoti, probably in Java or Sumatra, where he found Brahmins rather than Buddhists." },
+    { "r": "tibetchina", "text": "He started from Chang'an and ended in Jiankang (Nanjing), where he translated his texts with Buddhabhadra and wrote his book." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Faxian's own book, the Record of Buddhist Kingdoms (Foguoji), written around 414 and preserved in Chinese collections of Buddhist texts." },
+    { "label": "evidence", "text": "The texts he brought back and translated, which are still part of the Chinese Buddhist canon, and early Chinese biographies of eminent monks that include his life." },
+    { "label": "evidence", "text": "Gupta inscriptions, coins and sites of the same period, which allow some of his descriptions to be checked." },
+    { "label": "tradition", "text": "The details of his age and death come from later Chinese biographies and are not certain." },
+    { "label": "debated", "text": "How far his picture of a peaceful, vegetarian and lightly taxed India is accurate, and where exactly some places he names, such as Yepoti, lay." }
+  ],
+  "debates": [
+    "How reliable is Faxian's description of the Gupta lands, given that he wrote as a devout Buddhist pilgrim and saw mostly monasteries?",
+    "Does his silence about a great monastery near Nala mean that Nalanda had not yet been founded in his time?",
+    "Was Yepoti, where he stayed on the way home, in Java, in Sumatra or elsewhere?",
+    "How should his remarks about the Chandalas be used in the history of caste and untouchability?"
+  ],
+  "timeline": [
+    { "y": 337, "when": "c. 337", "text": "Faxian is born in northern China (traditional date)." },
+    { "y": 399, "when": "399", "text": "He leaves Chang'an with four companions." },
+    { "y": 402, "when": "c. 402", "text": "He reaches Gandhara and Peshawar after crossing Central Asia." },
+    { "y": 405, "when": "c. 405", "text": "He visits the places of the Buddha's life in the Ganga plain." },
+    { "y": 406, "when": "c. 405–408", "text": "He studies Sanskrit and copies texts at Pataliputra." },
+    { "y": 409, "when": "c. 408–410", "text": "He copies texts at Tamralipti, then sails to Sri Lanka." },
+    { "y": 411, "when": "411", "text": "He leaves Sri Lanka by sea; a storm drives the ship to Southeast Asia." },
+    { "y": 412, "when": "412", "text": "He lands on the coast of Shandong in China." },
+    { "y": 414, "when": "c. 414", "text": "He writes the Record of Buddhist Kingdoms." },
+    { "y": 422, "when": "c. 422", "text": "Faxian dies." },
+    { "y": 1886, "when": "1886", "text": "James Legge publishes his English translation." }
+  ],
+  "goSee": [
+    { "name": "Ruins of ancient Pataliputra, Kumhrar (Patna, Bihar)", "place": "pataliputra", "text": "The remains of the Mauryan pillared hall, part of the palace area that amazed Faxian." },
+    { "name": "Bodh Gaya (Bihar)", "place": "bodhgaya", "text": "The place of the Buddha's enlightenment, which Faxian visited; the Mahabodhi temple is a UNESCO site." },
+    { "name": "Sarnath (Uttar Pradesh)", "place": "sarnath", "text": "The Deer Park of the first sermon, with stupas and a museum of Mauryan and Gupta sculpture." },
+    { "name": "Rajgir (Bihar)", "place": "rajgir", "text": "The Vulture Peak, where Faxian mourned that he had come too late to see the Buddha." },
+    { "name": "Anuradhapura (Sri Lanka)", "place": "anuradhapura", "text": "The Abhayagiri monastery where Faxian stayed, and the sacred Bodhi tree; a UNESCO site." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)" },
+    { "level": "deeper", "text": "Tansen Sen, Buddhism, Diplomacy, and Trade: The Realignment of Sino-Indian Relations, 600–1400 (2003)" },
+    { "level": "deeper", "text": "Max Deeg, Das Gaoseng-Faxian-Zhuan als religionsgeschichtliche Quelle (2005)" },
+    { "level": "primary", "text": "Faxian, A Record of Buddhistic Kingdoms, translated by James Legge (1886)" },
+    { "level": "primary", "text": "Faxian, The Travels of Fa-hsien (399–414 A.D.), or Record of the Buddhistic Kingdoms, translated by H. A. Giles (1923)" }
+  ],
+  "related": ["chandragupta-ii-and-the-satraps", "nalanda-founded", "xuanzang-in-india", "kanishka"],
+  "sources": [
+    { "title": "Faxian (Encyclopaedia Britannica)", "url": "https://www.britannica.com/biography/Faxian", "unverified": true },
+    { "title": "Faxian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Faxian", "unverified": true },
+    { "title": "Gupta Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gupta_Empire", "unverified": true },
+    { "title": "Anuradhapura (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anuradhapura", "unverified": true },
+    { "title": "James Legge, A Record of Buddhistic Kingdoms (library search, WorldCat)", "url": "https://search.worldcat.org/search?q=Record+of+Buddhistic+Kingdoms+Legge", "unverified": true }
+  ]
+}

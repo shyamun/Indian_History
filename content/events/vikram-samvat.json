@@ -1,0 +1,136 @@
+{
+  "id": "vikram-samvat",
+  "chapter": "ch02",
+  "y": -57,
+  "when": "57 BCE",
+  "title": "Start of the Vikram Samvat era, still used in many Indian calendars",
+  "places": ["ujjain", "kathmandu", "ahmedabad"],
+  "regions": ["central", "west", "ganga", "himalaya", "northwest"],
+  "focus": { "year": -57, "place": "ujjain", "zoom": 5 },
+  "summary": "The Vikram Samvat (Vikrama era) counts its years from 57 BCE. It is still used across north and west India for festivals, horoscopes and family records, and it is the official calendar of Nepal. Tradition says it was founded by King Vikramaditya of Ujjain to mark a victory over the Shakas. The evidence tells a more complicated story: the earliest inscriptions that use this count call it the Krita era and then the Malava era, and the name Vikrama is attached to it only from about the 9th century CE. Who began the count, and why, is still debated.",
+  "background": [
+    "An era is a way of counting years from a fixed starting point. Early Indian inscriptions usually gave dates by the king's regnal year: Ashoka, for example, dated his edicts by the number of years since his consecration. Such dates are useful only if one knows when each king ruled. A continuous era, counted year after year regardless of who was king, made it possible to date documents and events across reigns and dynasties.",
+    "Continuous eras appear in the subcontinent in the centuries after the Mauryas, often in the northwest, where Indo-Greek, Indo-Scythian (Shaka), Indo-Parthian and Kushan rulers had contact with the Greek and Iranian world, which already used eras such as the Seleucid era. Several eras began in this period. The two that are still widely used today are the Vikram Samvat, beginning in 57 BCE, and the [[event:shaka-era|Shaka era]], beginning in 78 CE.",
+    "Indian traditional calendars are lunisolar. Months follow the moon, from new moon to new moon or from full moon to full moon, while an extra month is added every few years to keep the calendar in step with the seasons and the solar year. The Vikram Samvat is used with such a calendar. To turn a Vikram Samvat year into a Common Era year, one subtracts 57 or 56, depending on the month. The year 2083 of the era began in the spring of 2026 in the north Indian reckoning.",
+    "In the 1st century BCE, central and western India were divided among many powers. Shaka rulers were moving into the lands of the lower Indus and, later, into Gujarat and Malwa. The Malavas, a people known from coins inscribed 'victory of the Malavas', lived in Rajasthan and gave their name to Malwa. Ujjain, the old capital of Avanti, was one of the great cities of the region and later a centre of Indian astronomy. This is the background against which the legend of a king of Ujjain who drove out the Shakas took shape."
+  ],
+  "story": [
+    {
+      "heading": "The traditional story",
+      "when": "57 BCE in tradition",
+      "text": [
+        "In the best-known tradition, the era begins with King Vikramaditya of Ujjain. Jain texts, written down in the medieval period, tell the story of the monk Kalaka, the Kalakacharya-katha. Gardabhilla, king of Ujjain, carried off Kalaka's sister, a Jain nun. Kalaka went west to the land of the Shakas, whose rulers were called Shahi, and brought them back to overthrow Gardabhilla. Some years later Gardabhilla's son Vikramaditya defeated the Shakas, freed Ujjain and started a new era to mark his victory.",
+        "Jain chronology connects the era with Mahavira, placing his nirvana 470 years before the start of the Vikrama era. Hindu tradition, too, remembers Vikramaditya as an ideal king of Ujjain: brave, generous and just. Many collections of stories gather around him, and a verse in the Prakrit anthology Gaha Sattasai, credited to the Satavahana king Hala, praises a generous king called Vikrama, though the date of that verse is uncertain.",
+        "No inscription, coin or contemporary text from the 1st century BCE names a king Vikramaditya of Ujjain. For this reason historians treat the story of the era's founding as tradition, not as established history."
+      ]
+    },
+    {
+      "heading": "The Krita era",
+      "when": "3rd century CE",
+      "text": [
+        "The oldest dated inscriptions that historians link with this count do not use the name Vikrama at all. They are dated in the Krita era. Among them are inscriptions on stone yupas, sacrificial posts set up after Vedic rituals, found in Rajasthan and dated to the 3rd century CE when converted. 'Krita' may refer to the first and best of the four ages (the Krita or Satya yuga), to a method of counting, or to a person; its meaning is debated."
+      ]
+    },
+    {
+      "heading": "The Malava era",
+      "when": "4th–5th century CE",
+      "text": [
+        "In the 4th and 5th centuries CE, inscriptions in Malwa use phrases such as 'the reckoning handed down by the Malava people' or 'the years of the Malava lords'. At Mandsaur in Madhya Pradesh, inscriptions of local rulers and of a guild of silk weavers, from the time of the Gupta kings, are dated in this Malava reckoning. The years match the Krita years and the later Vikrama years, so most historians conclude that the three names describe one continuous era.",
+        "This suggests that the era was kept, and perhaps started, by the Malavas, a people with a non-monarchical form of government (a gana) who had moved from Punjab into Rajasthan and then into the region later called Malwa. If so, the era may first have marked something important to them, such as the founding of their state or a victory, rather than the deeds of a single king."
+      ]
+    },
+    {
+      "heading": "The name Vikrama appears",
+      "when": "c. 9th century CE",
+      "text": [
+        "The name of Vikrama is attached to the era only much later. An inscription from Dholpur in Rajasthan, dated to 842 CE, is often cited as the earliest that refers to it as the time of Vikrama, and from the 10th century onwards the name becomes common. By then, the legend of a great king Vikramaditya of Ujjain was well established.",
+        "Why the name changed is uncertain. One suggestion is that the era became linked with the memory of the Gupta king Chandragupta II, who took the title Vikramaditya and conquered Malwa and Gujarat from the Western Satraps, who were of Shaka origin, around 400 CE. Ujjain was an important city of his empire. Over time, the story of a Vikramaditya who defeated the Shakas may have been moved back to the beginning of the era already in use there. Other titles of the same name, held by later kings, may have added to the legend."
+      ]
+    },
+    {
+      "heading": "Other theories",
+      "when": "modern scholarship",
+      "text": [
+        "Some historians have argued that the era was founded by a foreign king, the Indo-Scythian ruler Azes I, whose era was used in inscriptions in Gandhara. For a long time the Azes era was thought to begin in 58 or 57 BCE, and the two were often identified. A study published in 2009 argued that the Azes era began about ten years later, around 47 BCE, which would separate it from the Vikram Samvat; this too is debated.",
+        "Others have suggested a Satavahana king, or a local ruler of Ujjain whose name is lost. None of these theories has won general agreement. What is clear is that by the Gupta period the era was firmly in use in Malwa, and that it spread from there."
+      ]
+    },
+    {
+      "heading": "Stories of Vikramaditya",
+      "when": "medieval period",
+      "text": [
+        "As the era took his name, the legend of Vikramaditya grew. In the Simhasana Dvatrimshika, 'Thirty-two tales of the throne', King Bhoja of Dhar finds Vikramaditya's buried throne, and each of the thirty-two statues on it tells a story of Vikramaditya's virtue before letting Bhoja sit. In later versions of the Vetala Panchavimshati, 'Twenty-five tales of the vampire' (Baital Pachisi), the king who carries the corpse-spirit and must answer its riddles is Vikramaditya; in the older version in Somadeva's Kathasaritsagara, he is called Trivikramasena.",
+        "A late verse lists nine 'gems' (navaratna) at Vikramaditya's court: Dhanvantari, Kshapanaka, Amarasimha, Shanku, Vetala Bhatta, Ghatakarpara, Kalidasa, Varahamihira and Vararuchi. These scholars lived in different centuries, so the list is a tradition about an ideal court rather than a record of a real one."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Vikramaditya of Ujjain", "role": "legendary king", "text": "In tradition, the king who defeated the Shakas and founded the era in 57 BCE, and the hero of many story collections. No evidence of his time names him, and historians regard him as a figure of legend, perhaps shaped by later kings with the same title." },
+    { "name": "Kalaka (Kalakacharya)", "role": "Jain monk in tradition", "text": "In the Jain Kalakacharya-katha, the monk who brought the Shakas to Ujjain to overthrow King Gardabhilla, who had abducted his sister. The story leads to Vikramaditya's victory and the founding of the era." },
+    { "name": "The Malavas", "role": "people of Rajasthan and Malwa", "text": "A people with a gana (non-monarchical) government, known from coins reading 'victory of the Malavas'. Inscriptions of the 4th and 5th centuries call the era the reckoning of the Malavas, and the region of Malwa is named after them." },
+    { "name": "Chandragupta II Vikramaditya", "role": "Gupta emperor, c. 375–415 CE", "text": "Took the title Vikramaditya and conquered the Western Satraps, of Shaka origin, around 400 CE, ruling Ujjain. Many historians think his memory helped shape the legend of the era's founder." },
+    { "name": "Azes I", "role": "Indo-Scythian king, 1st century BCE", "text": "A Shaka ruler of the northwest whose era was used in Gandhara. Some scholars once identified it with the Vikram Samvat; newer work dates it about ten years later, and the question is still debated." }
+  ],
+  "aftermath": [
+    "The Vikram Samvat became one of the most widely used eras in the subcontinent. Medieval inscriptions in north and west India, from Rajasthan, Gujarat and Madhya Pradesh to the Ganga plain, are often dated in it. Rajput, Jain and merchant communities kept it in their records and account books, and Jain and Hindu religious texts used it to date their writing.",
+    "It is still in daily use. Hindu festivals such as Holi, Navaratri and Diwali are fixed by the lunar months of the traditional calendar, and almanacs (panchangas) printed every year give the Vikram Samvat year. In much of north India the year begins in the month of Chaitra, in March or April, and months run from full moon to full moon. In Gujarat the year begins in Kartika, on the day after Diwali, and months run from new moon to new moon, so the two regions count the same era with different new years.",
+    "In Nepal, a solar form of the calendar, Bikram Sambat, is the official national calendar, with its year beginning in mid-April. Government documents, newspapers and daily life there use it alongside the Common Era.",
+    "In independent India, the national calendar adopted in 1957 uses the Shaka era rather than the Vikram Samvat. But the Vikram Samvat appears on many Hindu calendars, invitations and documents, and its new year is celebrated in many places. Its long survival, more than two thousand years after its start, makes it one of the oldest continuously used year counts in the world, even though its origin is still a puzzle.",
+    "For historians, the era is also a practical tool. Thousands of inscriptions, manuscripts and land grants carry Vikram Samvat dates, and converting them correctly requires knowing which form of the calendar a writer used: when the year began, how months were counted and whether the current or the expired year was meant. Scholars such as Robert Sewell and Sankara Balkrishna Dikshit prepared tables for this work."
+  ],
+  "acrossRegions": [
+    { "r": "central", "text": "Ujjain and Malwa are the heart of the era's story. Inscriptions at Mandsaur in the 5th century CE date themselves by the reckoning of the Malavas." },
+    { "r": "west", "text": "The earliest Krita-era inscriptions come from Rajasthan. In Gujarat today the Vikram Samvat year begins on the day after Diwali." },
+    { "r": "ganga", "text": "Across the Ganga plain, the era is used in almanacs and for festivals, with the year starting in Chaitra." },
+    { "r": "himalaya", "text": "Nepal uses a solar form of the era, Bikram Sambat, as its official calendar, with the year starting in mid-April." },
+    { "r": "northwest", "text": "The Azes era of Gandhara, once identified with the Vikram Samvat, was used in Kharoshthi inscriptions. In Punjab, Sikh festivals were traditionally dated by the Bikrami calendar." },
+    { "r": "deccan", "text": "In Maharashtra, Karnataka and Andhra, the Shaka era is more common; new year festivals such as Gudi Padwa and Ugadi follow the Shaka reckoning." },
+    { "r": "south", "text": "Tamil Nadu and Kerala use their own calendars, including the Tamil solar calendar and the Kollam era in Kerala, rather than the Vikram Samvat." },
+    { "r": "east", "text": "Bengal and Odisha have their own reckonings, such as the Bengali year, though the Vikram Samvat appears in some almanacs." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Inscriptions dated in the Krita era, such as sacrificial post inscriptions from Rajasthan of the 3rd century CE." },
+    { "label": "evidence", "text": "Inscriptions of the 4th and 5th centuries CE from Mandsaur and elsewhere in Malwa, dated in the reckoning of the Malavas." },
+    { "label": "evidence", "text": "Later inscriptions, from about the 9th century CE onwards, that name the era after Vikrama; one from Dholpur, dated 842 CE, is often cited as the earliest." },
+    { "label": "tradition", "text": "Jain texts such as the Kalakacharya-katha, and Hindu story collections about King Vikramaditya of Ujjain." },
+    { "label": "debated", "text": "Who started the era and why: the Malavas, a legendary Vikramaditya, the Indo-Scythian king Azes, or someone else." }
+  ],
+  "debates": [
+    "Who founded the era in 57 BCE, and what event did it mark?",
+    "Was there a real King Vikramaditya of Ujjain in the 1st century BCE, or is he a later legend built from kings such as Chandragupta II?",
+    "Are the Krita, Malava and Vikrama eras truly the same, and what did 'Krita' mean?",
+    "Did the Azes era begin in 57 BCE, the same year as the Vikram Samvat, or about ten years later?",
+    "Why did the name of Vikrama become attached to the era only around the 9th century?"
+  ],
+  "timeline": [
+    { "y": -57, "when": "57 BCE", "text": "Year 1 of the era, in the traditional reckoning." },
+    { "y": 225, "when": "3rd century CE", "text": "Sacrificial post inscriptions in Rajasthan are dated in the Krita era." },
+    { "y": 400, "when": "c. 400", "text": "Chandragupta II Vikramaditya conquers Malwa and Gujarat from the Western Satraps." },
+    { "y": 450, "when": "5th century", "text": "Inscriptions at Mandsaur use the reckoning of the Malavas." },
+    { "y": 842, "when": "842", "text": "A Dholpur inscription refers to the era as the time of Vikrama; often cited as the earliest such use." },
+    { "y": 1957, "when": "1957", "text": "India adopts a national calendar based on the Shaka era; the Vikram Samvat stays in wide traditional use." },
+    { "y": 2026, "when": "2026", "text": "The year 2083 of the Vikram Samvat begins in the north Indian reckoning." }
+  ],
+  "goSee": [
+    { "name": "Ujjain (Madhya Pradesh)", "place": "ujjain", "text": "The city of the Vikramaditya legend, and an old centre of Indian astronomy; the Jantar Mantar observatory built in the 18th century still stands." },
+    { "name": "Mandsaur (Madhya Pradesh)", "text": "The town where 5th-century inscriptions dated in the Malava reckoning were found." },
+    { "name": "Kathmandu (Nepal)", "place": "kathmandu", "text": "Where the Bikram Sambat is the official calendar and its new year is a public holiday." },
+    { "name": "Ahmedabad (Gujarat)", "place": "ahmedabad", "text": "In Gujarat, the Vikram Samvat new year is celebrated on the day after Diwali." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "A. L. Basham, The Wonder That Was India (1954)" },
+    { "level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)" },
+    { "level": "deeper", "text": "Robert Sewell and Sankara Balkrishna Dikshit, The Indian Calendar (1896)" },
+    { "level": "deeper", "text": "D. C. Sircar, Indian Epigraphy (1965)" },
+    { "level": "primary", "text": "W. Norman Brown, The Story of Kalaka (1933)" },
+    { "level": "primary", "text": "Richard F. Burton, Vikram and the Vampire (1870), a free retelling of the vampire tales" }
+  ],
+  "related": ["shaka-era", "chandragupta-ii-and-the-satraps", "shunga-dynasty", "rudradaman-girnar-inscription"],
+  "sources": [
+    { "title": "Hindu calendar (Encyclopaedia Britannica)", "url": "https://www.britannica.com/science/Hindu-calendar", "unverified": true },
+    { "title": "The Indian Calendar, Sewell and Dikshit (library record search)", "url": "https://search.worldcat.org/search?q=The+Indian+Calendar+Sewell+Dikshit", "unverified": true },
+    { "title": "Vikram Samvat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vikram_Samvat", "unverified": true },
+    { "title": "Vikramaditya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vikramaditya", "unverified": true },
+    { "title": "Hindu calendar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hindu_calendar", "unverified": true }
+  ]
+}
