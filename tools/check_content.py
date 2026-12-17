@@ -349,6 +349,16 @@ for lang in LANGS:
     warnings.append(f'{lang}: {shown_en} chapter texts are shown in English with the "English" chip; '
                     f'{missing_link.get(lang, 0)} connection sentences have no {lang} text yet')
 
+# The search index must match the content it was built from (tools/build_search.py).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_search
+for lang in ['en'] + LANGS:
+    path = f'content/search/{lang}.json'
+    if not os.path.exists(os.path.join(ROOT, path)):
+        errors.append(f'{path} is missing: run python3 tools/build_search.py')
+    elif load(path).get('entries') != build_search.build(lang):
+        errors.append(f'{path} is out of date: run python3 tools/build_search.py')
+
 for w in warnings:
     print('warning:', w)
 for e in errors:

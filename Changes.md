@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 10):** Session 10 done on branch v0.2-session-3: search (header button, or the / key) over chapters, events, people, places, dynasties and regions in all six languages, from `content/search/<lang>.json` built by `tools/build_search.py` (English titles match in every language; `check_content.py` reports a stale list). Select text to report: selecting words on a chapter or event page, or in the map panel, shows a "Report this" button that opens the form with the words filled in. Not tested in a browser. Next: region pages and "My state through time".
+
 **Status, 17 December 2026 (Session 9):** Session 9 done on branch v0.2-session-3: all 16 batch 1 events translated into Hindi, Kannada, Tamil, Telugu and Malayalam (80 files in `content/i18n/<lang>/events/`). `content/events/index.json` now lists the translated languages and the translated titles (used in the next/previous links, related events and map markers). Event pages show the "Draft translation" chip and translated source labels. A few terms differ between the glossary and the earlier chapter translations (Kannada ಕದನ/ಯುದ್ಧ, ಸುಲ್ತಾನಶಾಹಿ/ಸುಲ್ತಾನರ ರಾಜ್ಯ; Tamil கம்பெனி/நிறுவனம்) and need a native speaker to settle. Not tested in a browser. Next: section 4 features (search, state pages, region pages), then batch 2 events.
 
 **Status, 17 December 2026 (Session 8):** Session 8 done on branch v0.2-session-3: full Telugu and Malayalam translations of all 13 chapters, names, connection sentences, interface words and glossary. All five languages now show every chapter text in their own language (no "English" chips on chapter pages), with a "Draft translation" chip until a native speaker checks them. The About page explains this in all six languages. Still open in section 3: sources in the reader's language (needs `tools/wiki_sitelinks.py` run on a machine with internet access). Not tested in a browser. Next: Session 9 (translate batch 1 events).
@@ -135,11 +137,11 @@ Length guide (English, before translation): summary 80–120 words; background 3
 
 In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 
-1. [ ] **Search** (header box): chapters, events, people, places and polities, in all six languages, from a small prebuilt index (`content/search/<lang>.json`, built by a script).
+1. [x] **Search** (header box): chapters, events, people, places and polities, in all six languages, from a small prebuilt index (`content/search/<lang>.json`, built by a script).
 2. [ ] **"My state through time"** (`#/state/<id>`): pick a modern Indian state (or a city) and see who ruled that area century by century, from the map shapes (point-in-polygon in the browser) and `dynasties.json`, with links to the chapters and events. Strongly India-centric and personal.
 3. [ ] **Region pages** (`#/region/<id>`): one region's whole story in order, from its region stories in every chapter plus its events, so the south, the east and the northeast each read as one continuous history.
 4. [ ] **People pages** (`#/person/<id>`): rulers, saints, scholars and reformers with a short life, their events and places; linked from chapters, events and map popups.
-5. [ ] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
+5. [x] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
 6. [ ] **Read aloud** with the browser's own speech (Web Speech API) in the chosen language, shown only when the device has a voice for it.
 7. [ ] **Bookmarks and "continue reading"** (saved on the device), and **share** buttons (copy link, WhatsApp) for chapters, events and map years.
 8. [ ] **Text size (A− / A+) and dark mode**, saved on the device.

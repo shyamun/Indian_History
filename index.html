@@ -32,6 +32,10 @@
 
     <div class="topbar-tools">
       <span class="draft-badge" data-i18n="ui.draftBadge">Draft · not verified</span>
+      <button type="button" class="tool-btn" id="search-btn" aria-label="Search" data-i18n-aria="ui.search.button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <span class="tool-label" data-i18n="ui.search.button">Search</span>
+      </button>
       <label class="lang-picker">
         <span class="visually-hidden" data-i18n="ui.language">Language</span>
         <select id="lang-select" aria-label="Language" data-i18n-aria="ui.language">
@@ -136,6 +140,17 @@
   </nav>
 
   <!-- Report dialog -->
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="search-box">
+      <h2 class="visually-hidden" id="search-title" data-i18n="ui.search.button">Search</h2>
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+      <input type="search" id="search-input" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="search-results" aria-autocomplete="list" aria-label="Search" data-i18n-aria="ui.search.button" placeholder="Search chapters, events, people and places" data-i18n-placeholder="ui.search.placeholder">
+      <button type="button" class="icon-btn" id="search-close" aria-label="Close" data-i18n-aria="ui.close">×</button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Results" data-i18n-aria="ui.search.results"></ul>
+    <p class="search-hint hint" data-i18n="ui.search.hint">Type in any of the six languages or in English.</p>
+  </dialog>
+
   <dialog class="report-dialog" id="report-dialog" aria-labelledby="report-title">
     <form method="dialog" class="report-form" id="report-form" novalidate>
       <header class="dialog-head">

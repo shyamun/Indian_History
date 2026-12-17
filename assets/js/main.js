@@ -10,6 +10,7 @@ import { initLayout, layoutMode } from './layout.js';
 import { closePopup, flyToPlace, initMap, relabelPlaces, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
 import { renderBrief, resetBrief } from './panel.js';
 import { initReport } from './report.js';
+import { initSearch, resetSearch } from './search.js';
 import { buildBands, initTimebar, setTimebarYear, stop as stopPlaying } from './timebar.js';
 import { closeTimelinePopup, renderTimeline } from './timeline.js';
 import { clamp, debounce, normYear } from './util.js';
@@ -151,6 +152,7 @@ function bindEvents() {
   $('lang-select').addEventListener('change', async (e) => {
     await loadLanguage(e.target.value);
     relabelPlaces();
+    resetSearch();
     applyStatic();
     buildBands();
     resetBrief();
@@ -213,6 +215,7 @@ async function boot() {
   state.dataReady = true;
   initTimebar(setYear);
   initReport(currentContext);
+  initSearch();
   bindEvents();
   window.addEventListener('hashchange', route);
   route();

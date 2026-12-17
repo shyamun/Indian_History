@@ -196,7 +196,8 @@
       "sent": "Thank you. Your report was sent.",
       "failed": "The report could not be sent.",
       "notActive": "The report inbox has not been switched on yet.",
-      "mailFallback": "Send it by email instead"
+      "mailFallback": "Send it by email instead",
+      "selection": "Report this"
     },
     "about": {
       "title": "About this app",
@@ -222,6 +223,22 @@
       "openTitle": "Open source",
       "openText": "The code is under the MIT licence and the text is under CC BY-SA 4.0. Corrections, sources and translations are welcome on GitHub:",
       "version": "Version {v} (draft)"
+    },
+    "search": {
+      "button": "Search",
+      "placeholder": "Search chapters, events, people and places",
+      "results": "Results",
+      "hint": "Type in this language or in English. Press / to search from anywhere.",
+      "none": "Nothing found for “{q}”.",
+      "failed": "The search list could not be loaded.",
+      "kinds": {
+        "chapter": "Chapter",
+        "event": "Event",
+        "person": "Person",
+        "place": "Place",
+        "dynasty": "Dynasty",
+        "region": "Region"
+      }
     }
   }
 }
