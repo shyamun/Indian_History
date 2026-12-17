@@ -35,6 +35,10 @@ Then open <http://localhost:8000>. (Opening `index.html` directly from disk does
 2. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
 3. After a minute the site is live at `https://shyamun.github.io/Indian_History/`.
 
+## Install it and read offline
+
+On Android (Chrome) and on desktop Chrome or Edge, the layout menu shows **Install as an app** when the browser offers it; on an iPhone, use Share → Add to Home Screen. The service worker (`sw.js`) saves the app when it is first opened, and every chapter, event and map year the first time it is read, so pages read once also open without the internet. **Keep every chapter offline** in the layout menu saves all event pages in the chosen language, every map year and the fonts at once. When you change the list of files in `sw.js`, change its `VERSION` too. Service workers only run over `https://` or on `localhost`.
+
 ## Switch on the report emails (one time)
 
 Reports are sent through [FormSubmit](https://formsubmit.co), a free service that forwards a form to an email address without a server.
@@ -52,7 +56,8 @@ index.html                 the single page
 assets/css/app.css         styles for both layouts
 assets/js/                 plain JavaScript modules, no framework
   main.js                  start-up and routing (#/map, #/chapters, #/chapter/ch03, #/event/kalinga-war,
-                           #/region/south, #/state/karnataka, #/timeline, #/about)
+                           #/region/south, #/state/karnataka, #/people, #/person/<id>, #/glossary,
+                           #/timeline, #/about)
   map.js                   MapLibre map, labels, places, popups
   panel.js, timebar.js     brief panel and time slider
   chapters.js, event.js     chapter pages and event pages (#/event/<id>)
@@ -60,6 +65,7 @@ assets/js/                 plain JavaScript modules, no framework
   search.js                search (content/search/<lang>.json)
   person.js                people pages (#/people, #/person/<id>)
   glossary.js              glossary taps on chapter and event pages, and #/glossary
+  offline.js               install as an app, offline note, "Keep every chapter offline" (with sw.js)
   reader.js                text size, dark mode, saved pages, share, read aloud, print
   timeline.js, about.js
   report.js                Report a problem

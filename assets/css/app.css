@@ -731,7 +731,15 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .gloss-list dt { font-weight: 700; margin-top: 14px; font-size: 17px; }
 .gloss-list dd { margin: 4px 0 0; padding-bottom: 10px; border-bottom: 1px dashed var(--line); font-size: 16px; }
 
-html.dark {
+/* ---------- Offline app note ---------- */
+.app-note {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 18px; z-index: 70; margin: 0;
+  max-width: min(520px, calc(100vw - 24px)); background: var(--ink); color: var(--paper);
+  padding: 10px 14px; border-radius: 10px; box-shadow: var(--shadow); font-size: 14.5px;
+}
+.app-note[hidden] { display: none; }
+html.layout-mobile .app-note { bottom: 76px; }
+
   --paper: #1b1814;
   --paper-2: #26221c;
   --card: #221e19;
@@ -762,6 +770,6 @@ html.dark a { color: var(--accent-ink); }
   details.sources-inline { display: none; }
   a { color: #000; }
   .notice { border: 1px solid #999; }
-  .gloss-pop { display: none !important; }
+  .gloss-pop, .app-note { display: none !important; }
   .gloss-term { text-decoration: none; }
 }

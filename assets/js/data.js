@@ -113,6 +113,13 @@ export function territoryFileFor(y) {
   return hit ? hit.file : idx.historical[0].file;
 }
 
+// Every map file (for "Keep every chapter offline").
+export function territoryFiles() {
+  const idx = store.territoryIndex;
+  if (!idx) return [];
+  return [...idx.historical.map((h) => h.file), idx.modern.file];
+}
+
 // ---------- Events (sub-chapter pages) ----------
 
 export function events() {
