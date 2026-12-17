@@ -1,0 +1,13 @@
+{
+  "name": "Itihāsa: Indian history on one map",
+  "short_name": "Itihāsa",
+  "description": "An open-source story map of Indian history, 322 BCE to 2026. Draft, not yet verified.",
+  "start_url": "./#/map",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#7a3b1e",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "ch04",
+  "num": 4,
+  "from": 550,
+  "to": 749,
+  "approx": true,
+  "span": "c. 550\u2013750",
+  "title": "Harsha, Chalukyas and Pallavas",
+  "oneLine": "Big regional kingdoms competed across the land: Harsha in the north, the Chalukyas in the Deccan, the Pallavas in the south, while Arabs reached Sindh.",
+  "summary": "After the Guptas, regional powers took over. Harsha ruled much of the north from Kannauj and hosted the Chinese pilgrim Xuanzang. His push south was stopped by the Chalukya king Pulakeshin II near the Narmada. Chalukyas and Pallavas fought for generations while building temples at Badami, Aihole and Mamallapuram, and Tamil poet-saints spread bhakti. In 711\u2013712 an Arab army conquered Sindh. In Kashmir the Karkota kings grew powerful, and to the north the Tibetan empire rose.",
+  "bigPicture": [
+    "With the Guptas gone, no single power ruled the north for long. The Maukharis of Kannauj and the Later Guptas competed, and then Harsha (r. 606\u2013647) built a large kingdom from Kannauj. The Chinese monk Xuanzang spent years in his realm and studied at Nalanda.",
+    "In the Deccan, the Chalukyas of Badami rose under Pulakeshin II, who stopped Harsha's southern advance near the Narmada. In the Tamil country, the Pallavas of Kanchipuram became their great rivals; the two dynasties captured each other's capitals in turn.",
+    "This was a great age of building in stone: rock-cut and free-standing temples at Badami, Aihole, Pattadakal and Mamallapuram. Tamil poet-saints, the Nayanars and Alvars, sang of devotion to Shiva and Vishnu. At the frontiers, an Arab army took Sindh in 711\u2013712, and the Tibetan empire became a major power."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "Kannauj became the prize city of the north. Harsha ruled from there; his court poet Banabhatta wrote his biography, the Harshacharita."},
+    {"r": "deccan", "text": "Pulakeshin II's victories are recorded in the Aihole inscription of 634. The Chalukyas built at Badami, Aihole and Pattadakal, where northern and southern temple styles stand side by side."},
+    {"r": "south", "text": "The Pallavas fought the Chalukyas and the Pandyas of Madurai. Narasimhavarman I took Badami in 642 and is linked with the rock monuments of Mamallapuram, which carries his title Mamalla."},
+    {"r": "northwest", "text": "In 711\u2013712, Muhammad bin Qasim, sent by the Umayyad governor of Iraq, conquered Sindh and Multan. In the following decades, kings in Rajasthan and Gujarat, including the Pratihara Nagabhata I, checked Arab raids further east."},
+    {"r": "himalaya", "text": "Kashmir's Karkota dynasty rose; the later chronicle Rajatarangini makes its king Lalitaditya Muktapida famous for his campaigns and the Martand sun temple."},
+    {"r": "west", "text": "The Maitrakas of Valabhi, in Saurashtra, ran a port kingdom and a celebrated centre of learning."},
+    {"r": "east", "text": "Shashanka of Gauda, in Bengal, was Harsha's great rival; after him Bengal fell into a long time of disorder."},
+    {"r": "northeast", "text": "Bhaskaravarman of Kamarupa allied with Harsha, and Xuanzang visited his court."},
+    {"r": "tibetchina", "text": "The Tibetan empire, founded under Songtsen Gampo, became a power on India's northern frontier, and Tang China sent envoys to Harsha's court."},
+    {"r": "lanka", "text": "Sri Lankan princes were drawn into southern Indian wars; Pallava armies helped Manavanna take the throne of Anuradhapura."}
+  ],
+  "turningPoints": [
+    {"y": 606, "when": "606", "text": "Harsha comes to power.", "place": "kannauj"},
+    {"y": 620, "when": "c. 618\u2013635", "text": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated)."},
+    {"y": 634, "when": "634", "text": "The Aihole inscription records Pulakeshin II's victories.", "place": "aihole"},
+    {"y": 637, "when": "c. 630\u2013645", "text": "Xuanzang travels in India and studies at Nalanda.", "place": "nalanda"},
+    {"y": 642, "when": "642", "text": "The Pallava king Narasimhavarman I takes Badami.", "place": "badami"},
+    {"y": 712, "when": "711\u2013712", "text": "Muhammad bin Qasim conquers Sindh.", "place": "debal"},
+    {"y": 740, "when": "c. 740", "text": "The Chalukya king Vikramaditya II takes Kanchipuram.", "place": "kanchipuram"}
+  ],
+  "people": [
+    {"name": "Harsha", "when": "r. 606\u2013647", "text": "King of Kannauj, playwright, and patron of Buddhist and Shaiva institutions."},
+    {"name": "Pulakeshin II", "when": "r. c. 610\u2013642", "text": "Chalukya king who stopped Harsha and fought the Pallavas."},
+    {"name": "Narasimhavarman I", "when": "r. c. 630\u2013668", "text": "Pallava king who took Badami; Mamallapuram is named after his title."},
+    {"name": "Xuanzang", "when": "602\u2013664", "text": "Chinese monk who studied at Nalanda and wrote a detailed account of India."},
+    {"name": "Banabhatta", "when": "7th century", "text": "Court poet who wrote the Harshacharita and Kadambari."},
+    {"name": "Appar (Tirunavukkarasar)", "when": "7th century", "text": "Tamil Shaiva poet-saint whose hymns are still sung."},
+    {"name": "Lalitaditya Muktapida", "when": "r. c. 724\u2013760", "text": "Karkota king of Kashmir, celebrated in the Rajatarangini."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Inscriptions such as the Aihole prashasti (634) and Pallava and Chalukya copper-plate grants."},
+    {"label": "evidence", "text": "Xuanzang's Great Tang Records on the Western Regions, and the biography written by his disciple."},
+    {"label": "tradition", "text": "Banabhatta's Harshacharita, a court biography in ornate prose."},
+    {"label": "tradition", "text": "Kalhana's Rajatarangini (12th century) for Kashmir, written long after the events."}
+  ],
+  "debates": [
+    "How large Harsha's kingdom was, and when he clashed with Pulakeshin II.",
+    "How much the earlier Huna wars had damaged towns and trade in the north."
+  ],
+  "world": [
+    "Islam begins in Arabia; the early caliphates expand rapidly after 632.",
+    "Tang China (618\u2013907) becomes the largest empire of its time.",
+    "The Byzantine empire holds the eastern Mediterranean."
+  ],
+  "readNext": [
+    {"level": "start", "text": "John Keay, India: A History (2000)"},
+    {"level": "deeper", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"},
+    {"level": "deeper", "text": "Sally Hovey Wriggins, Xuanzang: A Buddhist Pilgrim on the Silk Road (1996)"},
+    {"level": "primary", "text": "Banabhatta, The Harsha-carita, translated by E. B. Cowell and F. W. Thomas (1897)"}
+  ],
+  "goSee": [
+    {"name": "Mamallapuram (Tamil Nadu)", "place": "mamallapuram", "text": "The Shore Temple and rock-cut monuments; a UNESCO site."},
+    {"name": "Badami and Aihole (Karnataka)", "place": "badami", "text": "Chalukya cave temples and some of the earliest stone temples."},
+    {"name": "Pattadakal (Karnataka)", "place": "pattadakal", "text": "Chalukya temples in northern and southern styles; a UNESCO site."},
+    {"name": "Martand sun temple (Kashmir)", "place": "martand", "text": "Ruins of the temple linked with Lalitaditya."}
+  ],
+  "places": ["kannauj", "thanesar", "nalanda", "badami", "aihole", "pattadakal", "kanchipuram", "mamallapuram", "madurai", "valabhi", "debal", "multan", "srinagar", "martand", "anuradhapura", "guwahati"],
+  "sources": [
+    {"title": "Harsha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Harsha"},
+    {"title": "Pulakeshin II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"},
+    {"title": "Pallava dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"},
+    {"title": "Xuanzang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Xuanzang"},
+    {"title": "Umayyad campaigns in India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Umayyad_campaigns_in_India"},
+    {"title": "Karkota dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"},
+    {"title": "Group of Monuments at Mahabalipuram (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"}
+  ]
+}

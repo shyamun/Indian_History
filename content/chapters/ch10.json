@@ -1,0 +1,84 @@
+{
+  "id": "ch10",
+  "num": 10,
+  "from": 1818,
+  "to": 1857,
+  "approx": false,
+  "span": "1818\u20131858",
+  "title": "Company rule",
+  "oneLine": "The East India Company ruled most of India, swallowed the Sikh empire and many kingdoms, and faced a great revolt in 1857.",
+  "summary": "After 1818 the East India Company was the paramount power. It conquered Sindh (1843) and, after two wars, the Sikh empire (1849), and annexed states through the 'doctrine of lapse'. Indian reformers such as Ram Mohan Roy and Savitribai and Jyotirao Phule debated faith, caste and education; sati was banned in 1829; railways arrived in the 1850s. In 1857 sepoys at Meerut rebelled, and the revolt spread across the north under leaders such as Bahadur Shah Zafar, Rani Lakshmibai and Kunwar Singh. After crushing it, Britain ended Company rule in 1858.",
+  "bigPicture": [
+    "With the Marathas defeated, the Company ruled much of India directly and the rest indirectly, through princely states bound by treaties. It took Assam after the First Anglo-Burmese War (1826), Sindh in 1843 and Punjab in 1849 after two Anglo-Sikh wars. It also annexed states such as Satara, Jhansi and Nagpur when their rulers died without a natural heir, and Awadh in 1856, claiming misrule.",
+    "Colonial rule brought new taxes, courts and English education and, from the 1850s, railways and the telegraph. Indians responded in many ways: Ram Mohan Roy campaigned against sati and founded the Brahmo Samaj, and Savitribai and Jyotirao Phule opened a school for girls in Pune in 1848.",
+    "In May 1857, sepoys at Meerut rebelled and marched to Delhi, proclaiming the old emperor Bahadur Shah Zafar as their leader. The revolt spread through the north and centre, led by figures such as Rani Lakshmibai of Jhansi, Nana Saheb, Tatya Tope, Begum Hazrat Mahal and Kunwar Singh. It was crushed with great violence by 1858, and the British Crown then took over from the Company."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "Awadh's annexation in 1856 angered its soldiers and landholders. Lucknow saw a long siege in 1857, with Begum Hazrat Mahal leading the rebels there, and Kanpur saw some of the worst killings on both sides."},
+    {"r": "northwest", "text": "Ranjit Singh's death in 1839 left a weakened Sikh state. The Company won the Anglo-Sikh wars of 1845\u201346 and 1848\u201349 and annexed Punjab; Sindh had been conquered in 1843."},
+    {"r": "central", "text": "Rani Lakshmibai of Jhansi fought the British in 1857\u201358 and died in battle near Gwalior. Tatya Tope kept up a guerrilla war until 1859."},
+    {"r": "east", "text": "Calcutta was the Company's capital and the centre of a lively world of reform, print and debate. The Santhal rebellion of 1855\u201356 rose against landlords, moneylenders and officials."},
+    {"r": "northeast", "text": "After the First Anglo-Burmese War (1824\u201326), the Company took Assam, and tea plantations soon began there."},
+    {"r": "deccan", "text": "Hyderabad and Mysore remained princely states. In Maharashtra, the Phules began their campaigns for education and against caste."},
+    {"r": "south", "text": "Madras Presidency covered much of the south, while Travancore and Cochin were princely states. Under the ryotwari system, cultivators paid land tax directly to the state."},
+    {"r": "himalaya", "text": "In 1846 the Dogra ruler Gulab Singh acquired Kashmir from the British under the Treaty of Amritsar, founding the princely state of Jammu and Kashmir."},
+    {"r": "lanka", "text": "Britain ruled all of Sri Lanka after taking Kandy in 1815, and coffee plantations brought Tamil workers from south India."}
+  ],
+  "turningPoints": [
+    {"y": 1826, "when": "1826", "text": "Treaty of Yandabo: the Company takes Assam.", "place": "guwahati"},
+    {"y": 1829, "when": "1829", "text": "Sati is banned in the Bengal Presidency.", "place": "calcutta"},
+    {"y": 1843, "when": "1843", "text": "Sindh is conquered.", "place": "hyderabad_sindh"},
+    {"y": 1846, "when": "1846", "text": "The Treaty of Amritsar creates the princely state of Jammu and Kashmir.", "place": "amritsar"},
+    {"y": 1848, "when": "1848", "text": "The Phules open a school for girls in Pune.", "place": "pune"},
+    {"y": 1849, "when": "1849", "text": "Punjab is annexed.", "place": "lahore"},
+    {"y": 1853, "when": "1853", "text": "The first passenger train runs from Bombay to Thane.", "place": "bombay"},
+    {"y": 1856, "when": "1856", "text": "Awadh is annexed.", "place": "lucknow"},
+    {"y": 1857, "when": "1857", "text": "The revolt begins at Meerut.", "place": "meerut"}
+  ],
+  "people": [
+    {"name": "Ram Mohan Roy", "when": "1772\u20131833", "text": "Reformer who campaigned against sati and founded the Brahmo Samaj."},
+    {"name": "Savitribai Phule", "when": "1831\u20131897", "text": "Teacher and poet who opened schools for girls."},
+    {"name": "Jyotirao Phule", "when": "1827\u20131890", "text": "Reformer who fought caste discrimination and founded the Satyashodhak Samaj."},
+    {"name": "Rani Lakshmibai", "when": "c. 1828\u20131858", "text": "Queen of Jhansi who fought in 1857\u201358."},
+    {"name": "Bahadur Shah Zafar", "when": "1775\u20131862", "text": "The last Mughal emperor, exiled to Rangoon after 1857."},
+    {"name": "Begum Hazrat Mahal", "when": "c. 1820\u20131879", "text": "Led the rebels in Lucknow."},
+    {"name": "Kunwar Singh", "when": "1777\u20131858", "text": "Elderly landholder of Jagdishpur who led the revolt in Bihar."},
+    {"name": "Lord Dalhousie", "when": "1812\u20131860", "text": "Governor-General behind the doctrine of lapse."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Company records, newspapers, letters and Indian petitions."},
+    {"label": "evidence", "text": "Rebel proclamations, and Indian accounts such as Ghalib's Dastambu, a diary of Delhi in 1857."},
+    {"label": "debated", "text": "Most early histories of 1857 were written by the British; later historians added Indian sources and voices."}
+  ],
+  "debates": [
+    "Whether 1857 was a mutiny, a peasant revolt or a first war of independence; it was partly each.",
+    "How far colonial 'reforms' helped or harmed Indian society."
+  ],
+  "world": [
+    "Britain abolishes slavery in most of its empire (1833) and leads the industrial revolution.",
+    "China loses the Opium Wars to Britain (1839\u20131842 and 1856\u20131860).",
+    "Revolutions sweep Europe in 1848."
+  ],
+  "readNext": [
+    {"level": "start", "text": "William Dalrymple, The Last Mughal (2006)"},
+    {"level": "deeper", "text": "Rudrangshu Mukherjee, Awadh in Revolt, 1857\u20131858 (1984)"},
+    {"level": "deeper", "text": "Bipan Chandra and others, India's Struggle for Independence (1989), opening chapters"},
+    {"level": "primary", "text": "Vishnubhat Godse, Maza Pravas, an eyewitness account of 1857 (English: 1857, The Real Story of the Great Uprising, 2011)"}
+  ],
+  "goSee": [
+    {"name": "Jhansi fort (Uttar Pradesh)", "place": "jhansi", "text": "Rani Lakshmibai's fort."},
+    {"name": "The Residency, Lucknow", "place": "lucknow", "text": "Ruins kept as they were after the siege of 1857."},
+    {"name": "Bhide Wada, Pune", "place": "pune", "text": "Site of the Phules' first school for girls."},
+    {"name": "Lahore Fort (Pakistan)", "place": "lahore", "text": "With Ranjit Singh's samadhi beside it."}
+  ],
+  "places": ["calcutta", "bombay", "madras", "delhi", "meerut", "lucknow", "kanpur", "jhansi", "gwalior", "jagdishpur", "lahore", "amritsar", "hyderabad_sindh", "pune", "guwahati", "kandy"],
+  "sources": [
+    {"title": "Company rule in India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"},
+    {"title": "Anglo-Sikh wars (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anglo-Sikh_wars"},
+    {"title": "Doctrine of lapse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Doctrine_of_lapse"},
+    {"title": "Ram Mohan Roy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy"},
+    {"title": "Savitribai Phule (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Savitribai_Phule"},
+    {"title": "Indian Rebellion of 1857 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"},
+    {"title": "Rani of Jhansi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"}
+  ]
+}

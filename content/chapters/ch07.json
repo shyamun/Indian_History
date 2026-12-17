@@ -1,0 +1,89 @@
+{
+  "id": "ch07",
+  "num": 7,
+  "from": 1206,
+  "to": 1525,
+  "approx": false,
+  "span": "1206\u20131526",
+  "title": "Sultanates and southern empires",
+  "oneLine": "Delhi's sultans built a new state and held off the Mongols, while Vijayanagara, the Bahmanis and many regional kingdoms rose across the land.",
+  "summary": "In 1206 a Turkic general, Qutb-ud-din Aibak, began the Delhi Sultanate, which five dynasties ruled for three centuries. Alauddin Khalji repelled Mongol invasions and sent armies deep into the south. Vijayanagara (1336) and the Bahmani Sultanate (1347) rose in the Deccan. Timur sacked Delhi in 1398. Regional kingdoms and sultanates flourished in Bengal, Gujarat, Kashmir, Odisha, Rajasthan and Assam. Bhakti and Sufi teachers drew followers across communities, and in 1498 Vasco da Gama reached Calicut.",
+  "bigPicture": [
+    "After Muhammad of Ghor's death, his general Qutb-ud-din Aibak ruled from Delhi from 1206. The Delhi Sultanate that followed had five dynasties: the Mamluks (often called the 'Slave' dynasty), Khaljis, Tughlaqs, Sayyids and Lodis. Persian became a language of government, and new styles of building, music and food mixed with older ones.",
+    "The sultanate faced Mongol armies from Central Asia. Alauddin Khalji (r. 1296\u20131316) defeated several invasions, and his general Malik Kafur raided the Yadava, Kakatiya, Hoysala and Pandya kingdoms of the south, forcing them to pay tribute. Muhammad bin Tughlaq briefly moved the capital to Daulatabad. In 1398 Timur sacked Delhi.",
+    "The south reorganised. Vijayanagara was founded in 1336 by the brothers Harihara and Bukka and grew into a great empire with its capital at Hampi. The Bahmani Sultanate, founded in 1347, was its rival in the Deccan. Across the land, bhakti poets such as Kabir and Ravidas and Sufi masters such as Nizamuddin Auliya drew followers from every background, and Guru Nanak began teaching in Punjab."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "Delhi was the centre: the Qutb Minar rose from about 1199, Iltutmish made the sultanate stable, and his daughter Razia ruled as sultan from 1236 to 1240. Jaunpur, in the east, had its own sultanate for most of the 1400s."},
+    {"r": "northwest", "text": "Mongol armies raided Punjab and Sindh again and again in the 1200s and early 1300s. Multan and Lahore were frontier cities, and Timur crossed the Indus in 1398."},
+    {"r": "west", "text": "Rajput kingdoms such as Mewar resisted the sultans; Alauddin Khalji took Chittor in 1303, and Rana Kumbha of Mewar (r. 1433\u20131468) later built the Vijay Stambha there. The Gujarat Sultanate, from 1407, made Ahmedabad and its ports rich."},
+    {"r": "deccan", "text": "The Kakatiyas of Warangal, the Yadavas of Devagiri and the Hoysalas fell to Delhi's armies between about 1308 and 1343. The Bahmani Sultanate ruled from Gulbarga and later Bidar, where the minister Mahmud Gawan built a famous college."},
+    {"r": "south", "text": "Vijayanagara's kings ruled from Hampi and extended their power over the Tamil country. A Vijayanagara prince, Kumara Kampana, ended the Madurai Sultanate in 1378; his queen Gangadevi wrote a Sanskrit poem about the campaign."},
+    {"r": "east", "text": "The Bengal Sultanate, from 1352, supported literature in Bengali. In Odisha, the Eastern Gangas built the Konark sun temple around 1250, and the Gajapati kings took over in 1434."},
+    {"r": "northeast", "text": "In 1228 the Ahoms, led by Sukaphaa, crossed the Patkai hills into the Brahmaputra valley and founded a kingdom that lasted six centuries."},
+    {"r": "himalaya", "text": "Kashmir's sultans ruled from 1339; Zain-ul-Abidin (r. 1418\u20131470) is remembered for tolerance and for crafts such as papier-mache and shawl weaving. In Nepal, the Malla kings ruled the Kathmandu valley."},
+    {"r": "lanka", "text": "Sri Lanka divided between the Jaffna kingdom in the north and Sinhala kingdoms in the south, whose capitals moved from Dambadeniya to Kotte."},
+    {"r": "seasia", "text": "Majapahit, in Java, became the last great Hindu-Buddhist empire of Southeast Asia, while Islam spread through ports such as Malacca."}
+  ],
+  "turningPoints": [
+    {"y": 1206, "when": "1206", "text": "Qutb-ud-din Aibak begins the Delhi Sultanate.", "place": "delhi"},
+    {"y": 1228, "when": "1228", "text": "The Ahom kingdom is founded in Assam."},
+    {"y": 1236, "when": "1236", "text": "Razia becomes sultan of Delhi.", "place": "delhi"},
+    {"y": 1303, "when": "1303", "text": "Alauddin Khalji takes Chittor.", "place": "chittorgarh"},
+    {"y": 1311, "when": "1310\u201311", "text": "Malik Kafur's armies reach the far south.", "place": "madurai"},
+    {"y": 1336, "when": "1336", "text": "Vijayanagara is founded.", "place": "hampi"},
+    {"y": 1347, "when": "1347", "text": "The Bahmani Sultanate is founded.", "place": "gulbarga"},
+    {"y": 1398, "when": "1398", "text": "Timur sacks Delhi.", "place": "delhi"},
+    {"y": 1498, "when": "1498", "text": "Vasco da Gama reaches Calicut.", "place": "calicut"}
+  ],
+  "people": [
+    {"name": "Razia Sultan", "when": "r. 1236\u20131240", "text": "The only woman to rule the Delhi Sultanate."},
+    {"name": "Alauddin Khalji", "when": "r. 1296\u20131316", "text": "Sultan who repelled the Mongols and sent armies south."},
+    {"name": "Amir Khusrau", "when": "1253\u20131325", "text": "Poet and musician of Delhi who wrote in Persian and Hindavi."},
+    {"name": "Harihara and Bukka", "when": "14th century", "text": "Brothers who founded Vijayanagara in 1336."},
+    {"name": "Zain-ul-Abidin", "when": "r. 1418\u20131470", "text": "Sultan of Kashmir remembered for tolerance and for crafts."},
+    {"name": "Kabir", "when": "15th century", "text": "Weaver-poet whose verses mock pride and empty ritual on all sides."},
+    {"name": "Rana Kumbha", "when": "r. 1433\u20131468", "text": "Ruler of Mewar who built forts and the Vijay Stambha at Chittor."},
+    {"name": "Guru Nanak", "when": "1469\u20131539", "text": "Founder of Sikhism."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Persian court histories, such as Minhaj's Tabaqat-i Nasiri and Barani's Tarikh-i Firoz Shahi."},
+    {"label": "evidence", "text": "Travellers: Ibn Battuta, who served Muhammad bin Tughlaq; later, Abdur Razzaq and Niccol\u00f2 de' Conti at Vijayanagara."},
+    {"label": "evidence", "text": "Coins and inscriptions in Persian, Sanskrit, Telugu, Kannada and Tamil, and buildings from the Qutb Minar to Hampi."},
+    {"label": "tradition", "text": "Songs of the bhakti saints, collected later, some in the Guru Granth Sahib."}
+  ],
+  "debates": [
+    "How much the sultanate changed Indian society, and how much it adapted to it.",
+    "The scale of destruction in the southern campaigns, which the sources describe very differently."
+  ],
+  "world": [
+    "The Mongol empire spans Asia; the Black Death strikes Europe and the Middle East (1347\u20131351).",
+    "Ming China sends Zheng He's fleets to Calicut and beyond (1405\u20131433).",
+    "The Ottomans take Constantinople (1453)."
+  ],
+  "readNext": [
+    {"level": "start", "text": "Abraham Eraly, The Age of Wrath: A History of the Delhi Sultanate (2014)"},
+    {"level": "start", "text": "Manu S. Pillai, Rebel Sultans: The Deccan from Khilji to Shivaji (2018)"},
+    {"level": "deeper", "text": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part I (1997)"},
+    {"level": "deeper", "text": "Richard M. Eaton, India in the Persianate Age, 1000\u20131765 (2019)"},
+    {"level": "primary", "text": "The Travels of Ibn Battuta, translated by H. A. R. Gibb"}
+  ],
+  "goSee": [
+    {"name": "Qutb Minar complex (Delhi)", "place": "delhi", "text": "Delhi's first sultanate monuments; a UNESCO site."},
+    {"name": "Hampi (Karnataka)", "place": "hampi", "text": "Ruins of Vijayanagara's capital; a UNESCO site."},
+    {"name": "Konark sun temple (Odisha)", "place": "konark", "text": "The 13th-century chariot temple; a UNESCO site."},
+    {"name": "Chittorgarh fort (Rajasthan)", "place": "chittorgarh", "text": "Mewar's great fort with the Vijay Stambha."},
+    {"name": "Bidar fort and madrasa (Karnataka)", "place": "bidar", "text": "Bahmani capital with Mahmud Gawan's college."}
+  ],
+  "places": ["delhi", "chittorgarh", "warangal", "devagiri", "dwarasamudra", "madurai", "hampi", "gulbarga", "bidar", "calicut", "jaunpur", "gaur", "konark", "srinagar", "ahmedabad", "multan", "kotte"],
+  "sources": [
+    {"title": "Delhi Sultanate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate"},
+    {"title": "Alauddin Khalji (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"},
+    {"title": "Mongol invasions of India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_India"},
+    {"title": "Vijayanagara Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"},
+    {"title": "Bahmani Sultanate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"},
+    {"title": "Ahom kingdom (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ahom_kingdom"},
+    {"title": "Bhakti movement (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bhakti_movement"},
+    {"title": "Vasco da Gama (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"}
+  ]
+}

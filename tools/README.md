@@ -1,0 +1,31 @@
+# Tools
+
+## check_content.py
+
+Checks chapters, places, regions, the ruler list and the translation files for mistakes that would break the app (unknown place ids, missing fields, bad labels, missing translations).
+
+```sh
+python3 tools/check_content.py
+```
+
+## build_map_data.py
+
+Rebuilds the map files in `data/` from the original datasets. You only need this to change how the map data is made; the built files are already in the repository.
+
+1. Install the one dependency: `pip install -r tools/requirements.txt` (Shapely 2).
+2. Download, each into its own empty folder:
+   - Cliopatria v0.2.2: <https://github.com/Seshat-Global-History-Databank/cliopatria> (unzip `cliopatria.geojson.zip`).
+   - Natural Earth GeoJSON (<https://github.com/nvkelso/natural-earth-vector>, folder `geojson/`): `ne_50m_land`, `ne_50m_lakes`, `ne_50m_rivers_lake_centerlines`, `ne_10m_rivers_lake_centerlines`, `ne_10m_admin_0_countries_ind`, and `ne_10m_admin_1_states_provinces`.
+3. Run, from the project folder:
+
+```sh
+python3 tools/build_map_data.py \
+  --clio path/to/cliopatria.geojson \
+  --ne path/to/natural-earth-folder \
+  --admin1 path/to/ne_10m_admin_1_states_provinces.geojson \
+  --out data
+```
+
+It takes about 20 seconds and writes `data/basemap/*`, `data/territories/historical/<century>.geojson`, `data/territories/modern.geojson` and `data/territories/index.json`.
+
+What the script changes in Cliopatria (simplification, clipping, merging) is listed in [docs/DATA_SOURCES.md](../docs/DATA_SOURCES.md); keep that list up to date if you change the script, because the CC BY 4.0 licence asks us to say what we changed.

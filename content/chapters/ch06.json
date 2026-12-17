@@ -1,0 +1,88 @@
+{
+  "id": "ch06",
+  "num": 6,
+  "from": 1000,
+  "to": 1205,
+  "approx": true,
+  "span": "c. 1000\u20131206",
+  "title": "Cholas, Rajputs and raids from the northwest",
+  "oneLine": "While Chola fleets crossed the Bay of Bengal, raiders from Ghazni struck the north, and Rajput kingdoms rose and fell until the Ghurid conquest.",
+  "summary": "Around 1000 CE, the Cholas under Rajaraja I and Rajendra I became the strongest power in the south, taking northern Sri Lanka and raiding Srivijaya across the sea. In the same decades, Mahmud of Ghazni raided northern temple cities, including Somnath in 1025\u201326. The north was divided among Paramaras, Chandelas, Chaulukyas, Chahamanas, Gahadavalas and others. In 1192 Muhammad of Ghor defeated Prithviraj Chauhan at Tarain, opening the way for Turkic rule from Delhi.",
+  "bigPicture": [
+    "In the south, Rajaraja I (r. 985\u20131014) and his son Rajendra I made the Cholas an empire. They conquered northern Sri Lanka, built the great Brihadishvara temple at Thanjavur, marched to the Ganga, and around 1025 sent a naval expedition against Srivijaya in Southeast Asia.",
+    "In the same years, Mahmud, the Turkic ruler of Ghazni in Afghanistan, raided northern India many times between 1000 and 1027; later writers counted seventeen raids. He sacked rich temple cities such as Mathura, Kannauj and Somnath, and annexed Punjab. The scholar Al-Biruni, who came with his court, wrote a remarkable study of Indian science and society.",
+    "In the north and centre, regional kingdoms flourished and fought one another: Paramaras in Malwa, Chandelas in Bundelkhand, Chaulukyas in Gujarat, Chahamanas in Rajasthan and Delhi, Gahadavalas at Kannauj and Varanasi, and Senas in Bengal. In 1192, Muhammad of Ghor defeated Prithviraj Chauhan at Tarain; his generals soon took Delhi, Bihar and Bengal."
+  ],
+  "regions": [
+    {"r": "south", "text": "Chola temples, bronzes and village assemblies flourished; inscriptions at Uttiramerur describe how village councils were chosen. Rajendra I built a new capital, Gangaikonda Cholapuram, named for his march to the Ganga."},
+    {"r": "deccan", "text": "The Western Chalukyas of Kalyani fought the Cholas for decades. Later their former vassals, the Hoysalas, Kakatiyas and Yadavas, rose to power. In Karnataka, Basavanna led the Lingayat (Virashaiva) movement in the 1100s."},
+    {"r": "northwest", "text": "Mahmud of Ghazni (r. 998\u20131030) defeated the Hindu Shahis and annexed Punjab, and Lahore became a Ghaznavid city. In the late 1100s the Ghurids, from central Afghanistan, replaced the Ghaznavids."},
+    {"r": "west", "text": "The Chaulukyas (Solankis) of Gujarat rebuilt Somnath and patronised the Jain temples of Mount Abu. In 1178 their army defeated Muhammad of Ghor near Mount Abu."},
+    {"r": "central", "text": "The Paramara king Bhoja of Malwa (r. c. 1010\u20131055) was famed as a scholar-king, and the Chandelas built the temples of Khajuraho."},
+    {"r": "ganga", "text": "The Gahadavalas ruled Kannauj and Varanasi, and the Chahamanas (Chauhans) held Ajmer and Delhi. Prithviraj III won the first battle of Tarain in 1191 but lost the second in 1192."},
+    {"r": "east", "text": "The Palas gave way to the Senas in Bengal, and Odisha's Eastern Gangas began the Jagannath temple at Puri. Around 1200 the Ghurid general Bakhtiyar Khalji raided Bihar and took the Sena capital; Buddhist monasteries in Bihar were sacked or abandoned around this time."},
+    {"r": "lanka", "text": "The Cholas ruled northern Sri Lanka from 993 until Vijayabahu I drove them out in 1070. Parakramabahu I (r. 1153\u20131186) made Polonnaruwa a grand capital with huge reservoirs."},
+    {"r": "himalaya", "text": "Kashmir under the Lohara kings saw turbulent politics; Kalhana wrote the Rajatarangini, a verse history of Kashmir, around 1148\u201349."},
+    {"r": "seasia", "text": "Chola fleets raided Srivijaya around 1025. In Cambodia, the Khmer king Suryavarman II built Angkor Wat in the 1100s."}
+  ],
+  "turningPoints": [
+    {"y": 1000, "when": "c. 1000", "text": "Mahmud of Ghazni begins his raids into India.", "place": "ghazni"},
+    {"y": 1010, "when": "c. 1010", "text": "The Brihadishvara temple at Thanjavur is completed.", "place": "thanjavur"},
+    {"y": 1025, "when": "c. 1025", "text": "Rajendra I's navy raids Srivijaya.", "place": "gangaikonda"},
+    {"y": 1026, "when": "1025\u201326", "text": "Mahmud of Ghazni sacks Somnath.", "place": "somnath"},
+    {"y": 1070, "when": "1070", "text": "Vijayabahu I ends Chola rule in Sri Lanka.", "place": "polonnaruwa"},
+    {"y": 1178, "when": "1178", "text": "Gujarat's army defeats Muhammad of Ghor near Mount Abu.", "place": "mountabu"},
+    {"y": 1191, "when": "1191", "text": "Prithviraj Chauhan defeats Muhammad of Ghor at Tarain.", "place": "tarain"},
+    {"y": 1192, "when": "1192", "text": "Muhammad of Ghor wins the second battle of Tarain.", "place": "tarain"}
+  ],
+  "people": [
+    {"name": "Rajaraja I", "when": "r. 985\u20131014", "text": "Chola king who built the Thanjavur temple and conquered northern Sri Lanka."},
+    {"name": "Rajendra I", "when": "r. 1014\u20131044", "text": "Chola king who marched to the Ganga and raided Srivijaya."},
+    {"name": "Mahmud of Ghazni", "when": "r. 998\u20131030", "text": "Turkic ruler of Ghazni who raided northern India and annexed Punjab."},
+    {"name": "Al-Biruni", "when": "973\u2013c. 1050", "text": "Scholar from Khwarazm who wrote a careful study of India, the Kitab al-Hind."},
+    {"name": "Bhoja", "when": "r. c. 1010\u20131055", "text": "Paramara king of Malwa, remembered as a poet and patron."},
+    {"name": "Basavanna", "when": "12th century", "text": "Kannada poet and reformer who led the Lingayat movement."},
+    {"name": "Prithviraj Chauhan", "when": "r. c. 1177\u20131192", "text": "Chahamana king of Ajmer and Delhi, defeated at Tarain in 1192."},
+    {"name": "Parakramabahu I", "when": "r. 1153\u20131186", "text": "Sri Lankan king who rebuilt Polonnaruwa and its reservoirs."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Chola inscriptions on temple walls, listing conquests, gifts and village affairs."},
+    {"label": "evidence", "text": "Al-Biruni's Kitab al-Hind (c. 1030), and Persian histories of Mahmud's raids."},
+    {"label": "tradition", "text": "Prithviraj Raso, a later heroic poem about Prithviraj, which mixes legend and history."},
+    {"label": "evidence", "text": "Temple remains at Somnath, Khajuraho and Thanjavur."}
+  ],
+  "debates": [
+    "Mahmud's motives: plunder, politics, religion, or all three.",
+    "Why the northern kingdoms did not unite against the Ghurids."
+  ],
+  "world": [
+    "The First Crusade captures Jerusalem (1099).",
+    "Song China prints paper money and builds large merchant fleets.",
+    "Angkor Wat is built in Cambodia (12th century)."
+  ],
+  "readNext": [
+    {"level": "start", "text": "John Keay, India: A History (2000)"},
+    {"level": "deeper", "text": "Romila Thapar, Somanatha: The Many Voices of a History (2004)"},
+    {"level": "deeper", "text": "K. A. Nilakanta Sastri, The Cholas (1935)"},
+    {"level": "deeper", "text": "Richard M. Eaton, India in the Persianate Age, 1000\u20131765 (2019)"},
+    {"level": "primary", "text": "Alberuni's India, translated by Edward Sachau (1888)"}
+  ],
+  "goSee": [
+    {"name": "Brihadishvara temple, Thanjavur (Tamil Nadu)", "place": "thanjavur", "text": "Rajaraja's great temple, part of the UNESCO Great Living Chola Temples."},
+    {"name": "Gangaikonda Cholapuram (Tamil Nadu)", "place": "gangaikonda", "text": "Rajendra's capital temple."},
+    {"name": "Khajuraho (Madhya Pradesh)", "place": "khajuraho", "text": "Chandela temples; a UNESCO site."},
+    {"name": "Somnath (Gujarat)", "place": "somnath", "text": "A coastal temple rebuilt many times, most recently in 1951."},
+    {"name": "Polonnaruwa (Sri Lanka)", "place": "polonnaruwa", "text": "Ruins of Parakramabahu's capital; a UNESCO site."}
+  ],
+  "places": ["thanjavur", "gangaikonda", "somnath", "ghazni", "lahore", "kalyani", "dhar", "khajuraho", "mountabu", "ajmer", "tarain", "delhi", "kannauj", "polonnaruwa", "puri", "srinagar"],
+  "sources": [
+    {"title": "Chola dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chola_dynasty"},
+    {"title": "Rajendra I (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rajendra_I"},
+    {"title": "Chola invasion of Srivijaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"},
+    {"title": "Mahmud of Ghazni (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"},
+    {"title": "Al-Biruni (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Biruni"},
+    {"title": "Second Battle of Tarain (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Tarain"},
+    {"title": "Paramara dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Paramara_dynasty"},
+    {"title": "Polonnaruwa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Polonnaruwa"}
+  ]
+}

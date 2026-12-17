@@ -1,0 +1,87 @@
+{
+  "id": "ch11",
+  "num": 11,
+  "from": 1858,
+  "to": 1946,
+  "approx": false,
+  "span": "1858\u20131947",
+  "title": "The Raj and the freedom struggle",
+  "oneLine": "Under Crown rule, Indians built a national movement of many voices that won independence in 1947, at the cost of a bloody Partition.",
+  "summary": "From 1858 the British Crown ruled India through a viceroy, alongside more than 560 princely states. Railways, famines, new schools and new politics changed the land. The Indian National Congress (1885) and the Muslim League (1906) grew, and Gandhi turned the freedom struggle into a mass movement: non-cooperation, the Salt March, Quit India. Revolutionaries, Ambedkar's fight against caste and Subhas Chandra Bose's army added other paths. In August 1947, India and Pakistan became independent, and Partition uprooted millions.",
+  "bigPicture": [
+    "After 1858 India was governed by the British Crown, with roughly three-fifths of the land in British provinces and the rest in more than 560 princely states. Railways, ports and plantations tied India to world markets, while famines in the 1870s and 1890s killed millions.",
+    "Educated Indians formed the Indian National Congress in 1885 to press for a greater say. The partition of Bengal in 1905 sparked the swadeshi movement, and the Muslim League was founded in 1906. After the Jallianwala Bagh massacre of 1919, Mahatma Gandhi led mass campaigns: non-cooperation (1920\u201322), civil disobedience with the Salt March (1930), and Quit India (1942).",
+    "The movement had many strands: revolutionaries such as Bhagat Singh, B. R. Ambedkar's struggle against caste, peasant and regional movements, women activists, and Subhas Chandra Bose's Indian National Army in the Second World War. Talks failed to keep the country united. In August 1947 British India was divided into India and Pakistan, amid violence that killed hundreds of thousands and uprooted around 15 million people."
+  ],
+  "regions": [
+    {"r": "ganga", "text": "The capital moved from Calcutta to Delhi in 1911, and New Delhi was inaugurated in 1931. In Champaran, Bihar, Gandhi led his first big campaign in India in 1917, for indigo farmers."},
+    {"r": "east", "text": "Bengal's partition of 1905 was reversed in 1911. Calcutta was a centre of literature and revolution; Rabindranath Tagore won the Nobel Prize in Literature in 1913. The Bengal famine of 1943 killed around three million people."},
+    {"r": "northwest", "text": "Punjab saw the Ghadar movement and the Jallianwala Bagh massacre at Amritsar in 1919. In the frontier province, Khan Abdul Ghaffar Khan's Khudai Khidmatgar practised non-violent resistance."},
+    {"r": "west", "text": "Gandhi's Salt March went from Sabarmati to Dandi in Gujarat in 1930. Bombay was the centre of business and the cotton industry, and the Quit India call was made there in 1942."},
+    {"r": "deccan", "text": "Hyderabad and Mysore were the largest princely states. In Maharashtra, Ambedkar led the Mahad satyagraha of 1927 for the right of Dalits to draw water from a public tank."},
+    {"r": "south", "text": "In Madras Presidency, Periyar's Self-Respect Movement challenged caste. In Travancore, the Vaikom satyagraha of 1924\u201325 fought for the right of all castes to use the roads around a temple."},
+    {"r": "northeast", "text": "Assam's tea gardens grew, worked by labourers brought from central India. In 1944 the battles of Imphal and Kohima stopped the Japanese advance into India."},
+    {"r": "himalaya", "text": "Jammu and Kashmir, Nepal and Bhutan stayed outside direct British rule. In 1947 Kashmir's accession became the subject of a lasting dispute."},
+    {"r": "lanka", "text": "Ceylon was a separate British colony; it became independent in February 1948."},
+    {"r": "seasia", "text": "Burma, ruled as a province of British India, was separated from it in 1937."}
+  ],
+  "turningPoints": [
+    {"y": 1858, "when": "1858", "text": "The Crown takes over from the Company."},
+    {"y": 1885, "when": "1885", "text": "The Indian National Congress is founded in Bombay.", "place": "bombay"},
+    {"y": 1905, "when": "1905", "text": "The partition of Bengal sparks the swadeshi movement.", "place": "calcutta"},
+    {"y": 1906, "when": "1906", "text": "The All-India Muslim League is founded in Dhaka.", "place": "dhaka"},
+    {"y": 1919, "when": "1919", "text": "The Jallianwala Bagh massacre.", "place": "amritsar"},
+    {"y": 1930, "when": "1930", "text": "The Salt March to Dandi.", "place": "dandi"},
+    {"y": 1942, "when": "1942", "text": "The Quit India movement begins.", "place": "bombay"},
+    {"y": 1943, "when": "1943", "text": "The Bengal famine.", "place": "calcutta"},
+    {"y": 1947, "when": "August 1947", "text": "Independence and Partition.", "place": "delhi"}
+  ],
+  "people": [
+    {"name": "Dadabhai Naoroji", "when": "1825\u20131917", "text": "Economist of the 'drain of wealth' and an early Congress leader."},
+    {"name": "Bal Gangadhar Tilak", "when": "1856\u20131920", "text": "Leader who declared that swaraj was his birthright."},
+    {"name": "Mahatma Gandhi", "when": "1869\u20131948", "text": "Led mass non-violent campaigns against British rule."},
+    {"name": "Sarojini Naidu", "when": "1879\u20131949", "text": "Poet and Congress president in 1925."},
+    {"name": "B. R. Ambedkar", "when": "1891\u20131956", "text": "Fought caste discrimination, and later chaired the committee that drafted the Constitution."},
+    {"name": "Bhagat Singh", "when": "1907\u20131931", "text": "Revolutionary executed at the age of 23."},
+    {"name": "Subhas Chandra Bose", "when": "1897\u20131945", "text": "Led the Indian National Army against the British in the Second World War."},
+    {"name": "Muhammad Ali Jinnah", "when": "1876\u20131948", "text": "Muslim League leader and founder of Pakistan."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Government records, census reports, newspapers in many languages, speeches and letters."},
+    {"label": "evidence", "text": "The collected works of leaders such as Gandhi, Ambedkar and Nehru."},
+    {"label": "evidence", "text": "Oral histories of Partition survivors, now recorded by archives such as the 1947 Partition Archive."}
+  ],
+  "debates": [
+    "Why the national movement could not prevent Partition.",
+    "The economic effects of British rule; historians still debate the size of the 'drain'."
+  ],
+  "world": [
+    "The First World War (1914\u20131918), in which over a million Indian soldiers served abroad.",
+    "The Russian Revolution (1917) and the Great Depression (1929).",
+    "The Second World War (1939\u20131945) and the founding of the United Nations (1945)."
+  ],
+  "readNext": [
+    {"level": "start", "text": "Bipan Chandra and others, India's Struggle for Independence (1989)"},
+    {"level": "deeper", "text": "Sumit Sarkar, Modern India 1885\u20131947 (1983)"},
+    {"level": "deeper", "text": "Yasmin Khan, The Great Partition (2007)"},
+    {"level": "deeper", "text": "Ramachandra Guha, Gandhi Before India (2013)"},
+    {"level": "primary", "text": "M. K. Gandhi, Hind Swaraj (1909); B. R. Ambedkar, Annihilation of Caste (1936)"}
+  ],
+  "goSee": [
+    {"name": "Sabarmati Ashram, Ahmedabad (Gujarat)", "place": "sabarmati", "text": "Gandhi's home from 1917 to 1930."},
+    {"name": "Jallianwala Bagh, Amritsar (Punjab)", "place": "amritsar", "text": "Memorial to those killed in 1919."},
+    {"name": "Cellular Jail, Port Blair (Andaman Islands)", "place": "portblair", "text": "Where many freedom fighters were imprisoned."},
+    {"name": "Dandi (Gujarat)", "place": "dandi", "text": "The National Salt Satyagraha Memorial."}
+  ],
+  "places": ["delhi", "calcutta", "bombay", "madras", "amritsar", "champaran", "sabarmati", "dandi", "dhaka", "lahore", "mahad", "vaikom", "imphal", "kohima", "portblair", "karachi"],
+  "sources": [
+    {"title": "British Raj (Wikipedia)", "url": "https://en.wikipedia.org/wiki/British_Raj"},
+    {"title": "Indian National Congress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"},
+    {"title": "Jallianwala Bagh massacre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"},
+    {"title": "Salt March (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Salt_March"},
+    {"title": "Quit India Movement (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Quit_India_Movement"},
+    {"title": "Bengal famine of 1943 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"},
+    {"title": "Partition of India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Partition_of_India"},
+    {"title": "Princely state (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Princely_state"}
+  ]
+}

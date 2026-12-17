@@ -1,0 +1,200 @@
+{
+  "_note": "English text for menus, labels and the About page. The other language files use the same keys, plus 'chapters' with each chapter's title, oneLine and summary. Any key missing in another language falls back to English.",
+  "era": {
+    "bce": "{y} BCE",
+    "ce": "{y} CE",
+    "approx": "c. {s}",
+    "prologue": "to c. {y}"
+  },
+  "regions": {
+    "northwest": "Northwest",
+    "himalaya": "Kashmir and the Himalaya",
+    "ganga": "Ganga plain",
+    "east": "East",
+    "northeast": "Northeast",
+    "west": "West",
+    "central": "Central India",
+    "deccan": "Deccan",
+    "south": "Far South",
+    "lanka": "Sri Lanka and the Maldives",
+    "iran": "Iran",
+    "centralasia": "Central Asia",
+    "tibetchina": "Tibet and China",
+    "seasia": "Southeast Asia"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "tagline": "Indian history on one map",
+    "draftBadge": "Draft · not verified",
+    "draft": "Draft",
+    "language": "Language",
+    "close": "Close",
+    "nav": {
+      "label": "Main",
+      "map": "Map",
+      "chapters": "Chapters",
+      "timeline": "Timeline",
+      "about": "About"
+    },
+    "layout": {
+      "label": "View",
+      "title": "Choose a layout",
+      "auto": "Automatic",
+      "desktop": "Desktop view",
+      "mobile": "Phone view",
+      "note": "On a phone, Desktop view shows the full desktop layout; pinch to zoom and scroll to move around."
+    },
+    "disclaimer": {
+      "title": "Draft, not verified.",
+      "text": "This app is a work in progress. Facts, dates and map borders may contain mistakes, and no historian has reviewed it yet. Check the sources before relying on anything here.",
+      "report": "Report a problem",
+      "hide": "Hide this notice"
+    },
+    "translate": {
+      "link": "Translate",
+      "title": "Open this text in Google Translate",
+      "note": "Parts of this chapter are still in English. Use the Translate links, or open the main text in Google Translate:"
+    },
+    "time": {
+      "go": "Go",
+      "play": "Play through the years",
+      "pause": "Pause",
+      "prevChapter": "Previous chapter",
+      "nextChapter": "Next chapter",
+      "year": "Year",
+      "goTo": "Go to a year",
+      "enterYear": "e.g. 1025 or 250 BCE"
+    },
+    "map": {
+      "aria": "Historical map",
+      "modernNote": "From 1947 the map shows modern countries, with borders as seen from India. For illustration only; for official boundaries, see the Survey of India.",
+      "today": "Today: {place}",
+      "reportPlace": "Report a problem with this place",
+      "wikipedia": "Wikipedia",
+      "shapeYears": "This shape: {from} – {to}",
+      "reportShape": "Report a map problem",
+      "approx": "Borders are approximate.",
+      "failed": "The map could not start in this browser (it needs WebGL). The chapters and the timeline still work."
+    },
+    "panel": {
+      "chapter": "Chapter {n}",
+      "readChapter": "Read the chapter",
+      "across": "Across the regions in {year}",
+      "neighbours": "Neighbouring regions",
+      "noPower": "No major power recorded",
+      "happening": "What was happening, region by region",
+      "moreRegions": "{n} more regions",
+      "turningPoints": "Turning points",
+      "mapKey": "How to read the map",
+      "keyCore": "Area of control",
+      "keyEdge": "Soft edge: power fading with distance",
+      "keyOverlap": "Overlap: shared or contested claims",
+      "mapNote": "Shapes come from the Cliopatria dataset, simplified. Pre-modern kingdoms rarely had fixed borders, so treat every line as approximate."
+    },
+    "chapters": {
+      "title": "Chapters",
+      "intro": "Thirteen chapters, from the first cities to 2026. Each gives the big picture, what was happening in each region, turning points, people, how we know, and what to read next.",
+      "read": "Read",
+      "map": "See on the map",
+      "prologue": "Prologue"
+    },
+    "chapter": {
+      "backToList": "All chapters",
+      "notVerified": "Draft, not verified. This chapter is a first version and has not been checked by a historian yet. Use the sources beside it, and report anything that looks wrong.",
+      "showOnMap": "Show on the map",
+      "whole": "Whole chapter",
+      "inBrief": "In brief",
+      "bigPicture": "The big picture",
+      "regions": "Region by region",
+      "turningPoints": "Turning points",
+      "recent": "Recent years",
+      "people": "People",
+      "howWeKnow": "How we know",
+      "debates": "Debates",
+      "world": "Meanwhile in the world",
+      "readNext": "Read next",
+      "goSee": "Go and see",
+      "sources": "Sources",
+      "sourcesCount": "Sources ({n})",
+      "source": "source",
+      "onMap": "on the map",
+      "reportSource": "Report a source problem",
+      "sourcesNote": "Sources are listed so that every chapter can be checked. Most links go to Wikipedia as a starting point; the books under 'Read next' go deeper."
+    },
+    "labels": {
+      "evidence": "Evidence",
+      "tradition": "Tradition",
+      "debated": "Debated"
+    },
+    "levels": {
+      "start": "Start here",
+      "deeper": "Go deeper",
+      "primary": "Primary source"
+    },
+    "timeline": {
+      "title": "Timeline: who ruled where",
+      "intro": "One row for each region. Read down a column to see who held the north, the Deccan and the south at the same moment.",
+      "neighbours": "Show neighbouring regions",
+      "region": "Region",
+      "showOnMap": "See on the map",
+      "approx": "Dates are approximate and often debated.",
+      "hint": "Click a bar for details. The dashed line marks the year chosen on the map."
+    },
+    "report": {
+      "button": "Report a problem",
+      "short": "Report",
+      "title": "Report a problem",
+      "what": "What is the problem about?",
+      "types": {
+        "chapter": "A chapter",
+        "claim": "A fact or claim",
+        "story": "A story",
+        "map": "The map",
+        "date": "A date",
+        "translation": "A translation",
+        "other": "Something else"
+      },
+      "where": "Where",
+      "message": "What is wrong?",
+      "messageHint": "Describe the problem. If you know the correct information, say so.",
+      "correction": "Correct information or a source link (optional)",
+      "email": "Your email (optional, if you would like a reply)",
+      "privacy": "Your report is emailed to the project's maintainer through the free FormSubmit service. Your email address is used only to reply to you.",
+      "cancel": "Cancel",
+      "send": "Send report",
+      "chooseType": "Please choose what the problem is about.",
+      "needMessage": "Please describe the problem.",
+      "badEmail": "That email address does not look right.",
+      "sending": "Sending…",
+      "sent": "Thank you. Your report was sent.",
+      "failed": "The report could not be sent.",
+      "notActive": "The report inbox has not been switched on yet.",
+      "mailFallback": "Send it by email instead"
+    },
+    "about": {
+      "title": "About this app",
+      "intro": "Itihāsa tells the history of the Indian subcontinent as one connected story, on one map, from the Mauryas (about 322 BCE) to 2026. Many of us learned history in bits and pieces; here you can see what was happening in the north, the Deccan, the south, the east and the northeast at the same time, and then pick up a book to go deeper.",
+      "draft": "This is a draft. It has not been checked by historians yet and it will contain mistakes. Please report anything that looks wrong.",
+      "howTitle": "How to read history here",
+      "tips": [
+        { "title": "Read across regions.", "text": "In almost any year, several kingdoms ruled at the same time. Beside the map, 'Across the regions' shows who held the north, the Deccan, the south and the rest at that moment." },
+        { "title": "Borders were soft.", "text": "Before modern times, power faded with distance, and many rulers took tribute rather than governing directly. The map shows approximate shapes with soft edges and overlaps on purpose." },
+        { "title": "Separate evidence from tradition.", "text": "Each chapter marks what rests on evidence (inscriptions, coins, excavations, documents), what comes from tradition (later chronicles and legends), and what historians still debate." },
+        { "title": "Dates are often uncertain.", "text": "Especially before about 1000 CE, dates can be off by years or decades. 'c.' means 'about'." },
+        { "title": "Regions are stages, not modern states.", "text": "The story uses fixed regions such as the Ganga plain or the Deccan, so that today's borders are not read back into the past." },
+        { "title": "Newcomers are part of the story.", "text": "People who came from outside, as invaders, traders or migrants, appear where they changed what happened, as part of the same history." },
+        { "title": "Then read the books.", "text": "This app is a map for curiosity. Each chapter ends with books to start with, books to go deeper, primary sources and places to visit." }
+      ],
+      "mapTitle": "Map and data",
+      "mapText": "Historical borders come from Cliopatria, a dataset of world political borders by the Seshat Global History Databank, licensed CC BY 4.0. We simplified the shapes and cut them to this part of Asia. From 1947 the map uses Natural Earth's borders as seen from India. Coasts, rivers and lakes also come from Natural Earth.",
+      "mapLaw": "Maps before 1947 show no modern international borders. Maps from 1947 onwards are for illustration only and are not official. For India's official boundaries, see the Survey of India.",
+      "langTitle": "Languages",
+      "langText": "Menus, region names and each chapter's title and summary are available in Hindi, Kannada, Tamil, Telugu and Malayalam. These are draft translations that native speakers still need to check. Other text is in English for now, with a Translate link beside it that opens Google Translate.",
+      "reportTitle": "Found a mistake?",
+      "reportText": "Use 'Report a problem' on any page. Choose whether it is about a chapter, a fact or claim, a story, the map, a date or a translation, describe it, and add a source if you have one. The report is emailed to the maintainer.",
+      "openTitle": "Open source",
+      "openText": "The code is under the MIT licence and the text is under CC BY-SA 4.0. Corrections, sources and translations are welcome on GitHub:",
+      "version": "Version {v} (draft)"
+    }
+  }
+}

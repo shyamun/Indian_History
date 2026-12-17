@@ -1,0 +1,97 @@
+# Itihāsa: Indian history on one map
+
+**Draft, not verified.** An open-source story map of the Indian subcontinent, from the Mauryas (about 322 BCE) to 2026. Move the slider and see who ruled where, read what was happening in each region at the same time, and follow the sources and book suggestions to go deeper.
+
+Many of us learned history in bits and pieces: the Mauryas in one class, the Cholas in another, the Mughals somewhere else, rarely side by side. Itihāsa puts the pieces together: one map, one timeline, and short region-by-region stories (north, Deccan, south, east, northeast and the neighbouring lands), so readers get curious and pick up a book about a period, a king or a place.
+
+> This is version 0.1, a first draft. Facts, dates, translations and map borders will contain mistakes, and no historian has reviewed the content yet. Please use the **Report a problem** button in the app, or open an issue.
+
+## What is in version 0.1
+
+- **Map with a time slider** from 322 BCE to 2026: approximate territories for every year, with soft edges and overlaps, place markers for each chapter, and the turning point nearest the chosen year highlighted. Play through the years, jump chapter by chapter, or type a year (`1025`, `250 BCE`, `ಕ್ರಿ.ಪೂ. 250`).
+- **Brief panel** beside the map: the chapter for that year, a short summary, who held each region at that moment ("Across the regions"), and what was happening region by region.
+- **13 chapters** (a prologue and 12 periods). Each has the big picture, region-by-region stories, turning points, people, *how we know* (labelled evidence, tradition or debated), debates, the world at the same time, books to read next, places to visit, and **sources beside the chapter**.
+- **Timeline** of who ruled where: one lane per region, so you can read down a column and compare north and south at the same moment.
+- **Report a problem** on every page and next to every section: the reader chooses what it is about (chapter, fact or claim, story, map, date, translation, other), describes it, and the report is emailed to the maintainer.
+- **Desktop and phone layouts**, chosen automatically, with a switch: a phone can show the full desktop view, and a desktop can show the phone view.
+- **Languages**: English (default), Hindi, Kannada, Tamil, Telugu and Malayalam. Menus, region names and each chapter's title and summary are translated (draft translations); the rest has a *Translate* link to Google Translate.
+- **No reading limits**: chapters are as long as they need to be.
+
+## Run it on your computer
+
+It is a static site with no build step. Any web server works:
+
+```sh
+git clone https://github.com/shyamun/Indian_History.git
+cd Indian_History
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>. (Opening `index.html` directly from disk does not work, because browsers block loading the data files from `file://`.)
+
+## Publish it with GitHub Pages
+
+1. In the repository on GitHub, open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
+3. After a minute the site is live at `https://shyamun.github.io/Indian_History/`.
+
+## Switch on the report emails (one time)
+
+Reports are sent through [FormSubmit](https://formsubmit.co), a free service that forwards a form to an email address without a server.
+
+1. After the site is live, open it and send yourself a test report with **Report a problem**.
+2. FormSubmit emails **shyampramodhistory300@gmail.com** an *Activate Form* link. Click it. Until then the app tells readers the inbox is not switched on yet and offers to send the report by email instead.
+3. Optional: FormSubmit then offers a random alias for the address. Put it in `reportEndpoint` in [`assets/js/config.js`](assets/js/config.js) so the email address is not visible in the page code.
+
+To change the inbox, edit `reportEmail` and `reportEndpoint` in the same file.
+
+## How it is organised
+
+```
+index.html                 the single page
+assets/css/app.css         styles for both layouts
+assets/js/                 plain JavaScript modules, no framework
+  main.js                  start-up and routing (#/map, #/chapters, #/chapter/ch03, #/timeline, #/about)
+  map.js                   MapLibre map, labels, places, popups
+  panel.js, timebar.js     brief panel and time slider
+  chapters.js, timeline.js, about.js
+  report.js                Report a problem
+  layout.js                desktop and phone layouts
+  i18n.js                  languages and the Translate links
+  config.js                report inbox, repository link
+assets/vendor/maplibre-gl/ MapLibre GL JS 5.24.2 (BSD-3-Clause)
+assets/fonts/              Noto Sans for the five Indian scripts (SIL OFL)
+content/chapters/          the 13 chapters, one JSON file each
+content/i18n/              interface text and chapter briefs, one file per language
+data/territories/          territories by century (1947 onwards: modern.geojson)
+data/basemap/              coast, lakes, rivers
+data/places.json           places shown on the map
+data/regions.json          the 14 story regions
+data/dynasties.json        who ruled each region, for the panel and the timeline
+tools/                     scripts that build the map data and check the content
+docs/                      data sources, editorial policy, roadmap
+```
+
+## Sources and credits
+
+- Historical borders: [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) by the Seshat Global History Databank, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Simplified and clipped; see [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for every change made.
+- Base map and modern borders: [Natural Earth](https://www.naturalearthdata.com/) (public domain), using its borders as seen from India for 1947–2026.
+- Map library: [MapLibre GL JS](https://maplibre.org/) (BSD-3-Clause). Fonts: [Noto Sans](https://notofonts.github.io/) (SIL Open Font License).
+- Chapter sources are listed beside each chapter. Most are Wikipedia articles as a starting point; they are not yet all checked.
+
+Maps before 1947 show no modern international borders. Maps from 1947 onwards are for illustration only and are not official; for India's official boundaries, see the [Survey of India](https://surveyofindia.gov.in/).
+
+## Licences
+
+- Code: [MIT](LICENSE).
+- Chapter text and translations (`content/`): [CC BY-SA 4.0](LICENSE-CONTENT.md).
+- Map data keeps its own licence (Cliopatria CC BY 4.0, Natural Earth public domain); fonts SIL OFL 1.1; MapLibre BSD-3-Clause.
+
+## Help wanted
+
+- Historians and teachers to review chapters and mark what is evidence, tradition or debated.
+- Native speakers to check the Hindi, Kannada, Tamil, Telugu and Malayalam translations.
+- Better sources: books, inscriptions, excavation reports and university pages, not only Wikipedia.
+- Map corrections, especially for the south, the east, the northeast and Sri Lanka.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md).

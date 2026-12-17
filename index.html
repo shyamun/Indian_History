@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" class="layout-desktop">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" id="viewport-meta" content="width=device-width, initial-scale=1">
+  <title>Itihāsa · Indian history on one map, 322 BCE to 2026</title>
+  <meta name="description" content="An open-source story map of Indian history: who ruled where, region by region, from the Mauryas to 2026. Draft, not yet verified.">
+  <meta name="theme-color" content="#7a3b1e">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/vendor/maplibre-gl/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/map" aria-label="Itihāsa home">
+      <span class="brand-mark" aria-hidden="true">इ</span>
+      <span class="brand-text">
+        <span class="brand-name">Itihāsa</span>
+        <span class="brand-sub" data-i18n="ui.tagline">Indian history on one map</span>
+      </span>
+    </a>
+
+    <nav class="topnav" aria-label="Main" data-i18n-aria="ui.nav.label">
+      <a href="#/map" data-view="map" data-i18n="ui.nav.map">Map</a>
+      <a href="#/chapters" data-view="chapters" data-i18n="ui.nav.chapters">Chapters</a>
+      <a href="#/timeline" data-view="timeline" data-i18n="ui.nav.timeline">Timeline</a>
+      <a href="#/about" data-view="about" data-i18n="ui.nav.about">About</a>
+    </nav>
+
+    <div class="topbar-tools">
+      <span class="draft-badge" data-i18n="ui.draftBadge">Draft · not verified</span>
+      <label class="lang-picker">
+        <span class="visually-hidden" data-i18n="ui.language">Language</span>
+        <select id="lang-select" aria-label="Language" data-i18n-aria="ui.language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="kn">ಕನ್ನಡ</option>
+          <option value="ta">தமிழ்</option>
+          <option value="te">తెలుగు</option>
+          <option value="ml">മലയാളം</option>
+        </select>
+      </label>
+      <button type="button" class="tool-btn" id="layout-toggle" aria-haspopup="true" aria-expanded="false" aria-label="View" data-i18n-aria="ui.layout.label">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><rect x="3" y="4" width="13" height="10" rx="1.5"/><rect x="17" y="8" width="5" height="12" rx="1.2"/><path d="M7 18h6"/></svg>
+        <span class="tool-label" data-i18n="ui.layout.label">View</span>
+      </button>
+      <button type="button" class="tool-btn report-btn" data-report="general" aria-label="Report a problem" data-i18n-aria="ui.report.button">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>
+        <span class="tool-label" data-i18n="ui.report.button">Report a problem</span>
+      </button>
+    </div>
+
+    <div class="layout-menu" id="layout-menu" role="menu" hidden>
+      <p class="menu-title" data-i18n="ui.layout.title">Choose a layout</p>
+      <button type="button" role="menuitemradio" data-layout="auto" data-i18n="ui.layout.auto">Automatic</button>
+      <button type="button" role="menuitemradio" data-layout="desktop" data-i18n="ui.layout.desktop">Desktop view</button>
+      <button type="button" role="menuitemradio" data-layout="mobile" data-i18n="ui.layout.mobile">Phone view</button>
+      <p class="menu-note" data-i18n="ui.layout.note">On a phone, Desktop view shows the full desktop layout; zoom and scroll to move around.</p>
+    </div>
+  </header>
+
+  <div class="disclaimer" id="disclaimer" role="note">
+    <span class="disclaimer-icon" aria-hidden="true">!</span>
+    <p><strong data-i18n="ui.disclaimer.title">Draft, not verified.</strong> <span data-i18n="ui.disclaimer.text">This app is a work in progress. Facts, dates and map borders may contain mistakes, and no historian has reviewed it yet.</span></p>
+    <button type="button" class="link-btn" data-report="general" data-i18n="ui.disclaimer.report">Report a problem</button>
+    <button type="button" class="icon-btn" id="disclaimer-close" aria-label="Hide this notice" data-i18n-aria="ui.disclaimer.hide">×</button>
+  </div>
+
+  <main id="main">
+    <!-- Map view -->
+    <section class="view view-map" id="view-map" data-view="map" aria-labelledby="map-heading">
+      <h1 class="visually-hidden" id="map-heading" data-i18n="ui.nav.map">Map</h1>
+      <div class="map-area">
+        <div id="map" class="map" role="region" aria-label="Historical map" data-i18n-aria="ui.map.aria"></div>
+        <div class="map-note" id="map-note" hidden></div>
+        <div class="timebar" id="timebar">
+          <button type="button" class="round-btn" id="prev-chapter" aria-label="Previous chapter">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button type="button" class="round-btn play-btn" id="play-btn" aria-label="Play">
+            <svg viewBox="0 0 24 24" class="icon icon-play" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>
+            <svg viewBox="0 0 24 24" class="icon icon-pause" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="next-chapter" aria-label="Next chapter">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          <div class="slider-wrap">
+            <div class="chapter-bands" id="chapter-bands" aria-hidden="true"></div>
+            <input type="range" id="year-slider" min="-322" max="2026" step="1" value="-250" aria-label="Year">
+          </div>
+          <button type="button" class="year-display" id="year-display" aria-label="Go to year"></button>
+          <form class="year-form" id="year-form" hidden>
+            <input type="text" id="year-input" inputmode="text" autocomplete="off" aria-label="Year" data-i18n-aria="ui.time.year">
+            <button type="submit" class="small-btn" data-i18n="ui.time.go">Go</button>
+          </form>
+        </div>
+      </div>
+      <aside class="brief-panel" id="brief-panel" aria-live="polite"></aside>
+    </section>
+
+    <!-- Chapters list -->
+    <section class="view view-chapters" id="view-chapters" data-view="chapters" hidden></section>
+
+    <!-- One chapter -->
+    <section class="view view-chapter" id="view-chapter" data-view="chapter" hidden></section>
+
+    <!-- Great timeline -->
+    <section class="view view-timeline" id="view-timeline" data-view="timeline" hidden></section>
+
+    <!-- About -->
+    <section class="view view-about" id="view-about" data-view="about" hidden></section>
+  </main>
+
+  <nav class="bottomnav" aria-label="Main" data-i18n-aria="ui.nav.label">
+    <a href="#/map" data-view="map">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+      <span data-i18n="ui.nav.map">Map</span>
+    </a>
+    <a href="#/chapters" data-view="chapters">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4 5h7a2 2 0 012 2v13a2 2 0 00-2-2H4zM20 5h-7a2 2 0 00-2 2v13a2 2 0 012-2h7z"/></svg>
+      <span data-i18n="ui.nav.chapters">Chapters</span>
+    </a>
+    <a href="#/timeline" data-view="timeline">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/></svg>
+      <span data-i18n="ui.nav.timeline">Timeline</span>
+    </a>
+    <a href="#/about" data-view="about">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      <span data-i18n="ui.nav.about">About</span>
+    </a>
+  </nav>
+
+  <!-- Report dialog -->
+  <dialog class="report-dialog" id="report-dialog" aria-labelledby="report-title">
+    <form method="dialog" class="report-form" id="report-form" novalidate>
+      <header class="dialog-head">
+        <h2 id="report-title" data-i18n="ui.report.title">Report a problem</h2>
+        <button type="button" class="icon-btn" id="report-close" aria-label="Close" data-i18n-aria="ui.close">×</button>
+      </header>
+      <fieldset class="report-types">
+        <legend data-i18n="ui.report.what">What is the problem about?</legend>
+        <label><input type="radio" name="type" value="chapter"> <span data-i18n="ui.report.types.chapter">A chapter</span></label>
+        <label><input type="radio" name="type" value="claim"> <span data-i18n="ui.report.types.claim">A fact or claim</span></label>
+        <label><input type="radio" name="type" value="story"> <span data-i18n="ui.report.types.story">A story</span></label>
+        <label><input type="radio" name="type" value="map"> <span data-i18n="ui.report.types.map">The map</span></label>
+        <label><input type="radio" name="type" value="date"> <span data-i18n="ui.report.types.date">A date</span></label>
+        <label><input type="radio" name="type" value="translation"> <span data-i18n="ui.report.types.translation">A translation</span></label>
+        <label><input type="radio" name="type" value="other"> <span data-i18n="ui.report.types.other">Something else</span></label>
+      </fieldset>
+      <label class="field">
+        <span data-i18n="ui.report.where">Where</span>
+        <input type="text" name="where" id="report-where">
+      </label>
+      <label class="field">
+        <span data-i18n="ui.report.message">What is wrong?</span>
+        <textarea name="message" id="report-message" rows="4" required></textarea>
+        <small class="hint" data-i18n="ui.report.messageHint">Describe the problem. If you know the correct information, say so.</small>
+      </label>
+      <label class="field">
+        <span data-i18n="ui.report.correction">Correct information or a source link (optional)</span>
+        <input type="text" name="correction" id="report-correction">
+      </label>
+      <label class="field">
+        <span data-i18n="ui.report.email">Your email (optional, if you would like a reply)</span>
+        <input type="email" name="email" id="report-email" autocomplete="email">
+      </label>
+      <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="privacy-note" data-i18n="ui.report.privacy">Your report is emailed to the project's maintainer through the free FormSubmit service.</p>
+      <p class="report-status" id="report-status" role="status"></p>
+      <footer class="dialog-foot">
+        <button type="button" class="ghost-btn" id="report-cancel" data-i18n="ui.report.cancel">Cancel</button>
+        <button type="submit" class="primary-btn" id="report-send" data-i18n="ui.report.send">Send report</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <noscript><p class="noscript">This app needs JavaScript to show the map and chapters.</p></noscript>
+
+  <script src="assets/vendor/maplibre-gl/maplibre-gl.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

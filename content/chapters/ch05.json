@@ -1,0 +1,81 @@
+{
+  "id": "ch05",
+  "num": 5,
+  "from": 750,
+  "to": 999,
+  "approx": true,
+  "span": "c. 750\u20131000",
+  "title": "The contest for Kannauj",
+  "oneLine": "Three great powers fought for the Ganga plain, the Cholas rose again in the south, and Indian ideas spread across the seas.",
+  "summary": "For two centuries, the Palas of Bengal, the Gurjara-Pratiharas of the west and the Rashtrakutas of the Deccan fought over Kannauj, the symbol of power in the north. The Palas supported great Buddhist monasteries, the Rashtrakutas carved the Kailasa temple at Ellora, and the Pratiharas guarded the northwest. In the south, the Cholas revived from about 848. The Hindu Shahis ruled Kabul and Gandhara. Across the sea, Java and Srivijaya raised great Buddhist and Hindu monuments.",
+  "bigPicture": [
+    "Historians call it the 'tripartite struggle': from the late 700s, the Palas of Bengal, the Gurjara-Pratiharas of Rajasthan and Malwa, and the Rashtrakutas of the Deccan each tried to control Kannauj. None held it for good, but the contest shaped the politics of the whole subcontinent.",
+    "Each power left a legacy. The Palas supported Nalanda and founded Vikramashila; teachers from these monasteries later helped carry Buddhism to Tibet. The Rashtrakutas carved the Kailasa temple out of a single hillside at Ellora. The Pratiharas held back the Arab rulers of Sindh.",
+    "In the south, Vijayalaya Chola captured Thanjavur around 848, beginning the rise of the Chola empire. In the northwest, the Hindu Shahis replaced the Turk Shahis at Kabul. Merchant guilds, temple towns and sea trade linked India with Southeast Asia, the Gulf and China."
+  ],
+  "regions": [
+    {"r": "east", "text": "The Pala dynasty began when Gopala was chosen king around 750 to end years of disorder. Dharmapala and Devapala extended Pala power as far as Kannauj for a time, and founded the monastery of Vikramashila."},
+    {"r": "west", "text": "The Gurjara-Pratiharas, from Rajasthan, held Kannauj for long stretches; under Mihira Bhoja (c. 836\u2013885) they ruled much of the north. Arab travellers described their kingdom as strong and hostile to the Arab rulers of Sindh."},
+    {"r": "deccan", "text": "The Rashtrakutas overthrew the Chalukyas around 753 and raided far north and south from their capital, later Manyakheta. Krishna I had the Kailasa temple at Ellora carved; Amoghavarsha I is linked with the Kavirajamarga, an early work on Kannada poetry."},
+    {"r": "south", "text": "Vijayalaya took Thanjavur around 848, and his successors defeated the Pallavas and Pandyas. In 949 the Rashtrakutas beat the Cholas at Takkolam, but the Cholas recovered within a generation."},
+    {"r": "northwest", "text": "The Hindu Shahis ruled Kabul and Gandhara from about 822, later moving their capital to Udabhandapura (Hund) on the Indus. Arab dynasties ruled Sindh and Multan."},
+    {"r": "himalaya", "text": "In Kashmir, the Utpala dynasty (855\u2013939) is remembered for the engineer Suyya, who drained marshes and tamed the Jhelum's floods."},
+    {"r": "lanka", "text": "Anuradhapura was attacked by Pandya and later Chola armies, and Sri Lankan kings joined southern Indian alliances."},
+    {"r": "seasia", "text": "The Shailendras of Java built Borobudur around 800, and Srivijaya controlled the Straits of Malacca. A Pala copper plate records villages granted to a monastery at Nalanda built by a Shailendra king."},
+    {"r": "tibetchina", "text": "Indian teachers such as Shantarakshita and Padmasambhava had helped found Tibetan Buddhism in the late 700s; the Tibetan empire broke apart in the 840s."}
+  ],
+  "turningPoints": [
+    {"y": 750, "when": "c. 750", "text": "Gopala becomes the first Pala king."},
+    {"y": 753, "when": "c. 753", "text": "The Rashtrakuta Dantidurga overthrows the Chalukyas."},
+    {"y": 770, "when": "c. 760s\u2013780s", "text": "The Kailasa temple at Ellora is carved.", "place": "ellora"},
+    {"y": 800, "when": "c. 800", "text": "Borobudur is built in Java."},
+    {"y": 836, "when": "c. 836", "text": "Mihira Bhoja becomes Pratihara king and rules much of the north.", "place": "kannauj"},
+    {"y": 848, "when": "c. 848", "text": "Vijayalaya Chola takes Thanjavur.", "place": "thanjavur"},
+    {"y": 949, "when": "949", "text": "Battle of Takkolam: the Rashtrakutas defeat the Cholas."},
+    {"y": 985, "when": "985", "text": "Rajaraja I becomes Chola king.", "place": "thanjavur"}
+  ],
+  "people": [
+    {"name": "Dharmapala", "when": "r. c. 770\u2013810", "text": "Pala king who founded Vikramashila and briefly controlled Kannauj."},
+    {"name": "Mihira Bhoja", "when": "r. c. 836\u2013885", "text": "Gurjara-Pratihara king at the height of their power."},
+    {"name": "Amoghavarsha I", "when": "r. c. 814\u2013878", "text": "Rashtrakuta king and patron of Kannada and Jain learning."},
+    {"name": "Adi Shankara", "when": "c. 8th century (dates debated)", "text": "Philosopher of Advaita Vedanta; tradition credits him with founding monastic centres in four corners of India."},
+    {"name": "Suyya", "when": "9th century", "text": "Kashmiri engineer who controlled the Jhelum's floods."},
+    {"name": "Vijayalaya Chola", "when": "r. c. 848\u2013871", "text": "Founder of the medieval Chola line."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Copper-plate grants and temple inscriptions of all three powers, which often exaggerate their victories."},
+    {"label": "evidence", "text": "Arab travellers and geographers, such as the merchant Sulaiman (851) and al-Masudi."},
+    {"label": "tradition", "text": "Kalhana's Rajatarangini for Kashmir, and Tibetan histories for the Pala monasteries."}
+  ],
+  "debates": [
+    "Who held Kannauj when: many victories claimed in inscriptions contradict each other.",
+    "Adi Shankara's dates, placed anywhere from the 7th to the 9th century."
+  ],
+  "world": [
+    "The Abbasid caliphate makes Baghdad a centre of learning; Indian numerals travel west through it.",
+    "Charlemagne is crowned emperor in western Europe (800).",
+    "Tang China declines and falls (907)."
+  ],
+  "readNext": [
+    {"level": "start", "text": "John Keay, India: A History (2000)"},
+    {"level": "deeper", "text": "K. A. Nilakanta Sastri, A History of South India (1955)"},
+    {"level": "deeper", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"},
+    {"level": "primary", "text": "Kalhana, Rajatarangini, translated by M. A. Stein (1900)"}
+  ],
+  "goSee": [
+    {"name": "Kailasa temple, Ellora (Maharashtra)", "place": "ellora", "text": "A whole temple cut downward from one rock; Ellora is a UNESCO site."},
+    {"name": "Vikramashila (Bihar)", "place": "vikramashila", "text": "Ruins of the Pala monastery-university."},
+    {"name": "Somapura Mahavihara, Paharpur (Bangladesh)", "place": "paharpur", "text": "A great Pala monastery; a UNESCO site."},
+    {"name": "Avantipora (Kashmir)", "place": "avantipora", "text": "Ruins of 9th-century temples of the Utpala kings."}
+  ],
+  "places": ["kannauj", "ellora", "manyakheta", "vikramashila", "paharpur", "nalanda", "thanjavur", "kabul", "hund", "multan", "srinagar", "avantipora", "anuradhapura"],
+  "sources": [
+    {"title": "Tripartite Struggle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"},
+    {"title": "Pala Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pala_Empire"},
+    {"title": "Gurjara-Pratihara dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"},
+    {"title": "Rashtrakuta dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"},
+    {"title": "Kailasa temple, Ellora (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"},
+    {"title": "Hindu Shahis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"},
+    {"title": "Chola dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chola_dynasty"}
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "ch00",
+  "num": 0,
+  "from": -3300,
+  "to": -323,
+  "approx": true,
+  "span": "to c. 322 BCE",
+  "title": "Prologue: before the Mauryas",
+  "oneLine": "Cities on the Indus, the Vedic hymns, sixteen great realms, and two teachers who changed Asia.",
+  "summary": "Long before the Mauryas, the Indus valley held some of the world's first planned cities, at Harappa, Mohenjo-daro and Dholavira, which declined after about 1900 BCE. Over the following centuries the Vedic hymns were composed, first in the northwest and later along the Ganga. By the 6th century BCE, sixteen 'great realms', the mahajanapadas, competed across the north, and Magadha rose above them. The Buddha and Mahavira taught in this world. Persian kings ruled the Indus lands, and in 326 BCE Alexander crossed into Punjab before turning back.",
+  "bigPicture": [
+    "The main story of this app begins around 322 BCE, but the stage was set much earlier. Between about 2600 and 1900 BCE, the cities of the Indus valley, such as Harappa, Mohenjo-daro and Dholavira, traded as far as Mesopotamia. They used a script that nobody has yet deciphered, so we know them mainly through archaeology.",
+    "In the centuries after the large cities declined, the Vedic hymns were composed in an early form of Sanskrit, first in the northwest and later along the Ganga. Iron tools and rice farming helped new towns grow in the Ganga plain. By the 6th century BCE, texts speak of sixteen mahajanapadas, or 'great realms', some ruled by kings and some by councils of clans.",
+    "It was also an age of new ideas. The Buddha and Mahavira, both teaching in the Ganga plain around the 5th century BCE, questioned old rituals and offered new paths. Meanwhile Magadha, in today's Bihar, swallowed its rivals one by one; under the Nanda kings it became the richest power in the north."
+  ],
+  "regions": [
+    {"r": "northwest", "text": "Around 518 BCE, the Persian king Darius I added Gandhara and the Indus lands to the Achaemenid empire, and they paid tribute for about two centuries. Taxila became a meeting point of Indian and Persian learning. In 326 BCE, Alexander of Macedon crossed the Indus, fought King Porus on the Jhelum, and turned back when his army refused to march beyond the Beas."},
+    {"r": "ganga", "text": "Magadha grew strong on the iron of the nearby hills and the rich farmland of the Ganga. Its kings Bimbisara and Ajatashatru, remembered as contemporaries of the Buddha, began to build an empire, and Pataliputra (today's Patna) later became the capital. The Nanda dynasty that followed was famous for its wealth and its huge army."},
+    {"r": "east", "text": "Early texts name Kalinga on the Odisha coast, and Anga and Vanga in Bihar and Bengal, as lands with their own rulers, ports and customs."},
+    {"r": "deccan", "text": "Megalithic burial sites across the Deccan show farming, iron-using communities with their own traditions, long before any written record from the region."},
+    {"r": "south", "text": "In the far south, megalithic sites point to the roots of the later Chera, Chola and Pandya kingdoms. Beads, pearls and pepper from the region already moved along coastal trade routes."},
+    {"r": "lanka", "text": "Sri Lankan chronicles tell of Prince Vijaya arriving from north India and founding a kingdom; historians treat the story as tradition. By the 4th century BCE, Anuradhapura was growing into a city."}
+  ],
+  "turningPoints": [
+    {"y": -2600, "when": "c. 2600 BCE", "text": "The mature phase of the Indus cities begins.", "place": "mohenjodaro"},
+    {"y": -1900, "when": "c. 1900 BCE", "text": "The large Indus cities decline.", "place": "harappa"},
+    {"y": -1500, "when": "c. 1500\u20131000 BCE", "text": "The Rigveda's hymns are composed (dates are debated)."},
+    {"y": -600, "when": "c. 600 BCE", "text": "Sixteen mahajanapadas appear in early texts.", "place": "rajgir"},
+    {"y": -518, "when": "c. 518 BCE", "text": "Darius I of Persia takes Gandhara and the Indus lands.", "place": "taxila"},
+    {"y": -450, "when": "5th century BCE", "text": "The Buddha and Mahavira teach in the Ganga plain.", "place": "bodhgaya"},
+    {"y": -326, "when": "326 BCE", "text": "Alexander fights Porus on the Jhelum, then turns back.", "place": "hydaspes"}
+  ],
+  "people": [
+    {"name": "The Buddha", "when": "5th century BCE", "text": "Siddhartha Gautama of the Shakya clan, who taught a middle way to end suffering."},
+    {"name": "Mahavira", "when": "5th century BCE", "text": "The 24th tirthankara of Jainism, who taught non-violence and self-discipline."},
+    {"name": "Bimbisara", "when": "6th\u20135th century BCE", "text": "King of Magadha who expanded it by marriage and conquest, remembered as a patron of the Buddha."},
+    {"name": "Panini", "when": "c. 5th\u20134th century BCE", "text": "Grammarian from Gandhara whose rules for Sanskrit are still studied."},
+    {"name": "Porus", "when": "4th century BCE", "text": "King on the Jhelum who fought Alexander in 326 BCE."}
+  ],
+  "howWeKnow": [
+    {"label": "evidence", "text": "Archaeology at Harappa, Mohenjo-daro, Dholavira and Rakhigarhi; the Indus script is still undeciphered."},
+    {"label": "tradition", "text": "The Vedas, the Upanishads, and early Buddhist and Jain texts, written down long after the events they describe."},
+    {"label": "evidence", "text": "Persian royal inscriptions that list Gandhara among Darius's lands, and Greek histories of Alexander's campaign."}
+  ],
+  "debates": [
+    "When the Vedic hymns were composed, and how the Indus cities relate to the culture that followed.",
+    "The exact dates of the Buddha and Mahavira."
+  ],
+  "world": [
+    "Egyptian and Mesopotamian cities flourish while the Indus cities trade with them.",
+    "In China, Confucius teaches (died 479 BCE), close in time to the Buddha.",
+    "Athens completes the Parthenon (432 BCE)."
+  ],
+  "readNext": [
+    {"level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008), early chapters"},
+    {"level": "deeper", "text": "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization (1998)"},
+    {"level": "deeper", "text": "Romila Thapar, Early India: From the Origins to AD 1300 (2002)"},
+    {"level": "primary", "text": "The Rigveda, translated by Stephanie Jamison and Joel Brereton (2014)"}
+  ],
+  "goSee": [
+    {"name": "Dholavira (Gujarat)", "place": "dholavira", "text": "An Indus city with great reservoirs; a UNESCO World Heritage Site."},
+    {"name": "Lothal (Gujarat)", "place": "lothal", "text": "An Indus town with a large basin often read as a dockyard."},
+    {"name": "Bodh Gaya (Bihar)", "place": "bodhgaya", "text": "Where the Buddha attained enlightenment; the Mahabodhi temple is a UNESCO site."},
+    {"name": "Rajgir (Bihar)", "place": "rajgir", "text": "Early capital of Magadha, with ancient stone walls."},
+    {"name": "Taxila (Pakistan)", "place": "taxila", "text": "Ruins spanning Persian, Greek, Mauryan and Kushan times."}
+  ],
+  "places": ["mohenjodaro", "harappa", "dholavira", "lothal", "rajgir", "pataliputra", "vaishali", "bodhgaya", "sarnath", "taxila", "hydaspes"],
+  "sources": [
+    {"title": "Indus Valley Civilisation (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"},
+    {"title": "Vedic period (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vedic_period"},
+    {"title": "Mahajanapadas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mahajanapadas"},
+    {"title": "The Buddha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_Buddha"},
+    {"title": "Mahavira (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mahavira"},
+    {"title": "Achaemenid conquest of the Indus Valley (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Achaemenid_conquest_of_the_Indus_Valley"},
+    {"title": "Indian campaign of Alexander the Great (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great"},
+    {"title": "Nanda Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nanda_Empire"},
+    {"title": "Schwartzberg, A Historical Atlas of South Asia (Digital South Asia Library)", "url": "https://dsal.uchicago.edu/reference/schwartzberg/bootstrap_index.html"}
+  ]
+}
