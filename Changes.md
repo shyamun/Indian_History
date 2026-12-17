@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 8):** Session 8 done on branch v0.2-session-3: full Telugu and Malayalam translations of all 13 chapters, names, connection sentences, interface words and glossary. All five languages now show every chapter text in their own language (no "English" chips on chapter pages), with a "Draft translation" chip until a native speaker checks them. The About page explains this in all six languages. Still open in section 3: sources in the reader's language (needs `tools/wiki_sitelinks.py` run on a machine with internet access). Not tested in a browser. Next: Session 9 (translate batch 1 events).
+
 **Status, 17 December 2026 (Session 7):** Session 7 done on branch v0.2-session-3: full Tamil translation of all 13 chapters (`content/i18n/ta/chapters/`), Tamil names of places, map polities and dynasties, connection sentences, regions, the missing interface words and the glossary. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 8 (Telugu and Malayalam).
 
 **Status, 17 December 2026 (Session 6):** Session 6 done on branch v0.2-session-3: full Kannada translation of all 13 chapters (`content/i18n/kn/chapters/`), Kannada names of places, map polities and dynasties, connection sentences, regions, the missing interface words and the glossary. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 7 (Tamil).

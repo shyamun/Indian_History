@@ -102,7 +102,7 @@ export function renderChapter(el, id) {
       <div class="chapter-layout">
         <article class="chapter-article">
           <p><a href="#/chapters">← ${esc(t('ui.chapter.backToList'))}</a></p>
-          <p class="kicker">${esc(label)} <span class="status-chip">${esc(t('ui.draft'))}</span></p>
+          <p class="kicker">${esc(label)} <span class="status-chip">${esc(t('ui.draft'))}</span>${Object.keys(tr).length ? ` <span class="status-chip">${esc(t('ui.draftTranslation'))}</span>` : ''}</p>
           <h1>${localText(title.text, title.translated)}</h1>
           <p class="span">${esc(fmtSpan(ch))}</p>
           <p class="one-line">${localText(oneLine.text, oneLine.translated)}</p>

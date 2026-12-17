@@ -27,6 +27,7 @@
     "tagline": "Indian history on one map",
     "draftBadge": "Draft · not verified",
     "draft": "Draft",
+    "draftTranslation": "Draft translation",
     "language": "Language",
     "close": "Close",
     "nav": {
@@ -215,7 +216,7 @@
       "mapText": "Historical borders come from Cliopatria, a dataset of world political borders by the Seshat Global History Databank, licensed CC BY 4.0. We simplified the shapes and cut them to this part of Asia. From 1947 the map uses Natural Earth's borders as seen from India. Coasts, rivers and lakes also come from Natural Earth.",
       "mapLaw": "Maps before 1947 show no modern international borders. Maps from 1947 onwards are for illustration only and are not official. For India's official boundaries, see the Survey of India.",
       "langTitle": "Languages",
-      "langText": "Menus, region names and each chapter's title and summary are available in Hindi, Kannada, Tamil, Telugu and Malayalam. These are draft translations that native speakers still need to check. Other text is in English for now and is marked with a small 'English' chip.",
+      "langText": "Every chapter, the menus, and the names of places, dynasties and kingdoms are available in Hindi, Kannada, Tamil, Telugu and Malayalam. These are draft translations that native speakers still need to check. Event pages are in English for now and are marked with a small 'English' chip.",
       "reportTitle": "Found a mistake?",
       "reportText": "Use 'Report a problem' on any page. Choose whether it is about a chapter, a fact or claim, a story, the map, a date or a translation, describe it, and add a source if you have one. The report is emailed to the maintainer.",
       "openTitle": "Open source",
