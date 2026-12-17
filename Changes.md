@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 7):** Session 7 done on branch v0.2-session-3: full Tamil translation of all 13 chapters (`content/i18n/ta/chapters/`), Tamil names of places, map polities and dynasties, connection sentences, regions, the missing interface words and the glossary. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 8 (Telugu and Malayalam).
+
 **Status, 17 December 2026 (Session 6):** Session 6 done on branch v0.2-session-3: full Kannada translation of all 13 chapters (`content/i18n/kn/chapters/`), Kannada names of places, map polities and dynasties, connection sentences, regions, the missing interface words and the glossary. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 7 (Tamil).
 
 **Status, 17 December 2026 (Session 5):** Session 5 done on branch v0.2-session-3: full Hindi translation of all 13 chapters (`content/i18n/hi/chapters/`), Hindi names of places, map polities and dynasties, connection sentences, regions and the missing interface words, and the shared glossary (`content/i18n/glossary.json`). The app now loads full chapter translations (listed under `translated` in `content/chapters/index.json`) and shows translated place and dynasty names; `tools/check_content.py` checks that translated arrays line up with the English ones. Draft translation, not checked by a native speaker. Not tested in a browser. Next: Session 6 (Kannada).
