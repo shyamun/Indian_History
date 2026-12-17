@@ -1,0 +1,304 @@
+# Changes for version 0.2
+
+Plan written on 17 December 2026 after reviewing version 0.1 ([pull request #1](https://github.com/shyamun/Indian_History/pull/1)).
+**Status: plan only. None of these changes has been made yet.** Work through it session by session (section 7), tick the boxes, and commit at the end of each session.
+
+## What was asked
+
+1. **Translations in place.** No "Translate" links to Google Translate. Every text appears in the chosen language on the page itself.
+2. **India-centric, every time.** Name an empire or kingdom only if it was Indian (based in the subcontinent) or is directly connected to Indian history. This applies to the map, the panel, the timeline and the chapter text.
+3. **Event pages.** Chapters stay short synopses ("this king came, then he defeated that one…"). Every event in a chapter is a clickable link to its own sub-chapter page with the complete story, as long as it needs to be.
+4. **More useful features** that are feasible without a server.
+5. **Keep the map** (it works well) and make it India-centric too.
+
+Everything from version 0.1 stays: the "Draft, not verified" banner, sources beside every chapter (and now every event), Report a problem on every section, desktop and phone layouts with the switch, no length limits, the evidence / tradition / debated labels, and modern borders as seen from India.
+
+---
+
+## 1. India-centric everywhere (do first: small, high impact)
+
+### 1.1 The rule
+
+Every polity gets one of three tiers, decided once at build time and used everywhere:
+
+| Tier | Who | How it is shown |
+|---|---|---|
+| **A: Indian** | Polities based in the subcontinent: today's India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, the Maldives, and the Kabul valley and Gandhara when ruled from or with India. Indian kings are always named. | Full colour and a name on the map; in the panel, the timeline and the text. |
+| **B: Connected** | Outside powers that ruled part of the subcontinent (Achaemenid Persians in the Indus lands, Indo-Greeks, Shakas, Parthians, Kushans, Hunas, the Arab conquest of Sindh, Ghaznavids, Ghurids, Mongol raids, Timur, Safavids at Kandahar, Nadir Shah, Durranis, Portuguese, Dutch, French and British possessions), or that have a direct, named link in our chapters (Seleucids and Chandragupta's treaty; the Tibetan empire's wars in Nepal and Kashmir; Tang China and Wang Xuance's mission of 648; Srivijaya and Rajendra Chola's raid). | Lighter grey-blue fill, dashed outline, italic name, and a one-line **"Connection to India"** in its popup. |
+| **C: Others** | Everyone else (for example Qin, Chu, Âu Lạc, Kara-Khanids, Song, Ming, Ayutthaya). | Not named and not coloured: drawn as plain land; left out of the panel and the timeline. |
+
+### 1.2 Map data (`tools/build_map_data.py`)
+
+- [ ] Build a **subcontinent mask** from Natural Earth's India point-of-view countries (IND, PAK, BGD, NPL, BTN, LKA, MDV) plus Afghanistan east of 68°E (Kabul valley and Gandhara).
+- [ ] For each Cliopatria shape: tier A if at least half of its area lies inside the mask; tier B if it covers at least 1 square degree (or 10 % of its area) inside the mask, or if it is listed in the new `data/connections.json`; otherwise tier C.
+- [ ] Drop tier C shapes from the output files (this also makes the century files smaller). Write the tier into each feature (`k: "a"` or `"b"`).
+- [ ] New file `data/connections.json`: `{ "name": "Seleucid Empire", "wikidata": "Q93180", "tier": "b", "from": -312, "to": -63, "link": { "en": "Seleucus I fought Chandragupta Maurya; their treaty of c. 303 BCE gave the Mauryas lands west of the Indus, and Megasthenes came to Pataliputra as envoy.", "hi": "…", "kn": "…", "ta": "…", "te": "…", "ml": "…" } }`. Every tier B entry needs a link sentence in all six languages and a source.
+- [ ] Modern map (1947 onwards): colour and name India and its neighbours (Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives, China, Myanmar, Afghanistan); draw every other country as plain land without a name. Keep the India point-of-view borders and the note.
+- [ ] New file `data/polity_names.json`: names of every tier A and tier B polity in all six languages, keyed by Cliopatria name (with the Wikidata id). The build script prints the list of names still missing.
+- [ ] Map labels (`assets/js/map.js`) use `polity_names.json` in the chosen language. Tier B labels in italic; tier B popups show the connection sentence and source.
+- [ ] Map view: keep the current bounds, centre on India; at the first zoom level show only tier A names unless a tier B power covers part of India in that year.
+
+### 1.3 Panel, timeline and chapters
+
+- [ ] Rename the panel's "Neighbouring regions" to **"Connected powers"**: list only tier B powers active in that year, each with its one-line connection.
+- [ ] `data/dynasties.json`: add a `link` (connection sentence, six languages) to every entry in the neighbouring regions (Iran, Central Asia, Tibet and China, Southeast Asia); delete entries without a real link (for example Qin, Song, Ming, Ayutthaya).
+- [ ] Timeline: the neighbour lanes show only connected powers; the checkbox becomes "Show connected powers".
+- [ ] Chapter section "Meanwhile in the world" becomes **"Connections"**: only links between India and the outside world (trade, missions, invasions, ideas going out and coming in).
+- [ ] Re-read all 13 chapters: name a foreign ruler or state only where it acts in or on India, and say how.
+
+---
+
+## 2. Event pages (sub-chapters)
+
+### 2.1 What the reader sees
+
+- [ ] **Chapter page:** the synopsis stays short. Every turning point becomes a link ("Read the full story →"). Events mentioned inside chapter text become links too, using the markup `[[event:kalinga-war|the Kalinga war]]` in the JSON, rendered as a link.
+- [ ] **Map panel:** each turning point keeps "click to move the slider" and gets a small "Read" link to its event page.
+- [ ] **New route `#/event/<id>`** with:
+  - breadcrumb (Chapter N › event), title, date, place and region chips;
+  - **"See it on the map"** (sets the year, flies to the place, highlights it);
+  - the sections in 2.2, each with its own Report button;
+  - a sources box beside the text on desktop and under the title on phones, as on chapter pages;
+  - people and places involved, related events, previous and next event in the chapter;
+  - the draft banner and "Draft, not verified" chip.
+- [ ] Map: the place of each event in the chosen year (± 25 years) shows a marker that opens the event page.
+
+### 2.2 Content: `content/events/<id>.json`
+
+```json
+{
+  "id": "kalinga-war",
+  "chapter": "ch01",
+  "y": -261, "when": "c. 261 BCE",
+  "title": "The Kalinga war",
+  "places": ["dhauli"], "regions": ["east"],
+  "focus": { "year": -261, "place": "dhauli", "zoom": 5.5 },
+  "summary": "…",
+  "background": ["…"],
+  "story": [ { "heading": "…", "when": "…", "text": ["…"] } ],
+  "people": [ { "name": "Ashoka", "role": "…", "text": "…" } ],
+  "aftermath": ["…"],
+  "acrossRegions": [ { "r": "south", "text": "…" } ],
+  "howWeKnow": [ { "label": "evidence", "text": "…" } ],
+  "debates": ["…"],
+  "timeline": [ { "y": -261, "when": "…", "text": "…" } ],
+  "goSee": [ { "name": "…", "place": "…", "text": "…" } ],
+  "readNext": [ { "level": "start", "text": "…" } ],
+  "related": ["ashoka-edicts"],
+  "sources": [ { "title": "…", "url": "https://…" } ]
+}
+```
+
+Length guide (English, before translation): summary 80–120 words; background 300–600; **story 800–1,500 words in dated steps**; people 40–80 words each; aftermath 300–600; plus labelled "how we know", debates, a dated timeline, places to visit and books. About 2,000–3,500 words per event. At least three sources per event, at least one of them not Wikipedia (a book, an inscription or excavation report, a museum or university page).
+
+- [ ] `content/events/index.json`: `{ "id", "chapter", "y", "title", "place", "batch" }` for every event, in order. Appendix A has the first list: 112 turning points, which make 110 pages.
+- [ ] Two turning points that are one story share one page: the 1191 and 1192 battles of Tarain (`battles-of-tarain`); "Independence and Partition" in chapters 11 and 12 (`independence-and-partition`).
+- [ ] Translations of events: `content/i18n/<lang>/events/<id>.json`, same shape (see section 3).
+- [ ] Batch 1 (16 events, chosen for regional balance) is marked in Appendix A. Write batch 1 in English first, then translate each into the five languages before starting batch 2.
+
+---
+
+## 3. Full translations in place
+
+- [ ] **Remove the Google Translate links:** delete `translateLink()` and the link part of `textWithLink()` in `assets/js/i18n.js`, the `.tr-note` paragraph and the "open the main text" link in `assets/js/chapters.js`, and the `ui.translate.*` keys. If a text has no translation yet, show the English text with a small grey **"English"** chip (no external link), and count it in the content check.
+- [ ] **Store full translations** of every chapter: `content/i18n/<lang>/chapters/chNN.json` with exactly the same structure as the English file. Arrays keep the same length and order; ids, years and place ids are not translated, only text. The loader (`assets/js/data.js`) merges the translation over the English chapter.
+- [ ] Translate every text field: `bigPicture`, `regions`, `turningPoints`, `people`, `howWeKnow`, `debates`, `world`/connections, `recent`, `goSee` (names and text), `readNext` descriptions. Book titles stay in their original language with a translated description; source titles get a translated label (for example "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ (ವಿಕಿಪೀಡಿಯ)").
+- [ ] Translate the data names: places (`data/places.json` gets `names: { hi, kn, ta, te, ml }` and translated `today`), dynasties (`names` per language), regions' `today` text, and the polity names of section 1.2.
+- [ ] **Sources in the reader's language:** where a Wikipedia source has an article in the chosen language (found through Wikidata sitelinks, for example `kn.wikipedia.org`), link to it as well, marked with the language. Build this list with a script run on a machine with internet access (`tools/wiki_sitelinks.py`).
+- [ ] Keep terms consistent with a shared glossary `content/i18n/glossary.json` (term → six languages). Examples already used: Doctrine of Lapse = hi "व्यपगत का सिद्धांत", kn "ದತ್ತು ಮಕ್ಕಳಿಗೆ ಹಕ್ಕಿಲ್ಲ ನೀತಿ", ta "வாரிசு இழப்புக் கொள்கை", te "రాజ్య సంక్రమణ సిద్ధాంతం", ml "ദത്തവകാശ നിരോധന നയം". Era formats: ई.पू./ई., ಕ್ರಿ.ಪೂ./ಕ್ರಿ.ಶ., கி.மு./கி.பி., క్రీ.పూ./క్రీ.శ., ക്രി.മു./ക്രി.വ.
+- [ ] Style: plain, everyday language in each script, the words used in state school textbooks; no word-for-word English.
+- [ ] Keep the "Draft translation" chip on non-English pages until a native speaker has checked a chapter; Report → "A translation" already exists for corrections.
+- [ ] `tools/check_content.py`: fail if any `translate.google` link remains; warn for every English text field without a translation, per language and per file; check that translated arrays line up with the English ones.
+
+---
+
+## 4. More useful features (feasible, no server needed)
+
+In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
+
+1. [ ] **Search** (header box): chapters, events, people, places and polities, in all six languages, from a small prebuilt index (`content/search/<lang>.json`, built by a script).
+2. [ ] **"My state through time"** (`#/state/<id>`): pick a modern Indian state (or a city) and see who ruled that area century by century, from the map shapes (point-in-polygon in the browser) and `dynasties.json`, with links to the chapters and events. Strongly India-centric and personal.
+3. [ ] **Region pages** (`#/region/<id>`): one region's whole story in order, from its region stories in every chapter plus its events, so the south, the east and the northeast each read as one continuous history.
+4. [ ] **People pages** (`#/person/<id>`): rulers, saints, scholars and reformers with a short life, their events and places; linked from chapters, events and map popups.
+5. [ ] **Select text to report:** selecting a sentence in a chapter or event shows a small "Report this" button that opens the report form with the sentence filled in.
+6. [ ] **Read aloud** with the browser's own speech (Web Speech API) in the chosen language, shown only when the device has a voice for it.
+7. [ ] **Bookmarks and "continue reading"** (saved on the device), and **share** buttons (copy link, WhatsApp) for chapters, events and map years.
+8. [ ] **Text size (A− / A+) and dark mode**, saved on the device.
+9. [ ] **Glossary taps:** words such as janapada, dhamma, sultan, nayaka, zamindar and Doctrine of Lapse show a short definition in the chosen language.
+10. [ ] **Install as an app and read offline** (service worker caching the app, fonts and chapters already opened); "Add to home screen" on Android.
+11. [ ] **"Today's states" outline** on the map as a faint reference layer (Natural Earth India point-of-view states), off by default.
+12. [ ] **Print or save as PDF** for chapters and events (print stylesheet).
+13. [ ] Later: quizzes and flashcards per chapter for students.
+
+---
+
+## 5. Other fixes found in review
+
+- [ ] Check every source link with a script on a machine with internet access (`tools/check_links.py`); replace the broken ones.
+- [ ] Make the names in `dynasties.json` match the map's names (via `polity_names.json`).
+- [ ] Add the missing post-1947 map changes: Pondicherry and the French settlements (1954), Dadra and Nagar Haveli (1954), Daman and Diu (with Goa, 1961).
+- [ ] Switch on the FormSubmit inbox (one test report, then "Activate Form"); optionally add GitHub issue templates for reports.
+- [ ] Recheck Indic rendering on a real Android phone and on Windows (fonts were added in 0.1).
+
+---
+
+## 6. Data and code changes at a glance
+
+| File | Change |
+|---|---|
+| `tools/build_map_data.py` | Subcontinent mask, tiers A/B/C, drop C, modern neighbours only |
+| `data/connections.json` | New: tier B powers with connection sentences (six languages) and sources |
+| `data/polity_names.json` | New: names of tier A and B polities in six languages |
+| `data/places.json`, `data/dynasties.json` | Names in six languages; `link` for connected powers |
+| `content/events/*.json`, `content/events/index.json` | New: event pages |
+| `content/i18n/<lang>/chapters/*.json`, `…/events/*.json` | New: full translations |
+| `content/i18n/glossary.json` | New: shared terms |
+| `assets/js/i18n.js` | Remove Google Translate links; merge translated chapters and events; "English" chip |
+| `assets/js/chapters.js` | Event links, `[[event:…]]` markup, "Connections" section |
+| `assets/js/event.js` | New: event page |
+| `assets/js/map.js`, `panel.js`, `timeline.js` | Tiers, translated labels, connected powers, event markers |
+| `assets/js/main.js` | Routes `#/event/`, later `#/region/`, `#/person/`, `#/state/`, search |
+| `tools/check_content.py` | Translation and event checks |
+
+---
+
+## 7. Order of work
+
+Each session ends with: `python3 tools/check_content.py`, a headless browser test at desktop (1440×900) and phone (390×844) size in all six languages, a commit to the working branch, and ticking the boxes above.
+
+1. **Session 1: India-centric and no Google links.** Section 1 (tiers, connections, modern neighbours, panel, timeline, labels in English first) and the first item of section 3 (remove Google Translate links, "English" chip).
+2. **Session 2: Event pages.** Route, page, links from chapters and the panel, `[[event:…]]` markup, event index, map markers, checks; then write batch 1 events 1–4 in English.
+3. **Sessions 3–4:** Batch 1 events 5–16 in English.
+4. **Sessions 5–8: Translations.** Full chapter translations (one language per session, all 13 chapters), names, glossary.
+5. **Sessions 9+:** Translate batch 1 events; then batch 2 events (English, then translations), five or so per session; features from section 4 in order.
+
+### Definition of done for version 0.2
+
+- [ ] No `translate.google` links anywhere; each language shows its own text on chapter and event pages (except book and source titles).
+- [ ] Only Indian and connected powers are named on the map, in the panel, in the timeline and in the chapters.
+- [ ] Every turning point links to an event page; batch 1 is written and translated.
+- [ ] Search, region pages, "My state through time" and select-to-report work.
+- [ ] Desktop and phone tests pass in all six languages.
+
+---
+
+## Appendix A: events (from the chapters' turning points)
+
+Ids are suggestions and can be renamed before a page is written. **Batch 1** = the first 16 pages to write, chosen so that north, Deccan, south, east, northeast and west all get events early.
+
+| Id | Ch. | When | Event | Place | Batch |
+|---|---|---|---|---|---|
+| `indus-cities` | 0 | c. 2600 BCE | The mature phase of the Indus cities begins. | Mohenjo-daro | **1** |
+| `decline-of-indus-cities` | 0 | c. 1900 BCE | The large Indus cities decline. | Harappa | 2 |
+| `rigveda` | 0 | c. 1500–1000 BCE | The Rigveda's hymns are composed (dates are debated). |  | 2 |
+| `mahajanapadas` | 0 | c. 600 BCE | Sixteen mahajanapadas appear in early texts. | Rajagriha | 2 |
+| `persian-rule-in-indus-lands` | 0 | c. 518 BCE | Darius I of Persia takes Gandhara and the Indus lands. | Taxila | 2 |
+| `buddha-and-mahavira` | 0 | 5th century BCE | The Buddha and Mahavira teach in the Ganga plain. | Bodh Gaya | 2 |
+| `alexander-and-porus` | 0 | 326 BCE | Alexander fights Porus on the Jhelum, then turns back. | Hydaspes (Jhelum) battle | 2 |
+| `chandragupta-takes-magadha` | 1 | c. 322 BCE | Chandragupta Maurya takes power in Magadha. | Pataliputra | 2 |
+| `treaty-with-seleucus` | 1 | c. 303 BCE | A treaty with Seleucus passes lands west of the Indus to the Mauryas; Greek writers say 500 war elephants went west. | Kandahar | 2 |
+| `ashoka-becomes-king` | 1 | c. 268 BCE | Ashoka becomes king. | Pataliputra | 2 |
+| `kalinga-war` | 1 | c. 261 BCE | The Kalinga war. | Dhauli | **1** |
+| `third-buddhist-council` | 1 | c. 250 BCE | A Buddhist council at Pataliputra, according to Theravada tradition; missions go to Sri Lanka and beyond. | Pataliputra | 2 |
+| `death-of-ashoka` | 1 | c. 232 BCE | Ashoka dies, and the empire begins to weaken. |  | 2 |
+| `end-of-the-mauryas` | 1 | c. 185 BCE | The last Mauryan king, Brihadratha, is killed by his general Pushyamitra Shunga. | Pataliputra | 2 |
+| `shunga-dynasty` | 2 | c. 185 BCE | Pushyamitra Shunga founds the Shunga dynasty. | Pataliputra | 2 |
+| `menander-of-sagala` | 2 | c. 150 BCE | Menander rules the Indo-Greek kingdom from Sagala (Sialkot). | Sagala | 2 |
+| `kharavela-hathigumpha` | 2 | c. 1st century BCE | Kharavela's Hathigumpha inscription in Kalinga. | Udayagiri and Khandagiri | **1** |
+| `vikram-samvat` | 2 | 57 BCE | Start of the Vikram Samvat era, still used in many Indian calendars. |  | 2 |
+| `shaka-era` | 2 | 78 CE | Start of the Shaka era, today the base of India's national calendar. |  | 2 |
+| `kanishka` | 2 | c. 127 CE | Kanishka becomes Kushan emperor (the date is debated). | Purushapura | 2 |
+| `rudradaman-girnar-inscription` | 2 | c. 150 CE | Rudradaman's Sanskrit inscription at Girnar. | Girnar rock | 2 |
+| `end-of-the-satavahanas` | 2 | c. 225 CE | The Satavahana kingdom breaks up into smaller states. | Pratishthana | 2 |
+| `rise-of-the-guptas` | 3 | c. 320 | Chandragupta I founds Gupta power. | Pataliputra | 2 |
+| `samudragupta-campaigns` | 3 | c. 350–375 | Samudragupta's campaigns, recorded on the Allahabad pillar. | Prayag | **1** |
+| `chandragupta-ii-and-the-satraps` | 3 | c. 400 | Chandragupta II defeats the Western Satraps. | Ujjain | 2 |
+| `faxian-in-india` | 3 | c. 400–410 | The Chinese monk Faxian travels in India. | Pataliputra | 2 |
+| `nalanda-founded` | 3 | 5th century | Nalanda monastery is founded under Kumaragupta I. | Nalanda | 2 |
+| `skandagupta-and-the-hunas` | 3 | c. 455–460 | Skandagupta repels the Hunas. |  | 2 |
+| `aryabhatiya` | 3 | 499 | Aryabhata completes the Aryabhatiya. |  | 2 |
+| `toramana-and-mihirakula` | 3 | c. 500–530 | Huna rulers Toramana and Mihirakula hold parts of the north. |  | 2 |
+| `harsha-comes-to-power` | 4 | 606 | Harsha comes to power. | Kannauj | 2 |
+| `pulakeshin-stops-harsha` | 4 | c. 618–635 | Pulakeshin II stops Harsha's advance near the Narmada (the date is debated). |  | **1** |
+| `aihole-inscription` | 4 | 634 | The Aihole inscription records Pulakeshin II's victories. | Aihole | 2 |
+| `xuanzang-in-india` | 4 | c. 630–645 | Xuanzang travels in India and studies at Nalanda. | Nalanda | 2 |
+| `pallavas-take-badami` | 4 | 642 | The Pallava king Narasimhavarman I takes Badami. | Badami (Vatapi) | 2 |
+| `arab-conquest-of-sindh` | 4 | 711–712 | Muhammad bin Qasim conquers Sindh. | Debal | 2 |
+| `chalukyas-take-kanchipuram` | 4 | c. 740 | The Chalukya king Vikramaditya II takes Kanchipuram. | Kanchipuram | 2 |
+| `gopala-and-the-palas` | 5 | c. 750 | Gopala becomes the first Pala king. |  | 2 |
+| `rise-of-the-rashtrakutas` | 5 | c. 753 | The Rashtrakuta Dantidurga overthrows the Chalukyas. |  | 2 |
+| `kailasa-temple-ellora` | 5 | c. 760s–780s | The Kailasa temple at Ellora is carved. | Ellora | **1** |
+| `borobudur` | 5 | c. 800 | Borobudur is built in Java. |  | 2 |
+| `mihira-bhoja` | 5 | c. 836 | Mihira Bhoja becomes Pratihara king and rules much of the north. | Kannauj | 2 |
+| `vijayalaya-takes-thanjavur` | 5 | c. 848 | Vijayalaya Chola takes Thanjavur. | Thanjavur | 2 |
+| `battle-of-takkolam` | 5 | 949 | Battle of Takkolam: the Rashtrakutas defeat the Cholas. |  | 2 |
+| `rajaraja-becomes-king` | 5 | 985 | Rajaraja I becomes Chola king. | Thanjavur | 2 |
+| `mahmud-of-ghazni-raids` | 6 | c. 1000 | Mahmud of Ghazni begins his raids into India. | Ghazni | 2 |
+| `brihadishvara-temple` | 6 | c. 1010 | The Brihadishvara temple at Thanjavur is completed. | Thanjavur | 2 |
+| `chola-raid-on-srivijaya` | 6 | c. 1025 | Rajendra I's navy raids Srivijaya. | Gangaikonda Cholapuram | **1** |
+| `sack-of-somnath` | 6 | 1025–26 | Mahmud of Ghazni sacks Somnath. | Somnath | 2 |
+| `vijayabahu-ends-chola-rule-in-lanka` | 6 | 1070 | Vijayabahu I ends Chola rule in Sri Lanka. | Polonnaruwa | 2 |
+| `battle-of-kasahrada` | 6 | 1178 | Gujarat's army defeats Muhammad of Ghor near Mount Abu. | Mount Abu | 2 |
+| `battles-of-tarain` | 6 | 1191 | Prithviraj Chauhan defeats Muhammad of Ghor at Tarain. | Tarain | **1** |
+| `battles-of-tarain` | 6 | 1192 | Muhammad of Ghor wins the second battle of Tarain. | Tarain | **1** |
+| `delhi-sultanate-begins` | 7 | 1206 | Qutb-ud-din Aibak begins the Delhi Sultanate. | Delhi | 2 |
+| `ahom-kingdom-founded` | 7 | 1228 | The Ahom kingdom is founded in Assam. |  | 2 |
+| `razia-sultan` | 7 | 1236 | Razia becomes sultan of Delhi. | Delhi | 2 |
+| `siege-of-chittor-1303` | 7 | 1303 | Alauddin Khalji takes Chittor. | Chittor | 2 |
+| `malik-kafur-in-the-south` | 7 | 1310–11 | Malik Kafur's armies reach the far south. | Madurai | 2 |
+| `founding-of-vijayanagara` | 7 | 1336 | Vijayanagara is founded. | Vijayanagara (Hampi) | **1** |
+| `bahmani-sultanate-founded` | 7 | 1347 | The Bahmani Sultanate is founded. | Gulbarga | 2 |
+| `timur-sacks-delhi` | 7 | 1398 | Timur sacks Delhi. | Delhi | 2 |
+| `vasco-da-gama-at-calicut` | 7 | 1498 | Vasco da Gama reaches Calicut. | Calicut | 2 |
+| `first-battle-of-panipat` | 8 | 1526 | Babur defeats Ibrahim Lodi at Panipat. | Panipat | 2 |
+| `sher-shah-suri` | 8 | 1540 | Sher Shah Suri drives Humayun out of India. |  | 2 |
+| `second-battle-of-panipat` | 8 | 1556 | Akbar's forces win the second battle of Panipat. | Panipat | 2 |
+| `battle-of-talikota` | 8 | 1565 | Battle of Talikota; Vijayanagara's capital is sacked. | Talikota | **1** |
+| `battle-of-haldighati` | 8 | 1576 | Battle of Haldighati. | Haldighati | 2 |
+| `east-india-company-chartered` | 8 | 1600 | The English East India Company is chartered in London. |  | 2 |
+| `taj-mahal` | 8 | 1632–1653 | The Taj Mahal is built. | Agra | 2 |
+| `battle-of-saraighat` | 8 | 1671 | The Ahoms win at Saraighat. | Pragjyotishpura | **1** |
+| `coronation-of-shivaji` | 8 | 1674 | Shivaji is crowned at Raigad. | Raigad | 2 |
+| `founding-of-the-khalsa` | 8 | 1699 | Guru Gobind Singh founds the Khalsa. | Anandpur Sahib | 2 |
+| `death-of-aurangzeb` | 9 | 1707 | Aurangzeb dies, and Mughal power begins to fragment. |  | 2 |
+| `nizams-of-hyderabad` | 9 | 1724 | Hyderabad becomes a separate state under the Nizam. | Hyderabad | 2 |
+| `nadir-shah-sacks-delhi` | 9 | 1739 | Nadir Shah sacks Delhi. | Delhi | 2 |
+| `battle-of-colachel` | 9 | 1741 | Travancore defeats the Dutch at Colachel. | Colachel | **1** |
+| `battle-of-plassey` | 9 | 1757 | Battle of Plassey. | Plassey | **1** |
+| `third-battle-of-panipat` | 9 | 1761 | Third battle of Panipat. | Panipat | 2 |
+| `battle-of-buxar` | 9 | 1764 | Battle of Buxar. | Buxar | 2 |
+| `gorkha-conquest-of-kathmandu` | 9 | 1768–69 | The Gorkha conquest of the Kathmandu valley. | Kathmandu | 2 |
+| `fall-of-srirangapatna` | 9 | 1799 | Tipu Sultan dies at Srirangapatna; Ranjit Singh takes Lahore. | Srirangapatna | 2 |
+| `end-of-the-maratha-wars` | 9 | 1818 | The last Anglo-Maratha war ends; the Company dominates India. | Pune | 2 |
+| `treaty-of-yandabo` | 10 | 1826 | Treaty of Yandabo: the Company takes Assam. | Pragjyotishpura | 2 |
+| `ban-on-sati` | 10 | 1829 | Sati is banned in the Bengal Presidency. | Calcutta | 2 |
+| `conquest-of-sindh` | 10 | 1843 | Sindh is conquered. | Hyderabad (Sindh) | 2 |
+| `treaty-of-amritsar` | 10 | 1846 | The Treaty of Amritsar creates the princely state of Jammu and Kashmir. | Amritsar | 2 |
+| `phules-girls-school` | 10 | 1848 | The Phules open a school for girls in Pune. | Pune | 2 |
+| `annexation-of-punjab` | 10 | 1849 | Punjab is annexed. | Lahore | 2 |
+| `first-passenger-train` | 10 | 1853 | The first passenger train runs from Bombay to Thane. | Bombay | 2 |
+| `annexation-of-awadh` | 10 | 1856 | Awadh is annexed. | Lucknow | 2 |
+| `revolt-of-1857` | 10 | 1857 | The revolt begins at Meerut. | Meerut | **1** |
+| `crown-rule-begins` | 11 | 1858 | The Crown takes over from the Company. |  | 2 |
+| `indian-national-congress-founded` | 11 | 1885 | The Indian National Congress is founded in Bombay. | Bombay | 2 |
+| `partition-of-bengal-and-swadeshi` | 11 | 1905 | The partition of Bengal sparks the swadeshi movement. | Calcutta | 2 |
+| `muslim-league-founded` | 11 | 1906 | The All-India Muslim League is founded in Dhaka. | Dhaka | 2 |
+| `jallianwala-bagh` | 11 | 1919 | The Jallianwala Bagh massacre. | Amritsar | 2 |
+| `salt-march` | 11 | 1930 | The Salt March to Dandi. | Dandi | **1** |
+| `quit-india` | 11 | 1942 | The Quit India movement begins. | Bombay | 2 |
+| `bengal-famine` | 11 | 1943 | The Bengal famine. | Calcutta | 2 |
+| `independence-and-partition` | 11 | August 1947 | Independence and Partition. | Delhi | **1** |
+| `independence-and-partition` | 12 | 1947 | Independence and Partition; the first war over Kashmir begins. | Delhi | **1** |
+| `gandhi-assassination-and-hyderabad` | 12 | 1948 | Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent. | Hyderabad | 2 |
+| `constitution-of-india` | 12 | 1950 | India's Constitution comes into force. | Delhi | 2 |
+| `states-reorganisation` | 12 | 1956 | India's states are reorganised by language. |  | 2 |
+| `india-china-war` | 12 | 1962 | War between India and China. |  | 2 |
+| `bangladesh-liberation-war` | 12 | 1971 | Bangladesh becomes independent. | Dhaka | 2 |
+| `the-emergency` | 12 | 1975–77 | The Emergency in India. |  | 2 |
+| `sri-lankan-civil-war` | 12 | 1983 | Civil war begins in Sri Lanka. | Colombo | 2 |
+| `economic-reforms-1991` | 12 | 1991 | India's economic reforms begin. |  | 2 |
+| `nuclear-tests-1998` | 12 | 1998 | India and Pakistan test nuclear weapons. |  | 2 |
+| `kargil-war` | 12 | 1999 | The Kargil war. |  | 2 |
+| `nepal-becomes-a-republic` | 12 | 2008 | Nepal becomes a republic. | Kathmandu | 2 |
+
+Rows that share an id are one page (the two battles of Tarain; Independence and Partition).
