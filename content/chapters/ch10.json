@@ -25,15 +25,15 @@
     {"r": "lanka", "text": "Britain ruled all of Sri Lanka after taking Kandy in 1815, and coffee plantations brought Tamil workers from south India."}
   ],
   "turningPoints": [
-    {"y": 1826, "when": "1826", "text": "Treaty of Yandabo: the Company takes Assam.", "place": "guwahati"},
-    {"y": 1829, "when": "1829", "text": "Sati is banned in the Bengal Presidency.", "place": "calcutta"},
-    {"y": 1843, "when": "1843", "text": "Sindh is conquered.", "place": "hyderabad_sindh"},
-    {"y": 1846, "when": "1846", "text": "The Treaty of Amritsar creates the princely state of Jammu and Kashmir.", "place": "amritsar"},
-    {"y": 1848, "when": "1848", "text": "The Phules open a school for girls in Pune.", "place": "pune"},
-    {"y": 1849, "when": "1849", "text": "Punjab is annexed.", "place": "lahore"},
-    {"y": 1853, "when": "1853", "text": "The first passenger train runs from Bombay to Thane.", "place": "bombay"},
-    {"y": 1856, "when": "1856", "text": "Awadh is annexed.", "place": "lucknow"},
-    {"y": 1857, "when": "1857", "text": "The revolt begins at Meerut.", "place": "meerut"}
+    {"event": "treaty-of-yandabo", "y": 1826, "when": "1826", "text": "Treaty of Yandabo: the Company takes Assam.", "place": "guwahati"},
+    {"event": "ban-on-sati", "y": 1829, "when": "1829", "text": "Sati is banned in the Bengal Presidency.", "place": "calcutta"},
+    {"event": "conquest-of-sindh", "y": 1843, "when": "1843", "text": "Sindh is conquered.", "place": "hyderabad_sindh"},
+    {"event": "treaty-of-amritsar", "y": 1846, "when": "1846", "text": "The Treaty of Amritsar creates the princely state of Jammu and Kashmir.", "place": "amritsar"},
+    {"event": "phules-girls-school", "y": 1848, "when": "1848", "text": "The Phules open a school for girls in Pune.", "place": "pune"},
+    {"event": "annexation-of-punjab", "y": 1849, "when": "1849", "text": "Punjab is annexed.", "place": "lahore"},
+    {"event": "first-passenger-train", "y": 1853, "when": "1853", "text": "The first passenger train runs from Bombay to Thane.", "place": "bombay"},
+    {"event": "annexation-of-awadh", "y": 1856, "when": "1856", "text": "Awadh is annexed.", "place": "lucknow"},
+    {"event": "revolt-of-1857", "y": 1857, "when": "1857", "text": "The revolt begins at Meerut.", "place": "meerut"}
   ],
   "people": [
     {"name": "Ram Mohan Roy", "when": "1772\u20131833", "text": "Reformer who campaigned against sati and founded the Brahmo Samaj."},

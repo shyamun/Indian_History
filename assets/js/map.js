@@ -3,8 +3,8 @@
 // decides which labels fit: the turning-point place first, then kingdoms by size,
 // then other place names, then mountains, seas and passes.
 /* global maplibregl */
-import { allPlaces, connection, place, polityName, territoryFileFor } from './data.js';
-import { fmtYear, getLang, localText, pick, t } from './i18n.js';
+import { allPlaces, connection, eventsNear, place, polityName, territoryFileFor } from './data.js';
+import { fmtYear, getLang, localText, pick, plainText, t } from './i18n.js';
 import { PALETTE, esc, fetchJSON, wikiUrl } from './util.js';
 
 let map = null;
@@ -15,6 +15,8 @@ let features = [];
 const chunkCache = new Map();
 const labelMarkers = new Map(); // polity name -> marker
 let placeMarkers = [];
+let eventMarkers = [];
+let lastEvents = '';
 let physMarkers = [];
 let popup = null;
 let isPhone = false;
@@ -313,6 +315,35 @@ export function setPlaces(ids, highlightId) {
   layoutLabels();
 }
 
+// Events within 25 years of the chosen year: a small marker above the place that opens the event page.
+// Several events at one place share one marker, which opens the nearest in time.
+export function setEventMarkers(y) {
+  if (!map) return;
+  const byPlace = new Map();
+  for (const e of eventsNear(y, 25)) {
+    const cur = byPlace.get(e.place);
+    if (!cur || Math.abs(e.y - y) < Math.abs(cur.y - y)) byPlace.set(e.place, e);
+  }
+  const key = [...byPlace.values()].map((e) => e.id).join(',') + getLang();
+  if (key === lastEvents) return;
+  lastEvents = key;
+  eventMarkers.forEach((m) => m.remove());
+  eventMarkers = [];
+  for (const e of byPlace.values()) {
+    const p = place(e.place);
+    if (!p) continue;
+    const el = document.createElement('a');
+    el.href = `#/event/${e.id}`;
+    el.className = `event-marker${e.written ? ' written' : ''}`;
+    const label = `${t('ui.event.open')}: ${plainText(e.title)} (${e.when})`;
+    el.title = label;
+    el.setAttribute('aria-label', label);
+    el.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
+    el.addEventListener('click', (ev) => ev.stopPropagation());
+    eventMarkers.push(new maplibregl.Marker({ element: el, anchor: 'bottom', offset: [0, -7] }).setLngLat([p.lon, p.lat]).addTo(map));
+  }
+}
+
 // ---------- Popups ----------
 
 function openPopup(lngLat, html) {
@@ -370,10 +401,11 @@ function showTerritoryPopup(e) {
   openPopup(e.lngLat, `<div class="map-popup">${blocks}<p class="hint">${esc(t('ui.map.approx'))}</p></div>`);
 }
 
-export function flyToPlace(id) {
+export function flyToPlace(id, zoom = null) {
   const p = place(id);
   if (!map || !p) return;
-  map.easeTo({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), 4.6), duration: 900 });
+  const z = zoom ? Math.min(Math.max(zoom, 2), 8.5) : Math.max(map.getZoom(), 4.6);
+  map.easeTo({ center: [p.lon, p.lat], zoom: z, duration: 900 });
 }
 
 export function closePopup() {

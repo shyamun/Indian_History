@@ -9,7 +9,7 @@
   "oneLine": "Cities on the Indus, the Vedic hymns, sixteen great realms, and two teachers who changed Asia.",
   "summary": "Long before the Mauryas, the Indus valley held some of the world's first planned cities, at Harappa, Mohenjo-daro and Dholavira, which declined after about 1900 BCE. Over the following centuries the Vedic hymns were composed, first in the northwest and later along the Ganga. By the 6th century BCE, sixteen 'great realms', the mahajanapadas, competed across the north, and Magadha rose above them. The Buddha and Mahavira taught in this world. Persian kings ruled the Indus lands, and in 326 BCE Alexander crossed into Punjab before turning back.",
   "bigPicture": [
-    "The main story of this app begins around 322 BCE, but the stage was set much earlier. Between about 2600 and 1900 BCE, the cities of the Indus valley, such as Harappa, Mohenjo-daro and Dholavira, traded as far as Mesopotamia. They used a script that nobody has yet deciphered, so we know them mainly through archaeology.",
+    "The main story of this app begins around 322 BCE, but the stage was set much earlier. Between about 2600 and 1900 BCE, [[event:indus-cities|the cities of the Indus valley]], such as Harappa, Mohenjo-daro and Dholavira, traded as far as Mesopotamia. They used a script that nobody has yet deciphered, so we know them mainly through archaeology.",
     "In the centuries after the large cities declined, the Vedic hymns were composed in an early form of Sanskrit, first in the northwest and later along the Ganga. Iron tools and rice farming helped new towns grow in the Ganga plain. By the 6th century BCE, texts speak of sixteen mahajanapadas, or 'great realms', some ruled by kings and some by councils of clans.",
     "It was also an age of new ideas. The Buddha and Mahavira, both teaching in the Ganga plain around the 5th century BCE, questioned old rituals and offered new paths. Meanwhile Magadha, in today's Bihar, swallowed its rivals one by one; under the Nanda kings it became the richest power in the north."
   ],
@@ -22,13 +22,13 @@
     {"r": "lanka", "text": "Sri Lankan chronicles tell of Prince Vijaya arriving from north India and founding a kingdom; historians treat the story as tradition. By the 4th century BCE, Anuradhapura was growing into a city."}
   ],
   "turningPoints": [
-    {"y": -2600, "when": "c. 2600 BCE", "text": "The mature phase of the Indus cities begins.", "place": "mohenjodaro"},
-    {"y": -1900, "when": "c. 1900 BCE", "text": "The large Indus cities decline.", "place": "harappa"},
-    {"y": -1500, "when": "c. 1500\u20131000 BCE", "text": "The Rigveda's hymns are composed (dates are debated)."},
-    {"y": -600, "when": "c. 600 BCE", "text": "Sixteen mahajanapadas appear in early texts.", "place": "rajgir"},
-    {"y": -518, "when": "c. 518 BCE", "text": "Darius I of Persia takes Gandhara and the Indus lands.", "place": "taxila"},
-    {"y": -450, "when": "5th century BCE", "text": "The Buddha and Mahavira teach in the Ganga plain.", "place": "bodhgaya"},
-    {"y": -326, "when": "326 BCE", "text": "Alexander fights Porus on the Jhelum, then turns back.", "place": "hydaspes"}
+    {"event": "indus-cities", "y": -2600, "when": "c. 2600 BCE", "text": "The mature phase of the Indus cities begins.", "place": "mohenjodaro"},
+    {"event": "decline-of-indus-cities", "y": -1900, "when": "c. 1900 BCE", "text": "The large Indus cities decline.", "place": "harappa"},
+    {"event": "rigveda", "y": -1500, "when": "c. 1500\u20131000 BCE", "text": "The Rigveda's hymns are composed (dates are debated)."},
+    {"event": "mahajanapadas", "y": -600, "when": "c. 600 BCE", "text": "Sixteen mahajanapadas appear in early texts.", "place": "rajgir"},
+    {"event": "persian-rule-in-indus-lands", "y": -518, "when": "c. 518 BCE", "text": "Darius I of Persia takes Gandhara and the Indus lands.", "place": "taxila"},
+    {"event": "buddha-and-mahavira", "y": -450, "when": "5th century BCE", "text": "The Buddha and Mahavira teach in the Ganga plain.", "place": "bodhgaya"},
+    {"event": "alexander-and-porus", "y": -326, "when": "326 BCE", "text": "Alexander fights Porus on the Jhelum, then turns back.", "place": "hydaspes"}
   ],
   "people": [
     {"name": "The Buddha", "when": "5th century BCE", "text": "Siddhartha Gautama of the Shakya clan, who taught a middle way to end suffering."},

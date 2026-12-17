@@ -1,0 +1,154 @@
+{
+  "id": "indus-cities",
+  "chapter": "ch00",
+  "y": -2600,
+  "when": "c. 2600 BCE",
+  "title": "The Indus cities reach their mature phase",
+  "places": ["mohenjodaro", "harappa", "dholavira", "lothal", "rakhigarhi", "kalibangan"],
+  "regions": ["northwest", "west", "ganga"],
+  "focus": { "year": -2600, "place": "mohenjodaro", "zoom": 5 },
+  "summary": "Around 2600 BCE, villages and towns along the Indus, the Ghaggar-Hakra and the coasts of Gujarat grew into a network of planned cities. Mohenjo-daro, Harappa, Dholavira, Rakhigarhi and Lothal had baked-brick houses, covered drains, wells, standard weights and seals carved with a script that nobody can yet read. For about seven centuries this was the largest urban culture of its time, trading as far as the Gulf and Mesopotamia. We know it only from excavation: no king, battle or name has come down to us.",
+  "background": [
+    "The Indus cities did not appear suddenly. Farming in the region goes back to about 7000 BCE at Mehrgarh, at the foot of the Bolan pass in Balochistan, where people grew wheat and barley, kept cattle, sheep and goats, and later made pottery and worked copper. Over the next three thousand years villages spread onto the plains of the Indus and its tributaries.",
+    "Archaeologists call the centuries from about 3300 to 2600 BCE the Early Harappan period. Sites such as Kot Diji in Sindh, Amri, Harappa's lowest levels and Kalibangan in Rajasthan already had mud-brick walls, wheel-made pottery and some shared designs. At Kalibangan, a field with criss-cross furrows has been found under the later town, one of the oldest ploughed fields known anywhere.",
+    "The land itself helped. The Indus floods every summer and leaves fresh silt behind, so winter crops could be sown with little irrigation. East of it, the Ghaggar-Hakra, a river that now flows only in the rainy season, seems to have carried more water then, and hundreds of sites lie along its dry bed in Haryana, Rajasthan and Cholistan in Pakistan. Whether this river is the Sarasvati of the Rigveda is debated.",
+    "The region also had what towns need for trade: copper from the Aravalli hills, carnelian and agate from Gujarat, shell from the coast, timber from the mountains and lapis lazuli from Badakhshan in northern Afghanistan. Between about 2800 and 2600 BCE these local cultures came together. The change shows in a common way of building, a common set of weights and a common script, spread over a very large area.",
+    "Other parts of the subcontinent were changing too, but differently. In Kashmir, the Deccan and the Ganga valley, people lived in farming and herding villages, with their own tools and pottery. The Indus region was not the only place where early Indians lived; it was the place where cities first grew. That is why its story opens this app's prologue."
+  ],
+  "story": [
+    {
+      "heading": "Towns become cities",
+      "when": "c. 2600 BCE",
+      "text": [
+        "Within a few generations around 2600 BCE, several settlements were rebuilt on a new pattern. At Harappa and Mohenjo-daro, builders raised high mud-brick platforms, laid out streets on roughly north-south and east-west lines, and used baked bricks of the same proportions, about 1 by 2 by 4, across hundreds of kilometres.",
+        "Some earlier sites show a layer of burning or abandonment just before the new cities appear. Archaeologists read this differently: some see conflict, others a deliberate clearing and rebuilding. What is clear is that the new cities followed shared rules."
+      ]
+    },
+    {
+      "heading": "Mohenjo-daro, the planned city",
+      "when": "c. 2500 BCE",
+      "text": [
+        "Mohenjo-daro, on the Indus in Sindh, was the largest city, with a western mound archaeologists call the citadel and a larger lower town to the east. Houses were built around courtyards, often with a bathing area and a toilet connected to brick drains that ran along the streets under removable covers. Hundreds of wells supplied water.",
+        "On the citadel stands the Great Bath: a tank about 12 metres long, 7 metres wide and 2.4 metres deep, made watertight with fitted bricks and a layer of bitumen, with steps at each end. Many scholars think it was used for ritual bathing, but no text tells us so. A large building next to it is often called a granary; others think it was a hall. Estimates of the city's population range from about 20,000 to over 40,000."
+      ]
+    },
+    {
+      "heading": "Harappa and the cities of the plains",
+      "when": "c. 2600–2000 BCE",
+      "text": [
+        "Harappa, on an old course of the Ravi in Punjab, gives the culture its name because it was the first site identified. It had several walled mounds with gateways, rows of small houses, working floors for craftsmen and a cemetery. Further east, Rakhigarhi in Haryana grew into one of the largest sites of all, and Kalibangan in Rajasthan had a walled citadel and a separate lower town.",
+        "Not every city looked the same. Each had its own plan to fit its river, its stone and its needs. But the weights, the seals and the brick sizes match, which tells us that people in these places followed common standards."
+      ]
+    },
+    {
+      "heading": "Dholavira and Lothal in Gujarat",
+      "when": "c. 2500–1900 BCE",
+      "text": [
+        "Dholavira, on Khadir island in the Rann of Kutch, had little river water, so its people cut a chain of large stone reservoirs and dams to catch the monsoon streams. The city had three parts, a castle, a middle town and a lower town, and an open ground that may have been used for gatherings. Near one gateway, excavators found ten large signs of the Indus script set in white stone, perhaps once a signboard. Dholavira became a UNESCO World Heritage Site in 2021.",
+        "Lothal, near the Gulf of Khambhat, was smaller but busy with crafts, above all beads of carnelian and agate. A large brick basin beside the town was identified by its excavator, S. R. Rao, as a dockyard for boats; other archaeologists think it was a water tank. The debate is not settled."
+      ]
+    },
+    {
+      "heading": "Crafts, weights and seals",
+      "when": "c. 2600–1900 BCE",
+      "text": [
+        "Indus craftspeople made fine beads, long drilled carnelian beads among them, copper and bronze tools, shell bangles, painted pottery and faience. The small bronze figure of a young woman from Mohenjo-daro, often called the 'dancing girl', was cast by the lost-wax method. A stone bust of a bearded man, called the 'priest-king' by its finders, is another famous piece; nobody knows whether he was a priest or a king.",
+        "Cubes of chert were used as weights in a fixed series that first doubles (1, 2, 4, 8, 16 and so on) and then rises in larger steps. The same weights turn up from Gujarat to the Punjab. Square stone seals, most often carved with a one-horned animal and a short line of signs, were pressed into clay to mark goods and perhaps to show who sent them. People grew wheat, barley, millets, rice in some areas and cotton, and they wove cotton cloth."
+      ]
+    },
+    {
+      "heading": "Trade with the Gulf and Mesopotamia",
+      "when": "c. 2400–1900 BCE",
+      "text": [
+        "Indus seals, beads and weights have been found in Oman, in Bahrain and in the cities of Mesopotamia. Texts from Mesopotamia speak of a land called Meluhha that sent carnelian, timber, ivory and other goods by sea; most scholars identify Meluhha with the Indus region. An inscription of Sargon of Akkad, around 2300 BCE, says ships from Meluhha moored at his capital.",
+        "Far to the north, at Shortugai on the Amu Darya in Afghanistan, an Indus-style settlement seems to have been a trading post near the lapis lazuli mines. Within the subcontinent, goods moved by boat on the rivers and by bullock cart on land: clay models of carts survive."
+      ]
+    },
+    {
+      "heading": "Who ruled?",
+      "when": "c. 2600–1900 BCE",
+      "text": [
+        "Unlike Egypt or Mesopotamia, the Indus cities have no clear palaces, no royal tombs full of treasure and no large statues of rulers. There is no sign of a single capital. Some scholars think the cities were run by councils of merchants or priests, others by several rulers in different regions, and some suggest the shared standards came from trade and custom rather than from a state. Until the script is read, we cannot know.",
+        "The script itself has about 400 signs and is usually written from right to left. Most inscriptions are very short, about five signs on average, which is one reason why it has not been deciphered. Many claimed decipherments have been published; none is accepted by most specialists."
+      ]
+    },
+    {
+      "heading": "The end of the mature phase",
+      "when": "c. 1900 BCE",
+      "text": [
+        "From about 1900 BCE the large cities were slowly given up or shrank. The script, the seals and the standard weights went out of use, while village life went on, and many settlements moved east towards the Ganga-Yamuna doab and south into Gujarat. Archaeologists call this the Late Harappan period. Its causes, debated to this day, are told on the next event page, [[event:decline-of-indus-cities|the decline of the Indus cities]]."
+      ]
+    }
+  ],
+  "people": [
+    { "name": "Daya Ram Sahni", "role": "archaeologist, 1879–1939", "text": "Excavated at Harappa in 1920–21 for the Archaeological Survey of India. His work, with R. D. Banerji's at Mohenjo-daro, showed that the seals found earlier at Harappa belonged to a whole lost civilisation, far older than had been thought." },
+    { "name": "Rakhal Das Banerji", "role": "archaeologist, 1885–1930", "text": "While studying a Buddhist stupa on top of the mound at Mohenjo-daro in 1922, he found older layers and seals like those of Harappa. He also later became known for his histories of Bengal and Odisha." },
+    { "name": "John Marshall", "role": "Director-General of the Archaeological Survey, 1902–1928", "text": "In 1924 he announced the discovery to the world in the Illustrated London News, and he led large excavations at Mohenjo-daro. He also excavated Taxila and Sanchi." },
+    { "name": "Mortimer Wheeler", "role": "archaeologist, 1890–1976", "text": "Excavated at Harappa and Mohenjo-daro in the 1940s and trained a generation of Indian and Pakistani archaeologists. His idea that invading Aryans destroyed the cities is now rejected by most scholars." },
+    { "name": "R. S. Bisht", "role": "archaeologist", "text": "Led the Archaeological Survey of India's excavations at Dholavira from 1990, which revealed its reservoirs, its three-part plan and the large signboard inscription." }
+  ],
+  "aftermath": [
+    "The Indus cities were forgotten for more than three thousand years. In the 1820s the traveller Charles Masson saw the ruins of Harappa, and in the 1850s engineers building the railway between Lahore and Multan took its old bricks for ballast. Alexander Cunningham, the first head of the Archaeological Survey, picked up a seal there in the 1870s but could not place it in time. Only in the 1920s did excavation show its true age.",
+    "Since 1947 the sites have been divided between two countries. Mohenjo-daro and Harappa lie in Pakistan; Dholavira, Lothal, Rakhigarhi and Kalibangan are in India. Archaeologists on both sides have since found well over a thousand sites, from Shortugai in Afghanistan to Alamgirpur near Meerut and Daimabad in Maharashtra.",
+    "What did the Indus world leave behind? Some things are easy to see. Bullock carts, wheel-made pots, bangles and certain ways of farming look much the same in the region today. Other links are claimed but harder to prove, for example yoga postures or the worship of a god like Shiva, read into a few seals. Historians treat these with caution.",
+    "The Indus cities also matter for how we think about early India. They show that cities, long-distance trade and careful planning existed in the subcontinent long before the Mauryas, and that early Indian history must be built from excavation as well as from texts. Questions about the language of the Indus people, their link to the people of the Rigveda and to the speakers of Dravidian languages remain open, and are among the most argued topics in Indian history.",
+    "Work goes on. New excavations at Rakhigarhi, Dholavira and in Pakistan, studies of ancient DNA, climate records from lakes and caves, and computer studies of the script keep adding pieces. The picture on this page will change as they do."
+  ],
+  "acrossRegions": [
+    { "r": "northwest", "text": "The heartland: Mohenjo-daro in Sindh, Harappa in Punjab, and hundreds of sites in Cholistan along the dry Hakra. Balochistan's older farming villages, like Mehrgarh, lie behind it." },
+    { "r": "west", "text": "Gujarat and Rajasthan were full partners: Dholavira, Lothal, Surkotada and Kalibangan. Gujarat supplied carnelian and shell, and its coast faced the sea routes to the Gulf." },
+    { "r": "ganga", "text": "Rakhigarhi in Haryana was one of the largest cities. The eastern edge of the culture reached Alamgirpur near Meerut, on the Ganga-Yamuna doab." },
+    { "r": "himalaya", "text": "In Kashmir, Burzahom was a farming village with pit dwellings, a different culture from the Indus one, though objects show some contact." },
+    { "r": "deccan", "text": "In the Deccan, people lived in farming and herding villages. Late Harappan objects reach Daimabad in Maharashtra. Ash mounds in Karnataka and Andhra, left by burning cattle dung, come from herding communities of this age." },
+    { "r": "east", "text": "In Bihar, Chirand on the Ganga was a Neolithic village. The east had no Indus cities but its own early farmers." },
+    { "r": "south", "text": "The far south had no Indus sites. Its people lived as hunters, herders and early farmers; their story becomes clearer in the Iron Age." }
+  ],
+  "howWeKnow": [
+    { "label": "evidence", "text": "Excavations at Harappa, Mohenjo-daro, Dholavira, Lothal, Kalibangan, Rakhigarhi and many smaller sites; radiocarbon dates that place the mature phase between about 2600 and 1900 BCE." },
+    { "label": "evidence", "text": "Thousands of seals and short inscriptions, standard weights, beads, pottery and tools, many in museums in New Delhi, Karachi and elsewhere." },
+    { "label": "evidence", "text": "Indus objects found in Oman, Bahrain and Mesopotamia, and Mesopotamian texts that mention Meluhha." },
+    { "label": "debated", "text": "The meaning of buildings such as the Great Bath, the 'granary' and the Lothal 'dockyard', and of the images on the seals." },
+    { "label": "debated", "text": "How the cities were governed, what language their people spoke, and how they relate to later Indian cultures." }
+  ],
+  "debates": [
+    "The script has not been deciphered. Some scholars argue it writes an early Dravidian language, others an Indo-Aryan or a lost language, and a few doubt it is full writing at all.",
+    "Whether the Ghaggar-Hakra is the river the Rigveda calls Sarasvati, and how much water it carried in the mature phase.",
+    "Whether the cities formed one state, several states, or a network held together by trade and custom.",
+    "Ancient DNA: a 2019 study of one burial at Rakhigarhi found ancestry mixing local South Asian hunter-gatherers and Iranian-related farmers, with no steppe ancestry. How far one sample speaks for the whole population, and what it means for language history, is argued.",
+    "What some seals show: a seated figure on a few seals has been called a 'proto-Shiva', but many scholars find this reading uncertain."
+  ],
+  "timeline": [
+    { "y": -7000, "when": "c. 7000 BCE", "text": "Farming begins at Mehrgarh in Balochistan." },
+    { "y": -3300, "when": "c. 3300 BCE", "text": "Early Harappan period: walled villages and towns across the Indus region." },
+    { "y": -2600, "when": "c. 2600 BCE", "text": "Mature phase begins: planned cities, script, seals and standard weights." },
+    { "y": -2300, "when": "c. 2300 BCE", "text": "Sargon of Akkad says ships from Meluhha moor at his capital." },
+    { "y": -1900, "when": "c. 1900 BCE", "text": "Large cities shrink or are abandoned; the Late Harappan period begins." },
+    { "y": 1921, "when": "1921", "text": "Daya Ram Sahni excavates at Harappa." },
+    { "y": 1922, "when": "1922", "text": "R. D. Banerji finds Indus seals at Mohenjo-daro." },
+    { "y": 1924, "when": "1924", "text": "John Marshall announces the discovery of the civilisation." },
+    { "y": 1990, "when": "1990", "text": "Large-scale excavation begins at Dholavira." },
+    { "y": 2021, "when": "2021", "text": "Dholavira becomes a UNESCO World Heritage Site." }
+  ],
+  "goSee": [
+    { "name": "Dholavira (Kutch, Gujarat)", "place": "dholavira", "text": "Reservoirs, gateways and the three-part city; a site museum. A UNESCO World Heritage Site." },
+    { "name": "Lothal (Ahmedabad district, Gujarat)", "place": "lothal", "text": "The brick basin, the bead workshops and an Archaeological Survey of India museum." },
+    { "name": "Kalibangan (Rajasthan)", "place": "kalibangan", "text": "The citadel and lower town mounds, with a small site museum." },
+    { "name": "National Museum, New Delhi", "text": "The Harappan gallery, with the bronze 'dancing girl', seals, beads and weights." },
+    { "name": "Mohenjo-daro and Harappa (Pakistan)", "place": "mohenjodaro", "text": "The two great cities, each with a site museum; Mohenjo-daro is a UNESCO World Heritage Site." }
+  ],
+  "readNext": [
+    { "level": "start", "text": "Andrew Robinson, The Indus: Lost Civilizations (2015)" },
+    { "level": "start", "text": "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization (1998)" },
+    { "level": "deeper", "text": "Gregory L. Possehl, The Indus Civilization: A Contemporary Perspective (2002)" },
+    { "level": "deeper", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008), chapter 4" },
+    { "level": "primary", "text": "Asko Parpola and others, Corpus of Indus Seals and Inscriptions (1987 onwards)" }
+  ],
+  "related": ["decline-of-indus-cities", "rigveda"],
+  "sources": [
+    { "title": "Indus civilization (Encyclopaedia Britannica)", "url": "https://www.britannica.com/topic/Indus-civilization", "unverified": true },
+    { "title": "Archaeological Ruins at Moenjodaro (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/138", "unverified": true },
+    { "title": "Dholavira: a Harappan City (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/1645", "unverified": true },
+    { "title": "Harappa.com (Harappa Archaeological Research Project)", "url": "https://www.harappa.com/", "unverified": true },
+    { "title": "Indus Valley Civilisation (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation", "unverified": true }
+  ]
+}

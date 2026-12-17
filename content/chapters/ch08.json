@@ -25,16 +25,16 @@
     {"r": "lanka", "text": "The Portuguese took coastal Sri Lanka, and the Dutch drove them out between 1640 and 1658, while the kingdom of Kandy stayed independent in the hills."}
   ],
   "turningPoints": [
-    {"y": 1526, "when": "1526", "text": "Babur defeats Ibrahim Lodi at Panipat.", "place": "panipat"},
-    {"y": 1540, "when": "1540", "text": "Sher Shah Suri drives Humayun out of India."},
-    {"y": 1556, "when": "1556", "text": "Akbar's forces win the second battle of Panipat.", "place": "panipat"},
-    {"y": 1565, "when": "1565", "text": "Battle of Talikota; Vijayanagara's capital is sacked.", "place": "talikota"},
-    {"y": 1576, "when": "1576", "text": "Battle of Haldighati.", "place": "haldighati"},
-    {"y": 1600, "when": "1600", "text": "The English East India Company is chartered in London."},
-    {"y": 1632, "when": "1632\u20131653", "text": "The Taj Mahal is built.", "place": "agra"},
-    {"y": 1671, "when": "1671", "text": "The Ahoms win at Saraighat.", "place": "guwahati"},
-    {"y": 1674, "when": "1674", "text": "Shivaji is crowned at Raigad.", "place": "raigad"},
-    {"y": 1699, "when": "1699", "text": "Guru Gobind Singh founds the Khalsa.", "place": "anandpur"}
+    {"event": "first-battle-of-panipat", "y": 1526, "when": "1526", "text": "Babur defeats Ibrahim Lodi at Panipat.", "place": "panipat"},
+    {"event": "sher-shah-suri", "y": 1540, "when": "1540", "text": "Sher Shah Suri drives Humayun out of India."},
+    {"event": "second-battle-of-panipat", "y": 1556, "when": "1556", "text": "Akbar's forces win the second battle of Panipat.", "place": "panipat"},
+    {"event": "battle-of-talikota", "y": 1565, "when": "1565", "text": "Battle of Talikota; Vijayanagara's capital is sacked.", "place": "talikota"},
+    {"event": "battle-of-haldighati", "y": 1576, "when": "1576", "text": "Battle of Haldighati.", "place": "haldighati"},
+    {"event": "east-india-company-chartered", "y": 1600, "when": "1600", "text": "The English East India Company is chartered in London."},
+    {"event": "taj-mahal", "y": 1632, "when": "1632\u20131653", "text": "The Taj Mahal is built.", "place": "agra"},
+    {"event": "battle-of-saraighat", "y": 1671, "when": "1671", "text": "The Ahoms win at Saraighat.", "place": "guwahati"},
+    {"event": "coronation-of-shivaji", "y": 1674, "when": "1674", "text": "Shivaji is crowned at Raigad.", "place": "raigad"},
+    {"event": "founding-of-the-khalsa", "y": 1699, "when": "1699", "text": "Guru Gobind Singh founds the Khalsa.", "place": "anandpur"}
   ],
   "people": [
     {"name": "Babur", "when": "1483\u20131530", "text": "Founder of the Mughal empire, whose memoir, the Baburnama, is frank and vivid."},

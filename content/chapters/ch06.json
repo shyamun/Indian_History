@@ -26,14 +26,14 @@
     {"r": "seasia", "text": "Chola fleets raided Srivijaya around 1025. In Cambodia, the Khmer king Suryavarman II built Angkor Wat in the 1100s, a temple to Vishnu in a style that grew out of Indian traditions."}
   ],
   "turningPoints": [
-    {"y": 1000, "when": "c. 1000", "text": "Mahmud of Ghazni begins his raids into India.", "place": "ghazni"},
-    {"y": 1010, "when": "c. 1010", "text": "The Brihadishvara temple at Thanjavur is completed.", "place": "thanjavur"},
-    {"y": 1025, "when": "c. 1025", "text": "Rajendra I's navy raids Srivijaya.", "place": "gangaikonda"},
-    {"y": 1026, "when": "1025\u201326", "text": "Mahmud of Ghazni sacks Somnath.", "place": "somnath"},
-    {"y": 1070, "when": "1070", "text": "Vijayabahu I ends Chola rule in Sri Lanka.", "place": "polonnaruwa"},
-    {"y": 1178, "when": "1178", "text": "Gujarat's army defeats Muhammad of Ghor near Mount Abu.", "place": "mountabu"},
-    {"y": 1191, "when": "1191", "text": "Prithviraj Chauhan defeats Muhammad of Ghor at Tarain.", "place": "tarain"},
-    {"y": 1192, "when": "1192", "text": "Muhammad of Ghor wins the second battle of Tarain.", "place": "tarain"}
+    {"event": "mahmud-of-ghazni-raids", "y": 1000, "when": "c. 1000", "text": "Mahmud of Ghazni begins his raids into India.", "place": "ghazni"},
+    {"event": "brihadishvara-temple", "y": 1010, "when": "c. 1010", "text": "The Brihadishvara temple at Thanjavur is completed.", "place": "thanjavur"},
+    {"event": "chola-raid-on-srivijaya", "y": 1025, "when": "c. 1025", "text": "Rajendra I's navy raids Srivijaya.", "place": "gangaikonda"},
+    {"event": "sack-of-somnath", "y": 1026, "when": "1025\u201326", "text": "Mahmud of Ghazni sacks Somnath.", "place": "somnath"},
+    {"event": "vijayabahu-ends-chola-rule-in-lanka", "y": 1070, "when": "1070", "text": "Vijayabahu I ends Chola rule in Sri Lanka.", "place": "polonnaruwa"},
+    {"event": "battle-of-kasahrada", "y": 1178, "when": "1178", "text": "Gujarat's army defeats Muhammad of Ghor near Mount Abu.", "place": "mountabu"},
+    {"event": "battles-of-tarain", "y": 1191, "when": "1191", "text": "Prithviraj Chauhan defeats Muhammad of Ghor at Tarain.", "place": "tarain"},
+    {"event": "battles-of-tarain", "y": 1192, "when": "1192", "text": "Muhammad of Ghor wins the second battle of Tarain.", "place": "tarain"}
   ],
   "people": [
     {"name": "Rajaraja I", "when": "r. 985\u20131014", "text": "Chola king who built the Thanjavur temple and conquered northern Sri Lanka."},

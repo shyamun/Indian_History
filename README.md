@@ -51,10 +51,11 @@ To change the inbox, edit `reportEmail` and `reportEndpoint` in the same file.
 index.html                 the single page
 assets/css/app.css         styles for both layouts
 assets/js/                 plain JavaScript modules, no framework
-  main.js                  start-up and routing (#/map, #/chapters, #/chapter/ch03, #/timeline, #/about)
+  main.js                  start-up and routing (#/map, #/chapters, #/chapter/ch03, #/event/kalinga-war, #/timeline, #/about)
   map.js                   MapLibre map, labels, places, popups
   panel.js, timebar.js     brief panel and time slider
-  chapters.js, timeline.js, about.js
+  chapters.js, event.js     chapter pages and event pages (#/event/<id>)
+  timeline.js, about.js
   report.js                Report a problem
   layout.js                desktop and phone layouts
   i18n.js                  languages and the English chip
@@ -62,6 +63,7 @@ assets/js/                 plain JavaScript modules, no framework
 assets/vendor/maplibre-gl/ MapLibre GL JS 5.24.2 (BSD-3-Clause)
 assets/fonts/              Noto Sans for the five Indian scripts (SIL OFL)
 content/chapters/          the 13 chapters, one JSON file each
+content/events/            event pages (one JSON file per written event) and index.json (all 110 planned pages)
 content/i18n/              interface text and chapter briefs, one file per language
 data/territories/          territories by century (1947 onwards: modern.geojson)
 data/basemap/              coast, lakes, rivers

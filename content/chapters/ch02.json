@@ -17,7 +17,7 @@
     {"r": "ganga", "text": "Pushyamitra Shunga, who killed the last Maurya, founded a dynasty that ruled the Ganga plain and central India; the carved railings of the Bharhut stupa belong to this age. The Kanvas followed, and later the Kushans held Mathura and much of the Ganga plain."},
     {"r": "northwest", "text": "Indo-Greek kings ruled Gandhara and Punjab; Menander (Milinda) appears in the Buddhist text Milindapanha, debating the monk Nagasena. Shakas and Parthians followed; Christian tradition links the Indo-Parthian king Gondophares with the apostle Thomas. Then the Kushans made Peshawar the heart of a great empire."},
     {"r": "deccan", "text": "The Satavahanas ruled from Pratishthana (Paithan) and later the eastern Deccan. They issued coins with royal portraits, traded with Rome through western ports, and saw Buddhist monasteries carved at Nashik and Karla. Their long rivalry with the Western Satraps shaped the west."},
-    {"r": "east", "text": "In Kalinga, King Kharavela left the Hathigumpha inscription near Bhubaneswar, around the 1st century BCE, boasting of campaigns north and south and of his support for Jain monks."},
+    {"r": "east", "text": "In Kalinga, King Kharavela left the [[event:kharavela-hathigumpha|Hathigumpha inscription]] near Bhubaneswar, around the 1st century BCE, boasting of campaigns north and south and of his support for Jain monks."},
     {"r": "west", "text": "The Western Satraps, of Shaka origin, ruled Gujarat and Malwa for centuries. Their ruler Rudradaman I left the first long royal inscription in Sanskrit, on the Girnar rock, around 150 CE."},
     {"r": "south", "text": "Sangam poems describe the Chera, Chola and Pandya kings, their wars and their patronage of poets, and celebrate Karikala Chola. Ports such as Muziris, Puhar and Arikamedu sent pepper, pearls and cloth to the Roman world."},
     {"r": "lanka", "text": "Anuradhapura's kings built great stupas such as the Ruwanwelisaya. Dutugemunu, who united the island in the 2nd century BCE, is a hero of the chronicles."},
@@ -25,14 +25,14 @@
     {"r": "seasia", "text": "Indian traders and priests sailed to Southeast Asia. Funan, in the Mekong delta, grew into one of the first kingdoms there to adopt Indian ideas of kingship."}
   ],
   "turningPoints": [
-    {"y": -185, "when": "c. 185 BCE", "text": "Pushyamitra Shunga founds the Shunga dynasty.", "place": "pataliputra"},
-    {"y": -150, "when": "c. 150 BCE", "text": "Menander rules the Indo-Greek kingdom from Sagala (Sialkot).", "place": "sagala"},
-    {"y": -60, "when": "c. 1st century BCE", "text": "Kharavela's Hathigumpha inscription in Kalinga.", "place": "udayagiri_odisha"},
-    {"y": -57, "when": "57 BCE", "text": "Start of the Vikram Samvat era, still used in many Indian calendars."},
-    {"y": 78, "when": "78 CE", "text": "Start of the Shaka era, today the base of India's national calendar."},
-    {"y": 127, "when": "c. 127 CE", "text": "Kanishka becomes Kushan emperor (the date is debated).", "place": "peshawar"},
-    {"y": 150, "when": "c. 150 CE", "text": "Rudradaman's Sanskrit inscription at Girnar.", "place": "girnar"},
-    {"y": 225, "when": "c. 225 CE", "text": "The Satavahana kingdom breaks up into smaller states.", "place": "paithan"}
+    {"event": "shunga-dynasty", "y": -185, "when": "c. 185 BCE", "text": "Pushyamitra Shunga founds the Shunga dynasty.", "place": "pataliputra"},
+    {"event": "menander-of-sagala", "y": -150, "when": "c. 150 BCE", "text": "Menander rules the Indo-Greek kingdom from Sagala (Sialkot).", "place": "sagala"},
+    {"event": "kharavela-hathigumpha", "y": -60, "when": "c. 1st century BCE", "text": "Kharavela's Hathigumpha inscription in Kalinga.", "place": "udayagiri_odisha"},
+    {"event": "vikram-samvat", "y": -57, "when": "57 BCE", "text": "Start of the Vikram Samvat era, still used in many Indian calendars."},
+    {"event": "shaka-era", "y": 78, "when": "78 CE", "text": "Start of the Shaka era, today the base of India's national calendar."},
+    {"event": "kanishka", "y": 127, "when": "c. 127 CE", "text": "Kanishka becomes Kushan emperor (the date is debated).", "place": "peshawar"},
+    {"event": "rudradaman-girnar-inscription", "y": 150, "when": "c. 150 CE", "text": "Rudradaman's Sanskrit inscription at Girnar.", "place": "girnar"},
+    {"event": "end-of-the-satavahanas", "y": 225, "when": "c. 225 CE", "text": "The Satavahana kingdom breaks up into smaller states.", "place": "paithan"}
   ],
   "people": [
     {"name": "Menander I (Milinda)", "when": "r. c. 165\u2013130 BCE", "text": "Indo-Greek king remembered in the Buddhist dialogue Milindapanha."},

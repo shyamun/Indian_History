@@ -25,14 +25,14 @@
     {"r": "tibetchina", "text": "Indian teachers such as Shantarakshita and Padmasambhava had helped found Tibetan Buddhism in the late 700s; the Tibetan empire broke apart in the 840s."}
   ],
   "turningPoints": [
-    {"y": 750, "when": "c. 750", "text": "Gopala becomes the first Pala king."},
-    {"y": 753, "when": "c. 753", "text": "The Rashtrakuta Dantidurga overthrows the Chalukyas."},
-    {"y": 770, "when": "c. 760s\u2013780s", "text": "The Kailasa temple at Ellora is carved.", "place": "ellora"},
-    {"y": 800, "when": "c. 800", "text": "Borobudur, a Buddhist monument in a tradition that came from India, is built in Java."},
-    {"y": 836, "when": "c. 836", "text": "Mihira Bhoja becomes Pratihara king and rules much of the north.", "place": "kannauj"},
-    {"y": 848, "when": "c. 848", "text": "Vijayalaya Chola takes Thanjavur.", "place": "thanjavur"},
-    {"y": 949, "when": "949", "text": "Battle of Takkolam: the Rashtrakutas defeat the Cholas."},
-    {"y": 985, "when": "985", "text": "Rajaraja I becomes Chola king.", "place": "thanjavur"}
+    {"event": "gopala-and-the-palas", "y": 750, "when": "c. 750", "text": "Gopala becomes the first Pala king."},
+    {"event": "rise-of-the-rashtrakutas", "y": 753, "when": "c. 753", "text": "The Rashtrakuta Dantidurga overthrows the Chalukyas."},
+    {"event": "kailasa-temple-ellora", "y": 770, "when": "c. 760s\u2013780s", "text": "The Kailasa temple at Ellora is carved.", "place": "ellora"},
+    {"event": "borobudur", "y": 800, "when": "c. 800", "text": "Borobudur, a Buddhist monument in a tradition that came from India, is built in Java."},
+    {"event": "mihira-bhoja", "y": 836, "when": "c. 836", "text": "Mihira Bhoja becomes Pratihara king and rules much of the north.", "place": "kannauj"},
+    {"event": "vijayalaya-takes-thanjavur", "y": 848, "when": "c. 848", "text": "Vijayalaya Chola takes Thanjavur.", "place": "thanjavur"},
+    {"event": "battle-of-takkolam", "y": 949, "when": "949", "text": "Battle of Takkolam: the Rashtrakutas defeat the Cholas."},
+    {"event": "rajaraja-becomes-king", "y": 985, "when": "985", "text": "Rajaraja I becomes Chola king.", "place": "thanjavur"}
   ],
   "people": [
     {"name": "Dharmapala", "when": "r. c. 770\u2013810", "text": "Pala king who founded Vikramashila and briefly controlled Kannauj."},

@@ -1,12 +1,13 @@
 // Starts the app and routes between the map, chapters, timeline and about pages.
-// Routes: #/map?year=-250, #/chapters, #/chapter/ch03, #/timeline, #/about
+// Routes: #/map?year=-250&place=dhauli&zoom=5.5, #/chapters, #/chapter/ch03, #/event/kalinga-war, #/timeline, #/about
 import { renderAbout } from './about.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
+import { renderEvent } from './event.js';
 import { chapterForYear, loadData } from './data.js';
 import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './i18n.js';
 import { initLayout, layoutMode } from './layout.js';
-import { closePopup, flyToPlace, initMap, resizeMap, setMapYear, setPlaces } from './map.js';
+import { closePopup, flyToPlace, initMap, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
 import { renderBrief, resetBrief } from './panel.js';
 import { initReport } from './report.js';
 import { buildBands, initTimebar, setTimebarYear, stop as stopPlaying } from './timebar.js';
@@ -35,6 +36,7 @@ function setYear(value) {
   if (state.mapReady) {
     setMapYear(y);
     setPlaces(chapter.places || [], highlightPlace);
+    setEventMarkers(y);
   }
   writeHash();
 }
@@ -60,7 +62,7 @@ function showView(name) {
   state.view = name;
   document.body.dataset.view = name;
   document.querySelectorAll('main > .view').forEach((v) => { v.hidden = v.dataset.view !== name; });
-  const navName = name === 'chapter' ? 'chapters' : name;
+  const navName = name === 'chapter' || name === 'event' ? 'chapters' : name;
   document.querySelectorAll('.topnav a, .bottomnav a').forEach((a) => {
     const on = a.dataset.view === navName;
     a.classList.toggle('active', on);
@@ -90,6 +92,11 @@ function route() {
     showView('chapter');
     const ch = renderChapter($('view-chapter'), parts[1]);
     document.title = `${chapterField(ch, 'title').text} · Itihāsa`;
+  } else if (view === 'event') {
+    showView('event');
+    renderEvent($('view-event'), parts[1]).then((title) => {
+      if (title && state.view === 'event') document.title = `${title} · Itihāsa`;
+    });
   } else if (view === 'timeline') {
     showView('timeline');
     renderTimeline($('view-timeline'), { year: state.year, phone: isPhone() });
@@ -103,7 +110,7 @@ function route() {
     ensureMap();
     const y = params.get('year');
     setYear(y !== null && y.trim() !== '' && !Number.isNaN(Number(y)) ? Number(y) : state.year);
-    if (params.get('place')) setTimeout(() => flyToPlace(params.get('place')), 300);
+    if (params.get('place')) setTimeout(() => flyToPlace(params.get('place'), Number(params.get('zoom')) || null), 300);
     document.title = 'Itihāsa · Indian history on one map, 322 BCE to 2026';
     return;
   }
@@ -120,6 +127,10 @@ function currentContext() {
   if (state.view === 'chapter') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return `Chapter page · ${id}`;
+  }
+  if (state.view === 'event') {
+    const id = (location.hash.split('/')[2] || '').split('?')[0];
+    return `Event page · ${id}`;
   }
   return `${state.view || 'page'} · ${location.hash}`;
 }
@@ -157,7 +168,7 @@ function bindEvents() {
   });
   panel.addEventListener('keydown', (e) => {
     const li = e.target.closest('#panel-tps li[data-year]');
-    if (li && (e.key === 'Enter' || e.key === ' ')) {
+    if (li && !e.target.closest('a') && (e.key === 'Enter' || e.key === ' ')) {
       e.preventDefault();
       pickTurningPoint(li);
     }

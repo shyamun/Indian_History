@@ -1,4 +1,4 @@
-// Loads chapters, regions, dynasties and places, and answers questions about them.
+// Loads chapters, regions, dynasties, places and the event index, and answers questions about them.
 import { fetchJSON } from './util.js';
 
 const store = {
@@ -8,19 +8,23 @@ const store = {
   places: new Map(),
   territoryIndex: null,
   connections: new Map(), // map name -> connected power (tier B) with its link sentence
-  polityNames: {} // map name -> { q, en, hi, kn, ta, te, ml }
+  polityNames: {}, // map name -> { q, en, hi, kn, ta, te, ml }
+  events: [], // content/events/index.json: every event page, in order
+  eventCache: new Map() // id or id@lang -> promise of the event's JSON
 };
 
 export async function loadData() {
-  const [index, regions, dynasties, places, territories, connections, names] = await Promise.all([
+  const [index, regions, dynasties, places, territories, connections, names, events] = await Promise.all([
     fetchJSON('content/chapters/index.json'),
     fetchJSON('data/regions.json'),
     fetchJSON('data/dynasties.json'),
     fetchJSON('data/places.json'),
     fetchJSON('data/territories/index.json'),
     fetchJSON('data/connections.json').catch(() => ({ connections: [] })),
-    fetchJSON('data/polity_names.json').catch(() => ({ names: {} }))
+    fetchJSON('data/polity_names.json').catch(() => ({ names: {} })),
+    fetchJSON('content/events/index.json').catch(() => ({ events: [] }))
   ]);
+  store.events = events.events || [];
   connections.connections.forEach((c) => store.connections.set(c.name, c));
   store.polityNames = names.names || {};
   store.chapters = await Promise.all(index.chapters.map((id) => fetchJSON(`content/chapters/${id}.json`)));
@@ -99,4 +103,45 @@ export function territoryFileFor(y) {
   if (y >= idx.modern.from) return idx.modern.file;
   const hit = idx.historical.find((h) => y >= h.from && y <= h.to);
   return hit ? hit.file : idx.historical[0].file;
+}
+
+// ---------- Events (sub-chapter pages) ----------
+
+export function events() {
+  return store.events;
+}
+
+export function eventById(id) {
+  return store.events.find((e) => e.id === id) || null;
+}
+
+export function eventsOfChapter(chapterId) {
+  return store.events.filter((e) => e.chapter === chapterId);
+}
+
+// Events with a place whose year is within `span` years of y (for the map markers).
+export function eventsNear(y, span = 25) {
+  return store.events.filter((e) => e.place && Math.abs(e.y - y) <= span);
+}
+
+function loadOnce(key, url) {
+  if (!store.eventCache.has(key)) {
+    store.eventCache.set(key, fetchJSON(url).catch((err) => {
+      store.eventCache.delete(key);
+      throw err;
+    }));
+  }
+  return store.eventCache.get(key);
+}
+
+// The English event, and its translation in lang if one exists (content/i18n/<lang>/events/<id>.json).
+export async function loadEvent(id, lang) {
+  const entry = eventById(id);
+  if (!entry || !entry.written) return { entry, en: null, tr: null };
+  const en = await loadOnce(id, `content/events/${id}.json`);
+  let tr = null;
+  if (lang && lang !== 'en' && entry.translated && entry.translated.includes(lang)) {
+    tr = await loadOnce(`${id}@${lang}`, `content/i18n/${lang}/events/${id}.json`).catch(() => null);
+  }
+  return { entry, en, tr };
 }

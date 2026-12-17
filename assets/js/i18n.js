@@ -102,8 +102,18 @@ export function englishChip() {
 
 // Text in the reader's language if available; otherwise the English text and an "English" chip.
 export function localText(text, translated) {
-  if (translated || lang === 'en') return esc(text);
-  return `<span lang="en">${esc(text)}</span>${englishChip()}`;
+  if (translated || lang === 'en') return richText(text);
+  return `<span lang="en">${richText(text)}</span>${englishChip()}`;
+}
+
+// Escapes text and turns [[event:kalinga-war|the Kalinga war]] into a link to the event page.
+export function richText(text) {
+  return esc(text).replace(/\[\[event:([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="event-link" href="#/event/${id}">${label}</a>`);
+}
+
+// Removes the [[event:…|…]] markup and keeps the words (for titles and report context).
+export function plainText(text) {
+  return String(text ?? '').replace(/\[\[event:[a-z0-9-]+\|([^\]]+)\]\]/g, '$1');
 }
 
 export function englishOnly() {

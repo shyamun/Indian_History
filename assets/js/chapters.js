@@ -72,7 +72,8 @@ export function renderChapter(el, id) {
     const p = tp.place ? place(tp.place) : null;
     const when = en ? tp.when : fmtYear(tp.y);
     const yearLink = tp.y >= CONFIG.minYear ? `<a href="#/map?year=${tp.y}">${esc(when)}</a>` : esc(when);
-    return `<li><span class="when">${yearLink}</span>${localText(tp.text, en)}${p ? ` <span class="hint">(${esc(p.n)})</span>` : ''}</li>`;
+    const read = tp.event ? ` <a class="read-event" href="#/event/${esc(tp.event)}">${esc(t('ui.chapter.readStory'))} →</a>` : '';
+    return `<li><span class="when">${yearLink}</span>${localText(tp.text, en)}${p ? ` <span class="hint">(${esc(p.n)})</span>` : ''}${read}</li>`;
   }).join('');
   const people = ch.people.map((p) => `<li><span class="name">${esc(p.name)}</span> <span class="hint">${esc(p.when)}</span><br>${localText(p.text, en)}</li>`).join('');
   const how = ch.howWeKnow.map((h) => `<li><span class="label-chip label-${esc(h.label)}">${esc(t(`ui.labels.${h.label}`))}</span>${localText(h.text, en)}</li>`).join('');

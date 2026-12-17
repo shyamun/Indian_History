@@ -26,18 +26,18 @@
     {"r": "seasia", "text": "Burma became independent in 1948 and was renamed Myanmar in 1989. Many people of Indian origin left Burma in the 1960s, and India and Myanmar share a long border along Arunachal Pradesh, Nagaland, Manipur and Mizoram."}
   ],
   "turningPoints": [
-    {"y": 1947, "when": "1947", "text": "Independence and Partition; the first war over Kashmir begins.", "place": "delhi"},
-    {"y": 1948, "when": "1948", "text": "Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent.", "place": "hyderabad"},
-    {"y": 1950, "when": "1950", "text": "India's Constitution comes into force.", "place": "delhi"},
-    {"y": 1956, "when": "1956", "text": "India's states are reorganised by language."},
-    {"y": 1962, "when": "1962", "text": "War between India and China."},
-    {"y": 1971, "when": "1971", "text": "Bangladesh becomes independent.", "place": "dhaka"},
-    {"y": 1975, "when": "1975\u201377", "text": "The Emergency in India."},
-    {"y": 1983, "when": "1983", "text": "Civil war begins in Sri Lanka.", "place": "colombo"},
-    {"y": 1991, "when": "1991", "text": "India's economic reforms begin."},
-    {"y": 1998, "when": "1998", "text": "India and Pakistan test nuclear weapons."},
-    {"y": 1999, "when": "1999", "text": "The Kargil war."},
-    {"y": 2008, "when": "2008", "text": "Nepal becomes a republic.", "place": "kathmandu"}
+    {"event": "independence-and-partition", "y": 1947, "when": "1947", "text": "Independence and Partition; the first war over Kashmir begins.", "place": "delhi"},
+    {"event": "gandhi-assassination-and-hyderabad", "y": 1948, "when": "1948", "text": "Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent.", "place": "hyderabad"},
+    {"event": "constitution-of-india", "y": 1950, "when": "1950", "text": "India's Constitution comes into force.", "place": "delhi"},
+    {"event": "states-reorganisation", "y": 1956, "when": "1956", "text": "India's states are reorganised by language."},
+    {"event": "india-china-war", "y": 1962, "when": "1962", "text": "War between India and China."},
+    {"event": "bangladesh-liberation-war", "y": 1971, "when": "1971", "text": "Bangladesh becomes independent.", "place": "dhaka"},
+    {"event": "the-emergency", "y": 1975, "when": "1975\u201377", "text": "The Emergency in India."},
+    {"event": "sri-lankan-civil-war", "y": 1983, "when": "1983", "text": "Civil war begins in Sri Lanka.", "place": "colombo"},
+    {"event": "economic-reforms-1991", "y": 1991, "when": "1991", "text": "India's economic reforms begin."},
+    {"event": "nuclear-tests-1998", "y": 1998, "when": "1998", "text": "India and Pakistan test nuclear weapons."},
+    {"event": "kargil-war", "y": 1999, "when": "1999", "text": "The Kargil war."},
+    {"event": "nepal-becomes-a-republic", "y": 2008, "when": "2008", "text": "Nepal becomes a republic.", "place": "kathmandu"}
   ],
   "recent": [
     {"y": 2008, "text": "Terror attacks in Mumbai kill 166 people.", "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks"},

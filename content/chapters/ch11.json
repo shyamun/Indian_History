@@ -26,15 +26,15 @@
     {"r": "seasia", "text": "Burma, ruled as a province of British India, was separated from it in 1937."}
   ],
   "turningPoints": [
-    {"y": 1858, "when": "1858", "text": "The Crown takes over from the Company."},
-    {"y": 1885, "when": "1885", "text": "The Indian National Congress is founded in Bombay.", "place": "bombay"},
-    {"y": 1905, "when": "1905", "text": "The partition of Bengal sparks the swadeshi movement.", "place": "calcutta"},
-    {"y": 1906, "when": "1906", "text": "The All-India Muslim League is founded in Dhaka.", "place": "dhaka"},
-    {"y": 1919, "when": "1919", "text": "The Jallianwala Bagh massacre.", "place": "amritsar"},
-    {"y": 1930, "when": "1930", "text": "The Salt March to Dandi.", "place": "dandi"},
-    {"y": 1942, "when": "1942", "text": "The Quit India movement begins.", "place": "bombay"},
-    {"y": 1943, "when": "1943", "text": "The Bengal famine.", "place": "calcutta"},
-    {"y": 1947, "when": "August 1947", "text": "Independence and Partition.", "place": "delhi"}
+    {"event": "crown-rule-begins", "y": 1858, "when": "1858", "text": "The Crown takes over from the Company."},
+    {"event": "indian-national-congress-founded", "y": 1885, "when": "1885", "text": "The Indian National Congress is founded in Bombay.", "place": "bombay"},
+    {"event": "partition-of-bengal-and-swadeshi", "y": 1905, "when": "1905", "text": "The partition of Bengal sparks the swadeshi movement.", "place": "calcutta"},
+    {"event": "muslim-league-founded", "y": 1906, "when": "1906", "text": "The All-India Muslim League is founded in Dhaka.", "place": "dhaka"},
+    {"event": "jallianwala-bagh", "y": 1919, "when": "1919", "text": "The Jallianwala Bagh massacre.", "place": "amritsar"},
+    {"event": "salt-march", "y": 1930, "when": "1930", "text": "The Salt March to Dandi.", "place": "dandi"},
+    {"event": "quit-india", "y": 1942, "when": "1942", "text": "The Quit India movement begins.", "place": "bombay"},
+    {"event": "bengal-famine", "y": 1943, "when": "1943", "text": "The Bengal famine.", "place": "calcutta"},
+    {"event": "independence-and-partition", "y": 1947, "when": "August 1947", "text": "Independence and Partition.", "place": "delhi"}
   ],
   "people": [
     {"name": "Dadabhai Naoroji", "when": "1825\u20131917", "text": "Economist of the 'drain of wealth' and an early Congress leader."},

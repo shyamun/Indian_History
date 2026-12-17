@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 17 December 2026 (Session 2):** Session 2 done on branch mvp-v0.1: route `#/event/<id>`, event page (`assets/js/event.js`), "Read the full story" links in chapters, "Read" links in the map panel, `[[event:…]]` markup, `content/events/index.json` (110 pages, each turning point has an `event` id), event markers on the map (± 25 years), event checks in `tools/check_content.py`, and batch 1 events 1–4 in English (`indus-cities`, `kalinga-war`, `kharavela-hathigumpha`, `samudragupta-campaigns`). Unwritten events open a short "not written yet" page. Their sources are marked unverified (the sites could not be opened here). Not yet tested in a browser. The new interface words are in English only. Next: Session 3 (batch 1 events 5–10 in English).
+
 **Status, 17 December 2026:** Session 1 done on branch mvp-v0.1 (section 1 and the first item of section 3). Connection sentences and map names are in English only so far; their sources are marked unverified. Not yet tested in a browser. Next: Session 2 (event pages).
 
 Plan written on 17 December 2026 after reviewing version 0.1 ([pull request #1](https://github.com/shyamun/Indian_History/pull/1)).
@@ -54,16 +56,16 @@ Every polity gets one of three tiers, decided once at build time and used everyw
 
 ### 2.1 What the reader sees
 
-- [ ] **Chapter page:** the synopsis stays short. Every turning point becomes a link ("Read the full story →"). Events mentioned inside chapter text become links too, using the markup `[[event:kalinga-war|the Kalinga war]]` in the JSON, rendered as a link.
-- [ ] **Map panel:** each turning point keeps "click to move the slider" and gets a small "Read" link to its event page.
-- [ ] **New route `#/event/<id>`** with:
+- [x] **Chapter page:** the synopsis stays short. Every turning point becomes a link ("Read the full story →"). Events mentioned inside chapter text become links too, using the markup `[[event:kalinga-war|the Kalinga war]]` in the JSON, rendered as a link.
+- [x] **Map panel:** each turning point keeps "click to move the slider" and gets a small "Read" link to its event page.
+- [x] **New route `#/event/<id>`** with:
   - breadcrumb (Chapter N › event), title, date, place and region chips;
   - **"See it on the map"** (sets the year, flies to the place, highlights it);
   - the sections in 2.2, each with its own Report button;
   - a sources box beside the text on desktop and under the title on phones, as on chapter pages;
   - people and places involved, related events, previous and next event in the chapter;
   - the draft banner and "Draft, not verified" chip.
-- [ ] Map: the place of each event in the chosen year (± 25 years) shows a marker that opens the event page.
+- [x] Map: the place of each event in the chosen year (± 25 years) shows a marker that opens the event page.
 
 ### 2.2 Content: `content/events/<id>.json`
 
@@ -93,10 +95,11 @@ Every polity gets one of three tiers, decided once at build time and used everyw
 
 Length guide (English, before translation): summary 80–120 words; background 300–600; **story 800–1,500 words in dated steps**; people 40–80 words each; aftermath 300–600; plus labelled "how we know", debates, a dated timeline, places to visit and books. About 2,000–3,500 words per event. At least three sources per event, at least one of them not Wikipedia (a book, an inscription or excavation report, a museum or university page).
 
-- [ ] `content/events/index.json`: `{ "id", "chapter", "y", "title", "place", "batch" }` for every event, in order. Appendix A has the first list: 112 turning points, which make 110 pages.
-- [ ] Two turning points that are one story share one page: the 1191 and 1192 battles of Tarain (`battles-of-tarain`); "Independence and Partition" in chapters 11 and 12 (`independence-and-partition`).
+- [x] `content/events/index.json`: `{ "id", "chapter", "y", "title", "place", "batch" }` for every event, in order. Appendix A has the first list: 112 turning points, which make 110 pages.
+- [x] Two turning points that are one story share one page: the 1191 and 1192 battles of Tarain (`battles-of-tarain`); "Independence and Partition" in chapters 11 and 12 (`independence-and-partition`).
 - [ ] Translations of events: `content/i18n/<lang>/events/<id>.json`, same shape (see section 3).
 - [ ] Batch 1 (16 events, chosen for regional balance) is marked in Appendix A. Write batch 1 in English first, then translate each into the five languages before starting batch 2.
+  - Written in English so far: events 1–4 (Session 2). Events 5–16 next.
 
 ---
 

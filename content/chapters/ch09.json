@@ -25,16 +25,16 @@
     {"r": "lanka", "text": "The British took the Dutch possessions in Sri Lanka in 1796 and the kingdom of Kandy in 1815."}
   ],
   "turningPoints": [
-    {"y": 1707, "when": "1707", "text": "Aurangzeb dies, and Mughal power begins to fragment."},
-    {"y": 1724, "when": "1724", "text": "Hyderabad becomes a separate state under the Nizam.", "place": "hyderabad"},
-    {"y": 1739, "when": "1739", "text": "Nadir Shah sacks Delhi.", "place": "delhi"},
-    {"y": 1741, "when": "1741", "text": "Travancore defeats the Dutch at Colachel.", "place": "colachel"},
-    {"y": 1757, "when": "1757", "text": "Battle of Plassey.", "place": "plassey"},
-    {"y": 1761, "when": "1761", "text": "Third battle of Panipat.", "place": "panipat"},
-    {"y": 1764, "when": "1764", "text": "Battle of Buxar.", "place": "buxar"},
-    {"y": 1768, "when": "1768\u201369", "text": "The Gorkha conquest of the Kathmandu valley.", "place": "kathmandu"},
-    {"y": 1799, "when": "1799", "text": "Tipu Sultan dies at Srirangapatna; Ranjit Singh takes Lahore.", "place": "srirangapatna"},
-    {"y": 1818, "when": "1818", "text": "The last Anglo-Maratha war ends; the Company dominates India.", "place": "pune"}
+    {"event": "death-of-aurangzeb", "y": 1707, "when": "1707", "text": "Aurangzeb dies, and Mughal power begins to fragment."},
+    {"event": "nizams-of-hyderabad", "y": 1724, "when": "1724", "text": "Hyderabad becomes a separate state under the Nizam.", "place": "hyderabad"},
+    {"event": "nadir-shah-sacks-delhi", "y": 1739, "when": "1739", "text": "Nadir Shah sacks Delhi.", "place": "delhi"},
+    {"event": "battle-of-colachel", "y": 1741, "when": "1741", "text": "Travancore defeats the Dutch at Colachel.", "place": "colachel"},
+    {"event": "battle-of-plassey", "y": 1757, "when": "1757", "text": "Battle of Plassey.", "place": "plassey"},
+    {"event": "third-battle-of-panipat", "y": 1761, "when": "1761", "text": "Third battle of Panipat.", "place": "panipat"},
+    {"event": "battle-of-buxar", "y": 1764, "when": "1764", "text": "Battle of Buxar.", "place": "buxar"},
+    {"event": "gorkha-conquest-of-kathmandu", "y": 1768, "when": "1768\u201369", "text": "The Gorkha conquest of the Kathmandu valley.", "place": "kathmandu"},
+    {"event": "fall-of-srirangapatna", "y": 1799, "when": "1799", "text": "Tipu Sultan dies at Srirangapatna; Ranjit Singh takes Lahore.", "place": "srirangapatna"},
+    {"event": "end-of-the-maratha-wars", "y": 1818, "when": "1818", "text": "The last Anglo-Maratha war ends; the Company dominates India.", "place": "pune"}
   ],
   "people": [
     {"name": "Baji Rao I", "when": "1700\u20131740", "text": "Peshwa whose campaigns carried Maratha power north."},

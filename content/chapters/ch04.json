@@ -26,13 +26,13 @@
     {"r": "lanka", "text": "Sri Lankan princes were drawn into southern Indian wars; Pallava armies helped Manavanna take the throne of Anuradhapura."}
   ],
   "turningPoints": [
-    {"y": 606, "when": "606", "text": "Harsha comes to power.", "place": "kannauj"},
-    {"y": 620, "when": "c. 618\u2013635", "text": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated)."},
-    {"y": 634, "when": "634", "text": "The Aihole inscription records Pulakeshin II's victories.", "place": "aihole"},
-    {"y": 637, "when": "c. 630\u2013645", "text": "Xuanzang travels in India and studies at Nalanda.", "place": "nalanda"},
-    {"y": 642, "when": "642", "text": "The Pallava king Narasimhavarman I takes Badami.", "place": "badami"},
-    {"y": 712, "when": "711\u2013712", "text": "Muhammad bin Qasim conquers Sindh.", "place": "debal"},
-    {"y": 740, "when": "c. 740", "text": "The Chalukya king Vikramaditya II takes Kanchipuram.", "place": "kanchipuram"}
+    {"event": "harsha-comes-to-power", "y": 606, "when": "606", "text": "Harsha comes to power.", "place": "kannauj"},
+    {"event": "pulakeshin-stops-harsha", "y": 620, "when": "c. 618\u2013635", "text": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated)."},
+    {"event": "aihole-inscription", "y": 634, "when": "634", "text": "The Aihole inscription records Pulakeshin II's victories.", "place": "aihole"},
+    {"event": "xuanzang-in-india", "y": 637, "when": "c. 630\u2013645", "text": "Xuanzang travels in India and studies at Nalanda.", "place": "nalanda"},
+    {"event": "pallavas-take-badami", "y": 642, "when": "642", "text": "The Pallava king Narasimhavarman I takes Badami.", "place": "badami"},
+    {"event": "arab-conquest-of-sindh", "y": 712, "when": "711\u2013712", "text": "Muhammad bin Qasim conquers Sindh.", "place": "debal"},
+    {"event": "chalukyas-take-kanchipuram", "y": 740, "when": "c. 740", "text": "The Chalukya king Vikramaditya II takes Kanchipuram.", "place": "kanchipuram"}
   ],
   "people": [
     {"name": "Harsha", "when": "r. 606\u2013647", "text": "King of Kannauj, playwright, and patron of Buddhist and Shaiva institutions."},

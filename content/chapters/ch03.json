@@ -9,7 +9,7 @@
   "oneLine": "A northern empire presided over classical Sanskrit culture, mathematics and Nalanda, while the Deccan and the south went their own ways.",
   "summary": "From about 320 CE the Guptas of Magadha built an empire across the Ganga plain, while the allied Vakatakas ruled the Deccan. Under Samudragupta and Chandragupta II, the age produced Kalidasa's plays, Aryabhata's astronomy, the Ajanta paintings and early stone temples. The Chinese monk Faxian found the north prosperous. In the south, the Pallavas, Kadambas and Gangas rose. From about 460, Huna invaders from Central Asia attacked the northwest, and by the mid-500s Gupta power had faded.",
   "bigPicture": [
-    "Chandragupta I founded Gupta power in Magadha around 320 CE. His son Samudragupta campaigned across the north and as far as the Pallava capital Kanchipuram, as his Allahabad pillar inscription boasts; many rulers became tributaries rather than subjects.",
+    "Chandragupta I founded Gupta power in Magadha around 320 CE. His son Samudragupta campaigned across the north and as far as the Pallava capital Kanchipuram, as his [[event:samudragupta-campaigns|Allahabad pillar inscription]] boasts; many rulers became tributaries rather than subjects.",
     "Under Chandragupta II (c. 375\u2013415), the Guptas defeated the Western Satraps and gained the ports of Gujarat. Sanskrit literature, sculpture, mathematics and astronomy flourished; temples began to take their classic stone forms, and the first monasteries of Nalanda were built.",
     "Beyond the Gupta lands, the Vakatakas, linked to the Guptas by marriage, ruled the Deccan, and the finest caves of Ajanta were carved under them. From the 460s, Huna invaders pressed in from the northwest; Skandagupta held them back, but later Huna rulers such as Toramana and Mihirakula controlled parts of the north."
   ],
@@ -25,14 +25,14 @@
     {"r": "seasia", "text": "Sanskrit inscriptions appear across Southeast Asia, from Funan to Kutai in Borneo, showing Indian ideas of kingship travelling by sea."}
   ],
   "turningPoints": [
-    {"y": 320, "when": "c. 320", "text": "Chandragupta I founds Gupta power.", "place": "pataliputra"},
-    {"y": 360, "when": "c. 350\u2013375", "text": "Samudragupta's campaigns, recorded on the Allahabad pillar.", "place": "prayagraj"},
-    {"y": 400, "when": "c. 400", "text": "Chandragupta II defeats the Western Satraps.", "place": "ujjain"},
-    {"y": 405, "when": "c. 400\u2013410", "text": "The Chinese monk Faxian travels in India.", "place": "pataliputra"},
-    {"y": 430, "when": "5th century", "text": "Nalanda monastery is founded under Kumaragupta I.", "place": "nalanda"},
-    {"y": 458, "when": "c. 455\u2013460", "text": "Skandagupta repels the Hunas."},
-    {"y": 499, "when": "499", "text": "Aryabhata completes the Aryabhatiya."},
-    {"y": 515, "when": "c. 500\u2013530", "text": "Huna rulers Toramana and Mihirakula hold parts of the north."}
+    {"event": "rise-of-the-guptas", "y": 320, "when": "c. 320", "text": "Chandragupta I founds Gupta power.", "place": "pataliputra"},
+    {"event": "samudragupta-campaigns", "y": 360, "when": "c. 350\u2013375", "text": "Samudragupta's campaigns, recorded on the Allahabad pillar.", "place": "prayagraj"},
+    {"event": "chandragupta-ii-and-the-satraps", "y": 400, "when": "c. 400", "text": "Chandragupta II defeats the Western Satraps.", "place": "ujjain"},
+    {"event": "faxian-in-india", "y": 405, "when": "c. 400\u2013410", "text": "The Chinese monk Faxian travels in India.", "place": "pataliputra"},
+    {"event": "nalanda-founded", "y": 430, "when": "5th century", "text": "Nalanda monastery is founded under Kumaragupta I.", "place": "nalanda"},
+    {"event": "skandagupta-and-the-hunas", "y": 458, "when": "c. 455\u2013460", "text": "Skandagupta repels the Hunas."},
+    {"event": "aryabhatiya", "y": 499, "when": "499", "text": "Aryabhata completes the Aryabhatiya."},
+    {"event": "toramana-and-mihirakula", "y": 515, "when": "c. 500\u2013530", "text": "Huna rulers Toramana and Mihirakula hold parts of the north."}
   ],
   "people": [
     {"name": "Samudragupta", "when": "r. c. 335\u2013375", "text": "Conqueror and patron of music, praised in the Allahabad pillar inscription."},
