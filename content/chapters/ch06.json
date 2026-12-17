@@ -23,7 +23,7 @@
     {"r": "east", "text": "The Palas gave way to the Senas in Bengal, and Odisha's Eastern Gangas began the Jagannath temple at Puri. Around 1200 the Ghurid general Bakhtiyar Khalji raided Bihar and took the Sena capital; Buddhist monasteries in Bihar were sacked or abandoned around this time."},
     {"r": "lanka", "text": "The Cholas ruled northern Sri Lanka from 993 until Vijayabahu I drove them out in 1070. Parakramabahu I (r. 1153\u20131186) made Polonnaruwa a grand capital with huge reservoirs."},
     {"r": "himalaya", "text": "Kashmir under the Lohara kings saw turbulent politics; Kalhana wrote the Rajatarangini, a verse history of Kashmir, around 1148\u201349."},
-    {"r": "seasia", "text": "Chola fleets raided Srivijaya around 1025. In Cambodia, the Khmer king Suryavarman II built Angkor Wat in the 1100s."}
+    {"r": "seasia", "text": "Chola fleets raided Srivijaya around 1025. In Cambodia, the Khmer king Suryavarman II built Angkor Wat in the 1100s, a temple to Vishnu in a style that grew out of Indian traditions."}
   ],
   "turningPoints": [
     {"y": 1000, "when": "c. 1000", "text": "Mahmud of Ghazni begins his raids into India.", "place": "ghazni"},
@@ -55,10 +55,10 @@
     "Mahmud's motives: plunder, politics, religion, or all three.",
     "Why the northern kingdoms did not unite against the Ghurids."
   ],
-  "world": [
-    "The First Crusade captures Jerusalem (1099).",
-    "Song China prints paper money and builds large merchant fleets.",
-    "Angkor Wat is built in Cambodia (12th century)."
+  "connections": [
+    "Mahmud of Ghazni raided north India many times between about 1000 and 1027; the scholar al-Biruni came with him and wrote a long book on India.",
+    "Rajendra Chola's navy raided Srivijaya around 1025, and Chola embassies went to Song China.",
+    "Muhammad of Ghor's armies came from Ghur in Afghanistan; after 1192 his generals took over much of north India, and one of them, Qutb-ud-din Aibak, began the Delhi Sultanate in 1206."
   ],
   "readNext": [
     {"level": "start", "text": "John Keay, India: A History (2000)"},

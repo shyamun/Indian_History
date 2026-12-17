@@ -55,10 +55,10 @@
     "Was the 18th century a time of decline, or of regional growth after the Mughals?",
     "How much the Company's conquest owed to Indian bankers, soldiers and allies."
   ],
-  "world": [
-    "Britain and France fight global wars, including the Seven Years' War (1756\u20131763).",
-    "The American Revolution (1775\u20131783) and the French Revolution (1789).",
-    "Qing China reaches its greatest extent."
+  "connections": [
+    "Nadir Shah of Iran sacked Delhi in 1739, and Ahmad Shah Durrani of Afghanistan invaded several times and won at Panipat in 1761.",
+    "Britain and France fought for power in India as part of their wider wars; the Carnatic wars (1746\u20131763) were part of this.",
+    "Tipu Sultan sent envoys to France and to the Ottoman sultan to look for allies against the British."
   ],
   "readNext": [
     {"level": "start", "text": "William Dalrymple, The Anarchy (2019)"},

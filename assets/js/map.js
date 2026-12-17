@@ -3,8 +3,8 @@
 // decides which labels fit: the turning-point place first, then kingdoms by size,
 // then other place names, then mountains, seas and passes.
 /* global maplibregl */
-import { allPlaces, place, territoryFileFor } from './data.js';
-import { fmtYear, t } from './i18n.js';
+import { allPlaces, connection, place, polityName, territoryFileFor } from './data.js';
+import { fmtYear, getLang, localText, pick, t } from './i18n.js';
 import { PALETTE, esc, fetchJSON, wikiUrl } from './util.js';
 
 let map = null;
@@ -22,14 +22,19 @@ let lastPlaces = { ids: '', highlight: null };
 
 const EMPTY = { type: 'FeatureCollection', features: [] };
 const BOUNDS = [[36, -14], [128, 60]]; // a little beyond the area the territory data covers (40–126°E)
+const TIER_B = '#7f96b2'; // connected powers from outside: light grey-blue, dashed outline, italic name
+const FIRST_ZOOM = 4; // below this, only Indian powers (and connected powers holding land in India) are named
 const LABEL_NUDGES = [[0, 0], [0, -16], [0, 16], [0, -30], [0, 30], [-36, 0], [36, 0], [0, -46], [0, 46]];
 
 function colorExpr() {
   const expr = ['match', ['get', 'c']];
   PALETTE.forEach((c, i) => expr.push(i, c));
   expr.push('#9a8f80');
-  return expr;
+  return ['case', ['==', ['get', 'k'], 'b'], TIER_B, expr];
 }
+
+const IS_B = ['==', ['get', 'k'], 'b'];
+const NOT_B = ['!=', ['get', 'k'], 'b'];
 
 export function initMap(container, { phone }) {
   isPhone = phone;
@@ -50,9 +55,10 @@ export function initMap(container, { phone }) {
       layers: [
         { id: 'sea', type: 'background', paint: { 'background-color': '#dfe7e7' } },
         { id: 'land', type: 'fill', source: 'land', paint: { 'fill-color': '#f4ede0' } },
-        { id: 'terr-fill', type: 'fill', source: 'terr', paint: { 'fill-color': colorExpr(), 'fill-opacity': ['case', ['==', ['get', 'm'], 1], 0.2, 0.3] } },
-        { id: 'terr-glow', type: 'line', source: 'terr', paint: { 'line-color': colorExpr(), 'line-width': 8, 'line-blur': 7, 'line-opacity': 0.5 } },
-        { id: 'terr-line', type: 'line', source: 'terr', paint: { 'line-color': colorExpr(), 'line-width': 0.9, 'line-opacity': 0.75 } },
+        { id: 'terr-fill', type: 'fill', source: 'terr', paint: { 'fill-color': colorExpr(), 'fill-opacity': ['case', IS_B, 0.18, ['==', ['get', 'm'], 1], 0.2, 0.3] } },
+        { id: 'terr-glow', type: 'line', source: 'terr', filter: NOT_B, paint: { 'line-color': colorExpr(), 'line-width': 8, 'line-blur': 7, 'line-opacity': 0.5 } },
+        { id: 'terr-line', type: 'line', source: 'terr', filter: NOT_B, paint: { 'line-color': colorExpr(), 'line-width': 0.9, 'line-opacity': 0.75 } },
+        { id: 'terr-line-b', type: 'line', source: 'terr', filter: IS_B, paint: { 'line-color': TIER_B, 'line-width': 1.1, 'line-opacity': 0.9, 'line-dasharray': [3, 2] } },
         { id: 'lakes', type: 'fill', source: 'lakes', paint: { 'fill-color': '#dfe7e7' } },
         {
           id: 'rivers', type: 'line', source: 'rivers',
@@ -125,8 +131,11 @@ export async function setMapYear(y) {
     currentFile = file;
     features = data.features;
   }
-  const filter = ['all', ['<=', ['get', 'f'], y], ['>=', ['get', 't'], y]];
-  ['terr-fill', 'terr-glow', 'terr-line'].forEach((id) => map.setFilter(id, filter));
+  const inYear = [['<=', ['get', 'f'], y], ['>=', ['get', 't'], y]];
+  map.setFilter('terr-fill', ['all', ...inYear]);
+  map.setFilter('terr-glow', ['all', NOT_B, ...inYear]);
+  map.setFilter('terr-line', ['all', NOT_B, ...inYear]);
+  map.setFilter('terr-line-b', ['all', IS_B, ...inYear]);
   layoutLabels();
   const note = document.getElementById('map-note');
   if (note) {
@@ -193,14 +202,18 @@ function layoutLabels() {
     if (!prev || p.s > prev.s) byName.set(p.n, p);
   }
   const minSize = zoom < 3 ? 8 : zoom < 3.6 ? 3 : zoom < 4.5 ? 1 : zoom < 5.5 ? 0.25 : 0.03;
+  const lang = getLang();
   const maxLabels = isPhone ? 14 : 30;
   const keep = new Set();
   for (const p of [...byName.values()].sort((a, b) => b.s - a.s)) {
     if (keep.size >= maxLabels || p.s < minSize) break;
+    // At the first zoom level, name connected powers only when they hold land in the subcontinent.
+    if (p.k === 'b' && !p.i && zoom < FIRST_ZOOM) continue;
+    const label = polityName(p.n, lang);
     const pt = map.project([p.lx, p.ly]);
     if (!inView(pt, 10)) continue;
     const { cls, px } = sizeOf(p.s);
-    const w = p.n.length * px * (p.m ? 0.7 : 0.56) + 6;
+    const w = label.length * px * (p.m ? 0.7 : 0.56) + 6;
     const h = px * 1.35;
     // Try the label's own point first, then nudge it a little if a place is in the way.
     let spot = null;
@@ -225,17 +238,18 @@ function layoutLabels() {
     if (!marker) {
       const el = document.createElement('div');
       el.className = 'poly-label';
-      el.textContent = p.n;
       marker = new maplibregl.Marker({ element: el }).setLngLat([p.lx, p.ly]).addTo(map);
       labelMarkers.set(p.n, marker);
     } else {
       marker.setLngLat([p.lx, p.ly]);
     }
+    if (marker.getElement().textContent !== label) marker.getElement().textContent = label;
     marker.setOffset([spot.dx, spot.dy]);
     const el = marker.getElement(); // keep MapLibre's own classes on the element
     el.classList.remove('size-1', 'size-2', 'size-3');
     el.classList.add(cls);
     el.classList.toggle('modern', Boolean(p.m));
+    el.classList.toggle('tier-b', p.k === 'b');
   }
   for (const [name, marker] of labelMarkers) {
     if (!keep.has(name)) {
@@ -318,6 +332,19 @@ function showPlacePopup(p) {
     </div>`);
 }
 
+// "Connection to India" for a connected power (tier B): its own sentence and source if we have one,
+// otherwise the plain fact, measured from the map shapes, that it held part of the subcontinent.
+function connectionHtml(p) {
+  const c = connection(p.n);
+  if (c) {
+    const s = pick(c.link);
+    const src = (c.sources || []).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.unverified ? ' (unverified)' : ''}`).join(', ');
+    return `<p class="connection"><b>${esc(t('ui.map.connection'))}</b>${localText(s.text, s.translated)}${src ? ` <span class="hint">[${esc(t('ui.chapter.source'))}: ${src}]</span>` : ''}</p>`;
+  }
+  if (p.i) return `<p class="connection"><b>${esc(t('ui.map.connection'))}</b>${esc(t('ui.map.heldPart'))}</p>`;
+  return '';
+}
+
 function showTerritoryPopup(e) {
   const seen = new Set();
   const items = [];
@@ -329,12 +356,13 @@ function showTerritoryPopup(e) {
     if (items.length >= 3) break;
   }
   if (!items.length) return;
+  const lang = getLang();
   const blocks = items.map((p) => {
     const where = `${t('ui.report.types.map')} · ${p.n} · ${fmtYear(currentYear)}`;
     const link = p.w ? `<a class="chip-btn" href="${wikiUrl(p.w)}" target="_blank" rel="noopener">${esc(t('ui.map.wikipedia'))}</a>` : '';
     return `
-      <h3>${esc(p.n)}</h3>
-      <p>${esc(t('ui.map.shapeYears', { from: fmtYear(p.f), to: fmtYear(p.t) }))}</p>
+      <h3${p.k === 'b' ? ' class="tier-b"' : ''}>${esc(polityName(p.n, lang))}</h3>
+      <p>${esc(t('ui.map.shapeYears', { from: fmtYear(p.f), to: fmtYear(p.t) }))}</p>${p.k === 'b' ? connectionHtml(p) : ''}
       <div class="actions">${link}
         <button type="button" class="chip-btn" data-report="map" data-where="${esc(where)}">${esc(t('ui.map.reportShape'))}</button>
       </div>`;

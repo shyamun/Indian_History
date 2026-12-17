@@ -52,10 +52,10 @@
     "Whether Ashoka's dhamma was Buddhism or a broader public ethic.",
     "When the Arthashastra was written."
   ],
-  "world": [
-    "Rome and Carthage fight the First Punic War (264\u2013241 BCE).",
-    "The Qin state unifies China in 221 BCE, about a decade after Ashoka's death.",
-    "Rock Edict XIII names five Greek kings, including Antiochus II and Ptolemy II of Egypt."
+  "connections": [
+    "Seleucus I and Chandragupta made a treaty around 303 BCE, and Megasthenes came to Pataliputra as Seleucus's envoy.",
+    "Ashoka's Rock Edict XIII names five Greek kings, among them Antiochus II and Ptolemy II of Egypt, as rulers who received his message of dhamma.",
+    "Near Kandahar, Ashoka's edicts were carved in Greek and Aramaic, the languages people there could read."
   ],
   "readNext": [
     {"level": "start", "text": "Charles Allen, Ashoka: The Search for India's Lost Emperor (2012)"},

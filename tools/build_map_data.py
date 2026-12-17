@@ -21,6 +21,17 @@ Outputs:
       Ceylon, Burma)
 
   data/territories/index.json   which file covers which years
+  data/polity_names.json        names of tier A and B polities (new names are added
+                                in English; prints how many still lack each language)
+
+India-centric tiers (Changes.md 1.1). A subcontinent mask is built from Natural
+Earth's India point-of-view countries (IND, PAK, BGD, NPL, BTN, LKA, MDV) plus
+Afghanistan east of 68 deg E (the Kabul valley and Gandhara). For each shape:
+  tier A (k "a"): at least half of its area lies inside the mask;
+  tier B (k "b"): at least 1 square degree, or 10 % of its area, inside the mask,
+                  or it is listed in data/connections.json;
+  tier C: everything else, left out of the output.
+i = 1 marks a tier B shape that holds at least 1 square degree inside the mask.
 
 Every territory feature carries f (from year) and t (to year), inclusive;
 negative years are BCE. The app shows a feature when f <= year <= t.
@@ -47,6 +58,41 @@ HIST_END = 1946
 MODERN_START = 1947
 NOW = 2026
 PALETTE_SIZE = 12
+
+SUBCONTINENT = ['IND', 'PAK', 'BGD', 'NPL', 'BTN', 'LKA', 'MDV']
+KABUL_EAST = box(68, 0, 75, 40)  # Afghanistan east of 68 deg E
+LANGS = ['en', 'hi', 'kn', 'ta', 'te', 'ml']
+# A few Cliopatria names read badly as map labels; everything else keeps its Cliopatria name.
+LABEL_FIXES = {
+    'Magadha - Shaishunaga Dynasty': 'Magadha (Shishunaga dynasty)',
+    'Sind-Habbari Dynasty': 'Habbari emirate of Sindh',
+    'Sind-Samma Dynasty': 'Samma dynasty of Sindh',
+    'Kashmir and Jammu': 'Jammu and Kashmir',
+}
+
+
+def subcontinent_mask(ne_dir):
+    with open(os.path.join(ne_dir, 'ne_10m_admin_0_countries_ind.geojson'), encoding='utf-8') as fh:
+        feats = json.load(fh)['features']
+    parts = []
+    for f in feats:
+        a3 = f['properties']['ADM0_A3']
+        g = shape(f['geometry'])
+        if a3 in SUBCONTINENT:
+            parts.append(g)
+        elif a3 == 'AFG':
+            parts.append(g.intersection(KABUL_EAST))
+    return unary_union(parts).buffer(0)
+
+
+def tier(geom, mask, name, linked):
+    inside = geom.intersection(mask).area if geom.intersects(mask) else 0.0
+    area = geom.area or 1e-9
+    if inside / area >= 0.5:
+        return 'a', inside
+    if inside >= 1 or inside / area >= 0.1 or name in linked:
+        return 'b', inside
+    return None, inside
 
 
 def color_index(name):
@@ -150,7 +196,7 @@ def build_basemap(ne_dir, out_dir):
 
 # ------------------------------------------------------------- historical
 
-def build_historical(clio_path, out_dir):
+def build_historical(clio_path, out_dir, mask, linked, names):
     with open(clio_path, encoding='utf-8') as fh:
         data = json.load(fh)
     rows = []
@@ -168,7 +214,12 @@ def build_historical(clio_path, out_dir):
         g = tidy(polygons_only(g.intersection(CLIP)), 0.05)
         if g.is_empty or g.area < 0.01:
             continue
+        k, inside = tier(g, mask, name, linked)
+        if not k:
+            continue  # tier C: not Indian and not connected; drawn as plain land
         rows.append({
+            'k': k,
+            'i': 1 if k == 'b' and inside >= 1 else 0,
             'n': name,
             'f': max(p['FromYear'], HIST_START),
             't': min(p['ToYear'], HIST_END),
@@ -184,7 +235,7 @@ def build_historical(clio_path, out_dir):
     merged = []
     for r in rows:
         last = merged[-1] if merged else None
-        if last and last['n'] == r['n'] and last['t'] + 1 >= r['f'] and last['wkb'] == r['wkb']:
+        if last and last['n'] == r['n'] and last['t'] + 1 >= r['f'] and last['wkb'] == r['wkb'] and last['k'] == r['k']:
             last['t'] = max(last['t'], r['t'])
             continue
         merged.append(r)
@@ -193,8 +244,17 @@ def build_historical(clio_path, out_dir):
     for i, r in enumerate(merged):
         x, y = label_point(r['geom'])
         props = {'id': i, 'n': r['n'], 'f': r['f'], 't': r['t'], 'w': r['w'], 'q': r['q'], 'a': r['a'],
-                 'c': color_index(r['n']), 'lx': x, 'ly': y, 's': round(r['geom'].area, 1)}
+                 'c': color_index(r['n']), 'k': r['k'], 'lx': x, 'ly': y, 's': round(r['geom'].area, 1)}
+        if r['i']:
+            props['i'] = 1
         feats.append(feature(r['geom'], props))
+        entry = names.setdefault(r['n'], {'q': r['q']})
+        entry.setdefault('en', LABEL_FIXES.get(r['n'], r['n']))
+    tiers = {}
+    for r in merged:
+        tiers.setdefault(r['n'], set()).add(r['k'])
+    print(f"historical: tier A {sum('a' in v for v in tiers.values())} polities, "
+          f"tier B {sum(v == {'b'} for v in tiers.values())} polities (tier C left out)")
     print(f'historical: {len(rows)} rows -> {len(merged)} after merging')
 
     # One file per century, so the app only loads the period on screen.
@@ -238,7 +298,13 @@ def modern_colors(rows):
     return colors
 
 
-def build_modern(ne_dir, admin1_path, out_dir):
+# Modern map: only India and its neighbours are coloured and named (Changes.md 1.2);
+# every other country is drawn as plain land from the base map.
+MODERN_A = {'IND', 'GOA', 'SKM', 'PAK', 'BGD', 'NPL', 'BTN', 'LKA', 'MDV'}
+MODERN_B = {'CHN', 'MMR', 'AFG'}
+
+
+def build_modern(ne_dir, admin1_path, out_dir, names):
     with open(os.path.join(ne_dir, 'ne_10m_admin_0_countries_ind.geojson'), encoding='utf-8') as fh:
         pov = json.load(fh)['features']
     countries = {}
@@ -290,15 +356,9 @@ def build_modern(ne_dir, admin1_path, out_dir):
     add('Burma', mmr, MODERN_START, 1988, 'MMR')
     add('Myanmar', mmr, 1989, NOW, 'MMR')
 
-    soviet_parts = [countries[a3]['geom'] for a3 in SOVIET if a3 in countries]
-    add('Soviet Union', unary_union(soviet_parts), MODERN_START, 1991, 'SUN')
-    for a3 in SOVIET:
-        if a3 in countries:
-            c = countries.pop(a3)
-            add(c['name'], c['geom'], 1992, NOW, a3)
-
     for a3, c in sorted(countries.items()):
-        add(c['name'], c['geom'], MODERN_START, NOW, a3)
+        if a3 in MODERN_A or a3 in MODERN_B:
+            add(c['name'], c['geom'], MODERN_START, NOW, a3)
 
     colors = modern_colors(out)
     feats = []
@@ -307,9 +367,13 @@ def build_modern(ne_dir, admin1_path, out_dir):
         if g.is_empty:
             continue
         x, y = label_point(g)
-        props = {'id': 100000 + i, 'n': r['n'], 'f': r['f'], 't': r['t'], 'k': r['k'], 'c': colors[r['k']],
+        tier_ = 'a' if r['k'] in MODERN_A else 'b'
+        props = {'id': 100000 + i, 'n': r['n'], 'f': r['f'], 't': r['t'], 'cc': r['k'], 'k': tier_, 'c': colors[r['k']],
                  'm': 1, 'lx': x, 'ly': y, 's': round(g.area, 1)}
+        if tier_ == 'b':
+            props['i'] = 1
         feats.append(feature(g, props))
+        names.setdefault(r['n'], {'q': ''}).setdefault('en', r['n'])
     write_json(os.path.join(out_dir, 'territories', 'modern.geojson'), collection(feats))
 
 
@@ -320,9 +384,38 @@ def main():
     ap.add_argument('--admin1', required=True)
     ap.add_argument('--out', required=True)
     args = ap.parse_args()
+    with open(os.path.join(args.out, 'connections.json'), encoding='utf-8') as fh:
+        linked = {c['name'] for c in json.load(fh)['connections']}
+    names_path = os.path.join(args.out, 'polity_names.json')
+    names_doc = {'_note': 'Map names of Indian (tier A) and connected (tier B) polities, keyed by their Cliopatria '
+                          'or Natural Earth name, with the Wikidata id (q). English first; other languages are added '
+                          'by hand. tools/build_map_data.py adds new names and prints what is missing.', 'names': {}}
+    if os.path.exists(names_path):
+        with open(names_path, encoding='utf-8') as fh:
+            names_doc = json.load(fh)
+    old = names_doc['names']
+    names = {}
+    mask = subcontinent_mask(args.ne)
     build_basemap(args.ne, args.out)
-    build_historical(args.clio, args.out)
-    build_modern(args.ne, args.admin1, args.out)
+    build_historical(args.clio, args.out, mask, linked, names)
+    build_modern(args.ne, args.admin1, args.out, names)
+    for n, e in names.items():  # keep names already written by hand
+        if n in old:
+            e.update({k: v for k, v in old[n].items() if v})
+    names_doc['names'] = dict(sorted(names.items()))
+    with open(names_path, 'w', encoding='utf-8') as fh:
+        fh.write('{\n  "_note": ' + json.dumps(names_doc['_note'], ensure_ascii=False) + ',\n  "names": {\n')
+        fh.write(',\n'.join(f'    {json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}'
+                             for k, v in names_doc['names'].items()))
+        fh.write('\n  }\n}\n')
+    print(f'wrote {names_path}: {len(names)} names')
+    for lang in LANGS[1:]:
+        missing = [n for n, e in names.items() if not e.get(lang)]
+        if missing:
+            print(f'  {lang}: {len(missing)} names still missing')
+    unused = linked - set(names)
+    if unused:
+        print('connections.json names not found in the map data:', ', '.join(sorted(unused)))
 
 
 if __name__ == '__main__':

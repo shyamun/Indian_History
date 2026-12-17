@@ -8,7 +8,7 @@ Map with a time slider from 322 BCE to 2026, 13 chapters with sources beside the
 
 - **Review.** Ask historians and teachers to review each chapter, mark evidence, tradition and debate, and sign off; show "Reviewed by … on …" on reviewed chapters.
 - **Sources.** Check every link (some Wikipedia titles may be wrong), and add books, inscriptions and university sources beside the Wikipedia starting points.
-- **Translations.** Native speakers check the five languages; then translate the region stories and turning points, which are English with a Translate link for now.
+- **Translations.** Native speakers check the five languages; then translate the region stories and turning points, which are shown in English with an "English" chip for now.
 - **Map.** Add the missing post-1947 changes (Pondicherry 1954, Daman and Diu 1961 and others), check the shapes for the south, the east, the northeast and Sri Lanka, and make the ruler list match the map's names.
 - **Reports.** Switch on the FormSubmit inbox, then add GitHub issue templates for people who prefer GitHub.
 

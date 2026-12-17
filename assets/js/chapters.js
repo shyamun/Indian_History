@@ -1,7 +1,7 @@
 // The chapter list and the chapter pages, with sources beside every chapter.
 import { CONFIG } from './config.js';
 import { chapterById, chapters, neighbourChapter, place } from './data.js';
-import { chapterField, fmtSpan, fmtYear, getLang, regionName, t, textWithLink, translateLink } from './i18n.js';
+import { chapterField, fmtSpan, fmtYear, getLang, regionName, t, localText } from './i18n.js';
 import { esc } from './util.js';
 
 const REPORT_ICON = '<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>';
@@ -28,7 +28,7 @@ export function renderChapterList(el) {
         <span class="num">${esc(label)} <span class="status-chip">${esc(t('ui.draft'))}</span></span>
         <h2><a href="#/chapter/${ch.id}">${esc(title.text)}</a></h2>
         <span class="span">${esc(fmtSpan(ch))}</span>
-        <p class="summary">${textWithLink(summary.text, summary.translated)}</p>
+        <p class="summary">${localText(summary.text, summary.translated)}</p>
         <div class="card-actions">
           <a class="primary-btn" href="#/chapter/${ch.id}">${esc(t('ui.chapters.read'))}</a>
           <a class="ghost-btn" href="#/map?year=${mapYear(ch)}">${esc(t('ui.chapters.map'))}</a>
@@ -62,25 +62,26 @@ export function renderChapter(el, id) {
   const prev = neighbourChapter(ch, -1);
   const next = neighbourChapter(ch, 1);
 
-  const bigPicture = ch.bigPicture.map((p) => `<p>${textWithLink(p, en)}</p>`).join('');
+  const bigPicture = ch.bigPicture.map((p) => `<p>${localText(p, en)}</p>`).join('');
   const regionsHtml = ch.regions.map((s) => `
     <div class="region-story">
       <h3>${esc(regionName(s.r))} ${miniReport('story', at(regionName(s.r)))}</h3>
-      <p>${textWithLink(s.text, en)}</p>
+      <p>${localText(s.text, en)}</p>
     </div>`).join('');
   const tps = ch.turningPoints.map((tp) => {
     const p = tp.place ? place(tp.place) : null;
     const when = en ? tp.when : fmtYear(tp.y);
     const yearLink = tp.y >= CONFIG.minYear ? `<a href="#/map?year=${tp.y}">${esc(when)}</a>` : esc(when);
-    return `<li><span class="when">${yearLink}</span>${textWithLink(tp.text, en)}${p ? ` <span class="hint">(${esc(p.n)})</span>` : ''}</li>`;
+    return `<li><span class="when">${yearLink}</span>${localText(tp.text, en)}${p ? ` <span class="hint">(${esc(p.n)})</span>` : ''}</li>`;
   }).join('');
-  const people = ch.people.map((p) => `<li><span class="name">${esc(p.name)}</span> <span class="hint">${esc(p.when)}</span><br>${textWithLink(p.text, en)}</li>`).join('');
-  const how = ch.howWeKnow.map((h) => `<li><span class="label-chip label-${esc(h.label)}">${esc(t(`ui.labels.${h.label}`))}</span>${textWithLink(h.text, en)}</li>`).join('');
-  const debates = ch.debates.map((d) => `<li>${textWithLink(d, en)}</li>`).join('');
-  const world = ch.world.map((w) => `<li>${textWithLink(w, en)}</li>`).join('');
-  const recent = (ch.recent || []).map((r) => `<li><span class="when">${esc(fmtYear(r.y))}</span>${textWithLink(r.text, en)} <a href="${esc(r.url)}" target="_blank" rel="noopener" class="hint">[${esc(t('ui.chapter.source'))}]</a></li>`).join('');
+  const people = ch.people.map((p) => `<li><span class="name">${esc(p.name)}</span> <span class="hint">${esc(p.when)}</span><br>${localText(p.text, en)}</li>`).join('');
+  const how = ch.howWeKnow.map((h) => `<li><span class="label-chip label-${esc(h.label)}">${esc(t(`ui.labels.${h.label}`))}</span>${localText(h.text, en)}</li>`).join('');
+  const debates = ch.debates.map((d) => `<li>${localText(d, en)}</li>`).join('');
+  // Only links between India and the outside world: trade, missions, invasions, ideas going out and coming in.
+  const connections = (ch.connections || []).map((w) => `<li>${localText(w, en)}</li>`).join('');
+  const recent = (ch.recent || []).map((r) => `<li><span class="when">${esc(fmtYear(r.y))}</span>${localText(r.text, en)} <a href="${esc(r.url)}" target="_blank" rel="noopener" class="hint">[${esc(t('ui.chapter.source'))}]</a></li>`).join('');
   const readNext = ch.readNext.map((r) => `<li><span class="level-chip">${esc(t(`ui.levels.${r.level}`))}</span>${esc(r.text)}</li>`).join('');
-  const goSee = ch.goSee.map((g) => `<li><span class="name">${esc(g.name)}</span>: ${textWithLink(g.text, en)}${g.place ? ` <a class="hint" href="#/map?year=${mapYear(ch)}&place=${esc(g.place)}">${esc(t('ui.chapter.onMap'))}</a>` : ''}</li>`).join('');
+  const goSee = ch.goSee.map((g) => `<li><span class="name">${esc(g.name)}</span>: ${localText(g.text, en)}${g.place ? ` <a class="hint" href="#/map?year=${mapYear(ch)}&place=${esc(g.place)}">${esc(t('ui.chapter.onMap'))}</a>` : ''}</li>`).join('');
 
   el.innerHTML = `
     <div class="page">
@@ -88,9 +89,9 @@ export function renderChapter(el, id) {
         <article class="chapter-article">
           <p><a href="#/chapters">← ${esc(t('ui.chapter.backToList'))}</a></p>
           <p class="kicker">${esc(label)} <span class="status-chip">${esc(t('ui.draft'))}</span></p>
-          <h1>${textWithLink(title.text, title.translated)}</h1>
+          <h1>${localText(title.text, title.translated)}</h1>
           <p class="span">${esc(fmtSpan(ch))}</p>
-          <p class="one-line">${textWithLink(oneLine.text, oneLine.translated)}</p>
+          <p class="one-line">${localText(oneLine.text, oneLine.translated)}</p>
           <div class="notice">${esc(t('ui.chapter.notVerified'))}</div>
           <details class="sources-inline">
             <summary>${esc(t('ui.chapter.sourcesCount', { n: ch.sources.length }))}</summary>
@@ -100,8 +101,7 @@ export function renderChapter(el, id) {
             <a class="primary-btn" href="#/map?year=${mapYear(ch)}">${esc(t('ui.chapter.showOnMap'))}</a>
             <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(at(t('ui.chapter.whole')))}">${esc(t('ui.report.button'))}</button>
           </div>
-          ${en ? '' : `<p class="tr-note">${esc(t('ui.translate.note'))}</p>`}
-          ${section(t('ui.chapter.inBrief'), `<p>${textWithLink(summary.text, summary.translated)}</p>`, at(t('ui.chapter.inBrief')))}
+          ${section(t('ui.chapter.inBrief'), `<p>${localText(summary.text, summary.translated)}</p>`, at(t('ui.chapter.inBrief')))}
           ${section(t('ui.chapter.bigPicture'), bigPicture, at(t('ui.chapter.bigPicture')))}
           ${section(t('ui.chapter.regions'), regionsHtml, at(t('ui.chapter.regions')))}
           ${section(t('ui.chapter.turningPoints'), `<ul class="item-list">${tps}</ul>`, at(t('ui.chapter.turningPoints')))}
@@ -109,7 +109,7 @@ export function renderChapter(el, id) {
           ${section(t('ui.chapter.people'), `<ul class="item-list">${people}</ul>`, at(t('ui.chapter.people')))}
           ${section(t('ui.chapter.howWeKnow'), `<ul class="item-list">${how}</ul>`, at(t('ui.chapter.howWeKnow')))}
           ${debates ? section(t('ui.chapter.debates'), `<ul class="item-list">${debates}</ul>`, at(t('ui.chapter.debates'))) : ''}
-          ${section(t('ui.chapter.world'), `<ul class="item-list">${world}</ul>`, at(t('ui.chapter.world')))}
+          ${connections ? section(t('ui.chapter.world'), `<ul class="item-list">${connections}</ul>`, at(t('ui.chapter.world'))) : ''}
           ${section(t('ui.chapter.readNext'), `<ul class="item-list">${readNext}</ul>`, at(t('ui.chapter.readNext')))}
           ${section(t('ui.chapter.goSee'), `<ul class="item-list">${goSee}</ul>`, at(t('ui.chapter.goSee')))}
           <nav class="chapter-nav">
@@ -128,11 +128,5 @@ export function renderChapter(el, id) {
         </aside>
       </div>
     </div>`;
-  if (!en) {
-    // The whole chapter can also be opened in Google Translate in one go.
-    const all = [summary.text, ...ch.bigPicture, ...ch.regions.map((r) => r.text)].join('\n\n');
-    const note = el.querySelector('.tr-note');
-    if (note) note.insertAdjacentHTML('beforeend', translateLink(all));
-  }
   return ch;
 }

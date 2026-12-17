@@ -26,6 +26,6 @@ python3 tools/build_map_data.py \
   --out data
 ```
 
-It takes about 20 seconds and writes `data/basemap/*`, `data/territories/historical/<century>.geojson`, `data/territories/modern.geojson` and `data/territories/index.json`.
+It takes about 20 seconds and writes `data/basemap/*`, `data/territories/historical/<century>.geojson`, `data/territories/modern.geojson`, `data/territories/index.json` and `data/polity_names.json`. It reads `data/connections.json` (tier B polities, Changes.md 1.1) and needs Shapely 2 (`tools/requirements.txt`). At the end it prints how many map names still lack each language.
 
 What the script changes in Cliopatria (simplification, clipping, merging) is listed in [docs/DATA_SOURCES.md](../docs/DATA_SOURCES.md); keep that list up to date if you change the script, because the CC BY 4.0 licence asks us to say what we changed.

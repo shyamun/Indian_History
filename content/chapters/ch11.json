@@ -55,10 +55,10 @@
     "Why the national movement could not prevent Partition.",
     "The economic effects of British rule; historians still debate the size of the 'drain'."
   ],
-  "world": [
-    "The First World War (1914\u20131918), in which over a million Indian soldiers served abroad.",
-    "The Russian Revolution (1917) and the Great Depression (1929).",
-    "The Second World War (1939\u20131945) and the founding of the United Nations (1945)."
+  "connections": [
+    "Over a million Indian soldiers served abroad in the First World War (1914\u20131918).",
+    "Gandhi developed satyagraha in South Africa (1893\u20131914) before he returned to India.",
+    "In the Second World War, Japan occupied the Andaman and Nicobar Islands and fought at Imphal and Kohima in 1944, with the Indian National Army on its side."
   ],
   "readNext": [
     {"level": "start", "text": "Bipan Chandra and others, India's Struggle for Independence (1989)"},

@@ -54,10 +54,10 @@
     "Whether 1857 was a mutiny, a peasant revolt or a first war of independence; it was partly each.",
     "How far colonial 'reforms' helped or harmed Indian society."
   ],
-  "world": [
-    "Britain abolishes slavery in most of its empire (1833) and leads the industrial revolution.",
-    "China loses the Opium Wars to Britain (1839\u20131842 and 1856\u20131860).",
-    "Revolutions sweep Europe in 1848."
+  "connections": [
+    "Opium grown in British India was sold in China, and Britain fought the Opium Wars (1839\u201342 and 1856\u201360) to keep that trade open.",
+    "After slavery was abolished in the British empire (1833), many Indians went as indentured labourers to Mauritius, the Caribbean, Fiji and South Africa.",
+    "Russia's advance into Central Asia led to the 'Great Game' rivalry with British India, and Britain fought Afghanistan in 1839\u201342."
   ],
   "readNext": [
     {"level": "start", "text": "William Dalrymple, The Last Mughal (2006)"},

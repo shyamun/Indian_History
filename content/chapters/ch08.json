@@ -57,10 +57,10 @@
     "How far Aurangzeb's religious policies, and how far money and endless war, caused the empire's later troubles.",
     "How to weigh Mughal records against Maratha, Rajput and Ahom accounts of the same wars."
   ],
-  "world": [
-    "Spain and Portugal build empires in the Americas and Asia.",
-    "The Ottoman and Safavid empires are at their height.",
-    "The Ming dynasty falls to the Qing in China (1644)."
+  "connections": [
+    "The Portuguese held Goa from 1510 and controlled much of the sea trade; the Dutch, English and French East India Companies followed after 1600.",
+    "Babur came from Central Asia; the Safavid shah helped Humayun win back his throne in 1555, and the Mughals and the Safavids fought over Kandahar.",
+    "Indian cotton cloth was sold across Asia, Africa and Europe, and much silver came to India to pay for it."
   ],
   "readNext": [
     {"level": "start", "text": "Abraham Eraly, The Mughal Throne (2003)"},

@@ -28,7 +28,7 @@
     {"y": 750, "when": "c. 750", "text": "Gopala becomes the first Pala king."},
     {"y": 753, "when": "c. 753", "text": "The Rashtrakuta Dantidurga overthrows the Chalukyas."},
     {"y": 770, "when": "c. 760s\u2013780s", "text": "The Kailasa temple at Ellora is carved.", "place": "ellora"},
-    {"y": 800, "when": "c. 800", "text": "Borobudur is built in Java."},
+    {"y": 800, "when": "c. 800", "text": "Borobudur, a Buddhist monument in a tradition that came from India, is built in Java."},
     {"y": 836, "when": "c. 836", "text": "Mihira Bhoja becomes Pratihara king and rules much of the north.", "place": "kannauj"},
     {"y": 848, "when": "c. 848", "text": "Vijayalaya Chola takes Thanjavur.", "place": "thanjavur"},
     {"y": 949, "when": "949", "text": "Battle of Takkolam: the Rashtrakutas defeat the Cholas."},
@@ -51,10 +51,10 @@
     "Who held Kannauj when: many victories claimed in inscriptions contradict each other.",
     "Adi Shankara's dates, placed anywhere from the 7th to the 9th century."
   ],
-  "world": [
-    "The Abbasid caliphate makes Baghdad a centre of learning; Indian numerals travel west through it.",
-    "Charlemagne is crowned emperor in western Europe (800).",
-    "Tang China declines and falls (907)."
+  "connections": [
+    "Indian numerals and astronomy reached Baghdad under the Abbasid caliphs; from there these numerals later passed to Europe.",
+    "A Pala copper plate records that Devapala granted villages to a monastery at Nalanda built by the Shailendra king Balaputradeva of Srivijaya.",
+    "Arab writers such as Sulaiman the Merchant (851) and al-Masudi described the Rashtrakuta kingdom, which they called the land of the Balhara."
   ],
   "readNext": [
     {"level": "start", "text": "John Keay, India: A History (2000)"},

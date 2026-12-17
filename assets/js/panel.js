@@ -1,8 +1,8 @@
 // The brief panel beside (desktop) or under (phone) the map.
 // The chapter part is rebuilt only when the chapter or language changes;
 // the year, the regions list and the turning-point highlight update on every year.
-import { chapterForYear, dynastiesAt, regions } from './data.js';
-import { chapterField, fmtSpan, fmtYear, getLang, regionName, t, textWithLink } from './i18n.js';
+import { chapterForYear, connectedAt, dynastiesAt, regions } from './data.js';
+import { chapterField, fmtSpan, fmtYear, getLang, localText, pick, regionName, t } from './i18n.js';
 import { esc } from './util.js';
 
 let built = { chapter: null, lang: null };
@@ -17,6 +17,16 @@ function regionRows(list, y) {
   }).join('');
 }
 
+// Outside powers with a direct link to India in this year, each with its one-line connection.
+function connectedRows(y) {
+  const list = connectedAt(y);
+  if (!list.length) return `<li><span class="none">${esc(t('ui.panel.noConnected'))}</span></li>`;
+  return list.map((d) => {
+    const link = pick(d.link);
+    return `<li class="connected"><span class="region-name"><i>${esc(d.n)}</i></span><span class="powers">${localText(link.text, link.translated)}</span></li>`;
+  }).join('');
+}
+
 function buildChapterPart(el, ch) {
   const title = chapterField(ch, 'title');
   const oneLine = chapterField(ch, 'oneLine');
@@ -25,7 +35,7 @@ function buildChapterPart(el, ch) {
   const stories = ch.regions.map((s) => `
       <div class="story">
         <h4>${esc(regionName(s.r))}</h4>
-        <p>${textWithLink(s.text, getLang() === 'en')}</p>
+        <p>${localText(s.text, getLang() === 'en')}</p>
       </div>`);
   const firstStories = stories.slice(0, 3).join('');
   const moreStories = stories.length > 3
@@ -34,15 +44,15 @@ function buildChapterPart(el, ch) {
   const tps = ch.turningPoints.map((tp, i) => `
       <li data-year="${tp.y}" data-tp="${i}"${tp.place ? ` data-place="${esc(tp.place)}"` : ''} tabindex="0" role="button">
         <span class="tp-when">${esc(getLang() === 'en' ? tp.when : fmtYear(tp.y))}</span>
-        <span>${textWithLink(tp.text, getLang() === 'en')}</span>
+        <span>${localText(tp.text, getLang() === 'en')}</span>
       </li>`).join('');
 
   el.innerHTML = `
     <p class="panel-year" id="panel-year"></p>
     <p class="panel-chapter-meta">${esc(t('ui.panel.chapter', { n: ch.num }))} · ${esc(fmtSpan(ch))} <span class="status-chip">${esc(t('ui.draft'))}</span></p>
-    <h2 class="panel-chapter-title">${textWithLink(title.text, title.translated)}</h2>
-    <p class="one-line">${textWithLink(oneLine.text, oneLine.translated)}</p>
-    <p class="summary">${textWithLink(summary.text, summary.translated)}</p>
+    <h2 class="panel-chapter-title">${localText(title.text, title.translated)}</h2>
+    <p class="one-line">${localText(oneLine.text, oneLine.translated)}</p>
+    <p class="summary">${localText(summary.text, summary.translated)}</p>
     <div class="btn-row">
       <a class="primary-btn" href="#/chapter/${ch.id}">${esc(t('ui.panel.readChapter'))}</a>
       <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(where)}">${esc(t('ui.report.button'))}</button>
@@ -51,8 +61,8 @@ function buildChapterPart(el, ch) {
     <h3 class="section-title" id="panel-across-title"></h3>
     <ul class="across" id="panel-across"></ul>
     <details class="more">
-      <summary>${esc(t('ui.panel.neighbours'))}</summary>
-      <ul class="across" id="panel-neighbours"></ul>
+      <summary>${esc(t('ui.panel.connected'))} (<span id="panel-connected-n">0</span>)</summary>
+      <ul class="across connected-list" id="panel-connected"></ul>
     </details>
 
     <h3 class="section-title">${esc(t('ui.panel.happening'))}</h3>
@@ -66,6 +76,7 @@ function buildChapterPart(el, ch) {
       <span><i style="background:rgba(192,97,74,0.45)"></i>${esc(t('ui.panel.keyCore'))}</span>
       <span><i style="background:linear-gradient(90deg, rgba(192,97,74,0.45), rgba(192,97,74,0))"></i>${esc(t('ui.panel.keyEdge'))}</span>
       <span><i style="background:rgba(91,120,176,0.55)"></i>${esc(t('ui.panel.keyOverlap'))}</span>
+      <span><i class="key-connected"></i><em>${esc(t('ui.panel.keyConnected'))}</em></span>
     </div>
     <p class="panel-foot">${esc(t('ui.panel.mapNote'))}</p>`;
   built = { chapter: ch.id, lang: getLang() };
@@ -78,7 +89,8 @@ export function renderBrief(el, y) {
   el.querySelector('#panel-year').textContent = fmtYear(y);
   el.querySelector('#panel-across-title').textContent = t('ui.panel.across', { year: fmtYear(y) });
   el.querySelector('#panel-across').innerHTML = regionRows(regions(false), y);
-  el.querySelector('#panel-neighbours').innerHTML = regionRows(regions(true).filter((r) => !r.core), y);
+  el.querySelector('#panel-connected').innerHTML = connectedRows(y);
+  el.querySelector('#panel-connected-n').textContent = connectedAt(y).length;
 
   let nearest = null;
   let best = Infinity;

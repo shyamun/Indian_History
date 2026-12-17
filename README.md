@@ -14,7 +14,7 @@ Many of us learned history in bits and pieces: the Mauryas in one class, the Cho
 - **Timeline** of who ruled where: one lane per region, so you can read down a column and compare north and south at the same moment.
 - **Report a problem** on every page and next to every section: the reader chooses what it is about (chapter, fact or claim, story, map, date, translation, other), describes it, and the report is emailed to the maintainer.
 - **Desktop and phone layouts**, chosen automatically, with a switch: a phone can show the full desktop view, and a desktop can show the phone view.
-- **Languages**: English (default), Hindi, Kannada, Tamil, Telugu and Malayalam. Menus, region names and each chapter's title and summary are translated (draft translations); the rest has a *Translate* link to Google Translate.
+- **Languages**: English (default), Hindi, Kannada, Tamil, Telugu and Malayalam. Menus, region names and each chapter's title and summary are translated (draft translations); text not yet translated is shown in English with a small "English" chip.
 - **No reading limits**: chapters are as long as they need to be.
 
 ## Run it on your computer
@@ -57,7 +57,7 @@ assets/js/                 plain JavaScript modules, no framework
   chapters.js, timeline.js, about.js
   report.js                Report a problem
   layout.js                desktop and phone layouts
-  i18n.js                  languages and the Translate links
+  i18n.js                  languages and the English chip
   config.js                report inbox, repository link
 assets/vendor/maplibre-gl/ MapLibre GL JS 5.24.2 (BSD-3-Clause)
 assets/fonts/              Noto Sans for the five Indian scripts (SIL OFL)

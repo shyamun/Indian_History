@@ -23,7 +23,7 @@
     {"r": "deccan", "text": "Hyderabad was integrated in 1948, and Andhra became the first state formed on language lines in 1953; Telangana was separated from Andhra Pradesh in 2014. Bengaluru and Hyderabad grew into technology centres."},
     {"r": "south", "text": "Kerala elected one of the world's first Communist state governments in 1957 and led India in literacy. Pondicherry passed from France to India in 1954. Dravidian parties have governed Tamil Nadu since 1967."},
     {"r": "lanka", "text": "Ceylon became independent in 1948 and was renamed Sri Lanka in 1972. Conflict between the state and Tamil militant groups became a civil war that lasted from 1983 to 2009."},
-    {"r": "seasia", "text": "Burma became independent in 1948 and was renamed Myanmar in 1989; the military has ruled it for much of the time since 1962."}
+    {"r": "seasia", "text": "Burma became independent in 1948 and was renamed Myanmar in 1989. Many people of Indian origin left Burma in the 1960s, and India and Myanmar share a long border along Arunachal Pradesh, Nagaland, Manipur and Mizoram."}
   ],
   "turningPoints": [
     {"y": 1947, "when": "1947", "text": "Independence and Partition; the first war over Kashmir begins.", "place": "delhi"},
@@ -72,10 +72,10 @@
     "Who was responsible for the wars of 1947\u201348 and 1962; national histories on each side differ.",
     "How far economic reforms reduced poverty, and for whom."
   ],
-  "world": [
-    "The Cold War (1947\u20131991) and the end of European empires in Asia and Africa.",
-    "China's reforms from 1978 and the rise of East Asian economies.",
-    "The internet and mobile phones transform daily life from the 1990s."
+  "connections": [
+    "India helped found the Non-Aligned Movement in 1961 and stayed out of the Cold War blocs.",
+    "India and China fought a border war in 1962; in 1971 India signed a treaty of friendship with the Soviet Union.",
+    "Millions of South Asians work in the Gulf countries, and the money they send home matters a great deal to Kerala and the wider region."
   ],
   "readNext": [
     {"level": "start", "text": "Ramachandra Guha, India After Gandhi (2007)"},

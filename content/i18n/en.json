@@ -50,10 +50,9 @@
       "report": "Report a problem",
       "hide": "Hide this notice"
     },
-    "translate": {
-      "link": "Translate",
-      "title": "Open this text in Google Translate",
-      "note": "Parts of this chapter are still in English. Use the Translate links, or open the main text in Google Translate:"
+    "english": {
+      "chip": "English",
+      "title": "Not translated yet"
     },
     "time": {
       "go": "Go",
@@ -74,13 +73,16 @@
       "shapeYears": "This shape: {from} – {to}",
       "reportShape": "Report a map problem",
       "approx": "Borders are approximate.",
-      "failed": "The map could not start in this browser (it needs WebGL). The chapters and the timeline still work."
+      "failed": "The map could not start in this browser (it needs WebGL). The chapters and the timeline still work.",
+      "connection": "Connection to India",
+      "heldPart": "It held part of the subcontinent in these years."
     },
     "panel": {
       "chapter": "Chapter {n}",
       "readChapter": "Read the chapter",
       "across": "Across the regions in {year}",
-      "neighbours": "Neighbouring regions",
+      "connected": "Connected powers",
+      "noConnected": "No connected power recorded for this year",
       "noPower": "No major power recorded",
       "happening": "What was happening, region by region",
       "moreRegions": "{n} more regions",
@@ -89,6 +91,7 @@
       "keyCore": "Area of control",
       "keyEdge": "Soft edge: power fading with distance",
       "keyOverlap": "Overlap: shared or contested claims",
+      "keyConnected": "Connected power from outside",
       "mapNote": "Shapes come from the Cliopatria dataset, simplified. Pre-modern kingdoms rarely had fixed borders, so treat every line as approximate."
     },
     "chapters": {
@@ -111,7 +114,7 @@
       "people": "People",
       "howWeKnow": "How we know",
       "debates": "Debates",
-      "world": "Meanwhile in the world",
+      "world": "Connections",
       "readNext": "Read next",
       "goSee": "Go and see",
       "sources": "Sources",
@@ -134,7 +137,7 @@
     "timeline": {
       "title": "Timeline: who ruled where",
       "intro": "One row for each region. Read down a column to see who held the north, the Deccan and the south at the same moment.",
-      "neighbours": "Show neighbouring regions",
+      "neighbours": "Show connected powers",
       "region": "Region",
       "showOnMap": "See on the map",
       "approx": "Dates are approximate and often debated.",
@@ -177,19 +180,19 @@
       "draft": "This is a draft. It has not been checked by historians yet and it will contain mistakes. Please report anything that looks wrong.",
       "howTitle": "How to read history here",
       "tips": [
-        { "title": "Read across regions.", "text": "In almost any year, several kingdoms ruled at the same time. Beside the map, 'Across the regions' shows who held the north, the Deccan, the south and the rest at that moment." },
-        { "title": "Borders were soft.", "text": "Before modern times, power faded with distance, and many rulers took tribute rather than governing directly. The map shows approximate shapes with soft edges and overlaps on purpose." },
-        { "title": "Separate evidence from tradition.", "text": "Each chapter marks what rests on evidence (inscriptions, coins, excavations, documents), what comes from tradition (later chronicles and legends), and what historians still debate." },
-        { "title": "Dates are often uncertain.", "text": "Especially before about 1000 CE, dates can be off by years or decades. 'c.' means 'about'." },
-        { "title": "Regions are stages, not modern states.", "text": "The story uses fixed regions such as the Ganga plain or the Deccan, so that today's borders are not read back into the past." },
-        { "title": "Newcomers are part of the story.", "text": "People who came from outside, as invaders, traders or migrants, appear where they changed what happened, as part of the same history." },
-        { "title": "Then read the books.", "text": "This app is a map for curiosity. Each chapter ends with books to start with, books to go deeper, primary sources and places to visit." }
+        {"title": "Read across regions.", "text": "In almost any year, several kingdoms ruled at the same time. Beside the map, 'Across the regions' shows who held the north, the Deccan, the south and the rest at that moment."},
+        {"title": "Borders were soft.", "text": "Before modern times, power faded with distance, and many rulers took tribute rather than governing directly. The map shows approximate shapes with soft edges and overlaps on purpose."},
+        {"title": "Separate evidence from tradition.", "text": "Each chapter marks what rests on evidence (inscriptions, coins, excavations, documents), what comes from tradition (later chronicles and legends), and what historians still debate."},
+        {"title": "Dates are often uncertain.", "text": "Especially before about 1000 CE, dates can be off by years or decades. 'c.' means 'about'."},
+        {"title": "Regions are stages, not modern states.", "text": "The story uses fixed regions such as the Ganga plain or the Deccan, so that today's borders are not read back into the past."},
+        {"title": "Newcomers are part of the story.", "text": "People who came from outside, as invaders, traders or migrants, appear where they changed what happened, as part of the same history."},
+        {"title": "Then read the books.", "text": "This app is a map for curiosity. Each chapter ends with books to start with, books to go deeper, primary sources and places to visit."}
       ],
       "mapTitle": "Map and data",
       "mapText": "Historical borders come from Cliopatria, a dataset of world political borders by the Seshat Global History Databank, licensed CC BY 4.0. We simplified the shapes and cut them to this part of Asia. From 1947 the map uses Natural Earth's borders as seen from India. Coasts, rivers and lakes also come from Natural Earth.",
       "mapLaw": "Maps before 1947 show no modern international borders. Maps from 1947 onwards are for illustration only and are not official. For India's official boundaries, see the Survey of India.",
       "langTitle": "Languages",
-      "langText": "Menus, region names and each chapter's title and summary are available in Hindi, Kannada, Tamil, Telugu and Malayalam. These are draft translations that native speakers still need to check. Other text is in English for now, with a Translate link beside it that opens Google Translate.",
+      "langText": "Menus, region names and each chapter's title and summary are available in Hindi, Kannada, Tamil, Telugu and Malayalam. These are draft translations that native speakers still need to check. Other text is in English for now and is marked with a small 'English' chip.",
       "reportTitle": "Found a mistake?",
       "reportText": "Use 'Report a problem' on any page. Choose whether it is about a chapter, a fact or claim, a story, the map, a date or a translation, describe it, and add a source if you have one. The report is emailed to the maintainer.",
       "openTitle": "Open source",

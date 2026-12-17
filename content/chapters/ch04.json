@@ -53,10 +53,10 @@
     "How large Harsha's kingdom was, and when he clashed with Pulakeshin II.",
     "How much the earlier Huna wars had damaged towns and trade in the north."
   ],
-  "world": [
-    "Islam begins in Arabia; the early caliphates expand rapidly after 632.",
-    "Tang China (618\u2013907) becomes the largest empire of its time.",
-    "The Byzantine empire holds the eastern Mediterranean."
+  "connections": [
+    "Xuanzang came from Tang China, studied at Nalanda and met Harsha; in 648 the Tang envoy Wang Xuance led troops from Tibet and Nepal into the north.",
+    "An Arab army sent under the Umayyad caliphate conquered Sindh in 711\u2013712.",
+    "Scripts derived from the one used by the Pallavas appear in early inscriptions in Southeast Asia."
   ],
   "readNext": [
     {"level": "start", "text": "John Keay, India: A History (2000)"},

@@ -1,6 +1,6 @@
 // Languages: English by default, plus Hindi, Kannada, Tamil, Telugu and Malayalam.
 // UI strings and chapter briefs come from content/i18n/<lang>.json. Any text not yet
-// translated is shown in English with a "Translate" link to Google Translate.
+// translated is shown in English with a small grey "English" chip (no external link).
 import { esc, fetchJSON } from './util.js';
 
 export const LANGS = {
@@ -59,7 +59,7 @@ export function applyStatic(root = document) {
 }
 
 // A chapter field in the current language when a translation exists.
-// translated is true when no "Translate" link is needed.
+// translated is false when the English text is shown instead.
 export function chapterField(ch, field) {
   if (lang !== 'en') {
     const v = lookup(dict, `chapters.${ch.id}.${field}`);
@@ -67,6 +67,14 @@ export function chapterField(ch, field) {
     return { text: ch[field], translated: false };
   }
   return { text: ch[field], translated: true };
+}
+
+// A { en, hi, kn, … } object (or a plain English string) in the current language, or English.
+export function pick(obj) {
+  if (!obj) return { text: '', translated: true };
+  if (typeof obj === 'string') return { text: obj, translated: lang === 'en' };
+  if (obj[lang]) return { text: obj[lang], translated: true };
+  return { text: obj.en || '', translated: lang === 'en' };
 }
 
 export function regionName(id, fallback) {
@@ -86,17 +94,16 @@ export function fmtSpan(ch) {
   return ch.approx ? t('era.approx', { s }) : s;
 }
 
-// A small link that opens English text in Google Translate, in the chosen language.
-export function translateLink(text) {
-  if (lang === 'en' || !text) return '';
-  const q = text.length > 4500 ? text.slice(0, 4500) : text;
-  const url = `https://translate.google.com/?sl=en&tl=${lang}&text=${encodeURIComponent(q)}&op=translate`;
-  return ` <a class="tr-link" href="${url}" target="_blank" rel="noopener" title="${esc(t('ui.translate.title'))}">${esc(t('ui.translate.link'))} ↗</a>`;
+// A small grey chip that marks English text shown because no translation exists yet.
+export function englishChip() {
+  if (lang === 'en') return '';
+  return ` <span class="en-chip" title="${esc(t('ui.english.title'))}">${esc(t('ui.english.chip'))}</span>`;
 }
 
-// Text in the reader's language if available; otherwise English plus a translate link.
-export function textWithLink(text, translated) {
-  return esc(text) + (translated ? '' : translateLink(text));
+// Text in the reader's language if available; otherwise the English text and an "English" chip.
+export function localText(text, translated) {
+  if (translated || lang === 'en') return esc(text);
+  return `<span lang="en">${esc(text)}</span>${englishChip()}`;
 }
 
 export function englishOnly() {
