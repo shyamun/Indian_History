@@ -86,7 +86,7 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 | ch01 Mauryan empire | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch02 Many kingdoms | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch03 Gupta age | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch04 Harsha, Chalukyas, Pallavas | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch04 Harsha, Chalukyas, Pallavas | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch05 Contest for Kannauj | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch06 Cholas, Rajputs, raids | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch07 Sultanates, southern empires | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
