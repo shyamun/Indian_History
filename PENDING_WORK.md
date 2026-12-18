@@ -89,7 +89,7 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 | ch04 Harsha, Chalukyas, Pallavas | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch05 Contest for Kannauj | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch06 Cholas, Rajputs, raids | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch07 Sultanates, southern empires | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch07 Sultanates, southern empires | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch08 Mughals and rivals | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch09 Long 18th century | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch10 Company rule | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
