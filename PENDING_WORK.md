@@ -90,7 +90,7 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 | ch05 Contest for Kannauj | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch06 Cholas, Rajputs, raids | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch07 Sultanates, southern empires | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch08 Mughals and rivals | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch08 Mughals and rivals | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch09 Long 18th century | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch10 Company rule | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch11 Raj and freedom struggle | ✔ (7 pages, model) | ✘ | ✘ | ✘ | ✘ | ✘ |

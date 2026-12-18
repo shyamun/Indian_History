@@ -4,54 +4,187 @@
   "from": 1526,
   "to": 1706,
   "approx": false,
-  "span": "1526\u20131707",
+  "span": "1526–1707",
   "title": "The Mughals and their rivals",
   "oneLine": "The Mughals built one of the largest empires of their time, while Vijayanagara fell and Rajputs, Ahoms, Marathas and Sikhs resisted and rose.",
-  "summary": "In 1526 Babur, a Timurid prince from Central Asia, won at Panipat and founded the Mughal empire. After a break under Sher Shah Suri, Akbar (r. 1556\u20131605) built a strong state with Rajput alliances and open debate among faiths. In the Deccan, Vijayanagara was defeated at Talikota in 1565. Under Shah Jahan the Taj Mahal rose. Aurangzeb took the empire to its widest extent but fought long wars with the Marathas of Shivaji and his successors. The Ahoms held off Mughal armies, the Sikhs founded the Khalsa, and European companies set up trading posts.",
+  "summary": "In 1526 Babur, a Timurid prince from Central Asia, won at Panipat and founded the Mughal empire. After a break under Sher Shah Suri, Akbar (r. 1556–1605) built a strong state with Rajput alliances and open debate among faiths. In the Deccan, Vijayanagara was defeated at Talikota in 1565. Under Shah Jahan the Taj Mahal rose. Aurangzeb took the empire to its widest extent but fought long wars with the Marathas of Shivaji and his successors. The Ahoms held off Mughal armies, the Sikhs founded the Khalsa, and European companies set up trading posts.",
   "bigPicture": [
     "Babur, descended from Timur and Genghis Khan, defeated Ibrahim Lodi at Panipat in 1526. His son Humayun lost the throne to Sher Shah Suri, an able Afghan ruler who reformed revenue and built roads, and won it back in 1555. Akbar, who came to the throne in 1556, built an empire on alliances with Rajput kings, a land-revenue system, and a court where scholars of different faiths debated.",
-    "Jahangir and Shah Jahan ruled a rich and artistic empire: Mughal painting, gardens and the Taj Mahal belong to these years. Aurangzeb (r. 1658\u20131707) pushed the empire to its widest extent by conquering Bijapur and Golconda, but spent his last quarter-century fighting in the Deccan.",
+    "Jahangir and Shah Jahan ruled a rich and artistic empire: Mughal painting, gardens and the Taj Mahal belong to these years. Aurangzeb (r. 1658–1707) pushed the empire to its widest extent by conquering Bijapur and Golconda, but spent his last quarter-century fighting in the Deccan.",
     "Others shaped the age too. Vijayanagara's capital was sacked after the battle of Talikota (1565) against an alliance of Deccan sultanates. Rana Pratap of Mewar resisted Akbar. Shivaji built a Maratha kingdom and was crowned in 1674. The Ahoms defeated a Mughal fleet at Saraighat in 1671. Guru Gobind Singh founded the Khalsa in 1699. Portuguese, Dutch, English and French companies set up trading posts on the coasts."
   ],
   "regions": [
-    {"r": "ganga", "text": "Agra, Fatehpur Sikri and Delhi were Mughal capitals. Akbar's court included the historian Abul Fazl and the musician Tansen. Shah Jahan built Shahjahanabad, today's Old Delhi, with the Red Fort."},
-    {"r": "west", "text": "Mewar's Rana Pratap fought Akbar's army at Haldighati in 1576 and never submitted, while other Rajput houses, such as Amber, became Mughal allies and generals."},
-    {"r": "deccan", "text": "The Deccan sultanates of Bijapur, Golconda, Ahmadnagar and others were rich centres of art and of Persian and Dakhni culture. Chand Bibi defended Ahmadnagar against the Mughals in 1595. Shivaji, from a Maratha family serving Bijapur, built forts in the Sahyadri hills and founded a kingdom."},
-    {"r": "south", "text": "After Talikota, Vijayanagara's former governors, the Nayakas of Madurai, Thanjavur and Gingee, ruled the Tamil country, and the Wodeyars of Mysore grew stronger. On the Kerala coast, the Zamorin of Calicut and the Kunjali Marakkar admirals fought the Portuguese."},
-    {"r": "northwest", "text": "Kabul and Kandahar were Mughal frontier provinces; Kandahar changed hands with Safavid Iran several times."},
-    {"r": "east", "text": "Bengal came under the Mughals in 1576 and grew into their richest province, with Dhaka as its capital for much of the 1600s."},
-    {"r": "northeast", "text": "The Ahoms fought the Mughals for decades. In 1671 their general Lachit Borphukan defeated a Mughal fleet at Saraighat on the Brahmaputra."},
-    {"r": "himalaya", "text": "Akbar annexed Kashmir in 1586, and Mughal emperors laid out gardens there. The Namgyal kings ruled Ladakh, and the small kingdom of Gorkha grew in Nepal."},
-    {"r": "lanka", "text": "The Portuguese took coastal Sri Lanka, and the Dutch drove them out between 1640 and 1658, while the kingdom of Kandy stayed independent in the hills."}
+    {
+      "r": "ganga",
+      "text": "Agra, Fatehpur Sikri and Delhi were Mughal capitals. Akbar's court included the historian Abul Fazl and the musician Tansen. Shah Jahan built Shahjahanabad, today's Old Delhi, with the Red Fort."
+    },
+    {
+      "r": "west",
+      "text": "Mewar's Rana Pratap fought Akbar's army at Haldighati in 1576 and never submitted, while other Rajput houses, such as Amber, became Mughal allies and generals."
+    },
+    {
+      "r": "deccan",
+      "text": "The Deccan sultanates of Bijapur, Golconda, Ahmadnagar and others were rich centres of art and of Persian and Dakhni culture. Chand Bibi defended Ahmadnagar against the Mughals in 1595. Shivaji, from a Maratha family serving Bijapur, built forts in the Sahyadri hills and founded a kingdom."
+    },
+    {
+      "r": "south",
+      "text": "After Talikota, Vijayanagara's former governors, the Nayakas of Madurai, Thanjavur and Gingee, ruled the Tamil country, and the Wodeyars of Mysore grew stronger. On the Kerala coast, the Zamorin of Calicut and the Kunjali Marakkar admirals fought the Portuguese."
+    },
+    {
+      "r": "northwest",
+      "text": "Kabul and Kandahar were Mughal frontier provinces; Kandahar changed hands with Safavid Iran several times."
+    },
+    {
+      "r": "east",
+      "text": "Bengal came under the Mughals in 1576 and grew into their richest province, with Dhaka as its capital for much of the 1600s."
+    },
+    {
+      "r": "northeast",
+      "text": "The Ahoms fought the Mughals for decades. In 1671 their general Lachit Borphukan defeated a Mughal fleet at Saraighat on the Brahmaputra."
+    },
+    {
+      "r": "himalaya",
+      "text": "Akbar annexed Kashmir in 1586, and Mughal emperors laid out gardens there. The Namgyal kings ruled Ladakh, and the small kingdom of Gorkha grew in Nepal."
+    },
+    {
+      "r": "lanka",
+      "text": "The Portuguese took coastal Sri Lanka, and the Dutch drove them out between 1640 and 1658, while the kingdom of Kandy stayed independent in the hills."
+    }
   ],
   "turningPoints": [
-    {"event": "first-battle-of-panipat", "y": 1526, "when": "1526", "text": "Babur defeats Ibrahim Lodi at Panipat.", "place": "panipat"},
-    {"event": "sher-shah-suri", "y": 1540, "when": "1540", "text": "Sher Shah Suri drives Humayun out of India."},
-    {"event": "second-battle-of-panipat", "y": 1556, "when": "1556", "text": "Akbar's forces win the second battle of Panipat.", "place": "panipat"},
-    {"event": "battle-of-talikota", "y": 1565, "when": "1565", "text": "Battle of Talikota; Vijayanagara's capital is sacked.", "place": "talikota"},
-    {"event": "battle-of-haldighati", "y": 1576, "when": "1576", "text": "Battle of Haldighati.", "place": "haldighati"},
-    {"event": "east-india-company-chartered", "y": 1600, "when": "1600", "text": "The English East India Company is chartered in London."},
-    {"event": "taj-mahal", "y": 1632, "when": "1632\u20131653", "text": "The Taj Mahal is built.", "place": "agra"},
-    {"event": "battle-of-saraighat", "y": 1671, "when": "1671", "text": "The Ahoms win at Saraighat.", "place": "guwahati"},
-    {"event": "coronation-of-shivaji", "y": 1674, "when": "1674", "text": "Shivaji is crowned at Raigad.", "place": "raigad"},
-    {"event": "founding-of-the-khalsa", "y": 1699, "when": "1699", "text": "Guru Gobind Singh founds the Khalsa.", "place": "anandpur"}
+    {
+      "event": "first-battle-of-panipat",
+      "y": 1526,
+      "when": "1526",
+      "text": "Babur defeats Ibrahim Lodi at Panipat.",
+      "place": "panipat"
+    },
+    {
+      "event": "sher-shah-suri",
+      "y": 1540,
+      "when": "1540",
+      "text": "Sher Shah Suri drives Humayun out of India."
+    },
+    {
+      "event": "second-battle-of-panipat",
+      "y": 1556,
+      "when": "1556",
+      "text": "Akbar's forces win the second battle of Panipat.",
+      "place": "panipat"
+    },
+    {
+      "event": "battle-of-talikota",
+      "y": 1565,
+      "when": "1565",
+      "text": "Battle of Talikota; Vijayanagara's capital is sacked.",
+      "place": "talikota"
+    },
+    {
+      "event": "battle-of-haldighati",
+      "y": 1576,
+      "when": "1576",
+      "text": "Battle of Haldighati.",
+      "place": "haldighati"
+    },
+    {
+      "event": "east-india-company-chartered",
+      "y": 1600,
+      "when": "1600",
+      "text": "The English East India Company is chartered in London."
+    },
+    {
+      "event": "taj-mahal",
+      "y": 1632,
+      "when": "1632–1653",
+      "text": "The Taj Mahal is built.",
+      "place": "agra"
+    },
+    {
+      "event": "battle-of-saraighat",
+      "y": 1671,
+      "when": "1671",
+      "text": "The Ahoms win at Saraighat.",
+      "place": "guwahati"
+    },
+    {
+      "event": "coronation-of-shivaji",
+      "y": 1674,
+      "when": "1674",
+      "text": "Shivaji is crowned at Raigad.",
+      "place": "raigad"
+    },
+    {
+      "event": "founding-of-the-khalsa",
+      "y": 1699,
+      "when": "1699",
+      "text": "Guru Gobind Singh founds the Khalsa.",
+      "place": "anandpur"
+    }
   ],
   "people": [
-    {"name": "Babur", "when": "1483\u20131530", "text": "Founder of the Mughal empire, whose memoir, the Baburnama, is frank and vivid."},
-    {"name": "Sher Shah Suri", "when": "r. 1540\u20131545", "text": "Afghan ruler who reformed revenue and rebuilt the road later called the Grand Trunk Road."},
-    {"name": "Akbar", "when": "r. 1556\u20131605", "text": "Built the Mughal state and held debates among faiths at Fatehpur Sikri."},
-    {"name": "Rana Pratap", "when": "1540\u20131597", "text": "Ruler of Mewar who resisted Mughal rule."},
-    {"name": "Chand Bibi", "when": "1550\u20131599", "text": "Regent who defended Ahmadnagar against the Mughals."},
-    {"name": "Shivaji", "when": "1630\u20131680", "text": "Founder of the Maratha kingdom, crowned in 1674."},
-    {"name": "Lachit Borphukan", "when": "1622\u20131672", "text": "Ahom general who won at Saraighat."},
-    {"name": "Aurangzeb", "when": "r. 1658\u20131707", "text": "Took the empire to its widest extent and fought long wars in the Deccan."},
-    {"name": "Guru Gobind Singh", "when": "1666\u20131708", "text": "Tenth Sikh Guru, who founded the Khalsa."}
+    {
+      "name": "Babur",
+      "when": "1483–1530",
+      "text": "Founder of the Mughal empire, whose memoir, the Baburnama, is frank and vivid."
+    },
+    {
+      "name": "Sher Shah Suri",
+      "when": "r. 1540–1545",
+      "text": "Afghan ruler who reformed revenue and rebuilt the road later called the Grand Trunk Road."
+    },
+    {
+      "name": "Akbar",
+      "when": "r. 1556–1605",
+      "text": "Built the Mughal state and held debates among faiths at Fatehpur Sikri."
+    },
+    {
+      "name": "Rana Pratap",
+      "when": "1540–1597",
+      "text": "Ruler of Mewar who resisted Mughal rule."
+    },
+    {
+      "name": "Chand Bibi",
+      "when": "1550–1599",
+      "text": "Regent who defended Ahmadnagar against the Mughals."
+    },
+    {
+      "name": "Shivaji",
+      "when": "1630–1680",
+      "text": "Founder of the Maratha kingdom, crowned in 1674."
+    },
+    {
+      "name": "Lachit Borphukan",
+      "when": "1622–1672",
+      "text": "Ahom general who won at Saraighat."
+    },
+    {
+      "name": "Aurangzeb",
+      "when": "r. 1658–1707",
+      "text": "Took the empire to its widest extent and fought long wars in the Deccan."
+    },
+    {
+      "name": "Guru Gobind Singh",
+      "when": "1666–1708",
+      "text": "Tenth Sikh Guru, who founded the Khalsa."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Mughal histories and memoirs: the Baburnama, Abul Fazl's Akbarnama and Ain-i-Akbari, and the Jahangirnama."},
-    {"label": "evidence", "text": "European travellers and company records, such as Bernier, Tavernier and the East India Company archives."},
-    {"label": "evidence", "text": "Ahom court chronicles (buranjis), and Rajput and Maratha state papers."},
-    {"label": "tradition", "text": "Marathi bakhars and Sikh traditional histories, written after the events."}
+    {
+      "label": "evidence",
+      "text": "Mughal histories and memoirs: the Baburnama, Abul Fazl's Akbarnama and Ain-i-Akbari, and the Jahangirnama."
+    },
+    {
+      "label": "evidence",
+      "text": "European travellers and company records, such as Bernier, Tavernier and the East India Company archives."
+    },
+    {
+      "label": "evidence",
+      "text": "Ahom court chronicles (buranjis), and Rajput and Maratha state papers."
+    },
+    {
+      "label": "tradition",
+      "text": "Marathi bakhars and Sikh traditional histories, written after the events."
+    }
   ],
   "debates": [
     "How far Aurangzeb's religious policies, and how far money and endless war, caused the empire's later troubles.",
@@ -63,28 +196,199 @@
     "Indian cotton cloth was sold across Asia, Africa and Europe, and much silver came to India to pay for it."
   ],
   "readNext": [
-    {"level": "start", "text": "Abraham Eraly, The Mughal Throne (2003)"},
-    {"level": "start", "text": "Manu S. Pillai, Rebel Sultans (2018)"},
-    {"level": "deeper", "text": "John F. Richards, The Mughal Empire (1993)"},
-    {"level": "deeper", "text": "Stewart Gordon, The Marathas 1600\u20131818 (1993)"},
-    {"level": "primary", "text": "The Baburnama, translated by Wheeler M. Thackston (1996)"}
+    {
+      "level": "start",
+      "text": "Abraham Eraly, The Mughal Throne (2003)"
+    },
+    {
+      "level": "start",
+      "text": "Manu S. Pillai, Rebel Sultans (2018)"
+    },
+    {
+      "level": "deeper",
+      "text": "John F. Richards, The Mughal Empire (1993)"
+    },
+    {
+      "level": "deeper",
+      "text": "Stewart Gordon, The Marathas 1600–1818 (1993)"
+    },
+    {
+      "level": "primary",
+      "text": "The Baburnama, translated by Wheeler M. Thackston (1996)"
+    }
   ],
   "goSee": [
-    {"name": "Fatehpur Sikri (Uttar Pradesh)", "place": "fatehpursikri", "text": "Akbar's red sandstone city; a UNESCO site."},
-    {"name": "Taj Mahal and Agra Fort", "place": "agra", "text": "Both UNESCO sites."},
-    {"name": "Raigad fort (Maharashtra)", "place": "raigad", "text": "Where Shivaji was crowned."},
-    {"name": "Golconda fort (Telangana)", "place": "golconda", "text": "The Qutb Shahi stronghold near Hyderabad."},
-    {"name": "Sivasagar (Assam)", "place": "sivasagar", "text": "Ahom monuments such as the Rang Ghar pavilion."}
+    {
+      "name": "Fatehpur Sikri (Uttar Pradesh)",
+      "place": "fatehpursikri",
+      "text": "Akbar's red sandstone city; a UNESCO site."
+    },
+    {
+      "name": "Taj Mahal and Agra Fort",
+      "place": "agra",
+      "text": "Both UNESCO sites."
+    },
+    {
+      "name": "Raigad fort (Maharashtra)",
+      "place": "raigad",
+      "text": "Where Shivaji was crowned."
+    },
+    {
+      "name": "Golconda fort (Telangana)",
+      "place": "golconda",
+      "text": "The Qutb Shahi stronghold near Hyderabad."
+    },
+    {
+      "name": "Sivasagar (Assam)",
+      "place": "sivasagar",
+      "text": "Ahom monuments such as the Rang Ghar pavilion."
+    }
   ],
-  "places": ["panipat", "agra", "fatehpursikri", "delhi", "haldighati", "talikota", "hampi", "bijapur", "golconda", "ahmednagar", "raigad", "guwahati", "sivasagar", "anandpur", "lahore", "dhaka", "goa", "madurai", "kandy", "surat"],
+  "places": [
+    "panipat",
+    "agra",
+    "fatehpursikri",
+    "delhi",
+    "haldighati",
+    "talikota",
+    "hampi",
+    "bijapur",
+    "golconda",
+    "ahmednagar",
+    "raigad",
+    "guwahati",
+    "sivasagar",
+    "anandpur",
+    "lahore",
+    "dhaka",
+    "goa",
+    "madurai",
+    "kandy",
+    "surat"
+  ],
   "sources": [
-    {"title": "Mughal Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughal_Empire"},
-    {"title": "First Battle of Panipat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"},
-    {"title": "Akbar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Akbar"},
-    {"title": "Battle of Talikota (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota"},
-    {"title": "Shivaji (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shivaji"},
-    {"title": "Battle of Saraighat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"},
-    {"title": "Khalsa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Khalsa"},
-    {"title": "Deccan sultanates (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Deccan_sultanates"}
+    {
+      "title": "Mughal Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mughal_Empire"
+    },
+    {
+      "title": "First Battle of Panipat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+    },
+    {
+      "title": "Akbar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Akbar"
+    },
+    {
+      "title": "Battle of Talikota (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    },
+    {
+      "title": "Shivaji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shivaji"
+    },
+    {
+      "title": "Battle of Saraighat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "title": "Khalsa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khalsa"
+    },
+    {
+      "title": "Deccan sultanates (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Deccan_sultanates"
+    },
+    {
+      "title": "John F. Richards, The Mughal Empire (Cambridge University Press, 1993)",
+      "url": "https://openlibrary.org/search?q=The+Mughal+Empire+John+F.+Richards"
+    },
+    {
+      "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part II (Har-Anand, 1999)",
+      "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals"
+    },
+    {
+      "title": "Richard M. Eaton, India in the Persianate Age, 1000–1765 (Allen Lane, 2019)",
+      "url": "https://openlibrary.org/search?q=India+in+the+Persianate+Age"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Babur comes to Hindustan",
+      "when": "1504–1530",
+      "body": [
+        "At the start of the sixteenth century, north India was divided. The Lodi sultans ruled from Agra over the Ganga plain, the Rajput confederacy of Mewar under Rana Sanga was strong in Rajasthan, Gujarat and Malwa had their own sultans, and Bengal was ruled from Gaur. In the south, Vijayanagara was at its height under Krishnadevaraya (1509–1529), who defeated Bijapur at Raichur in 1520, while the Portuguese had seized Goa in 1510 and were trying to control the sea trade of the west coast.",
+        "In Kabul sat [[person:babur|Babur]], a Timurid prince from Fergana in Central Asia, descended from Timur on his father's side and from Chinggis Khan on his mother's. Driven out of his homeland, he had taken Kabul in 1504 and raided the Punjab several times. In 1525 he set out on [[event:first-battle-of-panipat#step-1|the march from Kabul]], encouraged, it was said, by Lodi nobles who were unhappy with [[person:ibrahim-lodi|Sultan Ibrahim Lodi]].",
+        "At Panipat, north of Delhi, Babur [[event:first-battle-of-panipat#step-2|built his line]] with carts tied together, gaps for cavalry charges, and matchlocks and cannon behind them. On 21 April 1526 Ibrahim's much larger army attacked. Babur's horsemen swept round both flanks while the guns fired into the crowded centre, and by midday [[event:first-battle-of-panipat#step-3|the battle]] was over and Ibrahim lay dead. Babur sent his son Humayun to seize the treasure of [[event:first-battle-of-panipat#step-4|Delhi and Agra]].",
+        "Many of Babur's men wanted to go home with the loot, but he decided on [[event:first-battle-of-panipat#step-5|staying in Hindustan]]. In 1527, at Khanwa near Fatehpur Sikri, he defeated Rana Sanga and his Rajput allies, and in the next two years he fought the Rajput chief of Chanderi and the Afghans of the east. When he died in Agra in December 1530, he ruled a broad band of country from Kabul to Bihar, but it was still a conquest rather than an empire.",
+        "We know Babur unusually well because he wrote his own memoirs, the Baburnama, in Chaghatai Turkish. He describes battles, gardens, friends and drinking parties, and complains about India's lack of good melons, running water and grapes, while admiring its wealth and its endless numbers of craftsmen. Few rulers of any age have left such a frank account of themselves."
+      ]
+    },
+    {
+      "title": "Humayun, Sher Shah and Hemu",
+      "when": "1530–1556",
+      "body": [
+        "Babur's son [[person:humayun|Humayun]] inherited a restless empire and quarrelsome brothers. His most dangerous rival was an Afghan noble from Bihar, Farid Khan, called [[person:sher-shah-suri|Sher Shah]], who built up power in the east. In [[event:sher-shah-suri#step-1|the race for Bengal]], Humayun reached [[event:sher-shah-suri#step-2|Gaur]] in 1538 but wasted months there, while Sher Shah cut his road home.",
+        "Sher Shah surprised the Mughal army at [[event:sher-shah-suri#step-3|Chausa]] on the Ganga in 1539, and Humayun barely escaped by swimming the river. A year later, at [[event:sher-shah-suri#step-4|Kannauj]], the Mughals were routed again. Humayun began fifteen years of [[event:sher-shah-suri#step-5|flight]], through Sindh, where his son Akbar was born at Umarkot in 1542, and on to Iran, where the Safavid Shah Tahmasp gave him shelter and troops.",
+        "[[event:sher-shah-suri#step-6|Sher Shah ruled for only five years]], but his reforms lasted for centuries. He issued a silver coin, the rupiya, of a standard weight that gave its name to today's rupee. He rebuilt the great road from Bengal to the Indus, later called the Grand Trunk Road, with rest houses and wells along it, and he had land measured so that revenue could be fixed by area and crop. He died in 1545, killed by an exploding shell while besieging the fort of Kalinjar.",
+        "His successors quarrelled, and in 1555 Humayun returned with Persian help and retook Delhi. Months later he fell down the stairs of his library and died. His son Akbar, aged thirteen, was in the Punjab with the regent Bairam Khan. The Afghan cause found a new champion in [[person:hemu|Hemu]], a Hindu trader from Rewari who had risen to command the armies of the Sur king Adil Shah.",
+        "Hemu [[event:second-battle-of-panipat#step-1|marched west]] from Bengal, took Agra and then Delhi, and crowned himself [[event:second-battle-of-panipat#step-2|Raja Vikramaditya]]. In the Mughal camp, [[event:second-battle-of-panipat#step-3|Bairam Khan's council]] chose to fight. On 5 November 1556, on the same field of Panipat, Hemu's elephants were close to victory when an arrow struck him in the eye. His army broke, and [[event:second-battle-of-panipat#step-6|Hemu was captured and killed]]. The [[event:second-battle-of-panipat|second battle of Panipat]] made the young Akbar's reign possible."
+      ]
+    },
+    {
+      "title": "Akbar builds an empire",
+      "when": "1556–1605",
+      "body": [
+        "[[person:akbar|Akbar]] took full control from Bairam Khan in 1560 and spent the next forty years expanding and organising his state. Malwa was conquered in 1561. In 1564 the Mughal army defeated Rani Durgavati of Gondwana in central India, who died fighting. Chittor fell in 1568 after a long siege, Ranthambore in 1569, Gujarat with its ports in 1572–73, and Bengal in 1576.",
+        "Akbar's great political idea was partnership with the Rajputs. In 1562 he married a daughter of Raja Bharmal of Amber, and Kachhwaha princes such as [[person:man-singh|Man Singh]] became leading generals. Rajput rulers kept their lands as Mughal officers. Not all accepted: Maharana [[person:rana-pratap|Pratap of Mewar]] refused, and in 1576 a Mughal army under Man Singh met him at [[event:battle-of-haldighati|Haldighati]]. The Mughals won [[event:battle-of-haldighati#step-4|a victory without capturing Pratap]], who carried on [[event:battle-of-haldighati#step-5|a long resistance]] in the hills and had regained much of Mewar by his death in 1597.",
+        "Akbar's officers held ranks, mansabs, that fixed their pay and the number of horsemen they kept, and were moved from province to province. His finance minister Todar Mal set land revenue by careful measurement and average yields. In 1564 Akbar abolished the jizya, the tax on non-Muslims. From 1575 he held debates at Fatehpur Sikri between Muslim scholars, Brahmins, Jains, Zoroastrians and Jesuit priests, and he came to promote sulh-i kul, 'peace with all'. Historians still discuss how far this was faith and how far it was policy.",
+        "The court became a centre of learning in Persian and Indian languages. The Mahabharata and Ramayana were translated into Persian with rich paintings, Abul Fazl wrote the official history, the Akbarnama, and the musician Tansen sang at court. In the same years Tulsidas, writing in Awadhi, composed the Ramcharitmanas, which would reach millions of homes in the north.",
+        "The empire kept growing: Kashmir in 1586, Sindh in 1591, Kandahar in 1595. In the Deccan the Mughals attacked Ahmadnagar, which was defended in 1595 by the regent [[person:chand-bibi|Chand Bibi]]; it fell in 1600, and the fortress of Asirgarh in 1601. When Akbar died in 1605, his empire stretched from Kabul to Bengal and from Kashmir to the Godavari, with perhaps a hundred million people."
+      ]
+    },
+    {
+      "title": "The south after Talikota",
+      "when": "1565–1650",
+      "body": [
+        "In the Deccan, Vijayanagara under its regent [[person:aliya-rama-raya|Aliya Rama Raya]] had played the five sultanates of the Deccan against each other. In 1564 four of them, Bijapur, Ahmadnagar, Golconda and Bidar, formed [[event:battle-of-talikota#step-1|an alliance of rivals]]. In January 1565 they met the Vijayanagara army near the Krishna river in [[event:battle-of-talikota#step-3|the battle]] usually named after Talikota.",
+        "Rama Raya was captured and beheaded, and the Vijayanagara army broke. The royal family made [[event:battle-of-talikota#step-4|flight from the capital]] with as much treasure as elephants could carry, and for months the great city at Hampi was plundered and burned. [[event:battle-of-talikota#step-5|The sack of Vijayanagara]] left the ruins we visit today. Yet the victors soon fell out, [[event:battle-of-talikota#step-6|the alliance broke up]], and the Vijayanagara kingdom survived under the Aravidu dynasty at Penukonda, Chandragiri and Vellore.",
+        "Power in the south passed increasingly to the nayakas, governors of Vijayanagara who became kings in their own right: at Madurai, where Tirumala Nayaka built his palace; at Thanjavur, a home of Telugu and Sanskrit music and literature; at Gingee; and at Keladi in coastal Karnataka. In 1610 Raja Wodeyar of Mysore took Srirangapatna, beginning the rise of Mysore.",
+        "The Deccan sultanates flourished as centres of art. Golconda's Qutb Shahi kings founded Hyderabad in 1591 with the Charminar at its heart and grew rich on diamonds and cloth; their court used both Persian and Telugu. Bijapur's Adil Shahi rulers built the Gol Gumbaz, one of the largest domes in the world, and patronised Dakhni poetry. In Ahmadnagar, the Ethiopian-born regent Malik Ambar fought the Mughals for twenty years with light Maratha cavalry and reformed land revenue.",
+        "On the western coast, the Zamorin of Calicut and his naval commanders, the Kunjali Marakkars, fought the Portuguese for a century. In Kerala and Tamil Nadu, Portuguese, then Dutch and Danish traders built forts, while Jesuits such as Roberto de Nobili in Madurai learned Tamil and Sanskrit. The south's history in these years was its own, and the Mughals would only reach deep into it in the next generation."
+      ]
+    },
+    {
+      "title": "Jahangir, Shah Jahan and the age of splendour",
+      "when": "1605–1658",
+      "body": [
+        "[[person:jahangir|Jahangir]] (1605–1627) loved nature, painting and justice, and hung a golden chain of bells at Agra that anyone could ring to reach him. His wife Nur Jahan, a skilled shot, designer and businesswoman, shared his power. In 1606 Jahangir had the Sikh Guru Arjan executed, which turned the Sikh community towards armed self-defence under Guru Hargobind.",
+        "European trade grew under the Mughals. The English East India Company, [[event:east-india-company-chartered#step-1|chartered in London in 1600]], first sailed for the spice islands of Southeast Asia but soon came to India. After [[event:east-india-company-chartered#step-3|William Hawkins visited Surat and Agra]], the English won a naval fight at Swally near Surat and [[event:east-india-company-chartered#step-4|opened their first factory]] there in 1613. From 1615 [[event:east-india-company-chartered#step-5|Sir Thomas Roe served as ambassador at Jahangir's court]]. Within a generation the Company's main business shifted [[event:east-india-company-chartered#step-6|from spices to Indian cloth]].",
+        "[[person:shah-jahan|Shah Jahan]] (1628–1658) ruled at the height of Mughal splendour. When his wife [[person:mumtaz-mahal|Mumtaz Mahal]] died in childbirth in 1631, he chose [[event:taj-mahal#step-1|a site on the Yamuna at Agra]] for her tomb. [[event:taj-mahal|The Taj Mahal]] took over twenty years, with [[event:taj-mahal#step-3|marble from Makrana and builders from across the empire]], [[event:taj-mahal#step-4|inlay of precious stones and verses from the Quran]] in black marble. He also built Shahjahanabad in Delhi, with its Red Fort and Jama Masjid, finished in 1648, and sat on the jewelled Peacock Throne.",
+        "Splendour had costs. Wars in the Deccan and in Central Asia were expensive, and in 1649 the Safavids of Iran took Kandahar from the Mughals for good. Peasants paid heavy revenue, and a terrible famine struck Gujarat and the Deccan in 1630–32. Visitors such as the French traveller François Bernier described both the wealth of the court and the poverty of many villages.",
+        "In 1657 Shah Jahan fell ill, and his four sons went to war over the throne. Dara Shikoh, the eldest, was a scholar who translated the Upanishads into Persian; Aurangzeb was a hard soldier and a strict Sunni. Aurangzeb defeated Dara, had him executed in 1659, and kept his father confined in Agra fort, where Shah Jahan spent [[event:taj-mahal#step-7|his last years]] looking out at the Taj until his death in 1666."
+      ]
+    },
+    {
+      "title": "Aurangzeb, the Marathas and the Ahoms",
+      "when": "1658–1689",
+      "body": [
+        "[[person:aurangzeb|Aurangzeb]] ruled for nearly fifty years and pushed the empire to its greatest size, but his reign also saw the rise of powers that would break it. The most important was in Maharashtra. [[person:shivaji|Shivaji]], son of a Bijapur commander, began taking hill forts around Pune in the 1640s. In 1659 he killed the Bijapur general Afzal Khan at Pratapgad, in 1663 he raided the Mughal governor Shaista Khan in Pune by night, and in 1664 he sacked the Mughal port of Surat.",
+        "In 1665 the Mughal general Jai Singh forced Shivaji to sign the treaty of Purandar and visit Agra, where Aurangzeb placed him under watch; in 1666 he escaped, the story goes, hidden in baskets of sweets. Back in the Deccan he won back his forts, and in 1674 he had himself crowned at Raigad. [[event:coronation-of-shivaji#step-1|Why a coronation?]] It gave him equal standing with the sultans and the Mughals. [[event:coronation-of-shivaji#step-3|The ceremonies]] were led by the Varanasi scholar Gaga Bhatt, and [[event:coronation-of-shivaji#step-4|an English envoy, Henry Oxenden, watched]].",
+        "Shivaji began [[event:coronation-of-shivaji#step-5|a new era with new coins and a court using Marathi]] in place of Persian. In 1677 [[event:coronation-of-shivaji#step-7|his southern campaign]] took Gingee and Vellore in the Tamil country. He [[event:coronation-of-shivaji#step-9|died at Raigad]] in 1680. His son Sambhaji fought on until he was captured and executed by Aurangzeb in 1689.",
+        "In the far northeast, the Ahom kingdom of Assam had resisted Mughal advances for decades. Mir Jumla, Aurangzeb's governor of Bengal, invaded in 1662 and captured the Ahom capital, but his army was wasted by disease. Soon [[event:battle-of-saraighat#step-1|the Ahoms took back Guwahati]], and in 1671 the Ahom general [[person:lachit-borphukan|Lachit Borphukan]], [[event:battle-of-saraighat#step-3|having prepared the defence]] of the Brahmaputra, won [[event:battle-of-saraighat#step-6|the battle on the river]] at [[event:battle-of-saraighat|Saraighat]] against a Mughal fleet under Ram Singh of Amber.",
+        "Aurangzeb's religious policies hardened over time. In 1675 the ninth Sikh Guru, [[person:guru-tegh-bahadur|Tegh Bahadur]], was executed in Delhi; in 1679 the jizya was brought back; and some temples were destroyed, while others received grants. Jats near Agra, Satnamis in Haryana and Bundelas under Chhatrasal rose against Mughal officers. Historians debate how far religion and how far revenue and politics drove these conflicts."
+      ]
+    },
+    {
+      "title": "The Khalsa, the Deccan wars and the end of an age",
+      "when": "1689–1707",
+      "body": [
+        "In the Punjab hills the tenth Sikh Guru, [[person:guru-gobind-singh|Gobind Singh]], son of Tegh Bahadur, reshaped his community. On Baisakhi day in 1699 he gathered Sikhs at Anandpur and, according to Sikh tradition, [[event:founding-of-the-khalsa#step-2|called for a head]]. Five men came forward one after another; he initiated them with [[event:founding-of-the-khalsa#step-3|a new rite]] of sweetened water stirred with a double-edged sword, and then received initiation from them. This was [[event:founding-of-the-khalsa|the founding of the Khalsa]].",
+        "The Khalsa took [[event:founding-of-the-khalsa#step-4|a new discipline]]: uncut hair, the name Singh for men and Kaur for women, and loyalty directly to the Guru instead of to local agents. [[event:founding-of-the-khalsa#step-6|The hill rajas]] and Mughal officers saw a threat. After a long [[event:founding-of-the-khalsa#step-7|siege, Anandpur was lost]] in 1704–05, and the Guru's four sons were killed, two in battle and two, still children, executed at Sirhind. The Guru went south and died at Nanded in 1708.",
+        "Aurangzeb himself had gone to the Deccan in 1681 and never returned north. He conquered Bijapur in 1686 and Golconda in 1687, bringing the Mughal empire to its widest extent, reaching south to the Kaveri. But the Marathas would not be conquered. Shivaji's younger son Rajaram held out at Gingee in the Tamil country until 1698, and after his death in 1700 his widow [[person:tarabai|Tarabai]] led the resistance, with Maratha horsemen raiding deep into Mughal lands.",
+        "Along the coasts, European companies grew stronger. The English had built Fort St George at Madras in 1639–40, received Bombay from the English king in 1668, and settled at Calcutta in 1690, making [[event:east-india-company-chartered#step-7|Madras, Bombay and Calcutta]] the seeds of later cities. The Dutch held Cochin and much of the spice trade, and the French founded Pondicherry in 1674. Indian merchants such as Virji Vora of Surat were among the richest people in the world.",
+        "When Aurangzeb died at Ahmednagar in March 1707, aged eighty-eight, he left a vast empire whose treasury was drained by twenty-five years of Deccan war, whose nobles competed for too few lands, and whose rivals, Marathas, Sikhs, Jats, Rajputs and Ahoms, had grown confident. The next chapter tells how the empire broke into regional states, and how a trading company from England learned to play their game."
+      ]
+    }
   ]
 }
