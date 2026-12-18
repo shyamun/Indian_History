@@ -5,6 +5,7 @@ import { renderAbout } from './about.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
 import { renderEvent } from './event.js';
+import { renderEventList } from './events.js';
 import { initGlossary, renderGlossaryList } from './glossary.js';
 import { renderPeopleList, renderPerson } from './person.js';
 import { renderRegion } from './region.js';
@@ -70,7 +71,7 @@ function showView(name) {
   state.view = name;
   document.body.dataset.view = name;
   document.querySelectorAll('main > .view').forEach((v) => { v.hidden = v.dataset.view !== name; });
-  const navName = ['chapter', 'event', 'region', 'state', 'person'].includes(name) ? 'chapters' : name;
+  const navName = name === 'event' ? 'events' : ['chapter', 'region', 'state', 'person'].includes(name) ? 'chapters' : name;
   document.querySelectorAll('.topnav a, .bottomnav a').forEach((a) => {
     const on = a.dataset.view === navName;
     a.classList.toggle('active', on);
@@ -98,12 +99,16 @@ function route() {
     document.title = `${t('ui.nav.chapters')} · Itihāsa`;
   } else if (view === 'chapter') {
     showView('chapter');
-    const ch = renderChapter($('view-chapter'), parts[1]);
+    const ch = renderChapter($('view-chapter'), parts[1], parts[2]);
     remember('chapter', ch.id);
     document.title = `${chapterField(ch, 'title').text} · Itihāsa`;
+  } else if (view === 'events') {
+    showView('events');
+    renderEventList($('view-events'), params);
+    document.title = `${t('ui.nav.events')} · Itihāsa`;
   } else if (view === 'event') {
     showView('event');
-    renderEvent($('view-event'), parts[1]).then((title) => {
+    renderEvent($('view-event'), parts[1], parts[2]).then((title) => {
       if (title) remember('event', parts[1]);
       if (title && state.view === 'event') document.title = `${title} · Itihāsa`;
     });

@@ -15,9 +15,9 @@ function miniReport(type, where) {
   return `<button type="button" class="mini-report" data-report="${type}" data-where="${esc(where)}" title="${esc(t('ui.report.button'))}">${REPORT_ICON}<span>${esc(t('ui.report.short'))}</span></button>`;
 }
 
-function section(title, body, where) {
+function section(title, body, where, anchor) {
   if (!body) return '';
-  return `<h2>${esc(title)} ${miniReport('claim', where)}</h2>${body}`;
+  return `<h2${anchor ? ` id="${anchor}"` : ''}>${esc(title)} ${miniReport('claim', where)}</h2>${body}`;
 }
 
 function sourceList(sources, tr) {
@@ -101,8 +101,8 @@ function renderFull(el, entry, ch, ev, tr) {
   const at = (part) => `${t('ui.event.kicker')} · ${ev.title} · ${part}`;
 
   const story = f('story');
-  const storyHtml = (story.v || []).map((s) => `
-      <div class="story-step">
+  const storyHtml = (story.v || []).map((s, i) => `
+      <div class="story-step" id="step-${i + 1}">
         <h3>${s.when ? `<span class="when">${esc(s.when)}</span> ` : ''}${txt(s.heading, story.tr)} ${miniReport('story', at(s.heading))}</h3>
         ${(s.text || []).map((p) => `<p>${txt(p, story.tr)}</p>`).join('')}
       </div>`).join('');
@@ -148,12 +148,12 @@ function renderFull(el, entry, ch, ev, tr) {
             ${pageTools('event', entry.id)}
           </div>
           ${section(t('ui.chapter.inBrief'), `<p>${txt(f('summary').v, f('summary').tr)}</p>`, at(t('ui.chapter.inBrief')))}
-          ${section(t('ui.event.background'), paras('background'), at(t('ui.event.background')))}
-          ${storyHtml ? `<h2>${esc(t('ui.event.story'))}</h2>${storyHtml}` : ''}
-          ${section(t('ui.chapter.people'), peopleHtml && `<ul class="item-list">${peopleHtml}</ul>`, at(t('ui.chapter.people')))}
-          ${section(t('ui.event.aftermath'), paras('aftermath'), at(t('ui.event.aftermath')))}
-          ${acrossHtml ? `<h2>${esc(t('ui.event.across'))}</h2>${acrossHtml}` : ''}
-          ${section(t('ui.chapter.howWeKnow'), howHtml && `<ul class="item-list">${howHtml}</ul>`, at(t('ui.chapter.howWeKnow')))}
+          ${section(t('ui.event.background'), paras('background'), at(t('ui.event.background')), 'background')}
+          ${storyHtml ? `<h2 id="story">${esc(t('ui.event.story'))}</h2>${storyHtml}` : ''}
+          ${section(t('ui.chapter.people'), peopleHtml && `<ul class="item-list">${peopleHtml}</ul>`, at(t('ui.chapter.people')), 'people')}
+          ${section(t('ui.event.aftermath'), paras('aftermath'), at(t('ui.event.aftermath')), 'aftermath')}
+          ${acrossHtml ? `<h2 id="across">${esc(t('ui.event.across'))}</h2>${acrossHtml}` : ''}
+          ${section(t('ui.chapter.howWeKnow'), howHtml && `<ul class="item-list">${howHtml}</ul>`, at(t('ui.chapter.howWeKnow')), 'how')}
           ${section(t('ui.chapter.debates'), debatesHtml && `<ul class="item-list">${debatesHtml}</ul>`, at(t('ui.chapter.debates')))}
           ${section(t('ui.event.timeline'), tlHtml && `<ul class="item-list">${tlHtml}</ul>`, at(t('ui.event.timeline')))}
           ${section(t('ui.chapter.goSee'), goSeeHtml && `<ul class="item-list">${goSeeHtml}</ul>`, at(t('ui.chapter.goSee')))}
@@ -180,7 +180,17 @@ function renderFull(el, entry, ch, ev, tr) {
 // Renders the page and returns its title (for document.title), or null for an unknown id.
 let renderCount = 0;
 
-export async function renderEvent(el, id) {
+// Opens a part of the page (#/event/<id>/step-3, …/aftermath) and highlights it for a moment.
+function openPart(el, part) {
+  if (!part) return;
+  const target = el.querySelector(`[id="${part.replace(/[^a-z0-9-]/g, '')}"]`);
+  if (!target) return;
+  target.classList.add('part-target');
+  requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+  setTimeout(() => target.classList.remove('part-target'), 2600);
+}
+
+export async function renderEvent(el, id, part) {
   const mine = ++renderCount;
   const entry = eventById(id);
   if (!entry) {
@@ -203,5 +213,7 @@ export async function renderEvent(el, id) {
     return plainText(entry.title);
   }
   if (mine !== renderCount) return null; // another page was opened while this one loaded
-  return renderFull(el, entry, ch, data.en, data.tr);
+  const title = renderFull(el, entry, ch, data.en, data.tr);
+  openPart(el, part);
+  return title;
 }

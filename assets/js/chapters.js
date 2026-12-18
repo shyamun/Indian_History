@@ -1,7 +1,7 @@
 // The chapter list and the chapter pages, with sources beside every chapter.
 import { CONFIG } from './config.js';
-import { chapterById, chapters, neighbourChapter, personFor, place } from './data.js';
-import { chapterField, chapterTr, fmtSpan, fmtYear, getLang, placeLabel, regionName, t, localText, trHtml, trText } from './i18n.js';
+import { chapterById, chapters, eventById, eventsOfChapter, neighbourChapter, personFor, place } from './data.js';
+import { chapterField, chapterTr, eventTitle, fmtSpan, fmtYear, getLang, placeLabel, plainText, regionName, t, localText, trHtml, trText } from './i18n.js';
 import { applyGlossary } from './glossary.js';
 import { pageTools, readerHome } from './reader.js';
 import { personLink } from './person.js';
@@ -63,7 +63,41 @@ function section(title, body, where) {
   return `<h2>${esc(title)} ${miniReport('claim', where)}</h2>${body}`;
 }
 
-export function renderChapter(el, id) {
+// The event ids linked in some text ([[event:id|…]] or [[event:id#part|…]]), in order, without repeats.
+function linkedEvents(texts) {
+  const ids = [];
+  for (const text of texts) {
+    for (const m of String(text || '').matchAll(/\[\[event:([a-z0-9-]+)/g)) if (!ids.includes(m[1])) ids.push(m[1]);
+  }
+  return ids;
+}
+
+function eventItem(e) {
+  const when = getLang() === 'en' ? e.when : fmtYear(e.y);
+  return `<li><span class="when">${esc(when)}</span><a href="#/event/${e.id}">${esc(eventTitle(e))}</a></li>`;
+}
+
+// Page links: ← Previous · 1 2 3 … · Next →
+function pager(ch, n, total, pages, where) {
+  const href = (k) => `#/chapter/${ch.id}${k > 1 ? `/${k}` : ''}`;
+  const nums = pages.map((p, i) => {
+    const k = i + 1;
+    return k === n
+      ? `<span class="pager-num current" aria-current="page" title="${esc(p.title)}">${k}</span>`
+      : `<a class="pager-num" href="${href(k)}" title="${esc(p.title)}">${k}</a>`;
+  }).join('');
+  return `
+    <nav class="pager pager-${where}" aria-label="${esc(t('ui.chapter.pages'))}">
+      ${n > 1 ? `<a class="ghost-btn pager-prev" href="${href(n - 1)}" rel="prev">← ${esc(t('ui.chapter.prevPage'))}</a>` : '<span class="pager-prev"></span>'}
+      <span class="pager-nums">${nums}</span>
+      <span class="pager-status">${esc(t('ui.chapter.page', { n, total }))}</span>
+      ${n < total ? `<a class="ghost-btn pager-next" href="${href(n + 1)}" rel="next">${esc(t('ui.chapter.nextPage'))} →</a>` : '<span class="pager-next"></span>'}
+    </nav>`;
+}
+
+// Chapters are read page by page (#/chapter/ch11/3):
+//   1 overview · 2…k story pages (the chapter's "pages") · across the regions · people, evidence and reading.
+export function renderChapter(el, id, pageArg) {
   const ch = chapterById(id) || chapters()[1];
   const en = getLang() === 'en';
   const title = chapterField(ch, 'title');
@@ -108,6 +142,51 @@ export function renderChapter(el, id) {
     return `<li><span class="name">${esc(x.name || g.name)}</span>: ${trHtml(g.text, x.text)}${g.place ? ` <a class="hint" href="#/map?year=${mapYear(ch)}&place=${esc(g.place)}">${esc(t('ui.chapter.onMap'))}</a>` : ''}</li>`;
   }).join('');
 
+  // ----- The pages -----
+  const chEvents = eventsOfChapter(ch.id).slice().sort((a, b) => a.y - b.y);
+  const trPages = tr.pages || [];
+  const story = (ch.pages || []).map((p, i) => {
+    const x = trPages[i] || {};
+    const ptitle = trText(p.title, x.title);
+    const body = (p.body || []).map((para, j) => `<p>${trHtml(para, (x.body || [])[j])}</p>`).join('');
+    const onPage = linkedEvents(p.body).map(eventById).filter(Boolean);
+    return {
+      title: plainText(ptitle.text),
+      when: x.when || p.when || '',
+      html: `
+        <h2 class="story-page-title">${localText(ptitle.text, ptitle.translated)} ${miniReport('story', at(p.title))}</h2>
+        ${p.when ? `<p class="span">${esc(x.when || p.when)}</p>` : ''}
+        <div class="story-page">${body}</div>
+        ${onPage.length ? `<aside class="events-on-page"><h3>${esc(t('ui.chapter.eventsOnPage'))}</h3><ul class="item-list">${onPage.map(eventItem).join('')}</ul></aside>` : ''}`
+    };
+  });
+  const pages = [{ title: t('ui.chapter.overview'), html: '' }, ...story,
+    { title: t('ui.chapter.acrossRegions'), html: '' }, { title: t('ui.chapter.notesPage'), html: '' }];
+  const total = pages.length;
+  let n = parseInt(pageArg, 10);
+  if (!(n >= 1 && n <= total)) n = 1;
+  const toc = pages.map((p, i) => `<li>${i + 1 === 1 ? `<strong>${esc(p.title)}</strong>` : `<a href="#/chapter/${ch.id}/${i + 1}">${esc(p.title)}</a>`}${p.when ? ` <span class="hint">${esc(p.when)}</span>` : ''}</li>`).join('');
+  pages[0].html = `
+    ${section(t('ui.chapter.inBrief'), `<p>${localText(summary.text, summary.translated)}</p>`, at(t('ui.chapter.inBrief')))}
+    ${section(t('ui.chapter.bigPicture'), bigPicture, at(t('ui.chapter.bigPicture')))}
+    <h2>${esc(t('ui.chapter.pages'))}</h2>
+    <ol class="page-toc">${toc}</ol>
+    ${story.length ? '' : `<p class="notice">${esc(t('ui.chapter.morePagesSoon'))}</p>`}
+    ${chEvents.length ? `<h2>${esc(t('ui.chapter.eventsInChapter'))}</h2><ul class="item-list">${chEvents.map(eventItem).join('')}</ul>` : ''}`;
+  pages[total - 2].html = `
+    ${section(t('ui.chapter.regions'), regionsHtml, at(t('ui.chapter.regions')))}
+    ${section(t('ui.chapter.turningPoints'), `<ul class="item-list">${tps}</ul>`, at(t('ui.chapter.turningPoints')))}
+    ${recent ? section(t('ui.chapter.recent'), `<ul class="item-list">${recent}</ul>`, at(t('ui.chapter.recent'))) : ''}`;
+  pages[total - 1].html = `
+    ${section(t('ui.chapter.people'), `<ul class="item-list">${people}</ul>`, at(t('ui.chapter.people')))}
+    ${section(t('ui.chapter.howWeKnow'), `<ul class="item-list">${how}</ul>`, at(t('ui.chapter.howWeKnow')))}
+    ${debates ? section(t('ui.chapter.debates'), `<ul class="item-list">${debates}</ul>`, at(t('ui.chapter.debates'))) : ''}
+    ${connections ? section(t('ui.chapter.world'), `<ul class="item-list">${connections}</ul>`, at(t('ui.chapter.world'))) : ''}
+    ${section(t('ui.chapter.readNext'), `<ul class="item-list">${readNext}</ul>`, at(t('ui.chapter.readNext')))}
+    ${section(t('ui.chapter.goSee'), `<ul class="item-list">${goSee}</ul>`, at(t('ui.chapter.goSee')))}`;
+  const page = pages[n - 1];
+  const nextPage = n < total ? pages[n] : null;
+
   el.innerHTML = `
     <div class="page">
       <div class="chapter-layout">
@@ -116,32 +195,25 @@ export function renderChapter(el, id) {
           <p class="kicker">${esc(label)} <span class="status-chip">${esc(t('ui.draft'))}</span>${Object.keys(tr).length ? ` <span class="status-chip">${esc(t('ui.draftTranslation'))}</span>` : ''}</p>
           <h1>${localText(title.text, title.translated)}</h1>
           <p class="span">${esc(fmtSpan(ch))}</p>
-          <p class="one-line">${localText(oneLine.text, oneLine.translated)}</p>
-          <div class="notice">${esc(t('ui.chapter.notVerified'))}</div>
+          ${n === 1 ? `<p class="one-line">${localText(oneLine.text, oneLine.translated)}</p>
+          <div class="notice">${esc(t('ui.chapter.notVerified'))}</div>` : ''}
           <details class="sources-inline">
             <summary>${esc(t('ui.chapter.sourcesCount', { n: ch.sources.length }))}</summary>
             <ol>${sourceList(ch)}</ol>
           </details>
           <div class="btn-row">
             <a class="primary-btn" href="#/map?year=${mapYear(ch)}">${esc(t('ui.chapter.showOnMap'))}</a>
-            <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(at(t('ui.chapter.whole')))}">${esc(t('ui.report.button'))}</button>
+            <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(at(`${t('ui.chapter.page', { n, total })} · ${page.title}`))}">${esc(t('ui.report.button'))}</button>
             ${pageTools('chapter', ch.id)}
           </div>
-          ${section(t('ui.chapter.inBrief'), `<p>${localText(summary.text, summary.translated)}</p>`, at(t('ui.chapter.inBrief')))}
-          ${section(t('ui.chapter.bigPicture'), bigPicture, at(t('ui.chapter.bigPicture')))}
-          ${section(t('ui.chapter.regions'), regionsHtml, at(t('ui.chapter.regions')))}
-          ${section(t('ui.chapter.turningPoints'), `<ul class="item-list">${tps}</ul>`, at(t('ui.chapter.turningPoints')))}
-          ${recent ? section(t('ui.chapter.recent'), `<ul class="item-list">${recent}</ul>`, at(t('ui.chapter.recent'))) : ''}
-          ${section(t('ui.chapter.people'), `<ul class="item-list">${people}</ul>`, at(t('ui.chapter.people')))}
-          ${section(t('ui.chapter.howWeKnow'), `<ul class="item-list">${how}</ul>`, at(t('ui.chapter.howWeKnow')))}
-          ${debates ? section(t('ui.chapter.debates'), `<ul class="item-list">${debates}</ul>`, at(t('ui.chapter.debates'))) : ''}
-          ${connections ? section(t('ui.chapter.world'), `<ul class="item-list">${connections}</ul>`, at(t('ui.chapter.world'))) : ''}
-          ${section(t('ui.chapter.readNext'), `<ul class="item-list">${readNext}</ul>`, at(t('ui.chapter.readNext')))}
-          ${section(t('ui.chapter.goSee'), `<ul class="item-list">${goSee}</ul>`, at(t('ui.chapter.goSee')))}
-          <nav class="chapter-nav">
+          ${pager(ch, n, total, pages, 'top')}
+          <div class="chapter-page" data-page="${n}">${page.html}</div>
+          ${nextPage ? `<p class="continue"><a class="primary-btn" href="#/chapter/${ch.id}/${n + 1}">${esc(t('ui.chapter.continue', { title: nextPage.title }))} →</a></p>` : ''}
+          ${pager(ch, n, total, pages, 'bottom')}
+          ${n === total ? `<nav class="chapter-nav">
             ${prev ? `<a class="ghost-btn" href="#/chapter/${prev.id}">← ${esc(chapterField(prev, 'title').text)}</a>` : '<span></span>'}
             ${next ? `<a class="ghost-btn" href="#/chapter/${next.id}">${esc(chapterField(next, 'title').text)} →</a>` : ''}
-          </nav>
+          </nav>` : ''}
         </article>
         <aside class="sources-box" aria-labelledby="sources-title">
           <h2 id="sources-title">${esc(t('ui.chapter.sources'))}</h2>
@@ -150,6 +222,8 @@ export function renderChapter(el, id) {
             <button type="button" class="ghost-btn" data-report="claim" data-where="${esc(at(t('ui.chapter.sources')))}">${esc(t('ui.chapter.reportSource'))}</button>
             <a class="ghost-btn" href="#/map?year=${mapYear(ch)}">${esc(t('ui.chapter.showOnMap'))}</a>
           </div>
+          <h3 class="toc-title">${esc(t('ui.chapter.pages'))}</h3>
+          <ol class="page-toc side">${pages.map((p, i) => `<li>${i + 1 === n ? `<strong>${esc(p.title)}</strong>` : `<a href="#/chapter/${ch.id}${i ? `/${i + 1}` : ''}">${esc(p.title)}</a>`}</li>`).join('')}</ol>
           <p class="hint">${esc(t('ui.chapter.sourcesNote'))}</p>
         </aside>
       </div>

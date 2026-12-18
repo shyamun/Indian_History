@@ -35,7 +35,9 @@
       "map": "Map",
       "chapters": "Chapters",
       "timeline": "Timeline",
-      "about": "About"
+      "about": "About",
+      "events": "Events",
+      "eventsLong": "Specific events"
     },
     "layout": {
       "label": "View",
@@ -127,7 +129,18 @@
       "source": "source",
       "onMap": "on the map",
       "reportSource": "Report a source problem",
-      "sourcesNote": "Sources are listed so that every chapter can be checked. Most links go to Wikipedia as a starting point; the books under 'Read next' go deeper."
+      "sourcesNote": "Sources are listed so that every chapter can be checked. Most links go to Wikipedia as a starting point; the books under 'Read next' go deeper.",
+      "page": "Page {n} of {total}",
+      "prevPage": "Previous page",
+      "nextPage": "Next page",
+      "pages": "Pages in this chapter",
+      "overview": "Overview",
+      "acrossRegions": "Across the regions",
+      "notesPage": "People, evidence and reading",
+      "eventsOnPage": "Events on this page",
+      "eventsInChapter": "Events in this chapter",
+      "morePagesSoon": "The longer story pages of this chapter are still being written. Meanwhile, read its events.",
+      "continue": "Next: {title}"
     },
     "event": {
       "kicker": "Event",
@@ -338,6 +351,19 @@
       "saveAll": "Keep every chapter offline",
       "savingAll": "Saving the chapters…",
       "savedAll": "All chapters are kept on this device."
+    },
+    "events": {
+      "title": "Specific events, in time order",
+      "intro": "Every event in the chapters has its own page with the full story. Pick an era or a region, or type a word.",
+      "era": "Era",
+      "region": "Region",
+      "allEras": "All eras",
+      "allRegions": "All regions",
+      "filter": "Find an event",
+      "count": "{n} events",
+      "countOf": "{n} of {total} events",
+      "read": "Read the full story",
+      "none": "No events match. Try another era, region or word."
     }
   }
 }
