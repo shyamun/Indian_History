@@ -1,7 +1,7 @@
 # Pending work: read this first
 
 Hand-off for the next person or Claude session (for example Claude Duet) continuing Itihāsa.
-Last updated: 18 December 2026 (afternoon). Working branch: `v0.2-session-14`. Update the "Where things stand" and progress tables at the end of every session.
+Last updated: 18 December 2026 (evening). Working branch: `v0.2-session-14`. Update the "Where things stand" and progress tables at the end of every session.
 
 ## 1. What the owner wants now (18 December 2026)
 
@@ -24,9 +24,9 @@ Last updated: 18 December 2026 (afternoon). Working branch: `v0.2-session-14`. U
 
 **Chapter pages in English: done for all 13 chapters** (18 December 2026). Every chapter now has 7 story pages (chapter 12 has 8), about 37,000 words in all, so each chapter shows 10 pages (11 for chapter 12) with pagination. Every event of every chapter is linked from the story text, with subtopic links (`#step-N`) and person links. Each chapter also gained 3–4 book sources.
 
-Chapter pages in the other languages: **not started.** Until a page is translated, the app shows the English paragraph with a small "English" label, so nothing breaks.
+Chapter pages in the other languages: **done for all 13 chapters in Hindi, Kannada, Tamil, Telugu and Malayalam** (18 December 2026). Same pages, paragraphs and links as the English; machine-drafted, not yet read by native speakers.
 
-Event translations (of 110 events): Hindi 110, Kannada 110, Tamil 52, Telugu 48, Malayalam 48. Continue Tamil, Telugu and Malayalam from the first event without a file in `content/i18n/<lang>/events/`.
+Event translations (of 110 events): **all 110 in Hindi, Kannada, Tamil, Telugu and Malayalam** (18 December 2026). Teasers, people and search indexes rebuilt; `check_content.py` reports 0 errors.
 
 ## 3. How the new pieces work (now in `v0.2-session-14`)
 
@@ -62,9 +62,9 @@ For each chapter without `pages`, write 6–8 story pages of 400–650 words eac
 
 Suggested order (one chapter per sitting): ch01, ch08, ch06, ch07, ch09, ch12, ch02, ch03, ch04, ch05, ch10, ch00.
 
-### B. Translate the chapter pages
+### B. Translate the chapter pages: DONE
 
-**This is now the biggest job.** For each chapter, add `"pages"` to `content/i18n/<lang>/chapters/chNN.json` for `hi`, `kn`, `ta`, `te`, `ml`: the same number of pages and paragraphs, in the same order. Keep every `[[event:…]]` and `[[person:…]]` link, translating only the words after `|`. Use the glossary terms and era formats already in `content/i18n/glossary.json`. Natural, school-textbook language; not word for word.
+All 13 chapters in all five languages (18 December 2026). The notes below stay as the rules for any later change. For each chapter, add `"pages"` to `content/i18n/<lang>/chapters/chNN.json` for `hi`, `kn`, `ta`, `te`, `ml`: the same number of pages and paragraphs, in the same order. Keep every `[[event:…]]` and `[[person:…]]` link, translating only the words after `|`. Use the glossary terms and era formats already in `content/i18n/glossary.json`. Natural, school-textbook language; not word for word.
 
 ```json
 "pages": [
@@ -78,7 +78,9 @@ Suggested order (one chapter per sitting): ch01, ch08, ch06, ch07, ch09, ch12, c
 - Keep years, numbers and names the same as the English; write years in the language's own era words (see the `era` entries in `content/i18n/<lang>.json`).
 - After each commit run `python3 tools/check_content.py`: it reports a page or paragraph count that does not match the English, and a link that points nowhere.
 
-### C. Finish the event translations
+### C. Finish the event translations: DONE
+
+All 110 events in all five languages (18 December 2026).
 
 Tamil, Telugu and Malayalam for the remaining batch 2 events (and anything missing in Hindi and Kannada). Same structure as the English file. Then run `python3 tools/build_event_teasers.py` and `python3 tools/build_search.py`.
 
@@ -100,19 +102,19 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 
 | Chapter | English pages | hi | kn | ta | te | ml |
 |---|---|---|---|---|---|---|
-| ch00 Prologue | ✔ (7 pages) | ✘ | ✔ | ✘ | ✘ | ✘ |
-| ch01 Mauryan empire | ✔ (7 pages) | ✘ | ✔ | ✘ | ✘ | ✘ |
-| ch02 Many kingdoms | ✔ (7 pages) | ✘ | ✔ | ✘ | ✘ | ✘ |
-| ch03 Gupta age | ✔ (7 pages) | ✘ | ✔ | ✘ | ✘ | ✘ |
-| ch04 Harsha, Chalukyas, Pallavas | ✔ (7 pages) | ✘ | ✔ | ✘ | ✘ | ✘ |
-| ch05 Contest for Kannauj | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch06 Cholas, Rajputs, raids | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch07 Sultanates, southern empires | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch08 Mughals and rivals | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch09 Long 18th century | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch10 Company rule | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch11 Raj and freedom struggle | ✔ (7 pages, model) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch12 Independent South Asia | ✔ (8 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch00 Prologue | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch01 Mauryan empire | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch02 Many kingdoms | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch03 Gupta age | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch04 Harsha, Chalukyas, Pallavas | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch05 Contest for Kannauj | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch06 Cholas, Rajputs, raids | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch07 Sultanates, southern empires | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch08 Mughals and rivals | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch09 Long 18th century | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch10 Company rule | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch11 Raj and freedom struggle | ✔ (7 pages, model) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ch12 Independent South Asia | ✔ (8 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ### App changes
 
@@ -121,6 +123,16 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 - [x] Subtopic links (`#step-N`, `#background`, …) and person links in text
 - [x] Event teasers file and script
 - [x] check_content.py checks the new pages and links
+
+### What is still open (needs the owner or a machine with a browser)
+
+- Native-speaker review of all translations (they are drafts).
+- Browser tests at 1440×900 and 390×844 in all six languages (no browser could be installed in the session that did the translations).
+- Check every source link (`tools/check_links.py`) and replace broken ones; all event sources are marked unverified.
+- Places named in events but missing from `data/places.json` (for example Pokhran, Kargil, Tawang, Jaffna, Kushinagar, Samarkand) so they can show on the map.
+- Changes.md open items: sources in the reader's language, FormSubmit inbox activation (owner only), Indic rendering on a real phone and on Windows.
+- English `treaty-of-yandabo`: in the last story section the two paragraphs seem out of order (Scott is named before he is introduced).
+- PR #5 and PR #6 are already merged into this branch and can be closed.
 
 ## 7. Note
 
