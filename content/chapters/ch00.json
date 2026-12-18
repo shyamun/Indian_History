@@ -14,33 +14,121 @@
     "It was also an age of new ideas. The Buddha and Mahavira, both teaching in the Ganga plain around the 5th century BCE, questioned old rituals and offered new paths. Meanwhile Magadha, in today's Bihar, swallowed its rivals one by one; under the Nanda kings it became the richest power in the north."
   ],
   "regions": [
-    {"r": "northwest", "text": "Around 518 BCE, the Persian king Darius I added Gandhara and the Indus lands to the Achaemenid empire, and they paid tribute for about two centuries. Taxila became a meeting point of Indian and Persian learning. In 326 BCE, Alexander of Macedon crossed the Indus, fought King Porus on the Jhelum, and turned back when his army refused to march beyond the Beas."},
-    {"r": "ganga", "text": "Magadha grew strong on the iron of the nearby hills and the rich farmland of the Ganga. Its kings Bimbisara and Ajatashatru, remembered as contemporaries of the Buddha, began to build an empire, and Pataliputra (today's Patna) later became the capital. The Nanda dynasty that followed was famous for its wealth and its huge army."},
-    {"r": "east", "text": "Early texts name Kalinga on the Odisha coast, and Anga and Vanga in Bihar and Bengal, as lands with their own rulers, ports and customs."},
-    {"r": "deccan", "text": "Megalithic burial sites across the Deccan show farming, iron-using communities with their own traditions, long before any written record from the region."},
-    {"r": "south", "text": "In the far south, megalithic sites point to the roots of the later Chera, Chola and Pandya kingdoms. Beads, pearls and pepper from the region already moved along coastal trade routes."},
-    {"r": "lanka", "text": "Sri Lankan chronicles tell of Prince Vijaya arriving from north India and founding a kingdom; historians treat the story as tradition. By the 4th century BCE, Anuradhapura was growing into a city."}
+    {
+      "r": "northwest",
+      "text": "Around 518 BCE, the Persian king Darius I added Gandhara and the Indus lands to the Achaemenid empire, and they paid tribute for about two centuries. Taxila became a meeting point of Indian and Persian learning. In 326 BCE, Alexander of Macedon crossed the Indus, fought King Porus on the Jhelum, and turned back when his army refused to march beyond the Beas."
+    },
+    {
+      "r": "ganga",
+      "text": "Magadha grew strong on the iron of the nearby hills and the rich farmland of the Ganga. Its kings Bimbisara and Ajatashatru, remembered as contemporaries of the Buddha, began to build an empire, and Pataliputra (today's Patna) later became the capital. The Nanda dynasty that followed was famous for its wealth and its huge army."
+    },
+    {
+      "r": "east",
+      "text": "Early texts name Kalinga on the Odisha coast, and Anga and Vanga in Bihar and Bengal, as lands with their own rulers, ports and customs."
+    },
+    {
+      "r": "deccan",
+      "text": "Megalithic burial sites across the Deccan show farming, iron-using communities with their own traditions, long before any written record from the region."
+    },
+    {
+      "r": "south",
+      "text": "In the far south, megalithic sites point to the roots of the later Chera, Chola and Pandya kingdoms. Beads, pearls and pepper from the region already moved along coastal trade routes."
+    },
+    {
+      "r": "lanka",
+      "text": "Sri Lankan chronicles tell of Prince Vijaya arriving from north India and founding a kingdom; historians treat the story as tradition. By the 4th century BCE, Anuradhapura was growing into a city."
+    }
   ],
   "turningPoints": [
-    {"event": "indus-cities", "y": -2600, "when": "c. 2600 BCE", "text": "The mature phase of the Indus cities begins.", "place": "mohenjodaro"},
-    {"event": "decline-of-indus-cities", "y": -1900, "when": "c. 1900 BCE", "text": "The large Indus cities decline.", "place": "harappa"},
-    {"event": "rigveda", "y": -1500, "when": "c. 1500\u20131000 BCE", "text": "The Rigveda's hymns are composed (dates are debated)."},
-    {"event": "mahajanapadas", "y": -600, "when": "c. 600 BCE", "text": "Sixteen mahajanapadas appear in early texts.", "place": "rajgir"},
-    {"event": "persian-rule-in-indus-lands", "y": -518, "when": "c. 518 BCE", "text": "Darius I of Persia takes Gandhara and the Indus lands.", "place": "taxila"},
-    {"event": "buddha-and-mahavira", "y": -450, "when": "5th century BCE", "text": "The Buddha and Mahavira teach in the Ganga plain.", "place": "bodhgaya"},
-    {"event": "alexander-and-porus", "y": -326, "when": "326 BCE", "text": "Alexander fights Porus on the Jhelum, then turns back.", "place": "hydaspes"}
+    {
+      "event": "indus-cities",
+      "y": -2600,
+      "when": "c. 2600 BCE",
+      "text": "The mature phase of the Indus cities begins.",
+      "place": "mohenjodaro"
+    },
+    {
+      "event": "decline-of-indus-cities",
+      "y": -1900,
+      "when": "c. 1900 BCE",
+      "text": "The large Indus cities decline.",
+      "place": "harappa"
+    },
+    {
+      "event": "rigveda",
+      "y": -1500,
+      "when": "c. 1500–1000 BCE",
+      "text": "The Rigveda's hymns are composed (dates are debated)."
+    },
+    {
+      "event": "mahajanapadas",
+      "y": -600,
+      "when": "c. 600 BCE",
+      "text": "Sixteen mahajanapadas appear in early texts.",
+      "place": "rajgir"
+    },
+    {
+      "event": "persian-rule-in-indus-lands",
+      "y": -518,
+      "when": "c. 518 BCE",
+      "text": "Darius I of Persia takes Gandhara and the Indus lands.",
+      "place": "taxila"
+    },
+    {
+      "event": "buddha-and-mahavira",
+      "y": -450,
+      "when": "5th century BCE",
+      "text": "The Buddha and Mahavira teach in the Ganga plain.",
+      "place": "bodhgaya"
+    },
+    {
+      "event": "alexander-and-porus",
+      "y": -326,
+      "when": "326 BCE",
+      "text": "Alexander fights Porus on the Jhelum, then turns back.",
+      "place": "hydaspes"
+    }
   ],
   "people": [
-    {"name": "The Buddha", "when": "5th century BCE", "text": "Siddhartha Gautama of the Shakya clan, who taught a middle way to end suffering."},
-    {"name": "Mahavira", "when": "5th century BCE", "text": "The 24th tirthankara of Jainism, who taught non-violence and self-discipline."},
-    {"name": "Bimbisara", "when": "6th\u20135th century BCE", "text": "King of Magadha who expanded it by marriage and conquest, remembered as a patron of the Buddha."},
-    {"name": "Panini", "when": "c. 5th\u20134th century BCE", "text": "Grammarian from Gandhara whose rules for Sanskrit are still studied."},
-    {"name": "Porus", "when": "4th century BCE", "text": "King on the Jhelum who fought Alexander in 326 BCE."}
+    {
+      "name": "The Buddha",
+      "when": "5th century BCE",
+      "text": "Siddhartha Gautama of the Shakya clan, who taught a middle way to end suffering."
+    },
+    {
+      "name": "Mahavira",
+      "when": "5th century BCE",
+      "text": "The 24th tirthankara of Jainism, who taught non-violence and self-discipline."
+    },
+    {
+      "name": "Bimbisara",
+      "when": "6th–5th century BCE",
+      "text": "King of Magadha who expanded it by marriage and conquest, remembered as a patron of the Buddha."
+    },
+    {
+      "name": "Panini",
+      "when": "c. 5th–4th century BCE",
+      "text": "Grammarian from Gandhara whose rules for Sanskrit are still studied."
+    },
+    {
+      "name": "Porus",
+      "when": "4th century BCE",
+      "text": "King on the Jhelum who fought Alexander in 326 BCE."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Archaeology at Harappa, Mohenjo-daro, Dholavira and Rakhigarhi; the Indus script is still undeciphered."},
-    {"label": "tradition", "text": "The Vedas, the Upanishads, and early Buddhist and Jain texts, written down long after the events they describe."},
-    {"label": "evidence", "text": "Persian royal inscriptions that list Gandhara among Darius's lands, and Greek histories of Alexander's campaign."}
+    {
+      "label": "evidence",
+      "text": "Archaeology at Harappa, Mohenjo-daro, Dholavira and Rakhigarhi; the Indus script is still undeciphered."
+    },
+    {
+      "label": "tradition",
+      "text": "The Vedas, the Upanishads, and early Buddhist and Jain texts, written down long after the events they describe."
+    },
+    {
+      "label": "evidence",
+      "text": "Persian royal inscriptions that list Gandhara among Darius's lands, and Greek histories of Alexander's campaign."
+    }
   ],
   "debates": [
     "When the Vedic hymns were composed, and how the Indus cities relate to the culture that followed.",
@@ -52,28 +140,196 @@
     "Alexander of Macedon crossed into the Indus lands in 326 BCE, fought Porus on the Jhelum, and turned back."
   ],
   "readNext": [
-    {"level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008), early chapters"},
-    {"level": "deeper", "text": "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization (1998)"},
-    {"level": "deeper", "text": "Romila Thapar, Early India: From the Origins to AD 1300 (2002)"},
-    {"level": "primary", "text": "The Rigveda, translated by Stephanie Jamison and Joel Brereton (2014)"}
+    {
+      "level": "start",
+      "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008), early chapters"
+    },
+    {
+      "level": "deeper",
+      "text": "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization (1998)"
+    },
+    {
+      "level": "deeper",
+      "text": "Romila Thapar, Early India: From the Origins to AD 1300 (2002)"
+    },
+    {
+      "level": "primary",
+      "text": "The Rigveda, translated by Stephanie Jamison and Joel Brereton (2014)"
+    }
   ],
   "goSee": [
-    {"name": "Dholavira (Gujarat)", "place": "dholavira", "text": "An Indus city with great reservoirs; a UNESCO World Heritage Site."},
-    {"name": "Lothal (Gujarat)", "place": "lothal", "text": "An Indus town with a large basin often read as a dockyard."},
-    {"name": "Bodh Gaya (Bihar)", "place": "bodhgaya", "text": "Where the Buddha attained enlightenment; the Mahabodhi temple is a UNESCO site."},
-    {"name": "Rajgir (Bihar)", "place": "rajgir", "text": "Early capital of Magadha, with ancient stone walls."},
-    {"name": "Taxila (Pakistan)", "place": "taxila", "text": "Ruins spanning Persian, Greek, Mauryan and Kushan times."}
+    {
+      "name": "Dholavira (Gujarat)",
+      "place": "dholavira",
+      "text": "An Indus city with great reservoirs; a UNESCO World Heritage Site."
+    },
+    {
+      "name": "Lothal (Gujarat)",
+      "place": "lothal",
+      "text": "An Indus town with a large basin often read as a dockyard."
+    },
+    {
+      "name": "Bodh Gaya (Bihar)",
+      "place": "bodhgaya",
+      "text": "Where the Buddha attained enlightenment; the Mahabodhi temple is a UNESCO site."
+    },
+    {
+      "name": "Rajgir (Bihar)",
+      "place": "rajgir",
+      "text": "Early capital of Magadha, with ancient stone walls."
+    },
+    {
+      "name": "Taxila (Pakistan)",
+      "place": "taxila",
+      "text": "Ruins spanning Persian, Greek, Mauryan and Kushan times."
+    }
   ],
-  "places": ["mohenjodaro", "harappa", "dholavira", "lothal", "rajgir", "pataliputra", "vaishali", "bodhgaya", "sarnath", "taxila", "hydaspes"],
+  "places": [
+    "mohenjodaro",
+    "harappa",
+    "dholavira",
+    "lothal",
+    "rajgir",
+    "pataliputra",
+    "vaishali",
+    "bodhgaya",
+    "sarnath",
+    "taxila",
+    "hydaspes"
+  ],
   "sources": [
-    {"title": "Indus Valley Civilisation (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"},
-    {"title": "Vedic period (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vedic_period"},
-    {"title": "Mahajanapadas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mahajanapadas"},
-    {"title": "The Buddha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_Buddha"},
-    {"title": "Mahavira (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mahavira"},
-    {"title": "Achaemenid conquest of the Indus Valley (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Achaemenid_conquest_of_the_Indus_Valley"},
-    {"title": "Indian campaign of Alexander the Great (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great"},
-    {"title": "Nanda Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nanda_Empire"},
-    {"title": "Schwartzberg, A Historical Atlas of South Asia (Digital South Asia Library)", "url": "https://dsal.uchicago.edu/reference/schwartzberg/bootstrap_index.html"}
+    {
+      "title": "Indus Valley Civilisation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "title": "Vedic period (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vedic_period"
+    },
+    {
+      "title": "Mahajanapadas (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mahajanapadas"
+    },
+    {
+      "title": "The Buddha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha"
+    },
+    {
+      "title": "Mahavira (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mahavira"
+    },
+    {
+      "title": "Achaemenid conquest of the Indus Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Achaemenid_conquest_of_the_Indus_Valley"
+    },
+    {
+      "title": "Indian campaign of Alexander the Great (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great"
+    },
+    {
+      "title": "Nanda Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+    },
+    {
+      "title": "Schwartzberg, A Historical Atlas of South Asia (Digital South Asia Library)",
+      "url": "https://dsal.uchicago.edu/reference/schwartzberg/bootstrap_index.html"
+    },
+    {
+      "title": "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization (Oxford University Press, 1998)",
+      "url": "https://openlibrary.org/search?q=Ancient+Cities+of+the+Indus+Valley+Civilization"
+    },
+    {
+      "title": "Gregory L. Possehl, The Indus Civilization: A Contemporary Perspective (AltaMira Press, 2002)",
+      "url": "https://openlibrary.org/search?q=The+Indus+Civilization+A+Contemporary+Perspective"
+    },
+    {
+      "title": "Stephanie W. Jamison and Joel P. Brereton (trans.), The Rigveda: The Earliest Religious Poetry of India (Oxford University Press, 2014)",
+      "url": "https://openlibrary.org/search?q=The+Rigveda+Jamison+Brereton"
+    },
+    {
+      "title": "Johannes Bronkhorst, Greater Magadha: Studies in the Culture of Early India (Brill, 2007)",
+      "url": "https://openlibrary.org/search?q=Greater+Magadha+Bronkhorst"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Before the cities",
+      "when": "before c. 2600 BCE",
+      "body": [
+        "People have lived in South Asia for a very long time. Stone tools found at Attirampakkam near Chennai are more than a million years old, and modern humans were living here at least fifty thousand years ago. In the rock shelters of Bhimbetka, in Madhya Pradesh, hunters painted animals, dancers and hunting scenes on the walls over many thousands of years.",
+        "Farming began early in the hills where the Indus plain meets Baluchistan. At Mehrgarh, from around 7000 BCE, villagers grew wheat and barley, kept cattle, sheep and goats, built mud-brick houses and buried their dead with beads of shell and stone. Some of their teeth even show signs of early dentistry, drilled with stone points.",
+        "Over the next three thousand years farming villages spread across the Indus plain and beyond. From about 3300 BCE, in what archaeologists call the Early Harappan phase, towns such as Kot Diji, Kalibangan and Rakhigarhi grew up, with walls, standard bricks and pottery styles shared over large areas. Around 2600 BCE some of them grew rapidly: [[event:indus-cities#step-1|towns became cities]], and the mature Harappan civilisation began.",
+        "Elsewhere other ways of life went on. In the Deccan, herders of the southern Neolithic kept cattle in pens and from time to time burned the dung, leaving great ash mounds in Karnataka and Andhra Pradesh. In the Ganga valley, rice was gathered and later grown at sites such as Lahuradewa in Uttar Pradesh, and in Kashmir people at Burzahom lived in pits dug into the ground. India's past was never one single story.",
+        "Everything in this chapter comes from archaeology and from texts written down much later, so dates are approximate and many questions are still open. The main story of this app begins around 322 BCE; this prologue shows how the stage was set."
+      ]
+    },
+    {
+      "title": "The Indus cities",
+      "when": "c. 2600–1900 BCE",
+      "body": [
+        "In 1921 [[person:daya-ram-sahni|Daya Ram Sahni]] began digging at Harappa in Punjab, and in 1922 [[person:rakhal-das-banerji|Rakhal Das Banerji]] found the ruins of Mohenjo-daro in Sindh. In 1924 [[person:john-marshall|John Marshall]], head of the Archaeological Survey of India, announced that they belonged to a forgotten civilisation as old as those of Egypt and Mesopotamia. Today more than a thousand sites are known, from Afghanistan to Gujarat and from Baluchistan to western Uttar Pradesh, a larger area than any other civilisation of its time.",
+        "[[event:indus-cities#step-2|Mohenjo-daro was a planned city]], with a raised citadel and a lower town laid out in blocks. Its houses of baked brick had bathing floors and toilets that drained into covered sewers along the streets, and on the citadel stood the Great Bath, a watertight pool sealed with bitumen, perhaps used for ritual washing. [[event:indus-cities#step-3|Harappa and other cities of the plains]], such as Rakhigarhi in Haryana and Ganweriwala in Cholistan, followed similar plans and used bricks of the same proportions, 1:2:4.",
+        "In Gujarat, [[event:indus-cities#step-4|Dholavira and Lothal]] show the people's skill with water. Dholavira, on an island in the salt desert of Kutch, had huge reservoirs cut into the rock and, at its north gate, a signboard of ten large Indus signs; [[person:r-s-bisht|R. S. Bisht]] led its excavation from 1990. Lothal had a great brick basin that many archaeologists think was a dock for boats.",
+        "[[event:indus-cities#step-5|Craftspeople]] made fine beads of carnelian, shell bangles, copper and bronze tools and painted pottery, and traders used standard cubic weights of chert, which follow a system of doubling and then multiples of ten. Square stone seals carved with animals, most often a one-horned 'unicorn', carry short inscriptions in a script of about four hundred signs that nobody has yet deciphered, so we cannot read the Harappans' own words.",
+        "[[event:indus-cities#step-6|Their trade reached the Gulf and Mesopotamia]]. Mesopotamian texts speak of ships from Meluhha, probably the Indus region, bringing carnelian, timber and other goods, and Indus seals and beads have been found in Iraq and the Gulf. [[event:indus-cities#step-7|Who ruled these cities]] is a mystery: archaeologists have found no royal palaces or tombs, no clear temples and no images of conquering kings, and the cities may have been run by councils of merchants, priests or leading families. Read more in [[event:indus-cities|the Indus cities]]."
+      ]
+    },
+    {
+      "title": "The cities fade",
+      "when": "c. 1900–1300 BCE",
+      "body": [
+        "After about 1900 BCE [[event:indus-cities#step-8|the mature phase of the Indus civilisation came to an end]]. [[event:decline-of-indus-cities#step-1|Signs of strain]] appear: houses were built more poorly, drains were left blocked, and the shared weights, seals and script slowly went out of use. Over the next few centuries [[event:decline-of-indus-cities#step-2|the great cities emptied]], though people went on living in smaller settlements at some of them.",
+        "For a time, scholars blamed invaders. In the 1940s [[person:mortimer-wheeler|Mortimer Wheeler]] suggested that Aryan warriors had destroyed the cities, pointing to skeletons found lying in the streets of Mohenjo-daro. Later archaeologists, among them [[person:george-f-dales|George F. Dales]], showed that those bodies came from different periods and showed no sign of a single massacre, and that there is [[event:decline-of-indus-cities#step-3|no evidence of an invasion]].",
+        "Most scholars now think the decline had several causes. The monsoon seems to have weakened from around 2200 BCE; rivers shifted their courses, and the Ghaggar-Hakra, along which many sites lay, dried up; and trade with Mesopotamia fell away. Instead of a few great cities there were now [[event:decline-of-indus-cities#step-4|many villages]], spreading east into Haryana and the Ganga–Yamuna doab and south into Gujarat.",
+        "Skeletons from the late period at Harappa show more [[event:decline-of-indus-cities#step-5|disease and injury from violence]] than earlier ones, a sign of hard times. Yet much [[event:decline-of-indus-cities#step-6|carried on]]: crops and farming methods, bullock carts, the crafts of bead-making and bangle-making, and perhaps some beliefs and symbols passed into the life of later India. Archaeologists such as [[person:gregory-l-possehl|Gregory Possehl]] have described the change as a transformation rather than a collapse. Read more in [[event:decline-of-indus-cities|the decline of the Indus cities]].",
+        "In the centuries that followed, farming spread widely. Copper-using village cultures in central India and the Deccan, at sites such as Navdatoli on the Narmada and Inamgaon in Maharashtra, grew wheat, barley, rice and pulses and lived in large villages. Hoards of copper axes, harpoons and swords have been found in the Ganga–Yamuna doab."
+      ]
+    },
+    {
+      "title": "The Vedic hymns",
+      "when": "c. 1500–600 BCE",
+      "body": [
+        "The oldest texts of India, the four Vedas, were composed in an early form of Sanskrit and passed down by memory. The oldest, [[event:rigveda|the Rigveda]], is a collection of more than a thousand hymns to the gods, most of them probably composed between about 1500 and 1000 BCE. They were made by [[event:rigveda#step-1|families of poets]], such as those of [[person:vishvamitra|Vishvamitra]] and [[person:vasishtha|Vasishtha]], whose hymns were collected into separate books.",
+        "The hymns describe [[event:rigveda#step-2|a land of seven rivers]], the Punjab and its neighbours, with the Sarasvati praised as a great river. Their people valued [[event:rigveda#step-3|cattle, horses and chariots]], raided for cows, and moved their settlements often. One hymn tells of [[event:rigveda#step-4|the battle of the ten kings]], in which King [[person:sudas|Sudas]] of the Bharatas, with Vasishtha as his priest, defeated an alliance of ten tribes on the river Parushni, the Ravi.",
+        "[[event:rigveda#step-5|The gods]] included Indra, the warrior who slew the serpent and freed the waters; Agni, the fire that carried offerings to the gods; Varuna, guardian of cosmic order; and Soma, a sacred drink. [[event:rigveda#step-6|The late books]] contain new ideas: the hymn of the cosmic man, which first names the four varnas, and a hymn of creation that ends by wondering whether even the highest god knows how the world began.",
+        "The language of the Vedas is related to the old languages of Iran and Europe. Most linguists, and recent studies of ancient DNA, suggest that people speaking early Indo-Aryan came into the subcontinent from Central Asia during the second millennium BCE and mixed with those already living here; some Indian scholars argue instead for an origin within India. The question is still debated, often with strong feelings.",
+        "Over the following centuries Vedic culture moved east into the Ganga–Yamuna doab and beyond. The later Vedas and the prose Brahmanas describe elaborate sacrifices and kingdoms such as Kuru and Panchala, and iron came into wide use from around 1000 BCE. The Upanishads, from around the seventh century BCE onward, asked about the self and the ultimate reality, in dialogues in which thinkers such as Yajnavalkya and the woman philosopher Gargi debated at the courts of kings.",
+        "[[event:rigveda#step-7|The Vedas were kept by memory]] for some three thousand years, taught from teacher to pupil with methods of recitation so exact that versions hardly differ. They were written down much later; the commentary of [[person:sayana|Sayana]] in the fourteenth century and the printed edition of [[person:max-muller|Max Müller]] in the nineteenth made the Rigveda widely known. Meanwhile, in the south, Iron Age peoples buried their dead in stone circles and great urns, at sites such as Adichanallur in Tamil Nadu. Read more in [[event:rigveda|the Rigveda]]."
+      ]
+    },
+    {
+      "title": "The sixteen great realms",
+      "when": "c. 600–345 BCE",
+      "body": [
+        "By the sixth century BCE cities had returned to India, this time in the Ganga plain. Buddhist and Jain texts give [[event:mahajanapadas#step-1|a list of sixteen mahajanapadas]], great realms, among them Magadha, Kosala, Kashi, Vatsa, Avanti, the Vajji league, Kuru, Panchala and Gandhara, with Ashmaka on the Godavari as the only one in the Deccan.",
+        "[[event:mahajanapadas#step-2|Some were ruled by kings and some by councils]]. In the gana-sanghas, such as the Vajji league of the Licchavis around Vaishali, the Mallas and the Shakyas, leading families met in assembly halls to debate and decide. Kings ruled Magadha under [[person:bimbisara|Bimbisara]], Kosala under [[person:prasenajit|Prasenajit]], Avanti under [[person:pradyota|Pradyota]] and Vatsa under [[person:udayana|Udayana]], all remembered in Buddhist stories.",
+        "[[event:mahajanapadas#step-3|Towns, trade and coins]] grew together. Cities such as Rajagriha, Shravasti, Kaushambi, Varanasi and Ujjain had walls and moats, traders carried goods along the great roads, and silver punch-marked coins, India's first coins, came into use. Archaeologists call this the second urbanisation, after the first of the Indus age.",
+        "[[event:mahajanapadas#step-4|Bimbisara built up Magadha]] through marriages with the royal families of Kosala, the Licchavis and the Madras, and conquered Anga, with its port of Champa. His son [[person:ajatashatru|Ajatashatru]], who according to Buddhist tradition imprisoned and killed his father, [[event:mahajanapadas#step-5|fought a long war against the Vajjis]]; Jain texts say he used new weapons, such as a catapult that hurled great stones and a chariot fitted with swinging maces.",
+        "To watch the Vajjis, Ajatashatru built a fort at Pataligrama on the Ganga, and his successors [[event:mahajanapadas#step-6|moved the capital from Rajagriha to Pataliputra]], which became the greatest city of India for centuries. Around the middle of the fourth century BCE the throne passed to the Nandas, whose founder, Mahapadma, is called in the Puranas the destroyer of all the old warrior families; the last Nanda, [[person:dhana-nanda|Dhana Nanda]], was famous for his wealth and hated for his taxes. Read more in [[event:mahajanapadas|the mahajanapadas]]."
+      ]
+    },
+    {
+      "title": "The Buddha and Mahavira",
+      "when": "5th century BCE",
+      "body": [
+        "In this world of new cities and kingdoms, two teachers founded religions that still live. [[event:buddha-and-mahavira#step-1|Both were princes of clans ruled by councils]]: Siddhartha Gautama of the Shakyas, born at Lumbini near Kapilavastu, in today's Nepal, and Vardhamana of the Jnatrika clan, born near Vaishali in Bihar. Each left home as a young man to search for an end to suffering.",
+        "Vardhamana, later called [[person:mahavira|Mahavira]], the great hero, practised [[event:buddha-and-mahavira#step-2|severe austerity for twelve years]], wandering, fasting and enduring hardship, until he reached perfect knowledge. Jains count him as the twenty-fourth and last tirthankara, ford-maker, of the present age. [[event:buddha-and-mahavira#step-6|He taught]] non-violence towards all living beings, five vows for monks and nuns, and the idea that truth has many sides.",
+        "Siddhartha tried austerity too, then rejected it. Sitting under a pipal tree at [[event:buddha-and-mahavira#step-3|Bodh Gaya]], he reached awakening and became [[person:siddhartha-gautama-the-buddha|the Buddha]], the awakened one. [[event:buddha-and-mahavira#step-4|In the deer park at Sarnath]], near Varanasi, he gave his first teaching: the middle way between luxury and self-torment, and the four noble truths about suffering, its cause, its end and the path to that end.",
+        "[[event:buddha-and-mahavira#step-5|He taught for some forty-five years in the towns]] of the Ganga plain, at Rajagriha, Shravasti, Vaishali and Kaushambi. Kings such as Bimbisara, rich merchants and the courtesan Amrapali of Vaishali gave his order parks and halls, and his aunt [[person:mahapajapati-gotami|Mahapajapati Gotami]] led the first order of nuns. His cousin [[person:ananda|Ananda]] was his constant companion. Other teachers competed for followers, among them [[person:makkhali-gosala|Makkhali Gosala]] of the Ajivikas, who taught that everything is fixed by fate.",
+        "[[event:buddha-and-mahavira#step-7|In their last days]], the Buddha died at Kushinagara at the age of eighty and Mahavira at Pava; their relics and memories became the centres of new communities of monks, nuns and lay followers. [[event:buddha-and-mahavira#step-8|When they lived]] is debated: older reckonings put the Buddha's death around 483 BCE, while many scholars now prefer a date around 400 BCE. Their teachings, later carried across Asia, are among India's greatest gifts to the world. Read more in [[event:buddha-and-mahavira|the Buddha and Mahavira]]."
+      ]
+    },
+    {
+      "title": "Persians, Alexander and the Nandas",
+      "when": "c. 530–322 BCE",
+      "body": [
+        "In the northwest, the Persian Achaemenid empire reached the Indus. Around 518 BCE [[event:persian-rule-in-indus-lands#step-1|the great inscription of Darius I at Behistun]] in Iran listed Gandhara among the lands of the Persian king, probably conquered earlier by [[person:cyrus-ii|Cyrus the Great]]. [[person:darius-i|Darius]] then sent [[event:persian-rule-in-indus-lands#step-2|the Greek sailor]] [[person:scylax-of-caryanda|Scylax]] down the Indus to the sea, and [[event:persian-rule-in-indus-lands#step-3|the Indus valley, Hindush, became a province]].",
+        "According to the Greek historian [[person:herodotus|Herodotus]], Hindush paid the largest tribute of any province, 360 talents of gold dust. [[event:persian-rule-in-indus-lands#step-4|Indians served in the Persian world]]: Indian soldiers in cotton clothes, with cane bows, marched with Xerxes' army into Greece in 480 BCE, and Indian ivory and timber went into the palace at Susa. [[event:persian-rule-in-indus-lands#step-5|Gandhara under the satraps]] prospered, Taxila grew into a centre of learning, and the Kharoshthi script developed from the Aramaic used by Persian officials. The great grammarian [[person:panini|Panini]], who set out the rules of Sanskrit in about four thousand short sutras, came from this region. Later [[event:persian-rule-in-indus-lands#step-6|the Persian hold weakened]]. Read more in [[event:persian-rule-in-indus-lands|Persian rule in the Indus lands]].",
+        "In 327 BCE [[person:alexander-of-macedon|Alexander of Macedon]], who had conquered the Persian empire, [[event:alexander-and-porus#step-1|crossed the Hindu Kush]]. [[event:alexander-and-porus#step-2|At Taxila]] its king, [[person:ambhi|Ambhi]], opened his gates and joined him. Beyond the Jhelum river, the Hydaspes of the Greeks, waited [[person:porus|Porus]], king of the Pauravas, with an army that included war elephants: [[event:alexander-and-porus#step-3|two armies faced each other across the Jhelum]].",
+        "In the monsoon rains of 326 BCE Alexander [[event:alexander-and-porus#step-4|crossed the river at night]] upstream, and in [[event:alexander-and-porus#step-5|the battle]] that followed his cavalry and infantry defeated Porus, though the elephants did great damage. The Greek historians say that when the wounded Porus was brought before him and asked how he wished to be treated, he answered [[event:alexander-and-porus#step-6|'like a king']], and Alexander gave him back his kingdom and more.",
+        "But at the Beas river [[event:alexander-and-porus#step-7|his army refused to go further]], tired after eight years of war and afraid of the powerful kingdoms said to lie beyond; his officer [[person:coenus|Coenus]] spoke for them. Alexander turned back, [[event:alexander-and-porus#step-8|sailed down the Indus]], was badly wounded fighting the Malloi near today's Multan, and left India in 325 BCE. With him went [[person:kalanos|Kalanos]], an Indian ascetic who later chose to die on a pyre in Persia. Alexander died at Babylon in 323; no Indian text of the time mentions him. Read more in [[event:alexander-and-porus|Alexander and Porus]].",
+        "Within a few years of his departure, the Greek governors he left behind were gone. In Magadha a young man named [[person:chandragupta-maurya|Chandragupta Maurya]], guided, tradition says, by the Brahmin [[person:chanakya|Chanakya]], overthrew the unpopular Nanda king and around 322 BCE took the throne at Pataliputra. With him the main story of this app begins, in Chapter 1."
+      ]
+    }
   ]
 }
