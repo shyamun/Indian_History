@@ -4,84 +4,371 @@
   "from": 1858,
   "to": 1946,
   "approx": false,
-  "span": "1858\u20131947",
+  "span": "1858–1947",
   "title": "The Raj and the freedom struggle",
   "oneLine": "Under Crown rule, Indians built a national movement of many voices that won independence in 1947, at the cost of a bloody Partition.",
   "summary": "From 1858 the British Crown ruled India through a viceroy, alongside more than 560 princely states. Railways, famines, new schools and new politics changed the land. The Indian National Congress (1885) and the Muslim League (1906) grew, and Gandhi turned the freedom struggle into a mass movement: non-cooperation, the Salt March, Quit India. Revolutionaries, Ambedkar's fight against caste and Subhas Chandra Bose's army added other paths. In August 1947, India and Pakistan became independent, and Partition uprooted millions.",
   "bigPicture": [
     "After 1858 India was governed by the British Crown, with roughly three-fifths of the land in British provinces and the rest in more than 560 princely states. Railways, ports and plantations tied India to world markets, while famines in the 1870s and 1890s killed millions.",
-    "Educated Indians formed the Indian National Congress in 1885 to press for a greater say. The partition of Bengal in 1905 sparked the swadeshi movement, and the Muslim League was founded in 1906. After the Jallianwala Bagh massacre of 1919, Mahatma Gandhi led mass campaigns: non-cooperation (1920\u201322), civil disobedience with the Salt March (1930), and Quit India (1942).",
+    "Educated Indians formed the Indian National Congress in 1885 to press for a greater say. The partition of Bengal in 1905 sparked the swadeshi movement, and the Muslim League was founded in 1906. After the Jallianwala Bagh massacre of 1919, Mahatma Gandhi led mass campaigns: non-cooperation (1920–22), civil disobedience with the Salt March (1930), and Quit India (1942).",
     "The movement had many strands: revolutionaries such as Bhagat Singh, B. R. Ambedkar's struggle against caste, peasant and regional movements, women activists, and Subhas Chandra Bose's Indian National Army in the Second World War. Talks failed to keep the country united. In August 1947 British India was divided into India and Pakistan, amid violence that killed hundreds of thousands and uprooted around 15 million people."
   ],
   "regions": [
-    {"r": "ganga", "text": "The capital moved from Calcutta to Delhi in 1911, and New Delhi was inaugurated in 1931. In Champaran, Bihar, Gandhi led his first big campaign in India in 1917, for indigo farmers."},
-    {"r": "east", "text": "Bengal's partition of 1905 was reversed in 1911. Calcutta was a centre of literature and revolution; Rabindranath Tagore won the Nobel Prize in Literature in 1913. The Bengal famine of 1943 killed around three million people."},
-    {"r": "northwest", "text": "Punjab saw the Ghadar movement and the Jallianwala Bagh massacre at Amritsar in 1919. In the frontier province, Khan Abdul Ghaffar Khan's Khudai Khidmatgar practised non-violent resistance."},
-    {"r": "west", "text": "Gandhi's Salt March went from Sabarmati to Dandi in Gujarat in 1930. Bombay was the centre of business and the cotton industry, and the Quit India call was made there in 1942."},
-    {"r": "deccan", "text": "Hyderabad and Mysore were the largest princely states. In Maharashtra, Ambedkar led the Mahad satyagraha of 1927 for the right of Dalits to draw water from a public tank."},
-    {"r": "south", "text": "In Madras Presidency, Periyar's Self-Respect Movement challenged caste. In Travancore, the Vaikom satyagraha of 1924\u201325 fought for the right of all castes to use the roads around a temple."},
-    {"r": "northeast", "text": "Assam's tea gardens grew, worked by labourers brought from central India. In 1944 the battles of Imphal and Kohima stopped the Japanese advance into India."},
-    {"r": "himalaya", "text": "Jammu and Kashmir, Nepal and Bhutan stayed outside direct British rule. In 1947 Kashmir's accession became the subject of a lasting dispute."},
-    {"r": "lanka", "text": "Ceylon was a separate British colony; it became independent in February 1948."},
-    {"r": "seasia", "text": "Burma, ruled as a province of British India, was separated from it in 1937."}
+    {
+      "r": "ganga",
+      "text": "The capital moved from Calcutta to Delhi in 1911, and New Delhi was inaugurated in 1931. In Champaran, Bihar, Gandhi led his first big campaign in India in 1917, for indigo farmers."
+    },
+    {
+      "r": "east",
+      "text": "Bengal's partition of 1905 was reversed in 1911. Calcutta was a centre of literature and revolution; Rabindranath Tagore won the Nobel Prize in Literature in 1913. The Bengal famine of 1943 killed around three million people."
+    },
+    {
+      "r": "northwest",
+      "text": "Punjab saw the Ghadar movement and the Jallianwala Bagh massacre at Amritsar in 1919. In the frontier province, Khan Abdul Ghaffar Khan's Khudai Khidmatgar practised non-violent resistance."
+    },
+    {
+      "r": "west",
+      "text": "Gandhi's Salt March went from Sabarmati to Dandi in Gujarat in 1930. Bombay was the centre of business and the cotton industry, and the Quit India call was made there in 1942."
+    },
+    {
+      "r": "deccan",
+      "text": "Hyderabad and Mysore were the largest princely states. In Maharashtra, Ambedkar led the Mahad satyagraha of 1927 for the right of Dalits to draw water from a public tank."
+    },
+    {
+      "r": "south",
+      "text": "In Madras Presidency, Periyar's Self-Respect Movement challenged caste. In Travancore, the Vaikom satyagraha of 1924–25 fought for the right of all castes to use the roads around a temple."
+    },
+    {
+      "r": "northeast",
+      "text": "Assam's tea gardens grew, worked by labourers brought from central India. In 1944 the battles of Imphal and Kohima stopped the Japanese advance into India."
+    },
+    {
+      "r": "himalaya",
+      "text": "Jammu and Kashmir, Nepal and Bhutan stayed outside direct British rule. In 1947 Kashmir's accession became the subject of a lasting dispute."
+    },
+    {
+      "r": "lanka",
+      "text": "Ceylon was a separate British colony; it became independent in February 1948."
+    },
+    {
+      "r": "seasia",
+      "text": "Burma, ruled as a province of British India, was separated from it in 1937."
+    }
   ],
   "turningPoints": [
-    {"event": "crown-rule-begins", "y": 1858, "when": "1858", "text": "The Crown takes over from the Company."},
-    {"event": "indian-national-congress-founded", "y": 1885, "when": "1885", "text": "The Indian National Congress is founded in Bombay.", "place": "bombay"},
-    {"event": "partition-of-bengal-and-swadeshi", "y": 1905, "when": "1905", "text": "The partition of Bengal sparks the swadeshi movement.", "place": "calcutta"},
-    {"event": "muslim-league-founded", "y": 1906, "when": "1906", "text": "The All-India Muslim League is founded in Dhaka.", "place": "dhaka"},
-    {"event": "jallianwala-bagh", "y": 1919, "when": "1919", "text": "The Jallianwala Bagh massacre.", "place": "amritsar"},
-    {"event": "salt-march", "y": 1930, "when": "1930", "text": "The Salt March to Dandi.", "place": "dandi"},
-    {"event": "quit-india", "y": 1942, "when": "1942", "text": "The Quit India movement begins.", "place": "bombay"},
-    {"event": "bengal-famine", "y": 1943, "when": "1943", "text": "The Bengal famine.", "place": "calcutta"},
-    {"event": "independence-and-partition", "y": 1947, "when": "August 1947", "text": "Independence and Partition.", "place": "delhi"}
+    {
+      "event": "crown-rule-begins",
+      "y": 1858,
+      "when": "1858",
+      "text": "The Crown takes over from the Company."
+    },
+    {
+      "event": "indian-national-congress-founded",
+      "y": 1885,
+      "when": "1885",
+      "text": "The Indian National Congress is founded in Bombay.",
+      "place": "bombay"
+    },
+    {
+      "event": "partition-of-bengal-and-swadeshi",
+      "y": 1905,
+      "when": "1905",
+      "text": "The partition of Bengal sparks the swadeshi movement.",
+      "place": "calcutta"
+    },
+    {
+      "event": "muslim-league-founded",
+      "y": 1906,
+      "when": "1906",
+      "text": "The All-India Muslim League is founded in Dhaka.",
+      "place": "dhaka"
+    },
+    {
+      "event": "jallianwala-bagh",
+      "y": 1919,
+      "when": "1919",
+      "text": "The Jallianwala Bagh massacre.",
+      "place": "amritsar"
+    },
+    {
+      "event": "salt-march",
+      "y": 1930,
+      "when": "1930",
+      "text": "The Salt March to Dandi.",
+      "place": "dandi"
+    },
+    {
+      "event": "quit-india",
+      "y": 1942,
+      "when": "1942",
+      "text": "The Quit India movement begins.",
+      "place": "bombay"
+    },
+    {
+      "event": "bengal-famine",
+      "y": 1943,
+      "when": "1943",
+      "text": "The Bengal famine.",
+      "place": "calcutta"
+    },
+    {
+      "event": "independence-and-partition",
+      "y": 1947,
+      "when": "August 1947",
+      "text": "Independence and Partition.",
+      "place": "delhi"
+    }
   ],
   "people": [
-    {"name": "Dadabhai Naoroji", "when": "1825\u20131917", "text": "Economist of the 'drain of wealth' and an early Congress leader."},
-    {"name": "Bal Gangadhar Tilak", "when": "1856\u20131920", "text": "Leader who declared that swaraj was his birthright."},
-    {"name": "Mahatma Gandhi", "when": "1869\u20131948", "text": "Led mass non-violent campaigns against British rule."},
-    {"name": "Sarojini Naidu", "when": "1879\u20131949", "text": "Poet and Congress president in 1925."},
-    {"name": "B. R. Ambedkar", "when": "1891\u20131956", "text": "Fought caste discrimination, and later chaired the committee that drafted the Constitution."},
-    {"name": "Bhagat Singh", "when": "1907\u20131931", "text": "Revolutionary executed at the age of 23."},
-    {"name": "Subhas Chandra Bose", "when": "1897\u20131945", "text": "Led the Indian National Army against the British in the Second World War."},
-    {"name": "Muhammad Ali Jinnah", "when": "1876\u20131948", "text": "Muslim League leader and founder of Pakistan."}
+    {
+      "name": "Dadabhai Naoroji",
+      "when": "1825–1917",
+      "text": "Economist of the 'drain of wealth' and an early Congress leader."
+    },
+    {
+      "name": "Bal Gangadhar Tilak",
+      "when": "1856–1920",
+      "text": "Leader who declared that swaraj was his birthright."
+    },
+    {
+      "name": "Mahatma Gandhi",
+      "when": "1869–1948",
+      "text": "Led mass non-violent campaigns against British rule."
+    },
+    {
+      "name": "Sarojini Naidu",
+      "when": "1879–1949",
+      "text": "Poet and Congress president in 1925."
+    },
+    {
+      "name": "B. R. Ambedkar",
+      "when": "1891–1956",
+      "text": "Fought caste discrimination, and later chaired the committee that drafted the Constitution."
+    },
+    {
+      "name": "Bhagat Singh",
+      "when": "1907–1931",
+      "text": "Revolutionary executed at the age of 23."
+    },
+    {
+      "name": "Subhas Chandra Bose",
+      "when": "1897–1945",
+      "text": "Led the Indian National Army against the British in the Second World War."
+    },
+    {
+      "name": "Muhammad Ali Jinnah",
+      "when": "1876–1948",
+      "text": "Muslim League leader and founder of Pakistan."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Government records, census reports, newspapers in many languages, speeches and letters."},
-    {"label": "evidence", "text": "The collected works of leaders such as Gandhi, Ambedkar and Nehru."},
-    {"label": "evidence", "text": "Oral histories of Partition survivors, now recorded by archives such as the 1947 Partition Archive."}
+    {
+      "label": "evidence",
+      "text": "Government records, census reports, newspapers in many languages, speeches and letters."
+    },
+    {
+      "label": "evidence",
+      "text": "The collected works of leaders such as Gandhi, Ambedkar and Nehru."
+    },
+    {
+      "label": "evidence",
+      "text": "Oral histories of Partition survivors, now recorded by archives such as the 1947 Partition Archive."
+    }
   ],
   "debates": [
     "Why the national movement could not prevent Partition.",
     "The economic effects of British rule; historians still debate the size of the 'drain'."
   ],
   "connections": [
-    "Over a million Indian soldiers served abroad in the First World War (1914\u20131918).",
-    "Gandhi developed satyagraha in South Africa (1893\u20131914) before he returned to India.",
+    "Over a million Indian soldiers served abroad in the First World War (1914–1918).",
+    "Gandhi developed satyagraha in South Africa (1893–1914) before he returned to India.",
     "In the Second World War, Japan occupied the Andaman and Nicobar Islands and fought at Imphal and Kohima in 1944, with the Indian National Army on its side."
   ],
   "readNext": [
-    {"level": "start", "text": "Bipan Chandra and others, India's Struggle for Independence (1989)"},
-    {"level": "deeper", "text": "Sumit Sarkar, Modern India 1885\u20131947 (1983)"},
-    {"level": "deeper", "text": "Yasmin Khan, The Great Partition (2007)"},
-    {"level": "deeper", "text": "Ramachandra Guha, Gandhi Before India (2013)"},
-    {"level": "primary", "text": "M. K. Gandhi, Hind Swaraj (1909); B. R. Ambedkar, Annihilation of Caste (1936)"}
+    {
+      "level": "start",
+      "text": "Bipan Chandra and others, India's Struggle for Independence (1989)"
+    },
+    {
+      "level": "deeper",
+      "text": "Sumit Sarkar, Modern India 1885–1947 (1983)"
+    },
+    {
+      "level": "deeper",
+      "text": "Yasmin Khan, The Great Partition (2007)"
+    },
+    {
+      "level": "deeper",
+      "text": "Ramachandra Guha, Gandhi Before India (2013)"
+    },
+    {
+      "level": "primary",
+      "text": "M. K. Gandhi, Hind Swaraj (1909); B. R. Ambedkar, Annihilation of Caste (1936)"
+    }
   ],
   "goSee": [
-    {"name": "Sabarmati Ashram, Ahmedabad (Gujarat)", "place": "sabarmati", "text": "Gandhi's home from 1917 to 1930."},
-    {"name": "Jallianwala Bagh, Amritsar (Punjab)", "place": "amritsar", "text": "Memorial to those killed in 1919."},
-    {"name": "Cellular Jail, Port Blair (Andaman Islands)", "place": "portblair", "text": "Where many freedom fighters were imprisoned."},
-    {"name": "Dandi (Gujarat)", "place": "dandi", "text": "The National Salt Satyagraha Memorial."}
+    {
+      "name": "Sabarmati Ashram, Ahmedabad (Gujarat)",
+      "place": "sabarmati",
+      "text": "Gandhi's home from 1917 to 1930."
+    },
+    {
+      "name": "Jallianwala Bagh, Amritsar (Punjab)",
+      "place": "amritsar",
+      "text": "Memorial to those killed in 1919."
+    },
+    {
+      "name": "Cellular Jail, Port Blair (Andaman Islands)",
+      "place": "portblair",
+      "text": "Where many freedom fighters were imprisoned."
+    },
+    {
+      "name": "Dandi (Gujarat)",
+      "place": "dandi",
+      "text": "The National Salt Satyagraha Memorial."
+    }
   ],
-  "places": ["delhi", "calcutta", "bombay", "madras", "amritsar", "champaran", "sabarmati", "dandi", "dhaka", "lahore", "mahad", "vaikom", "imphal", "kohima", "portblair", "karachi"],
+  "places": [
+    "delhi",
+    "calcutta",
+    "bombay",
+    "madras",
+    "amritsar",
+    "champaran",
+    "sabarmati",
+    "dandi",
+    "dhaka",
+    "lahore",
+    "mahad",
+    "vaikom",
+    "imphal",
+    "kohima",
+    "portblair",
+    "karachi"
+  ],
   "sources": [
-    {"title": "British Raj (Wikipedia)", "url": "https://en.wikipedia.org/wiki/British_Raj"},
-    {"title": "Indian National Congress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"},
-    {"title": "Jallianwala Bagh massacre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"},
-    {"title": "Salt March (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Salt_March"},
-    {"title": "Quit India Movement (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Quit_India_Movement"},
-    {"title": "Bengal famine of 1943 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"},
-    {"title": "Partition of India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Partition_of_India"},
-    {"title": "Princely state (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Princely_state"}
+    {
+      "title": "British Raj (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Raj"
+    },
+    {
+      "title": "Indian National Congress (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+    },
+    {
+      "title": "Jallianwala Bagh massacre (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+    },
+    {
+      "title": "Salt March (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Salt_March"
+    },
+    {
+      "title": "Quit India Movement (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Quit_India_Movement"
+    },
+    {
+      "title": "Bengal famine of 1943 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+    },
+    {
+      "title": "Partition of India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+    },
+    {
+      "title": "Princely state (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Princely_state"
+    },
+    {
+      "title": "Sumit Sarkar, Modern India 1885–1947 (Macmillan, 1983; Pearson, 2014)",
+      "url": "https://openlibrary.org/search?q=Modern+India+1885-1947+Sumit+Sarkar"
+    },
+    {
+      "title": "Bipan Chandra and others, India's Struggle for Independence (Penguin, 1989)",
+      "url": "https://openlibrary.org/search?q=India%27s+Struggle+for+Independence+Bipan+Chandra"
+    },
+    {
+      "title": "Mike Davis, Late Victorian Holocausts (Verso, 2001), on the famines of 1876–78 and 1896–1902",
+      "url": "https://openlibrary.org/search?q=Late+Victorian+Holocausts"
+    }
+  ],
+  "pages": [
+    {
+      "title": "After the revolt: the Crown takes over",
+      "when": "1858–1880",
+      "body": [
+        "The revolt of 1857 ended the rule of a trading company over a subcontinent. In August 1858 the British Parliament passed the Government of India Act, and [[event:crown-rule-begins|the Crown took over from the East India Company]]. A Secretary of State in London now answered for India, and the Governor-General in Calcutta also carried a new title, Viceroy. On 1 November 1858 Lord Canning read [[event:crown-rule-begins#step-3|Queen Victoria's proclamation]] at Allahabad. It promised religious freedom, respect for the rights and customs of Indians, pardon for most rebels, and equal entry to government service regardless of race or creed.",
+        "Not everyone believed it. In Awadh, [[event:crown-rule-begins#step-4|Begum Hazrat Mahal issued a reply]] from her camp, pointing out that the same government had broken treaties and annexed her kingdom, and asking why its new promises should be trusted. Within months the last rebel forces were defeated or driven into the Nepal tarai, and in July 1859 the British declared that peace had returned.",
+        "The new government drew lessons from the revolt. The army was rebuilt so that British soldiers made up a much larger share, artillery stayed in British hands, and recruitment shifted towards groups the British now called martial races: Punjabis, Pathans, Dogras and Gurkhas from Nepal. The princes who had stayed loyal were rewarded. Annexations stopped, adoptions were recognised again, and [[event:crown-rule-begins#step-6|the princely states became allies]] of the Crown. More than 560 of them, from great Hyderabad and Mysore to tiny estates in Kathiawar, would cover about two-fifths of the land until 1947.",
+        "Government at the top stayed in British hands. The Indian Civil Service was recruited through an examination held in London, which made it hard for Indians to enter; in 1864 Satyendranath Tagore became the first Indian member. [[event:crown-rule-begins#step-7|New laws and councils]] followed: the Indian Councils Act of 1861 let the Viceroy add a few nominated Indians to his law-making council, and codes of civil and criminal law, drafted in the Company's last years, came into force across British India.",
+        "In 1874 the East India Company was formally wound up. Two years later Parliament gave Victoria the title Empress of India, and at the Delhi Durbar of 1 January 1877 [[event:crown-rule-begins#step-8|she was proclaimed empress]] before princes, officials and soldiers. The grand ceremony took place while a terrible famine was spreading across the Deccan and the south. That contrast between imperial show and rural hunger would be pointed out again and again by Indian critics in the decades to come."
+      ]
+    },
+    {
+      "title": "Railways, cotton and famine",
+      "when": "1860–1900",
+      "body": [
+        "The Raj changed how India's land, goods and people moved. Railways, begun with the [[event:first-passenger-train|first passenger train from Bombay to Thane]] in 1853, grew to about 40,000 kilometres by 1900. The telegraph tied the capitals together, and after the Suez Canal opened in 1869 steamships carried Indian cotton, jute, tea, wheat and indigo to Europe far faster than before. Ports such as Bombay, Calcutta, Madras and Karachi grew into large cities.",
+        "The new links brought both gain and loss. When the American Civil War (1861–65) cut off cotton from the United States, prices of Indian cotton soared and Bombay merchants grew rich, until the boom collapsed in 1865. Indian mills began to spin cotton in Bombay and Ahmedabad, and jute mills rose along the Hooghly near Calcutta. Yet machine-made British cloth hurt many handloom weavers, and plantations brought hard labour: in Assam, tea gardens drew workers on harsh contracts from Chota Nagpur and other regions, and in the hills of Coorg and the Nilgiris coffee and tea estates spread.",
+        "Farmers pushed back where they could. In Bengal, peasants refused to grow indigo for European planters in the Indigo revolt of 1859–60, and the play Nil Darpan by Dinabandhu Mitra carried their story to the towns. In 1875 peasants in the Pune and Ahmednagar districts of the Deccan attacked moneylenders and burned the bonds that held them in debt. Forest laws from 1865 onwards closed woods that hill and forest communities had used for generations.",
+        "The worst blows were famines. In the Great Famine of 1876–78, when the monsoon failed across Madras, Mysore, Hyderabad and the Bombay Deccan, somewhere between five and ten million people died. Grain still moved by rail to markets that could pay, and official relief was cut back to save money. More famines followed in 1896–97 and 1899–1900. Famine commissions slowly built a code of relief, but historians still debate how far policy, prices and weather each caused the deaths.",
+        "Indians began to measure the costs of empire in numbers. [[person:dadabhai-naoroji|Dadabhai Naoroji]], a Parsi teacher and merchant from Bombay, argued that India's wealth was being drained to Britain through salaries, pensions, interest and the expenses of the India Office. His drain theory, set out in papers from the 1860s and later in Poverty and Un-British Rule in India (1901), shaped the economic argument of the national movement for half a century."
+      ]
+    },
+    {
+      "title": "New ideas in every region",
+      "when": "1860–1900",
+      "body": [
+        "Alongside the railways came schools, printing presses and new questions. Universities opened at Calcutta, Bombay and Madras in 1857, and a growing class of English-educated lawyers, teachers, doctors and clerks read Indian and European writers side by side. Newspapers appeared in Bengali, Marathi, Tamil, Urdu, Hindi, Gujarati, Telugu, Malayalam and Kannada. When the government passed the Vernacular Press Act in 1878 to curb Indian-language papers, the outcry was so strong that it was repealed in 1881.",
+        "Reformers argued about religion and society in every region. In Bengal the Brahmo Samaj campaigned against child marriage and for women's education. In Punjab and the north, Dayananda Saraswati's Arya Samaj, founded in 1875, called for a return to the Vedas and opened schools. In Maharashtra, Jyotirao Phule's Satyashodhak Samaj (1873) attacked caste privilege, while Pandita Ramabai opened a home and school for widows in 1889. In Aligarh, Sayyid Ahmad Khan founded the Muhammadan Anglo-Oriental College in 1875 to bring modern education to Muslims.",
+        "The south and the coasts had their own movements. In Kerala, Sree Narayana Guru consecrated a Shiva image at Aruvippuram in 1888, defying the rule that only Brahmins could do so, and taught 'one caste, one religion, one God for humankind'. In the Madras Presidency, Tamil scholars recovered and printed the old Sangam poems, and debates about language and caste took shape that would grow into political movements in the next century. In 1893 Swami Vivekananda spoke at the Parliament of the World's Religions in Chicago and returned home famous.",
+        "The forests and hills saw resistance of another kind. Among the Munda of Chota Nagpur, Birsa Munda led a movement against landlords, moneylenders and missionaries, the Ulgulan or great tumult of 1899–1900; he died in Ranchi jail in 1900, aged about twenty-five. In the northeast, the British fought the kingdom of Manipur in 1891 and steadily extended their rule into the Naga and Lushai hills.",
+        "These movements did not agree with each other, and many argued fiercely. But together they created something new: an Indian public that read, debated and organised across castes, regions and languages. Out of that public came the political associations of the 1870s and 1880s, the Indian Association in Calcutta, the Poona Sarvajanik Sabha, the Madras Mahajana Sabha and the Bombay Presidency Association, which prepared the ground for a national body."
+      ]
+    },
+    {
+      "title": "A national congress",
+      "when": "1883–1905",
+      "body": [
+        "Two events of the early 1880s sharpened Indian politics. In 1883 the Ilbert Bill proposed that Indian judges could try Europeans in country districts; European residents protested so furiously that the government backed down. Educated Indians saw that equality before the law could not be taken for granted. At the same time, Lord Ripon's local self-government reforms gave Indians a first taste of elected municipal and district boards.",
+        "In 1885, with help from the retired British official Allan Octavian Hume, [[event:indian-national-congress-founded|the Indian National Congress was founded]]. [[event:indian-national-congress-founded#step-3|Its first session]] met in Bombay at the end of December 1885: 72 delegates from across British India, with the Calcutta lawyer W. C. Bonnerjee as president. [[event:indian-national-congress-founded#step-4|Its resolutions]] were moderate: more Indians in the councils, civil service examinations held in India as well as London, lower military spending, and an inquiry into the working of Indian administration.",
+        "For twenty years the Congress was led by men later called the Moderates: Dadabhai Naoroji, Pherozeshah Mehta, Surendranath Banerjea and, from the 1890s, Gopal Krishna Gokhale, who founded the Servants of India Society in 1905. They believed in petitions, speeches and the British sense of justice, and they built a careful case about poverty, taxes and the drain of wealth. Naoroji even won a seat in the British Parliament, for Finsbury Central, in 1892.",
+        "Others wanted a sharper voice. In Pune, [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] used his newspaper Kesari and public festivals for Ganesha (from 1893) and Shivaji (from 1895) to bring politics to crowds. When plague struck Pune in 1897 and British officers searched homes harshly, anger boiled over: two officers were shot, and Tilak was jailed for sedition. Critics then and since have noted that religious festivals could unite one community while leaving others out.",
+        "Many Muslim leaders kept their distance from the early Congress. Sayyid Ahmad Khan warned that elections would give a permanent majority to Hindus and urged Muslims to concentrate on education. The Congress tried to reach Muslim members, and some leaders, such as Badruddin Tyabji, its president in 1887, did join. The question of how a diverse people could share power fairly had been raised, and it would shape the rest of the story."
+      ]
+    },
+    {
+      "title": "Bengal divided, swadeshi and the First World War",
+      "when": "1905–1918",
+      "body": [
+        "In 1905 Viceroy Curzon announced [[event:partition-of-bengal-and-swadeshi|the partition of Bengal]], dividing the huge province into a western part and a new province of Eastern Bengal and Assam with its capital at Dacca. Officials spoke of easier administration; many Bengalis saw a plan to weaken them. At a meeting in Calcutta Town Hall in August, [[event:partition-of-bengal-and-swadeshi#step-2|leaders called for a boycott of British goods]]. On 16 October, [[event:partition-of-bengal-and-swadeshi#step-3|the day the partition took effect]], people fasted, bathed in the Ganga and tied rakhis on each other's wrists, as Rabindranath Tagore had proposed.",
+        "[[event:partition-of-bengal-and-swadeshi#step-4|Swadeshi, making and buying Indian]], became a mass movement. Bonfires of foreign cloth were lit; Indian textile mills, soap works and banks were founded; national schools taught in Indian languages. The movement spread to Maharashtra, Punjab and Madras, where V. O. Chidambaram Pillai started an Indian-owned steamship company at Tuticorin in 1906. Young revolutionaries turned to bombs: in 1908 Khudiram Bose, aged eighteen, was hanged after an attack at Muzaffarpur.",
+        "Muslim leaders also organised. In 1906 [[event:muslim-league-founded#step-2|a deputation led by the Aga Khan met Viceroy Minto at Simla]] to ask for separate representation, and in December [[event:muslim-league-founded|the All-India Muslim League was founded]] at Dacca. The Morley–Minto reforms of 1909 enlarged the councils and granted [[event:muslim-league-founded#step-6|separate electorates for Muslims]], a decision still argued over by historians: a fair safeguard for a minority in the eyes of some, a step that hardened division in the eyes of others.",
+        "The Congress itself split in 1907 at Surat, between Moderates and Extremists such as Tilak, Lala Lajpat Rai and Bipin Chandra Pal. At the Delhi Durbar of 1911, King George V announced [[event:partition-of-bengal-and-swadeshi#step-9|that the partition was reversed]] and that the capital would move from Calcutta to Delhi. Bengal was reunited, but Bihar and Orissa and Assam were separated from it.",
+        "When the First World War began in 1914, more than a million Indians served overseas, in France, East Africa, Mesopotamia and Gallipoli, and about 74,000 died. War brought higher taxes, rising prices and forced recruitment in Punjab. In 1916 the Congress and the League signed the Lucknow Pact, and Tilak and Annie Besant launched Home Rule Leagues. [[person:mahatma-gandhi|Mohandas Karamchand Gandhi]], back from South Africa in 1915, led his first campaigns in India for indigo farmers in Champaran (1917), for peasants in Kheda and for mill workers in Ahmedabad (1918)."
+      ]
+    },
+    {
+      "title": "Gandhi's mass movements",
+      "when": "1919–1934",
+      "body": [
+        "In March 1919 the government passed the Rowlatt Act, allowing detention without trial. Gandhi called for a nationwide hartal, and protests spread. In Amritsar, after two local leaders were arrested, crowds rioted and several Europeans were killed. On 13 April, [[event:jallianwala-bagh#step-3|General Dyer ordered his troops to fire]] without warning on a peaceful gathering in the walled garden of Jallianwala Bagh. The official count was 379 dead; the Congress inquiry estimated about a thousand. [[event:jallianwala-bagh#step-5|The inquiries that followed]] censured Dyer, yet many in Britain praised him, and Indian trust in British justice was badly shaken.",
+        "Gandhi then joined the Khilafat leaders, who protested the treatment of the Ottoman sultan, in a Non-cooperation movement (1920–22): Indians left government schools, courts and councils, and boycotted foreign cloth. The movement reached villages across India. In Malabar in 1921 a rising of Mappila peasants against landlords and the state turned violent, and many Hindu neighbours were also attacked; historians still describe it in different ways. When a crowd burned a police station at Chauri Chaura in February 1922, killing 22 policemen, Gandhi called the whole movement off.",
+        "The 1920s saw struggles for dignity as well as for self-rule. In Kerala the Vaikom Satyagraha of 1924–25 demanded that people of all castes could use the roads around a temple. In Madras, E. V. Ramasamy (Periyar) started the Self-Respect Movement in 1925. In Andhra, Alluri Sitarama Raju led a forest rising in the Rampa hills (1922–24), and in the Naga hills the young Rani Gaidinliu led a religious and political movement until her arrest in 1932. In Punjab the Akali movement won Sikh control of gurdwaras.",
+        "In 1928 an all-British commission under John Simon was met with black flags and the cry 'Simon, go back'. In Lahore, Lala Lajpat Rai was beaten in a police charge and died weeks later; [[person:bhagat-singh|Bhagat Singh]] and his comrades took revenge, and Bhagat Singh was hanged in 1931. In December 1929 the Congress, under Jawaharlal Nehru, declared complete independence, Purna Swaraj, as its goal. Gandhi chose salt, taxed by the state and needed by everyone, as the symbol of the next campaign.",
+        "On 12 March 1930 [[event:salt-march|the Salt March]] left Sabarmati, and on 6 April [[event:salt-march#step-3|Gandhi picked up salt at Dandi]]. Across India people made salt, picketed liquor shops and boycotted cloth. At Peshawar the Khudai Khidmatgar, the non-violent movement of Abdul Ghaffar Khan, faced troops at the Qissa Khwani bazaar, and at [[event:salt-march#step-5|Dharasana salt works]] volunteers were beaten down in rows. [[event:salt-march#step-6|The Gandhi–Irwin pact]] of 1931 ended the campaign for a time. In 1932, after Gandhi fasted against separate electorates for the depressed classes, he and [[person:b-r-ambedkar|B. R. Ambedkar]] agreed the Poona Pact, giving reserved seats instead."
+      ]
+    },
+    {
+      "title": "Elections, war and the road to freedom",
+      "when": "1935–1947",
+      "body": [
+        "The Government of India Act of 1935 gave elected ministries to the provinces. Orissa became a province of its own in 1936, the first drawn on the basis of language. In the elections of 1937 the Congress won a majority in most provinces and formed governments. The Muslim League did poorly at first, but under [[person:muhammad-ali-jinnah|Muhammad Ali Jinnah]] it grew quickly, and its Lahore Resolution of March 1940 demanded independent states in the Muslim-majority areas of the northwest and east.",
+        "When Britain declared war on Germany in 1939 on India's behalf, without consulting Indian leaders, the Congress ministries resigned. In 1942, with Japanese armies at India's eastern border, the Cripps Mission offered dominion status after the war, which the Congress rejected. On 8 August 1942 [[event:quit-india#step-1|the Congress passed the Quit India resolution]] at Gowalia Tank in Bombay. Before dawn the next day its leaders were arrested, and [[event:quit-india#step-3|a leaderless rising]] followed: railway lines were cut and police stations attacked, and in Satara, Tamluk and Ballia [[event:quit-india#step-5|parallel governments]] ran for months.",
+        "Abroad, [[person:subhas-chandra-bose|Subhas Chandra Bose]], who had escaped house arrest in 1941, took command of the Indian National Army in Singapore in 1943 and fought alongside Japan at Imphal and Kohima in 1944. In Bengal, war, failed harvests, hoarding and official decisions produced [[event:bengal-famine|the famine of 1943]], in which about three million people died; [[event:bengal-famine#step-3|hunger emptied the villages]] while grain was still being moved and exported. Historians continue to debate the weight of each cause.",
+        "After the war, the trials of INA officers at the Red Fort in 1945–46 and a mutiny in the Royal Indian Navy at Bombay in 1946 showed that Britain could no longer rely on its Indian forces. A British Cabinet Mission tried in 1946 to keep India united in a loose federation, but trust between the Congress and the League broke down. After the League's Direct Action Day in August 1946, killings in Calcutta spread to Noakhali, Bihar and Punjab.",
+        "On [[event:independence-and-partition#step-1|3 June 1947]] the last Viceroy, Lord Mountbatten, announced that British India would be divided. [[event:independence-and-partition#step-2|A boundary commission under Cyril Radcliffe]] drew the line through Punjab and Bengal in five weeks. Pakistan became independent on 14 August and India on 15 August, when [[person:jawaharlal-nehru|Jawaharlal Nehru]] spoke of a 'tryst with destiny'. [[event:independence-and-partition#step-4|Violence and flight]] uprooted about fifteen million people and killed between several hundred thousand and two million. [[event:independence-and-partition#step-5|The princely states and Kashmir]] posed the next challenge, and Ceylon, ruled as a separate colony, became independent in February 1948."
+      ]
+    }
   ]
 }

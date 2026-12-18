@@ -18,7 +18,7 @@ Last updated: 18 December 2026. Update the "Where things stand" and progress tab
 | `main` | Version 0.2 sessions 1–13; 110 English event pages (2,200–3,000 words each); Hindi event translations; first 40 Kannada | merged |
 | PR #3 `v0.2-session-14` | People pages, glossary taps, offline app, post-1947 map changes, more Kannada/Tamil/Telugu/Malayalam events | open |
 | PR #5 `v0.2-batch2-translations` | Kannada translations of the 94 batch 2 events | open |
-| PR (new) `v0.2-chapters-and-events` | Events tab, chapter pagination, subtopic links, chapter 11 written out as the model | open, builds on PR #3 |
+| PR #6 `v0.2-chapters-and-events` | Specific events tab, chapter pagination, subtopic links, chapter 11 written out as the model (7 story pages, about 2,800 words) | open, builds on PR #3 |
 
 **Merge order:** PR #3, then PR #5 (if `content/events/index.json` conflicts, keep both sides' `translated` lists), then `v0.2-chapters-and-events`.
 
@@ -44,7 +44,7 @@ Event translations were being done by another session; it reached about 19 of 94
 
 ### A. Write the chapter pages (the biggest job; English first)
 
-For each chapter without `pages`, write 5–8 story pages of 450–650 words each (2,500–4,500 words per chapter), in time order:
+For each chapter without `pages`, write 6–8 story pages of 400–650 words each (2,500–4,500 words per chapter; chapter 11 is the model: 7 pages, about 2,800 words), in time order:
 
 - Give each page a title and years. Tell the story: who came to power, what they did, who they fought, what changed. Plain, calm language.
 - Move across the regions: north, Deccan, far south, east, northeast, west, Kashmir and the Himalaya, Sri Lanka. Do not let the Ganga plain take over.
@@ -93,16 +93,16 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 | ch08 Mughals and rivals | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch09 Long 18th century | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch10 Company rule | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch11 Raj and freedom struggle | in progress | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch11 Raj and freedom struggle | ✔ (7 pages, model) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch12 Independent South Asia | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 
 ### App changes
 
-- [ ] Events tab (`#/events`) between Chapters and Timeline, desktop and phone menus
-- [ ] Chapter pagination (`#/chapter/chNN/N`)
-- [ ] Subtopic links (`#step-N`, `#background`, …) and person links in text
-- [ ] Event teasers file and script
-- [ ] check_content.py checks the new pages and links
+- [x] Events tab (`#/events`) between Chapters and Timeline, desktop and phone menus
+- [x] Chapter pagination (`#/chapter/chNN/N`)
+- [x] Subtopic links (`#step-N`, `#background`, …) and person links in text
+- [x] Event teasers file and script
+- [x] check_content.py checks the new pages and links
 
 ## 7. Note
 

@@ -429,7 +429,7 @@ for cid in index:
         w = sum(len(re.sub(LINK, lambda m: m.group(0).split('|', 1)[1], b).split()) for b in pg['body'])
         total_words += w
         if w < 300:
-            warnings.append(f'{where}: only {w} words (aim for 450–650)')
+            warnings.append(f'{where}: only {w} words (aim for 400–650)')
         for b in pg['body']:
             for kind, target, part in LINK.findall(b):
                 if kind == 'person':

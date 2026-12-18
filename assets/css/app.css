@@ -812,11 +812,11 @@ html.layout-mobile .pager .pager-next { margin-left: auto; }
 .ev-list { list-style: none; padding: 0; margin: 0; }
 .ev-item { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .ev-head { display: flex; gap: 12px; align-items: baseline; text-decoration: none; color: var(--ink); }
-.ev-when { flex: none; min-width: 96px; font-size: 13px; font-weight: 700; color: var(--accent-ink); }
+.ev-when { flex: none; min-width: 124px; font-size: 13px; font-weight: 700; color: var(--accent-ink); }
 .ev-title { font-size: 17px; font-weight: 600; }
 .ev-head:hover .ev-title { text-decoration: underline; }
-.ev-teaser { margin: 4px 0 4px 108px; color: var(--ink-2); line-height: 1.6; }
-.ev-meta { margin: 2px 0 0 108px; font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; color: var(--muted); }
+.ev-teaser { margin: 4px 0 4px 136px; color: var(--ink-2); line-height: 1.6; }
+.ev-meta { margin: 2px 0 0 136px; font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; color: var(--muted); }
 .ev-read { font-weight: 600; margin-left: auto; }
 html.layout-mobile .ev-head { flex-direction: column; gap: 2px; }
 html.layout-mobile .ev-teaser, html.layout-mobile .ev-meta { margin-left: 0; }
