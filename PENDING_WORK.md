@@ -1,0 +1,109 @@
+# Pending work: read this first
+
+Hand-off for the next person or Claude session (for example Claude Duet) continuing Itihāsa.
+Last updated: 18 December 2026. Update the "Where things stand" and progress tables at the end of every session.
+
+## 1. What the owner wants now (18 December 2026)
+
+1. **Long chapters with pages.** Each of the 13 chapters must be **5 to 10 pages** of reading (today each is only about 700 words, about one and a half pages). Show them with **pagination**: page numbers, Previous and Next, and one page on screen at a time.
+2. **Links to the events inside that text.** When a chapter page mentions an event, the words link to that event's own page. Where it helps, the link jumps straight to the right part (subtopic) of the event, for example the part about Ashoka's remorse inside the Kalinga war page.
+3. **A "Specific Events" tab** in the top menu, between Chapters and Timeline: every event in time order, each opening its detailed story.
+4. **Everything translated in place** (no Google Translate links): event pages and the new chapter pages in Hindi, Kannada, Tamil, Telugu and Malayalam.
+5. Still true from before: India-centric everywhere; "Draft, not verified" banner; sources beside every chapter and event; Report a problem on every section; desktop and phone layouts with the switch; no length limits.
+
+## 2. Where things stand
+
+| Branch / PR | What it holds | State |
+|---|---|---|
+| `main` | Version 0.2 sessions 1–13; 110 English event pages (2,200–3,000 words each); Hindi event translations; first 40 Kannada | merged |
+| PR #3 `v0.2-session-14` | People pages, glossary taps, offline app, post-1947 map changes, more Kannada/Tamil/Telugu/Malayalam events | open |
+| PR #5 `v0.2-batch2-translations` | Kannada translations of the 94 batch 2 events | open |
+| PR (new) `v0.2-chapters-and-events` | Events tab, chapter pagination, subtopic links, chapter 11 written out as the model | open, builds on PR #3 |
+
+**Merge order:** PR #3, then PR #5 (if `content/events/index.json` conflicts, keep both sides' `translated` lists), then `v0.2-chapters-and-events`.
+
+Event translations were being done by another session; it reached about 19 of 94 batch 2 events in Tamil, Telugu and Malayalam (Kannada is complete in PR #5). Continue from the first event without a file in `content/i18n/<lang>/events/`.
+
+## 3. How the new pieces work (built in `v0.2-chapters-and-events`)
+
+- **Chapter pages** come from a new `pages` array in `content/chapters/chNN.json`:
+  ```json
+  "pages": [
+    { "title": "From Company to Crown", "when": "1858–1880",
+      "body": ["Paragraph with [[event:crown-rule-begins|the Crown took over]] …", "…"] }
+  ]
+  ```
+  Route `#/chapter/ch11/3` opens page 3. Page 1 is the overview (in brief, big picture, the list of pages, the chapter's events). Then the story pages, then "Across the regions", then "People, evidence and reading".
+- **Links inside text:**
+  - `[[event:salt-march|the Salt March]]` opens the event page.
+  - `[[event:salt-march#step-3|salt at Dandi]]` opens it at the third part of its "story" (count the headings in the event file, starting at 1). Other targets: `#background`, `#aftermath`, `#people`, `#how`.
+  - `[[person:mahatma-gandhi|Gandhi]]` opens a person page (ids in `content/people/index.json`).
+- **Events tab** `#/events`: all events in time order, grouped by chapter, with filters for era, region and words. Teasers come from `content/events/teasers.json`, built by `python3 tools/build_event_teasers.py`. Rerun it after adding or translating events.
+
+## 4. Work still to do, in order
+
+### A. Write the chapter pages (the biggest job; English first)
+
+For each chapter without `pages`, write 5–8 story pages of 450–650 words each (2,500–4,500 words per chapter), in time order:
+
+- Give each page a title and years. Tell the story: who came to power, what they did, who they fought, what changed. Plain, calm language.
+- Move across the regions: north, Deccan, far south, east, northeast, west, Kashmir and the Himalaya, Sri Lanka. Do not let the Ganga plain take over.
+- Link every event of the chapter at least once, and add subtopic links (`#step-N`) where the text discusses one part of an event. Link important people with `[[person:…]]`.
+- Say how we know: "inscriptions say…", "later chronicles claim…", "historians disagree…".
+- India-centric: name foreign rulers and states only where they act in or on India, and say how.
+- Add any new sources to the chapter's `sources` (aim for two or more that are not Wikipedia). Never invent a source.
+- After each chapter: `python3 tools/check_content.py`, look at it in the browser, commit and push. One chapter per commit.
+
+Suggested order (one chapter per sitting): ch01, ch08, ch06, ch07, ch09, ch12, ch02, ch03, ch04, ch05, ch10, ch00.
+
+### B. Translate the chapter pages
+
+For each finished chapter, add `"pages"` to `content/i18n/<lang>/chapters/chNN.json` for `hi`, `kn`, `ta`, `te`, `ml`: the same number of pages and paragraphs, in the same order. Keep every `[[event:…]]` and `[[person:…]]` link, translating only the words after `|`. Use the glossary terms and era formats already in `content/i18n/glossary.json`. Natural, school-textbook language; not word for word.
+
+### C. Finish the event translations
+
+Tamil, Telugu and Malayalam for the remaining batch 2 events (and anything missing in Hindi and Kannada). Same structure as the English file. Then run `python3 tools/build_event_teasers.py` and `python3 tools/build_search.py`.
+
+### D. Keep the indexes in step
+
+After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, `tools/check_content.py`.
+
+## 5. How to work
+
+- Run locally: `python3 -m http.server 8000`, open <http://localhost:8000>.
+- Test in headless Chrome (Playwright) at 1440×900 and 390×844 in all six languages; launch Chrome with `--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist` so the map draws.
+- Push after every small chunk (one chapter, or 5 to 10 translated events), so little is lost if a session stops.
+- Never send a test report: the form emails the owner.
+- If `gh pr create` fails, use `gh api repos/shyamun/Indian_History/pulls -f title=… -f head=… -f base=main -f body=…`.
+
+## 6. Progress
+
+### Chapter pages (✔ done, ✘ not yet)
+
+| Chapter | English pages | hi | kn | ta | te | ml |
+|---|---|---|---|---|---|---|
+| ch00 Prologue | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch01 Mauryan empire | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch02 Many kingdoms | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch03 Gupta age | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch04 Harsha, Chalukyas, Pallavas | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch05 Contest for Kannauj | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch06 Cholas, Rajputs, raids | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch07 Sultanates, southern empires | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch08 Mughals and rivals | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch09 Long 18th century | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch10 Company rule | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch11 Raj and freedom struggle | in progress | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch12 Independent South Asia | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+
+### App changes
+
+- [ ] Events tab (`#/events`) between Chapters and Timeline, desktop and phone menus
+- [ ] Chapter pagination (`#/chapter/chNN/N`)
+- [ ] Subtopic links (`#step-N`, `#background`, …) and person links in text
+- [ ] Event teasers file and script
+- [ ] check_content.py checks the new pages and links
+
+## 7. Note
+
+The link `github.com/shyamun/aiml-academy/tree/claude/tasks-190-onward` given on 18 December points to the AI/ML Academy app, not Itihāsa. Nothing was changed there.
