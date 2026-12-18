@@ -1,5 +1,7 @@
 # Changes for version 0.2
 
+**Status, 18 December 2026 (batch 2, Hindi and Kannada):** all 94 batch 2 events translated into Hindi (merged with PR #2) and Kannada (branch v0.2-batch2-translations), marked as draft translations. Tamil, Telugu and Malayalam translations of batch 2 are still to do.
+
 **Status, 17 December 2026 (batch 2, English):** all 94 batch 2 events written in English on branch v0.2-session-3 (about 2,260–2,900 words each), marked written in `content/events/index.json`, search rebuilt. Every source is marked unverified. Some places named in the events are not in `data/places.json` yet (for example Pokhran, Kargil, Tawang, Jaffna, Kushinagar, Samarkand), so they are left off the map. Translations next.
 
 **Status, 17 December 2026 (Session 13):** Session 13 done on branch v0.2-session-3: reading tools in `assets/js/reader.js`. Text size (A− / A+) and dark mode in the layout menu, saved on the device; Save, Share (copy link, WhatsApp, or the phone's own share sheet), Read aloud (only when the device has a voice for the language) and Print buttons on chapter and event pages; "Continue reading" and saved pages on the chapter list; "Share this view" for map years; a print stylesheet. Not tested in a browser. Still open from section 4: people pages, glossary taps, offline app, today's states outline, quizzes; batch 2 events (94) not written.
