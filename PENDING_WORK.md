@@ -1,7 +1,7 @@
 # Pending work: read this first
 
 Hand-off for the next person or Claude session (for example Claude Duet) continuing Itihāsa.
-Last updated: 18 December 2026. Update the "Where things stand" and progress tables at the end of every session.
+Last updated: 18 December 2026 (afternoon). Working branch: `v0.2-session-14`. Update the "Where things stand" and progress tables at the end of every session.
 
 ## 1. What the owner wants now (18 December 2026)
 
@@ -13,18 +13,18 @@ Last updated: 18 December 2026. Update the "Where things stand" and progress tab
 
 ## 2. Where things stand
 
+**All work now happens on one branch: `v0.2-session-14` (PR #3).** Pull before you start and push after every small chunk, because more than one session may be working on it.
+
 | Branch / PR | What it holds | State |
 |---|---|---|
-| `main` | Version 0.2 sessions 1–13; 110 English event pages (2,200–3,000 words each); Hindi event translations; first 40 Kannada | merged |
-| PR #3 `v0.2-session-14` | People pages, glossary taps, offline app, post-1947 map changes, more Kannada/Tamil/Telugu/Malayalam events | open |
-| PR #5 `v0.2-batch2-translations` | Kannada translations of the 94 batch 2 events | open |
-| PR #6 `v0.2-chapters-and-events` | Specific events tab, chapter pagination, subtopic links, chapter 11 written out as the model (7 story pages, about 2,800 words) | open, builds on PR #3 |
+| `main` | Version 0.2 sessions 1–13 | merged |
+| PR #3 `v0.2-session-14` | Everything since: people pages, glossary taps, offline app, post-1947 map changes, the Specific events tab, chapter pagination, subtopic links, chapter 11 written out, this file, and all event translations so far | **open: the working branch** |
+| PR #5 `v0.2-batch2-translations` | Kannada translations of the batch 2 events | already merged into `v0.2-session-14`; can be closed |
+| PR #6 `v0.2-chapters-and-events` | Events tab, pagination, chapter 11 | already merged into `v0.2-session-14`; can be closed |
 
-**Merge order:** PR #3, then PR #5 (if `content/events/index.json` conflicts, keep both sides' `translated` lists), then `v0.2-chapters-and-events`.
+Event translations (of 110 events): Hindi 110, Kannada 110, Tamil 52, Telugu 48, Malayalam 48. Continue Tamil, Telugu and Malayalam from the first event without a file in `content/i18n/<lang>/events/`.
 
-Event translations were being done by another session; it reached about 19 of 94 batch 2 events in Tamil, Telugu and Malayalam (Kannada is complete in PR #5). Continue from the first event without a file in `content/i18n/<lang>/events/`.
-
-## 3. How the new pieces work (built in `v0.2-chapters-and-events`)
+## 3. How the new pieces work (now in `v0.2-session-14`)
 
 - **Chapter pages** come from a new `pages` array in `content/chapters/chNN.json`:
   ```json
