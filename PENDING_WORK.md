@@ -22,6 +22,10 @@ Last updated: 18 December 2026 (afternoon). Working branch: `v0.2-session-14`. U
 | PR #5 `v0.2-batch2-translations` | Kannada translations of the batch 2 events | already merged into `v0.2-session-14`; can be closed |
 | PR #6 `v0.2-chapters-and-events` | Events tab, pagination, chapter 11 | already merged into `v0.2-session-14`; can be closed |
 
+**Chapter pages in English: done for all 13 chapters** (18 December 2026). Every chapter now has 7 story pages (chapter 12 has 8), about 37,000 words in all, so each chapter shows 10 pages (11 for chapter 12) with pagination. Every event of every chapter is linked from the story text, with subtopic links (`#step-N`) and person links. Each chapter also gained 3–4 book sources.
+
+Chapter pages in the other languages: **not started.** Until a page is translated, the app shows the English paragraph with a small "English" label, so nothing breaks.
+
 Event translations (of 110 events): Hindi 110, Kannada 110, Tamil 52, Telugu 48, Malayalam 48. Continue Tamil, Telugu and Malayalam from the first event without a file in `content/i18n/<lang>/events/`.
 
 ## 3. How the new pieces work (now in `v0.2-session-14`)
@@ -42,7 +46,9 @@ Event translations (of 110 events): Hindi 110, Kannada 110, Tamil 52, Telugu 48,
 
 ## 4. Work still to do, in order
 
-### A. Write the chapter pages (the biggest job; English first)
+### A. Write the chapter pages (English): DONE
+
+All 13 chapters are written. The notes below stay as the rules for any later rewrite or new chapter. If you change the number of paragraphs on a page that is already translated, change the translations in the same commit, or check_content.py will report an error.
 
 For each chapter without `pages`, write 6–8 story pages of 400–650 words each (2,500–4,500 words per chapter; chapter 11 is the model: 7 pages, about 2,800 words), in time order:
 
@@ -58,7 +64,19 @@ Suggested order (one chapter per sitting): ch01, ch08, ch06, ch07, ch09, ch12, c
 
 ### B. Translate the chapter pages
 
-For each finished chapter, add `"pages"` to `content/i18n/<lang>/chapters/chNN.json` for `hi`, `kn`, `ta`, `te`, `ml`: the same number of pages and paragraphs, in the same order. Keep every `[[event:…]]` and `[[person:…]]` link, translating only the words after `|`. Use the glossary terms and era formats already in `content/i18n/glossary.json`. Natural, school-textbook language; not word for word.
+**This is now the biggest job.** For each chapter, add `"pages"` to `content/i18n/<lang>/chapters/chNN.json` for `hi`, `kn`, `ta`, `te`, `ml`: the same number of pages and paragraphs, in the same order. Keep every `[[event:…]]` and `[[person:…]]` link, translating only the words after `|`. Use the glossary terms and era formats already in `content/i18n/glossary.json`. Natural, school-textbook language; not word for word.
+
+```json
+"pages": [
+  { "title": "ಮೌರ್ಯರ ಉದಯ", "when": "ಸುಮಾರು ಕ್ರಿ.ಪೂ. 322–297",
+    "body": ["… [[event:chandragupta-takes-magadha#step-3|ನಂದರನ್ನು ಸೋಲಿಸಿದನು]] …", "…"] }
+]
+```
+
+- Suggested order: Kannada first (the owner reads it), then Hindi, Tamil, Telugu, Malayalam; chapters in order ch00 to ch12.
+- One chapter in one language per commit, then push. A chapter is about 2,500–3,500 English words.
+- Keep years, numbers and names the same as the English; write years in the language's own era words (see the `era` entries in `content/i18n/<lang>.json`).
+- After each commit run `python3 tools/check_content.py`: it reports a page or paragraph count that does not match the English, and a link that points nowhere.
 
 ### C. Finish the event translations
 
