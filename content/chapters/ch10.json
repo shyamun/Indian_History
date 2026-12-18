@@ -4,7 +4,7 @@
   "from": 1818,
   "to": 1857,
   "approx": false,
-  "span": "1818\u20131858",
+  "span": "1818–1858",
   "title": "Company rule",
   "oneLine": "The East India Company ruled most of India, swallowed the Sikh empire and many kingdoms, and faced a great revolt in 1857.",
   "summary": "After 1818 the East India Company was the paramount power. It conquered Sindh (1843) and, after two wars, the Sikh empire (1849), and annexed states through the 'doctrine of lapse'. Indian reformers such as Ram Mohan Roy and Savitribai and Jyotirao Phule debated faith, caste and education; sati was banned in 1829; railways arrived in the 1850s. In 1857 sepoys at Meerut rebelled, and the revolt spread across the north under leaders such as Bahadur Shah Zafar, Rani Lakshmibai and Kunwar Singh. After crushing it, Britain ended Company rule in 1858.",
@@ -14,71 +14,359 @@
     "In May 1857, sepoys at Meerut rebelled and marched to Delhi, proclaiming the old emperor Bahadur Shah Zafar as their leader. The revolt spread through the north and centre, led by figures such as Rani Lakshmibai of Jhansi, Nana Saheb, Tatya Tope, Begum Hazrat Mahal and Kunwar Singh. It was crushed with great violence by 1858, and the British Crown then took over from the Company."
   ],
   "regions": [
-    {"r": "ganga", "text": "Awadh's annexation in 1856 angered its soldiers and landholders. Lucknow saw a long siege in 1857, with Begum Hazrat Mahal leading the rebels there, and Kanpur saw some of the worst killings on both sides."},
-    {"r": "northwest", "text": "Ranjit Singh's death in 1839 left a weakened Sikh state. The Company won the Anglo-Sikh wars of 1845\u201346 and 1848\u201349 and annexed Punjab; Sindh had been conquered in 1843."},
-    {"r": "central", "text": "Rani Lakshmibai of Jhansi fought the British in 1857\u201358 and died in battle near Gwalior. Tatya Tope kept up a guerrilla war until 1859."},
-    {"r": "east", "text": "Calcutta was the Company's capital and the centre of a lively world of reform, print and debate. The Santhal rebellion of 1855\u201356 rose against landlords, moneylenders and officials."},
-    {"r": "northeast", "text": "After the First Anglo-Burmese War (1824\u201326), the Company took Assam, and tea plantations soon began there."},
-    {"r": "deccan", "text": "Hyderabad and Mysore remained princely states. In Maharashtra, the Phules began their campaigns for education and against caste."},
-    {"r": "south", "text": "Madras Presidency covered much of the south, while Travancore and Cochin were princely states. Under the ryotwari system, cultivators paid land tax directly to the state."},
-    {"r": "himalaya", "text": "In 1846 the Dogra ruler Gulab Singh acquired Kashmir from the British under the Treaty of Amritsar, founding the princely state of Jammu and Kashmir."},
-    {"r": "lanka", "text": "Britain ruled all of Sri Lanka after taking Kandy in 1815, and coffee plantations brought Tamil workers from south India."}
+    {
+      "r": "ganga",
+      "text": "Awadh's annexation in 1856 angered its soldiers and landholders. Lucknow saw a long siege in 1857, with Begum Hazrat Mahal leading the rebels there, and Kanpur saw some of the worst killings on both sides."
+    },
+    {
+      "r": "northwest",
+      "text": "Ranjit Singh's death in 1839 left a weakened Sikh state. The Company won the Anglo-Sikh wars of 1845–46 and 1848–49 and annexed Punjab; Sindh had been conquered in 1843."
+    },
+    {
+      "r": "central",
+      "text": "Rani Lakshmibai of Jhansi fought the British in 1857–58 and died in battle near Gwalior. Tatya Tope kept up a guerrilla war until 1859."
+    },
+    {
+      "r": "east",
+      "text": "Calcutta was the Company's capital and the centre of a lively world of reform, print and debate. The Santhal rebellion of 1855–56 rose against landlords, moneylenders and officials."
+    },
+    {
+      "r": "northeast",
+      "text": "After the First Anglo-Burmese War (1824–26), the Company took Assam, and tea plantations soon began there."
+    },
+    {
+      "r": "deccan",
+      "text": "Hyderabad and Mysore remained princely states. In Maharashtra, the Phules began their campaigns for education and against caste."
+    },
+    {
+      "r": "south",
+      "text": "Madras Presidency covered much of the south, while Travancore and Cochin were princely states. Under the ryotwari system, cultivators paid land tax directly to the state."
+    },
+    {
+      "r": "himalaya",
+      "text": "In 1846 the Dogra ruler Gulab Singh acquired Kashmir from the British under the Treaty of Amritsar, founding the princely state of Jammu and Kashmir."
+    },
+    {
+      "r": "lanka",
+      "text": "Britain ruled all of Sri Lanka after taking Kandy in 1815, and coffee plantations brought Tamil workers from south India."
+    }
   ],
   "turningPoints": [
-    {"event": "treaty-of-yandabo", "y": 1826, "when": "1826", "text": "Treaty of Yandabo: the Company takes Assam.", "place": "guwahati"},
-    {"event": "ban-on-sati", "y": 1829, "when": "1829", "text": "Sati is banned in the Bengal Presidency.", "place": "calcutta"},
-    {"event": "conquest-of-sindh", "y": 1843, "when": "1843", "text": "Sindh is conquered.", "place": "hyderabad_sindh"},
-    {"event": "treaty-of-amritsar", "y": 1846, "when": "1846", "text": "The Treaty of Amritsar creates the princely state of Jammu and Kashmir.", "place": "amritsar"},
-    {"event": "phules-girls-school", "y": 1848, "when": "1848", "text": "The Phules open a school for girls in Pune.", "place": "pune"},
-    {"event": "annexation-of-punjab", "y": 1849, "when": "1849", "text": "Punjab is annexed.", "place": "lahore"},
-    {"event": "first-passenger-train", "y": 1853, "when": "1853", "text": "The first passenger train runs from Bombay to Thane.", "place": "bombay"},
-    {"event": "annexation-of-awadh", "y": 1856, "when": "1856", "text": "Awadh is annexed.", "place": "lucknow"},
-    {"event": "revolt-of-1857", "y": 1857, "when": "1857", "text": "The revolt begins at Meerut.", "place": "meerut"}
+    {
+      "event": "treaty-of-yandabo",
+      "y": 1826,
+      "when": "1826",
+      "text": "Treaty of Yandabo: the Company takes Assam.",
+      "place": "guwahati"
+    },
+    {
+      "event": "ban-on-sati",
+      "y": 1829,
+      "when": "1829",
+      "text": "Sati is banned in the Bengal Presidency.",
+      "place": "calcutta"
+    },
+    {
+      "event": "conquest-of-sindh",
+      "y": 1843,
+      "when": "1843",
+      "text": "Sindh is conquered.",
+      "place": "hyderabad_sindh"
+    },
+    {
+      "event": "treaty-of-amritsar",
+      "y": 1846,
+      "when": "1846",
+      "text": "The Treaty of Amritsar creates the princely state of Jammu and Kashmir.",
+      "place": "amritsar"
+    },
+    {
+      "event": "phules-girls-school",
+      "y": 1848,
+      "when": "1848",
+      "text": "The Phules open a school for girls in Pune.",
+      "place": "pune"
+    },
+    {
+      "event": "annexation-of-punjab",
+      "y": 1849,
+      "when": "1849",
+      "text": "Punjab is annexed.",
+      "place": "lahore"
+    },
+    {
+      "event": "first-passenger-train",
+      "y": 1853,
+      "when": "1853",
+      "text": "The first passenger train runs from Bombay to Thane.",
+      "place": "bombay"
+    },
+    {
+      "event": "annexation-of-awadh",
+      "y": 1856,
+      "when": "1856",
+      "text": "Awadh is annexed.",
+      "place": "lucknow"
+    },
+    {
+      "event": "revolt-of-1857",
+      "y": 1857,
+      "when": "1857",
+      "text": "The revolt begins at Meerut.",
+      "place": "meerut"
+    }
   ],
   "people": [
-    {"name": "Ram Mohan Roy", "when": "1772\u20131833", "text": "Reformer who campaigned against sati and founded the Brahmo Samaj."},
-    {"name": "Savitribai Phule", "when": "1831\u20131897", "text": "Teacher and poet who opened schools for girls."},
-    {"name": "Jyotirao Phule", "when": "1827\u20131890", "text": "Reformer who fought caste discrimination and founded the Satyashodhak Samaj."},
-    {"name": "Rani Lakshmibai", "when": "c. 1828\u20131858", "text": "Queen of Jhansi who fought in 1857\u201358."},
-    {"name": "Bahadur Shah Zafar", "when": "1775\u20131862", "text": "The last Mughal emperor, exiled to Rangoon after 1857."},
-    {"name": "Begum Hazrat Mahal", "when": "c. 1820\u20131879", "text": "Led the rebels in Lucknow."},
-    {"name": "Kunwar Singh", "when": "1777\u20131858", "text": "Elderly landholder of Jagdishpur who led the revolt in Bihar."},
-    {"name": "Lord Dalhousie", "when": "1812\u20131860", "text": "Governor-General behind the doctrine of lapse."}
+    {
+      "name": "Ram Mohan Roy",
+      "when": "1772–1833",
+      "text": "Reformer who campaigned against sati and founded the Brahmo Samaj."
+    },
+    {
+      "name": "Savitribai Phule",
+      "when": "1831–1897",
+      "text": "Teacher and poet who opened schools for girls."
+    },
+    {
+      "name": "Jyotirao Phule",
+      "when": "1827–1890",
+      "text": "Reformer who fought caste discrimination and founded the Satyashodhak Samaj."
+    },
+    {
+      "name": "Rani Lakshmibai",
+      "when": "c. 1828–1858",
+      "text": "Queen of Jhansi who fought in 1857–58."
+    },
+    {
+      "name": "Bahadur Shah Zafar",
+      "when": "1775–1862",
+      "text": "The last Mughal emperor, exiled to Rangoon after 1857."
+    },
+    {
+      "name": "Begum Hazrat Mahal",
+      "when": "c. 1820–1879",
+      "text": "Led the rebels in Lucknow."
+    },
+    {
+      "name": "Kunwar Singh",
+      "when": "1777–1858",
+      "text": "Elderly landholder of Jagdishpur who led the revolt in Bihar."
+    },
+    {
+      "name": "Lord Dalhousie",
+      "when": "1812–1860",
+      "text": "Governor-General behind the doctrine of lapse."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Company records, newspapers, letters and Indian petitions."},
-    {"label": "evidence", "text": "Rebel proclamations, and Indian accounts such as Ghalib's Dastambu, a diary of Delhi in 1857."},
-    {"label": "debated", "text": "Most early histories of 1857 were written by the British; later historians added Indian sources and voices."}
+    {
+      "label": "evidence",
+      "text": "Company records, newspapers, letters and Indian petitions."
+    },
+    {
+      "label": "evidence",
+      "text": "Rebel proclamations, and Indian accounts such as Ghalib's Dastambu, a diary of Delhi in 1857."
+    },
+    {
+      "label": "debated",
+      "text": "Most early histories of 1857 were written by the British; later historians added Indian sources and voices."
+    }
   ],
   "debates": [
     "Whether 1857 was a mutiny, a peasant revolt or a first war of independence; it was partly each.",
     "How far colonial 'reforms' helped or harmed Indian society."
   ],
   "connections": [
-    "Opium grown in British India was sold in China, and Britain fought the Opium Wars (1839\u201342 and 1856\u201360) to keep that trade open.",
+    "Opium grown in British India was sold in China, and Britain fought the Opium Wars (1839–42 and 1856–60) to keep that trade open.",
     "After slavery was abolished in the British empire (1833), many Indians went as indentured labourers to Mauritius, the Caribbean, Fiji and South Africa.",
-    "Russia's advance into Central Asia led to the 'Great Game' rivalry with British India, and Britain fought Afghanistan in 1839\u201342."
+    "Russia's advance into Central Asia led to the 'Great Game' rivalry with British India, and Britain fought Afghanistan in 1839–42."
   ],
   "readNext": [
-    {"level": "start", "text": "William Dalrymple, The Last Mughal (2006)"},
-    {"level": "deeper", "text": "Rudrangshu Mukherjee, Awadh in Revolt, 1857\u20131858 (1984)"},
-    {"level": "deeper", "text": "Bipan Chandra and others, India's Struggle for Independence (1989), opening chapters"},
-    {"level": "primary", "text": "Vishnubhat Godse, Maza Pravas, an eyewitness account of 1857 (English: 1857, The Real Story of the Great Uprising, 2011)"}
+    {
+      "level": "start",
+      "text": "William Dalrymple, The Last Mughal (2006)"
+    },
+    {
+      "level": "deeper",
+      "text": "Rudrangshu Mukherjee, Awadh in Revolt, 1857–1858 (1984)"
+    },
+    {
+      "level": "deeper",
+      "text": "Bipan Chandra and others, India's Struggle for Independence (1989), opening chapters"
+    },
+    {
+      "level": "primary",
+      "text": "Vishnubhat Godse, Maza Pravas, an eyewitness account of 1857 (English: 1857, The Real Story of the Great Uprising, 2011)"
+    }
   ],
   "goSee": [
-    {"name": "Jhansi fort (Uttar Pradesh)", "place": "jhansi", "text": "Rani Lakshmibai's fort."},
-    {"name": "The Residency, Lucknow", "place": "lucknow", "text": "Ruins kept as they were after the siege of 1857."},
-    {"name": "Bhide Wada, Pune", "place": "pune", "text": "Site of the Phules' first school for girls."},
-    {"name": "Lahore Fort (Pakistan)", "place": "lahore", "text": "With Ranjit Singh's samadhi beside it."}
+    {
+      "name": "Jhansi fort (Uttar Pradesh)",
+      "place": "jhansi",
+      "text": "Rani Lakshmibai's fort."
+    },
+    {
+      "name": "The Residency, Lucknow",
+      "place": "lucknow",
+      "text": "Ruins kept as they were after the siege of 1857."
+    },
+    {
+      "name": "Bhide Wada, Pune",
+      "place": "pune",
+      "text": "Site of the Phules' first school for girls."
+    },
+    {
+      "name": "Lahore Fort (Pakistan)",
+      "place": "lahore",
+      "text": "With Ranjit Singh's samadhi beside it."
+    }
   ],
-  "places": ["calcutta", "bombay", "madras", "delhi", "meerut", "lucknow", "kanpur", "jhansi", "gwalior", "jagdishpur", "lahore", "amritsar", "hyderabad_sindh", "pune", "guwahati", "kandy"],
+  "places": [
+    "calcutta",
+    "bombay",
+    "madras",
+    "delhi",
+    "meerut",
+    "lucknow",
+    "kanpur",
+    "jhansi",
+    "gwalior",
+    "jagdishpur",
+    "lahore",
+    "amritsar",
+    "hyderabad_sindh",
+    "pune",
+    "guwahati",
+    "kandy"
+  ],
   "sources": [
-    {"title": "Company rule in India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"},
-    {"title": "Anglo-Sikh wars (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anglo-Sikh_wars"},
-    {"title": "Doctrine of lapse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Doctrine_of_lapse"},
-    {"title": "Ram Mohan Roy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy"},
-    {"title": "Savitribai Phule (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Savitribai_Phule"},
-    {"title": "Indian Rebellion of 1857 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"},
-    {"title": "Rani of Jhansi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"}
+    {
+      "title": "Company rule in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+    },
+    {
+      "title": "Anglo-Sikh wars (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Sikh_wars"
+    },
+    {
+      "title": "Doctrine of lapse (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Doctrine_of_lapse"
+    },
+    {
+      "title": "Ram Mohan Roy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy"
+    },
+    {
+      "title": "Savitribai Phule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Savitribai_Phule"
+    },
+    {
+      "title": "Indian Rebellion of 1857 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+    },
+    {
+      "title": "Rani of Jhansi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+    },
+    {
+      "title": "Rudrangshu Mukherjee, Awadh in Revolt, 1857–1858: A Study of Popular Resistance (Oxford University Press, 1984)",
+      "url": "https://openlibrary.org/search?q=Awadh+in+Revolt+1857-1858"
+    },
+    {
+      "title": "Rosalind O'Hanlon, Caste, Conflict and Ideology: Mahatma Jotirao Phule and Low Caste Protest in Nineteenth-Century Western India (Cambridge University Press, 1985)",
+      "url": "https://openlibrary.org/search?q=Caste+Conflict+and+Ideology+O%27Hanlon"
+    },
+    {
+      "title": "Lata Mani, Contentious Traditions: The Debate on Sati in Colonial India (University of California Press, 1998)",
+      "url": "https://openlibrary.org/search?q=Contentious+Traditions+The+Debate+on+Sati"
+    },
+    {
+      "title": "Ian J. Kerr, Building the Railways of the Raj, 1850–1900 (Oxford University Press, 1995)",
+      "url": "https://openlibrary.org/search?q=Building+the+Railways+of+the+Raj"
+    }
+  ],
+  "pages": [
+    {
+      "title": "The Company's India",
+      "when": "1818–1837",
+      "body": [
+        "After the defeat of the Marathas in 1818, the East India Company was the paramount power in India. It ruled much of the subcontinent directly, through the presidencies of Bengal, Madras and Bombay, and the rest through more than five hundred princes, who kept their thrones but accepted a British Resident at their courts and the Company's control of their foreign affairs. In Nagpur, the deposed Bhonsle ruler [[person:appa-sahib-bhonsle|Appa Sahib]] escaped and spent the rest of his life as a fugitive.",
+        "The Company's first concern was revenue. In Bengal the Permanent Settlement of 1793 had fixed the land tax forever and made the zamindars owners of the land. In Madras, Thomas Munro introduced the ryotwari system, settling the tax directly with each cultivator, and it spread to Bombay under [[person:mountstuart-elphinstone|Mountstuart Elphinstone]]. In the north, the mahalwari system settled it with village communities. Everywhere the demand was heavy and had to be paid in cash on fixed dates, and many peasants fell into debt or lost their land to moneylenders.",
+        "Trade changed too. In 1813 Parliament ended the Company's monopoly of trade with India, and machine-made cotton cloth from Lancashire poured in, while Indian cloth faced heavy duties in Britain. Indian weavers lost their markets, and the population of Dhaka, once famous for its muslins, fell sharply. In 1833 the Company stopped trading altogether and became only a government.",
+        "Resistance flared in many places. In Odisha the Paikas, the old militia of the Khurda kingdom, rose in 1817 under Bakshi Jagabandhu. In 1824 Rani Chennamma of Kittur in Karnataka fought the Company when it refused to recognise her adopted son, and died in prison. The Kols of Chota Nagpur rose in 1831–32, and in 1855 the Santhals, led by the brothers Sidhu and Kanhu Murmu, rebelled against moneylenders, landlords and officials until the army crushed them.",
+        "The Company also debated what Indians should learn. Some officials, called Orientalists, supported Sanskrit, Arabic and Persian learning, and scholars such as [[person:james-prinsep|James Prinsep]], who deciphered the Brahmi script of Ashoka's edicts in 1837, worked with Indian pandits. Others, led by Thomas Macaulay in his Minute of 1835, argued for English education to create a class of Indians English in taste and opinion. The government chose to spend its education funds on English, and in 1837 Persian was replaced as the language of the courts."
+      ]
+    },
+    {
+      "title": "War with Burma and the northeast",
+      "when": "1817–1839",
+      "body": [
+        "In the northeast, the six-hundred-year-old Ahom kingdom of Assam had been weakened by civil wars and the long Moamoria rebellion. Between 1817 and 1821 the Burmese kings of the Konbaung dynasty, who had already taken Arakan, invaded Assam and then Manipur. Assamese and Manipuri memory recalls the Burmese occupation for its cruelty, and thousands fled to Bengal and Cachar.",
+        "When Burmese armies threatened Cachar and the Company's border in Bengal, the Company declared war in 1824. It was [[event:treaty-of-yandabo#step-1|a war on two fronts]]: on land through Assam, Manipur and Arakan, and by sea against Rangoon. The Burmese general [[person:maha-bandula|Maha Bandula]] at first won victories in Arakan.",
+        "The war needed Indian soldiers to go to Burma, and some feared losing caste by crossing the sea. In November 1824 at [[event:treaty-of-yandabo#step-2|Barrackpore]], near Calcutta, sepoys of the 47th Bengal Native Infantry refused to march without proper transport and were fired on by British artillery; many were killed and their leaders hanged. It was a warning that the Company ignored.",
+        "In 1825 [[event:treaty-of-yandabo#step-3|the Burmese were driven out of Assam and Manipur]]; in Manipur the exiled prince [[person:gambhir-singh|Gambhir Singh]] raised a force, the Manipur Levy, and freed his kingdom. In the south, Bandula was killed at [[event:treaty-of-yandabo#step-4|Danubyu]] in April 1825, and General [[person:archibald-campbell|Archibald Campbell]] marched up the Irrawaddy towards the Burmese capital.",
+        "At Yandabo in February 1826 the envoys of King [[person:bagyidaw|Bagyidaw]] signed [[event:treaty-of-yandabo#step-5|the treaty]]: Burma gave up Assam, Manipur, Arakan and Tenasserim and paid a large indemnity. It was one of the longest and most costly wars the Company fought, and thousands of its soldiers died of disease. Read more in [[event:treaty-of-yandabo|the treaty of Yandabo]].",
+        "[[event:treaty-of-yandabo#step-6|Assam's future was decided by the Company]]. Its agent, [[person:david-scott|David Scott]], governed the new frontier until his death in 1831. In 1833 the Ahom prince [[person:purandar-singha|Purandar Singha]] was restored as a tributary ruler of Upper Assam, but in 1838 he was removed and the whole valley annexed. Tea, found to grow well in Assam, was planted on a large scale by the Assam Company from 1839, later with labourers brought from central India under harsh contracts. In the Khasi hills, U Tirot Sing fought a guerrilla war against the British from 1829 until his capture in 1833."
+      ]
+    },
+    {
+      "title": "Reformers and the ban on sati",
+      "when": "1815–1837",
+      "body": [
+        "In Calcutta, a new kind of public life grew up among educated Bengalis, with newspapers, debating societies and schools such as the Hindu College, founded in 1817. Its central figure was [[person:ram-mohan-roy|Ram Mohan Roy]] (1772–1833), a scholar of Persian, Arabic, Sanskrit and English who had worked for the Company. He translated the Upanishads into Bengali and English, argued that they taught the worship of one formless God, and in 1828 founded the Brahmo Sabha, later the Brahmo Samaj.",
+        "His most famous campaign was against sati, the burning of widows on their husbands' funeral pyres. Official returns recorded more than eight thousand cases in the Bengal Presidency between 1815 and 1828, most of them near Calcutta. [[event:ban-on-sati#step-1|Ram Mohan's campaign]], in pamphlets from 1818, argued from the scriptures themselves that sati was not required, and appealed to compassion for the women, who were often pressured or forced.",
+        "There were [[event:ban-on-sati#step-2|petitions on both sides]]. Orthodox leaders such as [[person:radhakanta-deb|Radhakanta Deb]] defended sati as a sacred custom that the government had promised not to touch, while the court pandit [[person:mrityunjay-vidyalankar|Mrityunjay Vidyalankar]] had already given an opinion that the scriptures did not command it. The governor-general, [[person:lord-william-bentinck|Lord William Bentinck]], consulted officers and judges and [[event:ban-on-sati#step-3|decided to act]].",
+        "On 4 December 1829 [[event:ban-on-sati#step-4|Regulation XVII]] made sati illegal in the Bengal Presidency and treated those who helped as guilty of homicide. Its opponents [[event:ban-on-sati#step-5|appealed to London]]; Ram Mohan went to England, partly to oppose them, and the Privy Council rejected the appeal in 1832. He died at Bristol in 1833, where his tomb still stands. [[event:ban-on-sati#step-6|Madras and Bombay passed similar laws]] in 1830, and the princely states followed over the next decades. Read more in [[event:ban-on-sati|the ban on sati]].",
+        "Bentinck's government also took on the thugs, gangs said to strangle travellers in the name of the goddess Kali; [[person:william-sleeman|William Sleeman]] led a campaign of arrests and trials in the 1830s using informers, though historians now think British fears made the phenomenon seem larger and more uniform than it was. In Calcutta the young teacher Henry Derozio inspired his students, called Young Bengal, to question everything, and missionaries at Serampore printed books in many Indian languages.",
+        "Reform had limits. Most of it was debated by a small educated class in the cities, and many Indians saw the Company's laws on religion and custom as interference. The question of who had the right to change Indian society, Indians themselves or their foreign rulers, would be argued for the rest of the century."
+      ]
+    },
+    {
+      "title": "Sindh and the Sikh kingdom",
+      "when": "1818–1849",
+      "body": [
+        "In the northwest, [[person:ranjit-singh|Maharaja Ranjit Singh]] had built the last great independent kingdom in India. From Lahore he ruled the Punjab, took Multan in 1818, Kashmir in 1819 and Peshawar in 1834, and the Dogra general [[person:zorawar-singh|Zorawar Singh]], serving under the Jammu raja [[person:gulab-singh|Gulab Singh]], conquered Ladakh and Baltistan before dying on a campaign in western Tibet in 1841. Ranjit's army, the Khalsa, trained by European officers, was one of the best in Asia.",
+        "The British, afraid of Russian influence in Central Asia, invaded Afghanistan in 1839 to put their own candidate on the throne. The First Anglo-Afghan War ended in disaster in January 1842, when the army retreating from Kabul was destroyed in the snowbound passes. To restore British prestige, the new governor-general, [[person:lord-ellenborough|Lord Ellenborough]], turned to Sindh, ruled by the Talpur Mirs, who had been forced to let British troops cross their land.",
+        "[[person:sir-charles-napier|Sir Charles Napier]] [[event:conquest-of-sindh#step-1|arrived]] in 1842 and [[event:conquest-of-sindh#step-2|imposed a harsh new treaty]] on the Mirs. When Baloch fighters [[event:conquest-of-sindh#step-3|attacked the British Residency]] at Hyderabad in February 1843, [[person:james-outram|James Outram]] escaped by river. At [[event:conquest-of-sindh#step-4|Miani]] on 17 February Napier's small army defeated a much larger Talpur force. [[person:mir-sher-muhammad-talpur|Mir Sher Muhammad]], the Lion of Sindh, fought on, but at [[event:conquest-of-sindh#step-5|Dubba]] in March he too was beaten; the commander [[person:hosh-muhammad-sheedi|Hosh Muhammad Sheedi]], who fell there, is remembered in Sindh as a hero. [[event:conquest-of-sindh#step-6|Sindh was annexed]], and a London magazine later joked that Napier had reported his victory in one Latin word, peccavi, I have sinned. Read more in [[event:conquest-of-sindh|the conquest of Sindh]].",
+        "In the Punjab, Ranjit Singh's death in 1839 was followed by years of murders and coups, as his sons and grandsons died one after another and the army's councils grew powerful. In 1843 the child [[person:maharaja-duleep-singh|Duleep Singh]] became maharaja, with his mother, [[person:maharani-jind-kaur|Maharani Jind Kaur]], as regent. In December 1845 the Khalsa army crossed the Sutlej, and [[event:treaty-of-amritsar#step-1|the war on the Sutlej]] began. After hard battles at Mudki, Ferozeshah, Aliwal and Sobraon the Sikhs were beaten, helped, many said, by the treachery of their own commanders, [[person:lal-singh|Lal Singh]] and Tej Singh.",
+        "[[event:treaty-of-amritsar#step-2|The Treaty of Lahore]] took the land between the Beas and the Sutlej and demanded a large indemnity. Unable to pay, the Lahore court handed over Kashmir, and in [[event:treaty-of-amritsar#step-3|the Treaty of Amritsar]] the British sold it to Gulab Singh for 75 lakh rupees. [[event:treaty-of-amritsar#step-4|Kashmir's governor resisted]] the transfer until troops arrived, and [[event:treaty-of-amritsar#step-5|a new state took shape]]: the princely state of Jammu and Kashmir. Read more in [[event:treaty-of-amritsar|the Treaty of Amritsar]].",
+        "In 1848 [[event:annexation-of-punjab#step-1|a revolt at Multan]], led by its governor [[person:diwan-mulraj|Diwan Mulraj]], [[event:annexation-of-punjab#step-2|became a war]] when Sikh commanders joined it. At [[event:annexation-of-punjab#step-3|Chillianwala]] in January 1849 [[person:lord-gough|Lord Gough]]'s army suffered terrible losses, but [[event:annexation-of-punjab#step-4|Multan fell]], and at [[event:annexation-of-punjab#step-5|Gujrat]] in February British guns crushed the Sikh army. [[person:lord-dalhousie|Lord Dalhousie]] [[event:annexation-of-punjab#step-6|annexed the Punjab]] in March 1849; the ten-year-old Duleep Singh had to give up the Koh-i-Noor diamond for Queen Victoria, and was later taken to England. Read more in [[event:annexation-of-punjab|the annexation of the Punjab]]."
+      ]
+    },
+    {
+      "title": "Schools, railways and the telegraph",
+      "when": "1848–1857",
+      "body": [
+        "In Pune, a young man of the Mali caste of gardeners, [[person:jyotirao-phule|Jyotirao Phule]], and his wife [[person:savitribai-phule|Savitribai Phule]] decided that girls and the lowest castes must learn to read. Savitribai, married as a child and taught at home by her husband, trained as a teacher, partly at a school run by the American missionary [[person:cynthia-farrar|Cynthia Farrar]] in Ahmednagar.",
+        "In 1848 they opened [[event:phules-girls-school#step-1|a school for girls]] in the house of [[person:tatyasaheb-bhide|Tatyasaheb Bhide]] in Pune, with Savitribai as teacher. [[event:phules-girls-school#step-2|On her way to school people abused her]] and threw mud and dung at her, and she carried a second sari to change into. When Jyotirao's father, under pressure from the community, turned the couple out of his house, [[person:usman-sheikh|Usman Sheikh]] gave them shelter, and his sister [[person:fatima-sheikh|Fatima Sheikh]] [[event:phules-girls-school#step-3|taught alongside Savitribai]].",
+        "They [[event:phules-girls-school#step-4|opened more schools]], three for girls by about 1851, and schools for Mahar and Mang children, who were treated as untouchable. [[event:phules-girls-school#step-5|In 1852 Jyotirao was publicly honoured]] for his work, and in 1854 Savitribai published her first book of poems. [[event:phules-girls-school#step-6|Her letters]] and [[event:phules-girls-school#step-7|the couple's later work]] for widows and against caste, including the Satyashodhak Samaj, founded in 1873, made them pioneers of social reform, and in 1882 Jyotirao [[event:phules-girls-school#step-8|told a government education commission]] that education must reach the poor. Read more in [[event:phules-girls-school|the Phules' school for girls]].",
+        "Elsewhere too, reformers pressed for women's education and rights. In Calcutta a school for girls founded in 1849 later became Bethune College, and the scholar Ishwar Chandra Vidyasagar campaigned until the Hindu Widows' Remarriage Act was passed in 1856. In 1854 the government decided to support schools in Indian languages and to found universities, and in 1857 universities opened at Calcutta, Bombay and Madras.",
+        "In Bombay [[event:first-passenger-train#step-1|the first railway line]] was built from Bori Bunder to Thane, about 34 kilometres, by thousands of Indian labourers, with the support of Indian promoters such as [[person:jagannath-shankarshet|Jagannath Shankarshet]] and [[person:sir-jamsetjee-jejeebhoy|Sir Jamsetjee Jejeebhoy]]. On 16 April 1853 [[event:first-passenger-train#step-2|the first passenger train]], fourteen carriages pulled by three engines named Sultan, Sindh and Sahib, carried about four hundred guests to Thane in a little over an hour, and [[event:first-passenger-train#step-3|regular trains]] followed.",
+        "[[person:lord-dalhousie|Lord Dalhousie]] [[event:first-passenger-train#step-4|planned trunk lines]] across India, built by private British companies whose profits the Indian government guaranteed. [[event:first-passenger-train#step-5|Lines opened in the east and south]], from Howrah in 1854 and from Madras in 1856; [[event:first-passenger-train#step-6|telegraph wires]] linked the main cities by the mid-1850s; and engineers such as [[person:james-john-berkley|James John Berkley]] began to take the line [[event:first-passenger-train#step-7|up the steep Western Ghats]]. In 1854 a cheap, uniform postage stamp was introduced. Railways and the telegraph would help the British to defeat the revolt of 1857. Read more in [[event:first-passenger-train|the first passenger train]]."
+      ]
+    },
+    {
+      "title": "Lapse and the annexation of Awadh",
+      "when": "1848–1857",
+      "body": [
+        "[[person:lord-dalhousie|Lord Dalhousie]], governor-general from 1848 to 1856, believed that British rule was good for India and should be extended wherever possible. Under the doctrine of lapse, when the ruler of a dependent state died without a natural heir, his adopted son could not inherit the kingdom, which passed to the Company. Satara was annexed in 1848, Sambalpur in 1849, and Jhansi and Nagpur in 1854. Dalhousie also stopped the pension of Nana Sahib, adopted son of the last Peshwa, and abolished the titles of the nawab of the Carnatic and the raja of Thanjavur.",
+        "Awadh was taken on different grounds. Its king, [[person:wajid-ali-shah|Wajid Ali Shah]], was [[event:annexation-of-awadh#step-1|a king of culture]], a poet and composer who made Lucknow a centre of music, Kathak dance and Urdu theatre. British officials accused his government of disorder. [[person:william-sleeman|William Sleeman]], the Resident, made [[event:annexation-of-awadh#step-2|a long tour of the kingdom]] in 1849–50 and reported misrule, though he warned against annexation; in 1855 his successor, [[person:james-outram|James Outram]], [[event:annexation-of-awadh#step-3|wrote a report]] that gave Dalhousie the case he wanted.",
+        "Outram presented the king with a treaty handing his kingdom to the Company. [[event:annexation-of-awadh#step-4|Wajid Ali Shah refused to sign]], placing his turban in Outram's hands as a sign of helplessness, and told his people not to resist. [[event:annexation-of-awadh#step-5|In February 1856 Awadh was annexed]] for misgovernment. [[event:annexation-of-awadh#step-6|The king went to Calcutta]] to plead his case, and lived the rest of his life at Metiabruz on the Hooghly, where he built a little Lucknow.",
+        "[[event:annexation-of-awadh#step-7|The new land settlement]] took villages from many taluqdars, the great landholders, and set the revenue high. Awadh was also home to many of the sepoys of the Bengal army, who now found their families under a stricter master. When the revolt came in 1857, [[event:annexation-of-awadh#step-8|Awadh rose almost as a whole]], led by Wajid Ali Shah's wife [[person:begum-hazrat-mahal|Begum Hazrat Mahal]]. Read more in [[event:annexation-of-awadh|the annexation of Awadh]].",
+        "Other fears were spreading. Christian missionaries were active, and a law of 1850 protected the inheritance of those who changed their religion. A law of 1856 required new sepoys to serve overseas if ordered, which many high-caste soldiers believed would cost them their caste. And at the end of 1856 the army began issuing the new Enfield rifle, whose cartridges, the rumour went, were greased with the fat of cows and pigs, offensive to Hindus and Muslims alike."
+      ]
+    },
+    {
+      "title": "The revolt of 1857",
+      "when": "1857–1858",
+      "body": [
+        "[[event:revolt-of-1857#step-1|The warning signs]] came early in 1857. Sepoys at Berhampore refused the new cartridges in February, and on 29 March at Barrackpore a sepoy named [[person:mangal-pandey|Mangal Pandey]] attacked his officers; he was hanged on 8 April. Chapatis passed mysteriously from village to village across the north, and fires were set in army stations.",
+        "On 10 May 1857 [[event:revolt-of-1857#step-2|the sepoys at Meerut rose]] after eighty-five troopers who had refused the cartridges were sentenced and put in chains. They freed them, killed British officers and civilians, and rode through the night to Delhi. There, on 11 May, they declared the aged Mughal emperor, [[person:bahadur-shah-zafar|Bahadur Shah Zafar]], their leader, and [[event:revolt-of-1857#step-3|Delhi became the centre of the revolt]].",
+        "[[event:revolt-of-1857#step-4|The revolt spread]] across the Ganga plain and central India. In many places it became more than a mutiny: taluqdars took back their estates, peasants refused to pay revenue, and records were burned. In Bihar, [[person:kunwar-singh|Kunwar Singh]] of Jagdishpur, nearly eighty years old, led the fight. But large parts of India stayed quiet, Sikh and Gurkha soldiers fought for the British, and many princes, including the rulers of Hyderabad, Gwalior and Patiala, stood by them.",
+        "At [[event:revolt-of-1857#step-5|Kanpur]], forces led by Nana Sahib besieged the British garrison, which surrendered on a promise of safe passage; at Satichaura Ghat most of the men were killed, and in July the surviving women and children were killed at the Bibighar. The British answered with savage reprisals there and across the north, hanging and burning in the villages. At Lucknow the British were besieged in the Residency for months, while Begum Hazrat Mahal led the government of the rising in her young son's name.",
+        "In September [[event:revolt-of-1857#step-6|Delhi fell]] after a long siege and days of street fighting. Bahadur Shah was captured and his sons shot; he was later tried and exiled to Rangoon, where he died in 1862. [[event:revolt-of-1857#step-7|In central India]], [[person:rani-lakshmibai|Rani Lakshmibai]] of Jhansi defended her fort until April 1858, escaped, took Gwalior with Tatya Tope, and died fighting near Gwalior in June. Kunwar Singh died of his wounds in April, Tatya Tope was betrayed and hanged in 1859, and Nana Sahib vanished into the forests of Nepal.",
+        "The revolt shook British rule. In 1858 Parliament ended the East India Company's rule, and India passed to the British Crown under a viceroy, the first being [[person:lord-canning|Lord Canning]]. British writers called it the Mutiny; in 1909 V. D. Savarkar called it the first war of Indian independence. Historians today see it as both a military mutiny and a widespread popular rising, with many causes and many local leaders. Read more in [[event:revolt-of-1857|the revolt of 1857]]."
+      ]
+    }
   ]
 }

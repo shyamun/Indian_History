@@ -92,7 +92,7 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 | ch07 Sultanates, southern empires | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch08 Mughals and rivals | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch09 Long 18th century | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch10 Company rule | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch10 Company rule | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch11 Raj and freedom struggle | ✔ (7 pages, model) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch12 Independent South Asia | ✔ (8 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 
