@@ -83,7 +83,7 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 | Chapter | English pages | hi | kn | ta | te | ml |
 |---|---|---|---|---|---|---|
 | ch00 Prologue | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
-| ch01 Mauryan empire | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| ch01 Mauryan empire | ✔ (7 pages) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch02 Many kingdoms | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch03 Gupta age | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | ch04 Harsha, Chalukyas, Pallavas | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
