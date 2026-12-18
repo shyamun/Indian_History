@@ -157,6 +157,11 @@
     {"id": "phy_bolan", "n": "Bolan Pass", "lon": 67.6, "lat": 29.6, "type": "physical", "names": {"hi": "बोलन दर्रा", "kn": "ಬೋಲನ್ ಕಣಿವೆ", "ta": "போலன் கணவாய்", "te": "బోలాన్ కనుమ", "ml": "ബോലാൻ ചുരം"}},
     {"id": "phy_bay", "n": "Bay of Bengal", "lon": 88.5, "lat": 15.0, "type": "physical", "names": {"hi": "बंगाल की खाड़ी", "kn": "ಬಂಗಾಳ ಕೊಲ್ಲಿ", "ta": "வங்காள விரிகுடா", "te": "బంగాళాఖాతం", "ml": "ബംഗാൾ ഉൾക്കടൽ"}},
     {"id": "phy_arabian", "n": "Arabian Sea", "lon": 65.0, "lat": 16.0, "type": "physical", "names": {"hi": "अरब सागर", "kn": "ಅರಬ್ಬಿ ಸಮುದ್ರ", "ta": "அரபிக் கடல்", "te": "అరేబియా సముద్రం", "ml": "അറബിക്കടൽ"}},
-    {"id": "phy_ocean", "n": "Indian Ocean", "lon": 79.0, "lat": 2.0, "type": "physical", "names": {"hi": "हिंद महासागर", "kn": "ಹಿಂದೂ ಮಹಾಸಾಗರ", "ta": "இந்தியப் பெருங்கடல்", "te": "హిందూ మహాసముద్రం", "ml": "ഇന്ത്യൻ മഹാസമുദ്രം"}}
-  ]
+    {"id": "phy_ocean", "n": "Indian Ocean", "lon": 79.0, "lat": 2.0, "type": "physical", "names": {"hi": "हिंद महासागर", "kn": "ಹಿಂದೂ ಮಹಾಸಾಗರ", "ta": "இந்தியப் பெருங்கடல்", "te": "హిందూ మహాసముద్రం", "ml": "ഇന്ത്യൻ മഹാസമുദ്രം"}},
+    {"id": "pokhran", "n": "Pokhran", "today": "Rajasthan", "lon": 71.92, "lat": 26.92, "type": "site", "names": {"hi": "पोखरण", "kn": "ಪೋಖ್ರಣ್", "ta": "பொக்ரான்", "te": "పోఖ్రాన్", "ml": "പൊഖ്റാൻ"}},
+    {"id": "kargil", "n": "Kargil", "today": "Ladakh", "lon": 76.13, "lat": 34.56, "type": "city", "names": {"hi": "कारगिल", "kn": "ಕಾರ್ಗಿಲ್", "ta": "கார்கில்", "te": "కార్గిల్", "ml": "കാർഗിൽ"}},
+    {"id": "tawang", "n": "Tawang", "today": "Arunachal Pradesh", "lon": 91.86, "lat": 27.59, "type": "site", "names": {"hi": "तवांग", "kn": "ತವಾಂಗ್", "ta": "தவாங்", "te": "తవాంగ్", "ml": "തവാങ്"}},
+    {"id": "jaffna", "n": "Jaffna", "today": "Sri Lanka", "lon": 80.01, "lat": 9.66, "type": "city", "names": {"hi": "जाफ़ना", "kn": "ಜಾಫ್ನಾ", "ta": "யாழ்ப்பாணம்", "te": "జాఫ్నా", "ml": "ജാഫ്ന"}},
+    {"id": "kushinagar", "n": "Kushinagar", "today": "Uttar Pradesh", "lon": 83.89, "lat": 26.74, "type": "site", "names": {"hi": "कुशीनगर", "kn": "ಕುಶಿನಗರ", "ta": "குசிநகர்", "te": "కుశీనగర్", "ml": "കുశിനగരം"}}
+]
 }

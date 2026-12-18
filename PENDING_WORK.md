@@ -129,9 +129,9 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 - Native-speaker review of all translations (they are drafts).
 - Browser tests at 1440×900 and 390×844 in all six languages (no browser could be installed in the session that did the translations).
 - Check every source link (`tools/check_links.py`) and replace broken ones; all event sources are marked unverified.
-- Places named in events but missing from `data/places.json` (for example Pokhran, Kargil, Tawang, Jaffna, Kushinagar, Samarkand) so they can show on the map.
+- Places named in events but missing from `data/places.json`: Pokhran, Kargil, Tawang, Jaffna and Kushinagar were added on 18 December 2026 and pinned on their events (Kargil war, 1998 nuclear tests, India–China war, Sri Lankan civil war, and the Buddha, Faxian and Xuanzang pages). Samarkand is left out, because it is outside South Asia and only named as Babur's homeland. Others may remain; check event text against `places.json` when editing.
 - Changes.md open items: sources in the reader's language, FormSubmit inbox activation (owner only), Indic rendering on a real phone and on Windows.
-- English `treaty-of-yandabo`: in the last story section the two paragraphs seem out of order (Scott is named before he is introduced).
+- English `treaty-of-yandabo`: the two paragraphs of the last story section were swapped on 18 December 2026, in English and all five translations, so Scott is introduced before he is named.
 - PR #5 and PR #6 are already merged into this branch and can be closed.
 
 ## 7. Note
