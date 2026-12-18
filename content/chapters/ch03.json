@@ -4,82 +4,365 @@
   "from": 320,
   "to": 549,
   "approx": true,
-  "span": "c. 320\u2013550",
+  "span": "c. 320–550",
   "title": "The Gupta age",
   "oneLine": "A northern empire presided over classical Sanskrit culture, mathematics and Nalanda, while the Deccan and the south went their own ways.",
   "summary": "From about 320 CE the Guptas of Magadha built an empire across the Ganga plain, while the allied Vakatakas ruled the Deccan. Under Samudragupta and Chandragupta II, the age produced Kalidasa's plays, Aryabhata's astronomy, the Ajanta paintings and early stone temples. The Chinese monk Faxian found the north prosperous. In the south, the Pallavas, Kadambas and Gangas rose. From about 460, Huna invaders from Central Asia attacked the northwest, and by the mid-500s Gupta power had faded.",
   "bigPicture": [
     "Chandragupta I founded Gupta power in Magadha around 320 CE. His son Samudragupta campaigned across the north and as far as the Pallava capital Kanchipuram, as his [[event:samudragupta-campaigns|Allahabad pillar inscription]] boasts; many rulers became tributaries rather than subjects.",
-    "Under Chandragupta II (c. 375\u2013415), the Guptas defeated the Western Satraps and gained the ports of Gujarat. Sanskrit literature, sculpture, mathematics and astronomy flourished; temples began to take their classic stone forms, and the first monasteries of Nalanda were built.",
+    "Under Chandragupta II (c. 375–415), the Guptas defeated the Western Satraps and gained the ports of Gujarat. Sanskrit literature, sculpture, mathematics and astronomy flourished; temples began to take their classic stone forms, and the first monasteries of Nalanda were built.",
     "Beyond the Gupta lands, the Vakatakas, linked to the Guptas by marriage, ruled the Deccan, and the finest caves of Ajanta were carved under them. From the 460s, Huna invaders pressed in from the northwest; Skandagupta held them back, but later Huna rulers such as Toramana and Mihirakula controlled parts of the north."
   ],
   "regions": [
-    {"r": "ganga", "text": "Pataliputra, Ayodhya and Prayag were Gupta centres. Gold coins, the iron pillar now in Delhi, and the sculpture of Sarnath and Mathura show the wealth and skill of the age."},
-    {"r": "northwest", "text": "The Kushans were reduced to small kingdoms; the Kidarites and then the Alchon Huns took Gandhara. In the early 500s the Huna rulers Toramana and Mihirakula pushed into Punjab and central India."},
-    {"r": "west", "text": "Chandragupta II ended the Western Satraps around 400 CE, gaining Ujjain and the western ports. Ujjain became a great city of trade and astronomy."},
-    {"r": "deccan", "text": "The Vakatakas ruled the northern Deccan; the Gupta princess Prabhavatigupta governed as regent for her sons. Under King Harishena in the late 400s, patrons carved the finest caves at Ajanta."},
-    {"r": "south", "text": "The Pallavas ruled from Kanchipuram, while the Kalabhras held much of the Tamil country, a period with few records. In Karnataka, the Kadambas of Banavasi and the Western Gangas founded kingdoms; the Halmidi inscription of the Kadamba period is among the earliest known in Kannada."},
-    {"r": "east", "text": "Bengal came under the Guptas; copper-plate land grants from this period show how villages, temples and monasteries were endowed."},
-    {"r": "northeast", "text": "In Assam, the Varman dynasty of Kamarupa was founded around 350 and appears among Samudragupta's frontier tributaries."},
-    {"r": "lanka", "text": "Anuradhapura kept close ties with India; the Mahavamsa chronicle was composed around this time."},
-    {"r": "seasia", "text": "Sanskrit inscriptions appear across Southeast Asia, from Funan to Kutai in Borneo, showing Indian ideas of kingship travelling by sea."}
+    {
+      "r": "ganga",
+      "text": "Pataliputra, Ayodhya and Prayag were Gupta centres. Gold coins, the iron pillar now in Delhi, and the sculpture of Sarnath and Mathura show the wealth and skill of the age."
+    },
+    {
+      "r": "northwest",
+      "text": "The Kushans were reduced to small kingdoms; the Kidarites and then the Alchon Huns took Gandhara. In the early 500s the Huna rulers Toramana and Mihirakula pushed into Punjab and central India."
+    },
+    {
+      "r": "west",
+      "text": "Chandragupta II ended the Western Satraps around 400 CE, gaining Ujjain and the western ports. Ujjain became a great city of trade and astronomy."
+    },
+    {
+      "r": "deccan",
+      "text": "The Vakatakas ruled the northern Deccan; the Gupta princess Prabhavatigupta governed as regent for her sons. Under King Harishena in the late 400s, patrons carved the finest caves at Ajanta."
+    },
+    {
+      "r": "south",
+      "text": "The Pallavas ruled from Kanchipuram, while the Kalabhras held much of the Tamil country, a period with few records. In Karnataka, the Kadambas of Banavasi and the Western Gangas founded kingdoms; the Halmidi inscription of the Kadamba period is among the earliest known in Kannada."
+    },
+    {
+      "r": "east",
+      "text": "Bengal came under the Guptas; copper-plate land grants from this period show how villages, temples and monasteries were endowed."
+    },
+    {
+      "r": "northeast",
+      "text": "In Assam, the Varman dynasty of Kamarupa was founded around 350 and appears among Samudragupta's frontier tributaries."
+    },
+    {
+      "r": "lanka",
+      "text": "Anuradhapura kept close ties with India; the Mahavamsa chronicle was composed around this time."
+    },
+    {
+      "r": "seasia",
+      "text": "Sanskrit inscriptions appear across Southeast Asia, from Funan to Kutai in Borneo, showing Indian ideas of kingship travelling by sea."
+    }
   ],
   "turningPoints": [
-    {"event": "rise-of-the-guptas", "y": 320, "when": "c. 320", "text": "Chandragupta I founds Gupta power.", "place": "pataliputra"},
-    {"event": "samudragupta-campaigns", "y": 360, "when": "c. 350\u2013375", "text": "Samudragupta's campaigns, recorded on the Allahabad pillar.", "place": "prayagraj"},
-    {"event": "chandragupta-ii-and-the-satraps", "y": 400, "when": "c. 400", "text": "Chandragupta II defeats the Western Satraps.", "place": "ujjain"},
-    {"event": "faxian-in-india", "y": 405, "when": "c. 400\u2013410", "text": "The Chinese monk Faxian travels in India.", "place": "pataliputra"},
-    {"event": "nalanda-founded", "y": 430, "when": "5th century", "text": "Nalanda monastery is founded under Kumaragupta I.", "place": "nalanda"},
-    {"event": "skandagupta-and-the-hunas", "y": 458, "when": "c. 455\u2013460", "text": "Skandagupta repels the Hunas."},
-    {"event": "aryabhatiya", "y": 499, "when": "499", "text": "Aryabhata completes the Aryabhatiya."},
-    {"event": "toramana-and-mihirakula", "y": 515, "when": "c. 500\u2013530", "text": "Huna rulers Toramana and Mihirakula hold parts of the north."}
+    {
+      "event": "rise-of-the-guptas",
+      "y": 320,
+      "when": "c. 320",
+      "text": "Chandragupta I founds Gupta power.",
+      "place": "pataliputra"
+    },
+    {
+      "event": "samudragupta-campaigns",
+      "y": 360,
+      "when": "c. 350–375",
+      "text": "Samudragupta's campaigns, recorded on the Allahabad pillar.",
+      "place": "prayagraj"
+    },
+    {
+      "event": "chandragupta-ii-and-the-satraps",
+      "y": 400,
+      "when": "c. 400",
+      "text": "Chandragupta II defeats the Western Satraps.",
+      "place": "ujjain"
+    },
+    {
+      "event": "faxian-in-india",
+      "y": 405,
+      "when": "c. 400–410",
+      "text": "The Chinese monk Faxian travels in India.",
+      "place": "pataliputra"
+    },
+    {
+      "event": "nalanda-founded",
+      "y": 430,
+      "when": "5th century",
+      "text": "Nalanda monastery is founded under Kumaragupta I.",
+      "place": "nalanda"
+    },
+    {
+      "event": "skandagupta-and-the-hunas",
+      "y": 458,
+      "when": "c. 455–460",
+      "text": "Skandagupta repels the Hunas."
+    },
+    {
+      "event": "aryabhatiya",
+      "y": 499,
+      "when": "499",
+      "text": "Aryabhata completes the Aryabhatiya."
+    },
+    {
+      "event": "toramana-and-mihirakula",
+      "y": 515,
+      "when": "c. 500–530",
+      "text": "Huna rulers Toramana and Mihirakula hold parts of the north."
+    }
   ],
   "people": [
-    {"name": "Samudragupta", "when": "r. c. 335\u2013375", "text": "Conqueror and patron of music, praised in the Allahabad pillar inscription."},
-    {"name": "Chandragupta II", "when": "r. c. 375\u2013415", "text": "Extended the empire to the western sea; Faxian travelled in his reign."},
-    {"name": "Kalidasa", "when": "c. 5th century", "text": "Poet and dramatist of Shakuntala and Meghaduta."},
-    {"name": "Aryabhata", "when": "476\u2013c. 550", "text": "Mathematician-astronomer who wrote the Aryabhatiya in 499."},
-    {"name": "Prabhavatigupta", "when": "c. 400", "text": "Gupta princess and Vakataka queen-regent."},
-    {"name": "Faxian", "when": "c. 337\u2013422", "text": "Chinese monk who walked to India for Buddhist texts and wrote an account of his travels."}
+    {
+      "name": "Samudragupta",
+      "when": "r. c. 335–375",
+      "text": "Conqueror and patron of music, praised in the Allahabad pillar inscription."
+    },
+    {
+      "name": "Chandragupta II",
+      "when": "r. c. 375–415",
+      "text": "Extended the empire to the western sea; Faxian travelled in his reign."
+    },
+    {
+      "name": "Kalidasa",
+      "when": "c. 5th century",
+      "text": "Poet and dramatist of Shakuntala and Meghaduta."
+    },
+    {
+      "name": "Aryabhata",
+      "when": "476–c. 550",
+      "text": "Mathematician-astronomer who wrote the Aryabhatiya in 499."
+    },
+    {
+      "name": "Prabhavatigupta",
+      "when": "c. 400",
+      "text": "Gupta princess and Vakataka queen-regent."
+    },
+    {
+      "name": "Faxian",
+      "when": "c. 337–422",
+      "text": "Chinese monk who walked to India for Buddhist texts and wrote an account of his travels."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Inscriptions such as Samudragupta's Allahabad pillar, and Skandagupta's records on the Bhitari pillar and the Girnar rock."},
-    {"label": "evidence", "text": "Gold coins showing Gupta kings as warriors, musicians and performers of the horse sacrifice."},
-    {"label": "evidence", "text": "Faxian's account of his travels, written around 414."},
-    {"label": "tradition", "text": "The Puranas and later literature, compiled over centuries."}
+    {
+      "label": "evidence",
+      "text": "Inscriptions such as Samudragupta's Allahabad pillar, and Skandagupta's records on the Bhitari pillar and the Girnar rock."
+    },
+    {
+      "label": "evidence",
+      "text": "Gold coins showing Gupta kings as warriors, musicians and performers of the horse sacrifice."
+    },
+    {
+      "label": "evidence",
+      "text": "Faxian's account of his travels, written around 414."
+    },
+    {
+      "label": "tradition",
+      "text": "The Puranas and later literature, compiled over centuries."
+    }
   ],
   "debates": [
     "Whether this was a 'golden age' for everyone or mainly for courts and elites.",
     "How far Gupta rule really reached beyond the Ganga plain."
   ],
   "connections": [
-    "The Chinese monk Faxian travelled in Gupta India around 400\u2013410 and described Pataliputra.",
+    "The Chinese monk Faxian travelled in Gupta India around 400–410 and described Pataliputra.",
     "Huna groups from Central Asia invaded the north; Skandagupta fought them, and later Toramana and Mihirakula ruled parts of the north.",
     "Sanskrit and Indian ideas of kingship travelled east by sea; the earliest Sanskrit inscriptions in Indonesia, at Kutai in Borneo, date from about 400."
   ],
   "readNext": [
-    {"level": "start", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"},
-    {"level": "deeper", "text": "Romila Thapar, Early India: From the Origins to AD 1300 (2002)"},
-    {"level": "deeper", "text": "Kim Plofker, Mathematics in India (2009)"},
-    {"level": "primary", "text": "Kalidasa, Abhijnanashakuntalam, in translation"},
-    {"level": "primary", "text": "Faxian, A Record of Buddhistic Kingdoms, translated by James Legge (1886)"}
+    {
+      "level": "start",
+      "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"
+    },
+    {
+      "level": "deeper",
+      "text": "Romila Thapar, Early India: From the Origins to AD 1300 (2002)"
+    },
+    {
+      "level": "deeper",
+      "text": "Kim Plofker, Mathematics in India (2009)"
+    },
+    {
+      "level": "primary",
+      "text": "Kalidasa, Abhijnanashakuntalam, in translation"
+    },
+    {
+      "level": "primary",
+      "text": "Faxian, A Record of Buddhistic Kingdoms, translated by James Legge (1886)"
+    }
   ],
   "goSee": [
-    {"name": "Ajanta caves (Maharashtra)", "place": "ajanta", "text": "Painted Buddhist caves, many from the Vakataka era; a UNESCO site."},
-    {"name": "Udayagiri caves, Vidisha (Madhya Pradesh)", "place": "udayagiri_mp", "text": "Gupta rock-cut shrines with the great Varaha panel."},
-    {"name": "The iron pillar, Mehrauli (Delhi)", "place": "mehrauli", "text": "A rust-resistant Gupta-era iron pillar, now in the Qutb complex."},
-    {"name": "Deogarh (Uttar Pradesh)", "place": "deogarh", "text": "The Dashavatara temple, one of the earliest surviving stone temples in north India."},
-    {"name": "Nalanda (Bihar)", "place": "nalanda", "text": "Ruins of the great monastic university; a UNESCO site."}
+    {
+      "name": "Ajanta caves (Maharashtra)",
+      "place": "ajanta",
+      "text": "Painted Buddhist caves, many from the Vakataka era; a UNESCO site."
+    },
+    {
+      "name": "Udayagiri caves, Vidisha (Madhya Pradesh)",
+      "place": "udayagiri_mp",
+      "text": "Gupta rock-cut shrines with the great Varaha panel."
+    },
+    {
+      "name": "The iron pillar, Mehrauli (Delhi)",
+      "place": "mehrauli",
+      "text": "A rust-resistant Gupta-era iron pillar, now in the Qutb complex."
+    },
+    {
+      "name": "Deogarh (Uttar Pradesh)",
+      "place": "deogarh",
+      "text": "The Dashavatara temple, one of the earliest surviving stone temples in north India."
+    },
+    {
+      "name": "Nalanda (Bihar)",
+      "place": "nalanda",
+      "text": "Ruins of the great monastic university; a UNESCO site."
+    }
   ],
-  "places": ["pataliputra", "prayagraj", "ujjain", "mathura", "sarnath", "nalanda", "ajanta", "udayagiri_mp", "deogarh", "kanchipuram", "banavasi", "mehrauli", "guwahati"],
+  "places": [
+    "pataliputra",
+    "prayagraj",
+    "ujjain",
+    "mathura",
+    "sarnath",
+    "nalanda",
+    "ajanta",
+    "udayagiri_mp",
+    "deogarh",
+    "kanchipuram",
+    "banavasi",
+    "mehrauli",
+    "guwahati"
+  ],
   "sources": [
-    {"title": "Gupta Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gupta_Empire"},
-    {"title": "Samudragupta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samudragupta"},
-    {"title": "Vakataka dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vakataka_dynasty"},
-    {"title": "Aryabhata (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aryabhata"},
-    {"title": "Alchon Huns (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alchon_Huns"},
-    {"title": "Faxian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Faxian"},
-    {"title": "Ajanta Caves (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"},
-    {"title": "Nalanda mahavihara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"}
+    {
+      "title": "Gupta Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+    },
+    {
+      "title": "Samudragupta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Samudragupta"
+    },
+    {
+      "title": "Vakataka dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vakataka_dynasty"
+    },
+    {
+      "title": "Aryabhata (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aryabhata"
+    },
+    {
+      "title": "Alchon Huns (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+    },
+    {
+      "title": "Faxian (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Faxian"
+    },
+    {
+      "title": "Ajanta Caves (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+    },
+    {
+      "title": "Nalanda mahavihara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+    },
+    {
+      "title": "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (Motilal Banarsidass, 1989)",
+      "url": "https://openlibrary.org/search?q=Rise+and+Fall+of+the+Imperial+Guptas"
+    },
+    {
+      "title": "James Legge (trans.), A Record of Buddhistic Kingdoms: Fa-hien's travels in India and Ceylon (Oxford, 1886)",
+      "url": "https://openlibrary.org/search?q=A+Record+of+Buddhistic+Kingdoms+Legge"
+    },
+    {
+      "title": "Walter M. Spink, Ajanta: History and Development (Brill, 2005 onwards)",
+      "url": "https://openlibrary.org/search?q=Ajanta+History+and+Development+Spink"
+    },
+    {
+      "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+      "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker"
+    }
+  ],
+  "pages": [
+    {
+      "title": "The rise of the Guptas",
+      "when": "c. 250–335",
+      "body": [
+        "After the Kushans and the Satavahanas, northern India was divided among many small kingdoms and republics: Naga kings at Padmavati and Mathura, the Magha kings at Kaushambi, and assemblies of warrior clans such as the Yaudheyas and Malavas in the Punjab and Rajasthan. In the Deccan, the Vakatakas, founded by Vindhyashakti around 250 CE, were becoming the strongest power.",
+        "The Guptas began as one of these small ruling families, probably in Bihar or eastern Uttar Pradesh. Their first two rulers, [[event:rise-of-the-guptas#step-1|Shri Gupta and Ghatotkacha]], are known only as names with the modest title Maharaja in later family records. A Chinese pilgrim of the seventh century heard that a king called Shri Gupta had once built a temple for Chinese monks near the Ganga.",
+        "The family's fortunes changed with [[person:chandragupta-i|Chandragupta I]]. He married [[person:kumaradevi|Kumaradevi]], a princess of the Licchavis, the old clan of Vaishali, and [[event:rise-of-the-guptas#step-2|the Licchavi marriage]] brought prestige and perhaps lands. Gold coins show the king and queen together, with the name of the Licchavis on the reverse, and their son proudly called himself a daughter's son of the Licchavis.",
+        "Chandragupta took the grand title [[event:rise-of-the-guptas#step-3|Maharajadhiraja, great king of kings]], and a new era, the Gupta era, began in 319–320 CE, probably counted from his accession. The Puranas describe [[event:rise-of-the-guptas#step-4|the first Gupta kingdom]] as the lands along the Ganga to Prayaga, with Saketa and Magadha: today's Bihar and eastern Uttar Pradesh, with Pataliputra as a great city.",
+        "The Guptas issued [[event:rise-of-the-guptas#step-5|gold coins]] in great numbers, following the weight of Kushan coins but with Indian designs: kings with bows and battle-axes, a goddess seated on a lotus or a lion, and Sanskrit verses praising the ruler. Hoards of these coins, found from Bengal to Rajasthan, are one of our best guides to the dynasty.",
+        "Before he died, Chandragupta [[event:rise-of-the-guptas#step-6|chose his heir]]. A verse on the Allahabad pillar describes the scene: in front of the court, the father embraced his son, eyes full of tears, and told him to rule the earth, while other princes of the family looked on with sad faces. The son was [[person:samudragupta|Samudragupta]], and coins of a king called Kacha may belong to a rival who fought him for the throne. Read more in [[event:rise-of-the-guptas|the rise of the Guptas]]."
+      ]
+    },
+    {
+      "title": "Samudragupta's campaigns",
+      "when": "c. 335–375",
+      "body": [
+        "Almost everything we know about [[person:samudragupta|Samudragupta]]'s wars comes from one source: a long Sanskrit poem in his praise, composed by his officer [[person:harishena|Harishena]] and carved on the same stone pillar, now at Prayagraj, that already bore Ashoka's edicts. Like all such praise-poems it exaggerates, but it names more kings and peoples than any other record of its time.",
+        "In the north, the poem says, Samudragupta [[event:samudragupta-campaigns#step-1|violently uprooted kings]] such as Achyuta, Nagasena and Ganapati Naga, and took their lands into his own kingdom. He made [[event:samudragupta-campaigns#step-2|the kings of the forest country]], in the hills of central India, into his servants.",
+        "His southern campaign was different. He marched down the eastern side of the peninsula and [[event:samudragupta-campaigns#step-3|captured twelve kings of the south]], from Mahendra of Kosala, in today's Chhattisgarh, and the forest kingdom of Mahakantara to [[person:vishnugopa-of-kanchi|Vishnugopa of Kanchi]], the Pallava king, and then set them free and gave them back their kingdoms. He wanted their tribute and their respect, not their lands, which were too far away to hold.",
+        "[[event:samudragupta-campaigns#step-4|Frontier kingdoms and republics paid tribute]]: Samatata in eastern Bengal, Davaka and Kamarupa in Assam, Nepal and Kartripura in the hills, and the Malavas, Yaudheyas, Madrakas, Abhiras and other peoples of the west. [[event:samudragupta-campaigns#step-5|Distant rulers sent gifts]], among them the Kushan king, the Shakas and the king of Simhala, Sri Lanka. A Chinese record says that King Meghavarna of Sri Lanka sent an embassy asking leave to build a monastery for Sinhala pilgrims at Bodh Gaya.",
+        "The poem also praises the king's mind. [[event:samudragupta-campaigns#step-6|As a poet and musician]], it says, he put the teacher of the gods to shame, and one type of his gold coins shows him seated on a couch playing the veena. He was called Kaviraja, king of poets, though none of his verses survive.",
+        "At the end of his wars Samudragupta performed [[event:samudragupta-campaigns#step-7|the horse sacrifice]], the ancient ritual of a universal king, and issued gold coins showing the sacrificial horse before a post. His kingdom now covered most of the Ganga plain, with a ring of tributary kings around it. The British historian Vincent Smith called him the Indian Napoleon, a comparison many historians now find unhelpful. Read more in [[event:samudragupta-campaigns|Samudragupta's campaigns]]."
+      ]
+    },
+    {
+      "title": "Chandragupta II, the Vakatakas and the south",
+      "when": "c. 375–415",
+      "body": [
+        "[[event:chandragupta-ii-and-the-satraps#step-1|The succession after Samudragupta is disputed]]. A Sanskrit play, known only from fragments, tells of an elder brother, Ramagupta, who agreed to hand his queen to a Shaka king; his younger brother [[person:chandragupta-ii|Chandragupta]] went to the Shaka camp dressed as the queen, killed the king, and later took both the throne and the queen. Copper coins of a Ramagupta found near Vidisha show that such a king did exist.",
+        "Chandragupta II's great achievement was [[event:chandragupta-ii-and-the-satraps#step-2|the move into Malwa]] and the west. At [[event:chandragupta-ii-and-the-satraps#step-3|Udayagiri]] near Vidisha, caves were cut with a huge relief of Vishnu as the boar Varaha raising the earth goddess from the waters; inscriptions there, one dated 401 CE, record his vassals and his minister Virasena, who came with the king intent on conquering the world. Soon after, [[event:chandragupta-ii-and-the-satraps#step-4|he ended the rule of the Western Satraps]], whose last king, [[person:rudrasimha-iii|Rudrasimha III]], had ruled at Ujjain.",
+        "To [[event:chandragupta-ii-and-the-satraps#step-5|hold the new lands]], he issued silver coins in the style of the Satraps, with the Gupta eagle, Garuda, in place of their symbols, and Ujjain became a second capital. An inscription at Sanchi records a gift to the Buddhist monastery by one of his officers, [[person:amrakardava|Amrakardava]], in 412 CE. Chandragupta took the title Vikramaditya, sun of valour, and later legend made him the patron of Kalidasa and the nine gems of Ujjain.",
+        "In Delhi stands [[event:chandragupta-ii-and-the-satraps#step-6|an iron pillar]] whose inscription praises a king called Chandra who fought from Bengal to beyond the Indus; most scholars identify him with Chandragupta II. Made some 1,600 years ago, the pillar has hardly rusted, thanks to the phosphorus in its iron and a thin protective film that formed on it. Read more in [[event:chandragupta-ii-and-the-satraps|Chandragupta II and the Satraps]].",
+        "In the Deccan, Chandragupta married his daughter [[person:prabhavatigupta|Prabhavatigupta]] to the Vakataka king Rudrasena II. When her husband died young, she ruled for her sons for many years, and her land grants, issued in her own name, are among the few records of a ruling queen in this age. Under a later Vakataka king, Harishena, in the late fifth century, his ministers and vassals paid for most of the painted caves at Ajanta.",
+        "The south went its own way. The Pallavas ruled from Kanchipuram. The Kadambas of Banavasi in Karnataka were founded, an inscription says, by Mayurasharma, a Brahmin student who took up the sword after being insulted at Kanchi, and the Western Gangas ruled at Talakad. In Assam the Varman kings of Kamarupa began their long line, and in Sri Lanka the monk Buddhaghosa, who came from India, wrote commentaries on the Buddhist scriptures in Pali at Anuradhapura."
+      ]
+    },
+    {
+      "title": "Faxian's journey",
+      "when": "399–414",
+      "body": [
+        "In 399 an elderly Chinese monk named [[person:faxian|Faxian]] [[event:faxian-in-india#step-1|set out from Chang'an]] with a few companions. Buddhist monks in China lacked complete rules of discipline, the Vinaya, and he meant to find them in India. He crossed the desert of Lop Nor, where, he wrote, the bones of the dead were the only signposts, and then the snowy passes of the Pamirs.",
+        "[[event:faxian-in-india#step-2|In the northwest]] he visited Udyana, Gandhara and Taxila, and saw at Purushapura the great stupa of Kanishka, the finest he met on his journey. Some companions turned back, and one died of cold crossing the mountains. He then travelled through the Punjab and Mathura into [[event:faxian-in-india#step-3|the Middle Kingdom]], as he called the Ganga plain.",
+        "His description of it is famous. The people were many and happy; they did not have to register their households, and only those who farmed the king's land paid him part of the crop. Criminals were usually fined rather than executed. But he also noticed the Chandalas, treated as untouchable, who lived apart and struck a piece of wood when they entered a town so that others could avoid them.",
+        "He walked to [[event:faxian-in-india#step-4|the places of the Buddha's life]], finding Kapilavastu in ruins and Shravasti half empty, but the monasteries busy. He spent [[event:faxian-in-india#step-5|three years at Pataliputra]], learning Sanskrit and copying texts, and admired the free hospitals that the city's leading families ran for the poor and the sick. He thought Ashoka's old palace must have been built by spirits.",
+        "He then went down the Ganga to [[event:faxian-in-india#step-6|Tamralipti in Bengal]], where he spent two years copying sutras and drawing images, and took a merchant ship to [[event:faxian-in-india#step-7|Sri Lanka]], staying two more years at Anuradhapura. There, seeing a merchant offer a silk fan from China at a shrine, he wept with homesickness.",
+        "[[event:faxian-in-india#step-8|The voyage home]] nearly killed him. Storms drove his ship for weeks, and some passengers wanted to put the foreign monk ashore on an island, blaming him for their bad luck; after a stay in Java or Sumatra he finally landed in Shandong in 412, far north of his goal. [[event:faxian-in-india#step-9|He spent his last years translating]] the texts he had brought, with the Indian monk Buddhabhadra, and writing his Record of Buddhist Kingdoms, one of our best pictures of Gupta India. Strangely, he never names the king who ruled it. Read more in [[event:faxian-in-india|Faxian in India]]."
+      ]
+    },
+    {
+      "title": "Nalanda, Kalidasa and the temples",
+      "when": "c. 415–550",
+      "body": [
+        "Chandragupta's son [[person:kumaragupta-i|Kumaragupta I]] ruled for some forty years of peace, from about 415 to 455, and issued more types of gold coin than any other Gupta king. His reign is linked with the founding of a monastery that became the most famous centre of learning in Asia.",
+        "Nalanda, near Rajagriha in Bihar, was [[event:nalanda-founded#step-1|a village with a long memory]], linked by tradition with the Buddha's disciple Sariputra. Later Chinese pilgrims were told that its first monastery was built by a king called Shakraditya, [[event:nalanda-founded#step-2|whom most historians identify with Kumaragupta]], whose other title was Mahendraditya. Seals and coins found in [[event:nalanda-founded#step-3|the first buildings]] support a fifth-century date.",
+        "[[event:nalanda-founded#step-4|Later kings added monasteries and temples]], and by the seventh century [[event:nalanda-founded#step-5|Nalanda was at its height]], with thousands of monks and teachers. [[person:xuanzang|Xuanzang]] studied there under its head, [[person:shilabhadra|Shilabhadra]], and [[person:yijing|Yijing]] described its strict daily routine. Students came from China, Korea, Tibet and Southeast Asia to study Buddhist philosophy, logic, grammar and medicine. [[event:nalanda-founded#step-6|Under the Palas]] it flourished again, until it was sacked around 1200. Read more in [[event:nalanda-founded|the founding of Nalanda]].",
+        "This was a classical age of Sanskrit literature. [[person:kalidasa|Kalidasa]], the greatest Sanskrit poet, probably lived in the late fourth or fifth century. His play Abhijnanashakuntalam tells of King Dushyanta and Shakuntala, a girl of a forest hermitage whom he marries and then forgets; his Meghaduta follows a cloud carrying a lonely lover's message across India; and his epics Raghuvamsha and Kumarasambhava tell of the kings of Ayodhya and the birth of Shiva's son. In the eighteenth century, translations of Shakuntala amazed European readers.",
+        "Other works from this period or a little earlier include the Amarakosha, a Sanskrit dictionary in verse; the Panchatantra, animal fables that later travelled to Persia, Arabia and Europe; Vatsyayana's Kamasutra; and law books such as those of Narada and Brihaspati. Many of the Puranas, collections of myths, genealogies and rituals of Vishnu, Shiva and the goddess, took their present shape in these centuries.",
+        "Builders began to make temples of stone and brick, small at first: a flat-roofed shrine at Sanchi, the brick temple at Bhitargaon near Kanpur, and the Dashavatara temple at Deogarh, with carved panels of Vishnu lying on the serpent Ananta. At Ajanta, monks and patrons of the Vakataka court cut new halls and covered their walls with paintings of the Buddha's past lives, full of palaces, crowds, animals and gardens: the finest paintings to survive from ancient India."
+      ]
+    },
+    {
+      "title": "Aryabhata and the sciences",
+      "when": "499 and after",
+      "body": [
+        "In 499 CE a young astronomer at Kusumapura, the old Pataliputra, finished a short book in Sanskrit verse. [[person:aryabhata|Aryabhata]] wrote [[event:aryabhatiya#step-1|a date into the book]]: he says he was twenty-three when 3,600 years of the Kali age had passed, which works out to 499 CE. The Aryabhatiya became one of the most influential scientific works ever written in India.",
+        "[[event:aryabhatiya#step-2|The book is very short]], just 121 verses in four parts, meant to be memorised and explained by teachers. To pack large numbers into verse, Aryabhata invented [[event:aryabhatiya#step-3|a way of writing numbers with letters]] of the alphabet, built on the place-value system, in which the position of a digit gives its value.",
+        "In [[event:aryabhatiya#step-4|mathematics]] he gave rules for areas and volumes, square and cube roots and series; a value of pi of about 3.1416, which he called approximate; a table of sines; and a method for solving equations in whole numbers, later called kuttaka, the pulveriser.",
+        "His [[event:aryabhatiya#step-5|astronomy was bolder still]]. He taught that the earth turns on its axis every day, explaining that the stars only appear to move west, as the shore seems to move backward to a person in a boat going forward. He explained [[event:aryabhatiya#step-6|eclipses]] as the shadows of the earth and the moon, not the work of the demon Rahu, and said that the moon shines by reflected sunlight. [[event:aryabhatiya#step-7|Another system]] of his, which counted the day from midnight, is known from later writers.",
+        "Later astronomers argued with him and built on his work. [[person:varahamihira|Varahamihira]] of Ujjain summarised five schools of astronomy in a book whose calculations start from 505; [[person:bhaskara-i|Bhaskara I]] wrote a commentary on the Aryabhatiya in 629; and [[person:brahmagupta|Brahmagupta]] in 628 gave the first known rules for calculating with zero and negative numbers, though he rejected the turning earth. Centuries later in Kerala, [[person:nilakantha-somayaji|Nilakantha Somayaji]] and other astronomers of the Kerala school worked with infinite series for sine and pi.",
+        "The decimal place-value system with a zero, perfected in India in these centuries, passed to the Arab world, where scholars such as al-Khwarizmi wrote about Indian numbers in the ninth century, and from there to Europe, where the digits came to be called Arabic numerals. India's first satellite, launched in 1975, was named Aryabhata. Read more in [[event:aryabhatiya|the Aryabhatiya]]."
+      ]
+    },
+    {
+      "title": "The Hunas and the end of an empire",
+      "when": "c. 455–560",
+      "body": [
+        "[[person:skandagupta|Skandagupta]], Kumaragupta's son, came to the throne around 455 in a time of danger. His Bhitari pillar inscription says that [[event:skandagupta-and-the-hunas#step-1|the fortunes of the family had been shaken]] by enemies, and that he spent a night sleeping on the bare earth before battle. [[event:skandagupta-and-the-hunas#step-2|His succession may have been contested]] by a brother.",
+        "The new enemy was the Hunas, nomad warriors from Central Asia, related to the Hephthalites or White Huns who had conquered Bactria. [[event:skandagupta-and-the-hunas#step-3|Skandagupta defeated them]] around 460, and his inscription says the earth shook when he clashed with them. In Saurashtra his governor [[person:parnadatta|Parnadatta]] and his son repaired [[event:skandagupta-and-the-hunas#step-4|the Sudarshana dam]] at Girnar once more, adding a third inscription to the rock that already held Ashoka's and Rudradaman's.",
+        "[[event:skandagupta-and-the-hunas#step-5|The empire still worked]], but its gold coins tell of strain: Skandagupta's later coins contain less gold, and [[event:skandagupta-and-the-hunas#step-6|coins stayed under pressure]] for the rest of the dynasty. After his death around 467 the family split, and governors in Bengal, Gujarat and central India acted more and more on their own. Read more in [[event:skandagupta-and-the-hunas|Skandagupta and the Hunas]].",
+        "Around 500 a new wave of Hunas, known to historians as the Alchon Huns, [[event:toramana-and-mihirakula#step-1|held Gandhara]] and pushed into India. Their king [[person:toramana|Toramana]] [[event:toramana-and-mihirakula#step-2|conquered the Punjab and reached central India]]: an inscription on a huge stone boar of Vishnu at Eran, in Madhya Pradesh, is dated in the first year of his reign there. [[event:toramana-and-mihirakula#step-3|Malwa resisted]]; at Eran a memorial stone of 510 records a Gupta general who died in battle and his wife who followed him into the fire, the earliest dated record of sati.",
+        "His son [[person:mihirakula|Mihirakula]] [[event:toramana-and-mihirakula#step-4|ruled from Sakala]] in the Punjab, and Buddhist writers remembered him as a cruel persecutor who destroyed monasteries. Around 530 he was [[event:toramana-and-mihirakula#step-5|defeated in central India]]: [[person:yashodharman|Yashodharman]], a king of Mandasor, set up victory pillars claiming that Mihirakula bowed at his feet, and Xuanzang heard that [[person:narasimhagupta-baladitya|Narasimhagupta Baladitya]], a Gupta king, captured him and let him go. Mihirakula [[event:toramana-and-mihirakula#step-6|withdrew to Kashmir and Gandhara]], where Kalhana's chronicle remembers him as a monster. Read more in [[event:toramana-and-mihirakula|Toramana and Mihirakula]].",
+        "By the middle of the sixth century the Gupta empire had faded. Its lands were shared among new powers: the later Guptas in Magadha, the Maukharis at Kannauj, the Maitrakas at Valabhi in Gujarat and the Vishnukundins in Andhra. Around 560 the Hephthalites' own heartland in Central Asia was crushed by the Turks and the Sasanians. Many historians of the early twentieth century called the Gupta period India's golden age. Historians today use the phrase with care: it was a great age of art and learning, but the evidence speaks mostly of kings, Brahmins and rich patrons, and it also shows untouchability hardening."
+      ]
+    }
   ]
 }
