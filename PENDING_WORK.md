@@ -89,7 +89,7 @@ Kannada first, then Hindi, Tamil, Telugu, Malayalam. Until then English shows wi
 |---|---|---|---|---|---|---|
 | Chapter 13 story pages | 5 pages | ✔ | ✔ | ✔ | ✘ | ✘ |
 | New event pages | 31 | ✔ | ✔ | ✔ | ✘ | ✘ |
-| Life stories | 111 | ✔ | ✔ | ✘ | ✘ | ✘ |
+| Life stories | 111 | ✔ | ✔ | ✔ | ✘ | ✘ |
 | Dynasty and group pages | 66 | ✔ | ✔ | ✔ | ✘ | ✘ |
 | Names of people (no translated name yet) | 279 | ✔ | ✔ | ✔ | ✘ | ✘ |
 
