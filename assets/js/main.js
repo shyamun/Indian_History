@@ -15,7 +15,7 @@ import { renderRegion } from './region.js';
 import { renderState, renderStateList } from './state.js';
 import { chapterForYear, loadData } from './data.js';
 import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './i18n.js';
-import { initLayout, layoutMode } from './layout.js';
+import { fitTopbar, initLayout, layoutMode } from './layout.js';
 import { closePopup, flyToPlace, initMap, relabelPlaces, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
 import { initOffline } from './offline.js';
 import { renderBrief, resetBrief } from './panel.js';
@@ -236,6 +236,7 @@ function bindEvents() {
     relabelPlaces();
     resetSearch();
     applyStatic();
+    fitTopbar();
     buildBands();
     resetBrief();
     route();
@@ -284,6 +285,7 @@ async function boot() {
   }
   $('lang-select').value = getLang();
   applyStatic();
+  fitTopbar();
   initDisclaimer();
   try {
     await loadData();

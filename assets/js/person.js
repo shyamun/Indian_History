@@ -181,7 +181,37 @@ async function gathered(p, at, addSources) {
       </div>`;
   }));
   const events = evBlocks.join('');
-  return `${chapterBlocks ? `<h2>${esc(t('ui.person.chapters'))}</h2>${chapterBlocks}` : ''}${events ? `<h2>${esc(t('ui.person.events'))}</h2>${events}` : ''}`;
+  const dynasties = (await Promise.all((p.rulers || []).map(([did, i]) => inDynasty(did, i, at, addSources)))).join('');
+  return `${dynasties}${chapterBlocks ? `<h2>${esc(t('ui.person.chapters'))}</h2>${chapterBlocks}` : ''}${events ? `<h2>${esc(t('ui.person.events'))}</h2>${events}` : ''}`;
+}
+
+// What the story of a dynasty or group says about one of its rulers: the line in its list and
+// every paragraph that names him or her.
+async function inDynasty(did, i, at, addSources) {
+  const d = dynastyPage(did);
+  const lang = getLang();
+  const data = d && await loadStory('dynasties', did, lang, (d.tr || []).includes(lang)).catch((err) => { console.warn(err); return null; });
+  const r = data && data.en.rulers && data.en.rulers[i];
+  if (!r) return '';
+  const { en, tr } = data;
+  addSources(en.sources, tr && tr.sources);
+  const ok = lang === 'en' || !!tr;
+  const x = (tr && tr.rulers && tr.rulers[i]) || r;
+  // 'Anantavarman Chodaganga' is also found as 'Anantavarman', unless another ruler shares that name.
+  const bare = r.name.replace(/\s*\([^)]*\)/g, '');
+  const first = bare.split(' ')[0];
+  const alone = first.length >= 6 && en.rulers.filter((q) => q.name.split(' ')[0] === first).length === 1;
+  const names = alone ? [bare, first] : [bare];
+  const told = [];
+  (en.story || []).forEach((s, k) => s.text.forEach((para, m) => {
+    if (!names.some((n) => new RegExp(`(^|[^A-Za-z])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^A-Za-z])`).test(para))) return;
+    const t1 = tr && tr.story && tr.story[k] && tr.story[k].text[m];
+    told.push(`<p>${localText(t1 || para, lang === 'en' || !!t1)}</p>`);
+  }));
+  return `<div class="person-part">
+      <h2>${esc(t(d.kind === 'group' ? 'ui.dynasty.group' : 'ui.dynasty.dynasty'))}: <a href="#/dynasty/${did}">${esc(dynastyPageName(d))}</a> ${miniReport('claim', at(d.name))}</h2>
+      ${told.length ? told.join('') : `${r.when ? `<p class="hint">${esc(x.when || r.when)}</p>` : ''}${r.note ? `<p>${localText(x.note || r.note, ok)}</p>` : ''}`}
+    </div>`;
 }
 
 // The complete life story: summary, dated parts, what remains, how we know.

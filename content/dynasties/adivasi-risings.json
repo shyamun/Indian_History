@@ -77,9 +77,43 @@
    "text": "Whether the risings looked back to a lost golden age or forward to a new order; to their own people they were often both, with a prophet at the head."
   }
  ],
+ "rulers": [
+  {
+   "name": "Tilka Manjhi",
+   "when": "d. 1785, by tradition",
+   "note": "First remembered hero, in the Rajmahal hills"
+  },
+  {
+   "p": "sidhu-and-kanhu-murmu",
+   "name": "Sidhu and Kanhu Murmu",
+   "when": "1855",
+   "note": "The Santhal Hul"
+  },
+  {
+   "p": "birsa-munda",
+   "name": "Birsa Munda",
+   "when": "1875–1900",
+   "note": "Prophet and leader of the Ulgulan"
+  },
+  {
+   "p": "alluri-sitarama-raju",
+   "name": "Alluri Sitarama Raju",
+   "when": "1922–1924",
+   "note": "The Rampa hills"
+  },
+  {
+   "p": "rani-gaidinliu",
+   "name": "Rani Gaidinliu",
+   "when": "1915–1993",
+   "note": "Led the Zeliangrong Nagas at sixteen"
+  },
+  {
+   "name": "Jaipal Singh Munda",
+   "when": "1903–1970",
+   "note": "Hockey captain; spoke for Adivasis when the Constitution was made"
+  }
+ ],
  "members": [
-  "sidhu-and-kanhu-murmu",
-  "birsa-munda",
   "tantia-bhil",
   "bhima-nayak",
   "veer-narayan-singh",
@@ -87,9 +121,7 @@
   "shankar-shah-raghunath-shah",
   "u-kiang-nangbah",
   "gundadhur",
-  "alluri-sitarama-raju",
   "haipou-jadonang",
-  "rani-gaidinliu",
   "komaram-bheem",
   "laxman-naik",
   "godavari-parulekar"

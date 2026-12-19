@@ -80,19 +80,76 @@
    "text": "How far reform reached beyond the towns and high castes, and how much was owed to British rule or to missionaries."
   }
  ],
+ "rulers": [
+  {
+   "p": "ram-mohan-roy",
+   "name": "Ram Mohan Roy",
+   "when": "1772–1833",
+   "note": "One God, no burning of widows"
+  },
+  {
+   "name": "Ishwar Chandra Vidyasagar",
+   "when": "1820–1891",
+   "note": "Remarriage of widows; schools for girls"
+  },
+  {
+   "p": "jyotirao-phule",
+   "name": "Jyotirao Phule",
+   "when": "1827–1890",
+   "note": "Reform from below"
+  },
+  {
+   "p": "savitribai-phule",
+   "name": "Savitribai Phule",
+   "when": "1831–1897",
+   "note": "First woman teacher of modern India"
+  },
+  {
+   "name": "Dayananda Saraswati",
+   "when": "1824–1883",
+   "note": "Founder of the Arya Samaj"
+  },
+  {
+   "p": "syed-ahmad-khan",
+   "name": "Syed Ahmad Khan",
+   "when": "1817–1898",
+   "note": "College at Aligarh"
+  },
+  {
+   "p": "mahadev-govind-ranade",
+   "name": "M. G. Ranade",
+   "when": "1842–1901",
+   "note": "Judge and patient reformer"
+  },
+  {
+   "name": "Kandukuri Veeresalingam",
+   "when": "1848–1919",
+   "note": "Widows and plain Telugu"
+  },
+  {
+   "name": "Pandita Ramabai",
+   "when": "1858–1922",
+   "note": "Scholar; homes for widows"
+  },
+  {
+   "p": "vivekananda",
+   "name": "Swami Vivekananda",
+   "when": "1863–1902",
+   "note": "Pride and service"
+  },
+  {
+   "p": "sree-narayana-guru",
+   "name": "Sree Narayana Guru",
+   "when": "1856–1928",
+   "note": "One caste, one religion, one God"
+  }
+ ],
  "members": [
-  "ram-mohan-roy",
   "mrityunjay-vidyalankar",
   "jagannath-shankarshet",
-  "savitribai-phule",
-  "jyotirao-phule",
   "fatima-sheikh",
   "cynthia-farrar",
-  "syed-ahmad-khan",
-  "mahadev-govind-ranade",
-  "vivekananda",
   "satyendranath-tagore",
-  "sree-narayana-guru",
   "swami-shraddhanand",
   "annie-besant",
   "radhakanta-deb"

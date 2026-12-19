@@ -12,7 +12,7 @@ const store = {
   polityNames: {}, // map name -> { q, en, hi, kn, ta, te, ml }
   events: [], // content/events/index.json: every event page, in order
   people: [], // content/people/index.json: every person named in a chapter or an event
-  personRefs: new Map(), // 'ch01:3' or 'kalinga-war:0' -> person id
+  personRefs: new Map(), // 'ch01:3', 'kalinga-war:0' or 'dynasty/cholas:8' -> person id
   personById: new Map(),
   dynastyPages: [], // content/dynasties/index.json: the Dynasties & groups tab
   dynastyRows: new Map(), // name in data/dynasties.json -> page of the Dynasties & groups tab
@@ -46,6 +46,7 @@ export async function loadData() {
     store.personById.set(p.id, p);
     for (const [cid, i] of p.chapters || []) store.personRefs.set(`${cid}:${i}`, p.id);
     for (const [eid, i] of p.events || []) store.personRefs.set(`${eid}:${i}`, p.id);
+    for (const [did, i] of p.rulers || []) store.personRefs.set(`dynasty/${did}:${i}`, p.id);
   }
   connections.connections.forEach((c) => store.connections.set(c.name, c));
   store.polityNames = names.names || {};
@@ -185,7 +186,8 @@ export function personById(id) {
   return store.personById.get(id) || null;
 }
 
-// The person page for item i of a chapter's or an event's "people" list, if there is one.
+// The person page for item i of a chapter's or an event's "people" list, or of the rulers of a
+// dynasty page (docId 'dynasty/<id>'), if there is one.
 export function personFor(docId, i) {
   return store.personRefs.get(`${docId}:${i}`) || null;
 }

@@ -3,7 +3,7 @@
 // personal about one king or leader is told on that person's page (#/person/<id>), linked from here.
 // English text: content/dynasties/<id>.json; translations: content/i18n/<lang>/dynasties/<id>.json.
 // The list is built by tools/build_dynasties.py.
-import { chapterById, chapters, dynastyPage, dynastyPages, eventById, loadStory, personById, place, regions } from './data.js';
+import { chapterById, chapters, dynastyPage, dynastyPages, eventById, loadStory, personById, personFor, place, regions } from './data.js';
 import { emblem } from './emblem.js';
 import { applyGlossary } from './glossary.js';
 import { chapterField, dynastyPageName, dynastySpan, dynastyTagline, eventTitle, fmtSpan, getLang, localText, personName, placeLabel, regionName, t } from './i18n.js';
@@ -138,12 +138,12 @@ export async function renderDynasty(el, id) {
   const rulers = f('rulers');
   const rulersHtml = (en.rulers || []).map((r, i) => {
     const x = (rulers.v || [])[i] || r;
-    const p = r.p ? personById(r.p) : null;
+    const p = personById(r.p || personFor(`dynasty/${d.id}`, i));
     const label = p ? personName(p) : (x.name || r.name);
-    const inner = `${p ? portrait(p, 'small') : '<span class="no-portrait" aria-hidden="true"></span>'}<span class="rl-text"><span class="rl-name">${esc(label)}</span><span class="rl-when">${esc(x.when || r.when || '')}</span>${x.note || r.note ? `<span class="rl-note"${rulers.ok ? '' : ' lang="en"'}>${esc(x.note || r.note)}</span>` : ''}</span>`;
+    const inner = `${p ? portrait(p, 'small') : emblem(d, 'small')}<span class="rl-text"><span class="rl-name">${esc(label)}</span><span class="rl-when">${esc(x.when || r.when || '')}</span>${x.note || r.note ? `<span class="rl-note"${rulers.ok ? '' : ' lang="en"'}>${esc(x.note || r.note)}</span>` : ''}</span>`;
     return `<li>${p ? `<a href="#/person/${p.id}">${inner}</a>` : `<span class="rl-plain">${inner}</span>`}</li>`;
   }).join('');
-  const listed = new Set((en.rulers || []).map((r) => r.p));
+  const listed = new Set((en.rulers || []).map((r, i) => r.p || personFor(`dynasty/${d.id}`, i)));
   const others = (d.people || []).filter((x) => !listed.has(x)).map(personById).filter(Boolean);
   const events = (en.events || []).map((e) => eventById(e)).filter(Boolean).sort((a, b) => a.y - b.y)
     .map((e) => `<li><span class="when">${esc(e.when)}</span><a href="#/event/${e.id}">${esc(eventTitle(e))}</a></li>`).join('');

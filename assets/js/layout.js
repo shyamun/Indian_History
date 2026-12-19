@@ -49,9 +49,28 @@ function apply() {
   document.querySelectorAll('#layout-menu [data-layout]').forEach((b) => {
     b.setAttribute('aria-checked', String(b.dataset.layout === pref));
   });
-  if (mode !== current) {
-    current = mode;
-    onChange(mode);
+  const changed = mode !== current;
+  current = mode;
+  fitTopbar();
+  if (changed) onChange(mode);
+}
+
+// Keeps the top bar of the desktop layout on one line in every language. Where the words are too
+// long for the window, the line under the name goes first, then the labels of the tool buttons,
+// then some room in the menu, then the name beside the sign, then the long labels of two tabs, and
+// last the size of the menu's words.
+const FIT = ['fit-sub', 'fit-tools', 'fit-menu', 'fit-brand', 'fit-short', 'fit-small'];
+
+export function fitTopbar() {
+  const bar = document.querySelector('.topbar');
+  if (!bar) return;
+  bar.classList.remove(...FIT);
+  if (current !== 'desktop') return;
+  const tools = bar.querySelector('.topbar-tools');
+  const fits = () => tools.getBoundingClientRect().right <= bar.getBoundingClientRect().right - 12;
+  for (const step of FIT) {
+    if (fits()) return;
+    bar.classList.add(step);
   }
 }
 
@@ -65,6 +84,7 @@ export function initLayout(callback) {
   apply();
   window.addEventListener('resize', debounce(apply, 150));
   window.addEventListener('orientationchange', () => setTimeout(apply, 200));
+  if (document.fonts) document.fonts.addEventListener('loadingdone', fitTopbar);
 
   const btn = document.getElementById('layout-toggle');
   const menu = document.getElementById('layout-menu');

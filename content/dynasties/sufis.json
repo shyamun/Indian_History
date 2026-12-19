@@ -78,10 +78,47 @@
    "text": "The part of Sufis in conversion and in wars; some carried weapons."
   }
  ],
+ "rulers": [
+  {
+   "name": "Muin-ud-din Chishti",
+   "when": "d. 1236",
+   "note": "Garib Nawaz, the friend of the poor, at Ajmer"
+  },
+  {
+   "name": "Baba Farid",
+   "when": "c. 1173–1266",
+   "note": "Saint of Pakpattan; first poet of Punjabi"
+  },
+  {
+   "name": "Nizamuddin Auliya",
+   "when": "1238–1325",
+   "note": "Saint of Delhi who would not meet a sultan"
+  },
+  {
+   "p": "amir-khusrau",
+   "name": "Amir Khusrau",
+   "when": "1253–1325",
+   "note": "Poet and musician"
+  },
+  {
+   "p": "gesu-daraz",
+   "name": "Gesu Daraz",
+   "when": "d. 1422",
+   "note": "Brought the Chishtis to the Deccan"
+  },
+  {
+   "name": "Nund Rishi",
+   "when": "c. 1377–1440",
+   "note": "Saint of Kashmir, honoured by Hindus and Muslims"
+  },
+  {
+   "p": "malik-muhammad-jayasi",
+   "name": "Malik Muhammad Jayasi",
+   "when": "16th century",
+   "note": "Poet of the Padmavat"
+  }
+ ],
  "members": [
-  "gesu-daraz",
-  "amir-khusrau",
-  "malik-muhammad-jayasi",
   "kabir"
  ],
  "chapters": [

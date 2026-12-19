@@ -77,14 +77,50 @@
    "text": "Whether caste can be reformed or must be abolished, and who should have reservation and for how long."
   }
  ],
+ "rulers": [
+  {
+   "p": "jyotirao-phule",
+   "name": "Jyotirao Phule",
+   "when": "1873–1890",
+   "note": "Gave the movement its argument"
+  },
+  {
+   "name": "Ayyankali",
+   "when": "1863–1941",
+   "note": "Drove his cart down the forbidden road"
+  },
+  {
+   "p": "b-r-ambedkar",
+   "name": "B. R. Ambedkar",
+   "when": "1920–1956",
+   "note": "Leader, lawmaker, Buddhist"
+  },
+  {
+   "p": "dakshayani-velayudhan",
+   "name": "Dakshayani Velayudhan",
+   "when": "1946–1952",
+   "note": "Only Dalit woman in the Constituent Assembly"
+  },
+  {
+   "name": "K. R. Narayanan",
+   "when": "1920–2005",
+   "note": "President of India, 1997–2002"
+  },
+  {
+   "name": "Kanshi Ram",
+   "when": "1934–2006",
+   "note": "Built a party on numbers"
+  },
+  {
+   "name": "Mayawati",
+   "when": "born 1956",
+   "note": "Four times chief minister of Uttar Pradesh"
+  }
+ ],
  "members": [
-  "b-r-ambedkar",
-  "jyotirao-phule",
   "savitribai-phule",
   "sree-narayana-guru",
-  "dakshayani-velayudhan",
-  "t-k-madhavan",
-  "kabir"
+  "t-k-madhavan"
  ],
  "events": [
   "phules-girls-school",

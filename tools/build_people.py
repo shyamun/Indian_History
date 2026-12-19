@@ -4,11 +4,12 @@
   content/people/index.json         one row for every person in the app
   content/people/links/<lang>.json  the names that become links in chapters, events and other pages
 
-People come from four places, and each person gets one row however many of them name him or her:
+People come from five places, and each person gets one row however many of them name him or her:
   1. the "people" sections of the chapters           (content/chapters)
   2. the "people" sections of the event pages        (content/events)
   3. the fighters of the freedom struggle collection (content/freedom)
   4. the complete life stories                       (content/people/stories)
+  5. the "rulers" lists of the dynasty pages         (content/dynasties)
 content/people/extra.json holds small hand-written additions and corrections for single people
 (what kind of person, other names, a better year, or no page at all for private people
 who are only named in one event). Membership of a dynasty or group comes from
@@ -216,7 +217,8 @@ def build():
         if k not in people:
             people[k] = {'name': name, 'names': {}, 'when': '', 'whenTr': {}, 'role': '', 'roleTr': {},
                          'chapters': [], 'events': [], 'places': [], 'regions': [], 'text': '',
-                         'evYears': [], 'chSpan': None, 'fs': None, 'fsY': None, 'story': None}
+                         'evYears': [], 'chSpan': None, 'fs': None, 'fsY': None, 'story': None,
+                         'rulers': [], 'ofDynasty': False}
             order.append(k)
         return people[k]
 
@@ -319,9 +321,26 @@ def build():
         add_list(e['places'], s.get('places'))
         add_list(e['regions'], s.get('regions'))
 
-    member = {}
+    # Rulers and leaders that only the Dynasties & groups tab names (content/dynasties/<id>.json, "rulers").
     for path in dynasty_files():
         d = load(path)
+        for i, r in enumerate(d.get('rulers', [])):
+            if r.get('p') or is_group(r['name'], False):
+                continue
+            e = entry(r['name'])
+            e.setdefault('full', r['name'])
+            e['rulers'].append([d['id'], i])
+            e['when'] = e['when'] or r.get('when', '')
+            e['role'] = e['role'] or r.get('note', '')
+            e['ofDynasty'] = e['ofDynasty'] or d['kind'] == 'dynasty'
+            add_list(e['regions'], d.get('regions'))
+
+    member = {}
+    crowned = set()  # in the list of rulers of a dynasty
+    for path in dynasty_files():
+        d = load(path)
+        if d['kind'] == 'dynasty':
+            crowned.update(r['p'] for r in d.get('rulers', []) if r.get('p'))
         for pid in [r.get('p') for r in d.get('rulers', [])] + d.get('members', []):
             if pid:
                 member.setdefault(pid, [])
@@ -349,7 +368,8 @@ def build():
         if y is None:
             y = e['fsY'] if e['fsY'] is not None else active_year(e['when'], e['role'], e['evYears'], e['chSpan'])
         row = {'id': pid, 'name': x.get('name') or e.get('full', e['name']), 'y': y,
-               'kind': x.get('kind') or guess_kind(e['role'], e['text'], y, bool(e['fs']))}
+               'kind': x.get('kind') or (('queen' if x.get('f') else 'ruler') if e['ofDynasty'] or pid in crowned
+                                         else guess_kind(e['role'], e['text'], y, bool(e['fs'])))}
         if x.get('f'):
             row['f'] = 1
         if e['names']:
@@ -369,8 +389,11 @@ def build():
                 row['storyTr'] = e['storyTr']
         if e['fs']:
             row['fs'] = e['fs']
-        if pid in member:
-            row['dyn'] = member[pid]
+        dyn = member.get(pid, []) + [d for d, _ in e['rulers'] if d not in member.get(pid, [])]
+        if dyn:
+            row['dyn'] = dyn
+        if e['rulers']:
+            row['rulers'] = e['rulers']
         if e['chapters']:
             row['chapters'] = e['chapters']
         if e['events']:

@@ -706,7 +706,7 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .reader-home p { margin: 6px 0; }
 
 /* ---------- People pages ---------- */
-.person-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.person-link { color: var(--accent-ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-underline-offset: 3px; }
 .person-link:hover { color: var(--accent-ink); text-decoration-color: var(--accent); }
 .people-filter { width: 100%; max-width: 420px; font: inherit; font-size: 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); margin: 6px 0 14px; }
 .people-list li { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
@@ -807,7 +807,7 @@ html.layout-mobile .pager .pager-next { margin-left: auto; }
 /* ---------- Specific events tab ---------- */
 .ev-filters { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0 6px; align-items: flex-end; }
 .ev-filters label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
-.ev-filters select, .ev-filters input { font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); max-width: 100%; }
+.ev-filters select, .ev-filters input { font: inherit; font-size: 15px; box-sizing: border-box; height: 40px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); max-width: 100%; }
 .ev-filters .ev-q { flex: 1; min-width: 180px; }
 .ev-group h2 { font-size: 20px; margin: 26px 0 8px; }
 .ev-group h2 a { color: inherit; text-decoration: none; }
@@ -867,7 +867,7 @@ html.dark .chip-btn.strong, html.dark .primary-btn, html.dark .small-btn, html.d
 html.dark .chip { background: var(--card); }
 html.dark .date-chip, html.dark .dyn-chip { background: var(--accent-soft); }
 .people-strip { list-style: none; padding: 0; margin: 4px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
-.people-strip a { display: flex; align-items: center; gap: 10px; padding: 6px 10px 6px 6px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1.25; height: 100%; }
+.people-strip a { box-sizing: border-box; display: flex; align-items: center; gap: 10px; padding: 6px 10px 6px 6px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1.25; height: 100%; }
 .people-strip a:hover { border-color: var(--accent); color: var(--accent-ink); }
 .dynasty-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
 .dynasty-card { display: flex; gap: 14px; align-items: center; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); text-decoration: none; }
@@ -914,3 +914,13 @@ html.layout-mobile:not([lang="en"]) .bottomnav a { font-size: 9.5px; }
 @media (max-width: 1180px) {
   html.layout-desktop:not(.force-wide) .topnav a { padding: 8px 7px; font-size: 14px; }
 }
+/* Longer words in some languages: layout.js adds these classes step by step until the bar fits. */
+html.layout-desktop .brand, html.layout-desktop .topnav, html.layout-desktop .topbar-tools { flex: none; }
+.topbar.fit-sub .brand-sub, .topbar.fit-tools .tool-label, .topbar.fit-brand .brand-text { display: none; }
+html.layout-desktop .topbar.fit-menu { gap: 10px; }
+html.layout-desktop .topbar.fit-menu .topnav { gap: 2px; }
+html.layout-desktop .topbar.fit-menu .topnav a { padding: 8px 6px; font-size: 14px; }
+.topnav .nav-short, .topbar.fit-short .nav-long { display: none; }
+.topbar.fit-short .topnav .nav-short { display: inline; }
+html.layout-desktop .topbar.fit-small .topnav { gap: 0; }
+html.layout-desktop .topbar.fit-small .topnav a { padding: 8px 4px; font-size: 12.5px; }

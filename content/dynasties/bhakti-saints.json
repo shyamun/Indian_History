@@ -80,15 +80,107 @@
    "text": "Whether one should speak of a single \"bhakti movement\" at all; the idea took its present form only in the twentieth century."
   }
  ],
+ "rulers": [
+  {
+   "name": "Karaikkal Ammaiyar",
+   "when": "6th century",
+   "note": "Merchant's wife who became a wandering saint of Shiva"
+  },
+  {
+   "p": "appar",
+   "name": "Appar",
+   "when": "7th century",
+   "note": "Nayanar who won over a king"
+  },
+  {
+   "name": "Andal",
+   "when": "8th or 9th century",
+   "note": "The girl who would marry no one but Vishnu"
+  },
+  {
+   "p": "ramanuja",
+   "name": "Ramanuja",
+   "when": "c. 1017–1137, by tradition",
+   "note": "Gave the Tamil songs a place beside the Veda"
+  },
+  {
+   "p": "basavanna",
+   "name": "Basavanna",
+   "when": "c. 1131–1167",
+   "note": "Work is worship; no caste, no temple"
+  },
+  {
+   "p": "akka-mahadevi",
+   "name": "Akka Mahadevi",
+   "when": "12th century",
+   "note": "Walked away from a king"
+  },
+  {
+   "name": "Jnaneshwar",
+   "when": "c. 1275–1296",
+   "note": "Told the Gita in Marathi as a youth"
+  },
+  {
+   "name": "Namdev",
+   "when": "c. 1270–1350",
+   "note": "Tailor whose songs are also in the Sikh scripture"
+  },
+  {
+   "name": "Chokhamela",
+   "when": "14th century",
+   "note": "Mahar poet who had to stand outside the temple"
+  },
+  {
+   "p": "kabir",
+   "name": "Kabir",
+   "when": "15th century",
+   "note": "Weaver of Varanasi"
+  },
+  {
+   "name": "Ravidas",
+   "when": "c. 1450–1520",
+   "note": "Leather worker who dreamed of a city without sorrow"
+  },
+  {
+   "name": "Shankardev",
+   "when": "1449–1568",
+   "note": "Songs, plays and prayer halls of Assam"
+  },
+  {
+   "p": "guru-nanak",
+   "name": "Guru Nanak",
+   "when": "1469–1539",
+   "note": "First Guru of the Sikhs"
+  },
+  {
+   "name": "Chaitanya",
+   "when": "1486–1534",
+   "note": "Danced for Krishna in Bengal and Odisha"
+  },
+  {
+   "name": "Surdas",
+   "when": "16th century",
+   "note": "Singer of Krishna's childhood, blind by tradition"
+  },
+  {
+   "p": "mirabai",
+   "name": "Mirabai",
+   "when": "16th century",
+   "note": "Princess of the Rajputs, devotee of Krishna"
+  },
+  {
+   "p": "tulsidas",
+   "name": "Tulsidas",
+   "when": "c. 1532–1623",
+   "note": "The Ramayana in Awadhi"
+  },
+  {
+   "name": "Tukaram",
+   "when": "1608–1649",
+   "note": "Bankrupt grocer whose songs millions know"
+  }
+ ],
  "members": [
-  "appar",
-  "ramanuja",
-  "basavanna",
-  "akka-mahadevi",
-  "kabir",
-  "guru-nanak",
-  "mirabai",
-  "tulsidas",
   "adi-shankara",
   "vidyaranya"
  ],
