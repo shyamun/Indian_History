@@ -1,0 +1,602 @@
+{
+ "batch": "f01",
+ "entries": [
+  {
+   "id": "mangal-pandey",
+   "kind": "fighter",
+   "name": "Mangal Pandey",
+   "life": "1827–1857",
+   "y": 1857,
+   "role": "sepoy of the 34th Bengal Native Infantry",
+   "place": "barrackpore",
+   "regions": [
+    "east",
+    "ganga"
+   ],
+   "text": [
+    "Mangal Pandey was born in 1827 at Nagwa near Ballia, in today's Uttar Pradesh, into a Brahmin family, and joined the Bengal Army as a young man. In March 1857 he was a sepoy of the 34th Bengal Native Infantry at Barrackpore near Calcutta, where anger over the new greased cartridges was running high.",
+    "On 29 March 1857 he attacked British officers on the parade ground and called on his fellow sepoys to rise. Few joined him. After trying to shoot himself he was tried and hanged on 8 April 1857. Whether he acted alone or as part of a wider plan is debated, but his act came to stand for the beginning of the revolt, and the British called rebel sepoys 'Pandies' after him."
+   ],
+   "src": [
+    "wp:Mangal_Pandey"
+   ]
+  },
+  {
+   "id": "bahadur-shah-zafar",
+   "kind": "fighter",
+   "name": "Bahadur Shah Zafar",
+   "life": "1775–1862",
+   "y": 1857,
+   "role": "last Mughal emperor, poet",
+   "place": "delhi",
+   "regions": [
+    "ganga",
+    "seasia"
+   ],
+   "text": [
+    "Abu Zafar Sirajuddin Muhammad Bahadur Shah, the last Mughal emperor, came to the throne in 1837, when his power did not reach beyond the Red Fort and the Company paid him a pension. He was a fine poet in Urdu under the pen name Zafar, and his court was a centre of poetry, where Ghalib and Zauq recited.",
+    "In May 1857, aged about eighty-two, he reluctantly agreed to lead the rebel sepoys who came to Delhi, and for four months orders went out in his name. After Delhi fell he surrendered, was tried by a British military commission and exiled to Rangoon, where he died on 7 November 1862. Verses of exile and loss attributed to him are still widely sung."
+   ],
+   "src": [
+    "wp:Bahadur_Shah_Zafar"
+   ]
+  },
+  {
+   "id": "bakht-khan",
+   "kind": "fighter",
+   "name": "Bakht Khan",
+   "life": "c. 1797–1859",
+   "y": 1857,
+   "role": "commander of the rebel army at Delhi",
+   "place": "bareilly",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Bakht Khan was a subedar, a senior Indian officer, of artillery who had served the Company's army for some forty years and fought in the Anglo-Afghan war. When the sepoys at Bareilly rose in May 1857, he became their leader and marched with them to Delhi.",
+    "In July 1857 Bahadur Shah made him commander of the forces defending Delhi. He tried to bring discipline to the many regiments in the city and to pay them, but he faced the jealousy of the Mughal princes and other commanders. After the fall of Delhi he went on fighting in Awadh, and he is believed to have died of wounds in 1859."
+   ],
+   "src": [
+    "wp:Bakht_Khan"
+   ]
+  },
+  {
+   "id": "begum-hazrat-mahal",
+   "kind": "fighter",
+   "name": "Begum Hazrat Mahal",
+   "life": "c. 1820–1879",
+   "y": 1857,
+   "role": "leader of the revolt in Awadh",
+   "place": "lucknow",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Begum Hazrat Mahal was a wife of Wajid Ali Shah, the last king of Awadh, who was deposed and sent to Calcutta when the Company annexed Awadh in 1856. When the revolt reached Lucknow in 1857, she had her young son Birjis Qadr proclaimed king and led the government in his name.",
+    "She organised the siege of the British in the Residency, worked with leaders such as Maulvi Ahmadullah Shah and the landholders of Awadh, and kept fighting after Lucknow fell in 1858. She refused the British offer of a pension and pardon. In 1859 she went into exile in Nepal and died in Kathmandu in 1879. A park in Lucknow is named after her."
+   ],
+   "src": [
+    "wp:Begum_Hazrat_Mahal"
+   ]
+  },
+  {
+   "id": "maulvi-ahmadullah-shah",
+   "kind": "fighter",
+   "name": "Maulvi Ahmadullah Shah",
+   "life": "c. 1787–1858",
+   "y": 1857,
+   "role": "religious leader and rebel commander in Awadh",
+   "place": "faizabad",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Ahmadullah Shah was a Muslim preacher who travelled through the north before 1857 calling on people to resist British rule; the British jailed him at Faizabad. When the sepoys rose there in June 1857, they freed him, and he became one of the most determined leaders of the revolt in Awadh, fighting at Chinhat and at Lucknow.",
+    "He went on fighting in Rohilkhand after Lucknow fell, and British officers called him a formidable enemy. On 5 June 1858 he went to the fort of the Raja of Powayn, hoping for support; the raja's men killed him, and his head was sent to the British for a reward. He is remembered as the 'lighthouse of the rebellion'."
+   ],
+   "src": [
+    "wp:Maulavi_Ahmadullah_Shah"
+   ]
+  },
+  {
+   "id": "nana-sahib",
+   "kind": "fighter",
+   "name": "Nana Sahib",
+   "life": "1824–c. 1859",
+   "y": 1857,
+   "role": "leader of the revolt at Kanpur",
+   "place": "kanpur",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Dhondu Pant, called Nana Sahib, was the adopted son of the last Maratha Peshwa, Baji Rao II, who lived in exile at Bithur near Kanpur. When Baji Rao died in 1851, the Company refused to continue his large pension to Nana Sahib, who sent his secretary Azimullah Khan to London to plead his case, without success.",
+    "In June 1857 the sepoys at Kanpur turned to him, and he led the siege of General Wheeler's entrenchment. His name became linked with the killings at Satichaura Ghat and the Bibighar, though how far he ordered them is debated. After Kanpur was retaken he fought on with Tatya Tope, and in 1859 he fled into the Nepal terai, where he is believed to have died. Rumours of his survival lasted for decades."
+   ],
+   "src": [
+    "wp:Nana_Saheb_Peshwa_II"
+   ]
+  },
+  {
+   "id": "tatya-tope",
+   "kind": "fighter",
+   "name": "Tatya Tope",
+   "life": "1814–1859",
+   "y": 1858,
+   "role": "general of the revolt in central India",
+   "place": "shivpuri",
+   "regions": [
+    "central",
+    "ganga",
+    "west"
+   ],
+   "text": [
+    "Ramchandra Pandurang Tope, called Tatya Tope, grew up at Bithur in the household of the exiled Peshwa and was a close companion of Nana Sahib. In 1857 he became the ablest commander of the revolt. He led Nana Sahib's forces, fought to relieve Jhansi, and with Rani Lakshmibai seized Gwalior in June 1858.",
+    "After Gwalior fell, he led a running guerrilla campaign across Rajputana and central India for ten months, outpacing the British columns sent after him. In April 1859 he was betrayed, captured, tried and hanged at Sipri (Shivpuri) on 18 April 1859. He is remembered as one of the great military leaders of the revolt."
+   ],
+   "src": [
+    "wp:Tatya_Tope"
+   ]
+  },
+  {
+   "id": "azimullah-khan",
+   "kind": "fighter",
+   "name": "Azimullah Khan",
+   "life": "1830–1859",
+   "y": 1857,
+   "role": "adviser to Nana Sahib",
+   "place": "kanpur",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Azimullah Khan rose from a poor background in Kanpur to become a teacher and then the secretary and adviser of Nana Sahib. He knew English and French well. In 1853–55 he went to London to argue the case for Nana Sahib's pension; the case failed, and on his way back he visited the Crimean War, where he saw British troops in difficulties.",
+    "Many British writers believed he helped plan the revolt of 1857, though the evidence is thin. He was at Nana Sahib's side at Kanpur and later. He is believed to have died in the Nepal terai in 1859. A song of the revolt, 'Hum hain iske malik, Hindustan hamara', is often attributed to him."
+   ],
+   "src": [
+    "wp:Azimullah_Khan"
+   ]
+  },
+  {
+   "id": "kunwar-singh",
+   "kind": "fighter",
+   "name": "Kunwar Singh",
+   "life": "1777–1858",
+   "y": 1857,
+   "role": "zamindar of Jagdishpur, leader of the revolt in Bihar",
+   "place": "arrah",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Kunwar Singh was the head of the Ujjainiya Rajput zamindars of Jagdishpur in the Bhojpur area of Bihar. By 1857 he was about eighty years old and in difficulties with the Company over his debts and estates. When the sepoys of Danapur rose in July 1857, he took command of them.",
+    "He besieged the British at Arrah, then led a long campaign through the United Provinces and central India. In April 1858 he returned to Jagdishpur and won a last victory over the British, but he had been badly wounded crossing the Ganga, and he died on 26 April 1858. He is remembered in Bihar as 'Veer Kunwar Singh', and his victory is celebrated on 23 April."
+   ],
+   "src": [
+    "wp:Kunwar_Singh"
+   ]
+  },
+  {
+   "id": "khan-bahadur-khan",
+   "kind": "fighter",
+   "name": "Khan Bahadur Khan",
+   "life": "1781–1860",
+   "y": 1857,
+   "role": "ruler of Rohilkhand during the revolt",
+   "place": "bareilly",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Khan Bahadur Khan was a grandson of the Rohilla chief Hafiz Rahmat Khan and had served the Company as a judicial officer before retiring with a pension. When the sepoys rose at Bareilly in May 1857, he took charge of Rohilkhand as governor in the name of the Mughal emperor, ran its administration and sent forces against the British.",
+    "After the British retook Bareilly in May 1858, he fled to Nepal, but the Nepalese government handed him over. He was tried and hanged at the Bareilly kotwali on 24 March 1860. He is remembered in Bareilly, where his tomb stands, as one of the leaders of 1857."
+   ],
+   "src": [
+    "wp:Khan_Bahadur_Khan"
+   ]
+  },
+  {
+   "id": "rao-tula-ram",
+   "kind": "fighter",
+   "name": "Rao Tula Ram",
+   "life": "1825–1863",
+   "y": 1857,
+   "role": "leader of the revolt around Rewari",
+   "place": "rewari",
+   "regions": [
+    "ganga",
+    "northwest"
+   ],
+   "text": [
+    "Rao Tula Ram was a chief of the Ahir community whose family held estates around Rewari, south-west of Delhi. In May 1857 he took over the area, set up an administration, and sent money, grain and men to support the rebels in Delhi.",
+    "After the fall of Delhi he fought the British at Nasibpur near Narnaul in November 1857 and was defeated. He escaped and travelled to Iran and Afghanistan to seek help against the British, and died in Kabul in 1863. He is remembered in Haryana as a hero of 1857."
+   ],
+   "src": [
+    "wp:Rao_Tula_Ram"
+   ]
+  },
+  {
+   "id": "rani-lakshmibai",
+   "kind": "fighter",
+   "name": "Rani Lakshmibai",
+   "life": "c. 1828–1858",
+   "y": 1858,
+   "role": "rani of Jhansi",
+   "place": "jhansi",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "Manikarnika Tambe was born in Varanasi and grew up at the court of the exiled Peshwa at Bithur, where she learned to ride and use weapons. She married Gangadhar Rao, the raja of Jhansi, and became Rani Lakshmibai. When he died in 1853, the Company refused to recognise their adopted son, Damodar Rao, and took over Jhansi.",
+    "In 1857–58 she ruled Jhansi and defended it against the British in March–April 1858, then escaped on horseback with her son. She fought at Kalpi and helped take Gwalior, and was killed in battle near Gwalior in June 1858. She became the best-loved heroine of the revolt, remembered in ballads and in Subhadra Kumari Chauhan's Hindi poem 'Khoob ladi mardani'."
+   ],
+   "src": [
+    "wp:Rani_of_Jhansi"
+   ]
+  },
+  {
+   "id": "jhalkari-bai",
+   "kind": "fighter",
+   "name": "Jhalkari Bai",
+   "life": "1830–1858?",
+   "y": 1858,
+   "role": "soldier in the army of Rani Lakshmibai",
+   "place": "jhansi",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "Jhalkari Bai was a woman of the Kori community of Bundelkhand who served in the women's wing of Rani Lakshmibai's army at Jhansi. According to the traditions of the region, she looked very like the Rani, and during the siege of Jhansi in 1858 she dressed as the Rani and rode out to the British camp to mislead them, so that the Rani could escape.",
+    "What happened to her afterwards is not known for certain, and most of her story comes from oral tradition and later writing rather than records of the time. In recent decades she has been honoured, especially by Dalit and Bahujan movements, as a heroine of 1857, and a postage stamp was issued in her name in 2001."
+   ],
+   "src": [
+    "wp:Jhalkari_Bai"
+   ]
+  },
+  {
+   "id": "uda-devi",
+   "kind": "fighter",
+   "name": "Uda Devi",
+   "life": "died 1857",
+   "y": 1857,
+   "role": "fighter at Lucknow",
+   "place": "lucknow",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Uda Devi was a woman of the Pasi community in Awadh who joined the forces of Begum Hazrat Mahal in Lucknow, where her husband also fought. During the British attack on the Sikandar Bagh in November 1857, according to accounts by British soldiers, a sniper hidden in a pipal tree shot many of the attackers before being killed; when the body was brought down, it was found to be a woman.",
+    "Later tradition identified her as Uda Devi. Like Jhalkari Bai, she is honoured today by Dalit communities in Uttar Pradesh as one of the women warriors of 1857, and a statue of her stands near the Sikandar Bagh."
+   ],
+   "src": [
+    "wp:Uda_Devi"
+   ]
+  },
+  {
+   "id": "rani-avantibai",
+   "kind": "fighter",
+   "name": "Rani Avantibai",
+   "life": "1831–1858",
+   "y": 1858,
+   "role": "rani of Ramgarh",
+   "place": "mandla",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "Avantibai was the wife of Vikramaditya Singh, the ruler of Ramgarh in the Mandla region of today's Madhya Pradesh. When he became too ill to rule, the British put the state under their Court of Wards and refused to let her govern for her young sons.",
+    "In 1857 she gathered local chiefs and their men, drove the Company's officials out of Ramgarh and fought the British and their allies in the hills and forests. Surrounded near Devhargarh on 20 March 1858, she took her own life rather than be captured. She is honoured in Madhya Pradesh and by the Lodhi community as a heroine of 1857."
+   ],
+   "src": [
+    "wp:Avantibai"
+   ]
+  },
+  {
+   "id": "turrebaz-khan",
+   "kind": "fighter",
+   "name": "Turrebaz Khan",
+   "life": "died 1859",
+   "y": 1857,
+   "role": "leader of the attack on the Hyderabad Residency",
+   "place": "hyderabad",
+   "regions": [
+    "deccan"
+   ],
+   "text": [
+    "Turrebaz Khan was a jamadar, a junior officer, in Hyderabad. On 17 July 1857, with Maulvi Allauddin, he led some five hundred men in an attack on the British Residency to free a comrade who had been handed over to the British. The attack was beaten off.",
+    "He was captured and sentenced to transportation for life to the Andaman Islands, but escaped. On 24 January 1859 he was tracked down near Toopran and killed, and his body was hung in public in Hyderabad. A road and a memorial in Hyderabad bear his name."
+   ],
+   "src": [
+    "wp:Turrebaz_Khan"
+   ]
+  },
+  {
+   "id": "chimasaheb",
+   "kind": "fighter",
+   "name": "Chimasaheb",
+   "life": "died 1869",
+   "y": 1857,
+   "role": "prince of Kolhapur",
+   "place": "kolhapur",
+   "regions": [
+    "deccan",
+    "west"
+   ],
+   "text": [
+    "Chimasaheb was the younger brother of the Raja of Kolhapur in the southern Maratha country. In 1857 he was suspected by the British of encouraging the rising of the 27th Bombay Native Infantry at Kolhapur in July and the plot in Kolhapur town in December.",
+    "After the risings were put down, the British deported him to Karachi in Sindh, far from his home, where he lived under guard until his death in 1869. He is remembered in Kolhapur as a patriot of 1857."
+   ],
+   "src": [
+    "wp:Indian_Rebellion_of_1857"
+   ]
+  },
+  {
+   "id": "venkatappa-nayaka",
+   "kind": "fighter",
+   "name": "Raja Venkatappa Nayaka",
+   "life": "c. 1834–1858",
+   "y": 1858,
+   "role": "raja of Surapur",
+   "place": "shorapur",
+   "regions": [
+    "deccan"
+   ],
+   "text": [
+    "Venkatappa Nayaka became raja of Surapur, a small state in the north of today's Karnataka, as a child, and was brought up under a British guardian, the officer and writer Meadows Taylor. When he came of age he resented British control over his state.",
+    "In 1858 the British accused him of preparing a revolt and sheltering rebels, and his men fought a British force near Surapur in February. He fled to Hyderabad, was arrested and sentenced. On his way to imprisonment he died of a gunshot wound; the British said he killed himself, but some in Surapur believe he was killed. His state was taken over."
+   ],
+   "src": [
+    "wp:Surapura"
+   ]
+  },
+  {
+   "id": "bhaskar-rao-bhave",
+   "kind": "fighter",
+   "name": "Bhaskar Rao Bhave",
+   "life": "died 1858",
+   "y": 1858,
+   "role": "chief of Nargund",
+   "place": "nargund",
+   "regions": [
+    "deccan"
+   ],
+   "text": [
+    "Bhaskar Rao Bhave, known as Baba Saheb, was the chief of Nargund in the southern Maratha country. The British had refused to let him adopt an heir, which meant his state would pass to them, and in 1858 they ordered his people to be disarmed.",
+    "On 29 May 1858 his men killed the British political agent, Charles Manson, who was on his way to Nargund. A British force took the fort within days. Bhaskar Rao fled, was captured and was hanged at Belgaum on 12 June 1858. He is remembered in north Karnataka as one of its heroes of 1857."
+   ],
+   "src": [
+    "wp:Nargund"
+   ]
+  },
+  {
+   "id": "maniram-dewan",
+   "kind": "fighter",
+   "name": "Maniram Dewan",
+   "life": "1806–1858",
+   "y": 1858,
+   "role": "Assamese noble and tea planter",
+   "place": "jorhat",
+   "regions": [
+    "northeast"
+   ],
+   "text": [
+    "Maniram Dutta Barua, known as Maniram Dewan, came from an Assamese noble family. He helped the British after they took Assam, worked as dewan of the Assam Tea Company and became one of the first Indian tea planters. As British companies took over the tea business and the land, he turned against them.",
+    "In 1857 he plotted to restore the Ahom monarchy under the prince Kandarpeswar Singha with the help of the sepoys in Assam. The plot was discovered, and he was hanged at Jorhat on 26 February 1858. Folk songs in Assam lament his death, and he is honoured as the state's first martyr of the freedom struggle."
+   ],
+   "src": [
+    "wp:Maniram_Dewan"
+   ]
+  },
+  {
+   "id": "sidhu-and-kanhu-murmu",
+   "kind": "fighter",
+   "name": "Sidhu and Kanhu Murmu",
+   "life": "died 1855 and 1856",
+   "y": 1855,
+   "role": "leaders of the Santhal Hul",
+   "place": "bhognadih",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "Sidhu and Kanhu Murmu were brothers from Bhognadih in the Santhal country of today's Jharkhand. In 1855 they said they had received a divine call to free their people from the moneylenders, landlords and Company officials who were taking their land and crops, and on 30 June 1855 they led thousands of Santhals in the Hul, the rising.",
+    "With their brothers Chand and Bhairav and sisters Phulo and Jhano, they led the Santhals for months against the Company's troops. Sidhu was captured and killed in August 1855, and Kanhu was captured and executed in early 1856. They are among the most honoured Adivasi heroes of India, and 30 June is observed as Hul Diwas."
+   ],
+   "src": [
+    "wp:Santal_rebellion"
+   ]
+  },
+  {
+   "id": "peer-ali-khan",
+   "kind": "fighter",
+   "name": "Peer Ali Khan",
+   "life": "1820–1857",
+   "y": 1857,
+   "role": "bookseller and rebel of Patna",
+   "place": "patna",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Peer Ali Khan was a bookseller in Patna who used his shop as a meeting place for people opposed to British rule. In 1857 he was in touch with others planning a rising, and on 3 July 1857 he led a band of men in an attack in Patna in which a British officer, Dr Lyell, was killed.",
+    "He was arrested soon after by the commissioner, William Tayler, who was determined to make an example. According to accounts of the time, when offered his life in return for the names of his comrades, he refused. He was hanged on 7 July 1857 with several others. A park and a road in Patna are named after him."
+   ],
+   "src": [
+    "wp:Pir_Ali_Khan"
+   ]
+  },
+  {
+   "id": "shah-mal",
+   "kind": "fighter",
+   "name": "Shah Mal",
+   "life": "died 1857",
+   "y": 1857,
+   "role": "peasant leader of the upper Doab",
+   "place": "baghpat",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Shah Mal was a Jat landholder of Bijraul village in the Baghpat area, between Delhi and Meerut, where heavy land revenue and the loss of land to moneylenders and outsiders had angered peasants. In 1857 he led the villagers of the area in revolt, attacking government buildings, cutting the roads and the Ganges canal bridges, and sending supplies to the rebels in Delhi.",
+    "For a time he controlled a large stretch of country, and he took over the bungalow of an irrigation official as his headquarters. On 18 July 1857 he was killed in a fight with a British-led force, and his head was put on display to frighten the villagers. He is remembered in western Uttar Pradesh as a peasant hero of 1857."
+   ],
+   "src": [
+    "wp:Shah_Mal"
+   ]
+  },
+  {
+   "id": "dhan-singh-gurjar",
+   "kind": "fighter",
+   "name": "Dhan Singh Gurjar",
+   "life": "died 1857",
+   "y": 1857,
+   "role": "police kotwal of Meerut",
+   "place": "meerut",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Dhan Singh was the kotwal, the head of the city police, at Meerut in May 1857. According to traditions of the area and some accounts written later, when the sepoys rose on 10 May he let villagers from the surrounding countryside into the town and helped free prisoners from the jail.",
+    "Little about him is recorded in the documents of the time, and his role is known mostly through local tradition. In recent years he has been honoured, especially by the Gurjar community, as one of the first heroes of the revolt, and the Meerut police station has a memorial to him."
+   ],
+   "src": [
+    "wp:Dhan_Singh_Gurjar"
+   ]
+  },
+  {
+   "id": "nahar-singh",
+   "kind": "fighter",
+   "name": "Raja Nahar Singh",
+   "life": "1821–1858",
+   "y": 1858,
+   "role": "ruler of Ballabhgarh",
+   "place": "delhi",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Nahar Singh was the young Jat ruler of Ballabhgarh, a small state just south of Delhi. In 1857 he supported Bahadur Shah, guarded the southern approaches to Delhi and sent men and supplies to the rebels.",
+    "After Delhi fell he was arrested, tried and hanged in Chandni Chowk in Delhi on 9 January 1858, and his state was taken over. He is remembered in Haryana as a martyr of 1857, and the stadium at Faridabad is named after him."
+   ],
+   "src": [
+    "wp:Nahar_Singh"
+   ]
+  },
+  {
+   "id": "shankar-shah-raghunath-shah",
+   "kind": "fighter",
+   "name": "Shankar Shah and Raghunath Shah",
+   "life": "died 1857",
+   "y": 1857,
+   "role": "Gond king and his son, Jabalpur",
+   "place": "jabalpur",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "Shankar Shah was a descendant of the Gond kings of Garha-Mandla who lived near Jabalpur on a British pension, with his son Raghunath Shah. In 1857 they were accused of planning to rise with the sepoys of the 52nd Native Infantry; the British found a poem they had written calling on the goddess to destroy the foreigners.",
+    "They were arrested, and on 18 September 1857 they were blown from the mouths of cannons at Jabalpur. Days later the 52nd regiment rose in revolt. Father and son are remembered by the Gond people and in Madhya Pradesh as martyrs of 1857."
+   ],
+   "src": [
+    "wp:Shankar_Shah"
+   ]
+  },
+  {
+   "id": "veer-narayan-singh",
+   "kind": "fighter",
+   "name": "Veer Narayan Singh",
+   "life": "1795–1857",
+   "y": 1857,
+   "role": "zamindar of Sonakhan, Chhattisgarh",
+   "place": "raipur",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "Narayan Singh was the zamindar of Sonakhan in the forests of Chhattisgarh. During a famine in 1856, when a merchant refused to share his grain, he opened the store and gave the grain to hungry villagers. The British arrested him for this.",
+    "In 1857 he escaped from Raipur jail, raised a band of men and fought the British in the forests. He was captured and hanged at Raipur on 10 December 1857. He is honoured as the first martyr of the freedom struggle in Chhattisgarh."
+   ],
+   "src": [
+    "wp:Veer_Narayan_Singh"
+   ]
+  },
+  {
+   "id": "veer-surendra-sai",
+   "kind": "fighter",
+   "name": "Veer Surendra Sai",
+   "life": "1809–1884",
+   "y": 1857,
+   "role": "rebel of Sambalpur",
+   "place": "sambalpur",
+   "regions": [
+    "east",
+    "central"
+   ],
+   "text": [
+    "Surendra Sai belonged to the Chauhan ruling family of Sambalpur in western Orissa and claimed its throne, which the British refused him. He fought them from 1827 and was jailed at Hazaribagh in 1840. In 1857 the rebel sepoys freed him, and he returned to Sambalpur.",
+    "For years he and his followers, among them many Adivasis, fought a guerrilla war in the hills and forests of Sambalpur, until he surrendered in 1862. Arrested again in 1864, he was held in the fort of Asirgarh until his death in 1884, having spent much of his life in prison. He is honoured in Odisha, and the university at Burla bears his name."
+   ],
+   "src": [
+    "wp:Surendra_Sai"
+   ]
+  },
+  {
+   "id": "nilambar-and-pitambar",
+   "kind": "fighter",
+   "name": "Nilambar and Pitambar",
+   "life": "died 1859",
+   "y": 1857,
+   "role": "Adivasi leaders of Palamu",
+   "place": "ranchi",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "Nilambar and Pitambar were brothers of the Kharwar (Bhogta) community in Palamu, in today's Jharkhand. In 1857 they led the Kharwar and Chero peoples of the area in revolt, attacking British posts and the estates of landlords who supported the British.",
+    "The rising in Palamu lasted into 1858. The brothers were caught through betrayal and hanged in 1859. They are honoured in Jharkhand as Adivasi heroes of 1857, and a university at Medininagar is named after them."
+   ],
+   "src": [
+    "wp:Nilamber_and_Pitamber"
+   ]
+  },
+  {
+   "id": "u-kiang-nangbah",
+   "kind": "fighter",
+   "name": "U Kiang Nangbah",
+   "life": "died 1862",
+   "y": 1862,
+   "role": "leader of the Jaintia rising",
+   "place": "jowai",
+   "regions": [
+    "northeast"
+   ],
+   "text": [
+    "The Jaintia Hills had come under British rule in 1835. In 1860 the British imposed a house tax and then an income tax, and interfered with Jaintia religious practices. The Pnar people rose in revolt in 1860–62, led by U Kiang Nangbah, a young man from Jowai.",
+    "For about two years the Jaintias fought British troops in the hills with bows, arrows and old guns. U Kiang Nangbah was betrayed and captured, and on 30 December 1862 he was hanged in public at Jowai. A tradition says that before dying he foretold that if his face turned east after his death, his land would one day be free. He is honoured in Meghalaya, and 30 December is remembered there."
+   ],
+   "src": [
+    "wp:U_Kiang_Nangbah"
+   ]
+  },
+  {
+   "id": "bhima-nayak",
+   "kind": "fighter",
+   "name": "Bhima Nayak",
+   "life": "died 1876",
+   "y": 1857,
+   "role": "Bhil leader of Nimar",
+   "place": "khandwa",
+   "regions": [
+    "central",
+    "west"
+   ],
+   "text": [
+    "Bhima Nayak was a Bhil leader in the Nimar and Barwani region along the Narmada, in today's Madhya Pradesh. During and after 1857 he led the Bhils in resistance to British rule and to the moneylenders and officials who took their land and forests, and he is said to have been in contact with Tatya Tope's forces.",
+    "For years he fought from the hills, and the British put a price on his head. He was eventually captured and, according to most accounts, sent as a convict to the Andaman Islands, where he died in 1876. He is remembered by the Bhil people as a hero of their resistance."
+   ],
+   "src": [
+    "wp:Bhima_Nayak"
+   ]
+  }
+ ]
+}
