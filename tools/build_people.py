@@ -316,6 +316,13 @@ def build():
         e['when'] = s.get('life') or e['when']
         e['whenTr'] = {**e['whenTr'], **(s.get('lifeTr') or {})}
         e['storyTr'] = [lang for lang in LANGS if exists(f"content/i18n/{lang}/people/{s['id']}.json")]
+        # A translated story also carries its own line and dates for the list of people.
+        for lang in e['storyTr']:
+            ts = load(f"content/i18n/{lang}/people/{s['id']}.json")
+            if ts.get('tagline'):
+                e['roleTr'][lang] = ts['tagline']
+            if ts.get('life'):
+                e['whenTr'][lang] = ts['life']
         for lang, n in (s.get('names') or {}).items():
             e['names'].setdefault(lang, n)
         add_list(e['places'], s.get('places'))
