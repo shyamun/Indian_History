@@ -134,6 +134,3 @@ After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, 
 - English `treaty-of-yandabo`: the two paragraphs of the last story section were swapped on 18 December 2026, in English and all five translations, so Scott is introduced before he is named.
 - PR #5 and PR #6 are already merged into this branch and can be closed.
 
-## 7. Note
-
-The link `github.com/shyamun/aiml-academy/tree/claude/tasks-190-onward` given on 18 December points to the AI/ML Academy app, not Itihāsa. Nothing was changed there.
