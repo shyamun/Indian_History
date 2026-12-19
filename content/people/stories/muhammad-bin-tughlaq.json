@@ -1,0 +1,94 @@
+{
+ "id": "muhammad-bin-tughlaq",
+ "name": "Muhammad bin Tughlaq",
+ "tagline": "The learned sultan whose bold plans, from a new capital to token coins, ended in revolt",
+ "life": "c. 1290–1351; r. 1325–1351",
+ "summary": "Muhammad bin Tughlaq ruled the largest empire Delhi had known, from the Punjab to Madurai. He was a scholar, a fine writer and a generous patron, and he tried ideas no sultan had tried before: moving the court to Daulatabad in the Deccan, a copper and brass token currency, new taxes and loans for farmers in the Doab. Most of them failed at great cost, and his last years were spent fighting rebellions. The traveller Ibn Battuta, who served him as a judge, describes a ruler both generous and frightening.",
+ "story": [
+  {
+   "heading": "Prince Jauna Khan",
+   "when": "c. 1290–1325",
+   "text": [
+    "He was born Jauna Khan, son of Ghazi Malik, a commander of the Khaljis on the Mongol frontier, who took the throne in 1320 as Ghiyas-ud-din Tughlaq. As prince, Jauna led the armies that took Warangal from the Kakatiyas in 1323 and brought [[person:prataparudra|Prataparudra]] a prisoner. See [[event:malik-kafur-in-the-south|the southern campaigns]].",
+    "In 1325 his father died when a wooden pavilion built to welcome him at Afghanpur near Delhi collapsed. Some writers of the time, including Ibn Battuta, believed the prince had arranged it; others call it an accident. The question has never been settled."
+   ]
+  },
+  {
+   "heading": "The new capital",
+   "when": "1327–1335",
+   "text": [
+    "In about 1327 he decided to make Devagiri in the Deccan, renamed Daulatabad, a second capital from which to rule the south. Barani writes that the whole population of Delhi was ordered to move, 1,100 kilometres along a road lined with trees and rest-houses, and that many died on the way. Modern historians think it was mainly the court, the nobles, the scholars and Sufis who were moved, and that Delhi was never empty for long.",
+    "A few years later the court returned to Delhi. Daulatabad stayed an important city, and the families who had settled there helped spread Persian and Dakhni culture in the Deccan."
+   ]
+  },
+  {
+   "heading": "Token coins and other plans",
+   "when": "1329–1335",
+   "text": [
+    "Short of silver, he issued coins of copper and brass that were to be accepted at the value of silver tankas, an idea he may have learned from the paper money of Yuan China. The state could not stop forgery: Barani says every house became a mint. The sultan withdrew the coins and exchanged them for gold and silver from the treasury, and heaps of the useless tokens lay for years outside the fort at Tughlaqabad.",
+    "He raised the land tax in the fertile Doab between the Ganga and the Yamuna just as a long drought began. Farmers fled to the forests and the revolt was put down harshly. He then gave loans to farmers and set up a department of agriculture to bring land under the plough, with little success. An army raised for a campaign against Khurasan was disbanded without fighting, and an expedition into the Himalayan foothills, the Qarachil campaign, was lost in the mountains."
+   ]
+  },
+  {
+   "heading": "The empire breaks",
+   "when": "1334–1351",
+   "text": [
+    "From the mid-1330s his provinces broke away one after another. Madurai became a separate sultanate in 1335; in the Deccan, the brothers [[person:harihara-and-bukka|Harihara and Bukka]] founded what became [[event:founding-of-vijayanagara|Vijayanagara]]; Bengal went its own way; and in 1347 his own officers in the Deccan founded the [[event:bahmani-sultanate-founded|Bahmani sultanate]]. He spent his last years marching from rebellion to rebellion, and died of fever in 1351 at Thatta in Sind while chasing a rebel."
+   ]
+  },
+  {
+   "heading": "The judge from Tangier",
+   "when": "1334–1342",
+   "text": [
+    "[[person:ibn-battuta|Ibn Battuta]] arrived at his court in 1334 and was made a judge of Delhi with a huge salary. His account shows the sultan giving gold to visitors and the poor on one day and ordering terrible punishments on the next. In 1342 the sultan sent him as envoy to China, a journey that ended in shipwreck off the Malabar coast."
+   ]
+  }
+ ],
+ "legacy": [
+  "Muhammad bin Tughlaq has long been called the \"mad sultan\", but most historians now see a clever and well-read ruler whose plans were not foolish in themselves; they failed because they were pushed too fast, without the means to carry them out, and with cruelty towards those who resisted. Today \"a Tughlaqi decree\" in Hindi and Urdu means a sudden and badly thought-out order.",
+  "His reign marks both the widest reach of the Delhi sultanate and the start of its breakup into regional kingdoms."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Barani's Tarikh-i Firoz Shahi, by a courtier who knew him; the travels of Ibn Battuta; Isami's verse history; and his many coins, including the token coins and gold coins with his titles."
+  },
+  {
+   "label": "tradition",
+   "text": "The picture of a whole city marching to Daulatabad, which comes from writers who disliked the plan."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he arranged his father's death, how many people were really moved to Daulatabad, and whether he was a visionary or a tyrant."
+  }
+ ],
+ "related": [
+  "ibn-battuta",
+  "prataparudra",
+  "harihara-and-bukka",
+  "firuz-shah-tughlaq",
+  "alauddin-khalji"
+ ],
+ "sources": [
+  {
+   "title": "Muhammad bin Tughluq (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq",
+   "unverified": true
+  },
+  {
+   "title": "Agha Mahdi Husain, The Rise and Fall of Muhammad bin Tughluq (1938)",
+   "url": "https://openlibrary.org/search?q=Rise+and+Fall+of+Muhammad+bin+Tughluq",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=Delhi+Sultanate+Political+and+Military+History+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "The Travels of Ibn Battuta, translated by H. A. R. Gibb (Hakluyt Society)",
+   "url": "https://openlibrary.org/search?q=Travels+of+Ibn+Battuta+Gibb",
+   "unverified": true
+  }
+ ]
+}

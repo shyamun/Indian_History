@@ -1,0 +1,86 @@
+{
+ "id": "sambhaji",
+ "name": "Sambhaji",
+ "tagline": "Shivaji's son, who fought the Mughal emperor in the Deccan for nine years and was put to death by him",
+ "life": "1657–1689; r. 1681–1689",
+ "summary": "Sambhaji was the eldest son of Shivaji. A gifted and quarrelsome prince, he once went over to the Mughals and came back. After his father's death he took the throne in a struggle with his stepmother's party, and for nine years he fought on several fronts at once: against Aurangzeb, who came to the Deccan with his whole court, against the Siddis of Janjira and the Portuguese, and against plots at home. In 1689 he was captured and executed after weeks of torture, and the Marathas fought on without him.",
+ "story": [
+  {
+   "heading": "A prince raised as a hostage and a scholar",
+   "when": "1657–1676",
+   "text": [
+    "Sambhaji was born at Purandar fort in 1657, the son of [[person:shivaji|Shivaji]] and his first wife Saibai, who died when he was two. He was brought up by his grandmother Jijabai. As a boy of eight he was sent to the Mughal court as part of the treaty of Purandar, and in 1666 he was at Agra when Shivaji was held there; father and son escaped separately.",
+    "He learned Sanskrit and wrote poetry. A Sanskrit work on statecraft, the Budhabhushanam, is credited to him, and he patronised the poet Kavi Kalash, who came from the north and later became his closest adviser."
+   ]
+  },
+  {
+   "heading": "With the Mughals and back",
+   "when": "1678–1680",
+   "text": [
+    "In his early twenties Sambhaji fell out with his father's ministers, and court letters speak of complaints about his conduct. In December 1678 he left his post and went over to the Mughal general Diler Khan, who used him in an attack on Bhupalgad. Within a year, troubled by the Mughals' cruelty to the people of the fort or seeing that they did not trust him, he slipped back to his father and was kept at Panhala.",
+    "Shivaji died in April 1680. A party of ministers backed by his widow Soyarabai tried to make her young son Rajaram king. Sambhaji took Panhala and then the capital Raigad, was crowned in January 1681, and punished several of his father's ministers, some with death."
+   ]
+  },
+  {
+   "heading": "War on every side",
+   "when": "1681–1688",
+   "text": [
+    "In 1681 Aurangzeb's rebel son, Prince Akbar, fled to Sambhaji's court and asked for help to take his father's throne. The emperor answered by moving to the Deccan himself with his court and a huge army, and he never returned to the north. See [[person:aurangzeb|Aurangzeb]].",
+    "Sambhaji fought the Mughals in the hills, sent raids deep into Mughal territory, attacked the island fort of the Siddis at Janjira, and in 1683 attacked the Portuguese in Goa, coming close to the city before a Mughal army forced him back. In the south he held his father's lands in Karnataka and around Jinji. Meanwhile Aurangzeb conquered Bijapur in 1686 and Golconda in 1687, and could turn his whole strength on the Marathas."
+   ]
+  },
+  {
+   "heading": "Capture and death",
+   "when": "1689",
+   "text": [
+    "In February 1689 Sambhaji and Kavi Kalash were surprised at Sangameshwar, near the Konkan coast, by a Mughal force under Muqarrab Khan, reportedly after information from his own relatives. They were taken to the emperor's camp at Tulapur near Pune, paraded in mocking dress, and tortured for days. Mughal and Maratha sources agree that he refused to give up his forts and treasure; Maratha tradition adds that he refused to accept Islam. He was killed in March 1689 and his body cut to pieces.",
+    "His wife Yesubai and young son, the future [[person:shahu|Shahu]], were captured when Raigad fell later that year, and Shahu grew up in the Mughal camp. Sambhaji's half-brother Rajaram escaped to Jinji, and Rajaram's widow [[person:tarabai|Tarabai]] carried the war on."
+   ]
+  }
+ ],
+ "legacy": [
+  "For a long time Sambhaji was remembered through hostile court chronicles as a pleasure-loving and cruel prince. From the twentieth century, Marathi historians and writers, and later plays and films, recast him as a scholar-king and a martyr who held off the Mughal empire at its height. The Maratha state survived his death and the Mughals never ended the war, which drained Aurangzeb's last twenty years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Maratha letters and grants, Mughal court histories such as the Maasir-i Alamgiri, Portuguese and English records of his attacks, and the Sanskrit works under his name."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Marathi bakhars, which were often unkind to him, and later stories of his last words."
+  },
+  {
+   "label": "debated",
+   "text": "His character, the reasons he joined the Mughals in 1678, and who betrayed him at Sangameshwar."
+  }
+ ],
+ "related": [
+  "shivaji",
+  "aurangzeb",
+  "tarabai",
+  "shahu"
+ ],
+ "sources": [
+  {
+   "title": "Sambhaji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sambhaji",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (Cambridge University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Stewart+Gordon",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, History of Aurangzib, volume 4 (1919)",
+   "url": "https://openlibrary.org/search?q=History+of+Aurangzib+Jadunath+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Kamal Gokhale, Chhatrapati Sambhaji (1971, in Marathi)",
+   "url": "https://openlibrary.org/search?q=Chhatrapati+Sambhaji+Kamal+Gokhale",
+   "unverified": true
+  }
+ ]
+}

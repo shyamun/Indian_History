@@ -1,0 +1,88 @@
+{
+ "id": "ghiyas-ud-din-balban",
+ "name": "Ghiyas-ud-din Balban",
+ "tagline": "The slave-officer who became sultan of Delhi and ruled by fear and ceremony",
+ "life": "c. 1210s–1287; r. 1266–1287",
+ "summary": "Balban was one of the Turkic slave-officers of Iltutmish. For twenty years he was the power behind Sultan Nasir-ud-din Mahmud, and from 1266 he ruled Delhi himself. He broke the other great nobles, cleared the forests around Delhi of bandits, held the northwest against the Mongols and crushed a rebellion in Bengal with great cruelty. He made the sultan distant and awesome, with Persian court ceremony, and taught that a king's fear kept the kingdom in order.",
+ "story": [
+  {
+   "heading": "One of the Forty",
+   "when": "c. 1230s–1246",
+   "text": [
+    "Like [[person:iltutmish|Iltutmish]], Balban came from the Ilbari Turks of the steppe. He was captured as a boy by the Mongols, sold in Baghdad and brought to Delhi, where Iltutmish bought him in about 1232. He rose through the household offices, from water-carrier to master of the hunt, and became one of the group of slave-officers later called the Forty.",
+    "After Iltutmish's death the Forty made and unmade his children as sultans. Balban took part in the plots against [[person:razia-sultan|Razia]] and her successors, and by 1246 he was one of the nobles who placed Iltutmish's young son Nasir-ud-din Mahmud on the throne."
+   ]
+  },
+  {
+   "heading": "The power behind the throne",
+   "when": "1246–1266",
+   "text": [
+    "Balban married his daughter to the new sultan and became his deputy, the naib, with the title Ulugh Khan. For most of twenty years he ran the government and the army. The historian Minhaj-us-Siraj, who dedicated his history to Nasir-ud-din, praised both men. Balban's rivals had him removed for a short time in 1253, but he returned within a year.",
+    "When Nasir-ud-din died in 1266 without a son, Balban took the throne himself as Ghiyas-ud-din."
+   ]
+  },
+  {
+   "heading": "Fear and ceremony",
+   "when": "1266–1287",
+   "text": [
+    "Balban did not trust the other slave-officers, his old companions. He had several of them poisoned or punished and set up a network of spies who reported on every governor. He said that the sultan was the shadow of God on earth and must be kept apart from common people. He brought in Persian court customs such as prostration before the throne and kissing the sultan's feet, never laughed in public, and claimed descent from the legendary Persian king Afrasiyab.",
+    "These ideas come mostly from Ziya-ud-din Barani, who wrote about seventy years later and put long speeches into Balban's mouth. Historians read them as Barani's own political teaching as much as Balban's words."
+   ]
+  },
+  {
+   "heading": "Forests, Mongols and Bengal",
+   "when": "1266–1282",
+   "text": [
+    "In his first years he cut back the forest around Delhi, where Mewati bands had robbed travellers up to the city gates, and built forts on the roads to the Doab. He kept a large army on the northwest frontier under his eldest son, Prince Muhammad, against the Mongol raids.",
+    "In 1279 Tughril Khan, the governor of Bengal, declared himself independent. After two Delhi armies failed, Balban went himself, chased Tughril into the forests and killed him, and had his followers executed in the streets of Lakhnauti as a warning. He left his second son, Bughra Khan, as governor of Bengal."
+   ]
+  },
+  {
+   "heading": "The death of the heir",
+   "when": "1285–1287",
+   "text": [
+    "In 1285 Prince Muhammad, the son he had trained to succeed him and a patron of the poet [[person:amir-khusrau|Amir Khusrau]], was killed in a fight with the Mongols near Multan. Balban never recovered from the blow. He died in 1287, and within three years his weak grandson was overthrown by the Khaljis, who ended the rule of Iltutmish's slave-officers. See [[person:alauddin-khalji|Alauddin Khalji]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Balban gave the Delhi sultanate a strong centre at a time when it might have broken apart, and he kept the Mongols out of the Ganga plain. The price was a court of fear and a nobility so weakened that it could not protect his own family. His tomb in Mehrauli, now in ruins, is known for one of the earliest true arches in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tabaqat-i Nasiri of Minhaj-us-Siraj, written while Balban was still the deputy, his coins, and his tomb at Mehrauli."
+  },
+  {
+   "label": "tradition",
+   "text": "Barani's Tarikh-i Firoz Shahi, written about seventy years later, which gives Balban long speeches on kingship."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the stern king in Barani is the real Balban and how much is Barani's ideal of a ruler."
+  }
+ ],
+ "related": [
+  "iltutmish",
+  "razia-sultan",
+  "amir-khusrau",
+  "alauddin-khalji"
+ ],
+ "sources": [
+  {
+   "title": "Ghiyas ud din Balban (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=Delhi+Sultanate+Political+and+Military+History+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, part 1 (Har-Anand, 1997)",
+   "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals+Satish+Chandra",
+   "unverified": true
+  }
+ ]
+}
