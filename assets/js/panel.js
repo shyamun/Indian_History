@@ -45,7 +45,7 @@ function buildChapterPart(el, ch) {
   const tps = ch.turningPoints.map((tp, i) => `
       <li data-year="${tp.y}" data-tp="${i}"${tp.place ? ` data-place="${esc(tp.place)}"` : ''} tabindex="0" role="button">
         <span class="tp-when">${esc(getLang() === 'en' ? tp.when : fmtYear(tp.y))}</span>
-        <span>${trHtml(tp.text, ((tr.turningPoints || [])[i] || {}).text)}${tp.event ? ` <a class="tp-read" href="#/event/${esc(tp.event)}">${esc(t('ui.panel.read'))}</a>` : ''}</span>
+        <span>${trHtml(tp.text, ((tr.turningPoints || [])[i] || {}).text)}${tp.event ? ` <a class="tp-read" href="#/event/${esc(tp.event)}">${esc(t('ui.panel.read'))}</a>` : ''}${!tp.event && tp.fs ? ` <a class="tp-read" href="#/freedom/${esc(tp.fs)}">${esc(t('ui.panel.read'))}</a>` : ''}</span>
       </li>`).join('');
 
   el.innerHTML = `

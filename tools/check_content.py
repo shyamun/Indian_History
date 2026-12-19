@@ -72,6 +72,8 @@ for cid in index:
         if pid not in places:
             errors.append(f'{where}: unknown place {pid!r} in "places"')
     for tp in ch.get('turningPoints', []):
+        if tp.get('fs') and os.path.exists(os.path.join(ROOT, 'content/freedom/index.json')) and tp['fs'] not in {e['id'] for e in load('content/freedom/index.json')['entries']}:
+            errors.append(f'{where}: unknown freedom struggle page {tp["fs"]!r} in a turning point')
         if not isinstance(tp.get('y'), int):
             errors.append(f'{where}: turning point without a whole-number year: {tp.get("text", "")[:40]}')
         if tp.get('place') and tp['place'] not in places:
@@ -178,9 +180,9 @@ for i in range(1, len(ev_index)):
 for cid in index:
     ch = load(f'content/chapters/{cid}.json')
     for tp in ch.get('turningPoints', []):
-        if not tp.get('event'):
-            errors.append(f'{cid}.json: turning point without "event": {tp.get("text", "")[:40]}')
-        elif tp['event'] not in event_ids:
+        if not tp.get('event') and not tp.get('fs'):
+            errors.append(f'{cid}.json: turning point without "event" or "fs": {tp.get("text", "")[:40]}')
+        elif tp.get('event') and tp['event'] not in event_ids:
             errors.append(f'{cid}.json: turning point links to unknown event {tp["event"]!r}')
     for eid in marked_events(ch):
         if eid not in event_ids:
@@ -408,7 +410,8 @@ elif load('content/people/index.json').get('people') != build_people.build():
     errors.append('content/people/index.json is out of date: run python3 tools/build_people.py')
 
 # Chapter story pages ("pages"): 5 to 10 pages in all is the aim; every link must point somewhere real.
-LINK = re.compile(r'\[\[(event|person):([a-z0-9-]+)(?:#([a-z0-9-]+))?\|[^\]]+\]\]')
+LINK = re.compile(r'\[\[(event|person|fs):([a-z0-9-]+)(?:#([a-z0-9-]+))?\|[^\]]+\]\]')
+FS_IDS = {e['id'] for e in load('content/freedom/index.json')['entries']} if os.path.exists(os.path.join(ROOT, 'content/freedom/index.json')) else set()
 PARTS = {'background', 'story', 'people', 'aftermath', 'across', 'how'}
 person_ids = set()
 if os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
@@ -435,6 +438,10 @@ for cid in index:
                 if kind == 'person':
                     if person_ids and target not in person_ids:
                         errors.append(f'{where}: unknown person {target!r}')
+                    continue
+                if kind == 'fs':
+                    if target not in FS_IDS:
+                        errors.append(f'{where}: unknown freedom struggle page {target!r}')
                     continue
                 path = os.path.join(ROOT, 'content/events', f'{target}.json')
                 if not os.path.exists(path):

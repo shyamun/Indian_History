@@ -70,6 +70,13 @@
       "place": "bombay"
     },
     {
+      "fs": "munda-ulgulan",
+      "y": 1899,
+      "when": "1899–1900",
+      "text": "Birsa Munda leads the Munda ulgulan in Chotanagpur.",
+      "place": "ranchi"
+    },
+    {
       "event": "partition-of-bengal-and-swadeshi",
       "y": 1905,
       "when": "1905",
@@ -84,6 +91,13 @@
       "place": "dhaka"
     },
     {
+      "fs": "ghadar-rising-1915",
+      "y": 1915,
+      "when": "1915",
+      "text": "The Ghadar rising in Punjab fails; its leaders are hanged.",
+      "place": "lahore"
+    },
+    {
       "event": "jallianwala-bagh",
       "y": 1919,
       "when": "1919",
@@ -91,11 +105,32 @@
       "place": "amritsar"
     },
     {
+      "fs": "chauri-chaura",
+      "y": 1922,
+      "when": "1922",
+      "text": "After Chauri Chaura, Gandhi calls off non-cooperation.",
+      "place": "chaurichaura"
+    },
+    {
+      "fs": "bardoli-satyagraha",
+      "y": 1928,
+      "when": "1928",
+      "text": "The Bardoli satyagraha wins a cut in the land revenue.",
+      "place": "bardoli"
+    },
+    {
       "event": "salt-march",
       "y": 1930,
       "when": "1930",
       "text": "The Salt March to Dandi.",
       "place": "dandi"
+    },
+    {
+      "fs": "bhagat-singh-execution",
+      "y": 1931,
+      "when": "1931",
+      "text": "Bhagat Singh, Rajguru and Sukhdev are hanged in Lahore.",
+      "place": "lahore"
     },
     {
       "event": "quit-india",
@@ -110,6 +145,13 @@
       "when": "1943",
       "text": "The Bengal famine.",
       "place": "calcutta"
+    },
+    {
+      "fs": "rin-mutiny",
+      "y": 1946,
+      "when": "1946",
+      "text": "Sailors of the Royal Indian Navy rise in Bombay and Karachi.",
+      "place": "bombay"
     },
     {
       "event": "independence-and-partition",
@@ -357,6 +399,17 @@
         "The 1920s saw struggles for dignity as well as for self-rule. In Kerala the Vaikom Satyagraha of 1924–25 demanded that people of all castes could use the roads around a temple. In Madras, E. V. Ramasamy (Periyar) started the Self-Respect Movement in 1925. In Andhra, Alluri Sitarama Raju led a forest rising in the Rampa hills (1922–24), and in the Naga hills the young Rani Gaidinliu led a religious and political movement until her arrest in 1932. In Punjab the Akali movement won Sikh control of gurdwaras.",
         "In 1928 an all-British commission under John Simon was met with black flags and the cry 'Simon, go back'. In Lahore, Lala Lajpat Rai was beaten in a police charge and died weeks later; [[person:bhagat-singh|Bhagat Singh]] and his comrades took revenge, and Bhagat Singh was hanged in 1931. In December 1929 the Congress, under Jawaharlal Nehru, declared complete independence, Purna Swaraj, as its goal. Gandhi chose salt, taxed by the state and needed by everyone, as the symbol of the next campaign.",
         "On 12 March 1930 [[event:salt-march|the Salt March]] left Sabarmati, and on 6 April [[event:salt-march#step-3|Gandhi picked up salt at Dandi]]. Across India people made salt, picketed liquor shops and boycotted cloth. At Peshawar the Khudai Khidmatgar, the non-violent movement of Abdul Ghaffar Khan, faced troops at the Qissa Khwani bazaar, and at [[event:salt-march#step-5|Dharasana salt works]] volunteers were beaten down in rows. [[event:salt-march#step-6|The Gandhi–Irwin pact]] of 1931 ended the campaign for a time. In 1932, after Gandhi fasted against separate electorates for the depressed classes, he and [[person:b-r-ambedkar|B. R. Ambedkar]] agreed the Poona Pact, giving reserved seats instead."
+      ]
+    },
+    {
+      "title": "Many struggles across the land",
+      "when": "1855–1947",
+      "body": [
+        "The freedom struggle was not only the story of the Congress and its leaders. Beside it, and sometimes against its wishes, many other struggles took place in every region. Adivasi peoples rose to defend their land and forests: the Santhals in [[fs:santhal-hul|the Hul of 1855]], the Mundas under [[fs:birsa-munda|Birsa Munda]] in 1899–1900, the peoples of Bastar, Rampa and Nimar, and the hill peoples of the northeast, from the Jaintia hills to the Naga hills of [[fs:rani-gaidinliu|Rani Gaidinliu]]. Their grievances were forest laws, forced labour, moneylenders and the loss of land, and they were usually crushed with great force.",
+        "Peasants organised against planters, landlords and the land revenue. The [[fs:indigo-revolt|indigo revolt]] in Bengal, the [[fs:pabna-peasant-revolt|Pabna league]], the [[fs:deccan-riots|Deccan riots]] and the protest at [[fs:patharughat-1894|Patharughat]] in Assam all came before the Congress was strong. Later, peasant movements in Awadh, Bijolia, [[fs:bardoli-satyagraha|Bardoli]] and Telangana, and the Kisan Sabha founded in 1936, tied the peasants' demands to the call for freedom. Workers formed trade unions and struck in the mills of Bombay, Madras and Ahmedabad.",
+        "Others chose armed revolt. From the [[fs:chapekar-brothers|Chapekar brothers]] in Pune and the secret societies of Bengal to the [[fs:ghadar-party-founded|Ghadar Party]] of Punjabi migrants in America, the [[fs:kakori-train-action|Kakori train action]], [[fs:bhagat-singh|Bhagat Singh]]'s Hindustan Socialist Republican Association and [[fs:chittagong-armoury-raid|the Chittagong armoury raid]], young men and women risked their lives. Many were hanged or sent to the Cellular Jail in the Andaman Islands. Gandhi and the Congress rejected their methods, but their courage won them wide admiration.",
+        "For many Indians, freedom also meant freedom from caste. [[fs:jyotirao-phule|Jyotirao Phule]], [[fs:sree-narayana-guru|Sree Narayana Guru]], [[fs:e-v-ramasamy|E. V. Ramasamy]] and [[fs:b-r-ambedkar|B. R. Ambedkar]] fought for the dignity and rights of the lower castes and Dalits, through schools, the temple-entry satyagraha at [[fs:vaikom-satyagraha|Vaikom]] and the [[fs:mahad-satyagraha|Mahad satyagraha]]. Women such as [[fs:savitribai-phule|Savitribai Phule]], [[fs:sarojini-naidu|Sarojini Naidu]] and [[fs:aruna-asaf-ali|Aruna Asaf Ali]] opened new paths in public life.",
+        "In the princely states, which covered about two-fifths of India, people's associations called praja mandals demanded rights from their rulers, from [[fs:mysore-congress-1938|Mysore]] and [[fs:travancore-state-congress-1938|Travancore]] to Hyderabad, Rajkot, Kashmir and the [[fs:orissa-states-praja-mandal|Orissa states]]. In Manipur the women of Imphal fought the [[fs:nupi-lan-1939|Nupi Lan]] of 1939. Short pages on more than two hundred such events and as many freedom fighters, from every region, are gathered in the freedom struggle collection, which the overview page of this chapter links to."
       ]
     },
     {
