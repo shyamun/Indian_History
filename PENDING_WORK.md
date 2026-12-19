@@ -60,14 +60,23 @@ The last session made its JSON with small scripts that are not in the repo. Edit
 
 ## 4. Work still to do, in order
 
-### 1. Test what has not been tested
-- [ ] Search: people, dynasties, chapter 13 and the new events, in all six languages
-- [ ] Dark mode on the People, person, Dynasties and dynasty pages
-- [ ] Links from the map popups, the timeline and the panel to dynasty pages
-- [ ] Old freedom-fighter links (`#/freedom/...`) still open, and now also reach the person page
-- [ ] Offline mode: the new tabs and pages are saved and open without the internet (`sw.js`)
-- [ ] Phone layout (390×844) in Hindi, Kannada, Tamil, Telugu and Malayalam
-- [ ] `#/event/founding-of-the-khalsa` in Malayalam (said "Loading" once)
+### 1. Tests still open
+
+Tested on 19 December 2026 (branch opened through raw.githack.com in a cloud browser, since no browser could be installed here; data and code checked with scripts):
+- Search: people, dynasty pages, chapter 13, the new events and freedom entries are in all six search lists; "Hoysala" in Malayalam finds the people and the dynasty page. Fixed: a dynasty page came up twice (once from the ruler list); now once, with the ruler-list names as other names.
+- Dark mode and phone layout on a person page and a dynasty page (Kannada), the About page and an event page (Malayalam): fine. Fixed: "Dark mode" showed two check marks.
+- `#/event/founding-of-the-khalsa` in Malayalam opens fully.
+- Old freedom-fighter links (`#/freedom/<id>`) send the reader to the person page (code checked; all 201 fighters have a page).
+- Map popups, the timeline and the panel link to dynasty pages through `rows`/`map` (code checked); 125 of 190 names in `data/dynasties.json` have a page.
+- Offline: `sw.js` lists the new files. Fixed: "Keep every chapter offline" did not save the freedom struggle collection.
+- Fixed: person cards whose only description came from a dynasty list ("Founder", "That minister") now name the house ("Vakatakas · Founder"). About page: version 0.4.0, and the language note no longer says event pages are English only.
+
+Still to test by hand: phone layout in Hindi, Tamil and Telugu; clicking map popups, timeline rows and panel names through to dynasty pages; turning the network off after "Keep every chapter offline".
+
+Found while testing, still open:
+- [ ] Malayalam names for the Hoysalas differ (ഹൊയ്സാലർ on the page, ഹൊയ്സളന്മാർ in the ruler list); other names may differ too. For the native review.
+- [ ] Some role lines repeat the years ("king of Magadha, 6th–5th century BCE" under "6th–5th century BCE").
+- [ ] Indian powers in the ruler list with no dynasty page yet: Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras of Sindh, Sikkim, Kalabhras, Maitrakas of Valabhi, Gonds of Garha, Somavamshis of Odisha, Maldives sultanate.
 
 ### 2. More complete life stories (96 of 947)
 Next ones: Humayun, Jahangir, Iltutmish, Balban, Muhammad bin Tughlaq, Sambhaji, Tarabai, Didda, Rudrama Devi, Malik Ambar, Guru Arjan, Ibn Battuta, Srinivasa Ramanujan, C. V. Raman, Sree Narayana Guru. Then others who appear often in chapters and events. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
