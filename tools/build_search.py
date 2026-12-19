@@ -59,6 +59,15 @@ def build(lang):
         title = ((e.get('tr') or {}).get(lang) or {}).get('title') or plain(e['title'])
         add('event', title, e['when'], f"#/event/{e['id']}", plain(e['title']))
 
+    # The freedom struggle collection (content/freedom/index.json, built by tools/build_freedom.py).
+    if os.path.exists(os.path.join(ROOT, 'content/freedom/index.json')):
+        for e in load('content/freedom/index.json')['entries']:
+            tr = (e.get('tr') or {}).get(lang) or {}
+            if e['kind'] == 'event':
+                add('event', tr.get('title') or e['title'], tr.get('when') or e['when'], f"#/freedom/{e['id']}", e['title'])
+            else:
+                add('person', tr.get('name') or e['name'], tr.get('role') or e['role'], f"#/freedom/{e['id']}", e['name'])
+
     # A place opens the map in the first chapter that names it.
     first = {}
     for cid in index['chapters']:

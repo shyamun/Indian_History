@@ -1,0 +1,443 @@
+{
+ "batch": "e01",
+ "entries": [
+  {
+   "id": "santhal-hul",
+   "kind": "event",
+   "y": 1855,
+   "when": "June 1855–early 1856",
+   "title": "The Santhal Hul",
+   "place": "bhognadih",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "On 30 June 1855 thousands of Santhals gathered at Bhognadih, in the hills of today's Jharkhand, and declared a hul, a rising. They were led by the brothers Sidhu and Kanhu Murmu, with their brothers Chand and Bhairav and their sisters Phulo and Jhano. The Santhals had cleared and farmed the land of the Damin-i-koh, but moneylenders, traders and landlords from outside, whom they called diku, took their crops and land through debts at very high interest, and the police and courts of the East India Company sided with them.",
+    "The rebels attacked moneylenders, police posts and Company property and for some months controlled much of the area between Bhagalpur and Rajmahal. The Company declared martial law and sent troops with guns. By early 1856 the rising had been crushed; Sidhu and Kanhu were killed, and many thousands of Santhals died. The Company then made a separate district, the Santhal Parganas, with its own rules. 30 June is remembered as Hul Diwas."
+   ],
+   "people": [
+    "sidhu-and-kanhu-murmu"
+   ],
+   "src": [
+    "wp:Santal_rebellion"
+   ]
+  },
+  {
+   "id": "mangal-pandey-at-barrackpore",
+   "kind": "event",
+   "y": 1857,
+   "when": "29 March 1857",
+   "title": "Mangal Pandey's stand at Barrackpore",
+   "place": "barrackpore",
+   "regions": [
+    "east"
+   ],
+   "full": "revolt-of-1857",
+   "text": [
+    "In early 1857 a rumour spread among the sepoys of the Bengal Army that the cartridges of the new Enfield rifle were greased with the fat of cows and pigs, which would defile both Hindus and Muslims who bit them open. In February the 19th Bengal Native Infantry at Berhampore refused to use its cartridges and was disbanded.",
+    "On 29 March 1857, at Barrackpore near Calcutta, Mangal Pandey, a sepoy of the 34th Bengal Native Infantry, came out on the parade ground with a loaded musket, called on his comrades to rise and attacked two British officers. Most sepoys watched without joining; one, Shaikh Paltu, held him back. Pandey then shot himself but survived. He was tried and hanged on 8 April, and a jemadar who had not stopped him was hanged soon after. The regiment was disbanded. Six weeks later the great revolt began at Meerut, and the British began to call all rebel sepoys 'Pandies'."
+   ],
+   "people": [
+    "mangal-pandey"
+   ],
+   "src": [
+    "wp:Mangal_Pandey"
+   ]
+  },
+  {
+   "id": "sepoys-reach-delhi",
+   "kind": "event",
+   "y": 1857,
+   "when": "11 May 1857",
+   "title": "The Meerut sepoys reach Delhi and turn to Bahadur Shah",
+   "place": "delhi",
+   "regions": [
+    "ganga"
+   ],
+   "full": "revolt-of-1857",
+   "text": [
+    "On the evening of 10 May 1857 the sepoys at Meerut rose, freed comrades who had been jailed for refusing the new cartridges, and killed British officers and civilians. That night many rode the forty miles to Delhi. On the morning of 11 May they entered the city, where the Delhi regiments joined them. Europeans and some Indian Christians were killed. A small British party blew up the great arsenal rather than let it be taken.",
+    "The sepoys went to the Red Fort and asked the aged Mughal emperor, Bahadur Shah Zafar, then about eighty-two, to lead them. He had been a pensioner of the Company with little power beyond the palace, and he hesitated, but he agreed to give his name to the rising. Coins were struck and orders issued in his name. By making the Mughal emperor its symbol, the revolt gave scattered mutinies a shared centre and spread quickly across the north."
+   ],
+   "people": [
+    "bahadur-shah-zafar"
+   ],
+   "src": [
+    "wp:Indian_Rebellion_of_1857",
+    "wp:Bahadur_Shah_Zafar"
+   ]
+  },
+  {
+   "id": "siege-of-delhi-1857",
+   "kind": "event",
+   "y": 1857,
+   "when": "June–September 1857",
+   "title": "The siege and fall of Delhi",
+   "place": "delhi",
+   "regions": [
+    "ganga",
+    "northwest"
+   ],
+   "text": [
+    "From early June 1857 a British force camped on the Ridge north of Delhi. It was too small to take the walled city, and for three months the two sides fought almost daily. Inside the city thousands of sepoys from many regiments gathered; in July Bakht Khan, an artillery officer who came from Bareilly with his men, was made their commander, but quarrels among leaders, shortages of money and the emperor's weak position made the defence hard to organise.",
+    "Reinforcements and a siege train arrived from Punjab, where the British had kept control with the help of Sikh and Punjabi troops. The assault began on 14 September through the Kashmiri Gate, and after a week of street fighting the city fell. Bahadur Shah surrendered at Humayun's Tomb; the next day a British officer, William Hodson, shot three Mughal princes in cold blood. Soldiers plundered the city, many residents were killed or hanged, and the rest were driven out for months. The fall of Delhi was a turning point, though fighting went on elsewhere for over a year."
+   ],
+   "people": [
+    "bahadur-shah-zafar",
+    "bakht-khan"
+   ],
+   "src": [
+    "wp:Siege_of_Delhi"
+   ]
+  },
+  {
+   "id": "siege-of-lucknow-1857",
+   "kind": "event",
+   "y": 1857,
+   "when": "June 1857–March 1858",
+   "title": "The siege of the Lucknow Residency",
+   "place": "lucknow",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Awadh had been annexed by the Company only in February 1856, and its nobles, landholders and many of its people resented the loss of their king. When the sepoys rose in June 1857, much of Awadh joined them. On 30 June the British were defeated at Chinhat, and their garrison, families and loyal sepoys, some three thousand people in all, withdrew into the Residency compound at Lucknow, where they were besieged. Their commander, Sir Henry Lawrence, was killed in the first days.",
+    "Begum Hazrat Mahal, a wife of the deposed king Wajid Ali Shah, had her young son Birjis Qadr proclaimed ruler and led the government of Awadh in his name. A relief force under Havelock and Outram broke in at the end of September but was then trapped too. In November Sir Colin Campbell's army brought the survivors out. Lucknow itself was retaken only in March 1858, and fighting in the Awadh countryside, where landholders and peasants supported the rebels, lasted into 1859."
+   ],
+   "people": [
+    "begum-hazrat-mahal",
+    "maulvi-ahmadullah-shah"
+   ],
+   "src": [
+    "wp:Siege_of_Lucknow"
+   ]
+  },
+  {
+   "id": "kanpur-1857",
+   "kind": "event",
+   "y": 1857,
+   "when": "June–July 1857",
+   "title": "Kanpur: the siege, Satichaura Ghat and Bibighar",
+   "place": "kanpur",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "At Kanpur (Cawnpore) the sepoys rose in early June 1857 and turned to Nana Sahib, the adopted son of the last Peshwa, Baji Rao II, whose pension the Company had refused to continue. With his advisers Azimullah Khan and Tatya Tope he led the siege of General Wheeler's weak entrenchment, where about a thousand British soldiers and civilians suffered heat, hunger and gunfire for three weeks.",
+    "Wheeler accepted an offer of safe passage by river to Allahabad. On 27 June, at Satichaura Ghat, as the boats were being boarded, firing broke out and most of the men were killed; how it started is still debated. The surviving women and children were held at a house called the Bibighar. On 15 July, as a British relief force approached, about two hundred of them were killed. The British troops who arrived took terrible revenge on the people of Kanpur and the villages around it, and 'Remember Cawnpore' became a cry for reprisals across the north."
+   ],
+   "people": [
+    "nana-sahib",
+    "tatya-tope",
+    "azimullah-khan"
+   ],
+   "src": [
+    "wp:Siege_of_Cawnpore"
+   ]
+  },
+  {
+   "id": "kunwar-singh-in-bihar",
+   "kind": "event",
+   "y": 1857,
+   "when": "July 1857–April 1858",
+   "title": "Kunwar Singh's war in Bihar",
+   "place": "arrah",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "On 25 July 1857 three regiments of sepoys at Danapur, near Patna, rose and marched to Arrah. There they were joined by Kunwar Singh, the zamindar of Jagdishpur, then about eighty years old, whose estates were deep in debt and who had long been in dispute with the Company's officials. For a week they besieged a small fortified house where a handful of British officers and Sikh soldiers held out, until a relief force broke the siege.",
+    "Kunwar Singh then led his men on a long campaign through central India and the eastern United Provinces, fighting at Azamgarh and elsewhere. In April 1858 he returned to Jagdishpur and defeated a British force there on 23 April. He had been badly wounded in the wrist while crossing the Ganga; tradition says he cut off his own arm and offered it to the river. He died at Jagdishpur on 26 April 1858. His brother Amar Singh carried on the fight in the jungles for months."
+   ],
+   "people": [
+    "kunwar-singh"
+   ],
+   "src": [
+    "wp:Kunwar_Singh",
+    "wp:Siege_of_Arrah"
+   ]
+  },
+  {
+   "id": "rohilkhand-1857",
+   "kind": "event",
+   "y": 1857,
+   "when": "May 1857–May 1858",
+   "title": "Khan Bahadur Khan rules Rohilkhand",
+   "place": "bareilly",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "On 31 May 1857 the sepoys at Bareilly rose, and the British officers and officials of Rohilkhand fled or were killed. Khan Bahadur Khan, an elderly grandson of the eighteenth-century Rohilla chief Hafiz Rahmat Khan and a retired judicial officer of the Company, took charge as governor in the name of the Mughal emperor. He set up a government with its own officials, collected revenue and raised troops; some of Bareilly's soldiers went with Bakht Khan to defend Delhi.",
+    "For almost a year Rohilkhand was outside British control. Its government faced tensions between communities, which British agents tried to stir up, and shortages of money. In May 1858 a British army under Sir Colin Campbell took Bareilly. Khan Bahadur Khan escaped to Nepal but was handed over to the British, tried, and hanged at Bareilly in March 1860."
+   ],
+   "people": [
+    "khan-bahadur-khan",
+    "bakht-khan"
+   ],
+   "src": [
+    "wp:Khan_Bahadur_Khan"
+   ]
+  },
+  {
+   "id": "nasibpur-1857",
+   "kind": "event",
+   "y": 1857,
+   "when": "November 1857",
+   "title": "Rao Tula Ram and the battle of Nasibpur",
+   "place": "rewari",
+   "regions": [
+    "ganga",
+    "northwest"
+   ],
+   "text": [
+    "In the area around Rewari, south-west of Delhi in today's Haryana, Rao Tula Ram, a chief of the Ahir landholders, took over the administration in May 1857, collected revenue and sent money, men and supplies to the defenders of Delhi. In this region, as in many others, the revolt was led not by sepoys but by local landholders and peasants.",
+    "After Delhi fell, a British column marched against him. On 16 November 1857 the two sides fought at Nasibpur near Narnaul. The British commander, Colonel Gerrard, was killed, but Tula Ram's forces were defeated with heavy losses, among them several of his commanders. Tula Ram escaped. He later travelled to Afghanistan to seek help against the British and died in Kabul in 1863. The battlefield at Nasibpur has a memorial to those who fell."
+   ],
+   "people": [
+    "rao-tula-ram"
+   ],
+   "src": [
+    "wp:Rao_Tula_Ram"
+   ]
+  },
+  {
+   "id": "siege-of-jhansi",
+   "kind": "event",
+   "y": 1858,
+   "when": "March–April 1858",
+   "title": "The siege of Jhansi",
+   "place": "jhansi",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "Jhansi had been taken over by the Company in 1854 under the 'doctrine of lapse', after its raja died and the British refused to accept his adopted son as heir. His widow, Rani Lakshmibai, protested without success. In June 1857 the sepoys at Jhansi rose and killed the Europeans there; how far the Rani was involved is debated. She then governed Jhansi, raised troops and strengthened the fort.",
+    "In March 1858 Sir Hugh Rose's Central India Field Force besieged Jhansi. Tatya Tope came with a large army to relieve it but was beaten on the Betwa river on 1 April. On 3 April the British stormed the walls and fought through the town, where many people were killed. On the night of 4 April the Rani escaped with her adopted son and a small escort and rode to Kalpi to join Tatya Tope."
+   ],
+   "people": [
+    "rani-lakshmibai",
+    "tatya-tope"
+   ],
+   "src": [
+    "wp:Siege_of_Jhansi",
+    "wp:Rani_of_Jhansi"
+   ]
+  },
+  {
+   "id": "gwalior-1858",
+   "kind": "event",
+   "y": 1858,
+   "when": "June 1858",
+   "title": "Gwalior and the death of Rani Lakshmibai",
+   "place": "gwalior",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "After defeat at Kalpi in May 1858, Rani Lakshmibai, Tatya Tope and Rao Sahib, Nana Sahib's nephew, led their forces to Gwalior. On 1 June most of the army of Maharaja Jayajirao Scindia, who stayed loyal to the British, went over to them, and the Maharaja fled to Agra. The rebel leaders took the city and its fortress and proclaimed Nana Sahib as Peshwa.",
+    "Sir Hugh Rose marched on Gwalior at once. On 17 June, in fighting near Kotah-ki-Serai, Rani Lakshmibai was killed while leading her cavalry; she was about thirty years old. Even a British officer who fought against her described her as the most dangerous of the rebel leaders. Gwalior was retaken on 19–20 June. Tatya Tope escaped and fought on for almost a year. The Rani became one of the best-loved figures of the freedom struggle, in folk songs and in Subhadra Kumari Chauhan's Hindi poem of 1930."
+   ],
+   "people": [
+    "rani-lakshmibai",
+    "tatya-tope"
+   ],
+   "src": [
+    "wp:Battle_of_Gwalior",
+    "wp:Rani_of_Jhansi"
+   ]
+  },
+  {
+   "id": "ramgarh-1858",
+   "kind": "event",
+   "y": 1858,
+   "when": "1857–March 1858",
+   "title": "Rani Avantibai of Ramgarh",
+   "place": "mandla",
+   "regions": [
+    "central"
+   ],
+   "text": [
+    "Ramgarh was a small state in the Mandla region of today's Madhya Pradesh. When its raja became unable to rule, the Company put the state under its Court of Wards and sidelined his queen, Avantibai Lodhi, who wanted to govern for her young sons. In 1857 she raised a force from the local chiefs and peasants, drove out the Company's officials and fought the British in the forests and hills around Mandla.",
+    "In early 1858 a larger British force with troops from Rewa defeated her men. On 20 March 1858, when she was surrounded near Devhargarh, she took her own life with her sword rather than be captured. She is remembered in the region as one of the women leaders of 1857, and a dam and many institutions in Madhya Pradesh bear her name."
+   ],
+   "people": [
+    "rani-avantibai"
+   ],
+   "src": [
+    "wp:Avantibai"
+   ]
+  },
+  {
+   "id": "hyderabad-residency-attack",
+   "kind": "event",
+   "y": 1857,
+   "when": "17 July 1857",
+   "title": "The attack on the British Residency at Hyderabad",
+   "place": "hyderabad",
+   "regions": [
+    "deccan"
+   ],
+   "text": [
+    "The Nizam of Hyderabad and his chief minister, Salar Jung, kept the state on the British side in 1857. But news from the north stirred people in Hyderabad, and when a jamadar of the Nizam's cavalry was arrested and handed to the British, anger grew. On 17 July 1857 a band of about five hundred Rohilla soldiers and others, led by Turrebaz Khan and Maulvi Allauddin, attacked the British Residency to free him.",
+    "The Residency's troops beat back the attack with guns that night. Maulvi Allauddin was caught and transported to the Andaman Islands. Turrebaz Khan was captured and sentenced to transportation for life but escaped; in January 1859 he was hunted down near Toopran and killed. A memorial in Hyderabad remembers the attack, one of the few open risings in the Deccan in 1857."
+   ],
+   "people": [
+    "turrebaz-khan"
+   ],
+   "src": [
+    "wp:Turrebaz_Khan"
+   ]
+  },
+  {
+   "id": "kolhapur-1857",
+   "kind": "event",
+   "y": 1857,
+   "when": "July–December 1857",
+   "title": "Risings at Kolhapur",
+   "place": "kolhapur",
+   "regions": [
+    "deccan",
+    "west"
+   ],
+   "text": [
+    "The revolt reached the Bombay Army too. On 31 July 1857 part of the 27th Bombay Native Infantry at Kolhapur rose, killed some of its British officers and left the station. Most of the men were caught in the following weeks, and many were executed in public as a warning.",
+    "In December 1857 a second plot was uncovered in Kolhapur town itself, where men tried to seize the town and its gates. The British suspected Chimasaheb, the younger brother of the Raja of Kolhapur, of being behind the plans. He was deported to Karachi in Sindh, where he died in 1869. Plots and small risings in the southern Maratha country and Karnataka showed that 1857 was not only a northern revolt."
+   ],
+   "people": [
+    "chimasaheb"
+   ],
+   "src": [
+    "wp:Indian_Rebellion_of_1857"
+   ]
+  },
+  {
+   "id": "nargund-and-surapur-1858",
+   "kind": "event",
+   "y": 1858,
+   "when": "February–June 1858",
+   "title": "Nargund and Surapur rise in Karnataka",
+   "place": "nargund",
+   "regions": [
+    "deccan"
+   ],
+   "text": [
+    "In the north of today's Karnataka, two small rulers took up arms in 1858. At Surapur (Shorapur), the young Raja Venkatappa Nayaka, who had grown up under a British guardian, was accused of preparing to rebel and of sheltering rebels; in February 1858 his men attacked a British force near the town. Defeated, he went to Hyderabad, where he was arrested and sentenced. On the way to his place of imprisonment in June 1858 he died of a gunshot wound, said to be by his own hand.",
+    "At Nargund, Bhaskar Rao Bhave, called Baba Saheb, was angry that the British had refused to let him adopt an heir and had ordered the disarming of his people. On 29 May 1858 his men killed the political agent, Charles Manson. A British force took Nargund within days. Bhaskar Rao was caught and hanged at Belgaum on 12 June 1858."
+   ],
+   "people": [
+    "venkatappa-nayaka",
+    "bhaskar-rao-bhave"
+   ],
+   "src": [
+    "wp:Indian_Rebellion_of_1857"
+   ]
+  },
+  {
+   "id": "maniram-dewan-plot",
+   "kind": "event",
+   "y": 1858,
+   "when": "1857–February 1858",
+   "title": "Maniram Dewan's plan to free Assam",
+   "place": "jorhat",
+   "regions": [
+    "northeast"
+   ],
+   "text": [
+    "Assam had been taken by the Company after the Treaty of Yandabo in 1826. Maniram Dutta Barua, called Maniram Dewan, had first worked with the British and became one of the first Indians to plant tea in Assam, but he lost land and rights to British tea companies and turned against them. In 1857, while in Calcutta, he wrote to the young Ahom prince Kandarpeswar Singha and others with a plan to use the sepoys of Assam to restore Ahom rule.",
+    "His letters were found. Maniram and his associate Piyali Barua were arrested, tried, and hanged publicly at Jorhat on 26 February 1858. Others were jailed or transported. He is remembered in Assam as the state's first martyr of the freedom struggle."
+   ],
+   "people": [
+    "maniram-dewan"
+   ],
+   "src": [
+    "wp:Maniram_Dewan"
+   ]
+  },
+  {
+   "id": "trial-of-bahadur-shah",
+   "kind": "event",
+   "y": 1858,
+   "when": "January–March 1858",
+   "title": "The trial and exile of the last Mughal emperor",
+   "place": "delhi",
+   "regions": [
+    "ganga",
+    "seasia"
+   ],
+   "text": [
+    "After the fall of Delhi, Bahadur Shah Zafar was held prisoner in his own palace. From 27 January to 9 March 1858 a British military commission tried him in the Red Fort for aiding the mutiny, for treason and for the killing of Europeans in Delhi. The idea that a king could commit treason against a company that had once claimed to rule in his name was strange, and many later writers have called the trial unjust. He was found guilty.",
+    "In October 1858 he was sent with some of his family to Rangoon in Burma, where he died on 7 November 1862. He was buried in an unmarked grave. With his exile the Mughal dynasty, which had ruled from Delhi since 1526, came to an end. Zafar, his pen name, is remembered as an Urdu poet whose verses about loss and exile are still sung."
+   ],
+   "people": [
+    "bahadur-shah-zafar"
+   ],
+   "src": [
+    "wp:Bahadur_Shah_Zafar"
+   ]
+  },
+  {
+   "id": "andaman-penal-settlement",
+   "kind": "event",
+   "y": 1858,
+   "when": "March 1858",
+   "title": "The first prisoners are sent to the Andaman Islands",
+   "place": "portblair",
+   "regions": [
+    "seasia"
+   ],
+   "text": [
+    "To deal with the many people convicted for their part in 1857, the British set up a penal settlement in the Andaman Islands. On 10 March 1858 the first party of about two hundred prisoners landed at Port Blair under the superintendent J. P. Walker. They were made to clear forest and build the settlement in harsh conditions, and many died of disease or were killed trying to escape.",
+    "The islands were the home of the Andamanese peoples, who resisted the newcomers; in May 1859 the Great Andamanese attacked the settlement at Aberdeen. In the following decades thousands more convicts were sent there. Between 1896 and 1906 the British built the Cellular Jail at Port Blair, where many later revolutionaries were held. The phrase 'kala pani', the black water, came to stand for this exile."
+   ],
+   "src": [
+    "wp:Cellular_Jail",
+    "wp:Battle_of_Aberdeen"
+   ]
+  },
+  {
+   "id": "begum-hazrat-mahal-reply",
+   "kind": "event",
+   "y": 1858,
+   "when": "1858",
+   "title": "Begum Hazrat Mahal answers the Queen's proclamation",
+   "place": "lucknow",
+   "regions": [
+    "ganga"
+   ],
+   "full": "crown-rule-begins",
+   "text": [
+    "On 1 November 1858 Queen Victoria's proclamation announced that the Crown would rule India in place of the East India Company. It promised to respect Indian rulers' rights and religions and offered pardon to most rebels who surrendered.",
+    "Begum Hazrat Mahal, who was still fighting in the countryside of Awadh with her son Birjis Qadr, issued a proclamation of her own in reply. She warned the people not to trust the promises, pointing out that the Company had taken Awadh in spite of treaties and had broken its word to other rulers, and that the offer of pardon was uncertain. In 1859, with her forces defeated, she crossed into Nepal, where she lived in Kathmandu until her death in 1879, refusing British offers of a pension if she returned."
+   ],
+   "people": [
+    "begum-hazrat-mahal"
+   ],
+   "src": [
+    "wp:Begum_Hazrat_Mahal"
+   ]
+  },
+  {
+   "id": "tatya-tope-last-campaign",
+   "kind": "event",
+   "y": 1859,
+   "when": "June 1858–April 1859",
+   "title": "Tatya Tope's last campaign",
+   "place": "shivpuri",
+   "regions": [
+    "central",
+    "west"
+   ],
+   "text": [
+    "After the fall of Gwalior, Tatya Tope led what was left of the rebel armies on a long running fight across Rajputana, Malwa and central India. For ten months he moved fast, crossing rivers and hills, raising money and men where he could and avoiding the British columns that chased him. He even crossed the Narmada into the Maratha country hoping for support, but little came.",
+    "In April 1859 he was betrayed by Man Singh, a local chief of Narwar who had joined him, and handed to the British. He was tried at Sipri (today's Shivpuri) and hanged there on 18 April 1859. Some family traditions hold that another man died in his place, but most historians accept the British record. His capture marked the end of the large-scale fighting of 1857."
+   ],
+   "people": [
+    "tatya-tope"
+   ],
+   "src": [
+    "wp:Tatya_Tope"
+   ]
+  }
+ ]
+}
