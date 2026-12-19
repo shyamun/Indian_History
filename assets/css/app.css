@@ -743,6 +743,8 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .app-note[hidden] { display: none; }
 html.layout-mobile .app-note { bottom: 76px; }
 
+/* ---------- Dark mode ---------- */
+html.dark {
   --paper: #1b1814;
   --paper-2: #26221c;
   --card: #221e19;
