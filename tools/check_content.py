@@ -463,6 +463,13 @@ for cid in index:
             errors.append(f'{lang}/chapters/{cid}.json: "pages" must have the same pages and paragraphs as English')
 print(f'story pages written for {pages_done} of {len(index)} chapters')
 
+# The freedom struggle collection (content/freedom), checked by tools/build_freedom.py.
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import build_freedom  # noqa: E402
+fs_errors, fs_warnings = build_freedom.check()
+errors += fs_errors
+warnings += fs_warnings
+
 for w in warnings:
     print('warning:', w)
 for e in errors:

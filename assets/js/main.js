@@ -1,11 +1,12 @@
 // Starts the app and routes between the map, chapters, timeline and about pages.
 // Routes: #/map?year=-250&place=dhauli&zoom=5.5, #/chapters, #/chapter/ch03, #/event/kalinga-war,
-// #/region/south, #/state/karnataka, #/people, #/person/ashoka, #/timeline, #/about
+// #/freedom, #/freedom/<id>, #/region/south, #/state/karnataka, #/people, #/person/ashoka, #/timeline, #/about
 import { renderAbout } from './about.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
 import { renderEvent } from './event.js';
 import { renderEventList } from './events.js';
+import { renderFreedomEntry, renderFreedomList } from './freedom.js';
 import { initGlossary, renderGlossaryList } from './glossary.js';
 import { renderPeopleList, renderPerson } from './person.js';
 import { renderRegion } from './region.js';
@@ -71,7 +72,7 @@ function showView(name) {
   state.view = name;
   document.body.dataset.view = name;
   document.querySelectorAll('main > .view').forEach((v) => { v.hidden = v.dataset.view !== name; });
-  const navName = name === 'event' ? 'events' : ['chapter', 'region', 'state', 'person'].includes(name) ? 'chapters' : name;
+  const navName = name === 'event' || name === 'freedom' ? 'events' : ['chapter', 'region', 'state', 'person'].includes(name) ? 'chapters' : name;
   document.querySelectorAll('.topnav a, .bottomnav a').forEach((a) => {
     const on = a.dataset.view === navName;
     a.classList.toggle('active', on);
@@ -112,6 +113,15 @@ function route() {
       if (title) remember('event', parts[1]);
       if (title && state.view === 'event') document.title = `${title} · Itihāsa`;
     });
+  } else if (view === 'freedom') {
+    showView('freedom');
+    if (parts[1]) {
+      renderFreedomEntry($('view-freedom'), parts[1]).then((title) => {
+        if (state.view === 'freedom') document.title = `${title || t('ui.freedom.title')} · Itihāsa`;
+      });
+    } else {
+      renderFreedomList($('view-freedom'), params).then(() => { document.title = `${t('ui.freedom.title')} · Itihāsa`; });
+    }
   } else if (view === 'region') {
     showView('region');
     const name = renderRegion($('view-region'), parts[1]);
@@ -178,6 +188,10 @@ function currentContext() {
   if (state.view === 'region' || state.view === 'state') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return `${state.view === 'region' ? 'Region' : 'State'} page · ${id}`;
+  }
+  if (state.view === 'freedom') {
+    const id = (location.hash.split('/')[2] || '').split('?')[0];
+    return id ? `Freedom struggle page · ${id}` : 'Freedom struggle list';
   }
   if (state.view === 'event') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];

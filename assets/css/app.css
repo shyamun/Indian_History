@@ -820,3 +820,9 @@ html.layout-mobile .pager .pager-next { margin-left: auto; }
 .ev-read { font-weight: 600; margin-left: auto; }
 html.layout-mobile .ev-head { flex-direction: column; gap: 2px; }
 html.layout-mobile .ev-teaser, html.layout-mobile .ev-meta { margin-left: 0; }
+
+/* Freedom struggle collection (#/freedom) */
+.fs-tabs .ghost-btn.active { background: var(--accent, #8a3b12); color: #fff; border-color: transparent; }
+.freedom-link { margin: 12px 0; }
+.fs-links { padding-left: 1.2em; }
+.fs-links li { margin: 4px 0; }

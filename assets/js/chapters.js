@@ -172,7 +172,8 @@ export function renderChapter(el, id, pageArg) {
     <h2>${esc(t('ui.chapter.pages'))}</h2>
     <ol class="page-toc">${toc}</ol>
     ${story.length ? '' : `<p class="notice">${esc(t('ui.chapter.morePagesSoon'))}</p>`}
-    ${chEvents.length ? `<h2>${esc(t('ui.chapter.eventsInChapter'))}</h2><ul class="item-list">${chEvents.map(eventItem).join('')}</ul>` : ''}`;
+    ${chEvents.length ? `<h2>${esc(t('ui.chapter.eventsInChapter'))}</h2><ul class="item-list">${chEvents.map(eventItem).join('')}</ul>` : ''}
+    ${ch.id === 'ch10' || ch.id === 'ch11' ? `<p class="freedom-link"><a class="ghost-btn" href="#/freedom">${esc(t('ui.freedom.more'))} →</a></p>` : ''}`;
   pages[total - 2].html = `
     ${section(t('ui.chapter.regions'), regionsHtml, at(t('ui.chapter.regions')))}
     ${section(t('ui.chapter.turningPoints'), `<ul class="item-list">${tps}</ul>`, at(t('ui.chapter.turningPoints')))}
