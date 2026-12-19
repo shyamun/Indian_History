@@ -1,4 +1,19 @@
-# Changes for version 0.2
+# Changes
+
+## Version 0.4: People, Dynasties & groups, stories until 2026 (branch `v0.4-people-and-dynasties`)
+
+**Status, 19 December 2026:** work in progress on branch `v0.4-people-and-dynasties` (made from `main` after pull request #7, the freedom struggle collection 1857–1947, 213 events and 201 fighters in six languages). No pull request yet. What is still open is in [PENDING_WORK.md](PENDING_WORK.md), section 4.
+
+- **People tab** (`#/people`, `#/person/<id>`, `assets/js/person.js`, `assets/js/portrait.js`): 947 people from the chapters, events, freedom collection, life stories and dynasty pages, each once, with filters. Every person has a drawn symbol for their role (a picture can replace it in `data/portraits.json`, empty so far). 96 complete life stories in `content/people/stories/`; the 201 freedom fighters have short lives; the rest gather what the other pages say about them. Names in chapters, events, freedom and dynasty pages link to the person, in all six languages (`content/people/links/<lang>.json`). Built by `tools/build_people.py`; hand corrections in `content/people/extra.json`.
+- **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`, `assets/js/dynasty.js`, `assets/js/emblem.js`): 66 pages (42 dynasties, 24 groups) in `content/dynasties/`, told from the side of the house or group, with rulers, members, events and sources; linked from the map, the panel, the timeline, person pages and search. Built and checked by `tools/build_dynasties.py`.
+- **Stories until 2026**: chapter 12 now ends in 2008; new chapter 13 "Our own time" (2009–2026, 5 story pages). 31 new event pages from Naxalbari (1967) to December 2026, about 900–1,400 words each.
+- Dark mode repaired; top bar fits in every language; search, offline saving and `check_content.py` cover the new tabs.
+- `check_content.py`: 0 errors, about 330 warnings. Opened in headless Chrome without errors in English on every page, and in the other languages on a sample. The new texts are English only, and their sources are marked unverified.
+- Documents (PENDING_WORK.md, README.md, CONTRIBUTING.md, tools/README.md) updated for this branch.
+
+---
+
+## Version 0.2 (plan and sessions)
 
 **Status, 18 December 2026 (small fixes):** five places added to `data/places.json` (Pokhran, Kargil, Tawang, Jaffna, Kushinagar) with names in all six languages and pinned on seven events; the last story section of the Treaty of Yandabo page put in the right order in all six languages; people, teaser and search indexes rebuilt; `check_content.py` reports 0 errors. Not tested in a browser.
 
