@@ -1,0 +1,89 @@
+{
+ "id": "guru-arjan",
+ "name": "Guru Arjan",
+ "tagline": "The fifth Sikh Guru, who compiled the Adi Granth, built the Harmandir Sahib and died in Mughal custody",
+ "life": "1563–1606; Guru 1581–1606",
+ "summary": "Guru Arjan was the fifth Guru of the Sikhs and the first born into a Sikh family. He completed the city of Amritsar and the Harmandir Sahib in its pool, and in 1604 compiled the Adi Granth, the scripture that holds the hymns of the Gurus beside those of Hindu and Muslim saints. Two years later, after the emperor Jahangir turned against him, he died in Mughal custody at Lahore. Sikhs remember him as the first martyr of their faith.",
+ "story": [
+  {
+   "heading": "A Guru's son",
+   "when": "1563–1581",
+   "text": [
+    "Arjan was born at Goindval in the Punjab in 1563, the youngest son of Guru Ram Das, the fourth Guru, and Bibi Bhani, daughter of the third Guru, Amar Das. His father chose him as successor over his elder brother Prithi Chand, who never accepted the choice and led a rival group for many years. Arjan became Guru in 1581, at eighteen."
+   ]
+  },
+  {
+   "heading": "Amritsar and the Harmandir",
+   "when": "1581–1604",
+   "text": [
+    "Guru Ram Das had begun a settlement around a pool, later called Amritsar, \"pool of nectar\". Guru Arjan finished the pool and built the Harmandir Sahib in the middle of it, with four doors open on every side as a sign that it was open to all. Sikh tradition says the Sufi Mian Mir of Lahore was asked to lay the foundation stone; the story is old but not recorded in the Guru's own time.",
+    "He founded other towns, including Tarn Taran and Kartarpur near Jalandhar, and organised the masands, agents who collected the offerings of Sikhs, a tenth of their income, from across the Punjab and beyond. The community grew among the farmers of the central Punjab, especially the Jats, and among traders."
+   ]
+  },
+  {
+   "heading": "The Adi Granth",
+   "when": "1603–1604",
+   "text": [
+    "To give the community a trusted scripture, and against rival collections of hymns, Guru Arjan gathered the compositions of the first four Gurus and his own, which are the largest share. Beside them he placed hymns of [[person:kabir|Kabir]], Namdev, Ravidas, Sheikh Farid and other saints, Hindu and Muslim, of many castes. The scribe Bhai Gurdas wrote out the volume, and in 1604 it was installed in the Harmandir.",
+    "His own most famous composition, the Sukhmani Sahib, the \"psalm of peace\", is still recited by Sikhs every day."
+   ]
+  },
+  {
+   "heading": "Death at Lahore",
+   "when": "1605–1606",
+   "text": [
+    "Akbar had visited Guru Arjan and was friendly to the Sikhs. In 1606 Akbar's grandson Khusrau rebelled against [[person:jahangir|Jahangir]] and, on his way to Lahore, met the Guru, who blessed him. In his memoir Jahangir wrote that he had already wanted to stop the Guru's following, that many simple Hindus and even Muslims had become his disciples, and he ordered the Guru's property seized and him put to death.",
+    "Guru Arjan was held in Lahore and died there in May or June 1606. Sikh tradition says he was tortured, made to sit on a hot iron plate and covered in burning sand, and that he died in the river Ravi; the gurdwara Dera Sahib in Lahore marks the place. Sikh accounts also blame Chandu Shah, a Mughal official whose offer of a marriage the Guru had refused."
+   ]
+  }
+ ],
+ "legacy": [
+  "His death changed the Sikh community. His son and successor, [[person:guru-hargobind|Guru Hargobind]], wore two swords, one for spiritual and one for worldly power, and kept armed followers. The Adi Granth he compiled became, with additions by Guru Tegh Bahadur, the Guru Granth Sahib, which [[person:guru-gobind-singh|Guru Gobind Singh]] declared the eternal Guru. See [[event:founding-of-the-khalsa|the founding of the Khalsa]].",
+  "Sikhs remember his martyrdom every year, often by offering cold sweetened water to passers-by in the summer heat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Adi Granth itself, the writings of Bhai Gurdas, and Jahangir's own memoir, which records the order against him."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Sikh accounts of his torture, of Chandu Shah's role, and of Mian Mir laying the foundation of the Harmandir."
+  },
+  {
+   "label": "debated",
+   "text": "How far his death was due to religious hostility and how far to his support for Khusrau and the growing power of the Sikh community."
+  }
+ ],
+ "related": [
+  "guru-nanak",
+  "jahangir",
+  "guru-hargobind",
+  "guru-tegh-bahadur",
+  "guru-gobind-singh",
+  "kabir",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Guru Arjan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guru_Arjan",
+   "unverified": true
+  },
+  {
+   "title": "J. S. Grewal, The Sikhs of the Punjab (Cambridge University Press, 1990)",
+   "url": "https://openlibrary.org/search?q=The+Sikhs+of+the+Punjab+Grewal",
+   "unverified": true
+  },
+  {
+   "title": "Louis E. Fenech, Martyrdom in the Sikh Tradition (Oxford University Press, 2000)",
+   "url": "https://openlibrary.org/search?q=Martyrdom+in+the+Sikh+Tradition+Fenech",
+   "unverified": true
+  },
+  {
+   "title": "Pashaura Singh, Life and Work of Guru Arjan (Oxford University Press, 2006)",
+   "url": "https://openlibrary.org/search?q=Life+and+Work+of+Guru+Arjan+Pashaura+Singh",
+   "unverified": true
+  }
+ ]
+}

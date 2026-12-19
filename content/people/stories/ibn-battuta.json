@@ -1,0 +1,83 @@
+{
+ "id": "ibn-battuta",
+ "name": "Ibn Battuta",
+ "tagline": "The traveller from Morocco who served as a judge in Delhi and wrote down what he saw",
+ "life": "1304–1368/69; in India 1333–1347",
+ "summary": "Ibn Battuta left Tangier on pilgrimage at twenty-one and travelled for almost thirty years, from West Africa to China. He spent about eight years in Delhi as a judge under Sultan Muhammad bin Tughlaq, and then several years along the Malabar coast, in the Maldives and in Sri Lanka. His book, the Rihla, dictated after his return, is one of the richest pictures of fourteenth-century India: its court, roads, cities, food and customs.",
+ "story": [
+  {
+   "heading": "From Tangier",
+   "when": "1304–1333",
+   "text": [
+    "Abu Abdallah Muhammad ibn Battuta was born in Tangier in Morocco in 1304, into a family of legal scholars. In 1325 he set out for Mecca, and after the pilgrimage he kept going: to Iraq and Persia, down the coast of East Africa, to Anatolia and the lands of the Golden Horde on the Volga. He travelled as a learned man, living on the gifts of rulers and scholars. In 1333 he crossed the Hindu Kush into India, having heard that the sultan of Delhi was generous to learned foreigners."
+   ]
+  },
+  {
+   "heading": "A judge in Delhi",
+   "when": "1334–1341",
+   "text": [
+    "At the Indus he was met by officials of the news service, who sent reports of every arrival to the capital. In Delhi [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]] received him, gave him gifts and made him a judge, the qadi of Delhi, with a large salary and villages to support him. He also looked after the tomb of an earlier sultan.",
+    "He describes the sultan's court in detail: the great hall of a thousand pillars, the ceremonies, the gifts of gold, and also the punishments, the executions and the fear in which nobles lived. He fell into debt and, for a time, out of favour, because he had visited a Sufi the sultan suspected, and he spent some weeks in fear for his life."
+   ]
+  },
+  {
+   "heading": "The road to China and the Malabar coast",
+   "when": "1342–1344",
+   "text": [
+    "In 1342 the sultan chose him to lead an embassy to the Mongol emperor of China. The party was attacked by rebels near Koil (Aligarh), and Ibn Battuta was captured and escaped. At Calicut the ships for China were wrecked in a storm and the gifts lost. Afraid to go back to Delhi, he stayed on the Malabar coast and in the ports of the southwest.",
+    "His account of Calicut, Quilon and the other Malabar ports is one of the best we have: the Chinese junks in the harbour, the pepper trade, the Muslim merchant communities, and the Hindu rulers, including the [[dynasty:cheras-and-zamorins|Zamorin of Calicut]], who protected them."
+   ]
+  },
+  {
+   "heading": "The Maldives, Sri Lanka and beyond",
+   "when": "1343–1347",
+   "text": [
+    "In the Maldives he became a judge again and married into leading families, but quarrelled with the ministers and left. In Sri Lanka he climbed Adam's Peak, sacred to Buddhists, Hindus and Muslims, and visited the Tamil king of Jaffna. He sailed along the Coromandel coast, visited the sultanate of Madurai, and then went on through Bengal, where he met a famous Sufi in the Sylhet hills, to Southeast Asia and China."
+   ]
+  },
+  {
+   "heading": "Home and the book",
+   "when": "1349–1369",
+   "text": [
+    "He returned to Morocco in 1349, travelled again to Granada in Spain and across the Sahara to Mali, and then, at the order of the sultan of Fez, dictated his memories to the scholar Ibn Juzayy, who finished the book in 1355. He died in Morocco in 1368 or 1369."
+   ]
+  }
+ ],
+ "legacy": [
+  "For India, the Rihla is a precious eyewitness account of the Tughlaq empire and of the coasts of the south. It describes the postal runners on the roads, betel and coconut, the burning of widows, which he watched in horror, and the mixing of peoples and faiths in the ports. Historians use it carefully: he dictated it from memory years later, some dates and routes are confused, and a few passages may be borrowed from other writers.",
+  "He is remembered in [[dynasty:travellers|the travellers]] who wrote about India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Rihla, which agrees on many points with Barani and other Delhi writers of the same years."
+  },
+  {
+   "label": "debated",
+   "text": "How reliable his memory was, whether he really visited some places he describes, such as parts of China, and how much Ibn Juzayy added."
+  }
+ ],
+ "related": [
+  "muhammad-bin-tughlaq",
+  "marco-polo",
+  "xuanzang",
+  "al-biruni"
+ ],
+ "sources": [
+  {
+   "title": "Ibn Battuta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+   "unverified": true
+  },
+  {
+   "title": "Ross E. Dunn, The Adventures of Ibn Battuta: A Muslim Traveler of the 14th Century (University of California Press, 1986)",
+   "url": "https://openlibrary.org/search?q=Adventures+of+Ibn+Battuta+Ross+Dunn",
+   "unverified": true
+  },
+  {
+   "title": "The Travels of Ibn Battuta, A.D. 1325–1354, translated by H. A. R. Gibb and C. F. Beckingham (Hakluyt Society)",
+   "url": "https://openlibrary.org/search?q=Travels+of+Ibn+Battuta+Gibb",
+   "unverified": true
+  }
+ ]
+}
