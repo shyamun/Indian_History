@@ -87,13 +87,13 @@ Kannada first, then Hindi, Tamil, Telugu, Malayalam. Until then English shows wi
 
 | What | Count | hi | kn | ta | te | ml |
 |---|---|---|---|---|---|---|
-| Chapter 13 story pages | 5 pages | ✘ | ✘ | ✘ | ✘ | ✘ |
-| New event pages | 31 | ✘ | ✘ | ✘ | ✘ | ✘ |
+| Chapter 13 story pages | 5 pages | ✘ | ✔ | ✘ | ✘ | ✘ |
+| New event pages | 31 | ✘ | ✔ | ✘ | ✘ | ✘ |
 | Life stories | 111 | ✘ | ✘ | ✘ | ✘ | ✘ |
-| Dynasty and group pages | 66 | ✘ | ✘ | ✘ | ✘ | ✘ |
-| Names of people (no translated name yet) | 279 | ✘ | ✘ | ✘ | ✘ | ✘ |
+| Dynasty and group pages | 66 | ✘ | started | ✘ | ✘ | ✘ |
+| Names of people (no translated name yet) | 279 | ✘ | 208 left | ✘ | ✘ | ✘ |
 
-Files: `content/i18n/<lang>/chapters/ch13.json` (`pages`), `content/i18n/<lang>/events/<id>.json`, `content/i18n/<lang>/people/<id>.json`, `content/i18n/<lang>/dynasties/<id>.json`. A missing name is filled when the text that names the person is translated, or with a `names` entry in the life story.
+Files: `content/i18n/<lang>/chapters/ch13.json` (`pages`), `content/i18n/<lang>/events/<id>.json`, `content/i18n/<lang>/people/<id>.json`, `content/i18n/<lang>/dynasties/<id>.json`. A missing name is filled when the text that names the person is translated (a chapter, an event, or the `rulers` list of a translated dynasty page), or with a `names` entry in the life story.
 
 ### 4. Lengthen the 31 new event pages
 They are about 900–1,400 words; the guide is 2,000–3,500 (background 300–600, story 800–1,500, aftermath 300–600). If a paragraph count changes after a page is translated, change the translations in the same commit.

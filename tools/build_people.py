@@ -336,8 +336,27 @@ def build():
                 house = re.sub(r'^The ', '', d['name'])
                 house = house[:1].upper() + house[1:]
                 e['role'] = f"{house} · {r['note']}"
+                e['roleFrom'] = (d['id'], i)
             e['ofDynasty'] = e['ofDynasty'] or d['kind'] == 'dynasty'
             add_list(e['regions'], d.get('regions'))
+
+    # Translated dynasty pages (content/i18n/<lang>/dynasties/<id>.json) give names and notes for their rulers.
+    dyn_tr = {}  # (dynasty id, index) -> {lang: {"name", "note"}}
+    dyn_tr_p = {}  # person id -> {lang: name}
+    dyn_house = {}
+    for path in dynasty_files():
+        d = load(path)
+        dyn_house[d['id']] = d.get('names') or {}
+        for lang in LANGS:
+            tp = f"content/i18n/{lang}/dynasties/{d['id']}.json"
+            if not exists(tp):
+                continue
+            trs = load(tp).get('rulers', [])
+            for i, r in enumerate(d.get('rulers', [])):
+                if i < len(trs):
+                    dyn_tr.setdefault((d['id'], i), {})[lang] = trs[i]
+                    if r.get('p') and trs[i].get('name'):
+                        dyn_tr_p.setdefault(r['p'], {}).setdefault(lang, trs[i]['name'])
 
     member = {}
     crowned = set()  # in the list of rulers of a dynasty
@@ -376,6 +395,14 @@ def build():
                                          else guess_kind(e['role'], e['text'], y, bool(e['fs'])))}
         if x.get('f'):
             row['f'] = 1
+        for did, i in e['rulers']:
+            for lang, x in dyn_tr.get((did, i), {}).items():
+                if x.get('name'):
+                    e['names'].setdefault(lang, x['name'])
+                if e.get('roleFrom') == (did, i) and x.get('note') and dyn_house.get(did, {}).get(lang):
+                    e['roleTr'].setdefault(lang, f"{dyn_house[did][lang]} · {x['note']}")
+        for lang, n in dyn_tr_p.get(pid, {}).items():
+            e['names'].setdefault(lang, n)
         if e['names']:
             row['names'] = e['names']
         when = x.get('when') or e['when']
