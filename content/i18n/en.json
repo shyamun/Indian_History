@@ -35,7 +35,9 @@
       "map": "Map",
       "chapters": "Chapters",
       "timeline": "Timeline",
-      "about": "About"
+      "about": "About",
+      "events": "Events",
+      "eventsLong": "Specific events"
     },
     "layout": {
       "label": "View",
@@ -76,7 +78,9 @@
       "approx": "Borders are approximate.",
       "failed": "The map could not start in this browser (it needs WebGL). The chapters and the timeline still work.",
       "connection": "Connection to India",
-      "heldPart": "It held part of the subcontinent in these years."
+      "heldPart": "It held part of the subcontinent in these years.",
+      "states": "Today's states",
+      "statesNote": "Faint lines: today's state borders, as seen from India, for reference only. They were not the borders of the time. For official boundaries, see the Survey of India."
     },
     "panel": {
       "chapter": "Chapter {n}",
@@ -125,7 +129,18 @@
       "source": "source",
       "onMap": "on the map",
       "reportSource": "Report a source problem",
-      "sourcesNote": "Sources are listed so that every chapter can be checked. Most links go to Wikipedia as a starting point; the books under 'Read next' go deeper."
+      "sourcesNote": "Sources are listed so that every chapter can be checked. Most links go to Wikipedia as a starting point; the books under 'Read next' go deeper.",
+      "page": "Page {n} of {total}",
+      "prevPage": "Previous page",
+      "nextPage": "Next page",
+      "pages": "Pages in this chapter",
+      "overview": "Overview",
+      "acrossRegions": "Across the regions",
+      "notesPage": "People, evidence and reading",
+      "eventsOnPage": "Events on this page",
+      "eventsInChapter": "Events in this chapter",
+      "morePagesSoon": "The longer story pages of this chapter are still being written. Meanwhile, read its events.",
+      "continue": "Next: {title}"
     },
     "event": {
       "kicker": "Event",
@@ -205,13 +220,34 @@
       "draft": "This is a draft. It has not been checked by historians yet and it will contain mistakes. Please report anything that looks wrong.",
       "howTitle": "How to read history here",
       "tips": [
-        {"title": "Read across regions.", "text": "In almost any year, several kingdoms ruled at the same time. Beside the map, 'Across the regions' shows who held the north, the Deccan, the south and the rest at that moment."},
-        {"title": "Borders were soft.", "text": "Before modern times, power faded with distance, and many rulers took tribute rather than governing directly. The map shows approximate shapes with soft edges and overlaps on purpose."},
-        {"title": "Separate evidence from tradition.", "text": "Each chapter marks what rests on evidence (inscriptions, coins, excavations, documents), what comes from tradition (later chronicles and legends), and what historians still debate."},
-        {"title": "Dates are often uncertain.", "text": "Especially before about 1000 CE, dates can be off by years or decades. 'c.' means 'about'."},
-        {"title": "Regions are stages, not modern states.", "text": "The story uses fixed regions such as the Ganga plain or the Deccan, so that today's borders are not read back into the past."},
-        {"title": "Newcomers are part of the story.", "text": "People who came from outside, as invaders, traders or migrants, appear where they changed what happened, as part of the same history."},
-        {"title": "Then read the books.", "text": "This app is a map for curiosity. Each chapter ends with books to start with, books to go deeper, primary sources and places to visit."}
+        {
+          "title": "Read across regions.",
+          "text": "In almost any year, several kingdoms ruled at the same time. Beside the map, 'Across the regions' shows who held the north, the Deccan, the south and the rest at that moment."
+        },
+        {
+          "title": "Borders were soft.",
+          "text": "Before modern times, power faded with distance, and many rulers took tribute rather than governing directly. The map shows approximate shapes with soft edges and overlaps on purpose."
+        },
+        {
+          "title": "Separate evidence from tradition.",
+          "text": "Each chapter marks what rests on evidence (inscriptions, coins, excavations, documents), what comes from tradition (later chronicles and legends), and what historians still debate."
+        },
+        {
+          "title": "Dates are often uncertain.",
+          "text": "Especially before about 1000 CE, dates can be off by years or decades. 'c.' means 'about'."
+        },
+        {
+          "title": "Regions are stages, not modern states.",
+          "text": "The story uses fixed regions such as the Ganga plain or the Deccan, so that today's borders are not read back into the past."
+        },
+        {
+          "title": "Newcomers are part of the story.",
+          "text": "People who came from outside, as invaders, traders or migrants, appear where they changed what happened, as part of the same history."
+        },
+        {
+          "title": "Then read the books.",
+          "text": "This app is a map for curiosity. Each chapter ends with books to start with, books to go deeper, primary sources and places to visit."
+        }
       ],
       "mapTitle": "Map and data",
       "mapText": "Historical borders come from Cliopatria, a dataset of world political borders by the Seshat Global History Databank, licensed CC BY 4.0. We simplified the shapes and cut them to this part of Asia. From 1947 the map uses Natural Earth's borders as seen from India. Coasts, rivers and lakes also come from Natural Earth.",
@@ -289,6 +325,45 @@
       "print": "Print or save as PDF",
       "continue": "Continue reading",
       "savedList": "Saved on this device"
+    },
+    "person": {
+      "list": "People",
+      "listIntro": "{n} people named in the chapters and event pages, in order of time. Each page puts together what those pages say about the person.",
+      "filter": "Filter by name",
+      "kicker": "Person",
+      "notFound": "Person not found.",
+      "note": "Put together from the chapters and event pages that name this person, with their sources. Draft, not verified.",
+      "chapters": "In the chapters",
+      "events": "In the event pages",
+      "all": "All people",
+      "sourcesNote": "The sources of the chapter and event pages this page draws on."
+    },
+    "gloss": {
+      "title": "Glossary",
+      "hint": "Words with a dotted line have a short explanation: tap or click them.",
+      "list": "Glossary of terms",
+      "listIntro": "Words used in the chapters and event pages, with a short explanation."
+    },
+    "app": {
+      "install": "Install as an app",
+      "offline": "You are offline. Pages you have opened before still work.",
+      "ready": "Saved for offline reading: the pages you open are kept on this device.",
+      "saveAll": "Keep every chapter offline",
+      "savingAll": "Saving the chapters…",
+      "savedAll": "All chapters are kept on this device."
+    },
+    "events": {
+      "title": "Specific events, in time order",
+      "intro": "Every event in the chapters has its own page with the full story. Pick an era or a region, or type a word.",
+      "era": "Era",
+      "region": "Region",
+      "allEras": "All eras",
+      "allRegions": "All regions",
+      "filter": "Find an event",
+      "count": "{n} events",
+      "countOf": "{n} of {total} events",
+      "read": "Read the full story",
+      "none": "No events match. Try another era, region or word."
     }
   }
 }

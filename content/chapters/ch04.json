@@ -4,50 +4,161 @@
   "from": 550,
   "to": 749,
   "approx": true,
-  "span": "c. 550\u2013750",
+  "span": "c. 550–750",
   "title": "Harsha, Chalukyas and Pallavas",
   "oneLine": "Big regional kingdoms competed across the land: Harsha in the north, the Chalukyas in the Deccan, the Pallavas in the south, while Arabs reached Sindh.",
-  "summary": "After the Guptas, regional powers took over. Harsha ruled much of the north from Kannauj and hosted the Chinese pilgrim Xuanzang. His push south was stopped by the Chalukya king Pulakeshin II near the Narmada. Chalukyas and Pallavas fought for generations while building temples at Badami, Aihole and Mamallapuram, and Tamil poet-saints spread bhakti. In 711\u2013712 an Arab army conquered Sindh. In Kashmir the Karkota kings grew powerful, and to the north the Tibetan empire rose.",
+  "summary": "After the Guptas, regional powers took over. Harsha ruled much of the north from Kannauj and hosted the Chinese pilgrim Xuanzang. His push south was stopped by the Chalukya king Pulakeshin II near the Narmada. Chalukyas and Pallavas fought for generations while building temples at Badami, Aihole and Mamallapuram, and Tamil poet-saints spread bhakti. In 711–712 an Arab army conquered Sindh. In Kashmir the Karkota kings grew powerful, and to the north the Tibetan empire rose.",
   "bigPicture": [
-    "With the Guptas gone, no single power ruled the north for long. The Maukharis of Kannauj and the Later Guptas competed, and then Harsha (r. 606\u2013647) built a large kingdom from Kannauj. The Chinese monk Xuanzang spent years in his realm and studied at Nalanda.",
+    "With the Guptas gone, no single power ruled the north for long. The Maukharis of Kannauj and the Later Guptas competed, and then Harsha (r. 606–647) built a large kingdom from Kannauj. The Chinese monk Xuanzang spent years in his realm and studied at Nalanda.",
     "In the Deccan, the Chalukyas of Badami rose under Pulakeshin II, who stopped Harsha's southern advance near the Narmada. In the Tamil country, the Pallavas of Kanchipuram became their great rivals; the two dynasties captured each other's capitals in turn.",
-    "This was a great age of building in stone: rock-cut and free-standing temples at Badami, Aihole, Pattadakal and Mamallapuram. Tamil poet-saints, the Nayanars and Alvars, sang of devotion to Shiva and Vishnu. At the frontiers, an Arab army took Sindh in 711\u2013712, and the Tibetan empire became a major power."
+    "This was a great age of building in stone: rock-cut and free-standing temples at Badami, Aihole, Pattadakal and Mamallapuram. Tamil poet-saints, the Nayanars and Alvars, sang of devotion to Shiva and Vishnu. At the frontiers, an Arab army took Sindh in 711–712, and the Tibetan empire became a major power."
   ],
   "regions": [
-    {"r": "ganga", "text": "Kannauj became the prize city of the north. Harsha ruled from there; his court poet Banabhatta wrote his biography, the Harshacharita."},
-    {"r": "deccan", "text": "Pulakeshin II's victories are recorded in the Aihole inscription of 634. The Chalukyas built at Badami, Aihole and Pattadakal, where northern and southern temple styles stand side by side."},
-    {"r": "south", "text": "The Pallavas fought the Chalukyas and the Pandyas of Madurai. Narasimhavarman I took Badami in 642 and is linked with the rock monuments of Mamallapuram, which carries his title Mamalla."},
-    {"r": "northwest", "text": "In 711\u2013712, Muhammad bin Qasim, sent by the Umayyad governor of Iraq, conquered Sindh and Multan. In the following decades, kings in Rajasthan and Gujarat, including the Pratihara Nagabhata I, checked Arab raids further east."},
-    {"r": "himalaya", "text": "Kashmir's Karkota dynasty rose; the later chronicle Rajatarangini makes its king Lalitaditya Muktapida famous for his campaigns and the Martand sun temple."},
-    {"r": "west", "text": "The Maitrakas of Valabhi, in Saurashtra, ran a port kingdom and a celebrated centre of learning."},
-    {"r": "east", "text": "Shashanka of Gauda, in Bengal, was Harsha's great rival; after him Bengal fell into a long time of disorder."},
-    {"r": "northeast", "text": "Bhaskaravarman of Kamarupa allied with Harsha, and Xuanzang visited his court."},
-    {"r": "tibetchina", "text": "The Tibetan empire, founded under Songtsen Gampo, became a power on India's northern frontier, and Tang China sent envoys to Harsha's court."},
-    {"r": "lanka", "text": "Sri Lankan princes were drawn into southern Indian wars; Pallava armies helped Manavanna take the throne of Anuradhapura."}
+    {
+      "r": "ganga",
+      "text": "Kannauj became the prize city of the north. Harsha ruled from there; his court poet Banabhatta wrote his biography, the Harshacharita."
+    },
+    {
+      "r": "deccan",
+      "text": "Pulakeshin II's victories are recorded in the Aihole inscription of 634. The Chalukyas built at Badami, Aihole and Pattadakal, where northern and southern temple styles stand side by side."
+    },
+    {
+      "r": "south",
+      "text": "The Pallavas fought the Chalukyas and the Pandyas of Madurai. Narasimhavarman I took Badami in 642 and is linked with the rock monuments of Mamallapuram, which carries his title Mamalla."
+    },
+    {
+      "r": "northwest",
+      "text": "In 711–712, Muhammad bin Qasim, sent by the Umayyad governor of Iraq, conquered Sindh and Multan. In the following decades, kings in Rajasthan and Gujarat, including the Pratihara Nagabhata I, checked Arab raids further east."
+    },
+    {
+      "r": "himalaya",
+      "text": "Kashmir's Karkota dynasty rose; the later chronicle Rajatarangini makes its king Lalitaditya Muktapida famous for his campaigns and the Martand sun temple."
+    },
+    {
+      "r": "west",
+      "text": "The Maitrakas of Valabhi, in Saurashtra, ran a port kingdom and a celebrated centre of learning."
+    },
+    {
+      "r": "east",
+      "text": "Shashanka of Gauda, in Bengal, was Harsha's great rival; after him Bengal fell into a long time of disorder."
+    },
+    {
+      "r": "northeast",
+      "text": "Bhaskaravarman of Kamarupa allied with Harsha, and Xuanzang visited his court."
+    },
+    {
+      "r": "tibetchina",
+      "text": "The Tibetan empire, founded under Songtsen Gampo, became a power on India's northern frontier, and Tang China sent envoys to Harsha's court."
+    },
+    {
+      "r": "lanka",
+      "text": "Sri Lankan princes were drawn into southern Indian wars; Pallava armies helped Manavanna take the throne of Anuradhapura."
+    }
   ],
   "turningPoints": [
-    {"event": "harsha-comes-to-power", "y": 606, "when": "606", "text": "Harsha comes to power.", "place": "kannauj"},
-    {"event": "pulakeshin-stops-harsha", "y": 620, "when": "c. 618\u2013635", "text": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated)."},
-    {"event": "aihole-inscription", "y": 634, "when": "634", "text": "The Aihole inscription records Pulakeshin II's victories.", "place": "aihole"},
-    {"event": "xuanzang-in-india", "y": 637, "when": "c. 630\u2013645", "text": "Xuanzang travels in India and studies at Nalanda.", "place": "nalanda"},
-    {"event": "pallavas-take-badami", "y": 642, "when": "642", "text": "The Pallava king Narasimhavarman I takes Badami.", "place": "badami"},
-    {"event": "arab-conquest-of-sindh", "y": 712, "when": "711\u2013712", "text": "Muhammad bin Qasim conquers Sindh.", "place": "debal"},
-    {"event": "chalukyas-take-kanchipuram", "y": 740, "when": "c. 740", "text": "The Chalukya king Vikramaditya II takes Kanchipuram.", "place": "kanchipuram"}
+    {
+      "event": "harsha-comes-to-power",
+      "y": 606,
+      "when": "606",
+      "text": "Harsha comes to power.",
+      "place": "kannauj"
+    },
+    {
+      "event": "pulakeshin-stops-harsha",
+      "y": 620,
+      "when": "c. 618–635",
+      "text": "Pulakeshin II stops Harsha's advance near the Narmada (the date is debated)."
+    },
+    {
+      "event": "aihole-inscription",
+      "y": 634,
+      "when": "634",
+      "text": "The Aihole inscription records Pulakeshin II's victories.",
+      "place": "aihole"
+    },
+    {
+      "event": "xuanzang-in-india",
+      "y": 637,
+      "when": "c. 630–645",
+      "text": "Xuanzang travels in India and studies at Nalanda.",
+      "place": "nalanda"
+    },
+    {
+      "event": "pallavas-take-badami",
+      "y": 642,
+      "when": "642",
+      "text": "The Pallava king Narasimhavarman I takes Badami.",
+      "place": "badami"
+    },
+    {
+      "event": "arab-conquest-of-sindh",
+      "y": 712,
+      "when": "711–712",
+      "text": "Muhammad bin Qasim conquers Sindh.",
+      "place": "debal"
+    },
+    {
+      "event": "chalukyas-take-kanchipuram",
+      "y": 740,
+      "when": "c. 740",
+      "text": "The Chalukya king Vikramaditya II takes Kanchipuram.",
+      "place": "kanchipuram"
+    }
   ],
   "people": [
-    {"name": "Harsha", "when": "r. 606\u2013647", "text": "King of Kannauj, playwright, and patron of Buddhist and Shaiva institutions."},
-    {"name": "Pulakeshin II", "when": "r. c. 610\u2013642", "text": "Chalukya king who stopped Harsha and fought the Pallavas."},
-    {"name": "Narasimhavarman I", "when": "r. c. 630\u2013668", "text": "Pallava king who took Badami; Mamallapuram is named after his title."},
-    {"name": "Xuanzang", "when": "602\u2013664", "text": "Chinese monk who studied at Nalanda and wrote a detailed account of India."},
-    {"name": "Banabhatta", "when": "7th century", "text": "Court poet who wrote the Harshacharita and Kadambari."},
-    {"name": "Appar (Tirunavukkarasar)", "when": "7th century", "text": "Tamil Shaiva poet-saint whose hymns are still sung."},
-    {"name": "Lalitaditya Muktapida", "when": "r. c. 724\u2013760", "text": "Karkota king of Kashmir, celebrated in the Rajatarangini."}
+    {
+      "name": "Harsha",
+      "when": "r. 606–647",
+      "text": "King of Kannauj, playwright, and patron of Buddhist and Shaiva institutions."
+    },
+    {
+      "name": "Pulakeshin II",
+      "when": "r. c. 610–642",
+      "text": "Chalukya king who stopped Harsha and fought the Pallavas."
+    },
+    {
+      "name": "Narasimhavarman I",
+      "when": "r. c. 630–668",
+      "text": "Pallava king who took Badami; Mamallapuram is named after his title."
+    },
+    {
+      "name": "Xuanzang",
+      "when": "602–664",
+      "text": "Chinese monk who studied at Nalanda and wrote a detailed account of India."
+    },
+    {
+      "name": "Banabhatta",
+      "when": "7th century",
+      "text": "Court poet who wrote the Harshacharita and Kadambari."
+    },
+    {
+      "name": "Appar (Tirunavukkarasar)",
+      "when": "7th century",
+      "text": "Tamil Shaiva poet-saint whose hymns are still sung."
+    },
+    {
+      "name": "Lalitaditya Muktapida",
+      "when": "r. c. 724–760",
+      "text": "Karkota king of Kashmir, celebrated in the Rajatarangini."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Inscriptions such as the Aihole prashasti (634) and Pallava and Chalukya copper-plate grants."},
-    {"label": "evidence", "text": "Xuanzang's Great Tang Records on the Western Regions, and the biography written by his disciple."},
-    {"label": "tradition", "text": "Banabhatta's Harshacharita, a court biography in ornate prose."},
-    {"label": "tradition", "text": "Kalhana's Rajatarangini (12th century) for Kashmir, written long after the events."}
+    {
+      "label": "evidence",
+      "text": "Inscriptions such as the Aihole prashasti (634) and Pallava and Chalukya copper-plate grants."
+    },
+    {
+      "label": "evidence",
+      "text": "Xuanzang's Great Tang Records on the Western Regions, and the biography written by his disciple."
+    },
+    {
+      "label": "tradition",
+      "text": "Banabhatta's Harshacharita, a court biography in ornate prose."
+    },
+    {
+      "label": "tradition",
+      "text": "Kalhana's Rajatarangini (12th century) for Kashmir, written long after the events."
+    }
   ],
   "debates": [
     "How large Harsha's kingdom was, and when he clashed with Pulakeshin II.",
@@ -55,29 +166,197 @@
   ],
   "connections": [
     "Xuanzang came from Tang China, studied at Nalanda and met Harsha; in 648 the Tang envoy Wang Xuance led troops from Tibet and Nepal into the north.",
-    "An Arab army sent under the Umayyad caliphate conquered Sindh in 711\u2013712.",
+    "An Arab army sent under the Umayyad caliphate conquered Sindh in 711–712.",
     "Scripts derived from the one used by the Pallavas appear in early inscriptions in Southeast Asia."
   ],
   "readNext": [
-    {"level": "start", "text": "John Keay, India: A History (2000)"},
-    {"level": "deeper", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"},
-    {"level": "deeper", "text": "Sally Hovey Wriggins, Xuanzang: A Buddhist Pilgrim on the Silk Road (1996)"},
-    {"level": "primary", "text": "Banabhatta, The Harsha-carita, translated by E. B. Cowell and F. W. Thomas (1897)"}
+    {
+      "level": "start",
+      "text": "John Keay, India: A History (2000)"
+    },
+    {
+      "level": "deeper",
+      "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"
+    },
+    {
+      "level": "deeper",
+      "text": "Sally Hovey Wriggins, Xuanzang: A Buddhist Pilgrim on the Silk Road (1996)"
+    },
+    {
+      "level": "primary",
+      "text": "Banabhatta, The Harsha-carita, translated by E. B. Cowell and F. W. Thomas (1897)"
+    }
   ],
   "goSee": [
-    {"name": "Mamallapuram (Tamil Nadu)", "place": "mamallapuram", "text": "The Shore Temple and rock-cut monuments; a UNESCO site."},
-    {"name": "Badami and Aihole (Karnataka)", "place": "badami", "text": "Chalukya cave temples and some of the earliest stone temples."},
-    {"name": "Pattadakal (Karnataka)", "place": "pattadakal", "text": "Chalukya temples in northern and southern styles; a UNESCO site."},
-    {"name": "Martand sun temple (Kashmir)", "place": "martand", "text": "Ruins of the temple linked with Lalitaditya."}
+    {
+      "name": "Mamallapuram (Tamil Nadu)",
+      "place": "mamallapuram",
+      "text": "The Shore Temple and rock-cut monuments; a UNESCO site."
+    },
+    {
+      "name": "Badami and Aihole (Karnataka)",
+      "place": "badami",
+      "text": "Chalukya cave temples and some of the earliest stone temples."
+    },
+    {
+      "name": "Pattadakal (Karnataka)",
+      "place": "pattadakal",
+      "text": "Chalukya temples in northern and southern styles; a UNESCO site."
+    },
+    {
+      "name": "Martand sun temple (Kashmir)",
+      "place": "martand",
+      "text": "Ruins of the temple linked with Lalitaditya."
+    }
   ],
-  "places": ["kannauj", "thanesar", "nalanda", "badami", "aihole", "pattadakal", "kanchipuram", "mamallapuram", "madurai", "valabhi", "debal", "multan", "srinagar", "martand", "anuradhapura", "guwahati"],
+  "places": [
+    "kannauj",
+    "thanesar",
+    "nalanda",
+    "badami",
+    "aihole",
+    "pattadakal",
+    "kanchipuram",
+    "mamallapuram",
+    "madurai",
+    "valabhi",
+    "debal",
+    "multan",
+    "srinagar",
+    "martand",
+    "anuradhapura",
+    "guwahati"
+  ],
   "sources": [
-    {"title": "Harsha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Harsha"},
-    {"title": "Pulakeshin II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"},
-    {"title": "Pallava dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"},
-    {"title": "Xuanzang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Xuanzang"},
-    {"title": "Umayyad campaigns in India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Umayyad_campaigns_in_India"},
-    {"title": "Karkota dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"},
-    {"title": "Group of Monuments at Mahabalipuram (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"}
+    {
+      "title": "Harsha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Harsha"
+    },
+    {
+      "title": "Pulakeshin II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+    },
+    {
+      "title": "Pallava dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+    },
+    {
+      "title": "Xuanzang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xuanzang"
+    },
+    {
+      "title": "Umayyad campaigns in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Umayyad_campaigns_in_India"
+    },
+    {
+      "title": "Karkota dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+    },
+    {
+      "title": "Group of Monuments at Mahabalipuram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+    },
+    {
+      "title": "D. Devahuti, Harsha: A Political Study (Oxford University Press, 1970)",
+      "url": "https://openlibrary.org/search?q=Harsha+A+Political+Study+Devahuti"
+    },
+    {
+      "title": "Samuel Beal (trans.), Si-Yu-Ki: Buddhist Records of the Western World, translated from the Chinese of Hiuen Tsiang (1884)",
+      "url": "https://openlibrary.org/search?q=Si-Yu-Ki+Buddhist+Records+of+the+Western+World"
+    },
+    {
+      "title": "Michael D. Rabe, The Great Penance at Mamallapuram: Deciphering a Visual Text (Institute of Asian Studies, 2001)",
+      "url": "https://openlibrary.org/search?q=The+Great+Penance+at+Mamallapuram"
+    },
+    {
+      "title": "Manan Ahmed Asif, A Book of Conquest: The Chachnama and Muslim Origins in South Asia (Harvard University Press, 2016)",
+      "url": "https://openlibrary.org/search?q=A+Book+of+Conquest+Chachnama"
+    }
+  ],
+  "pages": [
+    {
+      "title": "After the Guptas",
+      "when": "c. 550–606",
+      "body": [
+        "As the Gupta empire faded in the sixth century, northern India was shared among several new kingdoms. The Maukharis ruled the Ganga–Yamuna doab from Kannauj, a family known as the later Guptas held Magadha, the Maitrakas ruled from Valabhi in Saurashtra, and the Pushyabhutis, or Vardhanas, ruled from Thanesar, north of Delhi. In Bengal, [[person:shashanka|Shashanka]] made himself king of Gauda, with his capital at Karnasuvarna, and in Assam the Varman kings of Kamarupa grew strong.",
+        "Each of these kingdoms had its own centres of learning and trade. Valabhi, the Maitraka capital, had Buddhist monasteries that the Chinese pilgrim Yijing later ranked beside Nalanda, and its port traded across the Arabian Sea. In coastal Odisha the Shailodbhava kings ruled Kongoda, for a time under Shashanka, while in the Deccan and the far south the Chalukyas and the Pallavas were rising, as later pages tell.",
+        "Thanesar's king, Prabhakaravardhana, made his family powerful by fighting the Hunas, the Gurjaras and other neighbours, and he married his daughter [[person:rajyashri|Rajyashri]] to the Maukhari king Grahavarman of Kannauj. Our main source for what followed is the Harshacharita, a life of Harsha written in ornate Sanskrit prose by his court poet [[person:banabhatta|Banabhatta]].",
+        "Around 605 Prabhakaravardhana sent his elder son, [[person:rajyavardhana|Rajyavardhana]], on [[event:harsha-comes-to-power#step-1|a campaign against the Hunas]] in the northwest, with his younger son Harsha following. While they were away the old king fell gravely ill, and Harsha hurried back to find him dying; the queen chose to burn herself before her husband died.",
+        "Then came [[event:harsha-comes-to-power#step-2|disaster at Kannauj]]. The king of Malwa killed Grahavarman and imprisoned Rajyashri. Rajyavardhana marched out and defeated the Malwa army, but was then killed by Shashanka of Gauda, who, Bana says, lured him with false friendship. Buddhist and Chinese sources also accuse Shashanka of cutting down the bodhi tree at Bodh Gaya, but they were his enemies, and in Bengal he is remembered as its first great king.",
+        "In 606, at about sixteen, [[event:harsha-comes-to-power#step-3|Harsha took the throne]] of Thanesar, and an era counted from his accession was used for a time in northern India. He swore, Bana says, to rid the earth of the king of Gauda. His long reign is the subject of the next page."
+      ]
+    },
+    {
+      "title": "Harsha of Kannauj",
+      "when": "606–647",
+      "body": [
+        "[[person:harsha|Harsha]] moved fast. [[event:harsha-comes-to-power#step-4|An ally appeared in the east]]: [[person:bhaskaravarman|Bhaskaravarman]], king of Kamarupa, sent an envoy with rich gifts and an offer of friendship against their common enemy, Shashanka. Meanwhile Rajyashri had escaped from prison and fled into the Vindhya forests. In [[event:harsha-comes-to-power#step-5|the rescue of Rajyashri]], Harsha found her, Bana says, just as she was about to throw herself into a fire.",
+        "Harsha took over the Maukhari kingdom, and [[event:harsha-comes-to-power#step-6|Kannauj became his capital]]. From then on Kannauj was the city every ambitious king of the north wanted to hold, as the next chapter shows. Harsha's power reached from the Punjab to Bengal, especially after Shashanka's death, and he made the kings of Valabhi his allies by marriage. Read more in [[event:harsha-comes-to-power|Harsha comes to power]].",
+        "Harsha was also a writer. Three Sanskrit plays are credited to him: the comedies Ratnavali and Priyadarshika and the Buddhist drama Nagananda, about a prince who gives his life to save the serpents. A copper plate found at Banskhera in Uttar Pradesh, recording a land grant, ends with what may be Harsha's own elegant signature.",
+        "Xuanzang, who stayed at his court, describes a ruler who toured his lands constantly, divided the revenue into shares for government, officials, scholars and religious gifts, and honoured Buddhists while also worshipping Shiva and the sun, as his ancestors had done. Every five years at Prayaga, where the Ganga and the Yamuna meet, he held a great assembly and gave away the wealth of his treasury, down to his own clothes.",
+        "In 643 Harsha held an assembly at Kannauj in Xuanzang's honour, attended by about twenty kings, thousands of monks and Brahmins, and Bhaskaravarman of Kamarupa. From 641 he also exchanged envoys with the Tang emperor of China.",
+        "When Harsha died in 647 without an heir, his empire fell apart. A Chinese mission led by Wang Xuance arrived to find a usurper on the throne, who attacked it; Wang escaped to Tibet, raised Tibetan and Nepali troops and returned to defeat him, an odd episode recorded only in Chinese sources. Harsha is remembered as the last great king of the classical north, partly because he had both a court poet and a Chinese guest to write about him."
+      ]
+    },
+    {
+      "title": "Pulakeshin II and the Aihole inscription",
+      "when": "c. 543–642",
+      "body": [
+        "In the Deccan a new power had risen. The Chalukyas built a fortress at Vatapi, today's Badami in northern Karnataka, in 543 under Pulakeshin I, and his sons Kirtivarman I and [[person:mangalesha|Mangalesha]] expanded the kingdom. When Mangalesha tried to pass the throne to his own son, his nephew Pulakeshin fought him in a civil war and won, around 610.",
+        "[[person:pulakeshin-ii|Pulakeshin II]] spent his first years [[event:aihole-inscription#step-3|securing the kingdom]], defeating rebels and neighbours such as the Kadambas of Banavasi, the Gangas and the Mauryas of the Konkan coast, whose island stronghold he took with hundreds of ships. Soon [[event:pulakeshin-stops-harsha#step-1|two expanding kingdoms]], his and Harsha's, met along the Narmada.",
+        "[[event:pulakeshin-stops-harsha#step-2|Harsha marched south]], perhaps around 618 or later; the date is debated. In [[event:pulakeshin-stops-harsha#step-3|the battle near the Narmada]], Pulakeshin's army stopped him, and Harsha's elephants fell in heaps. It was the proudest moment of the Chalukya king, who [[event:pulakeshin-stops-harsha#step-4|took the title Parameshvara]], supreme lord, and the river became the boundary between north and south for a generation. Read more in [[event:pulakeshin-stops-harsha|Pulakeshin stops Harsha]].",
+        "We know this from [[event:pulakeshin-stops-harsha#step-5|the Aihole inscription]]. Carved in 634–35 on [[event:aihole-inscription#step-1|the Meguti temple, a Jain temple on a hill at Aihole]], it is a Sanskrit poem that tells [[event:aihole-inscription#step-2|the history of the Chalukya family]] and Pulakeshin's wars, including [[event:aihole-inscription#step-4|the defeat of Harsha]] in a famous pun: Harsha's harsha, his joy, melted away in fear.",
+        "It also describes Pulakeshin's [[event:aihole-inscription#step-5|campaigns to the east and south]]. He conquered Vengi in coastal Andhra and gave it to his brother [[person:vishnuvardhana|Vishnuvardhana]], whose descendants, the Eastern Chalukyas, ruled there for some four hundred years, and he crossed the Kaveri, forcing the Pallava king [[person:mahendravarman-i|Mahendravarman I]] to shelter behind the walls of Kanchi.",
+        "[[event:aihole-inscription#step-6|The poet signs his work]]: [[person:ravikirti|Ravikirti]], a Jain, boasts that his fame equals that of Kalidasa and Bharavi. It is the earliest dated mention of Kalidasa, and so helps to place him before the seventh century. [[event:pulakeshin-stops-harsha#step-6|Xuanzang visited both kings]] and described Pulakeshin's people as proud, warlike and loyal. Read more in [[event:aihole-inscription|the Aihole inscription]]."
+      ]
+    },
+    {
+      "title": "Pallavas, Badami and the temples of the south",
+      "when": "c. 600–680",
+      "body": [
+        "In the Tamil country, the Pallavas of Kanchipuram became the great rivals of the Chalukyas. [[person:mahendravarman-i|Mahendravarman I]] (c. 600–630) was a soldier, a playwright and a builder. He wrote a Sanskrit farce, Mattavilasa, mocking drunken ascetics and a greedy monk, and cut some of the first rock-cut temples in the Tamil country; an inscription at Mandagapattu boasts of a shrine made without brick, timber, metal or mortar.",
+        "Tradition says that Mahendravarman, at first a Jain, became a devotee of Shiva under the influence of the poet-saint [[person:appar|Appar]]. Appar was one of the Nayanars, Tamil devotees of Shiva, who with the Alvars, devotees of Vishnu, travelled from temple to temple singing hymns in Tamil to people of every caste. Their songs, later collected as the Tevaram and the Divya Prabandham, began the bhakti movement that would spread across India over the next thousand years.",
+        "Around 642 [[event:pallavas-take-badami#step-1|Pulakeshin II invaded the Pallava kingdom again]]. This time Mahendravarman's son, [[person:narasimhavarman-i|Narasimhavarman I]], defeated him in several battles and [[event:pallavas-take-badami#step-2|marched on Vatapi]] itself. His general [[person:paranjoti|Paranjoti]] [[event:pallavas-take-badami#step-3|took the Chalukya capital]], and [[event:pallavas-take-badami#step-4|Pulakeshin probably died]] in the fighting. Narasimhavarman took the title Vatapikonda, conqueror of Vatapi, and a Pallava inscription was cut on a rock at Badami.",
+        "Tradition says that [[event:pallavas-take-badami#step-5|Paranjoti later gave up war]] and became a Shaiva saint, Siruttondar, the humble servant. [[event:pallavas-take-badami#step-6|A prince from Sri Lanka]], Manavamma, who had fought for Narasimhavarman, was later put on the Sri Lankan throne with the help of Pallava fleets. For about thirteen years the Chalukyas had no king, until [[person:vikramaditya-i|Vikramaditya I]], Pulakeshin's son, [[event:pallavas-take-badami#step-7|restored the dynasty]] around 655 and struck back at Kanchi. Read more in [[event:pallavas-take-badami|the Pallavas take Badami]].",
+        "Narasimhavarman, also called Mamalla, the great wrestler, gave his name to the port of Mamallapuram, or Mahabalipuram, south of Chennai. Under him and his successors, sculptors carved its shore rocks into five temple-chariots, the rathas, each cut from a single boulder, and into a huge relief of the descent of the Ganga, also called Arjuna's penance, crowded with gods, animals and hermits. His descendant [[person:narasimhavarman-ii|Narasimhavarman II]] later built the Shore Temple there, and the Kailasanatha temple at Kanchi, from blocks of stone.",
+        "The Chalukyas built too. At Badami they cut cave temples to Vishnu, Shiva and the Jinas, and at Aihole, sometimes called a cradle of Indian temple architecture, more than a hundred temples were built in different experimental styles. Pallava and Chalukya builders shaped both the southern and the northern styles of later Indian temples, and Pallava script and temple forms travelled with traders to Southeast Asia."
+      ]
+    },
+    {
+      "title": "Xuanzang's India",
+      "when": "629–645",
+      "body": [
+        "In 629 the Chinese monk [[person:xuanzang|Xuanzang]], then in his late twenties, [[event:xuanzang-in-india#step-1|left China]] against an imperial ban on travel, determined to study the Yogacara texts in India. He crossed the Gobi desert alone, nearly dying of thirst, was welcomed by the king of Turfan and by the khagan of the Western Turks, and crossed the Tian Shan and the Hindu Kush.",
+        "[[event:xuanzang-in-india#step-2|In Gandhara and Kashmir]] he found many monasteries in ruins, a sign of the Huna wars, and stayed two years in Kashmir studying. He then travelled across [[event:xuanzang-in-india#step-3|the holy places of the Ganga plain]], from Mathura and Kannauj to Shravasti, Kushinagara, Sarnath and Bodh Gaya, describing each with careful measurements.",
+        "His goal was [[event:xuanzang-in-india#step-4|Nalanda]], where he studied for about five years under the aged abbot [[person:shilabhadra|Shilabhadra]]. He describes its towers and pools, its thousands of students and its demanding entrance debates, which turned away most who tried. Then he went [[event:xuanzang-in-india#step-5|round the subcontinent]]: east to Bengal, south through Kalinga and Andhra to Kanchi, and west through the Chalukya lands, Valabhi and Sindh.",
+        "Xuanzang left the fullest picture of India in the seventh century. He noted that people of different regions spoke different languages, that the four castes were distinct, and that butchers, fishermen and executioners had to live outside the towns; that taxes were light and forced labour rare; and that Buddhism was declining in many places while the worship of Shiva and other gods was growing.",
+        "In 642–43 [[event:xuanzang-in-india#step-6|Bhaskaravarman of Kamarupa and Harsha]] competed for his company. Harsha honoured him at the great assembly at Kannauj, where Xuanzang defended the Mahayana teachings, and then took him to the gift-giving at Prayaga.",
+        "In 645 he made [[event:xuanzang-in-india#step-7|the return to China]] with hundreds of manuscripts carried by horses, and spent the rest of his life translating them. His disciple [[person:huili|Huili]] wrote his biography, and a much later Chinese novel, Journey to the West, turned his travels into a fantasy with a monkey king. In the nineteenth century, British archaeologists used his descriptions to find lost sites such as Sarnath, Kushinagara and Nalanda. Read more in [[event:xuanzang-in-india|Xuanzang in India]]."
+      ]
+    },
+    {
+      "title": "Sindh, Kashmir and the Himalaya",
+      "when": "c. 600–780",
+      "body": [
+        "In the northwest, Sindh was ruled by the Brahmin king Chach and then by his son [[person:dahir|Dahir]], from Aror on the Indus. The Arab Umayyad caliphate, which had conquered Iran, sent [[event:arab-conquest-of-sindh#step-1|two expeditions that failed]]. Then, after pirates near the port of Debal seized ships carrying gifts and Muslim women from Sri Lanka, the governor of Iraq, [[person:al-hajjaj-ibn-yusuf|al-Hajjaj ibn Yusuf]], sent his young relative [[person:muhammad-bin-qasim|Muhammad bin Qasim]] with a strong army.",
+        "In 711 [[event:arab-conquest-of-sindh#step-2|Debal was besieged]] and taken after a giant catapult brought down the flag of its great temple. The army moved [[event:arab-conquest-of-sindh#step-3|up the Indus]], crossed it, and in 712 met Dahir's army, with its elephants, near Raor. [[event:arab-conquest-of-sindh#step-4|Dahir was killed]] in the battle, and his queen and the women of the fort chose death by fire rather than capture.",
+        "At [[event:arab-conquest-of-sindh#step-5|Brahmanabad]] the conquerors set the terms of rule: Hindus and Buddhists could keep their temples and worship as before if they paid the jizya tax, and were treated like the Jews and Christians of other conquered lands. Muhammad then took [[event:arab-conquest-of-sindh#step-6|Aror and Multan]], whose sun temple was so rich that the Arabs called the city the house of gold. But after his patron al-Hajjaj died, he was [[event:arab-conquest-of-sindh#step-7|recalled]] in 715 and died in prison in Iraq.",
+        "Much of what we know comes from the Chachnama, a Persian history written by [[person:ali-kufi|Ali Kufi]] five centuries later from older Arabic accounts. [[event:arab-conquest-of-sindh|The Arab conquest of Sindh]] created a Muslim province on India's edge, but it spread no further: Arab raids into Gujarat, Rajasthan and Malwa in the 730s were beaten back by the Gurjara-Pratiharas and the Chalukyas, as the last page of this chapter shows. Dahir's son [[person:jaisiah|Jaisiah]] fought on for years.",
+        "In Kashmir the Karkota dynasty grew powerful. Its greatest king, [[person:lalitaditya-muktapida|Lalitaditya Muktapida]], in the eighth century, defeated Yashovarman of Kannauj, campaigned widely according to the chronicle Rajatarangini, and built the great sun temple at Martand, whose ruins still stand above the Kashmir valley. Kashmir became a centre of Sanskrit learning and Shaiva philosophy.",
+        "Beyond the Himalaya, the Tibetan empire rose under Songtsen Gampo in the seventh century. Tradition says he married princesses from Nepal and China, and that his minister brought back from India a script for the Tibetan language, based on an Indian alphabet. In Nepal, rulers of the Licchavi age such as Amshuvarman governed the Kathmandu valley in close contact with both India and Tibet, and in the eighth century the Indian teachers Shantarakshita and Padmasambhava were invited to Tibet, where they helped found its first monastery, at Samye."
+      ]
+    },
+    {
+      "title": "The Chalukyas take Kanchi",
+      "when": "c. 700–753",
+      "body": [
+        "In the early eighth century the Pallava king [[person:narasimhavarman-ii|Narasimhavarman II]], called Rajasimha, ruled in peace, built the Shore Temple and the Kailasanatha temple, and sent an embassy to China. After his line ended, the court chose [[event:chalukyas-take-kanchipuram#step-1|a boy king]], [[person:nandivarman-ii-pallavamalla|Nandivarman II Pallavamalla]], aged about twelve, from a distant branch of the family.",
+        "The Chalukya king [[person:vikramaditya-ii|Vikramaditya II]] saw his chance to avenge the sack of Badami. Around 740 [[event:chalukyas-take-kanchipuram#step-2|he invaded]], [[event:chalukyas-take-kanchipuram#step-3|defeated Nandivarman]] and took Kanchi. Unlike the Pallavas a century before, he [[event:chalukyas-take-kanchipuram#step-4|entered the city without destroying it]]: a Kannada inscription on a pillar of the Kailasanatha temple records that he returned its treasures to the god and gave gifts to Brahmins and the poor.",
+        "His queens marked the victory. At Pattadakal, near Badami, the senior queen [[person:lokamahadevi|Lokamahadevi]] built the great Virupaksha temple, and her sister [[person:trailokyamahadevi|Trailokyamahadevi]] built the Mallikarjuna temple beside it. [[event:chalukyas-take-kanchipuram#step-5|The temples of Pattadakal]], where Chalukya kings were crowned, show both the southern style of Kanchi, whose builders may have been brought from there, and the northern style with curved towers.",
+        "At the same time [[event:chalukyas-take-kanchipuram#step-6|danger came from the north-west]]. Arab armies from Sindh raided Gujarat around 739, and a prince of the Chalukyas' Gujarat branch, Avanijanashraya Pulakeshin, defeated them at Navsari; in Rajasthan and Malwa the Gurjara-Pratihara king Nagabhata I also drove them back. Arab armies never again seriously threatened India's heartland.",
+        "After [[event:chalukyas-take-kanchipuram#step-7|further campaigns]] led by his son [[person:kirtivarman-ii|Kirtivarman II]], [[event:chalukyas-take-kanchipuram#step-8|Vikramaditya died]] around 744. Within ten years Kirtivarman lost the kingdom to a former vassal, the Rashtrakuta chief Dantidurga, as the next chapter tells. Read more in [[event:chalukyas-take-kanchipuram|the Chalukyas take Kanchipuram]].",
+        "This was also the age of the philosopher [[person:adi-shankara|Shankara]], traditionally said to have been born at Kalady in Kerala in the eighth century. In a short life he wrote commentaries on the Upanishads, the Bhagavad Gita and the Brahma Sutras, teaching Advaita, the oneness of the self and the ultimate reality, and travelled widely, debating with rival schools. Tradition credits him with founding monasteries, the mathas, at Sringeri, Dwarka, Puri and Jyotirmath, at the four corners of India, though their early history is uncertain."
+      ]
+    }
   ]
 }

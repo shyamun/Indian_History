@@ -10,10 +10,18 @@ python3 tools/check_content.py
 
 ## build_search.py
 
-Builds the search lists in `content/search/<lang>.json` (chapters, events, people, places, dynasties and regions, in each language). Run it after changing chapters, events, places, dynasties or regions; `check_content.py` reports a list that is out of date.
+Builds the search lists in `content/search/<lang>.json` (chapters, events, people from `content/people/index.json`, places, dynasties and regions, in each language). Run it after changing chapters, events, places, dynasties or regions; `check_content.py` reports a list that is out of date.
 
 ```sh
 python3 tools/build_search.py
+```
+
+## build_people.py
+
+Builds the people list `content/people/index.json` for the people pages (`#/people`, `#/person/<id>`) from the "people" lists of the chapters and event pages, with their translated names. The same person named in several places is joined under one page (see `SAME` in the script for spellings that mean one person). Run it after changing a chapter's or an event's people, then run `build_search.py`; `check_content.py` reports a list that is out of date.
+
+```sh
+python3 tools/build_people.py
 ```
 
 ## build_states.py
@@ -42,6 +50,18 @@ python3 tools/build_map_data.py \
   --out data
 ```
 
-It takes about 20 seconds and writes `data/basemap/*`, `data/territories/historical/<century>.geojson`, `data/territories/modern.geojson`, `data/territories/index.json` and `data/polity_names.json`. It reads `data/connections.json` (tier B polities, Changes.md 1.1) and needs Shapely 2 (`tools/requirements.txt`). At the end it prints how many map names still lack each language.
+It takes about 20 seconds and writes `data/basemap/*`, `data/territories/historical/<century>.geojson`, `data/territories/modern.geojson`, `data/basemap/states.geojson`, `data/territories/index.json` and `data/polity_names.json`. It reads `data/connections.json` (tier B polities, Changes.md 1.1) and needs Shapely 2 (`tools/requirements.txt`). At the end it prints how many map names still lack each language.
+
+To rebuild only the 1947–2026 map and the "Today's states" outline (no Cliopatria download needed, and every name already in `data/polity_names.json` is kept):
+
+```sh
+python3 -I tools/build_map_data.py --modern-only \
+  --ne path/to/folder-with-ne_10m_admin_0_countries_ind \
+  --admin1 path/to/ne_10m_admin_1_states_provinces.geojson \
+  --out data
+python3 tools/build_states.py
+```
+
+It also writes `data/basemap/states.geojson`. After any map rebuild, run `build_states.py` again.
 
 What the script changes in Cliopatria (simplification, clipping, merging) is listed in [docs/DATA_SOURCES.md](../docs/DATA_SOURCES.md); keep that list up to date if you change the script, because the CC BY 4.0 licence asks us to say what we changed.

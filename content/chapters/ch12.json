@@ -4,72 +4,257 @@
   "from": 1947,
   "to": 2026,
   "approx": false,
-  "span": "1947\u20132026",
+  "span": "1947–2026",
   "title": "Independent South Asia",
   "oneLine": "New nations, new borders and new democracies: South Asia rebuilt itself after Partition, through wars, reforms and fast change.",
-  "summary": "In 1947 India and Pakistan became independent; Sri Lanka and Burma followed in 1948. India integrated more than 500 princely states and adopted its Constitution in 1950. The region saw wars, including India and China in 1962 and India and Pakistan in 1947\u201348, 1965, 1971 and 1999, and Bangladesh was born in 1971. India's Emergency (1975\u201377), its economic reforms (1991), Sri Lanka's civil war (1983\u20132009) and Nepal's move to a republic (2008) shaped the decades since. Recent years appear as a short chronology.",
+  "summary": "In 1947 India and Pakistan became independent; Sri Lanka and Burma followed in 1948. India integrated more than 500 princely states and adopted its Constitution in 1950. The region saw wars, including India and China in 1962 and India and Pakistan in 1947–48, 1965, 1971 and 1999, and Bangladesh was born in 1971. India's Emergency (1975–77), its economic reforms (1991), Sri Lanka's civil war (1983–2009) and Nepal's move to a republic (2008) shaped the decades since. Recent years appear as a short chronology.",
   "bigPicture": [
-    "Independence in August 1947 came with Partition. Vallabhbhai Patel and V. P. Menon led the integration of more than 500 princely states into India, some by negotiation and some, like Hyderabad in 1948, by force. Kashmir's accession led to the first war between India and Pakistan (1947\u201348). India's Constitution, drafted by a committee chaired by B. R. Ambedkar, came into force on 26 January 1950.",
+    "Independence in August 1947 came with Partition. Vallabhbhai Patel and V. P. Menon led the integration of more than 500 princely states into India, some by negotiation and some, like Hyderabad in 1948, by force. Kashmir's accession led to the first war between India and Pakistan (1947–48). India's Constitution, drafted by a committee chaired by B. R. Ambedkar, came into force on 26 January 1950.",
     "The new states took different paths. India held regular elections, reorganised its states by language from 1956, and built dams, steel plants and universities; the Green Revolution from the late 1960s made it self-sufficient in grain. Pakistan alternated between civilian and military rule, and in 1971 East Pakistan broke away as Bangladesh after a war of liberation. Sri Lanka, Nepal, Bhutan, the Maldives and Myanmar each followed their own course.",
-    "Wars and crises marked the period: India and China fought in 1962, and India and Pakistan in 1965, 1971 and at Kargil in 1999. India's Emergency (1975\u201377) suspended civil liberties until elections restored them. From 1991, economic reforms opened India's economy, and the region's economies grew fast. For about the last twenty years, this chapter gives only a short, sourced chronology, as the editorial policy asks."
+    "Wars and crises marked the period: India and China fought in 1962, and India and Pakistan in 1965, 1971 and at Kargil in 1999. India's Emergency (1975–77) suspended civil liberties until elections restored them. From 1991, economic reforms opened India's economy, and the region's economies grew fast. For about the last twenty years, this chapter gives only a short, sourced chronology, as the editorial policy asks."
   ],
   "regions": [
-    {"r": "ganga", "text": "Delhi became the capital of the republic, and the populous states of the Ganga plain, such as Uttar Pradesh and Bihar, shaped national politics through their many seats in Parliament."},
-    {"r": "northwest", "text": "Punjab was divided between India and Pakistan in 1947. Pakistan's capital moved from Karachi to the new city of Islamabad in the 1960s. Afghanistan passed through monarchy, a Soviet invasion (1979), civil war and Taliban rule."},
-    {"r": "himalaya", "text": "Kashmir remained disputed after 1947. Nepal saw a royal takeover (1960), a democracy movement (1990), a Maoist insurgency (1996\u20132006), and became a republic in 2008. Sikkim joined India in 1975, and Bhutan held its first parliamentary elections in 2008."},
-    {"r": "east", "text": "Bengal was divided in 1947. East Pakistan became Bangladesh in 1971 after a war of liberation in which India intervened; Bangladesh then alternated between civilian and military governments."},
-    {"r": "northeast", "text": "New states were created in the Northeast: Nagaland (1963); Meghalaya, Manipur and Tripura (1972); Mizoram and Arunachal Pradesh (1987). Insurgencies and peace accords, such as the Mizo Accord of 1986, shaped the region."},
-    {"r": "west", "text": "Gujarat and Maharashtra were created from Bombay State in 1960. Goa, Daman and Diu were taken from Portugal in 1961."},
-    {"r": "deccan", "text": "Hyderabad was integrated in 1948, and Andhra became the first state formed on language lines in 1953; Telangana was separated from Andhra Pradesh in 2014. Bengaluru and Hyderabad grew into technology centres."},
-    {"r": "south", "text": "Kerala elected one of the world's first Communist state governments in 1957 and led India in literacy. Pondicherry passed from France to India in 1954. Dravidian parties have governed Tamil Nadu since 1967."},
-    {"r": "lanka", "text": "Ceylon became independent in 1948 and was renamed Sri Lanka in 1972. Conflict between the state and Tamil militant groups became a civil war that lasted from 1983 to 2009."},
-    {"r": "seasia", "text": "Burma became independent in 1948 and was renamed Myanmar in 1989. Many people of Indian origin left Burma in the 1960s, and India and Myanmar share a long border along Arunachal Pradesh, Nagaland, Manipur and Mizoram."}
+    {
+      "r": "ganga",
+      "text": "Delhi became the capital of the republic, and the populous states of the Ganga plain, such as Uttar Pradesh and Bihar, shaped national politics through their many seats in Parliament."
+    },
+    {
+      "r": "northwest",
+      "text": "Punjab was divided between India and Pakistan in 1947. Pakistan's capital moved from Karachi to the new city of Islamabad in the 1960s. Afghanistan passed through monarchy, a Soviet invasion (1979), civil war and Taliban rule."
+    },
+    {
+      "r": "himalaya",
+      "text": "Kashmir remained disputed after 1947. Nepal saw a royal takeover (1960), a democracy movement (1990), a Maoist insurgency (1996–2006), and became a republic in 2008. Sikkim joined India in 1975, and Bhutan held its first parliamentary elections in 2008."
+    },
+    {
+      "r": "east",
+      "text": "Bengal was divided in 1947. East Pakistan became Bangladesh in 1971 after a war of liberation in which India intervened; Bangladesh then alternated between civilian and military governments."
+    },
+    {
+      "r": "northeast",
+      "text": "New states were created in the Northeast: Nagaland (1963); Meghalaya, Manipur and Tripura (1972); Mizoram and Arunachal Pradesh (1987). Insurgencies and peace accords, such as the Mizo Accord of 1986, shaped the region."
+    },
+    {
+      "r": "west",
+      "text": "Gujarat and Maharashtra were created from Bombay State in 1960. Goa, Daman and Diu were taken from Portugal in 1961."
+    },
+    {
+      "r": "deccan",
+      "text": "Hyderabad was integrated in 1948, and Andhra became the first state formed on language lines in 1953; Telangana was separated from Andhra Pradesh in 2014. Bengaluru and Hyderabad grew into technology centres."
+    },
+    {
+      "r": "south",
+      "text": "Kerala elected one of the world's first Communist state governments in 1957 and led India in literacy. Pondicherry passed from France to India in 1954. Dravidian parties have governed Tamil Nadu since 1967."
+    },
+    {
+      "r": "lanka",
+      "text": "Ceylon became independent in 1948 and was renamed Sri Lanka in 1972. Conflict between the state and Tamil militant groups became a civil war that lasted from 1983 to 2009."
+    },
+    {
+      "r": "seasia",
+      "text": "Burma became independent in 1948 and was renamed Myanmar in 1989. Many people of Indian origin left Burma in the 1960s, and India and Myanmar share a long border along Arunachal Pradesh, Nagaland, Manipur and Mizoram."
+    }
   ],
   "turningPoints": [
-    {"event": "independence-and-partition", "y": 1947, "when": "1947", "text": "Independence and Partition; the first war over Kashmir begins.", "place": "delhi"},
-    {"event": "gandhi-assassination-and-hyderabad", "y": 1948, "when": "1948", "text": "Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent.", "place": "hyderabad"},
-    {"event": "constitution-of-india", "y": 1950, "when": "1950", "text": "India's Constitution comes into force.", "place": "delhi"},
-    {"event": "states-reorganisation", "y": 1956, "when": "1956", "text": "India's states are reorganised by language."},
-    {"event": "india-china-war", "y": 1962, "when": "1962", "text": "War between India and China."},
-    {"event": "bangladesh-liberation-war", "y": 1971, "when": "1971", "text": "Bangladesh becomes independent.", "place": "dhaka"},
-    {"event": "the-emergency", "y": 1975, "when": "1975\u201377", "text": "The Emergency in India."},
-    {"event": "sri-lankan-civil-war", "y": 1983, "when": "1983", "text": "Civil war begins in Sri Lanka.", "place": "colombo"},
-    {"event": "economic-reforms-1991", "y": 1991, "when": "1991", "text": "India's economic reforms begin."},
-    {"event": "nuclear-tests-1998", "y": 1998, "when": "1998", "text": "India and Pakistan test nuclear weapons."},
-    {"event": "kargil-war", "y": 1999, "when": "1999", "text": "The Kargil war."},
-    {"event": "nepal-becomes-a-republic", "y": 2008, "when": "2008", "text": "Nepal becomes a republic.", "place": "kathmandu"}
+    {
+      "event": "independence-and-partition",
+      "y": 1947,
+      "when": "1947",
+      "text": "Independence and Partition; the first war over Kashmir begins.",
+      "place": "delhi"
+    },
+    {
+      "event": "gandhi-assassination-and-hyderabad",
+      "y": 1948,
+      "when": "1948",
+      "text": "Gandhi is assassinated; Hyderabad is integrated; Ceylon and Burma become independent.",
+      "place": "hyderabad"
+    },
+    {
+      "event": "constitution-of-india",
+      "y": 1950,
+      "when": "1950",
+      "text": "India's Constitution comes into force.",
+      "place": "delhi"
+    },
+    {
+      "event": "states-reorganisation",
+      "y": 1956,
+      "when": "1956",
+      "text": "India's states are reorganised by language."
+    },
+    {
+      "event": "india-china-war",
+      "y": 1962,
+      "when": "1962",
+      "text": "War between India and China."
+    },
+    {
+      "event": "bangladesh-liberation-war",
+      "y": 1971,
+      "when": "1971",
+      "text": "Bangladesh becomes independent.",
+      "place": "dhaka"
+    },
+    {
+      "event": "the-emergency",
+      "y": 1975,
+      "when": "1975–77",
+      "text": "The Emergency in India."
+    },
+    {
+      "event": "sri-lankan-civil-war",
+      "y": 1983,
+      "when": "1983",
+      "text": "Civil war begins in Sri Lanka.",
+      "place": "colombo"
+    },
+    {
+      "event": "economic-reforms-1991",
+      "y": 1991,
+      "when": "1991",
+      "text": "India's economic reforms begin."
+    },
+    {
+      "event": "nuclear-tests-1998",
+      "y": 1998,
+      "when": "1998",
+      "text": "India and Pakistan test nuclear weapons."
+    },
+    {
+      "event": "kargil-war",
+      "y": 1999,
+      "when": "1999",
+      "text": "The Kargil war."
+    },
+    {
+      "event": "nepal-becomes-a-republic",
+      "y": 2008,
+      "when": "2008",
+      "text": "Nepal becomes a republic.",
+      "place": "kathmandu"
+    }
   ],
   "recent": [
-    {"y": 2008, "text": "Terror attacks in Mumbai kill 166 people.", "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks"},
-    {"y": 2009, "text": "Sri Lanka's civil war ends.", "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"},
-    {"y": 2015, "text": "A major earthquake strikes Nepal; later that year Nepal adopts a new constitution.", "url": "https://en.wikipedia.org/wiki/April_2015_Nepal_earthquake"},
-    {"y": 2017, "text": "India introduces a nationwide goods and services tax (GST).", "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"},
-    {"y": 2019, "text": "India ends the special status of Jammu and Kashmir and divides it into two union territories.", "url": "https://en.wikipedia.org/wiki/Revocation_of_the_special_status_of_Jammu_and_Kashmir"},
-    {"y": 2020, "text": "The COVID-19 pandemic reaches South Asia.", "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India"},
-    {"y": 2021, "text": "The Taliban return to power in Afghanistan.", "url": "https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)"},
-    {"y": 2022, "text": "Sri Lanka's economic crisis brings mass protests and the president's resignation.", "url": "https://en.wikipedia.org/wiki/2022_Sri_Lankan_protests"},
-    {"y": 2023, "text": "India's Chandrayaan-3 lands near the Moon's south pole.", "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"},
-    {"y": 2024, "text": "Bangladesh's prime minister resigns and leaves the country after weeks of student-led protests; an interim government takes over.", "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"},
-    {"y": 2025, "text": "After an attack that kills 26 people near Pahalgam in April, India and Pakistan fight a short military conflict in May, ending in a ceasefire on 10 May.", "url": "https://www.usip.org/india-pakistan/"},
-    {"y": 2025, "text": "Youth-led protests in Nepal bring down the government in September; a former chief justice becomes interim prime minister.", "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"},
-    {"y": 2026, "text": "Nepal holds fresh elections, and a new government takes office in March.", "url": "https://www.aljazeera.com/news/2026/9/8/one-year-on-from-nepal-protests-have-gen-z-demands-been-met"}
+    {
+      "y": 2008,
+      "text": "Terror attacks in Mumbai kill 166 people.",
+      "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks"
+    },
+    {
+      "y": 2009,
+      "text": "Sri Lanka's civil war ends.",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+    },
+    {
+      "y": 2015,
+      "text": "A major earthquake strikes Nepal; later that year Nepal adopts a new constitution.",
+      "url": "https://en.wikipedia.org/wiki/April_2015_Nepal_earthquake"
+    },
+    {
+      "y": 2017,
+      "text": "India introduces a nationwide goods and services tax (GST).",
+      "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "y": 2019,
+      "text": "India ends the special status of Jammu and Kashmir and divides it into two union territories.",
+      "url": "https://en.wikipedia.org/wiki/Revocation_of_the_special_status_of_Jammu_and_Kashmir"
+    },
+    {
+      "y": 2020,
+      "text": "The COVID-19 pandemic reaches South Asia.",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India"
+    },
+    {
+      "y": 2021,
+      "text": "The Taliban return to power in Afghanistan.",
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)"
+    },
+    {
+      "y": 2022,
+      "text": "Sri Lanka's economic crisis brings mass protests and the president's resignation.",
+      "url": "https://en.wikipedia.org/wiki/2022_Sri_Lankan_protests"
+    },
+    {
+      "y": 2023,
+      "text": "India's Chandrayaan-3 lands near the Moon's south pole.",
+      "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+    },
+    {
+      "y": 2024,
+      "text": "Bangladesh's prime minister resigns and leaves the country after weeks of student-led protests; an interim government takes over.",
+      "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"
+    },
+    {
+      "y": 2025,
+      "text": "After an attack that kills 26 people near Pahalgam in April, India and Pakistan fight a short military conflict in May, ending in a ceasefire on 10 May.",
+      "url": "https://www.usip.org/india-pakistan/"
+    },
+    {
+      "y": 2025,
+      "text": "Youth-led protests in Nepal bring down the government in September; a former chief justice becomes interim prime minister.",
+      "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"
+    },
+    {
+      "y": 2026,
+      "text": "Nepal holds fresh elections, and a new government takes office in March.",
+      "url": "https://www.aljazeera.com/news/2026/9/8/one-year-on-from-nepal-protests-have-gen-z-demands-been-met"
+    }
   ],
   "people": [
-    {"name": "Jawaharlal Nehru", "when": "1889\u20131964", "text": "India's first prime minister (1947\u20131964)."},
-    {"name": "Vallabhbhai Patel", "when": "1875\u20131950", "text": "Deputy prime minister who led the integration of the princely states."},
-    {"name": "B. R. Ambedkar", "when": "1891\u20131956", "text": "Chaired the committee that drafted India's Constitution."},
-    {"name": "Sirimavo Bandaranaike", "when": "1916\u20132000", "text": "Sri Lankan leader who in 1960 became the world's first woman prime minister."},
-    {"name": "Sheikh Mujibur Rahman", "when": "1920\u20131975", "text": "Founding leader of Bangladesh."},
-    {"name": "Indira Gandhi", "when": "1917\u20131984", "text": "India's prime minister during the 1971 war and the Emergency."},
-    {"name": "A. P. J. Abdul Kalam", "when": "1931\u20132015", "text": "Aerospace scientist who later served as India's president."}
+    {
+      "name": "Jawaharlal Nehru",
+      "when": "1889–1964",
+      "text": "India's first prime minister (1947–1964)."
+    },
+    {
+      "name": "Vallabhbhai Patel",
+      "when": "1875–1950",
+      "text": "Deputy prime minister who led the integration of the princely states."
+    },
+    {
+      "name": "B. R. Ambedkar",
+      "when": "1891–1956",
+      "text": "Chaired the committee that drafted India's Constitution."
+    },
+    {
+      "name": "Sirimavo Bandaranaike",
+      "when": "1916–2000",
+      "text": "Sri Lankan leader who in 1960 became the world's first woman prime minister."
+    },
+    {
+      "name": "Sheikh Mujibur Rahman",
+      "when": "1920–1975",
+      "text": "Founding leader of Bangladesh."
+    },
+    {
+      "name": "Indira Gandhi",
+      "when": "1917–1984",
+      "text": "India's prime minister during the 1971 war and the Emergency."
+    },
+    {
+      "name": "A. P. J. Abdul Kalam",
+      "when": "1931–2015",
+      "text": "Aerospace scientist who later served as India's president."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Constitutions, parliamentary debates, government reports and census data."},
-    {"label": "evidence", "text": "Newspapers, memoirs and oral histories in many languages."},
-    {"label": "debated", "text": "Recent events are still being researched, and archives for many decisions remain closed."}
+    {
+      "label": "evidence",
+      "text": "Constitutions, parliamentary debates, government reports and census data."
+    },
+    {
+      "label": "evidence",
+      "text": "Newspapers, memoirs and oral histories in many languages."
+    },
+    {
+      "label": "debated",
+      "text": "Recent events are still being researched, and archives for many decisions remain closed."
+    }
   ],
   "debates": [
-    "Who was responsible for the wars of 1947\u201348 and 1962; national histories on each side differ.",
+    "Who was responsible for the wars of 1947–48 and 1962; national histories on each side differ.",
     "How far economic reforms reduced poverty, and for whom."
   ],
   "connections": [
@@ -78,28 +263,213 @@
     "Millions of South Asians work in the Gulf countries, and the money they send home matters a great deal to Kerala and the wider region."
   ],
   "readNext": [
-    {"level": "start", "text": "Ramachandra Guha, India After Gandhi (2007)"},
-    {"level": "deeper", "text": "Ian Talbot, Pakistan: A New History (2012)"},
-    {"level": "deeper", "text": "Srinath Raghavan, 1971: A Global History of the Creation of Bangladesh (2013)"},
-    {"level": "deeper", "text": "Granville Austin, The Indian Constitution: Cornerstone of a Nation (1966)"},
-    {"level": "primary", "text": "The Constitution of India and the Constituent Assembly debates, both available online"}
+    {
+      "level": "start",
+      "text": "Ramachandra Guha, India After Gandhi (2007)"
+    },
+    {
+      "level": "deeper",
+      "text": "Ian Talbot, Pakistan: A New History (2012)"
+    },
+    {
+      "level": "deeper",
+      "text": "Srinath Raghavan, 1971: A Global History of the Creation of Bangladesh (2013)"
+    },
+    {
+      "level": "deeper",
+      "text": "Granville Austin, The Indian Constitution: Cornerstone of a Nation (1966)"
+    },
+    {
+      "level": "primary",
+      "text": "The Constitution of India and the Constituent Assembly debates, both available online"
+    }
   ],
   "goSee": [
-    {"name": "Partition Museum, Amritsar (Punjab)", "place": "amritsar", "text": "Stories and objects from 1947."},
-    {"name": "Liberation War Museum, Dhaka (Bangladesh)", "place": "dhaka", "text": "The story of 1971."},
-    {"name": "Samvidhan Sadan, New Delhi", "place": "delhi", "text": "The old Parliament building, where the Constitution was debated."}
+    {
+      "name": "Partition Museum, Amritsar (Punjab)",
+      "place": "amritsar",
+      "text": "Stories and objects from 1947."
+    },
+    {
+      "name": "Liberation War Museum, Dhaka (Bangladesh)",
+      "place": "dhaka",
+      "text": "The story of 1971."
+    },
+    {
+      "name": "Samvidhan Sadan, New Delhi",
+      "place": "delhi",
+      "text": "The old Parliament building, where the Constitution was debated."
+    }
   ],
-  "places": ["delhi", "karachi", "islamabad", "dhaka", "kathmandu", "colombo", "yangon", "hyderabad", "goa", "gangtok", "amritsar", "srinagar", "bengaluru", "bombay"],
+  "places": [
+    "delhi",
+    "karachi",
+    "islamabad",
+    "dhaka",
+    "kathmandu",
+    "colombo",
+    "yangon",
+    "hyderabad",
+    "goa",
+    "gangtok",
+    "amritsar",
+    "srinagar",
+    "bengaluru",
+    "bombay"
+  ],
   "sources": [
-    {"title": "Political integration of India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Political_integration_of_India"},
-    {"title": "Constitution of India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Constitution_of_India"},
-    {"title": "Sino-Indian War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sino-Indian_War"},
-    {"title": "Bangladesh Liberation War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"},
-    {"title": "The Emergency (India) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_Emergency_(India)"},
-    {"title": "Economic liberalisation in India (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India"},
-    {"title": "Sri Lankan civil war (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"},
-    {"title": "The May 2025 border conflict (United States Institute of Peace)", "url": "https://www.usip.org/india-pakistan/"},
-    {"title": "Nepal, September 2025 (International IDEA)", "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"},
-    {"title": "Bangladesh, August 2024 (International IDEA)", "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"}
+    {
+      "title": "Political integration of India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Political_integration_of_India"
+    },
+    {
+      "title": "Constitution of India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India"
+    },
+    {
+      "title": "Sino-Indian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sino-Indian_War"
+    },
+    {
+      "title": "Bangladesh Liberation War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "title": "The Emergency (India) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Emergency_(India)"
+    },
+    {
+      "title": "Economic liberalisation in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India"
+    },
+    {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+    },
+    {
+      "title": "The May 2025 border conflict (United States Institute of Peace)",
+      "url": "https://www.usip.org/india-pakistan/"
+    },
+    {
+      "title": "Nepal, September 2025 (International IDEA)",
+      "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"
+    },
+    {
+      "title": "Bangladesh, August 2024 (International IDEA)",
+      "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"
+    },
+    {
+      "title": "Ramachandra Guha, India After Gandhi: The History of the World's Largest Democracy (2007)",
+      "url": "https://openlibrary.org/search?q=India+After+Gandhi+Guha"
+    },
+    {
+      "title": "Granville Austin, The Indian Constitution: Cornerstone of a Nation (Oxford University Press, 1966)",
+      "url": "https://openlibrary.org/search?q=The+Indian+Constitution+Cornerstone+of+a+Nation"
+    },
+    {
+      "title": "Srinath Raghavan, 1971: A Global History of the Creation of Bangladesh (Harvard University Press, 2013)",
+      "url": "https://openlibrary.org/search?q=1971+A+Global+History+of+the+Creation+of+Bangladesh"
+    },
+    {
+      "title": "Bipan Chandra, Mridula Mukherjee and Aditya Mukherjee, India Since Independence (Penguin, 2008)",
+      "url": "https://openlibrary.org/search?q=India+Since+Independence+Bipan+Chandra"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Freedom, Partition and the princely states",
+      "when": "1947–1949",
+      "body": [
+        "Pakistan celebrated its independence on 14 August 1947, and at midnight India followed. [[event:independence-and-partition|Independence came with Partition]]: Punjab and Bengal were divided by a line drawn in a few weeks, and perhaps fifteen million people crossed the new borders. Estimates of those killed range from about two hundred thousand to two million. [[person:jawaharlal-nehru|Jawaharlal Nehru]] became India's first prime minister, and [[person:lord-mountbatten|Lord Mountbatten]] stayed on as governor-general until June 1948, when [[person:c-rajagopalachari|C. Rajagopalachari]] replaced him.",
+        "More than five hundred princely states lay inside India's new borders. [[person:vallabhbhai-patel|Vallabhbhai Patel]], the home minister, and his secretary V. P. Menon persuaded almost all their rulers to sign an Instrument of Accession, giving India control of defence, foreign affairs and communications, and then to merge their states into larger units in return for privy purses and titles. Junagadh in Gujarat, whose nawab had chosen Pakistan, was taken over in November 1947, and a vote in February 1948 confirmed it for India.",
+        "Kashmir's Maharaja Hari Singh hesitated. In October 1947 tribal fighters from Pakistan's frontier invaded, and he signed the accession to India; Indian troops were flown to Srinagar the next day. The first war between India and Pakistan lasted until a ceasefire arranged by the United Nations on 1 January 1949, which left the old state divided along a ceasefire line.",
+        "In January 1948 [[event:gandhi-assassination-and-hyderabad#step-1|Burma became independent]], choosing not to join the Commonwealth. In Delhi, [[person:mahatma-gandhi|Gandhi]] began [[event:gandhi-assassination-and-hyderabad#step-2|his last fast]] on 13 January to stop the killing between Hindus, Sikhs and Muslims, and the government agreed to pay Pakistan its share of the cash balances. On [[event:gandhi-assassination-and-hyderabad#step-3|30 January]] he was shot at his evening prayer meeting at Birla House by Nathuram Godse, a Hindu nationalist from Pune, who was tried and hanged in 1949. Nehru told the nation on the radio that the light had gone out of their lives.",
+        "On 4 February [[event:gandhi-assassination-and-hyderabad#step-4|Ceylon became independent]] under [[person:d-s-senanayake|D. S. Senanayake]]. In Pakistan, [[person:muhammad-ali-jinnah|Muhammad Ali Jinnah]] died in September 1948, and in the North-West Frontier [[person:khan-abdul-ghaffar-khan|Khan Abdul Ghaffar Khan]], who had opposed Partition, spent many of the following years in prison.",
+        "The largest princely state, Hyderabad, was ruled by the Nizam, [[person:mir-osman-ali-khan|Mir Osman Ali Khan]], who hoped to stay independent. [[event:gandhi-assassination-and-hyderabad#step-5|Hyderabad stood between two worlds]]: a militia called the Razakars terrorised villages, while in Telangana a peasant uprising led by communists fought the landlords. On 13 September 1948 the Indian Army moved in, an action called [[event:gandhi-assassination-and-hyderabad#step-6|Operation Polo]], and the Nizam's forces surrendered within five days. An inquiry, kept secret for decades, estimated that 27,000 to 40,000 people, most of them Muslims, were killed in the violence that followed. The events of [[event:gandhi-assassination-and-hyderabad|1948]] decided the shape of the new nations."
+      ]
+    },
+    {
+      "title": "A constitution and a new map",
+      "when": "1946–1969",
+      "body": [
+        "India's Constitution was written by a Constituent Assembly, elected by the provincial legislatures, which first met in December 1946. Its [[event:constitution-of-india#step-1|committees prepared reports and a first draft]], and in August 1947 a drafting committee was appointed with [[person:b-r-ambedkar|B. R. Ambedkar]] as its chair. In February 1948 [[event:constitution-of-india#step-2|the draft went to the public]] for comments, and from November 1948 the assembly debated it [[event:constitution-of-india#step-3|clause by clause]], considering thousands of amendments.",
+        "The assembly [[event:constitution-of-india#step-4|adopted the Constitution]] on 26 November 1949, now celebrated as Constitution Day. [[event:constitution-of-india#step-5|The republic began]] on 26 January 1950, the anniversary of Congress's 1930 pledge for complete independence, with [[person:rajendra-prasad|Rajendra Prasad]] as the first president. [[event:constitution-of-india|The Constitution of India]] gave every adult the vote, guaranteed fundamental rights, abolished untouchability and reserved seats for Scheduled Castes and Scheduled Tribes.",
+        "The first general election, held between October 1951 and February 1952, was the largest the world had seen: about 173 million people could vote, most of whom could not read, so each party's symbol was painted on its own ballot box. Congress won easily, and Nehru governed with Five-Year Plans, building dams such as Bhakra Nangal, steel plants and the first Indian Institutes of Technology. Ambedkar resigned in 1951 when the reform of Hindu personal law stalled; it was passed as separate laws in 1955 and 1956.",
+        "The new map was harder. Congress had long promised provinces based on language, but [[event:states-reorganisation#step-1|after Partition its leaders were cautious]], fearing further division. In 1952 [[person:potti-sriramulu|Potti Sriramulu]] [[event:states-reorganisation#step-2|fasted for a Telugu-speaking state]] and died on 15 December after 58 days. Riots broke out, and the government agreed: [[event:states-reorganisation#step-3|Andhra State]] was formed on 1 October 1953, with Kurnool as its capital.",
+        "[[event:states-reorganisation#step-4|The States Reorganisation Commission]], led by Fazal Ali, reported in 1955, and on 1 November 1956 [[event:states-reorganisation#step-5|the new map]] took effect: fourteen states and six union territories, among them Kerala, Mysore (renamed Karnataka in 1973) and an enlarged Andhra Pradesh. [[event:states-reorganisation#step-6|Bombay was divided]] in 1960 into Maharashtra and Gujarat after years of protest, and [[event:states-reorganisation#step-7|Punjab was divided]] in 1966, creating Haryana and giving the hill districts to Himachal Pradesh. Nagaland became a state in 1963. [[event:states-reorganisation|States by language]] became a basis of Indian federalism.",
+        "Language also divided the country. The Constitution made Hindi the official language, with English to continue for fifteen years. As the deadline arrived in 1965, protests swept Madras state, and the government promised that English would remain as long as the non-Hindi states wanted it. The DMK won the state in 1967, and in 1969 Madras state was renamed Tamil Nadu. Meanwhile the French handed over Pondicherry in 1954, and in December 1961 the Indian Army ended Portuguese rule in Goa, Daman and Diu."
+      ]
+    },
+    {
+      "title": "War with China and the 1960s",
+      "when": "1950–1971",
+      "body": [
+        "Nehru wanted India to stay out of the Cold War. He helped launch the Non-Aligned Movement with leaders such as Nasser of Egypt and Tito of Yugoslavia, and in 1954 signed an agreement with China on Tibet built on five principles of peaceful coexistence, Panchsheel. But China had taken control of Tibet in 1950–51, and in 1959, after a failed uprising in Lhasa, the Dalai Lama fled to India, where he was given refuge and later settled at Dharamshala.",
+        "The two countries disagreed over their border. In the west, China had built a road across Aksai Chin, which India claimed; in the east, China rejected the McMahon Line, drawn by British and Tibetan officials in 1914. Talks with [[person:zhou-enlai|Zhou Enlai]] in 1960 failed, and from late 1961 India followed [[event:india-china-war#step-1|a forward policy]], placing small posts in the disputed areas.",
+        "In September 1962 Chinese troops came down from [[event:india-china-war#step-2|Thag La ridge towards the Namka Chu]], a stream below it where Indian soldiers held posts. On 20 October China launched [[event:india-china-war#step-3|its first offensive]] in both sectors; the Indian brigade on the Namka Chu was destroyed and Tawang fell. [[event:india-china-war#step-4|During the pause that followed]], the defence minister [[person:v-k-krishna-menon|V. K. Krishna Menon]] was forced to resign, and Nehru asked Britain and the United States for help.",
+        "[[event:india-china-war#step-5|The second offensive]] in mid-November broke the Indian line at Se La and Bomdila; at Rezang La in Ladakh, a company of the Kumaon Regiment under Major Shaitan Singh fought almost to the last man. On 21 November [[event:india-china-war#step-6|China declared a ceasefire]] and withdrew in the east, but kept Aksai Chin. [[event:india-china-war|The war]] cost India more than a thousand soldiers killed and thousands captured, and changed its thinking about defence.",
+        "Nehru died in May 1964. His successor, Lal Bahadur Shastri, faced a war with Pakistan in 1965, after Pakistan sent infiltrators into Kashmir. Tank battles were fought in the Punjab, and a ceasefire came in September; at Tashkent in January 1966 both sides agreed to withdraw, and Shastri died there the same night. His slogan Jai Jawan, Jai Kisan, hail the soldier, hail the farmer, is still remembered.",
+        "[[person:indira-gandhi|Indira Gandhi]], Nehru's daughter, became prime minister in 1966. After two failed monsoons India depended on American grain, so scientists such as M. S. Swaminathan and the agriculture ministry pushed new high-yielding wheat and rice, with irrigation and fertiliser. This Green Revolution, strongest in Punjab, Haryana and western Uttar Pradesh, more than doubled wheat output within seven years. In 1969 Indira nationalised fourteen large banks, and Vikram Sarabhai set up the Indian Space Research Organisation; [[person:homi-j-bhabha|Homi Bhabha]], founder of the atomic energy programme, had died in an air crash in 1966. In 1971 Indira won a huge victory with the slogan Garibi Hatao, remove poverty."
+      ]
+    },
+    {
+      "title": "The birth of Bangladesh",
+      "when": "1948–1975",
+      "body": [
+        "Pakistan was born in two parts, separated by more than 1,500 kilometres of India. East Bengal had more than half its people, but power lay in the west. When the government insisted that Urdu alone would be the national language, students in Dhaka protested, and on 21 February 1952 police fired on them. That day is now observed around the world as International Mother Language Day.",
+        "Pakistan came under military rule in 1958, first under Ayub Khan and from 1969 under [[person:yahya-khan|Yahya Khan]]. [[person:sheikh-mujibur-rahman|Sheikh Mujibur Rahman]] of the Awami League demanded wide autonomy for the east in his Six Points. In November 1970 a cyclone killed hundreds of thousands in coastal East Pakistan, and the slow relief deepened anger. In the elections that December, the Awami League won almost every seat in the east, and with them a majority in the whole country.",
+        "[[event:bangladesh-liberation-war#step-1|Power was withheld]]: Yahya Khan, under pressure from West Pakistan's leaders, postponed the new assembly, and the east rose in protest. On the night of 25 March 1971 the army began [[event:bangladesh-liberation-war#step-2|Operation Searchlight]], attacking Dhaka University and the police barracks and arresting Mujib. Independence was declared on 26 March. Mass killings followed, especially of Hindus, students and intellectuals, along with widespread sexual violence; estimates of the dead range from three hundred thousand to three million.",
+        "In April [[event:bangladesh-liberation-war#step-3|a government in exile]] was sworn in at Mujibnagar near the Indian border, with Tajuddin Ahmad as prime minister, and Bengali soldiers, police and students formed the Mukti Bahini, the liberation force, trained and armed with Indian help. [[event:bangladesh-liberation-war#step-4|Some ten million refugees]] crossed into West Bengal, Tripura, Meghalaya and Assam, an enormous burden. In August India signed a treaty of friendship with the Soviet Union.",
+        "On 3 December Pakistan's air force struck Indian airfields, and [[event:bangladesh-liberation-war#step-5|war between India and Pakistan]] began. Indian and Mukti Bahini forces advanced on Dhaka from several sides, the Indian Navy attacked Karachi harbour with missile boats, and in the west Indian troops held Longewala in the Thar desert. An American naval task force sailed into the Bay of Bengal but did not intervene. On 16 December, at [[event:bangladesh-liberation-war#step-6|the surrender in Dhaka]], General A. A. K. Niazi signed before General Jagjit Singh Aurora, and about 93,000 Pakistani soldiers and civilians became prisoners.",
+        "Mujib returned to Dhaka in January 1972 to lead the new country, and Indian troops left by March. At Simla in July 1972 Indira Gandhi and Pakistan's new leader, Zulfikar Ali Bhutto, agreed to settle disputes between themselves, and the ceasefire line in Kashmir became the Line of Control. [[event:bangladesh-liberation-war|The liberation war]] is remembered in Bangladesh as its founding story. In August 1975 Mujib and most of his family were killed in a military coup; his two daughters, abroad at the time, survived."
+      ]
+    },
+    {
+      "title": "The Emergency and the 1980s",
+      "when": "1973–1989",
+      "body": [
+        "In the early 1970s prices soared after a war, droughts and the world oil crisis. Students in Gujarat and Bihar protested against corruption, and the veteran socialist [[person:jayaprakash-narayan|Jayaprakash Narayan]], known as JP, called for a total revolution. On 12 June 1975 [[event:the-emergency#step-1|the Allahabad High Court]] found Indira Gandhi guilty of electoral malpractice in her 1971 campaign, in a case brought by her opponent Raj Narain, and set aside her election.",
+        "On [[event:the-emergency#step-2|the night of 25 June]], after a huge opposition rally in Delhi, the president signed a proclamation of Emergency on her advice. Over the next hours and days JP, Morarji Desai, Atal Bihari Vajpayee and hundreds of other leaders were arrested. [[event:the-emergency#step-3|Detention and censorship]] followed: more than a hundred thousand people were held without trial, and newspapers had to show their pages to censors. In 1976 the Supreme Court ruled that detainees could not challenge their detention in court; Justice [[person:h-r-khanna|H. R. Khanna]] alone dissented.",
+        "Parliament passed amendments [[event:the-emergency#step-4|changing the Constitution]] to limit the courts and lengthen its own term, and added the words socialist and secular to the Preamble. Indira's younger son, [[person:sanjay-gandhi|Sanjay Gandhi]], who held no office, drove [[event:the-emergency#step-5|a sterilisation campaign]] in which millions were sterilised, many under pressure, and slums were demolished in Delhi. In January 1977 Indira called [[event:the-emergency#step-6|elections]]; in March voters threw out Congress, and the Janata Party formed India's first non-Congress government under Morarji Desai. [[event:the-emergency|The Emergency]] became a lasting warning.",
+        "The Janata government broke apart, and Indira returned in 1980. In Punjab, demands for more autonomy turned into an armed movement led by Jarnail Singh Bhindranwale, who fortified the Golden Temple complex in Amritsar. In June 1984 the army stormed it in Operation Blue Star; hundreds were killed, including many pilgrims, and the Akal Takht was badly damaged. On 31 October 1984 Indira Gandhi was shot dead by two of her Sikh bodyguards. In the days that followed, mobs killed about three thousand Sikhs, most of them in Delhi.",
+        "[[person:rajiv-gandhi|Rajiv Gandhi]] succeeded his mother and won the largest majority in India's history. Weeks later, on the night of 2–3 December 1984, poisonous gas leaked from a Union Carbide pesticide factory in Bhopal, killing thousands of people within days and harming many more for life. Rajiv promoted computers and modern telephone exchanges, and signed accords that ended the Assam agitation in 1985 and the twenty-year insurgency in Mizoram in 1986. But a scandal over the purchase of Bofors guns damaged his government, and Congress lost the 1989 election."
+      ]
+    },
+    {
+      "title": "Sri Lanka's war and India's neighbours",
+      "when": "1948–1991",
+      "body": [
+        "Soon after independence, Ceylon's new citizenship law left most Tamil plantation workers of Indian origin stateless; under a 1964 agreement hundreds of thousands of them were to move to India. In 1956 the Sinhala Only Act made Sinhala the sole official language, and in 1960 [[person:sirimavo-bandaranaike|Sirimavo Bandaranaike]] became the world's first woman prime minister. Limits on Tamil students' university places and the burning of the Jaffna library in 1981 drove young Tamils towards armed groups, of which the strongest became the Liberation Tigers of Tamil Eelam (LTTE), led by [[person:velupillai-prabhakaran|Velupillai Prabhakaran]].",
+        "On 23 July 1983 the LTTE killed thirteen soldiers in [[event:sri-lankan-civil-war#step-1|an ambush at Thirunelveli]] near Jaffna. In [[event:sri-lankan-civil-war#step-2|Black July]], mobs attacked Tamils in Colombo and other towns for a week, killing hundreds and perhaps thousands, and Tamils fled to the north, to Tamil Nadu and abroad. [[event:sri-lankan-civil-war#step-3|The riots turned into war]] between the armed forces and the Tamil groups.",
+        "[[event:sri-lankan-civil-war#step-4|India was drawn in]]. Tamil Nadu sympathised with the Tamils, and several militant groups trained in India. When the Sri Lankan army launched an offensive on the Jaffna peninsula in 1987 and cut off supplies, Indian aircraft dropped food there. Then Rajiv Gandhi and President J. R. Jayewardene signed [[event:sri-lankan-civil-war#step-5|the Indo-Sri Lanka Accord]] on 29 July 1987, promising elected provincial councils and official status for Tamil.",
+        "[[event:sri-lankan-civil-war#step-6|The Indian Peace Keeping Force]] arrived to disarm the militants, but the LTTE refused and fought the Indian Army in the jungles and towns of the north. More than a thousand Indian soldiers were killed before the force left in March 1990. On 21 May 1991 an LTTE suicide bomber killed Rajiv Gandhi at an election rally at Sriperumbudur near Chennai. [[event:sri-lankan-civil-war|Sri Lanka's civil war]] went on until 2009.",
+        "India's other neighbours changed too. In Nepal, King Tribhuvan ended the rule of the Rana prime ministers in 1951 with Indian support; his son Mahendra dismissed the first elected government in 1960, and a people's movement restored multi-party democracy in 1990. Sikkim, an Indian protectorate, voted in 1975 to become India's twenty-second state, and Bhutan joined the United Nations in 1971 with India's backing. In 1988 Indian paratroopers flew to the Maldives and defeated mercenaries trying to overthrow President Maumoon Abdul Gayoom.",
+        "In Pakistan, General Zia-ul-Haq seized power in 1977, and Zulfikar Ali Bhutto was hanged in 1979 after a trial widely seen as unfair. In 1984 Indian troops occupied the heights of the Siachen glacier. In 1985 the seven countries of the region founded SAARC, the South Asian Association for Regional Cooperation, at Dhaka."
+      ]
+    },
+    {
+      "title": "Reforms and the bomb",
+      "when": "1989–1999",
+      "body": [
+        "Politics changed after 1989. Prime Minister V. P. Singh decided in 1990 to reserve 27 per cent of central government jobs for Other Backward Classes, as the Mandal Commission had recommended, which set off fierce student protests; the Supreme Court upheld the decision in 1992. The movement to build a Ram temple at Ayodhya grew, and on 6 December 1992 a crowd demolished the sixteenth-century Babri Masjid there. Riots followed in many cities, and in March 1993 bomb blasts in Bombay killed 257 people.",
+        "The economy was in crisis too. [[event:economic-reforms-1991#step-1|The crisis deepened]] when the Gulf War of 1990–91 pushed up oil prices and cut the money sent home by Indian workers in the Gulf; India had to airlift some 170,000 of its citizens out of Kuwait. By mid-1991 India's foreign exchange could pay for only a few weeks of imports, and [[person:chandra-shekhar|Chandra Shekhar]]'s short-lived government had to use gold to raise cash. [[event:economic-reforms-1991#step-2|An election was called, and Rajiv Gandhi was assassinated]] during the campaign.",
+        "Congress formed a government under [[person:p-v-narasimha-rao|P. V. Narasimha Rao]], who chose the economist [[person:manmohan-singh|Manmohan Singh]] as finance minister. In July 1991 they [[event:economic-reforms-1991#step-3|devalued the rupee and pledged gold]] with the Bank of England to borrow money. On 24 July [[event:economic-reforms-1991#step-4|a new industrial policy and a reforming budget]] ended licensing for most industries and opened the door to foreign investment. [[event:economic-reforms-1991#step-5|Loans from the IMF]] came with conditions, and [[event:economic-reforms-1991#step-6|the reforms widened]] to trade, banking, the stock market and telephones.",
+        "[[event:economic-reforms-1991|The 1991 reforms]] made India one of the world's fastest-growing economies, and software firms in Bangalore, Hyderabad, Chennai and Pune began to serve the world, though how far the gains reached the poor is still debated. In 1992–93, too, amendments to the Constitution made elected panchayats and municipalities compulsory, with a third of their seats reserved for women.",
+        "India had tested a nuclear device at Pokhran in 1974 but called it peaceful. In March 1998 a coalition led by the BJP came to power under [[person:atal-bihari-vajpayee|Atal Bihari Vajpayee]], and [[event:nuclear-tests-1998#step-1|the new government decided]] to test again. Teams led by [[person:a-p-j-abdul-kalam|A. P. J. Abdul Kalam]] and R. Chidambaram [[event:nuclear-tests-1998#step-2|prepared in secret]] at Pokhran, working at night to avoid spy satellites. On 11 May 1998 [[event:nuclear-tests-1998#step-3|three devices were tested]], and [[event:nuclear-tests-1998#step-4|two more on 13 May]]; Vajpayee wrote to the American president pointing to the threat from China.",
+        "[[event:nuclear-tests-1998#step-5|Pakistan answered]] with its own tests in Balochistan on 28 and 30 May, under Prime Minister [[person:nawaz-sharif|Nawaz Sharif]], using uranium enriched by a programme led by [[person:a-q-khan|A. Q. Khan]]. [[event:nuclear-tests-1998#step-6|The world responded]] with condemnation and sanctions. [[event:nuclear-tests-1998|The 1998 tests]] made both countries nuclear powers, and in February 1999 Vajpayee rode [[event:nuclear-tests-1998#step-7|a bus to Lahore]] to sign a declaration of peace with Sharif."
+      ]
+    },
+    {
+      "title": "Kargil, Nepal and a new century",
+      "when": "1999–2008",
+      "body": [
+        "Within months the peace was broken. [[event:kargil-war#step-1|During the winter of 1998–99]], Pakistani soldiers dressed as militants crossed the Line of Control and occupied high ridges near Kargil and Drass, overlooking the road from Srinagar to Leh. In early May 1999 [[event:kargil-war#step-2|local shepherds reported the intruders]], and Indian patrols sent to check were ambushed.",
+        "India launched [[event:kargil-war#step-3|Operation Vijay]], and the air force joined in with strikes on the occupied peaks. Infantry [[event:kargil-war#step-4|climbed the heights]] at night under fire, at 4,500 to 5,000 metres; Tololing was taken in June. [[event:kargil-war#step-5|Tiger Hill and Point 4875]] were recaptured in early July; at Point 4875 Captain Vikram Batra was killed leading his men and was awarded the Param Vir Chakra. Under American pressure, [[event:kargil-war#step-6|Nawaz Sharif agreed to withdraw]], and on 26 July India declared the operation complete. [[event:kargil-war|The Kargil war]] cost 527 Indian lives. In October 1999 Pakistan's army chief, [[person:pervez-musharraf|Pervez Musharraf]], overthrew Sharif.",
+        "The new century brought more violence and new hopes. Militants attacked India's Parliament in December 2001, and the two armies stood ready for war for months. In 2002, after 59 people, most of them pilgrims returning from Ayodhya, died in a fire on a train at Godhra, communal violence in Gujarat killed more than a thousand people, most of them Muslims. On 26 December 2004 a tsunami struck the coasts of Tamil Nadu, the Andaman and Nicobar Islands, Sri Lanka and the Maldives, killing tens of thousands across the region.",
+        "India's economy grew faster than ever, and mobile phones spread to the villages. In 2004 a Congress-led coalition returned to power with Manmohan Singh as prime minister; its laws gave citizens a right to information and rural households a hundred days of paid work a year, and in 2008 it completed a nuclear agreement with the United States.",
+        "In Nepal, the Maoists began [[event:nepal-becomes-a-republic#step-1|a war in the hills]] in 1996. On 1 June 2001, in [[event:nepal-becomes-a-republic#step-2|the palace massacre]], Crown Prince Dipendra shot King Birendra and most of the royal family before turning the gun on himself, according to the official inquiry. The new king, [[person:gyanendra-shah|Gyanendra]], [[event:nepal-becomes-a-republic#step-3|took full power]] in February 2005. Nepal's parties and the Maoists then formed [[event:nepal-becomes-a-republic#step-4|an unlikely alliance]], agreed in Delhi in November 2005.",
+        "In April 2006 [[event:nepal-becomes-a-republic#step-5|a second People's Movement]] filled the streets for nineteen days until the king gave way. [[event:nepal-becomes-a-republic#step-6|A peace agreement and an interim order]] followed under [[person:girija-prasad-koirala|Girija Prasad Koirala]], and the Maoists joined elections to a Constituent Assembly. On 28 May 2008 [[event:nepal-becomes-a-republic#step-7|the assembly voted]] to end 240 years of monarchy, and [[event:nepal-becomes-a-republic|Nepal became a republic]]. The years since 2008, from the attacks on Mumbai to the present day, appear as a short chronology on the next page."
+      ]
+    }
   ]
 }

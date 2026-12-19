@@ -4,48 +4,152 @@
   "from": -322,
   "to": -186,
   "approx": true,
-  "span": "c. 322\u2013185 BCE",
+  "span": "c. 322–185 BCE",
   "title": "The Mauryan empire",
   "oneLine": "For the first time, one empire stretched across most of the subcontinent, and one emperor carved his regret in stone.",
   "summary": "Around 322 BCE, Chandragupta Maurya seized Magadha and built an empire from Afghanistan to the Deccan. His grandson Ashoka conquered Kalinga in a bloody war, then turned to 'dhamma': tolerance, care for all beings and honest government, announced in edicts carved on rocks and pillars across the land. The far south stayed independent under Chola, Pandya and Chera kings, and Buddhism reached Sri Lanka. After Ashoka the empire weakened, and around 185 BCE its last king was killed by his own general.",
   "bigPicture": [
     "Around 322 BCE, Chandragupta Maurya overthrew the Nanda king of Magadha, traditionally with the help of the strategist Chanakya (Kautilya). Within two decades he controlled the north from Bengal to the Indus, and a treaty with the Greek general Seleucus gave him lands in today's Afghanistan and Balochistan.",
-    "His son Bindusara pushed into the Deccan. His grandson Ashoka (r. c. 268\u2013232 BCE) inherited an empire covering most of the subcontinent. About eight years into his reign Ashoka conquered Kalinga, on the Odisha coast. Then he did something rare for a conqueror: he had his regret carved in stone.",
+    "His son Bindusara pushed into the Deccan. His grandson Ashoka (r. c. 268–232 BCE) inherited an empire covering most of the subcontinent. About eight years into his reign Ashoka conquered Kalinga, on the Odisha coast. Then he did something rare for a conqueror: he had his regret carved in stone.",
     "Ashoka's inscriptions, found from Kandahar to Karnataka, urge 'dhamma': restraint, respect for every sect, care for people and animals, and officials who listen. They are among the earliest readable writings in the subcontinent, in Prakrit, Greek and Aramaic. After Ashoka, the empire slowly broke apart."
   ],
   "regions": [
-    {"r": "ganga", "text": "Pataliputra, on the Ganga, was the capital: a huge city walled with timber that the Greek envoy Megasthenes described with admiration. From here officials, spies and a large army ran the core provinces."},
-    {"r": "northwest", "text": "Gandhara and the Kandahar region passed to the Mauryas under the treaty with Seleucus, and Taxila was a provincial capital. Near Kandahar, Ashoka's edict was carved in Greek and Aramaic for Greek- and Iranian-speaking subjects; at Shahbazgarhi and Mansehra the edicts use the Kharoshthi script."},
-    {"r": "east", "text": "Kalinga was the empire's [[event:kalinga-war|great war]]. Ashoka's own Rock Edict XIII says about 150,000 people were carried off, 100,000 killed and many more died. In Kalinga itself, at Dhauli and Jaugada, that edict is left out; special edicts there tell officials to treat the people fairly."},
-    {"r": "west", "text": "At Girnar near Junagadh, Ashoka's edicts were carved on a great boulder. A later inscription on the same rock says Chandragupta's governor built the Sudarshana lake there, and an officer of Ashoka added its channels."},
-    {"r": "deccan", "text": "Minor edicts in Karnataka and Andhra mark the southern edge of the empire. One at Maski, found in 1915, names the king 'Asoka', which proved that the 'Devanampiya Piyadasi' of the other edicts was Ashoka."},
-    {"r": "south", "text": "The far south stayed independent. Ashoka's edicts name the Cholas, Pandyas, Satiyaputras and Keralaputras (Cheras) as neighbours, and say he arranged medical care for people and animals there."},
-    {"r": "lanka", "text": "Sri Lankan chronicles say Ashoka's son Mahinda brought Buddhism to King Devanampiya Tissa of Anuradhapura, and his daughter Sanghamitta brought a sapling of the Bodhi tree, still venerated there."},
-    {"r": "himalaya", "text": "At Lumbini, in today's Nepal, a pillar records Ashoka's visit to the Buddha's birthplace and a tax cut for the village."}
+    {
+      "r": "ganga",
+      "text": "Pataliputra, on the Ganga, was the capital: a huge city walled with timber that the Greek envoy Megasthenes described with admiration. From here officials, spies and a large army ran the core provinces."
+    },
+    {
+      "r": "northwest",
+      "text": "Gandhara and the Kandahar region passed to the Mauryas under the treaty with Seleucus, and Taxila was a provincial capital. Near Kandahar, Ashoka's edict was carved in Greek and Aramaic for Greek- and Iranian-speaking subjects; at Shahbazgarhi and Mansehra the edicts use the Kharoshthi script."
+    },
+    {
+      "r": "east",
+      "text": "Kalinga was the empire's [[event:kalinga-war|great war]]. Ashoka's own Rock Edict XIII says about 150,000 people were carried off, 100,000 killed and many more died. In Kalinga itself, at Dhauli and Jaugada, that edict is left out; special edicts there tell officials to treat the people fairly."
+    },
+    {
+      "r": "west",
+      "text": "At Girnar near Junagadh, Ashoka's edicts were carved on a great boulder. A later inscription on the same rock says Chandragupta's governor built the Sudarshana lake there, and an officer of Ashoka added its channels."
+    },
+    {
+      "r": "deccan",
+      "text": "Minor edicts in Karnataka and Andhra mark the southern edge of the empire. One at Maski, found in 1915, names the king 'Asoka', which proved that the 'Devanampiya Piyadasi' of the other edicts was Ashoka."
+    },
+    {
+      "r": "south",
+      "text": "The far south stayed independent. Ashoka's edicts name the Cholas, Pandyas, Satiyaputras and Keralaputras (Cheras) as neighbours, and say he arranged medical care for people and animals there."
+    },
+    {
+      "r": "lanka",
+      "text": "Sri Lankan chronicles say Ashoka's son Mahinda brought Buddhism to King Devanampiya Tissa of Anuradhapura, and his daughter Sanghamitta brought a sapling of the Bodhi tree, still venerated there."
+    },
+    {
+      "r": "himalaya",
+      "text": "At Lumbini, in today's Nepal, a pillar records Ashoka's visit to the Buddha's birthplace and a tax cut for the village."
+    }
   ],
   "turningPoints": [
-    {"event": "chandragupta-takes-magadha", "y": -322, "when": "c. 322 BCE", "text": "Chandragupta Maurya takes power in Magadha.", "place": "pataliputra"},
-    {"event": "treaty-with-seleucus", "y": -303, "when": "c. 303 BCE", "text": "A treaty with Seleucus passes lands west of the Indus to the Mauryas; Greek writers say 500 war elephants went west.", "place": "kandahar"},
-    {"event": "ashoka-becomes-king", "y": -268, "when": "c. 268 BCE", "text": "Ashoka becomes king.", "place": "pataliputra"},
-    {"event": "kalinga-war", "y": -261, "when": "c. 261 BCE", "text": "The Kalinga war.", "place": "dhauli"},
-    {"event": "third-buddhist-council", "y": -250, "when": "c. 250 BCE", "text": "A Buddhist council at Pataliputra, according to Theravada tradition; missions go to Sri Lanka and beyond.", "place": "pataliputra"},
-    {"event": "death-of-ashoka", "y": -232, "when": "c. 232 BCE", "text": "Ashoka dies, and the empire begins to weaken."},
-    {"event": "end-of-the-mauryas", "y": -185, "when": "c. 185 BCE", "text": "The last Mauryan king, Brihadratha, is killed by his general Pushyamitra Shunga.", "place": "pataliputra"}
+    {
+      "event": "chandragupta-takes-magadha",
+      "y": -322,
+      "when": "c. 322 BCE",
+      "text": "Chandragupta Maurya takes power in Magadha.",
+      "place": "pataliputra"
+    },
+    {
+      "event": "treaty-with-seleucus",
+      "y": -303,
+      "when": "c. 303 BCE",
+      "text": "A treaty with Seleucus passes lands west of the Indus to the Mauryas; Greek writers say 500 war elephants went west.",
+      "place": "kandahar"
+    },
+    {
+      "event": "ashoka-becomes-king",
+      "y": -268,
+      "when": "c. 268 BCE",
+      "text": "Ashoka becomes king.",
+      "place": "pataliputra"
+    },
+    {
+      "event": "kalinga-war",
+      "y": -261,
+      "when": "c. 261 BCE",
+      "text": "The Kalinga war.",
+      "place": "dhauli"
+    },
+    {
+      "event": "third-buddhist-council",
+      "y": -250,
+      "when": "c. 250 BCE",
+      "text": "A Buddhist council at Pataliputra, according to Theravada tradition; missions go to Sri Lanka and beyond.",
+      "place": "pataliputra"
+    },
+    {
+      "event": "death-of-ashoka",
+      "y": -232,
+      "when": "c. 232 BCE",
+      "text": "Ashoka dies, and the empire begins to weaken."
+    },
+    {
+      "event": "end-of-the-mauryas",
+      "y": -185,
+      "when": "c. 185 BCE",
+      "text": "The last Mauryan king, Brihadratha, is killed by his general Pushyamitra Shunga.",
+      "place": "pataliputra"
+    }
   ],
   "people": [
-    {"name": "Chandragupta Maurya", "when": "r. c. 322\u2013297 BCE", "text": "Founder of the empire. Jain tradition says he gave up the throne and died at Shravanabelagola in Karnataka."},
-    {"name": "Chanakya (Kautilya)", "when": "4th century BCE", "text": "Chandragupta's minister in tradition; the Arthashastra on statecraft is credited to him."},
-    {"name": "Bindusara", "when": "r. c. 297\u2013273 BCE", "text": "Second Mauryan emperor, who extended the empire into the Deccan."},
-    {"name": "Ashoka", "when": "r. c. 268\u2013232 BCE", "text": "Conqueror of Kalinga who turned to dhamma and left the oldest readable royal messages in India."},
-    {"name": "Megasthenes", "when": "c. 300 BCE", "text": "Greek envoy of Seleucus at Pataliputra; his book Indica survives only in quotations."},
-    {"name": "Devanampiya Tissa", "when": "r. c. 247\u2013207 BCE", "text": "King of Anuradhapura who, in Sri Lankan tradition, adopted Buddhism through Mahinda."}
+    {
+      "name": "Chandragupta Maurya",
+      "when": "r. c. 322–297 BCE",
+      "text": "Founder of the empire. Jain tradition says he gave up the throne and died at Shravanabelagola in Karnataka."
+    },
+    {
+      "name": "Chanakya (Kautilya)",
+      "when": "4th century BCE",
+      "text": "Chandragupta's minister in tradition; the Arthashastra on statecraft is credited to him."
+    },
+    {
+      "name": "Bindusara",
+      "when": "r. c. 297–273 BCE",
+      "text": "Second Mauryan emperor, who extended the empire into the Deccan."
+    },
+    {
+      "name": "Ashoka",
+      "when": "r. c. 268–232 BCE",
+      "text": "Conqueror of Kalinga who turned to dhamma and left the oldest readable royal messages in India."
+    },
+    {
+      "name": "Megasthenes",
+      "when": "c. 300 BCE",
+      "text": "Greek envoy of Seleucus at Pataliputra; his book Indica survives only in quotations."
+    },
+    {
+      "name": "Devanampiya Tissa",
+      "when": "r. c. 247–207 BCE",
+      "text": "King of Anuradhapura who, in Sri Lankan tradition, adopted Buddhism through Mahinda."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Ashoka's rock and pillar edicts, in Prakrit (Brahmi and Kharoshthi scripts), Greek and Aramaic. James Prinsep deciphered Brahmi in 1837."},
-    {"label": "evidence", "text": "Greek accounts: Megasthenes' Indica, quoted by later writers such as Strabo and Arrian."},
-    {"label": "debated", "text": "The Arthashastra, credited to Kautilya; many scholars think it reached its final form centuries later."},
-    {"label": "tradition", "text": "Buddhist chronicles: the Ashokavadana and Sri Lanka's Dipavamsa and Mahavamsa, written centuries later."},
-    {"label": "evidence", "text": "Archaeology: the pillared hall at Kumrahar in Patna, timber walls of Pataliputra, and the polished stone pillars."}
+    {
+      "label": "evidence",
+      "text": "Ashoka's rock and pillar edicts, in Prakrit (Brahmi and Kharoshthi scripts), Greek and Aramaic. James Prinsep deciphered Brahmi in 1837."
+    },
+    {
+      "label": "evidence",
+      "text": "Greek accounts: Megasthenes' Indica, quoted by later writers such as Strabo and Arrian."
+    },
+    {
+      "label": "debated",
+      "text": "The Arthashastra, credited to Kautilya; many scholars think it reached its final form centuries later."
+    },
+    {
+      "label": "tradition",
+      "text": "Buddhist chronicles: the Ashokavadana and Sri Lanka's Dipavamsa and Mahavamsa, written centuries later."
+    },
+    {
+      "label": "evidence",
+      "text": "Archaeology: the pillared hall at Kumrahar in Patna, timber walls of Pataliputra, and the polished stone pillars."
+    }
   ],
   "debates": [
     "How tightly Pataliputra really controlled distant provinces.",
@@ -58,28 +162,191 @@
     "Near Kandahar, Ashoka's edicts were carved in Greek and Aramaic, the languages people there could read."
   ],
   "readNext": [
-    {"level": "start", "text": "Charles Allen, Ashoka: The Search for India's Lost Emperor (2012)"},
-    {"level": "deeper", "text": "Nayanjot Lahiri, Ashoka in Ancient India (2015)"},
-    {"level": "deeper", "text": "Romila Thapar, A\u015boka and the Decline of the Mauryas (1961)"},
-    {"level": "primary", "text": "The edicts of Ashoka in English translation, such as Ven. S. Dhammika's free rendering"},
-    {"level": "primary", "text": "Patrick Olivelle, King, Governance, and Law in Ancient India: Kau\u1e6dilya's Artha\u015b\u0101stra (2013)"}
+    {
+      "level": "start",
+      "text": "Charles Allen, Ashoka: The Search for India's Lost Emperor (2012)"
+    },
+    {
+      "level": "deeper",
+      "text": "Nayanjot Lahiri, Ashoka in Ancient India (2015)"
+    },
+    {
+      "level": "deeper",
+      "text": "Romila Thapar, Aśoka and the Decline of the Mauryas (1961)"
+    },
+    {
+      "level": "primary",
+      "text": "The edicts of Ashoka in English translation, such as Ven. S. Dhammika's free rendering"
+    },
+    {
+      "level": "primary",
+      "text": "Patrick Olivelle, King, Governance, and Law in Ancient India: Kauṭilya's Arthaśāstra (2013)"
+    }
   ],
   "goSee": [
-    {"name": "Sanchi (Madhya Pradesh)", "place": "sanchi", "text": "The Great Stupa, begun under Ashoka and enlarged later; a UNESCO site."},
-    {"name": "Dhauli (Odisha)", "place": "dhauli", "text": "Rock edicts near the Kalinga battlefield, with an elephant carved from the rock."},
-    {"name": "Girnar rock, Junagadh (Gujarat)", "place": "girnar", "text": "One boulder with inscriptions of Ashoka, Rudradaman and Skandagupta."},
-    {"name": "Sarnath Museum (Uttar Pradesh)", "place": "sarnath", "text": "The Lion Capital, today India's national emblem."},
-    {"name": "Lumbini (Nepal)", "place": "lumbini", "text": "Ashoka's pillar at the Buddha's birthplace."}
+    {
+      "name": "Sanchi (Madhya Pradesh)",
+      "place": "sanchi",
+      "text": "The Great Stupa, begun under Ashoka and enlarged later; a UNESCO site."
+    },
+    {
+      "name": "Dhauli (Odisha)",
+      "place": "dhauli",
+      "text": "Rock edicts near the Kalinga battlefield, with an elephant carved from the rock."
+    },
+    {
+      "name": "Girnar rock, Junagadh (Gujarat)",
+      "place": "girnar",
+      "text": "One boulder with inscriptions of Ashoka, Rudradaman and Skandagupta."
+    },
+    {
+      "name": "Sarnath Museum (Uttar Pradesh)",
+      "place": "sarnath",
+      "text": "The Lion Capital, today India's national emblem."
+    },
+    {
+      "name": "Lumbini (Nepal)",
+      "place": "lumbini",
+      "text": "Ashoka's pillar at the Buddha's birthplace."
+    }
   ],
-  "places": ["pataliputra", "taxila", "kandahar", "dhauli", "girnar", "sanchi", "sarnath", "lumbini", "maski", "anuradhapura", "ujjain", "shravanabelagola"],
+  "places": [
+    "pataliputra",
+    "taxila",
+    "kandahar",
+    "dhauli",
+    "girnar",
+    "sanchi",
+    "sarnath",
+    "lumbini",
+    "maski",
+    "anuradhapura",
+    "ujjain",
+    "shravanabelagola"
+  ],
   "sources": [
-    {"title": "Maurya Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maurya_Empire"},
-    {"title": "Ashoka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ashoka"},
-    {"title": "Edicts of Ashoka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"},
-    {"title": "Kalinga War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kalinga_War"},
-    {"title": "Kandahar Bilingual Rock Inscription (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kandahar_Bilingual_Rock_Inscription"},
-    {"title": "Junagadh rock inscription of Rudradaman (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman"},
-    {"title": "The inscriptions of Ashoka (Presses de l'Inalco)", "url": "https://books.openedition.org/pressesinalco/25962"},
-    {"title": "Schwartzberg, A Historical Atlas of South Asia (Digital South Asia Library)", "url": "https://dsal.uchicago.edu/reference/schwartzberg/bootstrap_index.html"}
+    {
+      "title": "Maurya Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+    },
+    {
+      "title": "Ashoka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ashoka"
+    },
+    {
+      "title": "Edicts of Ashoka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"
+    },
+    {
+      "title": "Kalinga War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kalinga_War"
+    },
+    {
+      "title": "Kandahar Bilingual Rock Inscription (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kandahar_Bilingual_Rock_Inscription"
+    },
+    {
+      "title": "Junagadh rock inscription of Rudradaman (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman"
+    },
+    {
+      "title": "The inscriptions of Ashoka (Presses de l'Inalco)",
+      "url": "https://books.openedition.org/pressesinalco/25962"
+    },
+    {
+      "title": "Schwartzberg, A Historical Atlas of South Asia (Digital South Asia Library)",
+      "url": "https://dsal.uchicago.edu/reference/schwartzberg/bootstrap_index.html"
+    },
+    {
+      "title": "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961; revised 1997)",
+      "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas"
+    },
+    {
+      "title": "Nayanjot Lahiri, Ashoka in Ancient India (Permanent Black and Harvard University Press, 2015)",
+      "url": "https://openlibrary.org/search?q=Ashoka+in+Ancient+India+Lahiri"
+    },
+    {
+      "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+      "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh"
+    }
+  ],
+  "pages": [
+    {
+      "title": "A new power in Magadha",
+      "when": "c. 345–321 BCE",
+      "body": [
+        "In the middle of the fourth century BCE the strongest kingdom in India was Magadha, ruled from Pataliputra on the Ganga by the Nanda kings. Greek writers who followed Alexander heard that its king commanded 200,000 foot soldiers, 20,000 horsemen, 2,000 chariots and thousands of elephants, and that he was rich but disliked by his people. Indian texts remember the founder, Mahapadma Nanda, as a king of humble birth who uprooted older royal families.",
+        "In 326 BCE Alexander of Macedon crossed the Indus, defeated the Paurava king of the Jhelum country and reached the Beas, where his tired army refused to go further. He turned back and left Greek governors in the Punjab and Sindh, but within a few years most of them had been killed or had left. The Roman-era writer Plutarch later said that a young man called Sandrocottus, Chandragupta, had met Alexander and believed that the Nanda king could easily be overthrown.",
+        "How [[person:chandragupta-maurya|Chandragupta Maurya]] rose to power is told mostly by later tradition. Buddhist chronicles call the Mauryas a family of the warrior class; Jain stories and the Sanskrit play Mudrarakshasa make him the pupil of a sharp Brahmin, [[person:chanakya|Chanakya]], also called Kautilya. In the best-known story, [[event:chandragupta-takes-magadha#step-1|Chanakya vowed to destroy the Nandas]] after being insulted at their court, and trained the boy to be king. These stories were written centuries later, and historians treat their details with care.",
+        "What the Greek and Indian sources agree on is the outline. Chandragupta first gathered forces in [[event:chandragupta-takes-magadha#step-2|the northwest]], where the end of Greek rule left a vacuum, and then turned east. After hard fighting, [[event:chandragupta-takes-magadha#step-3|the Nandas fell]], and in about 322 or 321 BCE he [[event:chandragupta-takes-magadha|took the throne of Magadha]]. The exact year is debated by a few years, because it has to be worked out from Greek dates and later Indian king-lists.",
+        "With Magadha came its rich farmland, its iron, its trade on the Ganga and its army of elephants. For the first time one dynasty could hope to rule from the Ganga plain to the mountains of Afghanistan, and the stage was set for the largest state India had yet seen."
+      ]
+    },
+    {
+      "title": "Chandragupta's empire",
+      "when": "c. 321–297 BCE",
+      "body": [
+        "Chandragupta ruled from [[event:chandragupta-takes-magadha#step-4|Pataliputra]], near today's Patna. [[person:megasthenes|Megasthenes]], a Greek envoy who lived there, described a city stretched along the river for about fifteen kilometres, ringed by a wooden wall with 570 towers and 64 gates, and run by boards of officials who looked after trade, foreigners, births and deaths, and crafts. Excavations at Kumrahar and Bulandi Bagh in Patna have found the wooden palisade and the remains of a pillared hall, which match his account.",
+        "The empire spread [[event:chandragupta-takes-magadha#step-5|from the Indus to Gujarat]]. Our best evidence for the west comes from a later inscription: about 150 CE, the Shaka ruler Rudradaman carved on a rock at Junagadh in Saurashtra that the Sudarshana lake had been built by Pushyagupta, governor for Chandragupta Maurya, and improved under Ashoka. A ruler five centuries later still remembered who had built the dam.",
+        "In the northwest Chandragupta met the Greek king Seleucus, who held Alexander's eastern lands. Seleucus [[event:treaty-with-seleucus#step-1|crossed the Indus]] in about 305 BCE, but the war ended in a settlement. By [[event:treaty-with-seleucus#step-2|its terms]], the Mauryas gained the lands around Kabul, Kandahar and probably Baluchistan, and [[event:treaty-with-seleucus#step-3|five hundred war elephants went west]] to Seleucus, who soon used them in his wars. A marriage alliance may also have been agreed; the sources are vague. [[event:treaty-with-seleucus#step-4|Envoys and gifts]] followed, and Megasthenes came to Pataliputra.",
+        "Megasthenes' book, the Indica, is lost, but parts survive in quotations by later Greek and Roman writers. He wrote of seven classes of people, of farmers left in peace during wars, of royal roads and milestones, and of a king who rarely slept by day for fear of plots. Some details are clearly wrong, such as his claim that Indians did not know writing, so historians use him alongside Indian texts and archaeology.",
+        "Jain tradition gives Chandragupta an unexpected [[event:chandragupta-takes-magadha#step-6|end]]. It says that during a long famine he gave up his throne, went south with the Jain teacher Bhadrabahu to Shravanabelagola in Karnataka, and fasted to death there, as Jain monks sometimes did. A hill at Shravanabelagola is still called Chandragiri after him, though the inscriptions that tell the story are many centuries later."
+      ]
+    },
+    {
+      "title": "Bindusara and the road south",
+      "when": "c. 297–268 BCE",
+      "body": [
+        "Chandragupta's son [[person:bindusara|Bindusara]] ruled for about twenty-five years. Greek writers called him Amitrochates, from the Sanskrit Amitraghata, 'slayer of enemies'. He kept up friendly ties with the Seleucid king Antiochus I, whose envoy Deimachus came to Pataliputra. A Greek anecdote says Bindusara asked Antiochus for sweet wine, dried figs and a philosopher; the reply was that wine and figs could be sent, but Greeks did not sell philosophers.",
+        "How the Mauryas came to rule so much of the Deccan is not clearly recorded. By Ashoka's time their inscriptions stood in Karnataka and Andhra, so the south up to the Pennar river must have been conquered under Chandragupta or Bindusara. The Tibetan historian Taranatha, writing in the seventeenth century, credits Chanakya and Bindusara with defeating the kings of sixteen cities and ruling from the eastern sea to the western sea. Historians take this as a late echo, not as proof.",
+        "Beyond the Mauryan frontier lay the Tamil country. Ashoka's inscriptions later named the Cholas, the Pandyas, the Keralaputras and the Satiyaputras as independent neighbours, along with Tamraparni, Sri Lanka. A Tamil-Brahmi inscription found at Jambai near Villupuram in 1981 names a chief called Satiyaputo Atiyan Neduman Anji, which helped identify the Satiyaputras as the Atiyaman chiefs of the Tamil hills.",
+        "Bindusara governed through princes and high officials in the provinces. Buddhist legends say his son [[person:ashoka|Ashoka]] was sent as [[event:ashoka-becomes-king#step-1|a prince to the provinces]]: first to Ujjain in Avanti, a great city on the trade routes of central India, and then to Taxila in the northwest to calm a revolt against harsh officials. Ashoka's own later edicts confirm that Ujjain and Taxila had princely governors, which fits these stories.",
+        "Bindusara's court also shows the variety of Mauryan religious life. The king is said to have favoured the Ajivikas, an ascetic sect founded by Makkhali Gosala that rivalled Buddhists and Jains, and Brahmin, Jain and Buddhist teachers all found patrons. When Bindusara died, in about 273 BCE, the succession was not peaceful."
+      ]
+    },
+    {
+      "title": "Ashoka comes to the throne",
+      "when": "c. 273–261 BCE",
+      "body": [
+        "Several of Bindusara's sons claimed the throne, and the struggle lasted about four years. Sri Lankan Buddhist chronicles say that Ashoka killed ninety-nine of his brothers. But [[event:ashoka-becomes-king#step-2|the struggle for the throne]] is told in these chronicles to make his later conversion more dramatic, and Ashoka's own fifth rock edict speaks of the households of his brothers and sisters, so some of them were clearly alive. Here the inscription is better evidence than the legend.",
+        "Ashoka's [[event:ashoka-becomes-king#step-3|consecration]] took place in about 268 BCE, and his edicts later counted his years from this date. In them he calls himself Devanampiya Piyadasi, 'beloved of the gods, of gracious looks'; the name Ashoka itself appears in only a few inscriptions, such as the one found at Maski in Karnataka in 1915, which first proved that Piyadasi and Ashoka were the same man.",
+        "At first he seems to have been [[event:ashoka-becomes-king#step-4|a conventional king]], enjoying royal hunts, feasts and the slaughter of animals for the palace kitchens, which his edicts later regret. Buddhist texts, especially the Ashokavadana, paint an even darker picture of [[event:ashoka-becomes-king#step-5|'Chandashoka', Ashoka the fierce]], who built a torture chamber; this is legend meant to contrast with his later goodness, not history.",
+        "The state he inherited was large and well organised. The edicts name provincial centres at Taxila, Ujjain, Tosali in Kalinga and Suvarnagiri in the south, and high officials called mahamatras. The Arthashastra, a manual of statecraft traditionally credited to Kautilya, describes ministers, spies, taxes, prisons, mines and trade in great detail. Scholars now think it was compiled over several centuries and finished well after the Mauryas, so it shows how a kingdom could be run rather than exactly how the Mauryas ran theirs.",
+        "Mauryan rule reached far beyond the Ganga plain. In Bengal, an inscription found at Mahasthan in today's Bangladesh, in the same Brahmi script as Ashoka's edicts, orders officials at Pundranagara to help people in distress with grain and coins. In Kashmir, the twelfth-century chronicle Rajatarangini later claimed that Ashoka founded a city called Srinagari. Eight years after his consecration, Ashoka turned his army against the last great independent kingdom on his eastern flank: Kalinga."
+      ]
+    },
+    {
+      "title": "Kalinga and the turn to dhamma",
+      "when": "c. 261–255 BCE",
+      "body": [
+        "Kalinga, roughly today's Odisha, controlled the coast between the Mahanadi and the Godavari and the sea routes to the east. In about 261 BCE Ashoka attacked it. [[event:kalinga-war#step-1|The war]] was terrible. In his thirteenth rock edict Ashoka himself says that 150,000 people were carried away as captives, 100,000 were killed and many times that number died, and that soldiers, Brahmins, ascetics and ordinary families all suffered.",
+        "What makes the [[event:kalinga-war|Kalinga war]] unique is what the king said afterwards. The same edict records his [[event:kalinga-war#step-2|remorse]]: the conquest of a free country, with its killing, deaths and deportations, caused him deep sorrow and regret, and he now felt that even a hundredth or a thousandth part of that suffering would be too much. No other ruler of the ancient world is known to have carved such words for his subjects to read.",
+        "He also declared a new policy: [[event:kalinga-war#step-3|conquest by dhamma]], moral law, instead of conquest by arms. Dhamma, in Ashoka's sense, meant obedience to parents, respect for teachers, kindness to servants and slaves, generosity to Brahmins and ascetics of every sect, honesty, and restraint in speech so that no one praised his own sect by insulting another. The edicts do not ask people to become Buddhists.",
+        "Ashoka himself, though, [[event:kalinga-war#step-4|became a Buddhist]]. In a minor rock edict he says that he had been a lay follower for more than two and a half years without much effort, and then for more than a year had drawn close to the Buddhist order and made strong progress. He went on pilgrimage to the places of the Buddha's life, and in the twentieth year of his reign visited Lumbini, where his pillar still stands, and reduced the village's taxes.",
+        "In Kalinga itself the message was practical. At [[event:kalinga-war#step-5|Dhauli near Bhubaneswar and Jaugada near Ganjam]], the rock edicts leave out the thirteenth edict about the war and add two special ones addressed to the officials of Tosali and Samapa. They tell them that 'all men are my children', that people must not be imprisoned or tortured without cause, and that the forest peoples on the frontier should not fear the king. Kalinga stayed [[event:kalinga-war#step-6|a Mauryan province]], and an elephant carved from the rock still watches over the edicts at Dhauli."
+      ]
+    },
+    {
+      "title": "Words on stone and missions abroad",
+      "when": "c. 257–240 BCE",
+      "body": [
+        "Ashoka spoke to his people through inscriptions: fourteen major rock edicts, minor rock edicts, and edicts on polished sandstone pillars crowned with animals. They have been found from Kandahar in Afghanistan to Karnataka, from Girnar in Gujarat to Dhauli in Odisha, and in Nepal. Most are in Prakrit written in Brahmi; in the northwest, at Shahbazgarhi and Mansehra, they use the Kharoshthi script, and at Kandahar Ashoka's words were put into Greek and Aramaic for the local people.",
+        "The edicts describe a busy, caring state. From his thirteenth year Ashoka appointed dhamma-mahamatras, officers of dhamma who looked after people of all sects, prisoners, the old and the poor. He had wells dug and shade trees planted along roads, built rest houses, and arranged medical care for people and animals, growing medicinal plants where they were lacking, in his own lands and among his neighbours, the Tamil kingdoms, Sri Lanka and the Greek king Antiochus II and his neighbours.",
+        "Ashoka respected other faiths. In the Barabar hills near Gaya he gave caves to the Ajivikas, with inscriptions recording the gifts. But he also wanted a united Buddhist order. His so-called schism edict, at Sarnath, Sanchi and Allahabad, orders that monks or nuns who split the community be expelled. The Sri Lankan chronicles add that he called [[event:third-buddhist-council|a great council at Pataliputra]], led by [[event:third-buddhist-council#step-2|Moggaliputta Tissa]], to settle disputes. [[event:third-buddhist-council#step-4|Ashoka's own edicts]] never mention this council, so historians treat it as tradition.",
+        "According to the same chronicles, [[event:third-buddhist-council#step-5|missions]] went out after the council: to Kashmir and Gandhara, to Vanavasi in Karnataka, to Maharashtra and the western coast, to the Himalaya and to Suvarnabhumi in Southeast Asia. The most important went to Sri Lanka. [[event:third-buddhist-council#step-6|Ashoka's son Mahinda]] met King [[person:devanampiya-tissa|Devanampiya Tissa]] near Anuradhapura and converted him, and Ashoka's daughter Sanghamitta later brought a cutting of the Bodhi tree, which Sri Lankans believe still grows at Anuradhapura.",
+        "How do we know all this? For two thousand years the Brahmi script was forgotten, and no one could read the edicts. In 1837 James Prinsep, working with copies made by many people, deciphered it, and the voice of Ashoka was heard again. In 1947 independent India put the wheel from his lion capital at Sarnath at the centre of its flag, and in 1950 it adopted the lion capital itself as the national emblem."
+      ]
+    },
+    {
+      "title": "After Ashoka: an empire comes apart",
+      "when": "c. 240–185 BCE",
+      "body": [
+        "[[event:death-of-ashoka#step-1|The last dated words]] of Ashoka come from his seventh pillar edict, in the twenty-seventh year of his reign, a long summary of what he had done for dhamma. Legends later told of [[event:death-of-ashoka#step-2|an old and lonely king]] whose ministers stopped his gifts to the Buddhist order, until he had only half an amalaka fruit left to give. These are stories, not records, but they suggest that his generosity had become a burden on the treasury.",
+        "Ashoka [[event:death-of-ashoka|died in about 232 BCE]]. [[event:death-of-ashoka#step-4|Who came next]] is unclear, because the Puranas, Buddhist texts and Jain texts give different lists. His grandson Dasharatha is certain: he gave caves in the Nagarjuni hills to the Ajivikas, with inscriptions in his name. Jain tradition praises another grandson, Samprati, as a great patron of Jainism; Buddhist stories tell of Kunala, a son blinded through palace intrigue. The empire may have been divided between branches of the family.",
+        "[[event:death-of-ashoka#step-5|The provinces drifted away]]. In the northwest, Greek kings from Bactria crossed the Hindu Kush in the early second century BCE and began to rule parts of the Kabul valley and the Punjab. Kalinga regained its freedom and later rose to power under Kharavela. In the Deccan, the Satavahanas, who began as local rulers under the Mauryas, would soon build a kingdom of their own.",
+        "[[event:end-of-the-mauryas|The end]] came at Pataliputra in about 185 BCE. The seventh-century poet Bana tells how [[event:end-of-the-mauryas#step-1|the general Pushyamitra]] killed the last Mauryan king, [[person:brihadratha|Brihadratha]], [[event:end-of-the-mauryas#step-2|while the king was reviewing the army]]. [[person:pushyamitra-shunga|Pushyamitra]] founded [[event:end-of-the-mauryas#step-3|the Shunga dynasty]]. Later Buddhist texts accuse him of persecuting monks; [[event:end-of-the-mauryas#step-4|how much truth those stories hold]] is debated, since Buddhist sites such as Sanchi and Bharhut continued to grow under Shunga rule.",
+        "The Mauryas lasted about 140 years, but they left a lasting idea: that most of the subcontinent could be governed as one state, with roads, officials and laws reaching from the Hindu Kush to the Deccan. Ashoka left something rarer, the words of a king who regretted his war, spoke of the welfare of all beings and asked his officials to treat people as his children. The next chapter shows what replaced the empire: many kingdoms, and many roads."
+      ]
+    }
   ]
 }

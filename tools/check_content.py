@@ -271,6 +271,25 @@ if os.path.exists(os.path.join(ROOT, 'data/polity_names.json')):
         n = sum(1 for v in names.values() if not v.get(lang))
         if n:
             warnings.append(f'polity_names.json: {n} of {len(names)} map names have no {lang} name yet (English is shown)')
+    # dynasties.json 'map' lists the map polities a dynasty appears as; where a map name carries
+    # 'dyn', it must read the same as that dynasty (without a trailing bracket) in every language.
+    dyns = {d['n']: d for d in load('data/dynasties.json')['dynasties']}
+    for d in dyns.values():
+        for m in d.get('map', []):
+            if m not in names:
+                errors.append(f"dynasties.json: {d['n']} lists map name {m!r}, which is not in polity_names.json")
+    strip_br = lambda s: re.sub(r'\s*\([^()]*\)\s*$', '', s or '')
+    for key, v in names.items():
+        if not v.get('dyn'):
+            continue
+        d = dyns.get(v['dyn'])
+        if not d or key not in d.get('map', []):
+            errors.append(f"polity_names.json: {key} names dynasty {v['dyn']!r}, which does not list it under 'map'")
+            continue
+        for lang in ['en'] + LANGS:
+            want = strip_br(d['n'] if lang == 'en' else d.get('names', {}).get(lang))
+            if want and v.get(lang) != want:
+                errors.append(f"polity_names.json: {key} ({lang}) reads {v.get(lang)!r} but dynasty {d['n']!r} reads {want!r}")
 
 # No links to Google Translate anywhere (translations live in the app itself).
 for folder in ['assets/js', 'assets/css', 'content', 'data']:
@@ -325,6 +344,12 @@ if os.path.exists(os.path.join(ROOT, 'content/i18n/glossary.json')):
         n = sum(1 for tr in terms.values() if not tr.get(lang))
         if n:
             warnings.append(f'glossary.json: {n} of {len(terms)} terms have no {lang} word yet')
+    # Glossary taps: a term with a definition needs it in English and every language.
+    for term, tr in terms.items():
+        if 'def' in tr:
+            for lang in ['en'] + LANGS:
+                if not (tr['def'] or {}).get(lang):
+                    errors.append(f'glossary.json: "{term}" has a definition but none in {lang}')
 
 en = load('content/i18n/en.json')
 en_keys = keys(en)
@@ -374,6 +399,69 @@ for st in load('data/states.json')['states']:
 built = {k: v for k, v in build_states.build().items()}
 if load('data/state_rulers.json').get('points') != built:
     errors.append('data/state_rulers.json is out of date: run python3 tools/build_states.py')
+
+# People pages (content/people/index.json) must match the chapters and events they come from.
+import build_people
+if not os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
+    errors.append('content/people/index.json is missing: run python3 tools/build_people.py')
+elif load('content/people/index.json').get('people') != build_people.build():
+    errors.append('content/people/index.json is out of date: run python3 tools/build_people.py')
+
+# Chapter story pages ("pages"): 5 to 10 pages in all is the aim; every link must point somewhere real.
+LINK = re.compile(r'\[\[(event|person):([a-z0-9-]+)(?:#([a-z0-9-]+))?\|[^\]]+\]\]')
+PARTS = {'background', 'story', 'people', 'aftermath', 'across', 'how'}
+person_ids = set()
+if os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
+    person_ids = {x['id'] for x in load('content/people/index.json').get('people', [])}
+pages_done = 0
+for cid in index:
+    ch = load(f'content/chapters/{cid}.json')
+    pages = ch.get('pages') or []
+    if not pages:
+        continue
+    pages_done += 1
+    total_words = 0
+    for i, pg in enumerate(pages, 1):
+        where = f'{cid}.json page {i}'
+        if not pg.get('title') or not isinstance(pg.get('body'), list) or not pg['body']:
+            errors.append(f'{where}: needs a "title" and a non-empty "body" list')
+            continue
+        w = sum(len(re.sub(LINK, lambda m: m.group(0).split('|', 1)[1], b).split()) for b in pg['body'])
+        total_words += w
+        if w < 300:
+            warnings.append(f'{where}: only {w} words (aim for 400–650)')
+        for b in pg['body']:
+            for kind, target, part in LINK.findall(b):
+                if kind == 'person':
+                    if person_ids and target not in person_ids:
+                        errors.append(f'{where}: unknown person {target!r}')
+                    continue
+                path = os.path.join(ROOT, 'content/events', f'{target}.json')
+                if not os.path.exists(path):
+                    errors.append(f'{where}: unknown event {target!r}')
+                    continue
+                if part:
+                    if part.startswith('step-'):
+                        n = int(part[5:]) if part[5:].isdigit() else 0
+                        steps = len(load(f'content/events/{target}.json').get('story', []))
+                        if not 1 <= n <= steps:
+                            errors.append(f'{where}: {target}#{part} but that event has {steps} story parts')
+                    elif part not in PARTS:
+                        errors.append(f'{where}: unknown part #{part} (use step-N or one of {sorted(PARTS)})')
+    if not 5 <= len(pages) + 3 <= 12:
+        warnings.append(f'{cid}.json: {len(pages)} story pages; with the 3 fixed pages that is {len(pages) + 3} pages (aim for 8–11)')
+    linked = {t for pg in pages for b in pg.get('body', []) for k, t, _ in LINK.findall(b) if k == 'event'}
+    missing = [e['id'] for e in ev_index if e.get('chapter') == cid and e['id'] not in linked]
+    if missing:
+        warnings.append(f'{cid}.json: story pages do not link these chapter events yet: {", ".join(missing)}')
+    for lang in ['hi', 'kn', 'ta', 'te', 'ml']:
+        tpath = os.path.join(ROOT, 'content/i18n', lang, 'chapters', f'{cid}.json')
+        tr_pages = load(f'content/i18n/{lang}/chapters/{cid}.json').get('pages') if os.path.exists(tpath) else None
+        if not tr_pages:
+            warnings.append(f'{lang}: {cid} story pages not translated yet')
+        elif len(tr_pages) != len(pages) or any(len(a.get('body', [])) != len(b.get('body', [])) for a, b in zip(tr_pages, pages)):
+            errors.append(f'{lang}/chapters/{cid}.json: "pages" must have the same pages and paragraphs as English')
+print(f'story pages written for {pages_done} of {len(index)} chapters')
 
 for w in warnings:
     print('warning:', w)

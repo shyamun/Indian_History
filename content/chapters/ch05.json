@@ -4,7 +4,7 @@
   "from": 750,
   "to": 999,
   "approx": true,
-  "span": "c. 750\u20131000",
+  "span": "c. 750–1000",
   "title": "The contest for Kannauj",
   "oneLine": "Three great powers fought for the Ganga plain, the Cholas rose again in the south, and Indian ideas spread across the seas.",
   "summary": "For two centuries, the Palas of Bengal, the Gurjara-Pratiharas of the west and the Rashtrakutas of the Deccan fought over Kannauj, the symbol of power in the north. The Palas supported great Buddhist monasteries, the Rashtrakutas carved the Kailasa temple at Ellora, and the Pratiharas guarded the northwest. In the south, the Cholas revived from about 848. The Hindu Shahis ruled Kabul and Gandhara. Across the sea, Java and Srivijaya raised great Buddhist and Hindu monuments.",
@@ -14,38 +14,142 @@
     "In the south, Vijayalaya Chola captured Thanjavur around 848, beginning the rise of the Chola empire. In the northwest, the Hindu Shahis replaced the Turk Shahis at Kabul. Merchant guilds, temple towns and sea trade linked India with Southeast Asia, the Gulf and China."
   ],
   "regions": [
-    {"r": "east", "text": "The Pala dynasty began when Gopala was chosen king around 750 to end years of disorder. Dharmapala and Devapala extended Pala power as far as Kannauj for a time, and founded the monastery of Vikramashila."},
-    {"r": "west", "text": "The Gurjara-Pratiharas, from Rajasthan, held Kannauj for long stretches; under Mihira Bhoja (c. 836\u2013885) they ruled much of the north. Arab travellers described their kingdom as strong and hostile to the Arab rulers of Sindh."},
-    {"r": "deccan", "text": "The Rashtrakutas overthrew the Chalukyas around 753 and raided far north and south from their capital, later Manyakheta. Krishna I had the Kailasa temple at Ellora carved; Amoghavarsha I is linked with the Kavirajamarga, an early work on Kannada poetry."},
-    {"r": "south", "text": "Vijayalaya took Thanjavur around 848, and his successors defeated the Pallavas and Pandyas. In 949 the Rashtrakutas beat the Cholas at Takkolam, but the Cholas recovered within a generation."},
-    {"r": "northwest", "text": "The Hindu Shahis ruled Kabul and Gandhara from about 822, later moving their capital to Udabhandapura (Hund) on the Indus. Arab dynasties ruled Sindh and Multan."},
-    {"r": "himalaya", "text": "In Kashmir, the Utpala dynasty (855\u2013939) is remembered for the engineer Suyya, who drained marshes and tamed the Jhelum's floods."},
-    {"r": "lanka", "text": "Anuradhapura was attacked by Pandya and later Chola armies, and Sri Lankan kings joined southern Indian alliances."},
-    {"r": "seasia", "text": "The Shailendras of Java built Borobudur around 800, and Srivijaya controlled the Straits of Malacca. A Pala copper plate records villages granted to a monastery at Nalanda built by a Shailendra king."},
-    {"r": "tibetchina", "text": "Indian teachers such as Shantarakshita and Padmasambhava had helped found Tibetan Buddhism in the late 700s; the Tibetan empire broke apart in the 840s."}
+    {
+      "r": "east",
+      "text": "The Pala dynasty began when Gopala was chosen king around 750 to end years of disorder. Dharmapala and Devapala extended Pala power as far as Kannauj for a time, and founded the monastery of Vikramashila."
+    },
+    {
+      "r": "west",
+      "text": "The Gurjara-Pratiharas, from Rajasthan, held Kannauj for long stretches; under Mihira Bhoja (c. 836–885) they ruled much of the north. Arab travellers described their kingdom as strong and hostile to the Arab rulers of Sindh."
+    },
+    {
+      "r": "deccan",
+      "text": "The Rashtrakutas overthrew the Chalukyas around 753 and raided far north and south from their capital, later Manyakheta. Krishna I had the Kailasa temple at Ellora carved; Amoghavarsha I is linked with the Kavirajamarga, an early work on Kannada poetry."
+    },
+    {
+      "r": "south",
+      "text": "Vijayalaya took Thanjavur around 848, and his successors defeated the Pallavas and Pandyas. In 949 the Rashtrakutas beat the Cholas at Takkolam, but the Cholas recovered within a generation."
+    },
+    {
+      "r": "northwest",
+      "text": "The Hindu Shahis ruled Kabul and Gandhara from about 822, later moving their capital to Udabhandapura (Hund) on the Indus. Arab dynasties ruled Sindh and Multan."
+    },
+    {
+      "r": "himalaya",
+      "text": "In Kashmir, the Utpala dynasty (855–939) is remembered for the engineer Suyya, who drained marshes and tamed the Jhelum's floods."
+    },
+    {
+      "r": "lanka",
+      "text": "Anuradhapura was attacked by Pandya and later Chola armies, and Sri Lankan kings joined southern Indian alliances."
+    },
+    {
+      "r": "seasia",
+      "text": "The Shailendras of Java built Borobudur around 800, and Srivijaya controlled the Straits of Malacca. A Pala copper plate records villages granted to a monastery at Nalanda built by a Shailendra king."
+    },
+    {
+      "r": "tibetchina",
+      "text": "Indian teachers such as Shantarakshita and Padmasambhava had helped found Tibetan Buddhism in the late 700s; the Tibetan empire broke apart in the 840s."
+    }
   ],
   "turningPoints": [
-    {"event": "gopala-and-the-palas", "y": 750, "when": "c. 750", "text": "Gopala becomes the first Pala king."},
-    {"event": "rise-of-the-rashtrakutas", "y": 753, "when": "c. 753", "text": "The Rashtrakuta Dantidurga overthrows the Chalukyas."},
-    {"event": "kailasa-temple-ellora", "y": 770, "when": "c. 760s\u2013780s", "text": "The Kailasa temple at Ellora is carved.", "place": "ellora"},
-    {"event": "borobudur", "y": 800, "when": "c. 800", "text": "Borobudur, a Buddhist monument in a tradition that came from India, is built in Java."},
-    {"event": "mihira-bhoja", "y": 836, "when": "c. 836", "text": "Mihira Bhoja becomes Pratihara king and rules much of the north.", "place": "kannauj"},
-    {"event": "vijayalaya-takes-thanjavur", "y": 848, "when": "c. 848", "text": "Vijayalaya Chola takes Thanjavur.", "place": "thanjavur"},
-    {"event": "battle-of-takkolam", "y": 949, "when": "949", "text": "Battle of Takkolam: the Rashtrakutas defeat the Cholas."},
-    {"event": "rajaraja-becomes-king", "y": 985, "when": "985", "text": "Rajaraja I becomes Chola king.", "place": "thanjavur"}
+    {
+      "event": "gopala-and-the-palas",
+      "y": 750,
+      "when": "c. 750",
+      "text": "Gopala becomes the first Pala king."
+    },
+    {
+      "event": "rise-of-the-rashtrakutas",
+      "y": 753,
+      "when": "c. 753",
+      "text": "The Rashtrakuta Dantidurga overthrows the Chalukyas."
+    },
+    {
+      "event": "kailasa-temple-ellora",
+      "y": 770,
+      "when": "c. 760s–780s",
+      "text": "The Kailasa temple at Ellora is carved.",
+      "place": "ellora"
+    },
+    {
+      "event": "borobudur",
+      "y": 800,
+      "when": "c. 800",
+      "text": "Borobudur, a Buddhist monument in a tradition that came from India, is built in Java."
+    },
+    {
+      "event": "mihira-bhoja",
+      "y": 836,
+      "when": "c. 836",
+      "text": "Mihira Bhoja becomes Pratihara king and rules much of the north.",
+      "place": "kannauj"
+    },
+    {
+      "event": "vijayalaya-takes-thanjavur",
+      "y": 848,
+      "when": "c. 848",
+      "text": "Vijayalaya Chola takes Thanjavur.",
+      "place": "thanjavur"
+    },
+    {
+      "event": "battle-of-takkolam",
+      "y": 949,
+      "when": "949",
+      "text": "Battle of Takkolam: the Rashtrakutas defeat the Cholas."
+    },
+    {
+      "event": "rajaraja-becomes-king",
+      "y": 985,
+      "when": "985",
+      "text": "Rajaraja I becomes Chola king.",
+      "place": "thanjavur"
+    }
   ],
   "people": [
-    {"name": "Dharmapala", "when": "r. c. 770\u2013810", "text": "Pala king who founded Vikramashila and briefly controlled Kannauj."},
-    {"name": "Mihira Bhoja", "when": "r. c. 836\u2013885", "text": "Gurjara-Pratihara king at the height of their power."},
-    {"name": "Amoghavarsha I", "when": "r. c. 814\u2013878", "text": "Rashtrakuta king and patron of Kannada and Jain learning."},
-    {"name": "Adi Shankara", "when": "c. 8th century (dates debated)", "text": "Philosopher of Advaita Vedanta; tradition credits him with founding monastic centres in four corners of India."},
-    {"name": "Suyya", "when": "9th century", "text": "Kashmiri engineer who controlled the Jhelum's floods."},
-    {"name": "Vijayalaya Chola", "when": "r. c. 848\u2013871", "text": "Founder of the medieval Chola line."}
+    {
+      "name": "Dharmapala",
+      "when": "r. c. 770–810",
+      "text": "Pala king who founded Vikramashila and briefly controlled Kannauj."
+    },
+    {
+      "name": "Mihira Bhoja",
+      "when": "r. c. 836–885",
+      "text": "Gurjara-Pratihara king at the height of their power."
+    },
+    {
+      "name": "Amoghavarsha I",
+      "when": "r. c. 814–878",
+      "text": "Rashtrakuta king and patron of Kannada and Jain learning."
+    },
+    {
+      "name": "Adi Shankara",
+      "when": "c. 8th century (dates debated)",
+      "text": "Philosopher of Advaita Vedanta; tradition credits him with founding monastic centres in four corners of India."
+    },
+    {
+      "name": "Suyya",
+      "when": "9th century",
+      "text": "Kashmiri engineer who controlled the Jhelum's floods."
+    },
+    {
+      "name": "Vijayalaya Chola",
+      "when": "r. c. 848–871",
+      "text": "Founder of the medieval Chola line."
+    }
   ],
   "howWeKnow": [
-    {"label": "evidence", "text": "Copper-plate grants and temple inscriptions of all three powers, which often exaggerate their victories."},
-    {"label": "evidence", "text": "Arab travellers and geographers, such as the merchant Sulaiman (851) and al-Masudi."},
-    {"label": "tradition", "text": "Kalhana's Rajatarangini for Kashmir, and Tibetan histories for the Pala monasteries."}
+    {
+      "label": "evidence",
+      "text": "Copper-plate grants and temple inscriptions of all three powers, which often exaggerate their victories."
+    },
+    {
+      "label": "evidence",
+      "text": "Arab travellers and geographers, such as the merchant Sulaiman (851) and al-Masudi."
+    },
+    {
+      "label": "tradition",
+      "text": "Kalhana's Rajatarangini for Kashmir, and Tibetan histories for the Pala monasteries."
+    }
   ],
   "debates": [
     "Who held Kannauj when: many victories claimed in inscriptions contradict each other.",
@@ -57,25 +161,188 @@
     "Arab writers such as Sulaiman the Merchant (851) and al-Masudi described the Rashtrakuta kingdom, which they called the land of the Balhara."
   ],
   "readNext": [
-    {"level": "start", "text": "John Keay, India: A History (2000)"},
-    {"level": "deeper", "text": "K. A. Nilakanta Sastri, A History of South India (1955)"},
-    {"level": "deeper", "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"},
-    {"level": "primary", "text": "Kalhana, Rajatarangini, translated by M. A. Stein (1900)"}
+    {
+      "level": "start",
+      "text": "John Keay, India: A History (2000)"
+    },
+    {
+      "level": "deeper",
+      "text": "K. A. Nilakanta Sastri, A History of South India (1955)"
+    },
+    {
+      "level": "deeper",
+      "text": "Upinder Singh, A History of Ancient and Early Medieval India (2008)"
+    },
+    {
+      "level": "primary",
+      "text": "Kalhana, Rajatarangini, translated by M. A. Stein (1900)"
+    }
   ],
   "goSee": [
-    {"name": "Kailasa temple, Ellora (Maharashtra)", "place": "ellora", "text": "A whole temple cut downward from one rock; Ellora is a UNESCO site."},
-    {"name": "Vikramashila (Bihar)", "place": "vikramashila", "text": "Ruins of the Pala monastery-university."},
-    {"name": "Somapura Mahavihara, Paharpur (Bangladesh)", "place": "paharpur", "text": "A great Pala monastery; a UNESCO site."},
-    {"name": "Avantipora (Kashmir)", "place": "avantipora", "text": "Ruins of 9th-century temples of the Utpala kings."}
+    {
+      "name": "Kailasa temple, Ellora (Maharashtra)",
+      "place": "ellora",
+      "text": "A whole temple cut downward from one rock; Ellora is a UNESCO site."
+    },
+    {
+      "name": "Vikramashila (Bihar)",
+      "place": "vikramashila",
+      "text": "Ruins of the Pala monastery-university."
+    },
+    {
+      "name": "Somapura Mahavihara, Paharpur (Bangladesh)",
+      "place": "paharpur",
+      "text": "A great Pala monastery; a UNESCO site."
+    },
+    {
+      "name": "Avantipora (Kashmir)",
+      "place": "avantipora",
+      "text": "Ruins of 9th-century temples of the Utpala kings."
+    }
   ],
-  "places": ["kannauj", "ellora", "manyakheta", "vikramashila", "paharpur", "nalanda", "thanjavur", "kabul", "hund", "multan", "srinagar", "avantipora", "anuradhapura"],
+  "places": [
+    "kannauj",
+    "ellora",
+    "manyakheta",
+    "vikramashila",
+    "paharpur",
+    "nalanda",
+    "thanjavur",
+    "kabul",
+    "hund",
+    "multan",
+    "srinagar",
+    "avantipora",
+    "anuradhapura"
+  ],
   "sources": [
-    {"title": "Tripartite Struggle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"},
-    {"title": "Pala Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pala_Empire"},
-    {"title": "Gurjara-Pratihara dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"},
-    {"title": "Rashtrakuta dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"},
-    {"title": "Kailasa temple, Ellora (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"},
-    {"title": "Hindu Shahis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"},
-    {"title": "Chola dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chola_dynasty"}
+    {
+      "title": "Tripartite Struggle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+    },
+    {
+      "title": "Pala Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+    },
+    {
+      "title": "Gurjara-Pratihara dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+    },
+    {
+      "title": "Rashtrakuta dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+    },
+    {
+      "title": "Kailasa temple, Ellora (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"
+    },
+    {
+      "title": "Hindu Shahis (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+    },
+    {
+      "title": "Chola dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chola_dynasty"
+    },
+    {
+      "title": "A. S. Altekar, The Rashtrakutas and Their Times (Oriental Book Agency, 1934)",
+      "url": "https://openlibrary.org/search?q=The+Rashtrakutas+and+Their+Times+Altekar"
+    },
+    {
+      "title": "B. N. Puri, The History of the Gurjara-Pratiharas (1957)",
+      "url": "https://openlibrary.org/search?q=The+History+of+the+Gurjara-Pratiharas+Puri"
+    },
+    {
+      "title": "Susan L. Huntington, The Pala-Sena Schools of Sculpture (Brill, 1984)",
+      "url": "https://openlibrary.org/search?q=Pala-Sena+Schools+of+Sculpture+Huntington"
+    },
+    {
+      "title": "John N. Miksic, Borobudur: Golden Tales of the Buddhas (Periplus, 1990)",
+      "url": "https://openlibrary.org/search?q=Borobudur+Golden+Tales+of+the+Buddhas+Miksic"
+    }
+  ],
+  "pages": [
+    {
+      "title": "The Palas of Bengal",
+      "when": "c. 750–850",
+      "body": [
+        "In the middle of the eighth century Bengal had no stable ruler. Later records describe the time as matsyanyaya, the law of the fish, when the big fish eat the small. According to the Khalimpur copper plate of his son, [[event:gopala-and-the-palas#step-1|the leading men, or perhaps the people, chose Gopala as king]] to end the chaos. It is one of the very few cases in Indian history of a king said to have been chosen rather than born to the throne or winning it by conquest.",
+        "[[event:gopala-and-the-palas#step-2|A legend told in Tibet]], recorded centuries later by the historian [[person:taranatha|Taranatha]], says that each king the people chose was killed at night by a wicked queen, until [[person:gopala|Gopala]] killed her with a club given to him by a goddess. Little is known of [[event:gopala-and-the-palas#step-3|how Gopala built his kingdom]], but by his death it covered much of Bengal and perhaps Magadha.",
+        "His son [[person:dharmapala|Dharmapala]] (c. 770–810) made the Palas a great power and [[event:gopala-and-the-palas#step-5|joined the contest for Kannauj]]. His copper plate says he installed a king named Chakrayudha at Kannauj with the approval of kings from Bhoja, Matsya, Kuru, Yadu, Avanti, Gandhara and other lands across the north. He founded the monastery of Vikramashila on the Ganga in Bihar, and the huge Somapura monastery at Paharpur, in today's Bangladesh, was his work too.",
+        "Under his son [[person:devapala|Devapala]] (c. 810–850) Pala power reached its height; his inscriptions claim victories over Kamarupa, Odisha, the Hunas and the Dravidas, though how much of this was real conquest is debated. [[event:gopala-and-the-palas#step-6|A copper plate found at Nalanda]] records that Devapala, at the request of Balaputradeva, a king of the Shailendra family of Sumatra and Java, granted five villages to support a monastery that Balaputradeva had built at Nalanda for monks from all directions.",
+        "The Palas were Buddhists, and they were the last great royal patrons of Buddhism in India. Under them Nalanda, Vikramashila and Odantapuri flourished, and Vajrayana Buddhism, with its tantric rituals, spread from Bengal and Bihar. Pala artists made fine images in black stone and bronze, and palm-leaf manuscripts with small, bright paintings. [[event:gopala-and-the-palas#step-4|Teachers trained in these monasteries went to Tibet]], among them, in the eleventh century, the great scholar [[person:atisha-dipankara-shrijnana|Atisha Dipankara Shrijnana]] of Vikramashila. Read more in [[event:gopala-and-the-palas|Gopala and the Palas]]."
+      ]
+    },
+    {
+      "title": "The Rashtrakutas and the Kailasa temple",
+      "when": "c. 740–800",
+      "body": [
+        "In the Deccan, the Rashtrakutas had been vassals of the Chalukyas of Badami. In the 740s their chief, [[person:dantidurga|Dantidurga]], [[event:rise-of-the-rashtrakutas#step-1|built up his own power]] across the northern Deccan; an inscription he left in a cave at Ellora lists his victories. A later grant claims that he [[event:rise-of-the-rashtrakutas#step-2|performed the golden-womb ceremony at Ujjain]], passing through a golden vessel to be reborn as a great king, while the king of the Gurjaras and other rulers served as his doorkeepers.",
+        "Around 753 he [[event:rise-of-the-rashtrakutas#step-3|defeated his overlord]], the Chalukya king [[person:kirtivarman-ii|Kirtivarman II]], and took his place. He made [[event:rise-of-the-rashtrakutas#step-4|an alliance with the Pallavas]], whose king Nandivarman II seems to have married a Rashtrakuta princess. Dantidurga died without a son, and his uncle [[person:krishna-i|Krishna I]] [[event:rise-of-the-rashtrakutas#step-5|completed the conquest]] of the Chalukya lands.",
+        "The Rashtrakutas [[event:rise-of-the-rashtrakutas#step-6|ruled through chiefs]] who held land in return for service and loyalty, a system that made them strong in war but liable to break apart. Their later capital was Manyakheta, today's Malkhed in Karnataka. Their kings [[event:rise-of-the-rashtrakutas#step-7|struck north and south]]: Dhruva and [[person:govinda-iii|Govinda III]] marched into the Ganga plain and defeated both the Pratiharas and the Palas, and Govinda claimed to have watered his horses in Himalayan streams. Read more in [[event:rise-of-the-rashtrakutas|the rise of the Rashtrakutas]].",
+        "Krishna I is remembered above all for one building. At Ellora, monks and carvers had for more than a century been cutting Buddhist, Hindu and later Jain caves into a long basalt cliff. There [[event:kailasa-temple-ellora#step-1|the builders chose a slope of rock]] and cut three deep trenches into it, leaving a huge block standing free. Then [[event:kailasa-temple-ellora#step-2|they carved from the top down]], shaping first the tower, then the walls, halls and pillars, and last the base. Nothing could be added afterwards; a mistake could not be replaced.",
+        "[[event:kailasa-temple-ellora#step-3|What they made]] is a complete temple to Shiva, as tall as a multi-storey building, with a shrine for the bull Nandi, two great pillars, life-size elephants and panels such as Ravana shaking Mount Kailasa; some 150,000 to 200,000 tonnes of rock were removed. A copper plate of 812 issued by [[person:karkaraja|Karkaraja]], a member of the family, says that Krishna I had it made, that [[event:kailasa-temple-ellora#step-4|the gods flying overhead]] wondered whether it was the work of men, and that its architect asked himself how he had done it.",
+        "The Kailasa follows [[event:kailasa-temple-ellora#step-5|the southern style of temple]], like the temples of Kanchi and Pattadakal, though it stands in the Deccan. It shows how ideas moved between kingdoms that fought each other. Read more in [[event:kailasa-temple-ellora|the Kailasa temple at Ellora]]."
+      ]
+    },
+    {
+      "title": "The contest for Kannauj",
+      "when": "c. 780–916",
+      "body": [
+        "For more than a century three powers fought for Kannauj, Harsha's old capital and the symbol of rule over the north: the Palas of Bengal, the Gurjara-Pratiharas of Rajasthan and Malwa, and the Rashtrakutas of the Deccan. Historians call it the tripartite struggle. The Pratihara king Vatsaraja defeated Dharmapala in the Ganga–Yamuna doab, the Rashtrakuta Dhruva then defeated them both and went home, and Dharmapala put his own man, Chakrayudha, on the throne of Kannauj.",
+        "The Pratihara [[person:nagabhata-ii|Nagabhata II]] later took Kannauj for his family and defeated Dharmapala near Monghyr in Bihar, only to be beaten in turn by Govinda III. The Rashtrakutas raided but never stayed: their home was the Deccan. Under [[person:amoghavarsha-i|Amoghavarsha I]] (c. 814–878) they turned to peace and learning. A Jain, he is credited with a short book of moral questions, and the Kavirajamarga, the earliest surviving work on Kannada poetics, was written at his court. An Arab merchant writing in 851 counted the Rashtrakuta king, whom he called the Balhara, among the four greatest kings in the world.",
+        "The Pratiharas reached their height under [[person:mihira-bhoja|Mihira Bhoja]]. [[event:mihira-bhoja#step-1|His first known grant]], of 836, was issued from Kannauj, which remained the family's capital. He faced [[event:mihira-bhoja#step-2|wars on every side]]: against the Pala king Devapala in the east, the Rashtrakuta [[person:krishna-ii|Krishna II]] in the south, and rebellious chiefs in Rajasthan.",
+        "In the west [[event:mihira-bhoja#step-3|he held the frontier]] against the Arab rulers of Sindh and Multan. The same Arab account of 851 describes the king of the Juzr, usually taken to mean the Gurjaras, as having the finest cavalry in India and as the greatest enemy of the Arabs. Bhoja's silver coins, with the image of Vishnu as the boar Varaha, circulated widely.",
+        "At [[event:mihira-bhoja#step-4|Gwalior, under the governor]] [[person:alla|Alla]], two inscriptions of 875 and 876 in a small rock-cut temple record gifts of land and a garden, and what the local guilds of oil-pressers and garland-makers were to give. In them the number zero is written as a small circle, one of the oldest such zeros that can still be seen in India.",
+        "[[event:mihira-bhoja#step-5|At its height]] the Pratihara kingdom stretched from the Punjab and Gujarat to Bihar. [[event:mihira-bhoja#step-6|Bhoja died around 885]], and under his son Mahendrapala the court was famous for the poet Rajashekhara. But around 916 the Rashtrakuta king Indra III marched north and sacked Kannauj, and the Pratiharas never fully recovered. Read more in [[event:mihira-bhoja|Mihira Bhoja]]."
+      ]
+    },
+    {
+      "title": "India and Southeast Asia",
+      "when": "c. 700–900",
+      "body": [
+        "While the kings of India fought over Kannauj, Indian ideas were travelling across the sea. Traders from the ports of Bengal, Odisha, Andhra and the Tamil country sailed to Southeast Asia, and Buddhist monks and Brahmin priests followed. Local kings there adopted Sanskrit, Indian scripts, Hindu and Buddhist gods and Indian forms of art and kingship, and mixed them with their own traditions. These were their own kingdoms, not Indian colonies.",
+        "In Sumatra, the kingdom of Srivijaya controlled the Strait of Malacca; the Chinese monk [[person:yijing|Yijing]] stayed there to study Sanskrit before and after his years at Nalanda in the late seventh century. In central Java, the Shailendra kings, who were Buddhists, raised the greatest Buddhist monument in the world: Borobudur.",
+        "[[event:borobudur#step-1|Its builders chose a site]] on a hill in the Kedu plain, ringed by volcanoes, and [[event:borobudur#step-2|built it in phases]], probably between about 780 and 830, changing the plan as they went. [[event:borobudur#step-3|It is a mountain of teaching]]: pilgrims climb through nine stacked platforms, from the world of desire at the bottom to the round upper terraces, where seventy-two small stupas, each with a seated Buddha inside, surround one great central stupa.",
+        "[[event:borobudur#step-4|Its stories are told in stone]] on more than two thousand relief panels, which show the Buddha's life and past lives, and Javanese ships, houses, markets and music. [[event:borobudur#step-5|Inscriptions link it with kings]] such as [[person:samaratunga|Samaratunga]], and a Shailendra inscription of 782 records the consecration of an image by [[person:kumaraghosha|Kumaraghosha]], a teacher from Gauda in Bengal.",
+        "The links ran both ways. [[event:borobudur#step-6|A Javanese prince at Nalanda]]: the Shailendra king [[person:balaputradeva|Balaputradeva]], then ruling in Sumatra, built a monastery at Nalanda, and the Pala king Devapala granted villages for its upkeep. In central Java, the Hindu temples of Prambanan, dedicated to Shiva, Vishnu and Brahma, were consecrated in 856, with reliefs from the Ramayana. In Cambodia, Jayavarman II founded the kingdom that later built Angkor, and in Vietnam the kingdom of Champa built temples to Shiva.",
+        "Borobudur [[event:borobudur#step-7|was later abandoned]], perhaps after the centre of Javanese power moved east in the tenth century, and was half buried by volcanic ash and jungle. It was cleared in the nineteenth century and restored, first by the Dutch engineer [[person:theodoor-van-erp|Theodoor van Erp]] and then in a great international project in the 1970s. Read more in [[event:borobudur|Borobudur]]."
+      ]
+    },
+    {
+      "title": "The Cholas return",
+      "when": "c. 848–949",
+      "body": [
+        "In the Tamil country, the Pallavas of Kanchi and the Pandyas of Madurai fought for the Kaveri delta through the eighth and ninth centuries. Between them, the old Chola family had shrunk to local chiefs around Uraiyur. Around 848 one of them, [[person:vijayalaya-chola|Vijayalaya]], [[event:vijayalaya-takes-thanjavur#step-1|a chief from Uraiyur]], [[event:vijayalaya-takes-thanjavur#step-2|seized Thanjavur]] from the Muttaraiyar chiefs, as a tiger seizes its prey, the Chola copper plates say; the tiger was the Chola emblem.",
+        "Vijayalaya [[event:vijayalaya-takes-thanjavur#step-3|made Thanjavur his capital]] and set up a shrine there to Nishumbhasudini, a fierce form of the goddess. His son [[person:aditya-i|Aditya I]] fought on the Pallava side at [[event:vijayalaya-takes-thanjavur#step-4|the battle of Tirupurambiyam]], near Kumbakonam, in the 880s, where the Pallava king Aparajita defeated the Pandyas. Aditya then turned on his ally, defeated Aparajita and took the Pallava lands around Kanchi. [[event:vijayalaya-takes-thanjavur#step-5|The Chola chiefdom had become a kingdom]]. Read more in [[event:vijayalaya-takes-thanjavur|Vijayalaya takes Thanjavur]].",
+        "Aditya's son [[person:parantaka-i|Parantaka I]] (907–955) took Madurai from the Pandyas and invaded Sri Lanka, whose kings had helped them. He is said to have covered the roof of the Nataraja temple at Chidambaram with gold. Inscriptions of his reign at the village of Uttaramerur, near Kanchi, set out how the village assembly was chosen: names were written on palm leaves and drawn from a pot, and men who had failed to submit accounts or had taken bribes could not stand.",
+        "In the Deccan, the Rashtrakuta king [[person:krishna-iii|Krishna III]] wanted the Chola lands. In 949 [[event:battle-of-takkolam#step-1|he marched south]] with his ally [[person:butuga-ii|Butuga II]], the Western Ganga king. [[event:battle-of-takkolam#step-2|At Takkolam]], near Arakkonam, Butuga killed the Chola crown prince [[person:rajaditya|Rajaditya]] on his elephant, and the Cholas were routed. An inscription at Atakur in Karnataka records that Butuga rewarded his follower [[person:manalera|Manalera]] for his part in the fight.",
+        "[[event:battle-of-takkolam#step-3|The Rashtrakutas held the country around Kanchi]] for some years, and Krishna III called himself the taker of Kanchi and Thanjavur, though the second claim is doubtful. [[event:battle-of-takkolam#step-4|The Cholas held on]] in the delta under Parantaka's sons and grandsons. Within twenty-five years [[event:battle-of-takkolam#step-5|the victors had fallen]], as the next page tells. Read more in [[event:battle-of-takkolam|the battle of Takkolam]]."
+      ]
+    },
+    {
+      "title": "New kingdoms of the tenth century",
+      "when": "c. 900–1000",
+      "body": [
+        "By the tenth century the great powers of the contest for Kannauj were weakening, and new kingdoms rose from the families that had served them. The Pratihara kingdom, sacked by the Rashtrakutas around 916, shrank to the country around Kannauj, and its former chiefs became kings: the Chandelas in Bundelkhand, the Paramaras in Malwa, the Chaulukyas, or Solankis, in Gujarat, the Kalachuris around Jabalpur, and the Chahamanas, or Chauhans, in Rajasthan. These families, later called Rajputs, would rule much of the north for the next two centuries.",
+        "The Chandela king Yashovarman built the Lakshmana temple at Khajuraho, consecrated in 954, the first of the great temples there. In Malwa the Paramara king Munja, a poet and patron of poets, fought the Chalukyas of the Deccan and died their prisoner. In Gujarat, Mularaja founded the Chaulukya dynasty at Anahilapataka around 940.",
+        "In the Deccan [[event:battle-of-takkolam#step-5|the Rashtrakutas fell]] suddenly. In 972 the Paramara king Siyaka sacked their capital, Manyakheta, and a year later their vassal Tailapa II, of the Chalukya family, overthrew the last king and founded the Chalukya dynasty of Kalyani. In the north, [[event:mihira-bhoja#step-6|Bhoja's successors]] could no longer hold their vassals.",
+        "In the east, the Palas had lost ground, but Mahipala I revived their kingdom in Bengal and Bihar from around 988. In Odisha the Somavamshi kings ruled from the hill country to the coast and began the building that would lead to the great Lingaraja temple at Bhubaneswar, and in Assam a Pala dynasty of Kamarupa ruled the Brahmaputra valley.",
+        "In Kashmir, King Avantivarman (855–883) and his engineer Suyya drained marshes and controlled the floods of the Jhelum, and his temples at Avantipur still stand. Kashmir was home to great thinkers on Shaivism and poetic theory, such as Anandavardhana and, later, Abhinavagupta. Queen Didda held power for nearly half a century, first as regent and then, from 980, as ruler in her own name until 1003; the chronicler Kalhana, writing in the twelfth century, describes her as clever, ruthless and successful.",
+        "In the far northwest, the Hindu Shahi kings ruled the Kabul valley and Gandhara from the middle of the ninth century, after replacing an older Turkish dynasty. When they lost Kabul, they moved their capital to Udabhandapura on the Indus. Their coins, with a bull and a horseman, were copied for centuries. By the 980s their king [[person:jayapala|Jayapala]] faced a new and dangerous neighbour: the Turkish rulers of Ghazni, whose raids into India are told in the next chapter."
+      ]
+    },
+    {
+      "title": "Rajaraja Chola",
+      "when": "949–1014",
+      "body": [
+        "After Takkolam the Chola family had a troubled time. Parantaka's sons and grandsons ruled in quick succession. Gandaraditya is remembered more as a poet of Shiva than as a warrior, and his widow, Sembiyan Mahadevi, rebuilt many temples in stone and gave them bronze images during a long life. In 969 the crown prince, Aditya Karikala, was murdered; an inscription later records the punishment of those responsible. Then [[person:uttama-chola|Uttama Chola]], Gandaraditya's son, ruled until 985.",
+        "[[event:rajaraja-becomes-king#step-1|In 985 Arunmozhi, a younger son of Sundara Chola, came to the throne]] as [[person:rajaraja-i|Rajaraja I]], the king of kings. His elder sister [[person:kundavai|Kundavai]], who founded a hospital in their father's name, was a strong influence at his court. His inscriptions began with a long historical introduction in Tamil verse listing his victories, so that every land grant also announced his glory.",
+        "[[event:rajaraja-becomes-king#step-2|His first recorded victory]] was at Kandalur Salai on the Kerala coast, where his inscriptions say he destroyed the ships; he went on to defeat the Pandyas and the Cheras. [[event:rajaraja-becomes-king#step-3|Around 993 a Chola army crossed to Sri Lanka]], sacked Anuradhapura, capital for more than a thousand years, and took the north of the island, ruling it from Polonnaruwa. King [[person:mahinda-v|Mahinda V]] held out in the south.",
+        "[[event:rajaraja-becomes-king#step-4|In the Deccan and along the eastern coast]], Rajaraja's armies conquered southern Karnataka, which brought a long war with the new Chalukyas of Kalyani, and he made the Eastern Chalukyas of Vengi his allies by marrying his daughter into their family. Read more in [[event:rajaraja-becomes-king|Rajaraja becomes king]].",
+        "Rajaraja [[event:rajaraja-becomes-king#step-5|reorganised the government]], measuring land for revenue and naming regiments after himself, and from about 1003 built [[event:rajaraja-becomes-king#step-6|the great temple at Thanjavur]], completed in 1010. Tradition says that in his time the hymns of the Tamil Shaiva saints were recovered and arranged into the Tevaram. [[event:rajaraja-becomes-king#step-7|In his last years]] he made his son [[person:rajendra-i|Rajendra]] co-ruler. His great temple and the world of the year 1000 open the next chapter.",
+        "At the end of the tenth century, India was a land of strong regional kingdoms with their own languages, temple styles and court poets. Kannada literature had its first great poets, Pampa and Ponna, at the courts of the Rashtrakutas and their vassals, and Telugu literature would soon begin with Nannaya's Mahabharata at the Vengi court. Across the mountains, a new Turkish power was rising at Ghazni."
+      ]
+    }
   ]
 }
