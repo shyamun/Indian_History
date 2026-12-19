@@ -1,0 +1,205 @@
+{
+ "id": "protests-2011-2012",
+ "chapter": "ch13",
+ "y": 2011,
+ "when": "2011–2013",
+ "title": "The years of protest: corruption and women's safety",
+ "places": [
+  "delhi",
+  "bombay"
+ ],
+ "regions": [
+  "ganga",
+  "west",
+  "deccan"
+ ],
+ "focus": {
+  "year": 2012,
+  "place": "delhi",
+  "zoom": 5.0
+ },
+ "summary": "Twice in two years people who had never been to a demonstration filled the centre of Delhi. In 2011 they came for Anna Hazare, an old villager in a white cap who fasted for a law against corruption. In December 2012 they came because a young student had been raped and fatally hurt on a bus. Parliament passed new laws both times. A new party was born, and the government that had ruled since 2004 lost its authority.",
+ "background": [
+  "India's economy had grown by eight per cent a year. With growth came big deals: land, coal, mobile phone licences. In November 2010 the state auditor reported that phone licences had been given away far too cheaply, and put the possible loss at 1.76 trillion rupees. In the same autumn the Commonwealth Games in Delhi became a byword for bad work and inflated bills.",
+  "Television had changed too. Dozens of news channels needed pictures round the clock, and young people in the cities had telephones that could film and, from about 2010, Facebook and Twitter.",
+  "For women the city was a daily struggle: being stared at, pushed and followed on buses. Few went to the police, who often sent them home."
+ ],
+ "story": [
+  {
+   "heading": "The fast",
+   "when": "April–August 2011",
+   "text": [
+    "Anna Hazare, a former army driver, had made his village in Maharashtra famous for saving water and banning alcohol. On 5 April 2011 he began to fast at Jantar Mantar in Delhi for a strong, independent ombudsman, the Lokpal, who could try even ministers. Around him stood a former tax officer, Arvind Kejriwal, a retired policewoman, Kiran Bedi, and two well-known lawyers.",
+    "In August the police arrested him on his way to a second fast. People surrounded the jail; he refused to leave until he was given a proper place. For twelve days a great fairground in Delhi was filled with flags and songs. On 27 August Parliament agreed in principle with his main points, and he drank coconut water and honey from the hands of two small girls.",
+    "Not everybody cheered. Dalit leaders asked why a crowd should dictate laws to an elected parliament, and who spoke for the poor on that stage."
+   ]
+  },
+  {
+   "heading": "Two roads",
+   "when": "2012",
+   "text": [
+    "Hazare wanted to stay out of elections. Kejriwal did not. In November 2012 he founded the Aam Aadmi Party, the party of the common man, with a broom as its sign. A year later it governed Delhi for forty-nine days, and from 2015 to 2025 with huge majorities."
+   ]
+  },
+  {
+   "heading": "16 December 2012",
+   "when": "",
+   "text": [
+    "A twenty-three-year-old student of physiotherapy and her friend took a private bus home after the cinema. Six men on board beat them, raped her and threw both out on the road. She died on 29 December in a hospital in Singapore. The law forbids printing victims' names, so people called her Nirbhaya, the fearless one. Later her mother spoke her real name in public: the shame, she said, was not her daughter's.",
+    "From the next morning young women and men marched up the hill to the President's palace, in freezing fog, against water cannon and sticks. They were not a party and had no leaders. They asked for safe buses, police who listen and a law with teeth, and they spoke aloud of things that families had kept silent."
+   ]
+  },
+  {
+   "heading": "Twenty-nine days",
+   "when": "January–March 2013",
+   "text": [
+    "A commission under a former chief justice, J. S. Verma, read 80,000 letters and reported in twenty-nine days. The new law of 2013 widened the meaning of rape, made stalking, voyeurism and acid attacks crimes of their own, and punished officers who refuse to write down a complaint. It did not follow the judges on rape within marriage, which is still not a crime."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Anna Hazare",
+   "role": "Village reformer, born 1937",
+   "text": "Used Gandhi's methods, though with a taste for hard punishments that Gandhi would not have shared."
+  },
+  {
+   "name": "Arvind Kejriwal",
+   "role": "Tax officer turned politician",
+   "text": "Chief minister of Delhi for ten years. The champion against corruption was himself arrested in 2024 in a case about liquor licences, which he called a political attack, and later freed on bail."
+  },
+  {
+   "name": "Asha Devi",
+   "role": "Mother",
+   "text": "Sat in courtrooms for seven years until the four men condemned for her daughter's death were hanged in March 2020."
+  }
+ ],
+ "aftermath": [
+  "The Lokpal law was passed in December 2013. The first ombudsman took office only in 2019, and the office has been little heard of since. In the phone licence case a court acquitted all the accused in 2017 for lack of proof.",
+  "After 2012 many more women went to the police, and the number of recorded rapes rose by a third in a year. Courts are slow, and fewer than a third of trials end in a conviction. Each new horror, such as the murder of a young doctor in a Calcutta hospital in August 2024, has brought people out again.",
+  "The movements made people feel that they could shake a government. The one who gained most was a man who had not been on the square, [[person:narendra-modi|Narendra Modi]], who promised clean and strong rule in [[event:election-2014|2014]]."
+ ],
+ "acrossRegions": [
+  {
+   "r": "ganga",
+   "text": "Delhi's protests were mostly those of the middle class; in the villages around it the same crimes found fewer cameras."
+  },
+  {
+   "r": "deccan",
+   "text": "Mumbai had its own mourning in 2013, when a photographer was raped in an abandoned mill."
+  },
+  {
+   "r": "west",
+   "text": "Hazare had begun his fasts in Maharashtra in the 1990s, where several ministers had to resign."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Reports of the state auditor, the Verma report, court files, police statistics, hours of film."
+  },
+  {
+   "label": "debated",
+   "text": "The auditor's figure, a loss that \"might\" have been, and who stood behind the movement of 2011; members of Hindu nationalist groups helped to organise the crowds."
+  }
+ ],
+ "debates": [
+  "Is a hunger strike against an elected parliament democratic?",
+  "The commission of 2013 advised against the death penalty, the public demanded it. Does it protect women?"
+ ],
+ "timeline": [
+  {
+   "y": 2010,
+   "when": "November 2010",
+   "text": "The auditor reports on mobile phone licences."
+  },
+  {
+   "y": 2011,
+   "when": "5 April 2011",
+   "text": "Anna Hazare's first fast in Delhi."
+  },
+  {
+   "y": 2011,
+   "when": "16–28 August 2011",
+   "text": "Arrest, and a second fast of twelve days."
+  },
+  {
+   "y": 2012,
+   "when": "26 November 2012",
+   "text": "The Aam Aadmi Party is founded."
+  },
+  {
+   "y": 2012,
+   "when": "16 December 2012",
+   "text": "The attack on the bus."
+  },
+  {
+   "y": 2013,
+   "when": "23 January 2013",
+   "text": "The Verma commission reports."
+  },
+  {
+   "y": 2013,
+   "when": "December 2013",
+   "text": "Parliament passes the Lokpal Act."
+  },
+  {
+   "y": 2020,
+   "when": "20 March 2020",
+   "text": "Four men are executed for the crime of 2012."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Jantar Mantar, New Delhi",
+   "place": "delhi",
+   "text": "Beside the old observatory is the street where Delhi lets people protest."
+  },
+  {
+   "name": "India Gate and Kartavya Path, New Delhi",
+   "place": "delhi",
+   "text": "The wide avenue that the students filled in December 2012."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Ashutosh Varshney, Battles Half Won: India's Improbable Democracy (2013)"
+  },
+  {
+   "level": "deeper",
+   "text": "Kavita Krishnan, Fearless Freedom (2020)"
+  },
+  {
+   "level": "primary",
+   "text": "Report of the Committee on Amendments to Criminal Law (Justice J. S. Verma), 2013"
+  }
+ ],
+ "related": [
+  "rights-laws-2005",
+  "election-2014",
+  "rights-judgments-2018"
+ ],
+ "sources": [
+  {
+   "title": "2011 Indian anti-corruption movement (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2011_Indian_anti-corruption_movement",
+   "unverified": true
+  },
+  {
+   "title": "2012 Delhi gang rape and murder (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder",
+   "unverified": true
+  },
+  {
+   "title": "Report of the Committee on Amendments to Criminal Law, 2013 (PRS Legislative Research)",
+   "url": "https://prsindia.org/",
+   "unverified": true
+  },
+  {
+   "title": "Comptroller and Auditor General of India, reports",
+   "url": "https://cag.gov.in/",
+   "unverified": true
+  }
+ ]
+}

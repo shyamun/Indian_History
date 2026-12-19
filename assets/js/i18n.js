@@ -1,6 +1,7 @@
 // Languages: English by default, plus Hindi, Kannada, Tamil, Telugu and Malayalam.
 // UI strings and chapter briefs come from content/i18n/<lang>.json. Any text not yet
 // translated is shown in English with a small grey "English" chip (no external link).
+import { CONFIG } from './config.js';
 import { esc, fetchJSON } from './util.js';
 
 export const LANGS = {
@@ -180,7 +181,7 @@ export function fmtYear(y) {
 export function fmtSpan(ch) {
   if (ch.id === 'ch00') return t('era.prologue', { y: fmtYear(-322) });
   if (lang === 'en' && ch.span) return ch.span;
-  const end = ch.id === 'ch12' ? ch.to : ch.to + 1;
+  const end = ch.to >= CONFIG.maxYear ? ch.to : ch.to + 1;
   const s = `${fmtYear(ch.from)} – ${fmtYear(end === 0 ? 1 : end)}`;
   return ch.approx ? t('era.approx', { s }) : s;
 }

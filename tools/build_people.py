@@ -10,7 +10,8 @@ People come from four places, and each person gets one row however many of them 
   3. the fighters of the freedom struggle collection (content/freedom)
   4. the complete life stories                       (content/people/stories)
 content/people/extra.json holds small hand-written additions and corrections for single people
-(what kind of person, other names, a better year). Membership of a dynasty or group comes from
+(what kind of person, other names, a better year, or no page at all for private people
+who are only named in one event). Membership of a dynasty or group comes from
 content/dynasties/<id>.json ("rulers" and "members").
 
 The index holds only names, dates and pointers; the app reads the text itself from the files it
@@ -138,6 +139,9 @@ def span_of(text):
 
 def active_year(when, role, event_years, chapter_span):
     """A year in which the person was active: to sort the list, choose the era and open the map."""
+    born = re.match(r'born (?:c\. )?(\d{4})$', when or '')
+    if born:
+        return event_years[0] if event_years else min(int(born.group(1)) + 45, 2026)
     reign = bool(re.search(r'\br\.', when or ''))
     for text in (when, role):
         sp = span_of(text)
@@ -337,8 +341,10 @@ def build():
         while pid in used:
             pid = f'{base}-{n}'
             n += 1
-        used.add(pid)
         x = extra.get(pid, {})
+        if x.get('nopage'):
+            continue
+        used.add(pid)
         y = x.get('y')
         if y is None:
             y = e['fsY'] if e['fsY'] is not None else active_year(e['when'], e['role'], e['evYears'], e['chSpan'])

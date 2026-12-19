@@ -1,0 +1,196 @@
+{
+ "id": "citizenship-law-protests",
+ "chapter": "ch13",
+ "y": 2019,
+ "when": "December 2019–March 2020",
+ "title": "Who is a citizen? The law of 2019 and the protests",
+ "places": [
+  "delhi",
+  "guwahati",
+  "lucknow"
+ ],
+ "regions": [
+  "ganga",
+  "northeast",
+  "east",
+  "south"
+ ],
+ "focus": {
+  "year": 2019,
+  "place": "delhi",
+  "zoom": 4.6
+ },
+ "summary": "In December 2019 Parliament made it easier for refugees from three neighbouring countries to become Indians, if they were Hindus, Sikhs, Buddhists, Jains, Parsis or Christians. Muslims were not named. For the government it was an act of mercy towards persecuted minorities. For those who filled the streets in the weeks that followed it was the first law to tie Indian citizenship to religion. The protests, led in many places by Muslim women, lasted until riots in Delhi and then the pandemic ended them.",
+ "background": [
+  "At [[event:independence-and-partition|Partition]] India chose not to become a state of one religion. Its [[event:constitution-of-india|Constitution]] gave citizenship by birth or residence. Millions crossed the borders all the same, especially from East Pakistan and then Bangladesh.",
+  "In Assam a movement against immigrants in 1979–85 cost hundreds of lives and ended with a promise to send away those who had come after March 1971. Under the Supreme Court's eye the state made a register of citizens. The final list of August 2019 left out 1.9 million of 33 million people, because a paper was missing or a name was spelled in two ways. Many of them were Hindus.",
+  "The home minister, Amit Shah, announced that such a register would be made for all of India, after the new law. Taken together, critics said, the two meant that a Hindu without papers would be safe and a Muslim would not."
+ ],
+ "story": [
+  {
+   "heading": "The law",
+   "when": "9–12 December 2019",
+   "text": [
+    "The Citizenship (Amendment) Act passed on 11 December. It covers people from Pakistan, Bangladesh and Afghanistan who arrived before the end of 2014. The government replied to critics that Muslims are not persecuted for their faith in Muslim states, that they can still apply in the ordinary way, and that no Indian loses anything. Opponents asked about Ahmadis, Shias, Rohingyas and Sri Lanka's Tamils."
+   ]
+  },
+  {
+   "heading": "Two kinds of protest",
+   "when": "December 2019",
+   "text": [
+    "Assam rose first, for a reason of its own: it wanted no more migrants at all, of any religion. Five people were shot dead there. On 15 December police in Delhi stormed the library of the Jamia Millia Islamia university, and by evening there were demonstrations from Hyderabad to Harvard. In Uttar Pradesh some twenty people were killed in two days, most of them by bullets, though the police denied firing.",
+    "People read the Preamble of the Constitution aloud together, held up pictures of [[person:b-r-ambedkar|Ambedkar]] and [[person:mahatma-gandhi|Gandhi]] and sang the national anthem at midnight on New Year's Eve."
+   ]
+  },
+  {
+   "heading": "Shaheen Bagh",
+   "when": "15 December–24 March 2020",
+   "text": [
+    "In a Muslim quarter in the southeast of Delhi some women sat down on a highway on the night of 15 December and stayed for a hundred and one days. Three grandmothers, the dadis, the oldest over ninety, became known around the world. There was a library at the bus stop, a children's corner and soup from Sikh farmers. Other cities copied it. Neighbours complained of the blocked road, and some politicians of the BJP called the women traitors."
+   ]
+  },
+  {
+   "heading": "Riots in Delhi",
+   "when": "23–27 February 2020",
+   "text": [
+    "After an ultimatum by a local BJP politician to clear another sit-in, fighting broke out in northeast Delhi. Fifty-three people were killed, about forty of them Muslims and thirteen Hindus; houses, shops and mosques burned, and a Hindu intelligence officer was found murdered in a drain. Police were slow or took sides, an inquiry of Delhi's minority commission found. The police in turn charged organisers of the sit-ins with a conspiracy."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Bilkis Dadi",
+   "role": "Protester of Shaheen Bagh",
+   "text": "Eighty-two years old, a farmer's widow. Time magazine named her among the hundred most influential people of 2020."
+  },
+  {
+   "name": "Amit Shah",
+   "role": "Home minister",
+   "text": "Spoke of the sequence, first the law, then the register. The prime minister later said that a national register had not been discussed."
+  },
+  {
+   "name": "Himanta Biswa Sarma",
+   "role": "Politician in Assam",
+   "text": "Supported the law. As chief minister since 2021 he has ordered large evictions and deportations, aimed, he says, at illegal settlers; critics say that they strike Muslims of Bengali origin."
+  }
+ ],
+ "aftermath": [
+  "On 24 March 2020, at the start of the [[event:covid-19-in-india|lockdown]], the police cleared Shaheen Bagh. The national register has not been made so far.",
+  "The rules for the law came out only in March 2024, just before an election. More than 200 petitions against it wait in the Supreme Court.",
+  "Student leaders and activists accused of the Delhi riots spent years in jail without trial under an anti-terror law. In January 2026 the Supreme Court gave bail to five of them and refused it to two.",
+  "The question who is on the list came back in 2025 and 2026, when the Election Commission [[event:state-elections-2026|revised the voters' rolls]]."
+ ],
+ "acrossRegions": [
+  {
+   "r": "northeast",
+   "text": "Most hill areas were left out of the law at their own demand. The fear there is of losing land and language, not of any one religion."
+  },
+  {
+   "r": "east",
+   "text": "In West Bengal Matua refugees, Dalit Hindus from Bangladesh, welcomed the law; they had waited for papers for decades."
+  },
+  {
+   "r": "south",
+   "text": "Kerala's assembly was the first to ask for its repeal. Tamil Nadu's parties asked why Tamils from Lanka were forgotten."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Act, debates, the register of Assam, reports on the riots, videos and court papers."
+  },
+  {
+   "label": "debated",
+   "text": "Who began the violence in Delhi, and how many people would gain from the law; estimates go from about 30,000 to more than a million."
+  }
+ ],
+ "debates": [
+  "May a state choose between refugees by religion if it wants to right an old wrong?"
+ ],
+ "timeline": [
+  {
+   "y": 1955,
+   "when": "1955",
+   "text": "India's citizenship law."
+  },
+  {
+   "y": 1985,
+   "when": "August 1985",
+   "text": "The Assam Accord."
+  },
+  {
+   "y": 2019,
+   "when": "31 August 2019",
+   "text": "Assam's register leaves out 1.9 million people."
+  },
+  {
+   "y": 2019,
+   "when": "11 December 2019",
+   "text": "Parliament passes the amendment."
+  },
+  {
+   "y": 2019,
+   "when": "15 December 2019",
+   "text": "The sit-in at Shaheen Bagh begins."
+  },
+  {
+   "y": 2020,
+   "when": "23–27 February 2020",
+   "text": "Riots in northeast Delhi."
+  },
+  {
+   "y": 2024,
+   "when": "11 March 2024",
+   "text": "The rules of the law are published."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Shaheen Bagh, Delhi",
+   "place": "delhi",
+   "text": "An ordinary crowded road again; nothing marks the place."
+  },
+  {
+   "name": "Srimanta Sankaradeva Kalakshetra, Guwahati",
+   "place": "guwahati",
+   "text": "Museum of Assam's many peoples and crafts."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Seema Mustafa (editor), Shaheen Bagh and the Idea of India (2020)"
+  },
+  {
+   "level": "deeper",
+   "text": "Niraja Gopal Jayal, Citizenship and Its Discontents: An Indian History (2013)"
+  },
+  {
+   "level": "primary",
+   "text": "The Citizenship (Amendment) Act, 2019"
+  }
+ ],
+ "related": [
+  "independence-and-partition",
+  "constitution-of-india",
+  "covid-19-in-india",
+  "state-elections-2026"
+ ],
+ "sources": [
+  {
+   "title": "Citizenship Amendment Act protests (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
+   "unverified": true
+  },
+  {
+   "title": "The Citizenship (Amendment) Act, 2019 (The Gazette of India)",
+   "url": "https://egazette.gov.in/",
+   "unverified": true
+  },
+  {
+   "title": "Niraja Gopal Jayal, Citizenship and Its Discontents: An Indian History (Harvard University Press, 2013)",
+   "url": "https://openlibrary.org/search?q=Citizenship+and+Its+Discontents+Jayal",
+   "unverified": true
+  }
+ ]
+}

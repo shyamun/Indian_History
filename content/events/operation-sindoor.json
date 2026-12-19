@@ -1,0 +1,201 @@
+{
+ "id": "operation-sindoor",
+ "chapter": "ch13",
+ "y": 2025,
+ "when": "22 April–10 May 2025",
+ "title": "Pahalgam and Operation Sindoor",
+ "places": [
+  "pahalgam",
+  "bahawalpur",
+  "srinagar",
+  "lahore",
+  "islamabad"
+ ],
+ "regions": [
+  "himalaya",
+  "northwest",
+  "west"
+ ],
+ "focus": {
+  "year": 2025,
+  "place": "pahalgam",
+  "zoom": 5.0
+ },
+ "summary": "On 22 April 2025 gunmen murdered twenty-six men, nearly all of them Hindu tourists, in a mountain meadow near Pahalgam in Kashmir. India held Pakistan responsible and on 7 May struck nine places across the border with missiles. Pakistan shot back. For four days two nuclear powers fought with jets, missiles and swarms of drones, deeper in each other's land than at any time since 1971. On 10 May they stopped. Both claimed victory. The treaty that had shared their rivers since 1960 has been suspended ever since.",
+ "background": [
+  "India and Pakistan had fought over Kashmir in 1947, 1965 and [[event:kargil-war|1999]]. After the [[event:mumbai-attacks-2008|attack on Mumbai]] in 2008 India did not strike back. In 2016, when nineteen soldiers were killed at Uri, it sent commandos over the line for a night; in 2019, after the bomb of Pulwama, it sent jets. Each time the step was bigger.",
+  "Since [[event:article-370|2019]] the Indian government had said that Kashmir was quiet and open. In 2024 millions of tourists came.",
+  "Pakistan was in trouble of its own, with a former prime minister in jail, debts and rising violence by the Pakistani Taliban and Baloch separatists. A few days before the massacre its army chief, Asim Munir, had called Kashmir Pakistan's jugular vein."
+ ],
+ "story": [
+  {
+   "heading": "The meadow",
+   "when": "22 April 2025",
+   "text": [
+    "Baisaran is a green clearing reached on foot or by pony. In the early afternoon at least three men with rifles came out of the pines. They asked names, told some to recite a Muslim prayer and shot the men in front of their wives. A young Muslim pony guide, Syed Adil Hussain Shah, tried to take a rifle from one of them and was killed. Kashmiris carried wounded people down on their backs, and the next day the whole valley shut its shops in mourning, for the first time against an act of militants.",
+    "A group linked to the Lashkar-e-Taiba claimed the attack and then denied it. Pakistan denied any part and asked for an international inquiry."
+   ]
+  },
+  {
+   "heading": "Rivers and borders",
+   "when": "23 April–6 May",
+   "text": [
+    "India closed the border, sent Pakistanis home, divided families among them, and put the Indus Waters Treaty \"in abeyance\". Pakistan closed its sky and said that stopping the water would be an act of war."
+   ]
+  },
+  {
+   "heading": "7–10 May",
+   "when": "",
+   "text": [
+    "In the first minutes of 7 May Indian missiles hit nine sites, among them the headquarters of militant groups at Bahawalpur and Muridke in Pakistan's Punjab. India said it had aimed only at terrorists. The name was chosen for the red powder in a married woman's hair, for the widows of Pahalgam, and two women officers explained the operation to the press.",
+    "In the air battle that followed, one of the largest in decades, Pakistan's Chinese-built jets brought down Indian aircraft. Pakistan spoke of five or six; India admitted losses weeks later without a number and said that it had later destroyed several Pakistani ones. At Poonch Pakistani shells killed more than a dozen villagers. Drones flew against cities from Srinagar to Karachi. On the night of 9 May Indian missiles struck air bases near Rawalpindi and Sargodha, and Pakistan fired back at Indian ones.",
+    "On the afternoon of the 10th the American president announced a ceasefire on his telephone. India says that it was agreed directly between the two armies, without a mediator."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Syed Adil Hussain Shah",
+   "role": "Pony guide, about 30",
+   "text": "The only breadwinner of his family. The chief minister came to his funeral."
+  },
+  {
+   "name": "Asim Munir",
+   "role": "Pakistan's army chief",
+   "text": "Became a field marshal after the fighting and, by a change of the constitution, the most powerful man in the country."
+  },
+  {
+   "name": "Vikram Misri",
+   "role": "India's foreign secretary",
+   "text": "A Pandit from Srinagar who announced both the strikes and the ceasefire, and was then insulted on the internet for the second."
+  }
+ ],
+ "aftermath": [
+  "India counted twenty-one civilians and at least five soldiers killed, Pakistan forty civilians and more than ten soldiers. In July 2025 Indian forces killed three men whom they identified as the murderers of Pahalgam.",
+  "India declared that from now on it would treat any terror attack as an act of war. In November 2025 a car exploded near the Red Fort in Delhi and killed some fifteen people; this time the answer stayed with the police.",
+  "At the end of 2026 the water treaty was still suspended. India says that it will stay so until Pakistan gives up support for terrorists for good; Pakistan says that no side can suspend it alone. Courts and engineers argue on."
+ ],
+ "acrossRegions": [
+  {
+   "r": "himalaya",
+   "text": "Kashmir's hotels emptied overnight. Villages on both sides of the line had the most dead."
+  },
+  {
+   "r": "northwest",
+   "text": "For the first time since 1971 Lahore and Rawalpindi heard the sounds of war with India. Many Pakistanis rallied behind an army they had just been cursing."
+  },
+  {
+   "r": "west",
+   "text": "Gujarat and Rajasthan switched off their lights at night, and airports were closed."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Satellite pictures of the places hit, statements of both armies, debris, and independent studies of the four days."
+  },
+  {
+   "label": "debated",
+   "text": "The losses in the air, what was destroyed, and who stopped the fighting. Television and social media on both sides spread many false reports."
+  }
+ ],
+ "debates": [
+  "Does striking back prevent the next attack, or bring the next war closer?"
+ ],
+ "timeline": [
+  {
+   "y": 1960,
+   "when": "19 September 1960",
+   "text": "The Indus Waters Treaty is signed."
+  },
+  {
+   "y": 2016,
+   "when": "29 September 2016",
+   "text": "Indian commandos cross the Line of Control."
+  },
+  {
+   "y": 2019,
+   "when": "26 February 2019",
+   "text": "Indian jets bomb Balakot."
+  },
+  {
+   "y": 2025,
+   "when": "22 April 2025",
+   "text": "The massacre at Pahalgam."
+  },
+  {
+   "y": 2025,
+   "when": "23 April 2025",
+   "text": "India suspends the water treaty."
+  },
+  {
+   "y": 2025,
+   "when": "7 May 2025",
+   "text": "Operation Sindoor begins."
+  },
+  {
+   "y": 2025,
+   "when": "10 May 2025",
+   "text": "Ceasefire."
+  },
+  {
+   "y": 2026,
+   "when": "May 2026",
+   "text": "A year later the treaty is still in abeyance."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Baisaran meadow, Pahalgam",
+   "place": "pahalgam",
+   "text": "A pony ride above the town; it was closed for long after the attack, so ask before going."
+  },
+  {
+   "name": "Baglihar dam on the Chenab",
+   "place": "srinagar",
+   "text": "One of the dams whose gates were in the news after the treaty was suspended."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Happymon Jacob, The Line of Control: Travelling with the Indian and Pakistani Armies (2018)"
+  },
+  {
+   "level": "deeper",
+   "text": "Christopher Clary, Four Days in May: The India–Pakistan Crisis of 2025 (Stimson Center, 2025)"
+  },
+  {
+   "level": "primary",
+   "text": "The Indus Waters Treaty, 1960"
+  }
+ ],
+ "related": [
+  "kashmir-1990",
+  "kargil-war",
+  "mumbai-attacks-2008",
+  "article-370"
+ ],
+ "sources": [
+  {
+   "title": "2025 India–Pakistan conflict (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict",
+   "unverified": true
+  },
+  {
+   "title": "The Indus Waters Treaty: A Year After the Pahalgam Terror Attack (Institute of South Asian Studies, Singapore, 28 April 2026)",
+   "url": "https://www.isas.nus.edu.sg/papers/the-indus-waters-treaty-a-year-after-the-pahalgam-terror-attack/",
+   "unverified": true
+  },
+  {
+   "title": "IWT to remain suspended until Pakistan ends terror support (The Tribune, May 2026)",
+   "url": "https://www.tribuneindia.com/news/india/iwt-to-remain-suspended-until-pak-ends-terror-support-mea/",
+   "unverified": true
+  },
+  {
+   "title": "The Stimson Center, South Asia programme",
+   "url": "https://www.stimson.org/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "farmers-protest",
+ "chapter": "ch13",
+ "y": 2020,
+ "when": "September 2020–December 2021",
+ "title": "The farmers' year at the gates of Delhi",
+ "places": [
+  "singhu",
+  "delhi",
+  "amritsar"
+ ],
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "focus": {
+  "year": 2021,
+  "place": "singhu",
+  "zoom": 5.6
+ },
+ "summary": "In September 2020 Parliament passed three laws that opened farm trade to private firms. The government said that they set farmers free. Farmers, above all in Punjab, Haryana and western Uttar Pradesh, feared losing the fixed prices on which they lived. At the end of November they came to Delhi on tractors, were stopped at the border of the city, and stayed for a year, through winter, heat and pandemic. On 19 November 2021 the prime minister asked for forgiveness and withdrew the laws.",
+ "background": [
+  "Nearly half of India's workers still live from farming, most of them on less than a hectare or two. Since the Green Revolution, which [[person:m-s-swaminathan|M. S. Swaminathan]] and others began in the 1960s, the state has bought wheat and rice at a guaranteed price in official markets, the mandis. It does so mostly in Punjab and Haryana.",
+  "The system had grown old. Wheat and rice, year after year, had emptied the wells and tired the soil, stubble fires blackened the winter sky, and young people saw no future on the land. Farmers owed money, and many had taken their lives. Economists of all parties had long asked for change, but farmers remembered many promises."
+ ],
+ "story": [
+  {
+   "heading": "Three laws",
+   "when": "June–September 2020",
+   "text": [
+    "In the middle of the [[event:covid-19-in-india|lockdown]] the government issued three decrees. Firms could buy anywhere outside the mandis without tax, make contracts with farmers before the harvest, and store as much grain as they liked. In September the bills were hurried through the upper house by voice vote, while the opposition shouted for a count. An old ally of the BJP, the Sikh party Akali Dal, left the government.",
+    "There was no word in the laws about the guaranteed price. If the mandis died, farmers said, the price would die with them, and they would face giant firms alone."
+   ]
+  },
+  {
+   "heading": "To Delhi",
+   "when": "26–27 November 2020",
+   "text": [
+    "After two months of blocked railway lines in Punjab some hundred thousand people set out. In Haryana the police dug up the highway and used water cannon and tear gas in the cold. The tractors pushed the barriers aside. At Singhu, Tikri and Ghazipur, on three sides of the capital, they stopped and unpacked."
+   ]
+  },
+  {
+   "heading": "Towns on the highway",
+   "when": "winter 2020–2021",
+   "text": [
+    "The camps stretched for kilometres. There were kitchens with machines for making flatbread, libraries, dentists, gyms, a newspaper. Landowning Jats ate beside landless Dalits; women ran stages on their own days. More than thirty unions, from communists to village elders, decided everything together, and that held them fast.",
+    "Eleven rounds of talks failed. The government offered to suspend the laws; the unions wanted them gone. In January the Supreme Court stopped them for the time being."
+   ]
+  },
+  {
+   "heading": "The flag on the fort",
+   "when": "26 January 2021",
+   "text": [
+    "On Republic Day a great procession of tractors went out of control. Some groups broke through to the Red Fort and raised a Sikh flag; one farmer died, and hundreds of policemen were hurt. The movement seemed finished. Two nights later Rakesh Tikait, a farmers' leader at Ghazipur whom the police had come to clear away, wept before the cameras, and thousands drove to him through the night.",
+    "In October 2021 at Lakhimpur Kheri a car of a minister's family ran into marching farmers; eight people died that day."
+   ]
+  },
+  {
+   "heading": "\"We could not convince some farmers\"",
+   "when": "19 November 2021",
+   "text": [
+    "On the birthday of [[person:guru-nanak|Guru Nanak]], three months before elections in Punjab and Uttar Pradesh, [[person:narendra-modi|Narendra Modi]] announced the repeal. The farmers waited until Parliament had voted, danced, cleaned the road and went home in December."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Rakesh Tikait",
+   "role": "Farmers' leader from western Uttar Pradesh",
+   "text": "Son of a famous leader of the 1980s; his tears turned the movement around."
+  },
+  {
+   "name": "Joginder Singh Ugrahan",
+   "role": "Union leader from Punjab",
+   "text": "A retired soldier, head of the largest union, which had organised small farmers for years."
+  },
+  {
+   "name": "Navdeep Singh",
+   "role": "Student from Ambala",
+   "text": "Filmed as he jumped on a water cannon and turned it off; he was charged with attempted murder."
+  }
+ ],
+ "aftermath": [
+  "It was one of the longest and largest peaceful protests anywhere in recent times, and the first time that Modi's government gave way to a movement. The unions count more than 700 people who died in the camps, of cold, heat, illness and accidents.",
+  "The old troubles remain. In 2024 and 2025 farmers marched again for a law that guarantees prices and were held at the border of Haryana. Punjab's water table still falls.",
+  "The memory shaped trade policy too: in the talks with the United States in 2025 and 2026 the government insisted on protecting farmers and milk."
+ ],
+ "acrossRegions": [
+  {
+   "r": "northwest",
+   "text": "For Punjab it was also about dignity. Singers, Sikhs abroad and the memory of [[person:bhagat-singh|Bhagat Singh]]'s uncle, who had led a farmers' protest in 1907, gave it force."
+  },
+  {
+   "r": "ganga",
+   "text": "In western Uttar Pradesh Hindu Jats and Muslims, divided by riots in 2013, sat together again."
+  },
+  {
+   "r": "deccan",
+   "text": "In Maharashtra and the south, where few sell at fixed prices, support was smaller; thousands walked from Nashik to Mumbai in solidarity."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The laws and debates, letters between government and unions, reports from the camps."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the laws would have helped small farmers. Some economists saw chances, others pointed to Bihar, which had closed its mandis in 2006 and has low prices."
+  }
+ ],
+ "debates": [
+  "Were the laws good and badly explained, or wrong? And should changes of this size be made by decree?"
+ ],
+ "timeline": [
+  {
+   "y": 1966,
+   "when": "1966–67",
+   "text": "The Green Revolution and guaranteed prices begin."
+  },
+  {
+   "y": 2020,
+   "when": "5 June 2020",
+   "text": "Three decrees on farm trade."
+  },
+  {
+   "y": 2020,
+   "when": "20 September 2020",
+   "text": "Two of the bills pass by voice vote amid uproar."
+  },
+  {
+   "y": 2020,
+   "when": "26 November 2020",
+   "text": "The march to Delhi."
+  },
+  {
+   "y": 2021,
+   "when": "26 January 2021",
+   "text": "The tractor parade and the Red Fort."
+  },
+  {
+   "y": 2021,
+   "when": "3 October 2021",
+   "text": "Eight people die at Lakhimpur Kheri."
+  },
+  {
+   "y": 2021,
+   "when": "19 November 2021",
+   "text": "The prime minister announces the repeal."
+  },
+  {
+   "y": 2021,
+   "when": "11 December 2021",
+   "text": "The camps break up."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Singhu border, Delhi",
+   "place": "singhu",
+   "text": "The highway is busy again; villages in Punjab have built memorials to their dead."
+  },
+  {
+   "name": "Partition Museum and Golden Temple, Amritsar",
+   "place": "amritsar",
+   "text": "The tradition of the free kitchen that fed the camps."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Mandeep Punia, Kisan Andolan: Ground Zero 2020–21 (in Hindi, 2022)"
+  },
+  {
+   "level": "deeper",
+   "text": "Surinder S. Jodhka, Why Are the Farmers of Punjab Protesting?, in The Journal of Peasant Studies (2021)"
+  },
+  {
+   "level": "primary",
+   "text": "The Farm Laws Repeal Act, 2021"
+  }
+ ],
+ "related": [
+  "covid-19-in-india",
+  "economic-reforms-1991",
+  "rights-laws-2005",
+  "violence-of-1984"
+ ],
+ "sources": [
+  {
+   "title": "2020–2021 Indian farmers' protest (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2020%E2%80%932021_Indian_farmers'_protest",
+   "unverified": true
+  },
+  {
+   "title": "The three farm laws and their repeal (PRS Legislative Research)",
+   "url": "https://prsindia.org/",
+   "unverified": true
+  },
+  {
+   "title": "People's Archive of Rural India",
+   "url": "https://ruralindiaonline.org/",
+   "unverified": true
+  }
+ ]
+}

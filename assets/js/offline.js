@@ -1,8 +1,9 @@
 // Install as an app and read offline: registers the service worker (sw.js), shows "Install as
 // an app" in the layout menu when the browser offers it (Android Chrome, desktop Chrome and
 // Edge), a note when the device goes offline, and "Keep every chapter offline", which saves
-// every event page (English and the chosen language), every map year and the fonts at once.
-import { events, territoryFiles } from './data.js';
+// every event page, life story and dynasty page (English and the chosen language), every map year
+// and the fonts at once.
+import { dynastyPages, events, people, territoryFiles } from './data.js';
 import { getLang, t } from './i18n.js';
 
 const FONTS = { hi: 'devanagari', kn: 'kannada', ta: 'tamil', te: 'telugu', ml: 'malayalam' };
@@ -34,6 +35,16 @@ function offlineFiles(lang) {
     files.push(`content/events/${e.id}.json`);
     if (lang !== 'en' && (e.translated || []).includes(lang)) files.push(`content/i18n/${lang}/events/${e.id}.json`);
   }
+  for (const p of people()) {
+    if (!p.story) continue;
+    files.push(`content/people/stories/${p.id}.json`);
+    if (lang !== 'en' && (p.storyTr || []).includes(lang)) files.push(`content/i18n/${lang}/people/${p.id}.json`);
+  }
+  for (const d of dynastyPages()) {
+    files.push(`content/dynasties/${d.id}.json`);
+    if (lang !== 'en' && (d.tr || []).includes(lang)) files.push(`content/i18n/${lang}/dynasties/${d.id}.json`);
+  }
+  if (lang !== 'en') files.push(`content/people/links/${lang}.json`);
   for (const f of territoryFiles()) files.push(`data/territories/${f}`);
   files.push('data/basemap/states.geojson');
   if (FONTS[lang]) {

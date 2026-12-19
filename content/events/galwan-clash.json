@@ -1,0 +1,185 @@
+{
+ "id": "galwan-clash",
+ "chapter": "ch13",
+ "y": 2020,
+ "when": "15 June 2020",
+ "title": "The fight in the Galwan valley",
+ "places": [
+  "galwan",
+  "leh",
+  "tawang"
+ ],
+ "regions": [
+  "himalaya",
+  "tibetchina"
+ ],
+ "focus": {
+  "year": 2020,
+  "place": "galwan",
+  "zoom": 5.6
+ },
+ "summary": "On the night of 15 June 2020 Indian and Chinese soldiers fought for six hours with clubs, stones and fists in an icy river valley in Ladakh, 4,300 metres above the sea. Twenty Indians and, by China's own count, four Chinese died. They were the first deaths on this border for forty-five years. No shot was fired, because both armies had promised not to use guns. The clash ended thirty years of careful peace; it took more than four years until the last troops stepped back.",
+ "background": [
+  "India and China have never agreed on their border. After the [[event:india-china-war|war of 1962]] each held what it had, along a Line of Actual Control that is drawn on no common map. From 1993 a set of treaties kept it calm: patrols that met showed banners and went home, and in 1996 both sides agreed not to fire or use explosives near the line.",
+  "Then both built roads. India finished an all-weather road to its northern airstrip below the Karakoram in 2019, close to the Galwan river. In 2017 the armies had stood face to face for seventy-three days at Doklam, beside Bhutan. In August 2019 India made [[event:article-370|Ladakh a territory of its own]], including, on its maps, Aksai Chin, which China holds."
+ ],
+ "story": [
+  {
+   "heading": "Spring",
+   "when": "April–June 2020",
+   "text": [
+    "While India was locked down by the [[event:covid-19-in-india|pandemic]], Chinese troops on exercise turned off the road and set up camp at five places where Indian patrols used to go: on the Pangong lake, at Gogra, Hot Springs, Depsang and in the Galwan valley. In May soldiers fought with sticks at the lake. On 6 June generals met in a hut at Chushul and agreed to pull back."
+   ]
+  },
+  {
+   "heading": "The night at Patrol Point 14",
+   "when": "15 June",
+   "text": [
+    "Colonel Santosh Babu went with a small group to see whether a Chinese tent had been taken down, as agreed. There was a quarrel, and the tent was burnt. Later that evening more Chinese soldiers came, with iron rods and clubs set with nails. In the dark hundreds of men fought on a narrow ridge; some fell into the freezing river. The colonel was killed early. Several men who were missing were given back three days later.",
+    "China said nothing about its own losses for eight months, then named four. Indian, American and Australian reports have suggested more."
+   ]
+  },
+  {
+   "heading": "The heights",
+   "when": "August 2020–February 2021",
+   "text": [
+    "At the end of August Indian soldiers, among them Tibetans of a secret unit, climbed peaks south of the lake and looked down on Chinese camps. Warning shots were fired, the first for decades. A hundred thousand men spent the winter at minus thirty degrees. In February 2021 both sides left the lake."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "B. Santosh Babu",
+   "role": "Colonel, commander of the 16th Bihar Regiment",
+   "text": "From Suryapet in Telangana, thirty-seven years old. He received the Mahavir Chakra after his death."
+  },
+  {
+   "name": "Nyima Tenzin",
+   "role": "Soldier of the Special Frontier Force",
+   "text": "A Tibetan refugee killed by an old mine in August 2020. His funeral in Leh, with Indian and Tibetan flags, was the first public sign of a force that had been secret since 1962."
+  },
+  {
+   "name": "S. Jaishankar",
+   "role": "Foreign minister, former ambassador in Beijing",
+   "text": "Repeated for four years that relations cannot be normal while the border is not."
+  }
+ ],
+ "aftermath": [
+  "India banned TikTok and scores of other Chinese apps within two weeks, checked Chinese investment and moved closer to America, Japan and Australia. Yet it bought more from China each year, from telephones to solar panels.",
+  "Step by step the armies withdrew, leaving strips where nobody patrols. Herders from villages in Ladakh lost winter pastures. Opposition politicians and former officers said that India had lost ground; the government denied it.",
+  "In October 2024 the two sides settled the last two places, Depsang and Demchok. In August 2025 Prime Minister [[person:narendra-modi|Modi]] went to China for the first time in seven years, pilgrims could again walk round Mount Kailash, and direct flights began again. Tens of thousands of soldiers are still there."
+ ],
+ "acrossRegions": [
+  {
+   "r": "himalaya",
+   "text": "Ladakh got tunnels, bridges and airfields. In Arunachal Pradesh, where soldiers also fought with sticks in December 2022 near Tawang, China keeps renaming villages on its maps."
+  },
+  {
+   "r": "tibetchina",
+   "text": "On the other side China has built new villages, rail lines and airfields along the whole border."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Satellite pictures, statements of both governments, interviews with soldiers and officers."
+  },
+  {
+   "label": "debated",
+   "text": "Why China moved in 2020: the road, Ladakh's new status, America, or a test. Beijing has only said that India crossed the line first."
+  }
+ ],
+ "debates": [
+  "Was it wise to keep the rule of no guns on a night like this? Some say that it prevented a war."
+ ],
+ "timeline": [
+  {
+   "y": 1962,
+   "when": "October–November 1962",
+   "text": "War between India and China."
+  },
+  {
+   "y": 1975,
+   "when": "October 1975",
+   "text": "Four Indian soldiers are killed at Tulung La."
+  },
+  {
+   "y": 1996,
+   "when": "November 1996",
+   "text": "Both sides agree not to use firearms along the line."
+  },
+  {
+   "y": 2017,
+   "when": "June–August 2017",
+   "text": "The stand-off at Doklam."
+  },
+  {
+   "y": 2020,
+   "when": "15 June 2020",
+   "text": "The fight in the Galwan valley."
+  },
+  {
+   "y": 2021,
+   "when": "February 2021",
+   "text": "Both armies leave the Pangong lake."
+  },
+  {
+   "y": 2024,
+   "when": "21 October 2024",
+   "text": "Agreement on the last two places."
+  },
+  {
+   "y": 2025,
+   "when": "August 2025",
+   "text": "Modi visits China."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Hall of Fame, Leh",
+   "place": "leh",
+   "text": "Army museum about the wars on the roof of the world."
+  },
+  {
+   "name": "Pangong lake, Ladakh",
+   "place": "leh",
+   "text": "Salt lake at 4,200 metres, of which two thirds lie in Chinese hands; parts are open to visitors."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Shiv Aroor and Rahul Singh, India's Most Fearless 3 (2022)"
+  },
+  {
+   "level": "deeper",
+   "text": "Manoj Joshi, Understanding the India–China Border: The Enduring Threat of War in High Himalaya (2022)"
+  },
+  {
+   "level": "primary",
+   "text": "Ministry of External Affairs, statements of June 2020 and October 2024"
+  }
+ ],
+ "related": [
+  "india-china-war",
+  "article-370",
+  "covid-19-in-india"
+ ],
+ "sources": [
+  {
+   "title": "2020–2021 China–India skirmishes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2020%E2%80%932021_China%E2%80%93India_skirmishes",
+   "unverified": true
+  },
+  {
+   "title": "Ministry of External Affairs, Government of India",
+   "url": "https://www.mea.gov.in/",
+   "unverified": true
+  },
+  {
+   "title": "Manoj Joshi, Understanding the India–China Border: The Enduring Threat of War in High Himalaya (Hurst, 2022)",
+   "url": "https://openlibrary.org/search?q=Understanding+the+India-China+Border+Manoj+Joshi",
+   "unverified": true
+  }
+ ]
+}

@@ -15,7 +15,7 @@ MAX_WORDS = 42
 
 
 def plain(text):
-    return re.sub(r'\[\[(?:event|person):[a-z0-9-]+(?:#[a-z0-9-]+)?\|([^\]]+)\]\]', r'\1', text or '').strip()
+    return re.sub(r'\[\[(?:event|person|dynasty|fs):[a-z0-9-]+(?:#[a-z0-9-]+)?\|([^\]]+)\]\]', r'\1', text or '').strip()
 
 
 def teaser(text):

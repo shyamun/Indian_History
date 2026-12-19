@@ -2,16 +2,16 @@
   "id": "ch12",
   "num": 12,
   "from": 1947,
-  "to": 2026,
+  "to": 2008,
   "approx": false,
-  "span": "1947–2026",
+  "span": "1947–2008",
   "title": "Independent South Asia",
   "oneLine": "New nations, new borders and new democracies: South Asia rebuilt itself after Partition, through wars, reforms and fast change.",
-  "summary": "In 1947 India and Pakistan became independent; Sri Lanka and Burma followed in 1948. India integrated more than 500 princely states and adopted its Constitution in 1950. The region saw wars, including India and China in 1962 and India and Pakistan in 1947–48, 1965, 1971 and 1999, and Bangladesh was born in 1971. India's Emergency (1975–77), its economic reforms (1991), Sri Lanka's civil war (1983–2009) and Nepal's move to a republic (2008) shaped the decades since. Recent years appear as a short chronology.",
+  "summary": "In 1947 India and Pakistan became independent; Sri Lanka and Burma followed in 1948. India integrated more than 500 princely states and adopted its Constitution in 1950. The region saw wars, including India and China in 1962 and India and Pakistan in 1947–48, 1965, 1971 and 1999, and Bangladesh was born in 1971. India's Emergency (1975–77), its economic reforms (1991), Sri Lanka's civil war (1983–2009) and Nepal's move to a republic (2008) shaped the decades since. The years since 2009 are told in the next chapter.",
   "bigPicture": [
     "Independence in August 1947 came with Partition. Vallabhbhai Patel and V. P. Menon led the integration of more than 500 princely states into India, some by negotiation and some, like Hyderabad in 1948, by force. Kashmir's accession led to the first war between India and Pakistan (1947–48). India's Constitution, drafted by a committee chaired by B. R. Ambedkar, came into force on 26 January 1950.",
     "The new states took different paths. India held regular elections, reorganised its states by language from 1956, and built dams, steel plants and universities; the Green Revolution from the late 1960s made it self-sufficient in grain. Pakistan alternated between civilian and military rule, and in 1971 East Pakistan broke away as Bangladesh after a war of liberation. Sri Lanka, Nepal, Bhutan, the Maldives and Myanmar each followed their own course.",
-    "Wars and crises marked the period: India and China fought in 1962, and India and Pakistan in 1965, 1971 and at Kargil in 1999. India's Emergency (1975–77) suspended civil liberties until elections restored them. From 1991, economic reforms opened India's economy, and the region's economies grew fast. For about the last twenty years, this chapter gives only a short, sourced chronology, as the editorial policy asks."
+    "Wars and crises marked the period: India and China fought in 1962, and India and Pakistan in 1965, 1971 and at Kargil in 1999. India's Emergency (1975–77) suspended civil liberties until elections restored them. From 1991, economic reforms opened India's economy, and the region's economies grew fast. The years since 2009 are told in the next chapter."
   ],
   "regions": [
     {
@@ -90,6 +90,13 @@
       "text": "War between India and China."
     },
     {
+      "event": "naxalite-insurgency",
+      "y": 1967,
+      "when": "1967",
+      "text": "A rising at Naxalbari begins a long Maoist war.",
+      "place": "naxalbari"
+    },
+    {
       "event": "bangladesh-liberation-war",
       "y": 1971,
       "when": "1971",
@@ -110,10 +117,45 @@
       "place": "colombo"
     },
     {
+      "event": "violence-of-1984",
+      "y": 1984,
+      "when": "1984",
+      "text": "The army storms the Golden Temple, Indira Gandhi is killed, and thousands of Sikhs are murdered.",
+      "place": "amritsar"
+    },
+    {
+      "event": "bhopal-gas-disaster",
+      "y": 1984,
+      "when": "1984",
+      "text": "Poison gas from a pesticide factory kills thousands in Bhopal.",
+      "place": "bhopal"
+    },
+    {
+      "event": "kashmir-1990",
+      "y": 1990,
+      "when": "1990",
+      "text": "An armed revolt begins in Kashmir, and most Kashmiri Pandits flee.",
+      "place": "srinagar"
+    },
+    {
+      "event": "mandal-commission",
+      "y": 1990,
+      "when": "1990",
+      "text": "The government reserves jobs for the backward classes, and politics changes.",
+      "place": "delhi"
+    },
+    {
       "event": "economic-reforms-1991",
       "y": 1991,
       "when": "1991",
       "text": "India's economic reforms begin."
+    },
+    {
+      "event": "ayodhya",
+      "y": 1992,
+      "when": "1992",
+      "text": "A crowd tears down the Babri mosque at Ayodhya.",
+      "place": "ayodhya"
     },
     {
       "event": "nuclear-tests-1998",
@@ -128,78 +170,39 @@
       "text": "The Kargil war."
     },
     {
+      "event": "gujarat-2002",
+      "y": 2002,
+      "when": "2002",
+      "text": "A train burns at Godhra, and more than a thousand people are killed in Gujarat.",
+      "place": "godhra"
+    },
+    {
+      "event": "indian-ocean-tsunami",
+      "y": 2004,
+      "when": "2004",
+      "text": "A tsunami strikes the coasts of the Indian Ocean.",
+      "place": "nagapattinam"
+    },
+    {
+      "event": "rights-laws-2005",
+      "y": 2005,
+      "when": "2005",
+      "text": "New laws give citizens a right to information, to work and to the forest.",
+      "place": "beawar"
+    },
+    {
       "event": "nepal-becomes-a-republic",
       "y": 2008,
       "when": "2008",
       "text": "Nepal becomes a republic.",
       "place": "kathmandu"
-    }
-  ],
-  "recent": [
+    },
     {
+      "event": "mumbai-attacks-2008",
       "y": 2008,
-      "text": "Terror attacks in Mumbai kill 166 people.",
-      "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks"
-    },
-    {
-      "y": 2009,
-      "text": "Sri Lanka's civil war ends.",
-      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
-    },
-    {
-      "y": 2015,
-      "text": "A major earthquake strikes Nepal; later that year Nepal adopts a new constitution.",
-      "url": "https://en.wikipedia.org/wiki/April_2015_Nepal_earthquake"
-    },
-    {
-      "y": 2017,
-      "text": "India introduces a nationwide goods and services tax (GST).",
-      "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
-    },
-    {
-      "y": 2019,
-      "text": "India ends the special status of Jammu and Kashmir and divides it into two union territories.",
-      "url": "https://en.wikipedia.org/wiki/Revocation_of_the_special_status_of_Jammu_and_Kashmir"
-    },
-    {
-      "y": 2020,
-      "text": "The COVID-19 pandemic reaches South Asia.",
-      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India"
-    },
-    {
-      "y": 2021,
-      "text": "The Taliban return to power in Afghanistan.",
-      "url": "https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)"
-    },
-    {
-      "y": 2022,
-      "text": "Sri Lanka's economic crisis brings mass protests and the president's resignation.",
-      "url": "https://en.wikipedia.org/wiki/2022_Sri_Lankan_protests"
-    },
-    {
-      "y": 2023,
-      "text": "India's Chandrayaan-3 lands near the Moon's south pole.",
-      "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"
-    },
-    {
-      "y": 2024,
-      "text": "Bangladesh's prime minister resigns and leaves the country after weeks of student-led protests; an interim government takes over.",
-      "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"
-    },
-    {
-      "y": 2025,
-      "text": "After an attack that kills 26 people near Pahalgam in April, India and Pakistan fight a short military conflict in May, ending in a ceasefire on 10 May.",
-      "url": "https://www.usip.org/india-pakistan/"
-    },
-    {
-      "y": 2025,
-      "text": "Youth-led protests in Nepal bring down the government in September; a former chief justice becomes interim prime minister.",
-      "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"
-    },
-    {
-      "y": 2026,
-      "text": "Nepal holds fresh elections, and a new government takes office in March.",
-      "url": "https://www.aljazeera.com/news/2026/9/8/one-year-on-from-nepal-protests-have-gen-z-demands-been-met"
+      "when": "2008",
+      "text": "Ten gunmen attack Mumbai and kill 166 people.",
+      "place": "bombay"
     }
   ],
   "people": [
@@ -347,18 +350,6 @@
       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
     },
     {
-      "title": "The May 2025 border conflict (United States Institute of Peace)",
-      "url": "https://www.usip.org/india-pakistan/"
-    },
-    {
-      "title": "Nepal, September 2025 (International IDEA)",
-      "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"
-    },
-    {
-      "title": "Bangladesh, August 2024 (International IDEA)",
-      "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"
-    },
-    {
       "title": "Ramachandra Guha, India After Gandhi: The History of the World's Largest Democracy (2007)",
       "url": "https://openlibrary.org/search?q=India+After+Gandhi+Guha"
     },
@@ -409,7 +400,7 @@
         "In September 1962 Chinese troops came down from [[event:india-china-war#step-2|Thag La ridge towards the Namka Chu]], a stream below it where Indian soldiers held posts. On 20 October China launched [[event:india-china-war#step-3|its first offensive]] in both sectors; the Indian brigade on the Namka Chu was destroyed and Tawang fell. [[event:india-china-war#step-4|During the pause that followed]], the defence minister [[person:v-k-krishna-menon|V. K. Krishna Menon]] was forced to resign, and Nehru asked Britain and the United States for help.",
         "[[event:india-china-war#step-5|The second offensive]] in mid-November broke the Indian line at Se La and Bomdila; at Rezang La in Ladakh, a company of the Kumaon Regiment under Major Shaitan Singh fought almost to the last man. On 21 November [[event:india-china-war#step-6|China declared a ceasefire]] and withdrew in the east, but kept Aksai Chin. [[event:india-china-war|The war]] cost India more than a thousand soldiers killed and thousands captured, and changed its thinking about defence.",
         "Nehru died in May 1964. His successor, Lal Bahadur Shastri, faced a war with Pakistan in 1965, after Pakistan sent infiltrators into Kashmir. Tank battles were fought in the Punjab, and a ceasefire came in September; at Tashkent in January 1966 both sides agreed to withdraw, and Shastri died there the same night. His slogan Jai Jawan, Jai Kisan, hail the soldier, hail the farmer, is still remembered.",
-        "[[person:indira-gandhi|Indira Gandhi]], Nehru's daughter, became prime minister in 1966. After two failed monsoons India depended on American grain, so scientists such as M. S. Swaminathan and the agriculture ministry pushed new high-yielding wheat and rice, with irrigation and fertiliser. This Green Revolution, strongest in Punjab, Haryana and western Uttar Pradesh, more than doubled wheat output within seven years. In 1969 Indira nationalised fourteen large banks, and Vikram Sarabhai set up the Indian Space Research Organisation; [[person:homi-j-bhabha|Homi Bhabha]], founder of the atomic energy programme, had died in an air crash in 1966. In 1971 Indira won a huge victory with the slogan Garibi Hatao, remove poverty."
+        "[[person:indira-gandhi|Indira Gandhi]], Nehru's daughter, became prime minister in 1966. After two failed monsoons India depended on American grain, so scientists such as M. S. Swaminathan and the agriculture ministry pushed new high-yielding wheat and rice, with irrigation and fertiliser. This Green Revolution, strongest in Punjab, Haryana and western Uttar Pradesh, more than doubled wheat output within seven years. In 1969 Indira nationalised fourteen large banks, and Vikram Sarabhai set up the Indian Space Research Organisation; [[person:homi-j-bhabha|Homi Bhabha]], founder of the atomic energy programme, had died in an air crash in 1966. In 1971 Indira won a huge victory with the slogan Garibi Hatao, remove poverty. Meanwhile a peasant revolt at [[event:naxalite-insurgency|Naxalbari]] in West Bengal, in May 1967, had begun a Maoist movement that was to last almost sixty years."
       ]
     },
     {
@@ -431,8 +422,8 @@
         "In the early 1970s prices soared after a war, droughts and the world oil crisis. Students in Gujarat and Bihar protested against corruption, and the veteran socialist [[person:jayaprakash-narayan|Jayaprakash Narayan]], known as JP, called for a total revolution. On 12 June 1975 [[event:the-emergency#step-1|the Allahabad High Court]] found Indira Gandhi guilty of electoral malpractice in her 1971 campaign, in a case brought by her opponent Raj Narain, and set aside her election.",
         "On [[event:the-emergency#step-2|the night of 25 June]], after a huge opposition rally in Delhi, the president signed a proclamation of Emergency on her advice. Over the next hours and days JP, Morarji Desai, Atal Bihari Vajpayee and hundreds of other leaders were arrested. [[event:the-emergency#step-3|Detention and censorship]] followed: more than a hundred thousand people were held without trial, and newspapers had to show their pages to censors. In 1976 the Supreme Court ruled that detainees could not challenge their detention in court; Justice [[person:h-r-khanna|H. R. Khanna]] alone dissented.",
         "Parliament passed amendments [[event:the-emergency#step-4|changing the Constitution]] to limit the courts and lengthen its own term, and added the words socialist and secular to the Preamble. Indira's younger son, [[person:sanjay-gandhi|Sanjay Gandhi]], who held no office, drove [[event:the-emergency#step-5|a sterilisation campaign]] in which millions were sterilised, many under pressure, and slums were demolished in Delhi. In January 1977 Indira called [[event:the-emergency#step-6|elections]]; in March voters threw out Congress, and the Janata Party formed India's first non-Congress government under Morarji Desai. [[event:the-emergency|The Emergency]] became a lasting warning.",
-        "The Janata government broke apart, and Indira returned in 1980. In Punjab, demands for more autonomy turned into an armed movement led by Jarnail Singh Bhindranwale, who fortified the Golden Temple complex in Amritsar. In June 1984 the army stormed it in Operation Blue Star; hundreds were killed, including many pilgrims, and the Akal Takht was badly damaged. On 31 October 1984 Indira Gandhi was shot dead by two of her Sikh bodyguards. In the days that followed, mobs killed about three thousand Sikhs, most of them in Delhi.",
-        "[[person:rajiv-gandhi|Rajiv Gandhi]] succeeded his mother and won the largest majority in India's history. Weeks later, on the night of 2–3 December 1984, poisonous gas leaked from a Union Carbide pesticide factory in Bhopal, killing thousands of people within days and harming many more for life. Rajiv promoted computers and modern telephone exchanges, and signed accords that ended the Assam agitation in 1985 and the twenty-year insurgency in Mizoram in 1986. But a scandal over the purchase of Bofors guns damaged his government, and Congress lost the 1989 election."
+        "The Janata government broke apart, and Indira returned in 1980. In Punjab, demands for more autonomy turned into an armed movement led by Jarnail Singh Bhindranwale, who fortified the Golden Temple complex in Amritsar. In June 1984 the army stormed it in [[event:violence-of-1984|Operation Blue Star]]; hundreds were killed, including many pilgrims, and the Akal Takht was badly damaged. On 31 October 1984 Indira Gandhi was shot dead by two of her Sikh bodyguards. In the days that followed, [[event:violence-of-1984#step-3|mobs killed about three thousand Sikhs]], most of them in Delhi.",
+        "[[person:rajiv-gandhi|Rajiv Gandhi]] succeeded his mother and won the largest majority in India's history. Weeks later, on the night of 2–3 December 1984, [[event:bhopal-gas-disaster|poisonous gas leaked from a Union Carbide pesticide factory in Bhopal]], killing thousands of people within days and harming many more for life. Rajiv promoted computers and modern telephone exchanges, and signed accords that ended the Assam agitation in 1985 and the twenty-year insurgency in Mizoram in 1986. But a scandal over the purchase of Bofors guns damaged his government, and Congress lost the 1989 election."
       ]
     },
     {
@@ -451,7 +442,7 @@
       "title": "Reforms and the bomb",
       "when": "1989–1999",
       "body": [
-        "Politics changed after 1989. Prime Minister V. P. Singh decided in 1990 to reserve 27 per cent of central government jobs for Other Backward Classes, as the Mandal Commission had recommended, which set off fierce student protests; the Supreme Court upheld the decision in 1992. The movement to build a Ram temple at Ayodhya grew, and on 6 December 1992 a crowd demolished the sixteenth-century Babri Masjid there. Riots followed in many cities, and in March 1993 bomb blasts in Bombay killed 257 people.",
+        "Politics changed after 1989. Prime Minister V. P. Singh decided in 1990 to reserve 27 per cent of central government jobs for Other Backward Classes, [[event:mandal-commission|as the Mandal Commission had recommended]], which set off fierce student protests; the Supreme Court upheld the decision in 1992. The movement to build a Ram temple at Ayodhya grew, and on 6 December 1992 [[event:ayodhya|a crowd demolished the sixteenth-century Babri Masjid there]]. Riots followed in many cities, and in March 1993 bomb blasts in Bombay killed 257 people. In Kashmir [[event:kashmir-1990|an armed revolt]] against Indian rule began at the end of 1989, and most of the valley's Hindus, the Pandits, fled.",
         "The economy was in crisis too. [[event:economic-reforms-1991#step-1|The crisis deepened]] when the Gulf War of 1990–91 pushed up oil prices and cut the money sent home by Indian workers in the Gulf; India had to airlift some 170,000 of its citizens out of Kuwait. By mid-1991 India's foreign exchange could pay for only a few weeks of imports, and [[person:chandra-shekhar|Chandra Shekhar]]'s short-lived government had to use gold to raise cash. [[event:economic-reforms-1991#step-2|An election was called, and Rajiv Gandhi was assassinated]] during the campaign.",
         "Congress formed a government under [[person:p-v-narasimha-rao|P. V. Narasimha Rao]], who chose the economist [[person:manmohan-singh|Manmohan Singh]] as finance minister. In July 1991 they [[event:economic-reforms-1991#step-3|devalued the rupee and pledged gold]] with the Bank of England to borrow money. On 24 July [[event:economic-reforms-1991#step-4|a new industrial policy and a reforming budget]] ended licensing for most industries and opened the door to foreign investment. [[event:economic-reforms-1991#step-5|Loans from the IMF]] came with conditions, and [[event:economic-reforms-1991#step-6|the reforms widened]] to trade, banking, the stock market and telephones.",
         "[[event:economic-reforms-1991|The 1991 reforms]] made India one of the world's fastest-growing economies, and software firms in Bangalore, Hyderabad, Chennai and Pune began to serve the world, though how far the gains reached the poor is still debated. In 1992–93, too, amendments to the Constitution made elected panchayats and municipalities compulsory, with a third of their seats reserved for women.",
@@ -465,10 +456,10 @@
       "body": [
         "Within months the peace was broken. [[event:kargil-war#step-1|During the winter of 1998–99]], Pakistani soldiers dressed as militants crossed the Line of Control and occupied high ridges near Kargil and Drass, overlooking the road from Srinagar to Leh. In early May 1999 [[event:kargil-war#step-2|local shepherds reported the intruders]], and Indian patrols sent to check were ambushed.",
         "India launched [[event:kargil-war#step-3|Operation Vijay]], and the air force joined in with strikes on the occupied peaks. Infantry [[event:kargil-war#step-4|climbed the heights]] at night under fire, at 4,500 to 5,000 metres; Tololing was taken in June. [[event:kargil-war#step-5|Tiger Hill and Point 4875]] were recaptured in early July; at Point 4875 Captain Vikram Batra was killed leading his men and was awarded the Param Vir Chakra. Under American pressure, [[event:kargil-war#step-6|Nawaz Sharif agreed to withdraw]], and on 26 July India declared the operation complete. [[event:kargil-war|The Kargil war]] cost 527 Indian lives. In October 1999 Pakistan's army chief, [[person:pervez-musharraf|Pervez Musharraf]], overthrew Sharif.",
-        "The new century brought more violence and new hopes. Militants attacked India's Parliament in December 2001, and the two armies stood ready for war for months. In 2002, after 59 people, most of them pilgrims returning from Ayodhya, died in a fire on a train at Godhra, communal violence in Gujarat killed more than a thousand people, most of them Muslims. On 26 December 2004 a tsunami struck the coasts of Tamil Nadu, the Andaman and Nicobar Islands, Sri Lanka and the Maldives, killing tens of thousands across the region.",
-        "India's economy grew faster than ever, and mobile phones spread to the villages. In 2004 a Congress-led coalition returned to power with Manmohan Singh as prime minister; its laws gave citizens a right to information and rural households a hundred days of paid work a year, and in 2008 it completed a nuclear agreement with the United States.",
+        "The new century brought more violence and new hopes. Militants attacked India's Parliament in December 2001, and the two armies stood ready for war for months. In 2002, after 59 people, most of them pilgrims returning from Ayodhya, died in a fire on a train at Godhra, [[event:gujarat-2002|communal violence in Gujarat killed more than a thousand people]], most of them Muslims. On 26 December 2004 [[event:indian-ocean-tsunami|a tsunami struck the coasts]] of Tamil Nadu, the Andaman and Nicobar Islands, Sri Lanka and the Maldives, killing tens of thousands across the region.",
+        "India's economy grew faster than ever, and mobile phones spread to the villages. In 2004 a Congress-led coalition returned to power with Manmohan Singh as prime minister; [[event:rights-laws-2005|its laws gave citizens a right to information]] and rural households a hundred days of paid work a year, and in 2008 it completed a nuclear agreement with the United States.",
         "In Nepal, the Maoists began [[event:nepal-becomes-a-republic#step-1|a war in the hills]] in 1996. On 1 June 2001, in [[event:nepal-becomes-a-republic#step-2|the palace massacre]], Crown Prince Dipendra shot King Birendra and most of the royal family before turning the gun on himself, according to the official inquiry. The new king, [[person:gyanendra-shah|Gyanendra]], [[event:nepal-becomes-a-republic#step-3|took full power]] in February 2005. Nepal's parties and the Maoists then formed [[event:nepal-becomes-a-republic#step-4|an unlikely alliance]], agreed in Delhi in November 2005.",
-        "In April 2006 [[event:nepal-becomes-a-republic#step-5|a second People's Movement]] filled the streets for nineteen days until the king gave way. [[event:nepal-becomes-a-republic#step-6|A peace agreement and an interim order]] followed under [[person:girija-prasad-koirala|Girija Prasad Koirala]], and the Maoists joined elections to a Constituent Assembly. On 28 May 2008 [[event:nepal-becomes-a-republic#step-7|the assembly voted]] to end 240 years of monarchy, and [[event:nepal-becomes-a-republic|Nepal became a republic]]. The years since 2008, from the attacks on Mumbai to the present day, appear as a short chronology on the next page."
+        "In April 2006 [[event:nepal-becomes-a-republic#step-5|a second People's Movement]] filled the streets for nineteen days until the king gave way. [[event:nepal-becomes-a-republic#step-6|A peace agreement and an interim order]] followed under [[person:girija-prasad-koirala|Girija Prasad Koirala]], and the Maoists joined elections to a Constituent Assembly. On 28 May 2008 [[event:nepal-becomes-a-republic#step-7|the assembly voted]] to end 240 years of monarchy, and [[event:nepal-becomes-a-republic|Nepal became a republic]]. On 26 November 2008 ten gunmen from Pakistan [[event:mumbai-attacks-2008|attacked Mumbai]] and killed 166 people in three days. The years since then are told in the next chapter."
       ]
     }
   ]

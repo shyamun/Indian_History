@@ -1,0 +1,195 @@
+{
+ "id": "nepal-uprising-2025",
+ "chapter": "ch13",
+ "y": 2025,
+ "when": "September 2025–March 2026",
+ "title": "Nepal's young people bring down a government",
+ "places": [
+  "kathmandu"
+ ],
+ "regions": [
+  "himalaya"
+ ],
+ "focus": {
+  "year": 2025,
+  "place": "kathmandu",
+  "zoom": 6.2
+ },
+ "summary": "On 8 September 2025 pupils and students in school uniform marched in Kathmandu against corruption and a ban on social media. Police shot nineteen of them dead. The next day the prime minister resigned, and the parliament, the palace of ministries and many politicians' houses went up in flames. A former chief justice, chosen partly in an internet chat, governed for six months. In March 2026 voters gave a landslide to a new party led by a thirty-five-year-old engineer and rapper.",
+ "background": [
+  "Since the [[event:nepal-earthquake-2015|constitution of 2015]] three elderly party leaders had taken turns in office, in every combination. None of the fourteen governments since 2008 lasted its full term. Money for airports and for refugees' papers disappeared; nobody of rank was punished.",
+  "Every day more than two thousand young Nepalis flew out to work in the Gulf, Malaysia or Japan. A third of the country's income came from what they sent home. On TikTok people compared their dust and their coffins with the cars and handbags of politicians' children, the \"nepo kids\".",
+  "In neighbouring [[event:sri-lanka-crisis-2022|Sri Lanka]] and [[event:bangladesh-uprising-2024|Bangladesh]] the young had shown what was possible."
+ ],
+ "story": [
+  {
+   "heading": "The ban",
+   "when": "4 September 2025",
+   "text": [
+    "The government of K. P. Sharma Oli blocked twenty-six platforms, from Facebook to YouTube, because they had not registered. For families it cut the line to sons abroad. For the young it was the proof that the old men were afraid."
+   ]
+  },
+  {
+   "heading": "Monday",
+   "when": "8 September",
+   "text": [
+    "A group called Hami Nepal, which had sent relief after the earthquake, told people to come in uniform and bring books. Tens of thousands did. Near the parliament some climbed the fence. Police fired live bullets, aimed at heads and chests, as doctors later found. Seventeen died in Kathmandu and two in the east. That night the ban was lifted. It was too late."
+   ]
+  },
+  {
+   "heading": "Tuesday",
+   "when": "9 September",
+   "text": [
+    "Curfew or not, the streets filled. Oli resigned at noon and was flown away by the army. Crowds burned the parliament, the supreme court, the great Rana palace of Singha Durbar with its ministries, hotels and the homes of leaders. Prisoners broke out by thousands. Among the dead, more than seventy in the end, were protesters, prisoners, looters and policemen. Many of those who had called the march said: this was not us."
+   ]
+  },
+  {
+   "heading": "A government from a chat room",
+   "when": "10–12 September",
+   "text": [
+    "The army kept order, and its chief asked the young whom they wanted. On the game platform Discord some ten thousand argued through the night and voted. The choice fell on Sushila Karki, seventy-three, once chief justice and known for jailing a minister. On 12 September she became the first woman to lead a government of Nepal. Parliament was dissolved."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Sushila Karki",
+   "role": "Interim prime minister, September 2025–March 2026",
+   "text": "Farmer's daughter from Biratnagar. She said she would not stay a day longer than six months, and did not."
+  },
+  {
+   "name": "Sudan Gurung",
+   "role": "Head of Hami Nepal",
+   "text": "A former event manager who turned to relief work after losing his child in the earthquake of 2015."
+  },
+  {
+   "name": "Balendra Shah",
+   "role": "Prime minister since 27 March 2026",
+   "text": "Known as Balen: engineer, rapper, and since 2022 mayor of Kathmandu, elected without a party."
+  }
+ ],
+ "aftermath": [
+  "On 5 March 2026 Nepal voted. The Rastriya Swatantra Party, founded only in 2022, with Balendra Shah at its head, won almost two thirds of the seats. The old parties, Congress and communists, were crushed. At thirty-five he is the youngest head of government in the country's history.",
+  "He inherits burnt offices, an economy that lives from emigration, and high hopes. A year after the protests many of the young said that the trials of those who gave the order to shoot were moving too slowly.",
+  "The archives and courts lost files that cannot be replaced. Citizens scanned what they had at home."
+ ],
+ "acrossRegions": [
+  {
+   "r": "himalaya",
+   "text": "Outside the capital the movement was strong in Pokhara, Itahari and the towns of the plains; hill villages followed it by telephone."
+  },
+  {
+   "r": "ganga",
+   "text": "India closed the crossings for some days. It welcomed the interim government quickly, and stayed silent about the rest."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Films from hundreds of telephones, hospital and police records, the chat itself, and election results."
+  },
+  {
+   "label": "debated",
+   "text": "Who set the fires on the second day, the marchers, party gangs, royalists or criminals. An inquiry has not settled it."
+  }
+ ],
+ "debates": [
+  "A parliament was burnt, and six months later a better loved one was elected. Is that a success of democracy or a warning?"
+ ],
+ "timeline": [
+  {
+   "y": 2008,
+   "when": "28 May 2008",
+   "text": "Nepal becomes a republic."
+  },
+  {
+   "y": 2015,
+   "when": "20 September 2015",
+   "text": "The constitution."
+  },
+  {
+   "y": 2025,
+   "when": "4 September 2025",
+   "text": "Twenty-six platforms are blocked."
+  },
+  {
+   "y": 2025,
+   "when": "8 September 2025",
+   "text": "Nineteen protesters are shot."
+  },
+  {
+   "y": 2025,
+   "when": "9 September 2025",
+   "text": "The prime minister resigns; parliament burns."
+  },
+  {
+   "y": 2025,
+   "when": "12 September 2025",
+   "text": "Sushila Karki becomes interim prime minister."
+  },
+  {
+   "y": 2026,
+   "when": "5 March 2026",
+   "text": "Election."
+  },
+  {
+   "y": 2026,
+   "when": "27 March 2026",
+   "text": "Balendra Shah becomes prime minister."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Maitighar Mandala, Kathmandu",
+   "place": "kathmandu",
+   "text": "The roundabout where protests in Nepal begin."
+  },
+  {
+   "name": "Singha Durbar, Kathmandu",
+   "place": "kathmandu",
+   "text": "Rana palace of 1908 with a white front like Versailles, burnt in 1973 and again in 2025."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Prashant Jha, Battles of the New Republic (2014), for the background"
+  },
+  {
+   "level": "deeper",
+   "text": "Jeevan R. Sharma, Political Economy of Social Change and Development in Nepal (2021)"
+  },
+  {
+   "level": "primary",
+   "text": "International IDEA, Democracy Tracker: Nepal, September 2025"
+  }
+ ],
+ "related": [
+  "nepal-becomes-a-republic",
+  "nepal-earthquake-2015",
+  "bangladesh-uprising-2024",
+  "sri-lanka-crisis-2022"
+ ],
+ "sources": [
+  {
+   "title": "2025 Nepalese Gen Z protests (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests",
+   "unverified": true
+  },
+  {
+   "title": "Nepal, September 2025 (International IDEA, Democracy Tracker)",
+   "url": "https://www.idea.int/democracytracker/report/nepal/september-2025",
+   "unverified": true
+  },
+  {
+   "title": "Balendra Shah sworn in as Nepal's prime minister (Dawn, March 2026)",
+   "url": "https://www.dawn.com/news/1986102",
+   "unverified": true
+  },
+  {
+   "title": "One year on from Nepal protests, have Gen Z demands been met? (Al Jazeera, 8 September 2026)",
+   "url": "https://www.aljazeera.com/news/2026/9/8/one-year-on-from-nepal-protests-have-gen-z-demands-been-met",
+   "unverified": true
+  }
+ ]
+}

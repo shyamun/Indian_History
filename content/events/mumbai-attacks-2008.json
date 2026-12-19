@@ -1,0 +1,194 @@
+{
+ "id": "mumbai-attacks-2008",
+ "chapter": "ch12",
+ "y": 2008,
+ "when": "26–29 November 2008",
+ "title": "The attack on Mumbai",
+ "places": [
+  "bombay",
+  "karachi",
+  "delhi"
+ ],
+ "regions": [
+  "deccan",
+  "west",
+  "northwest"
+ ],
+ "focus": {
+  "year": 2008,
+  "place": "bombay",
+  "zoom": 5.0
+ },
+ "summary": "On the evening of 26 November 2008 ten young men from Pakistan landed in Mumbai in a rubber boat. In groups of two they opened fire in the main railway station, a café, two luxury hotels, a hospital and a Jewish centre. For sixty hours the city and the world watched on television. They killed 166 people. Nine of them were shot; the tenth was taken alive, tried and hanged. The men who had sent them have hardly been punished.",
+ "background": [
+  "Militant groups fighting in [[event:kashmir-1990|Kashmir]] had widened their war to all of India. In December 2001 gunmen attacked Parliament in Delhi, and two armies stood face to face for ten months. In July 2006 bombs in Mumbai's suburban trains killed 209 people.",
+  "The Lashkar-e-Taiba, the army of the pure, was founded in Pakistan around 1990 with help from its secret service. Pakistan banned it in 2002, but its leaders went on working through a charity with schools and hospitals.",
+  "An American of Pakistani descent, David Headley, visited Mumbai five times and filmed the targets. American and Indian services had pieces of warning about an attack from the sea, and did not put them together."
+ ],
+ "story": [
+  {
+   "heading": "From the sea",
+   "when": "22–26 November",
+   "text": [
+    "The ten left Karachi by ship, captured an Indian fishing boat, the Kuber, killed four of its crew and made the captain steer to Mumbai before they killed him too. At about half past eight in the evening they landed beside a fishermen's colony. People asked who they were; students, they answered."
+   ]
+  },
+  {
+   "heading": "The station and the streets",
+   "when": "the first night",
+   "text": [
+    "At the Chhatrapati Shivaji Terminus two of them fired into the waiting crowd and killed more than fifty, rich and poor, Hindus and Muslims, many of them migrants on the way home. The announcer, Vishnu Zende, saw it from his cabin and told people over the loudspeaker which way to run. Outside a hospital the gunmen killed Hemant Karkare, the head of the state's anti-terror police, and two other senior officers in their jeep.",
+    "At a road block the constable Tukaram Omble, armed with a stick, grabbed the barrel of a rifle and held it while he was shot. His colleagues took the gunman alive: Ajmal Kasab, twenty-one years old."
+   ]
+  },
+  {
+   "heading": "Two hotels and a house of prayer",
+   "when": "27–29 November",
+   "text": [
+    "At the Taj Mahal hotel and the Oberoi the gunmen took hostages and set fires. Cooks and waiters hid guests, led them out through the kitchens, and many died doing so. At Nariman House a young rabbi, Gavriel Holtzberg, and his pregnant wife Rivka were murdered; their nanny, Sandra Samuel, ran out with their small son in her arms.",
+    "Commandos from Delhi arrived only in the morning, because they had to wait for an aeroplane. Floor by floor they ended it on 29 November. All the time men in Pakistan spoke to the gunmen on the telephone, watched the same television pictures and told them what to do. The calls were recorded."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Tukaram Omble",
+   "role": "Assistant sub-inspector of police",
+   "text": "A former soldier. His sacrifice gave India its one living witness to the plot."
+  },
+  {
+   "name": "Hemant Karkare",
+   "role": "Chief of the anti-terrorism squad",
+   "text": "Had just been investigating Hindu extremists for an earlier bomb. His death gave rise to rumours, for which courts found no basis."
+  },
+  {
+   "name": "Ajmal Kasab",
+   "role": "Gunman",
+   "text": "A poor labourer's son from Pakistan's Punjab. He had a public trial with a lawyer, was found guilty in 2010 and hanged in November 2012."
+  }
+ ],
+ "aftermath": [
+  "India did not attack. [[person:manmohan-singh|Manmohan Singh]] chose to show the evidence to the world. Pakistan first denied everything, then admitted in February 2009 that part of the plan had been made on its soil. Its trial of seven men never finished. Hafiz Saeed, the founder of the group, was jailed in 2020 for financing terrorism, not for Mumbai.",
+  "Headley is in an American prison. His friend Tahawwur Rana, who had helped him, was handed over to India in April 2025.",
+  "India set up a National Investigation Agency, stationed commandos in four cities and gave the coast guard new boats and radar. Trust between the two countries, which had been closer to a settlement on Kashmir than ever, was gone, and did not come back.",
+  "People remember the city's answer: on 3 December a vast crowd without party flags stood at the Gateway of India, angry with terrorists and with its own politicians."
+ ],
+ "acrossRegions": [
+  {
+   "r": "deccan",
+   "text": "Mumbai was back at work within days. The praise for its \"spirit\" made some angry: the poor have no choice, they said."
+  },
+  {
+   "r": "northwest",
+   "text": "In the same years Pakistan itself lost thousands of people to suicide bombers; in 2007 its former prime minister Benazir Bhutto was murdered."
+  },
+  {
+   "r": "west",
+   "text": "Fishermen from Gujarat, like the crew of the Kuber, are often the first to pay for the quarrel at sea."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The recorded telephone calls, the trial of Kasab, the testimony of Headley in Chicago, cameras in the station and hotels."
+  },
+  {
+   "label": "debated",
+   "text": "How far officers of Pakistan's secret service took part. Headley named some; Pakistan denies it."
+  }
+ ],
+ "debates": [
+  "Was it right not to strike back in 2008? In [[event:operation-sindoor|2016, 2019 and 2025]] India chose differently."
+ ],
+ "timeline": [
+  {
+   "y": 1993,
+   "when": "12 March 1993",
+   "text": "Bombs in Bombay kill 257 people."
+  },
+  {
+   "y": 2001,
+   "when": "13 December 2001",
+   "text": "Gunmen attack the Parliament of India."
+  },
+  {
+   "y": 2006,
+   "when": "11 July 2006",
+   "text": "Bombs in Mumbai's trains kill 209 people."
+  },
+  {
+   "y": 2008,
+   "when": "26–29 November 2008",
+   "text": "The attack on Mumbai."
+  },
+  {
+   "y": 2009,
+   "when": "February 2009",
+   "text": "Pakistan admits that part of the plot was made there."
+  },
+  {
+   "y": 2012,
+   "when": "21 November 2012",
+   "text": "Ajmal Kasab is hanged."
+  },
+  {
+   "y": 2025,
+   "when": "April 2025",
+   "text": "Tahawwur Rana is handed over to India."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Chhatrapati Shivaji Maharaj Terminus, Mumbai",
+   "place": "bombay",
+   "text": "The great Victorian station, a World Heritage site; a plaque lists the dead."
+  },
+  {
+   "name": "Nariman Light House, Colaba",
+   "place": "bombay",
+   "text": "The Jewish centre, reopened in 2014, with a memorial on the upper floors."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Cathy Scott-Clark and Adrian Levy, The Siege: The Attack on the Taj (2013)"
+  },
+  {
+   "level": "deeper",
+   "text": "Angel Rabasa and others, The Lessons of Mumbai (RAND, 2009)"
+  },
+  {
+   "level": "primary",
+   "text": "State of Maharashtra v. Mohammed Ajmal Mohammad Amir Kasab, judgment of the Supreme Court (2012)"
+  }
+ ],
+ "related": [
+  "kashmir-1990",
+  "kargil-war",
+  "operation-sindoor",
+  "ayodhya"
+ ],
+ "sources": [
+  {
+   "title": "2008 Mumbai attacks (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks",
+   "unverified": true
+  },
+  {
+   "title": "Angel Rabasa and others, The Lessons of Mumbai (RAND Corporation, 2009)",
+   "url": "https://www.rand.org/pubs/occasional_papers/OP249.html",
+   "unverified": true
+  },
+  {
+   "title": "Cathy Scott-Clark and Adrian Levy, The Siege: The Attack on the Taj (Penguin, 2013)",
+   "url": "https://openlibrary.org/search?q=The+Siege+Attack+on+the+Taj+Scott-Clark+Levy",
+   "unverified": true
+  },
+  {
+   "title": "National Investigation Agency (Government of India)",
+   "url": "https://nia.gov.in/",
+   "unverified": true
+  }
+ ]
+}

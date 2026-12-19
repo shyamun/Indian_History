@@ -1,0 +1,183 @@
+{
+ "id": "indian-ocean-tsunami",
+ "chapter": "ch12",
+ "y": 2004,
+ "when": "26 December 2004",
+ "title": "The Indian Ocean tsunami",
+ "places": [
+  "nagapattinam",
+  "colombo",
+  "portblair",
+  "jaffna"
+ ],
+ "regions": [
+  "south",
+  "lanka",
+  "seasia"
+ ],
+ "focus": {
+  "year": 2004,
+  "place": "nagapattinam",
+  "zoom": 4.6
+ },
+ "summary": "On the Sunday after Christmas 2004 the sea floor west of Sumatra broke along 1,300 kilometres. Waves as high as houses crossed the Indian Ocean. They reached the Andaman and Nicobar Islands within half an hour and Sri Lanka and Tamil Nadu in about two. There was no warning system, and hardly anyone knew what a tsunami was. Of about 227,000 dead in fourteen countries some 35,000 were in Sri Lanka and more than 12,000 in India.",
+ "background": [
+  "The plate that carries India slides under the one that carries Burma and Sumatra by a few centimetres a year. Where it sticks, the strain builds up for centuries. Tamil poems of two thousand years ago remember lands swallowed by the sea, and the port of Puhar is said to have been lost in this way; but the last great waves on this coast, in 1881 and 1941, were forgotten.",
+  "The shore was crowded: fishing villages in front, then roads, temples, hotels. In Sri Lanka a ceasefire in the [[event:sri-lankan-civil-war|civil war]] had held for almost three years."
+ ],
+ "story": [
+  {
+   "heading": "The break",
+   "when": "6.29 a.m. Indian time",
+   "text": [
+    "The earthquake, of magnitude 9.1 or more, lasted about ten minutes, longer than any ever recorded. On Great Nicobar the land sank by more than four metres; the lighthouse at Indira Point, India's southernmost tip, has stood in the sea since then. Whole villages of the Nicobarese disappeared, together with an air force base on Car Nicobar.",
+    "The Onge and Jarawa of the Andamans, who number only a few hundred, lost almost nobody. Their elders knew that when the earth shakes and the water draws back one must run uphill."
+   ]
+  },
+  {
+   "heading": "The second hour",
+   "when": "8.30–9.30 a.m.",
+   "text": [
+    "In Tamil Nadu it was low season for fishing and high season for games on the beach. First the sea went out and children ran after the fish. Then it came as a black wall. In Nagapattinam district alone more than 6,000 people died, many of them fishing families and pilgrims at the church of Velankanni. Three times as many women as men were lost in some villages: they were waiting on the shore, could not swim and went back for children.",
+    "In Sri Lanka two thirds of the coast was hit. At Peraliya the wave lifted a crowded train, the Queen of the Sea, off its rails, and some 1,700 people died in it, the worst railway disaster ever. In the Maldives, where no place is higher than two metres, eighty-two people died and fourteen islands had to be evacuated."
+   ]
+  },
+  {
+   "heading": "Help",
+   "when": "after 26 December",
+   "text": [
+    "Neighbours and temples, churches and mosques cooked for hundreds of thousands. The Indian navy had ships off Sri Lanka and the Maldives within a day. India refused foreign governments' aid for itself and sent its own to others. More money came in from ordinary people around the world than for any disaster before.",
+    "Not all were helped equally. In some camps Dalits were refused tents and water beside fishing families. In Sri Lanka tourists' beaches were cleared faster than villages were rebuilt."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "J. Radhakrishnan",
+   "role": "District officer at Nagapattinam",
+   "text": "Arrived in the first days and stayed with the job for years; he and his wife looked after children orphaned by the wave."
+  },
+  {
+   "name": "Vijayakumar Gunasekaran",
+   "role": "Fisherman's son",
+   "text": "Working in Singapore, he saw the first news on television and telephoned his village, Nallavadu near Pondicherry. The loudspeaker of its small internet centre sent all 3,600 people away from the shore in time."
+  },
+  {
+   "name": "The Nicobarese captains",
+   "role": "Elected heads of villages",
+   "text": "Asked to rebuild in their own way with tools and wood, not with tin sheds. They were mostly overruled."
+  }
+ ],
+ "aftermath": [
+  "In 2005 India passed a Disaster Management Act and built a warning centre for the whole ocean in Hyderabad, which has worked since 2007. The lesson was used for storms as well: in 1999 a cyclone killed about 10,000 people in Odisha; in 2013 one of the same strength killed fewer than fifty, because nearly a million had been moved.",
+  "In Aceh in Indonesia the disaster helped to end a war. In Sri Lanka a plan to share the aid between the government and the Tamil Tigers was stopped in court, and within two years the war was back.",
+  "Fishing families were moved inland, into rows of concrete houses. Many went back to the beach every day, and some sold the houses."
+ ],
+ "acrossRegions": [
+  {
+   "r": "south",
+   "text": "Kerala's coast was hit too, around Kollam. The stone temple at Mamallapuram stood; for a moment, when the sea drew back, people saw rows of carved rocks on the sea bed."
+  },
+  {
+   "r": "lanka",
+   "text": "Every second fishing boat of the island was lost. The east, poor and divided by war, had the most dead."
+  },
+  {
+   "r": "seasia",
+   "text": "Aceh in Sumatra lost about 170,000 people, Thailand more than 8,000, many of them tourists."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Seismographs, tide gauges, satellite pictures, government lists and thousands of eyewitness accounts and films."
+  },
+  {
+   "label": "debated",
+   "text": "The exact numbers of dead; thousands were buried without names."
+  }
+ ],
+ "debates": [
+  "Should people be kept away from a dangerous shore, or helped to live there safely? For fishing families the sea is the road to work."
+ ],
+ "timeline": [
+  {
+   "y": 1941,
+   "when": "26 June 1941",
+   "text": "An Andaman earthquake sends a wave to India's east coast."
+  },
+  {
+   "y": 1999,
+   "when": "October 1999",
+   "text": "A super cyclone kills about 10,000 people in Odisha."
+  },
+  {
+   "y": 2004,
+   "when": "26 December 2004",
+   "text": "The earthquake and tsunami."
+  },
+  {
+   "y": 2005,
+   "when": "December 2005",
+   "text": "India passes the Disaster Management Act."
+  },
+  {
+   "y": 2007,
+   "when": "October 2007",
+   "text": "The warning centre in Hyderabad opens."
+  },
+  {
+   "y": 2013,
+   "when": "October 2013",
+   "text": "Cyclone Phailin: mass evacuation saves Odisha."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Tsunami memorial, Nagapattinam",
+   "place": "nagapattinam",
+   "text": "Names and a pillar near the harbour; on 26 December lamps are set on the water."
+  },
+  {
+   "name": "Tsunami Photo Museum, Peraliya near Hikkaduwa (Sri Lanka)",
+   "place": "colombo",
+   "text": "A private museum in a rebuilt house, close to the line where the train was lost."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Sonali Deraniyagala, Wave (2013)"
+  },
+  {
+   "level": "deeper",
+   "text": "Tsunami Evaluation Coalition, Joint Evaluation of the International Response (2006)"
+  },
+  {
+   "level": "primary",
+   "text": "Indian National Centre for Ocean Information Services, records of the event"
+  }
+ ],
+ "related": [
+  "sri-lankan-civil-war",
+  "mumbai-attacks-2008",
+  "rights-laws-2005"
+ ],
+ "sources": [
+  {
+   "title": "2004 Indian Ocean earthquake and tsunami (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+   "unverified": true
+  },
+  {
+   "title": "Indian Tsunami Early Warning Centre (INCOIS, Government of India)",
+   "url": "https://incois.gov.in/",
+   "unverified": true
+  },
+  {
+   "title": "Sonali Deraniyagala, Wave (Virago and Knopf, 2013)",
+   "url": "https://openlibrary.org/search?q=Wave+Sonali+Deraniyagala",
+   "unverified": true
+  }
+ ]
+}
