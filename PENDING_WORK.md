@@ -91,7 +91,7 @@ Kannada first, then Hindi, Tamil, Telugu, Malayalam. Until then English shows wi
 | New event pages | 31 | ✔ | ✔ | ✔ | ✘ | ✘ |
 | Life stories | 111 | ✔ | ✔ | ✘ | ✘ | ✘ |
 | Dynasty and group pages | 66 | ✔ | ✔ | ✔ | ✘ | ✘ |
-| Names of people (no translated name yet) | 279 | ✔ | ✔ | ✘ | ✘ | ✘ |
+| Names of people (no translated name yet) | 279 | ✔ | ✔ | ✔ | ✘ | ✘ |
 
 Files: `content/i18n/<lang>/chapters/ch13.json` (`pages`), `content/i18n/<lang>/events/<id>.json`, `content/i18n/<lang>/people/<id>.json`, `content/i18n/<lang>/dynasties/<id>.json`. A missing name is filled when the text that names the person is translated (a chapter, an event, or the `rulers` list of a translated dynasty page), or with a `names` entry in the life story.
 
