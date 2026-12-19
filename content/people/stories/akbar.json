@@ -1,0 +1,93 @@
+{
+ "id": "akbar",
+ "name": "Akbar",
+ "tagline": "The emperor who could not read and made an empire out of conversation",
+ "life": "1542–1605",
+ "summary": "Akbar was crowned at thirteen on a brick platform in a garden. Over fifty years he turned a shaky conquest into a state that reached from Kabul to the Bay of Bengal and that Hindus and Muslims ran together. He asked every religion questions and was satisfied by none.",
+ "story": [
+  {
+   "heading": "Born in the desert",
+   "when": "1542–1556",
+   "text": [
+    "His father [[person:humayun|Humayun]] was a refugee when Akbar was born at Umarkot in Sindh, in the house of a Rajput ruler. He grew up in Afghanistan with his uncles, hunting and running pigeons, and wore out four tutors. He never learned to read, and may have been dyslexic; later he had books read to him every day and remembered them.",
+    "Humayun won Delhi back and died falling down his library stairs. Akbar's guardian [[person:bairam-khan|Bairam Khan]] beat [[person:hemu|Hemu]] at [[event:second-battle-of-panipat|the second battle of Panipat]] in 1556 and ran the empire."
+   ]
+  },
+  {
+   "heading": "Taking charge",
+   "when": "1560–1564",
+   "text": [
+    "At eighteen he sent Bairam Khan on pilgrimage. When his foster brother murdered a minister, Akbar knocked him down with his own fist and had him thrown from the terrace, twice, to be sure. From then on he ruled himself.",
+    "In 1562 he married the daughter of the Kachhwaha raja of Amber and let her keep her own religion. Her brother's son [[person:man-singh|Man Singh]] became one of his greatest generals. In 1563 and 1564 he ended the pilgrim tax and the jizya, the tax on non-Muslims."
+   ]
+  },
+  {
+   "heading": "The conqueror",
+   "when": "1564–1601",
+   "text": [
+    "He could be terrible. After the siege of Chittor in 1568 he ordered the killing of some thirty thousand people, most of them peasants who had taken shelter there. Most Rajput houses joined him; Mewar did not, and [[person:rana-pratap|Rana Pratap]] fought on after [[event:battle-of-haldighati|Haldighati]]. Gujarat, Bengal, Kashmir, Sindh and parts of the Deccan followed.",
+    "His minister Todar Mal measured the land and fixed the tax from ten-year averages. Officers of every background were given ranks, mansabs, with a number of horsemen to keep."
+   ]
+  },
+  {
+   "heading": "The house of worship",
+   "when": "1575–1582",
+   "text": [
+    "At his new city of Fatehpur Sikri he held debates on Thursday nights, first among Muslim scholars, who insulted each other so badly that he lost respect for them, and then with Hindus, Jains, Zoroastrians and Jesuits from Goa. He stopped eating meat on many days, worshipped the sun and opened a small circle of disciples, later called Din-i Ilahi. His watchword was sulh-i kul, peace with all. The historian [[person:abd-al-qadir-badauni|Badauni]] was horrified and wrote it all down in secret.",
+    "He had the Mahabharata translated into Persian, with pictures. Tansen sang for him, and [[person:tulsidas|Tulsidas]] wrote in his time."
+   ]
+  },
+  {
+   "heading": "The last quarrel",
+   "when": "1600–1605",
+   "text": [
+    "His son Salim rebelled and had Akbar's closest friend, the writer Abul Fazl, murdered. Two other sons drank themselves to death. Father and son made peace just before Akbar died in October 1605."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave the [[dynasty:mughals|Mughal]] empire the shape it kept for a century. His idea that a ruler must stand above the quarrels of religions is still appealed to, and attacked, today."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Abul Fazl's Akbarnama and Ain-i Akbari, Badauni's secret history, Jesuit letters and thousands of documents."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Din-i Ilahi was a new religion or an order of loyal servants, and what he himself believed at the end."
+  }
+ ],
+ "related": [
+  "humayun",
+  "bairam-khan",
+  "hemu",
+  "man-singh",
+  "rana-pratap",
+  "abd-al-qadir-badauni",
+  "jahangir",
+  "tulsidas"
+ ],
+ "sources": [
+  {
+   "title": "Akbar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Akbar",
+   "unverified": true
+  },
+  {
+   "title": "Fatehpur Sikri (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/255/",
+   "unverified": true
+  },
+  {
+   "title": "Ira Mukhoty, Akbar: The Great Mughal (Aleph, 2020)",
+   "url": "https://openlibrary.org/search?q=Akbar+The+Great+Mughal+Mukhoty",
+   "unverified": true
+  },
+  {
+   "title": "John F. Richards, The Mughal Empire (The New Cambridge History of India, Cambridge University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Mughal+Empire+Richards",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "european-companies",
+ "kind": "group",
+ "name": "The European traders",
+ "names": {
+  "hi": "यूरोपीय व्यापारी",
+  "kn": "ಯುರೋಪಿನ ವರ್ತಕರು",
+  "ta": "ஐரோப்பிய வணிகர்கள்",
+  "te": "ఐరోపా వర్తకులు",
+  "ml": "യൂറോപ്യൻ കച്ചവടക്കാർ"
+ },
+ "from": 1498,
+ "to": 1961,
+ "tagline": "Portuguese, Dutch, Danes and French: they came for pepper and stayed behind walls",
+ "taglineTr": {
+  "hi": "पुर्तगाली, डच, डेनिश और फ़्रांसीसी: मिर्च के लिए आए और क़िलों में बस गए",
+  "kn": "ಪೋರ್ಚುಗೀಸರು, ಡಚ್ಚರು, ಡೇನರು, ಫ್ರೆಂಚರು: ಮೆಣಸಿಗಾಗಿ ಬಂದು ಕೋಟೆಗಳಲ್ಲಿ ನೆಲೆಸಿದವರು",
+  "ta": "போர்த்துகீசியர், டச்சுக்காரர், டேனியர், பிரெஞ்சுக்காரர்: மிளகுக்காக வந்து கோட்டைகளில் தங்கியவர்கள்",
+  "te": "పోర్చుగీసు, డచ్చి, డేన్, ఫ్రెంచి వారు: మిరియాల కోసం వచ్చి కోటల్లో స్థిరపడినవారు",
+  "ml": "പോർച്ചുഗീസുകാർ, ഡച്ചുകാർ, ഡെയ്‌നുകാർ, ഫ്രഞ്ചുകാർ: കുരുമുളകു തേടി വന്ന് കോട്ടകളിൽ പാർത്തവർ"
+ },
+ "regions": [
+  "south",
+  "west",
+  "deccan",
+  "east",
+  "lanka"
+ ],
+ "place": "goa",
+ "emblem": "ship",
+ "rows": [
+  "Portuguese Ceylon",
+  "Dutch Ceylon"
+ ],
+ "focus": {
+  "year": 1650,
+  "zoom": 4.2
+ },
+ "summary": "For centuries before 1498 Arab, Gujarati, Tamil and Chinese merchants had shared the Indian Ocean. Then four European nations besides the English came round Africa with cannon on their ships. They never ruled much of India. They changed its coasts, its kitchens and, by showing how it could be done, its future.",
+ "story": [
+  {
+   "heading": "The Portuguese",
+   "when": "1498–1961",
+   "text": [
+    "[[event:vasco-da-gama-at-calicut|Vasco da Gama]] found at Calicut a rich port that laughed at his gifts. Within twelve years his countrymen had taken Goa from Bijapur and forced every ship to buy their pass. Officers were urged to marry Indian women; Goa grew churches as big as any in Portugal and, from 1560, an Inquisition that hunted converts who kept old customs, and forbade Hindu worship.",
+    "In their holds came plants from America. Chillies, potatoes, tomatoes, maize, cashew, tobacco and pineapple are all Portuguese gifts. So is the first printing press in India, set up at Goa in 1556."
+   ]
+  },
+  {
+   "heading": "The Dutch",
+   "when": "1605–1825",
+   "text": [
+    "The Dutch company, founded in 1602, was richer than any other firm in the world. From Pulicat, Nagapattinam and Surat it bought cloth, which it exchanged for spices in Indonesia. It drove the Portuguese out of Ceylon and Cochin. In 1741 [[event:battle-of-colachel|Travancore]] broke its power on land, and in 1825 it handed its last Indian posts to the British."
+   ]
+  },
+  {
+   "heading": "Danes and French",
+   "when": "1620–1954",
+   "text": [
+    "The Danes rented Tranquebar from Thanjavur. There the missionary Ziegenbalg learned Tamil and printed a New Testament in it in 1714.",
+    "The French built Pondicherry from 1674. Their governor Dupleix saw that a few hundred drilled men could beat a cavalry army, and that princes would pay for them in land. In the 1740s and 1750s he and the English backed rival candidates in Arcot and Hyderabad. The English learned his method and won with it, at Wandiwash in 1760."
+   ]
+  },
+  {
+   "heading": "Why they went",
+   "when": "1954–1961",
+   "text": [
+    "Pondicherry went to India by agreement in 1954. Portugal refused, shot at unarmed protesters in 1955, and lost Goa to the Indian army in thirty-six hours in December 1961."
+   ]
+  }
+ ],
+ "legacy": [
+  "Goan music and bread, the Creole of Fort Kochi and Batticaloa, French street signs in Puducherry, and the chilli, without which nobody can imagine Indian food."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company archives, forts and churches, and letters of merchants and priests."
+  },
+  {
+   "label": "debated",
+   "text": "How far the Portuguese really controlled trade; most Asian ships seem to have carried on, with or without the pass."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "vasco-da-gama",
+   "name": "Vasco da Gama",
+   "when": "1498",
+   "note": "First by sea; came back with cannon"
+  },
+  {
+   "name": "Afonso de Albuquerque",
+   "when": "1509–1515",
+   "note": "Took Goa, Malacca and Hormuz"
+  },
+  {
+   "p": "eustachius-de-lannoy",
+   "name": "Eustachius De Lannoy",
+   "when": "1741–1777",
+   "note": "Dutch captain who served Travancore"
+  },
+  {
+   "name": "Joseph François Dupleix",
+   "when": "1742–1754",
+   "note": "Taught Europeans to rule through Indian princes"
+  }
+ ],
+ "members": [
+  "king-manuel-i",
+  "gustaaf-willem-van-imhoff",
+  "marthanda-varma"
+ ],
+ "events": [
+  "vasco-da-gama-at-calicut",
+  "battle-of-colachel",
+  "east-india-company-chartered"
+ ],
+ "chapters": [
+  "ch07",
+  "ch08",
+  "ch09",
+  "ch12"
+ ],
+ "related": [
+  "east-india-company",
+  "travancore",
+  "deccan-sultans",
+  "kings-of-lanka",
+  "vijayanagara"
+ ],
+ "sources": [
+  {
+   "title": "Portuguese India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_India",
+   "unverified": true
+  },
+  {
+   "title": "Sanjay Subrahmanyam, The Portuguese Empire in Asia, 1500–1700 (Longman, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Portuguese+Empire+in+Asia+1500-1700+Subrahmanyam",
+   "unverified": true
+  },
+  {
+   "title": "Om Prakash, European Commercial Enterprise in Pre-Colonial India (The New Cambridge History of India, Cambridge University Press, 1998)",
+   "url": "https://openlibrary.org/search?q=European+Commercial+Enterprise+in+Pre-Colonial+India+Om+Prakash",
+   "unverified": true
+  },
+  {
+   "title": "Churches and Convents of Goa (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/234/",
+   "unverified": true
+  }
+ ]
+}

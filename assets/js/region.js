@@ -1,8 +1,9 @@
 // Region pages: #/region/<id>. One region's whole story in order: its part of every chapter,
 // its events and its rulers, so the south, the east and the northeast each read as one history.
 import { CONFIG } from './config.js';
-import { chapters, dynastiesIn, events, regions } from './data.js';
+import { chapters, dynastiesIn, dynastyPageOf, events, regions } from './data.js';
 import { chapterField, chapterTr, dynastyName, eventTitle, fmtSpan, fmtYear, getLang, regionName, t, trHtml, trText } from './i18n.js';
+import { linkNames } from './names.js';
 import { esc } from './util.js';
 
 const REPORT_ICON = '<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>';
@@ -64,7 +65,8 @@ export function renderRegion(el, id) {
   const rulers = dynastiesIn(id).slice().sort((a, b) => a.f - b.f);
   const rulersHtml = rulers.map((d) => {
     const mid = Math.round((Math.max(d.f, CONFIG.minYear) + Math.max(d.t, CONFIG.minYear)) / 2);
-    return `<li><span class="when">${esc(fmtYear(d.f))} – ${esc(fmtYear(d.t))}</span><a href="#/map?year=${mid}">${esc(dynastyName(d))}</a></li>`;
+    const page = dynastyPageOf(d);
+    return `<li><span class="when">${esc(fmtYear(d.f))} – ${esc(fmtYear(d.t))}</span><a href="${page ? `#/dynasty/${page.id}` : `#/map?year=${mid}`}">${esc(dynastyName(d))}</a></li>`;
   }).join('');
 
   el.innerHTML = `
@@ -92,5 +94,6 @@ export function renderRegion(el, id) {
         </aside>
       </div>
     </div>`;
+  linkNames(el);
   return name;
 }

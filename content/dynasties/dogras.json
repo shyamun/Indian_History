@@ -1,0 +1,142 @@
+{
+ "id": "dogras",
+ "kind": "dynasty",
+ "name": "The Dogras of Jammu and Kashmir",
+ "names": {
+  "hi": "जम्मू-कश्मीर के डोगरा",
+  "kn": "ಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರದ ಡೋಗ್ರಾಗಳು",
+  "ta": "ஜம்மு காஷ்மீரின் டோக்ராக்கள்",
+  "te": "జమ్మూ కశ్మీర్ డోగ్రాలు",
+  "ml": "ജമ്മു കശ്മീരിലെ ഡോഗ്രകൾ"
+ },
+ "from": 1822,
+ "to": 1952,
+ "tagline": "Hill rajas who bought a valley and joined five lands that did not belong together",
+ "taglineTr": {
+  "hi": "पहाड़ी राजा, जिन्होंने एक घाटी ख़रीदी और पाँच अलग-अलग इलाक़े जोड़े",
+  "kn": "ಒಂದು ಕಣಿವೆಯನ್ನು ಕೊಂಡು, ಐದು ಬೇರೆ ಬೇರೆ ನಾಡುಗಳನ್ನು ಜೋಡಿಸಿದ ಬೆಟ್ಟದ ರಾಜರು",
+  "ta": "ஒரு பள்ளத்தாக்கை விலைக்கு வாங்கி, ஐந்து வேறுபட்ட நிலங்களை இணைத்த மலை அரசர்கள்",
+  "te": "ఒక లోయను కొని, అయిదు వేర్వేరు ప్రాంతాలను కలిపిన కొండ రాజులు",
+  "ml": "ഒരു താഴ്‌വര വിലയ്ക്കു വാങ്ങി, അഞ്ചു വ്യത്യസ്ത നാടുകൾ ചേർത്ത മലനാട്ടു രാജാക്കന്മാർ"
+ },
+ "regions": [
+  "himalaya",
+  "northwest"
+ ],
+ "place": "srinagar",
+ "emblem": "crown",
+ "rows": [
+  "Jammu and Kashmir princely state"
+ ],
+ "focus": {
+  "year": 1860,
+  "zoom": 5.6
+ },
+ "summary": "Gulab Singh began as a trooper of Ranjit Singh and ended as the founder of the biggest princely state in India. He joined Jammu, the Kashmir valley, Ladakh, Baltistan and Gilgit under one family. That state, made with sword and purse, is what India and Pakistan have quarrelled over since 1947.",
+ "story": [
+  {
+   "heading": "In the service of Lahore",
+   "when": "1809–1846",
+   "text": [
+    "The brothers Gulab, Dhian and Suchet Singh rose at the [[dynasty:sikhs|Sikh]] court by courage and tact. In 1822 Ranjit Singh made Gulab Singh raja of Jammu. His general [[person:zorawar-singh|Zorawar Singh]] crossed passes of 5,000 metres, conquered Ladakh and Baltistan and in 1841 marched into Tibet, where he died fighting in December snow.",
+    "When the British fought the Sikhs, Gulab Singh stayed neutral. As a reward they sold him the valley. Read [[event:treaty-of-amritsar|about the Treaty of Amritsar]]. The poet Iqbal, whose family came from the valley, later wrote bitterly that a whole people had been sold, and cheaply."
+   ]
+  },
+  {
+   "heading": "Rulers and ruled",
+   "when": "1846–1925",
+   "text": [
+    "The Maharajas were Hindus and ruled a land more than three-quarters Muslim. Shawl weavers were taxed to the bone; villagers were taken as porters on the killing road to Gilgit; a Muslim could be jailed for slaughtering a cow. In the famine of 1877 a large part of the valley died. At the turn of the century a British officer, Walter Lawrence, measured the land and at last gave farmers secure fields.",
+    "Jammu and the court saw another side: peace, temples, translations into Dogri and, later, colleges."
+   ]
+  },
+  {
+   "heading": "The school of protest",
+   "when": "1931–1946",
+   "text": [
+    "On 13 July 1931 police shot twenty-one people outside Srinagar's jail. Read [[fs:kashmir-agitation-1931|the agitation of 1931]]. A young teacher, [[person:sheikh-abdullah|Sheikh Abdullah]], became the voice of the valley. First for Muslims, then with Hindus and Sikhs in a National Conference, he asked for an elected government and, in 1946, for the Maharaja to go."
+   ]
+  },
+  {
+   "heading": "Accession",
+   "when": "1947–1952",
+   "text": [
+    "Hari Singh hoped to stay independent. In the autumn of 1947 there was revolt in Poonch, massacre of Muslims in Jammu and an invasion of tribesmen from Pakistan. On 26 October he signed for India and left Srinagar for ever. Hereditary rule ended in 1952; his son Karan Singh became the first elected head of state."
+   ]
+  }
+ ],
+ "legacy": [
+  "The line of 1949 still divides the state. Read [[event:article-370|about 2019]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Treaties, the Gulabnama, reports of Residents and settlement officers, and memoirs."
+  },
+  {
+   "label": "debated",
+   "text": "The date and the conditions of the accession, and how Dogra rule should be judged; memories in Jammu and in the valley differ."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "gulab-singh",
+   "name": "Gulab Singh",
+   "when": "1822/1846–1857",
+   "note": "Bought Kashmir for 7.5 million rupees"
+  },
+  {
+   "name": "Ranbir Singh",
+   "when": "1857–1885",
+   "note": "Laws, translations and a terrible famine"
+  },
+  {
+   "name": "Pratap Singh",
+   "when": "1885–1925",
+   "note": "Roads, schools and a British Resident"
+  },
+  {
+   "name": "Hari Singh",
+   "when": "1925–1952",
+   "note": "Signed the accession to India"
+  }
+ ],
+ "members": [
+  "zorawar-singh",
+  "sheikh-imam-ud-din",
+  "sheikh-abdullah",
+  "maharani-jind-kaur"
+ ],
+ "events": [
+  "treaty-of-amritsar",
+  "annexation-of-punjab",
+  "independence-and-partition"
+ ],
+ "chapters": [
+  "ch10",
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "sikhs",
+  "kings-of-kashmir",
+  "british-raj"
+ ],
+ "sources": [
+  {
+   "title": "Dogra dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dogra_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Mridu Rai, Hindu Rulers, Muslim Subjects: Islam, Rights, and the History of Kashmir (Hurst, 2004)",
+   "url": "https://openlibrary.org/search?q=Hindu+Rulers+Muslim+Subjects+Mridu+Rai",
+   "unverified": true
+  },
+  {
+   "title": "Walter R. Lawrence, The Valley of Kashmir (Henry Frowde, 1895)",
+   "url": "https://openlibrary.org/search?q=The+Valley+of+Kashmir+Lawrence",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "rajendra-i",
+ "name": "Rajendra I",
+ "tagline": "The Chola emperor who brought the Ganga south and sent his fleet to Southeast Asia",
+ "life": "r. 1014–1044",
+ "summary": "Rajendra inherited a strong kingdom and treated it as a starting point. His generals reached the Ganga, his ships raided the harbours of Sumatra and Malaya, and he built a new capital with a tank filled, he said, with Ganga water.",
+ "story": [
+  {
+   "heading": "The soldier prince",
+   "when": "before 1014",
+   "text": [
+    "Born Madurantaka, he led his father [[person:rajaraja-i|Rajaraja]]'s armies in the Deccan and shared the throne from 1012. Western Chalukya inscriptions from Karnataka accuse his troops of burning towns and killing without mercy there; Chola poets call the same campaigns glory."
+   ]
+  },
+  {
+   "heading": "Lanka, Kerala, the Deccan",
+   "when": "1014–1021",
+   "text": [
+    "He finished the conquest of Lanka, took the crown and jewels that Pandya kings had hidden there a century before, and captured [[person:mahinda-v|Mahinda V]], who died in Chola hands. He made one of his sons governor of the Pandya and Chera lands and fought the Western Chalukyas at Maski."
+   ]
+  },
+  {
+   "heading": "To the Ganga",
+   "when": "c. 1022–1023",
+   "text": [
+    "An army marched up the east coast through Odisha, beat several kings and met Mahipala of Bengal. Defeated rulers, the poems say, had to carry Ganga water on their heads. Rajendra took the title Gangaikonda Cholan, the Chola who took the Ganga, and built a city of that name, with a great temple and a tank sixteen miles long. He called it a pillar of victory made of water."
+   ]
+  },
+  {
+   "heading": "Across the sea",
+   "when": "c. 1025",
+   "text": [
+    "The kings of Srivijaya in Sumatra controlled the straits on the way to China. For reasons that are still debated, probably tolls and trade, Rajendra sent many ships across the rolling sea, captured king [[person:sangrama-vijayottungavarman|Sangrama Vijayottungavarman]] and took the gates and treasures of his ports, from Kadaram in Malaya to Nicobar. He did not stay. A few years later envoys were again going back and forth with gifts. Read [[event:chola-raid-on-srivijaya|the story of the raid]]."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "to 1044",
+   "text": [
+    "Revolts in Lanka, Kerala and the Pandya land kept his sons busy. He died in 1044 at Brahmadesam in northern Tamil Nadu, where, a record says, his queen Viramadevi entered the fire."
+   ]
+  }
+ ],
+ "legacy": [
+  "No other Indian king is known to have sent such a fleet so far. The temple of Gangaikonda Cholapuram still stands, softer in line than his father's, in what is now a small village."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tamil poem of victories on his inscriptions, the Tiruvalangadu copper plates and Chinese records of embassies."
+  },
+  {
+   "label": "debated",
+   "text": "How large the raid was, what it was for, and how far north his army got."
+  }
+ ],
+ "related": [
+  "rajaraja-i",
+  "kundavai",
+  "sangrama-vijayottungavarman",
+  "mahinda-v",
+  "kulottunga-i",
+  "virarajendra",
+  "vijayabahu-i"
+ ],
+ "sources": [
+  {
+   "title": "Rajendra I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rajendra_I",
+   "unverified": true
+  },
+  {
+   "title": "Hermann Kulke, K. Kesavapany and Vijay Sakhuja (editors), Nagapattinam to Suvarnadwipa: Reflections on the Chola Naval Expeditions to Southeast Asia (ISEAS, 2009)",
+   "url": "https://openlibrary.org/search?q=Nagapattinam+to+Suvarnadwipa",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras, 1935; second edition 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

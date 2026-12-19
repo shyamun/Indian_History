@@ -1,0 +1,84 @@
+{
+ "id": "chandragupta-maurya",
+ "name": "Chandragupta Maurya",
+ "tagline": "Founder of the first empire to cover most of India",
+ "life": "r. c. 322–297 BCE",
+ "summary": "Nobody knows for certain where Chandragupta came from. Within a few years of Alexander's departure he had overthrown the rich Nanda kings of Magadha, driven Greek governors out of the Punjab and made a treaty with Seleucus, one of the strongest rulers of the age. His empire ran from Afghanistan to the Deccan.",
+ "story": [
+  {
+   "heading": "A young man of unknown family",
+   "when": "4th century BCE",
+   "text": [
+    "Buddhist texts make him a child of the Moriya clan of the Himalayan foothills, the people who may have given the [[dynasty:mauryas|Mauryas]] their name. Brahmanical stories make him a low-born relative of the Nandas, and the Greek writer Justin says he was of humble birth. The Greeks called him Sandrokottos, and one story says that as a youth he met Alexander and offended him by speaking too boldly.",
+    "Later Indian tradition gives him a teacher and planner, [[person:chanakya|Chanakya]], an angry Brahmin whom the Nanda king had insulted. How much of that is fact nobody can now say."
+   ]
+  },
+  {
+   "heading": "Taking Magadha",
+   "when": "c. 322 BCE",
+   "text": [
+    "The Nandas had a huge army and were hated for their taxes. A Buddhist story says Chandragupta's first attack failed because he struck at the centre; then he overheard a mother scolding her child for putting his fingers into the hot middle of the dish instead of starting at the edge, and began again from the borders. However it happened, around 322 BCE he held [[person:dhana-nanda|Dhana Nanda]]'s capital, Pataliputra. The whole story is on [[event:chandragupta-takes-magadha|the page about the taking of Magadha]].",
+    "In the northwest Alexander's governors were quarrelling and being killed. By about 317 BCE the Greek garrisons were gone and the Punjab was his."
+   ]
+  },
+  {
+   "heading": "The treaty with Seleucus",
+   "when": "c. 305–303 BCE",
+   "text": [
+    "Seleucus, who had won the eastern part of Alexander's empire, crossed the Indus to take back the lost lands. There may have been a battle; certainly there was [[event:treaty-with-seleucus|a treaty]]. Seleucus gave up the lands around Kandahar and Kabul, a marriage was agreed, and Chandragupta sent five hundred war elephants, which helped Seleucus win a great battle in the west two years later."
+   ]
+  },
+  {
+   "heading": "Life at Pataliputra",
+   "when": "c. 303–297 BCE",
+   "text": [
+    "The Greek envoy [[person:megasthenes|Megasthenes]] described a long wooden city with 570 towers, a king guarded by armed women, and officials for roads, markets and foreigners. Chandragupta heard cases in public, he says, even while being massaged, and changed his bedroom often for fear of plots. A dam he had built at Girnar in Gujarat was still being repaired more than four centuries later."
+   ]
+  },
+  {
+   "heading": "An ending in the south",
+   "when": "c. 297 BCE",
+   "text": [
+    "Jain tradition says that after a terrible famine he gave the throne to his son [[person:bindusara|Bindusara]], became a Jain monk, walked south with the teacher Bhadrabahu and fasted to death at Shravanabelagola in Karnataka. The hill there is called Chandragiri, but the inscriptions that tell the story are some nine centuries later than him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed that the whole north, from the Hindu Kush to Bengal, could be ruled from one city. His grandson [[person:ashoka|Ashoka]] inherited that empire and gave it a conscience. The play Mudrarakshasa, written many centuries later, turned his rise into a spy story that is still performed."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Greek and Latin writers drawing on Megasthenes, and Rudradaman's inscription at Girnar (c. 150 CE), which names him as builder of the dam."
+  },
+  {
+   "label": "tradition",
+   "text": "Chanakya's plots, the meeting with Alexander and the death at Shravanabelagola."
+  }
+ ],
+ "related": [
+  "chanakya",
+  "dhana-nanda",
+  "megasthenes",
+  "seleucus-i-nicator",
+  "bindusara",
+  "ashoka"
+ ],
+ "sources": [
+  {
+   "title": "Chandragupta Maurya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "R. K. Mookerji, Chandragupta Maurya and His Times (University of Madras, 1943)",
+   "url": "https://openlibrary.org/search?q=Chandragupta+Maurya+and+His+Times+Mookerji",
+   "unverified": true
+  }
+ ]
+}

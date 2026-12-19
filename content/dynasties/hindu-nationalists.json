@@ -1,0 +1,176 @@
+{
+ "id": "hindu-nationalists",
+ "kind": "group",
+ "name": "The Hindu nationalists",
+ "names": {
+  "hi": "हिंदू राष्ट्रवादी",
+  "kn": "ಹಿಂದೂ ರಾಷ್ಟ್ರವಾದಿಗಳು",
+  "ta": "இந்து தேசியவாதிகள்",
+  "te": "హిందూ జాతీయవాదులు",
+  "ml": "ഹിന്ദു ദേശീയവാദികൾ"
+ },
+ "from": 1915,
+ "to": 2026,
+ "tagline": "Hindu Mahasabha, RSS, Jan Sangh and BJP: a hundred years from the drill ground to government",
+ "taglineTr": {
+  "hi": "हिंदू महासभा, आरएसएस, जनसंघ और भाजपा: शाखा के मैदान से सरकार तक सौ साल",
+  "kn": "ಹಿಂದೂ ಮಹಾಸಭಾ, ಆರ್‌ಎಸ್‌ಎಸ್, ಜನಸಂಘ, ಬಿಜೆಪಿ: ಶಾಖೆಯ ಮೈದಾನದಿಂದ ಸರ್ಕಾರದವರೆಗೆ ನೂರು ವರ್ಷ",
+  "ta": "இந்து மகாசபை, ஆர்.எஸ்.எஸ்., ஜனசங்கம், பாஜக: ஷாகா மைதானத்திலிருந்து ஆட்சி வரை நூறு ஆண்டுகள்",
+  "te": "హిందూ మహాసభ, ఆర్‌ఎస్‌ఎస్, జనసంఘ్, బీజేపీ: శాఖా మైదానం నుంచి ప్రభుత్వం వరకు నూరేళ్లు",
+  "ml": "ഹിന്ദു മഹാസഭ, ആർഎസ്എസ്, ജനസംഘം, ബിജെപി: ശാഖാമൈതാനത്തുനിന്ന് സർക്കാരിലേക്ക് നൂറു വർഷം"
+ },
+ "regions": [
+  "deccan",
+  "ganga",
+  "west",
+  "central",
+  "northwest"
+ ],
+ "place": "nagpur",
+ "emblem": "lotus",
+ "focus": {
+  "year": 2014,
+  "zoom": 4.0
+ },
+ "summary": "One stream of Indian politics holds that India is at heart a Hindu nation. It was a minor voice in the freedom struggle and was shunned after Gandhi's murder. Built up patiently by volunteers, it has formed the national government since 2014. Admirers see a people finding itself again; critics see a danger to equal citizenship.",
+ "story": [
+  {
+   "heading": "Mahasabha and Sangh",
+   "when": "1915–1947",
+   "text": [
+    "Local Hindu Sabhas joined in the Hindu Mahasabha, founded in 1915, partly in answer to the [[dynasty:muslim-league|Muslim League]]. In 1923 [[person:vinayak-damodar-savarkar|Savarkar]], then a prisoner, wrote the book Hindutva: a Hindu was anyone for whom India was both fatherland and holy land, which left out Muslims and Christians. In 1925 a doctor from Nagpur, K. B. Hedgewar, founded the Rashtriya Swayamsevak Sangh, RSS, the national volunteers. Boys and men met each day for drill, games and talk. As an organisation it did not join the campaigns against the British, though some of its members did."
+   ]
+  },
+  {
+   "heading": "In the shadow",
+   "when": "1948–1974",
+   "text": [
+    "In January 1948 [[person:nathuram-godse|Nathuram Godse]], once a member of the RSS, shot Gandhi. The government banned the RSS for a year and a half; no court found that it had planned the murder. Read [[event:gandhi-assassination-and-hyderabad|about 1948]]. In 1951 Syama Prasad Mookerjee founded a party, the Jan Sangh. It stood for one law for all, a ban on killing cows, and no special status for Kashmir, and won few seats."
+   ]
+  },
+  {
+   "heading": "Into the open",
+   "when": "1975–1989",
+   "text": [
+    "In the [[event:the-emergency|Emergency]] thousands of its members went to jail, which brought it respect. In 1977 it merged into the Janata party and shared power. The Bharatiya Janata Party, BJP, of 1980 started again, with two seats in 1984."
+   ]
+  },
+  {
+   "heading": "Ayodhya and Delhi",
+   "when": "1986–2004",
+   "text": [
+    "The call for a temple at [[event:ayodhya|Ayodhya]] made it a mass party and ended in the destruction of the Babri mosque and in riots. With [[person:atal-bihari-vajpayee|Vajpayee]], whom allies trusted, it led a coalition from 1998 to 2004."
+   ]
+  },
+  {
+   "heading": "In power",
+   "when": "since 2014",
+   "text": [
+    "Under [[person:narendra-modi|Narendra Modi]] it won majorities of its own in 2014 and 2019, and in 2024 the most seats, governing with allies. It ended [[event:article-370|Jammu and Kashmir's special status]] and saw the Ram temple built. In 2026 it won West Bengal for the first time. Supporters point to welfare paid straight into bank accounts, roads, toilets and standing in the world; opponents, rights groups and many scholars to pressure on Muslims, critics, courts and the press."
+   ]
+  }
+ ],
+ "legacy": [
+  "The RSS turned a hundred in 2025, with tens of thousands of daily meetings, and unions, schools and student groups around it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Party and RSS publications, court judgments, election results and a large body of research."
+  },
+  {
+   "label": "debated",
+   "text": "Nearly everything else: its part in the freedom struggle, in riots, and whether it is making India more united or less."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "vinayak-damodar-savarkar",
+   "name": "V. D. Savarkar",
+   "when": "1923–1966",
+   "note": "Wrote Hindutva; led the Hindu Mahasabha"
+  },
+  {
+   "name": "K. B. Hedgewar",
+   "when": "1925–1940",
+   "note": "Founder of the RSS"
+  },
+  {
+   "name": "M. S. Golwalkar",
+   "when": "1940–1973",
+   "note": "Built up the RSS"
+  },
+  {
+   "name": "Syama Prasad Mookerjee",
+   "when": "1951–1953",
+   "note": "Founder of the Jan Sangh"
+  },
+  {
+   "name": "Deendayal Upadhyaya",
+   "when": "1953–1968",
+   "note": "Thinker of the Jan Sangh"
+  },
+  {
+   "p": "atal-bihari-vajpayee",
+   "name": "Atal Bihari Vajpayee",
+   "when": "1996, 1998–2004",
+   "note": "First BJP prime minister"
+  },
+  {
+   "name": "L. K. Advani",
+   "when": "1986–2005",
+   "note": "Led the Ayodhya campaign"
+  },
+  {
+   "p": "narendra-modi",
+   "name": "Narendra Modi",
+   "when": "since 2014",
+   "note": "Prime minister"
+  }
+ ],
+ "members": [
+  "nathuram-godse"
+ ],
+ "events": [
+  "gandhi-assassination-and-hyderabad",
+  "the-emergency",
+  "ayodhya",
+  "nuclear-tests-1998",
+  "gujarat-2002",
+  "election-2014",
+  "article-370",
+  "election-2024"
+ ],
+ "chapters": [
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "congress",
+  "communists",
+  "muslim-league",
+  "reformers"
+ ],
+ "sources": [
+  {
+   "title": "Hindutva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindutva",
+   "unverified": true
+  },
+  {
+   "title": "Walter K. Andersen and Shridhar D. Damle, The RSS: A View to the Inside (Penguin, 2018)",
+   "url": "https://openlibrary.org/search?q=The+RSS+A+View+to+the+Inside+Andersen+Damle",
+   "unverified": true
+  },
+  {
+   "title": "Christophe Jaffrelot, The Hindu Nationalist Movement and Indian Politics, 1925 to the 1990s (Hurst, 1996)",
+   "url": "https://openlibrary.org/search?q=The+Hindu+Nationalist+Movement+and+Indian+Politics+Jaffrelot",
+   "unverified": true
+  },
+  {
+   "title": "Election results (Election Commission of India)",
+   "url": "https://www.eci.gov.in/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "kabir",
+ "name": "Kabir",
+ "tagline": "The weaver of Varanasi who made fun of mullahs and pandits alike",
+ "life": "15th century",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "prayagraj"
+ ],
+ "summary": "Kabir worked at a loom, could probably not read, and said the sharpest things anyone has said in Hindi. God, he told Hindus and Muslims, is neither in the temple nor in the mosque, but in every breath. Both sides claimed him when he died.",
+ "story": [
+  {
+   "heading": "A family of weavers",
+   "when": "15th century",
+   "text": [
+    "He grew up among the Julahas, weavers of Varanasi who had become Muslims not long before. A later story, embarrassed by this, says he was the son of a Brahmin widow, left on a lotus leaf and only brought up by the weaver couple Niru and Nima. His name is Arabic, one of the names of God.",
+    "Legend makes him a pupil of the Vaishnava teacher Ramananda by a trick: he lay down in the dark on the steps to the river, Ramananda stumbled over him and cried \"Ram, Ram\", and Kabir took it as his mantra."
+   ]
+  },
+  {
+   "heading": "Words at the loom",
+   "text": [
+    "His poems are short: two-line dohas, songs, riddles in \"upside-down language\". If God lives in a mosque, whom does the rest of the world belong to? If you become pure by bathing, the frogs got there first. He laughs at the shaved head, the sacred thread, the call to prayer shouted as if God were deaf. Ram in his songs is not the king of Ayodhya but the nameless one without form.",
+    "He is just as hard on himself and on the rich. Death, the thief, will come; the weaver's thread of life is thin. He was married and had children, and did not tell anyone to leave home for the forest."
+   ]
+  },
+  {
+   "heading": "Maghar",
+   "when": "c. 1448 or 1518",
+   "text": [
+    "Everyone knew that whoever died in Varanasi was saved and that whoever died in Maghar would be born again as a donkey. So at the end of his life Kabir went to Maghar. There, says the legend, Hindus wanted to burn his body and Muslims to bury it. When they lifted the sheet they found only a heap of flowers, and shared them. In Maghar a temple and a tomb stand side by side."
+   ]
+  }
+ ],
+ "legacy": [
+  "More than five hundred verses of his are in the Guru Granth Sahib, the scripture of the [[dynasty:sikhs|Sikhs]]. The Kabir Panth, his followers, have millions of members, many of them Dalits. [[person:b-r-ambedkar|Ambedkar]]'s family belonged to it. Rabindranath Tagore translated him into English. See also [[dynasty:bhakti-saints|the bhakti saints]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The oldest collections of his verses, in Sikh and Dadupanthi manuscripts from the 1570s onward."
+  },
+  {
+   "label": "tradition",
+   "text": "His birth, Ramananda, the quarrel with Sultan Sikandar Lodi and the flowers."
+  },
+  {
+   "label": "debated",
+   "text": "His dates: tradition gives him 120 years, 1398 to 1518; many scholars think he died around 1448. Many poems under his name are by later singers."
+  }
+ ],
+ "related": [
+  "guru-nanak",
+  "basavanna",
+  "tulsidas"
+ ],
+ "sources": [
+  {
+   "title": "Kabir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kabir",
+   "unverified": true
+  },
+  {
+   "title": "Linda Hess and Shukdeo Singh (translators), The Bijak of Kabir (North Point Press, 1983)",
+   "url": "https://openlibrary.org/search?q=The+Bijak+of+Kabir+Hess",
+   "unverified": true
+  },
+  {
+   "title": "Charlotte Vaudeville, A Weaver Named Kabir (Oxford University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=A+Weaver+Named+Kabir+Vaudeville",
+   "unverified": true
+  }
+ ]
+}

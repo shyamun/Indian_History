@@ -1,0 +1,150 @@
+{
+ "id": "satavahanas",
+ "kind": "dynasty",
+ "name": "The Satavahanas",
+ "names": {
+  "hi": "सातवाहन वंश",
+  "kn": "ಶಾತವಾಹನರು",
+  "ta": "சாதவாகனர்கள்",
+  "te": "శాతవాహనులు",
+  "ml": "ശാതവാഹനർ"
+ },
+ "from": -100,
+ "to": 225,
+ "approx": true,
+ "tagline": "Lords of the Deccan between two seas",
+ "taglineTr": {
+  "hi": "दो समुद्रों के बीच दक्कन के स्वामी",
+  "kn": "ಎರಡು ಸಮುದ್ರಗಳ ನಡುವಿನ ದಖ್ಖನ್ನಿನ ಒಡೆಯರು",
+  "ta": "இரு கடல்களுக்கு நடுவே தக்காணத்தின் தலைவர்கள்",
+  "te": "రెండు సముద్రాల మధ్య దక్కన్ ప్రభువులు",
+  "ml": "രണ്ടു കടലുകൾക്കിടയിലെ ഡെക്കാന്റെ അധിപർ"
+ },
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "place": "paithan",
+ "emblem": "ship",
+ "rows": [
+  "Satavahanas"
+ ],
+ "focus": {
+  "year": 120,
+  "zoom": 4.8
+ },
+ "summary": "The Satavahanas were the first great dynasty of the Deccan. They joined the passes of the Western Ghats to the rich deltas of the Krishna and Godavari, grew with the sea trade to Rome and gave to Brahmins and Buddhists alike. Maharashtra, Telangana, Andhra and Karnataka all count them among their ancestors.",
+ "story": [
+  {
+   "heading": "Who were they?",
+   "when": "c. 1st century BCE",
+   "text": [
+    "The Puranas call them Andhras and make the dynasty some four hundred years old; their inscriptions and coins begin in the western Deccan, around Nashik and Paithan, and suggest a shorter story. They claimed to be Brahmins and proudly took part in Vedic sacrifices; queen Naganika's inscription at Naneghat lists the fees, including thousands of cows."
+   ]
+  },
+  {
+   "heading": "Passes, ports and caves",
+   "when": "c. 50 BCE–200 CE",
+   "text": [
+    "At Naneghat a stone pot for tolls still stands beside the old road down to the harbours. Cotton, pepper, beads and onyx went out to Egypt and Rome; wine, gold and glass came in. Guilds of weavers and oil millers took deposits and paid interest to monasteries. In the rock-cut halls of Karle, Nashik and Bhaja the names of traders, gardeners, fishermen and Yavanas stand beside those of queens."
+   ]
+  },
+  {
+   "heading": "The long duel",
+   "when": "c. 50–170 CE",
+   "text": [
+    "Their hardest enemies were the [[dynasty:shakas|Shaka satraps]] of Gujarat, who wanted the same ports. The west was lost, won back and lost again. At one point a marriage joined the two houses; the Shaka king says he beat his son-in-law twice but spared him because he was family."
+   ]
+  },
+  {
+   "heading": "A government of many hands",
+   "text": [
+    "The kings gave districts to great lords, the maharathis and mahabhojas, who were related to them and struck their own coins, and were among the first in India to give tax-free villages to monks and priests. When the centre weakened, these lords became kings. By about 225 CE the land was shared by Abhiras, Ikshvakus, Chutus and [[dynasty:pallavas|Pallavas]]. Read [[event:end-of-the-satavahanas|the end of the Satavahanas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "King Hala is credited with the Gatha Sattasai, seven hundred short love poems in Prakrit, many in the voice of village women. The railings of Amaravati, now divided between museums in Chennai and London, are the dynasty's finest stone."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Cave inscriptions, lead and silver coins, the stupas of Amaravati and the Greek trade guide Periplus."
+  },
+  {
+   "label": "debated",
+   "text": "Their first home, and whether their rule began in the third or the first century BCE."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Simuka",
+   "when": "c. 1st century BCE",
+   "note": "Founder in the inscriptions"
+  },
+  {
+   "p": "satakarni",
+   "name": "Satakarni I",
+   "when": "c. 1st century BCE",
+   "note": "Made the Deccan a power; performed great sacrifices"
+  },
+  {
+   "p": "gautamiputra-satakarni",
+   "name": "Gautamiputra Satakarni",
+   "when": "early 2nd century CE",
+   "note": "Won the west back from the Shakas"
+  },
+  {
+   "name": "Vasishthiputra Pulumavi",
+   "when": "mid-2nd century CE",
+   "note": "Ruled from Paithan to Amaravati"
+  },
+  {
+   "p": "vasishthiputra-satakarni",
+   "name": "Vasishthiputra Satakarni",
+   "when": "2nd century CE",
+   "note": "Married a daughter of his Shaka rival"
+  },
+  {
+   "p": "yajna-shri-satakarni",
+   "name": "Yajna Shri Satakarni",
+   "when": "late 2nd century CE",
+   "note": "The last strong king; ships on his coins"
+  }
+ ],
+ "members": [
+  "gautami-balashri",
+  "nahapana"
+ ],
+ "events": [
+  "kharavela-hathigumpha",
+  "end-of-the-satavahanas",
+  "rudradaman-girnar-inscription"
+ ],
+ "chapters": [
+  "ch02"
+ ],
+ "related": [
+  "mauryas",
+  "shakas",
+  "vakatakas",
+  "pallavas"
+ ],
+ "sources": [
+  {
+   "title": "Satavahana dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Himanshu Prabha Ray, Monastery and Guild: Commerce under the Sātavāhanas (Oxford University Press, 1986)",
+   "url": "https://openlibrary.org/search?q=Monastery+and+Guild+Commerce+under+the+Satavahanas",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

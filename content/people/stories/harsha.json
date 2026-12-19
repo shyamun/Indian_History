@@ -1,0 +1,84 @@
+{
+ "id": "harsha",
+ "name": "Harsha",
+ "tagline": "The warrior king of Kannauj who wrote plays and gave away his treasure",
+ "life": "r. 606–647",
+ "summary": "Harsha became king at sixteen in the middle of a family disaster and ended as the strongest ruler of the north. Two very different writers knew him: Banabhatta, his court poet, and Xuanzang, a Chinese monk. Between them they give us the fullest picture of any Indian king of his age.",
+ "story": [
+  {
+   "heading": "The sad summer",
+   "when": "605–606",
+   "text": [
+    "His father Prabhakaravardhana ruled Thanesar, north of Delhi. When he fell ill, Harsha's mother walked into the fire before he was even dead. News came that the king of Malwa had killed his sister's husband, the Maukhari king of Kannauj, and put his sister [[person:rajyashri|Rajyashri]] in chains. His elder brother [[person:rajyavardhana|Rajyavardhana]] marched out, won, and was murdered by [[person:shashanka|Shashanka]] of Bengal, Harsha's side says by treachery.",
+    "Harsha, about sixteen, swore revenge. First he rode into the Vindhya forests to look for his sister, who had escaped, and found her as she was about to step into a pyre. Read [[event:harsha-comes-to-power|how Harsha came to power]]."
+   ]
+  },
+  {
+   "heading": "Master of the north",
+   "when": "606–c. 620",
+   "text": [
+    "He joined the thrones of Thanesar and Kannauj, with Rajyashri sitting beside him at court, and made an alliance with [[person:bhaskaravarman|Bhaskaravarman]] of Kamarupa, which caught Shashanka between them. Xuanzang says he fought without rest for six years, until he had subdued the \"five Indias\". In the south he met his match: [[event:pulakeshin-stops-harsha|Pulakeshin II stopped him]] near the Narmada."
+   ]
+  },
+  {
+   "heading": "A king on the road",
+   "when": "c. 620–643",
+   "text": [
+    "He was always on tour, living in camps of grass and bamboo that were burnt when he left, hearing complaints as he went. He was generous to Buddhists and to worshippers of Shiva and Surya alike. Three Sanskrit plays carry his name: Ratnavali, Priyadarshika and Nagananda, the last about a prince who offers his own body to save a snake from Garuda. An inscription keeps a signature said to be in his own hand."
+   ]
+  },
+  {
+   "heading": "The great assemblies",
+   "when": "643",
+   "text": [
+    "He met [[person:xuanzang|Xuanzang]] in 642 or 643 and was delighted with him. At Kannauj he held a grand debate in his honour, which ended with a fire and an attempt on Harsha's life. Then, at Prayag, where the Ganga and Yamuna meet, he held his sixth five-yearly gift festival. For weeks he gave to Buddhists, Brahmins, Jains, the poor and the orphaned, until he had nothing left and had to ask his sister for an old robe to wear. The visit is told on [[event:xuanzang-in-india|the page on Xuanzang]]."
+   ]
+  },
+  {
+   "heading": "After him",
+   "when": "647",
+   "text": [
+    "He died in 647 leaving no heir, and the empire fell apart at once. A minister seized the throne and attacked a Chinese embassy, whose leader came back with Tibetan and Nepali soldiers and carried him off."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kannauj, the city he chose, became the prize for which three dynasties fought over the next two hundred years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper-plate grants, seals, the Aihole inscription of his rival, Xuanzang's travels and Banabhatta's Harshacharita."
+  },
+  {
+   "label": "debated",
+   "text": "How large the empire really was, how Rajyavardhana died, and whether Harsha wrote the plays himself."
+  }
+ ],
+ "related": [
+  "rajyavardhana",
+  "rajyashri",
+  "shashanka",
+  "bhaskaravarman",
+  "pulakeshin-ii",
+  "xuanzang",
+  "banabhatta"
+ ],
+ "sources": [
+  {
+   "title": "Harsha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harsha",
+   "unverified": true
+  },
+  {
+   "title": "D. Devahuti, Harsha: A Political Study (Oxford University Press, 1970; third edition 1998)",
+   "url": "https://openlibrary.org/search?q=Harsha+A+Political+Study+Devahuti",
+   "unverified": true
+  },
+  {
+   "title": "E. B. Cowell and F. W. Thomas (translators), The Harṣa-carita of Bāṇa (Royal Asiatic Society, 1897)",
+   "url": "https://openlibrary.org/search?q=The+Harsa-carita+of+Bana+Cowell+Thomas",
+   "unverified": true
+  }
+ ]
+}

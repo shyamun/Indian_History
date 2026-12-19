@@ -1,0 +1,93 @@
+{
+ "id": "vikram-sarabhai",
+ "name": "Vikram Sarabhai",
+ "names": {
+  "hi": "विक्रम साराभाई",
+  "kn": "ವಿಕ್ರಮ್ ಸಾರಾಭಾಯಿ",
+  "ta": "விக்ரம் சாராபாய்",
+  "te": "విక్రమ్ సారాభాయ్",
+  "ml": "വിക്രം സാരാഭായി"
+ },
+ "tagline": "The physicist who started India's space programme from a church by the sea",
+ "taglineTr": {
+  "hi": "वह भौतिकशास्त्री जिसने समुद्र किनारे के एक गिरजाघर से भारत का अंतरिक्ष कार्यक्रम शुरू किया",
+  "kn": "ಸಮುದ್ರತೀರದ ಚರ್ಚ್‌ನಿಂದ ಭಾರತದ ಬಾಹ್ಯಾಕಾಶ ಕಾರ್ಯಕ್ರಮ ಆರಂಭಿಸಿದ ಭೌತವಿಜ್ಞಾನಿ",
+  "ta": "கடலோரத் தேவாலயத்திலிருந்து இந்திய விண்வெளித் திட்டத்தைத் தொடங்கிய இயற்பியலாளர்",
+  "te": "సముద్రతీర చర్చి నుంచి భారత అంతరిక్ష కార్యక్రమాన్ని ప్రారంభించిన భౌతిక శాస్త్రవేత్త",
+  "ml": "കടൽത്തീരത്തെ പള്ളിയിൽനിന്ന് ഇന്ത്യയുടെ ബഹിരാകാശ പദ്ധതി തുടങ്ങിയ ഭൗതികശാസ്ത്രജ്ഞൻ"
+ },
+ "life": "1919–1971",
+ "regions": [
+  "west",
+  "south"
+ ],
+ "places": [
+  "ahmedabad",
+  "trivandrum"
+ ],
+ "summary": "Asked why a poor country needed rockets, Vikram Sarabhai answered that India did not dream of racing to the Moon, but must be second to none in using science for the real problems of people. He died at fifty-two, before the first Indian satellite flew.",
+ "story": [
+  {
+   "heading": "A family of mills and rebels",
+   "when": "1919–1947",
+   "text": [
+    "He was born in Ahmedabad into a rich Jain family of mill owners who were also close to Gandhi; his aunt [[person:anasuya-sarabhai|Anasuya]] had led the textile workers' strike of 1918 against her own brother. Tutors taught him at home. He studied at Cambridge, came back because of the war and measured cosmic rays in Bangalore under C. V. Raman. There he met the dancer Mrinalini Swaminadhan, whom he married."
+   ]
+  },
+  {
+   "heading": "Builder of institutions",
+   "when": "1947–1962",
+   "text": [
+    "At twenty-eight he opened the Physical Research Laboratory in two rooms of a college. He also helped to found a textile research association, the Indian Institute of Management at Ahmedabad and, with Mrinalini, the Darpana academy of dance, while running drug and chemical firms."
+   ]
+  },
+  {
+   "heading": "Thumba",
+   "when": "1962–1969",
+   "text": [
+    "After the Soviet Sputnik he persuaded the government to set up a space committee in 1962. The best place for small rockets was Thumba, a fishing village near Thiruvananthapuram, close to the magnetic equator. The bishop asked his congregation for their church, and they gave it. The church became the workshop and the bishop's house the office. Parts came by bicycle and, once, a satellite on a bullock cart. On 21 November 1963 the first rocket rose, an American one. A young engineer named [[person:a-p-j-abdul-kalam|Abdul Kalam]] was there.",
+    "On 15 August 1969 the Indian Space Research Organisation, ISRO, was founded with him at its head. He planned a satellite that would bring lessons on farming and health to village television sets."
+   ]
+  },
+  {
+   "heading": "Atomic energy and sudden death",
+   "when": "1966–1971",
+   "text": [
+    "When [[person:homi-j-bhabha|Homi Bhabha]] died in 1966 he also took over the atomic energy programme. He had doubts about building a bomb. On 30 December 1971, after a day of work at Thumba, he died in his sleep at a hotel nearby."
+   ]
+  }
+ ],
+ "legacy": [
+  "In 1975 and 1976 2,400 villages received the school programmes he had imagined, by satellite. The lander that reached the Moon in 2023 was called Vikram; read [[event:chandrayaan-3|the story of Chandrayaan-3]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His papers and lectures, and the records of ISRO."
+  }
+ ],
+ "related": [
+  "homi-j-bhabha",
+  "a-p-j-abdul-kalam",
+  "anasuya-sarabhai",
+  "mridula-sarabhai",
+  "indira-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Vikram Sarabhai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+   "unverified": true
+  },
+  {
+   "title": "Amrita Shah, Vikram Sarabhai: A Life (Penguin, 2007)",
+   "url": "https://openlibrary.org/search?q=Vikram+Sarabhai+A+Life+Amrita+Shah",
+   "unverified": true
+  },
+  {
+   "title": "ISRO, Dr. Vikram Ambalal Sarabhai",
+   "url": "https://www.isro.gov.in/",
+   "unverified": true
+  }
+ ]
+}

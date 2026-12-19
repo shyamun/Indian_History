@@ -1,0 +1,175 @@
+{
+ "id": "scientists",
+ "kind": "group",
+ "name": "The scientists of modern India",
+ "names": {
+  "hi": "आधुनिक भारत के वैज्ञानिक",
+  "kn": "ಆಧುನಿಕ ಭಾರತದ ವಿಜ್ಞಾನಿಗಳು",
+  "ta": "நவீன இந்தியாவின் அறிவியலாளர்கள்",
+  "te": "ఆధునిక భారత శాస్త్రవేత్తలు",
+  "ml": "ആധുനിക ഇന്ത്യയിലെ ശാസ്ത്രജ്ഞർ"
+ },
+ "from": 1876,
+ "to": 2026,
+ "tagline": "Raman's light, Bhabha's reactors, seeds, rockets and a landing on the Moon",
+ "taglineTr": {
+  "hi": "रमन का प्रकाश, भाभा के रिएक्टर, बीज, रॉकेट और चाँद पर उतरना",
+  "kn": "ರಾಮನ್‌ರ ಬೆಳಕು, ಭಾಭಾರ ರಿಯಾಕ್ಟರ್, ಬೀಜ, ರಾಕೆಟ್ ಮತ್ತು ಚಂದ್ರನ ಮೇಲೆ ಇಳಿಯುವಿಕೆ",
+  "ta": "ராமனின் ஒளி, பாபாவின் உலைகள், விதைகள், ராக்கெட்டுகள், நிலவில் தரையிறக்கம்",
+  "te": "రామన్ కాంతి, భాభా రియాక్టర్లు, విత్తనాలు, రాకెట్లు, చంద్రుడిపై దిగడం",
+  "ml": "രാമന്റെ പ്രകാശം, ഭാഭയുടെ റിയാക്ടറുകൾ, വിത്തുകൾ, റോക്കറ്റുകൾ, ചന്ദ്രനിലിറങ്ങൽ"
+ },
+ "regions": [
+  "east",
+  "deccan",
+  "west",
+  "south",
+  "ganga"
+ ],
+ "place": "bengaluru",
+ "emblem": "torch",
+ "focus": {
+  "year": 1969,
+  "zoom": 4.0
+ },
+ "summary": "Under British rule Indians were expected to collect plants for museums in London, not to have ideas. A handful did world-class work in borrowed rooms. After 1947 the state put science at the centre of its plans: dams, steel, atoms, seeds, satellites. The results were splendid and uneven.",
+ "story": [
+  {
+   "heading": "Borrowed rooms",
+   "when": "1876–1947",
+   "text": [
+    "In 1876 a doctor, Mahendralal Sircar, collected money in Calcutta for a laboratory run by Indians. There, after office hours, a young accountant of the finance department, C. V. Raman, worked on light. In 1928, with instruments worth a few hundred rupees, he found that light scattered by a liquid changes a little in colour. It won the first Nobel Prize in science for anyone in Asia. Around the same time S. N. Bose, in Dhaka, wrote to Einstein, and [[person:meghnad-saha|Meghnad Saha]], a village shopkeeper's son whom high-caste students would not eat with, explained the spectra of the stars.",
+    "Women had a harder way. Kadambini Ganguly became a doctor in 1886. Raman let Kamala Sohonie into his institute only after she sat in protest outside his door. The botanist E. K. Janaki Ammal, one of the first Indian women with a doctorate from America, bred sweeter sugar cane."
+   ]
+  },
+  {
+   "heading": "Temples of a new age",
+   "when": "1947–1971",
+   "text": [
+    "Nehru trusted scientists, and they trusted him. [[person:homi-j-bhabha|Homi Bhabha]] built reactors. [[person:vikram-sarabhai|Vikram Sarabhai]] fired the first rocket in 1963 from a fishing village in Kerala; parts came on bicycles, and the church was the office. The first institutes of technology opened in 1951."
+   ]
+  },
+  {
+   "heading": "Seeds",
+   "when": "1963–1975",
+   "text": [
+    "With half the country's wheat coming on American ships, [[person:m-s-swaminathan|M. S. Swaminathan]] and Punjab's farmers tried short, strong Mexican wheat. Within five years the harvest almost doubled. Hunger became rarer; water tables sank, and rich farmers gained first."
+   ]
+  },
+  {
+   "heading": "Bomb, bytes and Moon",
+   "when": "1974–2026",
+   "text": [
+    "India exploded a nuclear device in 1974 and [[event:nuclear-tests-1998|more in 1998]]. Cut off from foreign technology, its engineers built their own rockets and computers. Cheap generic medicines from Indian factories changed the fight against AIDS. In 2023 [[event:chandrayaan-3|a spacecraft landed near the Moon's south pole]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "India is among the five biggest producers of scientific papers, and spends less than one per cent of its income on research. Many of its best people work abroad."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Papers, institute archives, letters and memoirs."
+  },
+  {
+   "label": "debated",
+   "text": "Whether atoms and rockets took money from schools and clinics."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Jagadish Chandra Bose",
+   "when": "1895–1937",
+   "note": "Radio waves and the feelings of plants"
+  },
+  {
+   "name": "Srinivasa Ramanujan",
+   "when": "1913–1920",
+   "note": "Clerk in Madras, genius in Cambridge"
+  },
+  {
+   "name": "C. V. Raman",
+   "when": "1928",
+   "note": "Why light changes colour; Nobel Prize 1930"
+  },
+  {
+   "name": "Satyendra Nath Bose",
+   "when": "1924",
+   "note": "Gave his name to half the particles in nature"
+  },
+  {
+   "p": "meghnad-saha",
+   "name": "Meghnad Saha",
+   "when": "1920–1956",
+   "note": "Read the heat of stars; planned rivers"
+  },
+  {
+   "p": "homi-j-bhabha",
+   "name": "Homi J. Bhabha",
+   "when": "1945–1966",
+   "note": "Atomic energy"
+  },
+  {
+   "p": "vikram-sarabhai",
+   "name": "Vikram Sarabhai",
+   "when": "1962–1971",
+   "note": "Space"
+  },
+  {
+   "p": "m-s-swaminathan",
+   "name": "M. S. Swaminathan",
+   "when": "1963–2023",
+   "note": "Wheat, rice and the Green Revolution"
+  },
+  {
+   "p": "a-p-j-abdul-kalam",
+   "name": "A. P. J. Abdul Kalam",
+   "when": "1969–2015",
+   "note": "Rockets, missiles, President"
+  },
+  {
+   "p": "r-chidambaram",
+   "name": "R. Chidambaram",
+   "when": "1974–2025",
+   "note": "Physicist of the two tests"
+  }
+ ],
+ "members": [
+  "amartya-sen"
+ ],
+ "events": [
+  "nuclear-tests-1998",
+  "chandrayaan-3"
+ ],
+ "chapters": [
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "mathematicians",
+  "reformers"
+ ],
+ "sources": [
+  {
+   "title": "Science and technology in India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Science_and_technology_in_India",
+   "unverified": true
+  },
+  {
+   "title": "Robert S. Anderson, Nucleus and Nation: Scientists, International Networks, and Power in India (University of Chicago Press, 2010)",
+   "url": "https://openlibrary.org/search?q=Nucleus+and+Nation+Robert+S.+Anderson",
+   "unverified": true
+  },
+  {
+   "title": "The Nobel Prize in Physics 1930 (NobelPrize.org)",
+   "url": "https://www.nobelprize.org/prizes/physics/1930/summary/",
+   "unverified": true
+  },
+  {
+   "title": "Indian Space Research Organisation",
+   "url": "https://www.isro.gov.in/",
+   "unverified": true
+  }
+ ]
+}

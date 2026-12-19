@@ -1,0 +1,164 @@
+{
+ "id": "mauryas",
+ "kind": "dynasty",
+ "name": "The Mauryas",
+ "names": {
+  "hi": "मौर्य वंश",
+  "kn": "ಮೌರ್ಯರು",
+  "ta": "மௌரியர்கள்",
+  "te": "మౌర్యులు",
+  "ml": "മൗര്യർ"
+ },
+ "from": -322,
+ "to": -185,
+ "approx": true,
+ "tagline": "The first family to rule from Afghanistan to Karnataka",
+ "taglineTr": {
+  "hi": "अफ़ग़ानिस्तान से कर्नाटक तक राज करने वाला पहला वंश",
+  "kn": "ಅಫ್ಘಾನಿಸ್ತಾನದಿಂದ ಕರ್ನಾಟಕದವರೆಗೆ ಆಳಿದ ಮೊದಲ ವಂಶ",
+  "ta": "ஆப்கானிஸ்தானிலிருந்து கர்நாடகம் வரை ஆண்ட முதல் வம்சம்",
+  "te": "అఫ్ఘానిస్తాన్ నుంచి కర్ణాటక వరకు పాలించిన తొలి వంశం",
+  "ml": "അഫ്ഗാനിസ്താൻ മുതൽ കർണാടകം വരെ ഭരിച്ച ആദ്യ വംശം"
+ },
+ "regions": [
+  "ganga",
+  "northwest",
+  "central",
+  "east",
+  "deccan",
+  "west"
+ ],
+ "place": "pataliputra",
+ "emblem": "lion",
+ "rows": [
+  "Maurya empire"
+ ],
+ "focus": {
+  "year": -250,
+  "zoom": 4.0
+ },
+ "summary": "For about 140 years one family governed most of the subcontinent from a wooden city on the Ganga. Three strong kings in a row made the empire; weaker ones lost it. The Mauryas left the first inscriptions, the first great stone sculpture and the idea that India could be one state.",
+ "story": [
+  {
+   "heading": "A family of outsiders",
+   "text": [
+    "None of the traditions makes them kings by birth. Buddhists call them Moriyas, Kshatriyas from a small Himalayan clan; Brahmins hint at a low origin. Each of the first three rulers also leaned to a different faith that gave no special honour to Brahmins: Jain, Ajivika and Buddhist, if the stories are right. A dynasty from nowhere perhaps found its friends among the new movements."
+   ]
+  },
+  {
+   "heading": "How they ruled",
+   "when": "c. 300–230 BCE",
+   "text": [
+    "The king and his council sat at Pataliputra. Four great provinces were run from Taxila, Ujjain, Tosali and Suvarnagiri, usually by princes. Under them were rajukas and other officers, who toured every few years. Royal roads, with marks for distance, tied the cities together. Greek visitors were struck by boards that looked after crafts, foreigners, births and deaths, trade and taxes in the capital.",
+    "How deep this reached is debated. The core, the Ganga plain, was governed closely. In the forests and far parts of the Deccan the Mauryas probably held the roads, mines and cities and left people much to themselves. The far south, Cholas, Pandyas, Cheras, stayed outside, as Ashoka himself says."
+   ]
+  },
+  {
+   "heading": "One voice across the land",
+   "when": "c. 258–240 BCE",
+   "text": [
+    "No earlier Indian state spoke to its subjects in writing. The same messages went up at the edges of the empire and along its roads, in local letters and, in the northwest, in Greek and Aramaic. Polished sandstone columns, floated down the Ganga from one quarry, carried lions, bulls and elephants."
+   ]
+  },
+  {
+   "heading": "Unravelling",
+   "when": "232–185 BCE",
+   "text": [
+    "After Ashoka nobody is sure even of the list of kings; perhaps the empire was divided between an eastern and a western line. The northwest went first, then the Deccan. About 185 BCE the commander Pushyamitra killed the last Maurya while reviewing the troops. Read [[event:end-of-the-mauryas|the end of the Mauryas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The lion capital is India's state emblem. No one held so much of the land again until the [[dynasty:mughals|Mughals]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Ashoka's inscriptions, the ruins of Pataliputra, coins and Greek reports."
+  },
+  {
+   "label": "debated",
+   "text": "How centralised the empire was, and why it fell: cost, weak heirs, revolts in the provinces or a reaction to Ashoka's policies."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "chandragupta-maurya",
+   "name": "Chandragupta Maurya",
+   "when": "c. 322–297 BCE",
+   "note": "Founder"
+  },
+  {
+   "p": "bindusara",
+   "name": "Bindusara",
+   "when": "c. 297–273 BCE",
+   "note": "Held the empire and took it south"
+  },
+  {
+   "p": "ashoka",
+   "name": "Ashoka",
+   "when": "c. 268–232 BCE",
+   "note": "Conquered Kalinga, then turned to dhamma"
+  },
+  {
+   "p": "dasharatha",
+   "name": "Dasharatha",
+   "when": "late 3rd century BCE",
+   "note": "Grandson of Ashoka; gave caves to the Ajivikas"
+  },
+  {
+   "p": "samprati",
+   "name": "Samprati",
+   "when": "late 3rd century BCE",
+   "note": "Known from Jain tradition"
+  },
+  {
+   "p": "brihadratha",
+   "name": "Brihadratha",
+   "when": "to c. 185 BCE",
+   "note": "Killed by his own general"
+  }
+ ],
+ "members": [
+  "chanakya",
+  "megasthenes",
+  "kunala",
+  "mahinda",
+  "sanghamitta"
+ ],
+ "events": [
+  "chandragupta-takes-magadha",
+  "treaty-with-seleucus",
+  "ashoka-becomes-king",
+  "kalinga-war",
+  "third-buddhist-council",
+  "death-of-ashoka",
+  "end-of-the-mauryas"
+ ],
+ "chapters": [
+  "ch01"
+ ],
+ "related": [
+  "magadha-kings",
+  "sangha",
+  "satavahanas",
+  "indo-greeks"
+ ],
+ "sources": [
+  {
+   "title": "Maurya Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Dilip K. Chakrabarti, Royal Messages by the Wayside: Historical Geography of the Asokan Edicts (Aryan Books, 2011)",
+   "url": "https://openlibrary.org/search?q=Royal+Messages+by+the+Wayside+Chakrabarti",
+   "unverified": true
+  }
+ ]
+}

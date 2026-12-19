@@ -1,0 +1,135 @@
+{
+ "id": "sangha",
+ "kind": "group",
+ "name": "The Buddhist and Jain orders",
+ "names": {
+  "hi": "बौद्ध और जैन संघ",
+  "kn": "ಬೌದ್ಧ ಮತ್ತು ಜೈನ ಸಂಘಗಳು",
+  "ta": "பௌத்த, சமணச் சங்கங்கள்",
+  "te": "బౌద్ధ, జైన సంఘాలు",
+  "ml": "ബൗദ്ധ, ജൈന സംഘങ്ങൾ"
+ },
+ "from": -450,
+ "to": 1200,
+ "approx": true,
+ "tagline": "Monks and nuns who owned almost nothing and shaped half of Asia",
+ "taglineTr": {
+  "hi": "लगभग कुछ न रखने वाले भिक्षु और भिक्षुणियाँ, जिन्होंने आधे एशिया को गढ़ा",
+  "kn": "ಏನನ್ನೂ ಇಟ್ಟುಕೊಳ್ಳದೆ ಅರ್ಧ ಏಷ್ಯಾವನ್ನು ರೂಪಿಸಿದ ಭಿಕ್ಷುಗಳು ಮತ್ತು ಭಿಕ್ಷುಣಿಯರು",
+  "ta": "எதையும் வைத்துக்கொள்ளாமல் பாதி ஆசியாவை உருவாக்கிய துறவிகள்",
+  "te": "ఏమీ కూడబెట్టకుండానే సగం ఆసియాను మలిచిన భిక్షువులు, భిక్షుణులు",
+  "ml": "ഒന്നും സ്വന്തമാക്കാതെ പാതി ഏഷ്യയെ രൂപപ്പെടുത്തിയ ഭിക്ഷുക്കളും ഭിക്ഷുണികളും"
+ },
+ "regions": [
+  "ganga",
+  "northwest",
+  "west",
+  "deccan",
+  "south",
+  "east",
+  "lanka"
+ ],
+ "place": "nalanda",
+ "emblem": "wheel",
+ "focus": {
+  "year": 400,
+  "zoom": 4.4
+ },
+ "summary": "The Buddha and Mahavira each left behind not a successor but a community. These orders of monks and nuns lived on gifts, debated, kept libraries, opened their doors to people of every caste and walked over mountains and seas. In India the Buddhist order faded after 1200; the Jain one never stopped.",
+ "story": [
+  {
+   "heading": "Rules for living together",
+   "when": "from the 5th century BCE",
+   "text": [
+    "Monks and nuns begged their food, shaved their heads and owned a robe, a bowl, a needle. Buddhists met twice a month to recite their rules and confess. Decisions were taken in assembly, if need be by vote. Women had to fight for a place: Buddhist nuns got one with harder rules, while Jain nuns soon outnumbered the monks.",
+    "The teachings were kept by memory and by councils. Both orders split over discipline and doctrine: the Jains into Digambaras, whose monks go naked, and Shvetambaras, dressed in white; the Buddhists into some eighteen schools and then the Mahayana."
+   ]
+  },
+  {
+   "heading": "Merchants and kings",
+   "when": "c. 250 BCE–600 CE",
+   "text": [
+    "Ashoka's support made the Buddhist order known all over India; by tradition his reign also sent missions abroad. See [[event:third-buddhist-council|the council at Pataliputra]]. Most gifts, though, came from traders, craftsmen and housewives. At Sanchi their names are cut into every second stone. In the hills behind the western ports, monks lived in rock-cut halls on the very roads the merchants used.",
+    "Jains, who may not harm living things, left farming for trade and banking, and won kings in Gujarat and Karnataka."
+   ]
+  },
+  {
+   "heading": "Great universities",
+   "when": "c. 430–1200",
+   "text": [
+    "Monasteries such as Nalanda, Vikramashila and Valabhi taught grammar, logic and medicine as well as scripture, to thousands of students from as far as Korea. Read [[event:nalanda-founded|about Nalanda]]. Teachers went out to China, Tibet, Lanka, Burma and Java."
+   ]
+  },
+  {
+   "heading": "Fading and staying",
+   "when": "c. 700–1200",
+   "text": [
+    "In village India the Buddhist layman had never been clearly set apart from his Hindu neighbour. Temples of Shiva and Vishnu took over the gifts, bhakti singers the hearts. When Turkish armies destroyed the monasteries of Bihar around 1200 the monks fled to Nepal and Tibet, and there was no strong lay community to begin again. Jain monks had always kept close ties with lay families, and survived."
+   ]
+  }
+ ],
+ "legacy": [
+  "In 1891 Anagarika Dharmapala began the fight to win back Bodh Gaya for Buddhists, and in 1956 B. R. Ambedkar led hundreds of thousands into Buddhism. India's Jains, about four and a half million, remain among its most educated people."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The rule books, donors' inscriptions, rock-cut monasteries and the travel books of Chinese monks."
+  },
+  {
+   "label": "debated",
+   "text": "Why Buddhism disappeared from most of India: loss of patrons, absorption by Hinduism, violence, or all of them."
+  }
+ ],
+ "members": [
+  "the-buddha",
+  "mahavira",
+  "ananda",
+  "mahapajapati-gotami",
+  "moggaliputta-tissa",
+  "mahinda",
+  "sanghamitta",
+  "nagasena",
+  "nagarjuna",
+  "ashvaghosha",
+  "kalaka",
+  "shilabhadra",
+  "atisha-dipankara-shrijnana"
+ ],
+ "events": [
+  "buddha-and-mahavira",
+  "third-buddhist-council",
+  "nalanda-founded",
+  "gopala-and-the-palas"
+ ],
+ "chapters": [
+  "ch00",
+  "ch01",
+  "ch02",
+  "ch03",
+  "ch05"
+ ],
+ "related": [
+  "mauryas",
+  "kushans",
+  "palas-and-senas",
+  "kings-of-lanka"
+ ],
+ "sources": [
+  {
+   "title": "History of Buddhism in India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/History_of_Buddhism_in_India",
+   "unverified": true
+  },
+  {
+   "title": "Paul Dundas, The Jains (Routledge, 1992; second edition 2002)",
+   "url": "https://openlibrary.org/search?q=The+Jains+Dundas",
+   "unverified": true
+  },
+  {
+   "title": "Gregory Schopen, Bones, Stones, and Buddhist Monks (University of Hawaii Press, 1997)",
+   "url": "https://openlibrary.org/search?q=Bones+Stones+and+Buddhist+Monks+Schopen",
+   "unverified": true
+  }
+ ]
+}

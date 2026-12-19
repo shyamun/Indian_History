@@ -1,0 +1,176 @@
+{
+ "id": "kings-of-lanka",
+ "kind": "dynasty",
+ "name": "The kings of Lanka",
+ "names": {
+  "hi": "लंका के राजा",
+  "kn": "ಲಂಕೆಯ ಅರಸರು",
+  "ta": "இலங்கை மன்னர்கள்",
+  "te": "లంక రాజులు",
+  "ml": "ലങ്കയിലെ രാജാക്കന്മാർ"
+ },
+ "from": -377,
+ "to": 1815,
+ "approx": true,
+ "tagline": "Anuradhapura, Polonnaruwa, Kandy: kings of lakes and guardians of a tooth",
+ "taglineTr": {
+  "hi": "अनुराधापुर, पोलोन्नरुवा, कैंडी: झीलों के राजा और पवित्र दाँत के रक्षक",
+  "kn": "ಅನುರಾಧಪುರ, ಪೊಲೊನ್ನರುವ, ಕ್ಯಾಂಡಿ: ಕೆರೆಗಳ ಅರಸರು, ದಂತಧಾತುವಿನ ರಕ್ಷಕರು",
+  "ta": "அனுராதபுரம், பொலன்னறுவை, கண்டி: ஏரிகளின் அரசர்கள், புனிதப் பல்லின் காவலர்கள்",
+  "te": "అనురాధపురం, పొలొన్నరువ, కాండీ: చెరువుల రాజులు, దంతధాతువు రక్షకులు",
+  "ml": "അനുരാധപുരം, പൊളോന്നരുവ, കാൻഡി: തടാകങ്ങളുടെ രാജാക്കന്മാർ, വിശുദ്ധദന്തത്തിന്റെ കാവൽക്കാർ"
+ },
+ "regions": [
+  "lanka",
+  "south"
+ ],
+ "place": "anuradhapura",
+ "emblem": "lion",
+ "rows": [
+  "Anuradhapura kingdom",
+  "Polonnaruwa kingdom",
+  "Dambadeniya and Gampola kings",
+  "Kingdom of Kotte",
+  "Kingdom of Kandy"
+ ],
+ "focus": {
+  "year": 1170,
+  "zoom": 6.0
+ },
+ "summary": "The island has a chronicle that reaches back more than two thousand years and kings to fill it. They were Buddhists, engineers and very often relatives, by marriage or by war, of the kings of south India. The last of them, a man of Tamil descent, reigned in the hills until 1815.",
+ "story": [
+  {
+   "heading": "A chronicle of monks",
+   "when": "from the 3rd century BCE",
+   "text": [
+    "The Mahavamsa, written by monks around the fifth century, begins with prince Vijaya from north India and the coming of [[event:third-buddhist-council|Ashoka's son Mahinda]]. For its authors the island was promised to the Buddha's teaching, and a good king is one who protects the monks. It tells with respect, all the same, of the just Tamil king Elara."
+   ]
+  },
+  {
+   "heading": "Kingdom of tanks",
+   "when": "c. 200 BCE–1000 CE",
+   "text": [
+    "The north of the island is dry for most of the year. Kings built thousands of reservoirs, some of them small seas, joined by canals that fall only a few centimetres in a kilometre, with valve pits invented long before anyone else had them. Anuradhapura, with its giant brick stupas, was among the great cities of Asia for over a thousand years. Roman, Persian and Chinese ships called at Mantai."
+   ]
+  },
+  {
+   "heading": "With and against south India",
+   "text": [
+    "[[dynasty:pandyas|Pandyas]], [[dynasty:pallavas|Pallavas]] and [[dynasty:cholas|Cholas]] took sides in the island's wars, and its kings in theirs. Tamil soldiers guarded the palace. From 993 the Cholas held the north as a province, until Vijayabahu threw them out in 1070. Read [[event:vijayabahu-ends-chola-rule-in-lanka|about it]]. Women kings, such as Lilavati, reigned in Polonnaruwa.",
+    "After an invader, Magha, ruined the old cities around 1215, malaria took the dry zone; people and kings moved to the wet southwest. In the north a separate Tamil kingdom grew up at Jaffna."
+   ]
+  },
+  {
+   "heading": "The tooth and the hills",
+   "when": "1592–1815",
+   "text": [
+    "Whoever held the Buddha's tooth held the right to rule. Portuguese, Dutch and British took the coasts one after another. Kandy, behind its forests, beat several European armies and fetched monks from Siam to renew the order. When its line died out in 1739, the throne passed to the queen's brothers, Nayakkars from Madurai. In 1815 nobles who hated the last king handed the country to the British by treaty."
+   ]
+  }
+ ],
+ "legacy": [
+  "The tanks still water the rice. The lion on Sri Lanka's flag is the one on the last king's standard, and how to tell this history, as one people's or as several peoples', was a matter of life and death in the [[event:sri-lankan-civil-war|civil war]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The chronicles Dipavamsa, Mahavamsa and Chulavamsa, inscriptions, reservoirs and cities."
+  },
+  {
+   "label": "debated",
+   "text": "The oldest dates, and the picture of Sinhalese and Tamils as two nations always at war, which most historians now reject."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "devanampiya-tissa",
+   "name": "Devanampiya Tissa",
+   "when": "c. 247–207 BCE",
+   "note": "Received Mahinda; friend of Ashoka"
+  },
+  {
+   "name": "Dutugemunu",
+   "when": "c. 161–137 BCE",
+   "note": "Beat the Tamil king Elara; hero of the chronicle"
+  },
+  {
+   "p": "meghavarna",
+   "name": "Meghavarna",
+   "when": "4th century CE",
+   "note": "Tooth relic came from Kalinga"
+  },
+  {
+   "name": "Kashyapa I",
+   "when": "c. 477–495",
+   "note": "Palace on the rock of Sigiriya"
+  },
+  {
+   "p": "mahinda-v",
+   "name": "Mahinda V",
+   "when": "c. 982–1029",
+   "note": "Taken to India by the Cholas"
+  },
+  {
+   "p": "vijayabahu-i",
+   "name": "Vijayabahu I",
+   "when": "c. 1055–1110",
+   "note": "Drove the Cholas out"
+  },
+  {
+   "p": "parakramabahu-i",
+   "name": "Parakramabahu I",
+   "when": "1153–1186",
+   "note": "The greatest builder of tanks"
+  },
+  {
+   "name": "Vimaladharmasuriya I",
+   "when": "1592–1604",
+   "note": "Made Kandy strong against the Portuguese"
+  },
+  {
+   "name": "Sri Vikrama Rajasinha",
+   "when": "1798–1815",
+   "note": "The last king"
+  }
+ ],
+ "members": [
+  "mahinda",
+  "sanghamitta",
+  "tilokasundari"
+ ],
+ "events": [
+  "third-buddhist-council",
+  "vijayabahu-ends-chola-rule-in-lanka"
+ ],
+ "chapters": [
+  "ch01",
+  "ch05",
+  "ch06",
+  "ch07",
+  "ch08",
+  "ch10"
+ ],
+ "related": [
+  "cholas",
+  "pandyas",
+  "sangha",
+  "european-companies"
+ ],
+ "sources": [
+  {
+   "title": "List of Sri Lankan monarchs (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Sri_Lankan_monarchs",
+   "unverified": true
+  },
+  {
+   "title": "Sacred City of Anuradhapura (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/200/",
+   "unverified": true
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Hurst, 1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  }
+ ]
+}

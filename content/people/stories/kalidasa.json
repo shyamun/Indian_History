@@ -1,0 +1,76 @@
+{
+ "id": "kalidasa",
+ "name": "Kalidasa",
+ "tagline": "Sanskrit's best-loved poet and playwright",
+ "life": "c. 4th–5th century CE",
+ "regions": [
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "ujjain"
+ ],
+ "summary": "We have Kalidasa's three plays and four long poems, and almost nothing about the man. He loved the city of Ujjain, the rains, the Himalaya and the way people behave when they are in love. India has been reading him for at least fourteen hundred years.",
+ "story": [
+  {
+   "heading": "The legend of the fool",
+   "when": "by tradition",
+   "text": [
+    "A popular story makes him a handsome simpleton who was cutting the branch he sat on. Scholars, angry with a clever princess who had beaten them in debate, tricked her into marrying him. Thrown out when she found out, he prayed to Kali, received the gift of language and took the name Kalidasa, servant of Kali. It is a charming tale and nothing more."
+   ]
+  },
+  {
+   "heading": "A poet of the Gupta age",
+   "when": "c. 400",
+   "text": [
+    "He probably lived under the [[dynasty:guptas|Guptas]], perhaps at the court of Chandragupta II or Kumaragupta. He must have written before 634, when the Aihole inscription names him as a famous poet, and [[person:banabhatta|Banabhatta]] praised his verses in the same century. His loving description of Ujjain, with its temple of Mahakala, suggests that he knew it well."
+   ]
+  },
+  {
+   "heading": "The works",
+   "text": [
+    "In Meghaduta, the Cloud Messenger, a homesick spirit exiled to central India begs a rain cloud to carry a message to his wife in the Himalaya, and describes every river and town on its way. Kumarasambhava tells how Parvati won Shiva. Raghuvamsha follows the kings of Rama's line from glory to decay. Ritusamhara, on the six seasons, may be an early work.",
+    "Of the plays, Malavikagnimitra is a comedy about the Shunga king Agnimitra in love with a dancer, and Vikramorvashiya tells of a king and a nymph. The greatest is Abhijnanashakuntala: a king marries Shakuntala, a girl of the forest, forgets her because of a curse, and knows her again only by a lost ring. Kings and Brahmins in the plays speak Sanskrit; women and ordinary people speak Prakrit, as on the real stage of the time."
+   ]
+  }
+ ],
+ "legacy": [
+  "William Jones translated Shakuntala into English at Calcutta in 1789. The German poet Goethe was enchanted by it. In India Kalidasa set the measure for every later poet, and Ujjain holds a festival in his name every year."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The seven works, and the Aihole inscription of 634, which names him."
+  },
+  {
+   "label": "tradition",
+   "text": "All stories about his life."
+  },
+  {
+   "label": "debated",
+   "text": "His century, his home, and whether Ritusamhara is his."
+  }
+ ],
+ "related": [
+  "chandragupta-ii",
+  "kumaragupta-i",
+  "banabhatta"
+ ],
+ "sources": [
+  {
+   "title": "Kālidāsa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/K%C4%81lid%C4%81sa",
+   "unverified": true
+  },
+  {
+   "title": "Barbara Stoler Miller (editor), Theater of Memory: The Plays of Kālidāsa (Columbia University Press, 1984)",
+   "url": "https://openlibrary.org/search?q=Theater+of+Memory+The+Plays+of+Kalidasa",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

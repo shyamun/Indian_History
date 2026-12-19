@@ -1,0 +1,68 @@
+{
+ "id": "dharmapala",
+ "name": "Dharmapala",
+ "tagline": "The Pala king of Bengal who held court at Kannauj",
+ "life": "r. c. 770–810",
+ "summary": "Dharmapala turned a young kingdom in Bengal into an empire that could choose who sat on the throne of Kannauj. He founded Vikramashila and Somapura, two of the greatest Buddhist monasteries of the world.",
+ "story": [
+  {
+   "heading": "Son of a chosen king",
+   "when": "c. 770",
+   "text": [
+    "His father [[person:gopala|Gopala]] had been picked as king to end what an inscription calls the law of the fishes, in which the big eat the small. Dharmapala inherited a kingdom at peace and an army with elephants that other kings envied."
+   ]
+  },
+  {
+   "heading": "The contest for Kannauj",
+   "when": "c. 785–800",
+   "text": [
+    "Three powers wanted the old imperial city: the [[dynasty:palas-and-senas|Palas]] of the east, the [[dynasty:pratiharas|Pratiharas]] of the west and the [[dynasty:rashtrakutas|Rashtrakutas]] of the Deccan. Dharmapala first lost a battle to the Pratihara Vatsaraja, but the Rashtrakuta Dhruva then drove Vatsaraja into the desert, beat Dharmapala too, and went home. The field was empty, and Dharmapala used it.",
+    "At Kannauj he put his own man, Chakrayudha, on the throne in a splendid court. A copper plate from Khalimpur says that kings of the Punjab, Rajasthan, Malwa and Gandhara bowed their trembling crowns and approved.",
+    "It did not last. The Pratihara [[person:nagabhata-ii|Nagabhata II]] threw Chakrayudha out and beat Dharmapala near Munger. Then [[person:govinda-iii|Govinda III]] came up from the Deccan, and both northern rivals had to submit."
+   ]
+  },
+  {
+   "heading": "Monasteries",
+   "when": "c. 780–810",
+   "text": [
+    "He founded Vikramashila on the Ganga in Bihar, with more than a hundred teachers, where later [[person:atisha-dipankara-shrijnana|Atisha]] studied and taught, and the vast monastery of Somapura at Paharpur in today's Bangladesh, with 177 cells around a cross-shaped temple. He also kept Nalanda going, and gave land to a Vishnu temple at the request of a vassal."
+   ]
+  }
+ ],
+ "legacy": [
+  "His son [[person:devapala|Devapala]] went even further. Tibetan monks trained in their monasteries carried the Buddhism of Bengal and Bihar over the Himalaya. Read [[event:gopala-and-the-palas|the rise of the Palas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Khalimpur copper plate, inscriptions of his rivals and the ruins of Vikramashila and Paharpur."
+  },
+  {
+   "label": "debated",
+   "text": "The order of the battles, which each side describes as its own victory."
+  }
+ ],
+ "related": [
+  "gopala",
+  "devapala",
+  "nagabhata-ii",
+  "govinda-iii"
+ ],
+ "sources": [
+  {
+   "title": "Dharmapala (emperor) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dharmapala_(emperor)",
+   "unverified": true
+  },
+  {
+   "title": "Ruins of the Buddhist Vihara at Paharpur (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/322/",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  }
+ ]
+}

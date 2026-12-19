@@ -1,0 +1,102 @@
+{
+ "id": "the-buddha",
+ "name": "The Buddha",
+ "tagline": "The teacher from the Shakya clan whose path became Buddhism",
+ "life": "5th century BCE (dates debated)",
+ "regions": [
+  "ganga",
+  "himalaya"
+ ],
+ "places": [
+  "lumbini",
+  "bodhgaya",
+  "sarnath",
+  "rajgir",
+  "vaishali",
+  "kushinagar"
+ ],
+ "summary": "Siddhartha Gautama, a young man from a ruling clan at the foot of the Himalaya, left home to find out why people suffer and how suffering can end. After his awakening at Bodh Gaya he walked the Ganga plain for about forty-five years, teaching farmers, merchants, kings and outcasts. He wrote nothing down. His followers kept his words by heart, and within three centuries his path had reached every corner of India.",
+ "story": [
+  {
+   "heading": "A son of the Shakyas",
+   "when": "5th century BCE",
+   "text": [
+    "He was born into the Shakyas, a small self-governing clan on the border of today's Nepal and Uttar Pradesh. Tradition places his birth in a garden at Lumbini, where Ashoka later set up a pillar, and says his mother Maya died soon after. His aunt [[person:mahapajapati-gotami|Mahapajapati Gotami]] brought him up at Kapilavastu. He married, and had a son, Rahula.",
+    "The later stories give him palaces and every comfort, and then four sights that shook him: an old man, a sick man, a dead body and a calm wandering monk. The oldest texts put it more simply. As a young man he thought hard about old age, illness and death, and could not go on living as if they did not exist."
+   ]
+  },
+  {
+   "heading": "The search",
+   "when": "about age 29 to 35",
+   "text": [
+    "At about twenty-nine he left home at night and became a wanderer. In those days many men and some women walked the roads of the Ganga plain looking for truth. He learned meditation from two teachers, then joined five companions in extreme fasting, until he was almost too weak to stand. He decided that starving the body led nowhere, accepted a bowl of milk rice, and his companions left him in disgust.",
+    "Sitting under a pipal tree at Bodh Gaya he resolved not to rise until he understood. What he reached that night his followers call enlightenment. From then on he was the Buddha, the awakened one."
+   ]
+  },
+  {
+   "heading": "Turning the wheel",
+   "when": "about age 35",
+   "text": [
+    "In the deer park at Sarnath near Varanasi he found his five old companions and gave his first teaching. Life, he said, is full of dissatisfaction; its cause is craving; it can end; and there is a path to its end, a middle way between luxury and self-torture: right view, right action, right effort, right mindfulness and so on. The five became the first monks of the [[dynasty:sangha|Sangha]], the community."
+   ]
+  },
+  {
+   "heading": "Forty-five years on the road",
+   "when": "5th century BCE",
+   "text": [
+    "For the rest of his life he walked for most of the year and stayed in one place during the rains. King [[person:bimbisara|Bimbisara]] of Magadha gave him a bamboo grove at Rajagriha, and the rich merchant Anathapindika bought him a park at Shravasti. He spoke in the language of ordinary people, not in Sanskrit, and took followers from every social group: the barber Upali became one of his leading monks. Asked again and again by his aunt and his attendant [[person:ananda|Ananda]], he allowed women to become nuns, with extra rules.",
+    "He refused to argue about questions he thought useless, such as whether the world is eternal. A man shot by an arrow, he said, wants the arrow out, not a lecture on who made it. Read more on [[event:buddha-and-mahavira|the page about the Buddha and Mahavira]]."
+   ]
+  },
+  {
+   "heading": "The last journey",
+   "when": "c. age 80",
+   "text": [
+    "When he was about eighty he set out north from Rajagriha. He fell ill after a meal offered by Chunda, a metalworker, and asked that Chunda should not be blamed. Between two sal trees at Kushinagar he told his monks that everything made must pass away, and that they should work out their own freedom with care. After his death his ashes were divided among eight peoples, who built stupas over them."
+   ]
+  }
+ ],
+ "legacy": [
+  "Ashoka's support in the third century BCE carried his teaching to Sri Lanka and the northwest, and from there it went to Central Asia, China, Korea, Japan and Southeast Asia. In India itself monasteries faded after about 1200, but the memory never quite went. In 1956 [[person:b-r-ambedkar|B. R. Ambedkar]] and hundreds of thousands of followers became Buddhists at Nagpur.",
+  "Bodh Gaya, Sarnath, Lumbini and Kushinagar draw pilgrims from all over the world, and the wheel of his first teaching stands at the centre of India's flag."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The story of his life comes from texts written down centuries after him; the early ones have few dates and the later ones many miracles."
+  },
+  {
+   "label": "evidence",
+   "text": "Ashoka's pillar at Lumbini (c. 249 BCE) says the Buddha was born there."
+  },
+  {
+   "label": "debated",
+   "text": "He died around 483 BCE by one calculation and around 400 BCE by another; most scholars now prefer the later range."
+  }
+ ],
+ "related": [
+  "mahavira",
+  "bimbisara",
+  "ajatashatru",
+  "ananda",
+  "mahapajapati-gotami",
+  "ashoka"
+ ],
+ "sources": [
+  {
+   "title": "Gautama Buddha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/The_Buddha",
+   "unverified": true
+  },
+  {
+   "title": "Lumbini, the Birthplace of the Lord Buddha (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/666/",
+   "unverified": true
+  },
+  {
+   "title": "Richard Gombrich, Theravada Buddhism: A Social History (Routledge, 1988)",
+   "url": "https://openlibrary.org/search?q=Theravada+Buddhism+A+Social+History+Gombrich",
+   "unverified": true
+  }
+ ]
+}

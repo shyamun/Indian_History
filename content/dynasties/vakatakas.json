@@ -1,0 +1,142 @@
+{
+ "id": "vakatakas",
+ "kind": "dynasty",
+ "name": "The Vakatakas",
+ "names": {
+  "hi": "वाकाटक वंश",
+  "kn": "ವಾಕಾಟಕರು",
+  "ta": "வாகாடகர்கள்",
+  "te": "వాకాటకులు",
+  "ml": "വാകാടകർ"
+ },
+ "from": 250,
+ "to": 500,
+ "approx": true,
+ "tagline": "The Deccan neighbours of the Guptas, under whom Ajanta was painted",
+ "taglineTr": {
+  "hi": "गुप्तों के दक्कनी पड़ोसी, जिनके समय अजंता रँगी गई",
+  "kn": "ಗುಪ್ತರ ದಖ್ಖನ್ ನೆರೆಯವರು; ಇವರ ಕಾಲದಲ್ಲಿ ಅಜಂತಾ ಚಿತ್ರಿತವಾಯಿತು",
+  "ta": "குப்தர்களின் தக்காண அண்டையர்; இவர்கள் காலத்தில் அஜந்தா தீட்டப்பட்டது",
+  "te": "గుప్తుల దక్కన్ పొరుగువారు; వీరి కాలంలోనే అజంతా చిత్రాలు",
+  "ml": "ഗുപ്തരുടെ ഡെക്കാൻ അയൽക്കാർ; ഇവരുടെ കാലത്താണ് അജന്ത വരച്ചത്"
+ },
+ "regions": [
+  "central",
+  "deccan"
+ ],
+ "place": "ajanta",
+ "emblem": "lotus",
+ "rows": [
+  "Vakataka kingdom"
+ ],
+ "focus": {
+  "year": 450,
+  "zoom": 5.2
+ },
+ "summary": "The Vakatakas filled the space that the Satavahanas had left in the Deccan. Two branches ruled Vidarbha and the land around Ajanta for about 250 years. They are less famous than their Gupta in-laws, but the world's finest surviving ancient Indian paintings were made in their country.",
+ "story": [
+  {
+   "heading": "Two branches",
+   "when": "c. 250–350",
+   "text": [
+    "The founder, a Brahmin, is known from the Puranas and from an inscription at Ajanta. His son Pravarasena made four horse sacrifices and married his heir into the powerful Nagas. After him the sons divided the land: one line near Ramtek by Nagpur, the other at Vatsagulma, today's Washim."
+   ]
+  },
+  {
+   "heading": "The Gupta connection",
+   "when": "c. 385–440",
+   "text": [
+    "The marriage of Rudrasena II with a daughter of Chandragupta II gave the [[dynasty:guptas|Guptas]] a friend in the Deccan and the Vakatakas a regent who, in her own copper plates, gives her father's family tree instead of her husband's. Temples at Ramtek and the remains at Mansar come from her time and that of her sons.",
+    "One of these sons wrote Setubandha, a Prakrit poem on Rama's bridge, which later critics admired."
+   ]
+  },
+  {
+   "heading": "Ajanta",
+   "when": "c. 460–480",
+   "text": [
+    "In the valley of the Waghora, Buddhist monks had cut a few halls in Satavahana times. Now, in perhaps twenty years, some two dozen more were cut and painted. The patrons were the minister Varahadeva, a local king and rich monks and laymen. The walls show the Buddha's earlier lives in palaces, markets, gardens and ships: a whole society looks out at us. Around 480 the work broke off in mid-stroke."
+   ]
+  },
+  {
+   "heading": "Sudden end",
+   "when": "c. 480–500",
+   "text": [
+    "After Harishena the state fell to pieces. Sanskrit story-tellers may remember it in the tale of a foolish young king ruined by flatterers. New powers, Vishnukundins, Kalachuris and then the [[dynasty:chalukyas|Chalukyas]], shared the lands."
+   ]
+  }
+ ],
+ "legacy": [
+  "Their habit of giving land by copper plate, with exact boundaries and rights, spread all over the Deccan. Ajanta was forgotten by outsiders until British hunters stumbled on it in 1819."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "About three dozen copper plates, the inscriptions of Ajanta and excavations at Mansar."
+  },
+  {
+   "label": "debated",
+   "text": "Whether all the late caves at Ajanta really belong to Harishena's few years."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Vindhyashakti",
+   "when": "c. 250–270",
+   "note": "Founder"
+  },
+  {
+   "name": "Pravarasena I",
+   "when": "c. 270–330",
+   "note": "The only one to call himself emperor"
+  },
+  {
+   "name": "Rudrasena II",
+   "when": "c. 385–390",
+   "note": "Husband of Prabhavatigupta"
+  },
+  {
+   "p": "prabhavatigupta",
+   "name": "Prabhavatigupta",
+   "when": "c. 390–410",
+   "note": "Regent for her sons, a Gupta princess"
+  },
+  {
+   "name": "Pravarasena II",
+   "when": "c. 410–440",
+   "note": "Poet king; founded Pravarapura"
+  },
+  {
+   "name": "Harishena",
+   "when": "c. 460–478",
+   "note": "Ajanta's great caves were cut in his reign"
+  }
+ ],
+ "events": [
+  "chandragupta-ii-and-the-satraps"
+ ],
+ "chapters": [
+  "ch03"
+ ],
+ "related": [
+  "guptas",
+  "satavahanas",
+  "chalukyas"
+ ],
+ "sources": [
+  {
+   "title": "Vakataka dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vakataka_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Ajanta Caves (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/242/",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The Vākāṭakas: An Essay in Hindu Iconology (Egbert Forsten, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Vakatakas+An+Essay+in+Hindu+Iconology+Bakker",
+   "unverified": true
+  }
+ ]
+}

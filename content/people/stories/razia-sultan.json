@@ -1,0 +1,74 @@
+{
+ "id": "razia-sultan",
+ "name": "Razia Sultan",
+ "tagline": "The only woman to sit on the throne of Delhi",
+ "life": "r. 1236–1240",
+ "summary": "Razia's father chose her over his sons because she was the most able. The people of Delhi put her on the throne, the Turkish nobles never forgave her for ruling in earnest, and after less than four years she was dead.",
+ "story": [
+  {
+   "heading": "Her father's choice",
+   "when": "before 1236",
+   "text": [
+    "[[person:iltutmish|Iltutmish]], a former slave who became sultan, left Razia in charge of Delhi when he marched to Gwalior in 1231–32, and was so pleased that he named her his heir. The nobles objected. His answer, says the historian [[person:minhaj-us-siraj|Minhaj-us-Siraj]], who knew them all, was that his sons were busy with wine and pleasure, and that after his death they would see for themselves."
+   ]
+  },
+  {
+   "heading": "The red dress",
+   "when": "1236",
+   "text": [
+    "When he died in 1236 the nobles crowned her brother Rukn-ud-din, whose mother, Shah Turkan, took revenge on old rivals and planned to kill Razia. While the sultan was away fighting rebels, Razia appeared before the crowd at Friday prayers, dressed in the red of someone who asks for justice, and appealed to them in her father's name. The people stormed the palace. Razia was made ruler; her brother was put to death."
+   ]
+  },
+  {
+   "heading": "Ruling without a veil",
+   "when": "1236–1240",
+   "text": [
+    "She broke up a league of rebel governors by setting them against each other. She put aside the veil, wore a coat and cap like a man, rode an elephant in public and held open court. Her coins call her sultan, at first beside her father's name. She raised a capable Abyssinian, [[person:jamal-ud-din-yaqut|Yaqut]], to master of the stables, and the Turkish nobles, the family of forty slaves, saw a threat to their power and spread gossip. Read [[event:razia-sultan|the story of her reign]]."
+   ]
+  },
+  {
+   "heading": "Altunia",
+   "when": "1240",
+   "text": [
+    "Malik Altunia, governor of Bathinda, rebelled. When she marched against him her own officers murdered Yaqut and took her prisoner. In Delhi they crowned another brother. Razia won Altunia over, married him, and together they marched on Delhi. They were beaten in October 1240 and killed near Kaithal, by robbers according to one story."
+   ]
+  }
+ ],
+ "legacy": [
+  "Minhaj wrote that she had every quality a king needs, but she was not born a man, so what use were they to her? Her small, plain grave is said to lie in a lane near Turkman Gate in Old Delhi, one of two or three places that claim it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Minhaj's Tabaqat-i Nasiri, written within twenty years of her death, and her coins."
+  },
+  {
+   "label": "tradition",
+   "text": "The love story with Yaqut, which comes from later writers."
+  }
+ ],
+ "related": [
+  "iltutmish",
+  "jamal-ud-din-yaqut",
+  "malik-altunia",
+  "minhaj-us-siraj",
+  "qutb-ud-din-aibak"
+ ],
+ "sources": [
+  {
+   "title": "Razia Sultana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Razia_Sultana",
+   "unverified": true
+  },
+  {
+   "title": "H. G. Raverty (translator), Tabakat-i-Nasiri of Minhaj-us-Siraj (1881)",
+   "url": "https://openlibrary.org/search?q=Tabakat-i-Nasiri+Raverty",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+A+Political+and+Military+History+Jackson",
+   "unverified": true
+  }
+ ]
+}

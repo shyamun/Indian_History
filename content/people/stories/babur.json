@@ -1,0 +1,83 @@
+{
+ "id": "babur",
+ "name": "Babur",
+ "tagline": "The homeless prince of Fergana who won Delhi and complained that it had no melons",
+ "life": "1483–1530",
+ "summary": "Babur lost his own country three times before he tried for India. With perhaps twelve thousand men he beat the sultan of Delhi at Panipat and founded the Mughal dynasty. He also wrote one of the most honest and lively autobiographies in any language.",
+ "story": [
+  {
+   "heading": "King at eleven",
+   "when": "1494–1504",
+   "text": [
+    "He was descended from Timur on his father's side and Chinggis Khan on his mother's. His father, ruler of the small valley of Fergana in Central Asia, died when his pigeon house slid into a ravine. The boy of eleven became king, took the dream city of Samarkand at fifteen, lost it, won it again, and lost everything to the Uzbeks. For a time he wandered in the mountains with a few hundred followers."
+   ]
+  },
+  {
+   "heading": "Kabul",
+   "when": "1504–1525",
+   "text": [
+    "In 1504 he took Kabul and loved it: its gardens, its wine, its eleven languages. He laid out gardens everywhere, wrote poems in Turki and began to look toward the Indus, which he felt was his by right of Timur."
+   ]
+  },
+  {
+   "heading": "Panipat and Khanwa",
+   "when": "1526–1527",
+   "text": [
+    "[[person:daulat-khan-lodi|Daulat Khan Lodi]] and others who hated Sultan [[person:ibrahim-lodi|Ibrahim Lodi]] invited him. On 21 April 1526 at Panipat his matchlocks and field guns, set behind carts tied together with ropes, and his wheeling horsemen broke an army many times larger. Ibrahim was killed. Read [[event:first-battle-of-panipat|the first battle of Panipat]].",
+    "His men were homesick in the heat and wanted to leave. Then Rana Sanga of Mewar came with a great Rajput army. Before the battle at Khanwa in March 1527 Babur smashed his wine cups, swore never to drink again, and won."
+   ]
+  },
+  {
+   "heading": "A critic in paradise",
+   "when": "1526–1530",
+   "text": [
+    "In his book he describes India like a curious and grumpy traveller: the people are not handsome, there are no good horses, no good dogs, no grapes or melons, no ice and no cold water; but it is a large country with masses of gold and silver and endless workmen of every kind. He draws its squirrels, peacocks, mangoes and monsoon with a scientist's eye. A mosque was built at Ayodhya in his time by one of his officers; its destruction in 1992 changed Indian politics."
+   ]
+  },
+  {
+   "heading": "The bargain",
+   "when": "1530",
+   "text": [
+    "His son [[person:humayun|Humayun]] fell gravely ill. Babur, the story goes, walked three times around his bed and offered his own life instead. The son got well; the father died that December, aged forty-seven. He had asked to be buried in Kabul, under the open sky."
+   ]
+  }
+ ],
+ "legacy": [
+  "His four years in India gave the country a new dynasty, [[dynasty:mughals|the Mughals]]. His grave in Kabul, restored after years of war, is again a garden where families picnic."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Baburnama, his own memoir, with gaps of several years, and the memoir of his daughter Gulbadan."
+  },
+  {
+   "label": "tradition",
+   "text": "The walk around the sickbed."
+  }
+ ],
+ "related": [
+  "ibrahim-lodi",
+  "daulat-khan-lodi",
+  "humayun",
+  "gulbadan-begum",
+  "ustad-ali-quli",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Babur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Babur",
+   "unverified": true
+  },
+  {
+   "title": "Wheeler M. Thackston (translator), The Baburnama: Memoirs of Babur, Prince and Emperor (Oxford University Press, 1996)",
+   "url": "https://openlibrary.org/search?q=The+Baburnama+Thackston",
+   "unverified": true
+  },
+  {
+   "title": "Stephen Dale, The Garden of the Eight Paradises: Bābur and the Culture of Empire (Brill, 2004)",
+   "url": "https://openlibrary.org/search?q=The+Garden+of+the+Eight+Paradises+Dale",
+   "unverified": true
+  }
+ ]
+}

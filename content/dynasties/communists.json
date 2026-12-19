@@ -1,0 +1,152 @@
+{
+ "id": "communists",
+ "kind": "group",
+ "name": "The communists",
+ "names": {
+  "hi": "कम्युनिस्ट",
+  "kn": "ಕಮ್ಯುನಿಸ್ಟರು",
+  "ta": "பொதுவுடைமையாளர்கள்",
+  "te": "కమ్యూనిస్టులు",
+  "ml": "കമ്യൂണിസ്റ്റുകാർ"
+ },
+ "from": 1925,
+ "to": 2026,
+ "tagline": "Unions, land and ballots: elected to power in three states, at war in the forests",
+ "taglineTr": {
+  "hi": "यूनियन, ज़मीन और मतपेटी: तीन राज्यों में चुनी हुई सरकार, जंगलों में युद्ध",
+  "kn": "ಸಂಘಟನೆ, ಭೂಮಿ, ಮತಪೆಟ್ಟಿಗೆ: ಮೂರು ರಾಜ್ಯಗಳಲ್ಲಿ ಚುನಾಯಿತ ಸರ್ಕಾರ, ಕಾಡುಗಳಲ್ಲಿ ಯುದ್ಧ",
+  "ta": "தொழிற்சங்கம், நிலம், வாக்குப்பெட்டி: மூன்று மாநிலங்களில் தேர்ந்தெடுக்கப்பட்ட ஆட்சி, காடுகளில் போர்",
+  "te": "సంఘాలు, భూమి, బ్యాలెట్: మూడు రాష్ట్రాల్లో ఎన్నికైన ప్రభుత్వాలు, అడవుల్లో యుద్ధం",
+  "ml": "യൂണിയൻ, ഭൂമി, വോട്ടുപെട്ടി: മൂന്നു സംസ്ഥാനങ്ങളിൽ തിരഞ്ഞെടുത്ത സർക്കാർ, കാടുകളിൽ യുദ്ധം"
+ },
+ "regions": [
+  "south",
+  "east",
+  "deccan",
+  "ganga",
+  "northeast",
+  "central"
+ ],
+ "place": "trivandrum",
+ "emblem": "people",
+ "focus": {
+  "year": 1957,
+  "zoom": 4.2
+ },
+ "summary": "The communist movement in India is as old as the one in China. It led strikes and land wars, was banned again and again, and then did something rare: it won power by election, in Kerala in 1957 and later in West Bengal and Tripura. One branch chose the gun.",
+ "story": [
+  {
+   "heading": "Exile and strike",
+   "when": "1920–1942",
+   "text": [
+    "M. N. Roy, a [[dynasty:revolutionaries|revolutionary]] from Bengal, founded a first party at Tashkent in 1920 and argued with Lenin. [[fs:communist-party-of-india-founded|The party in India]] dates itself from Kanpur, 1925. In 1928 it led [[fs:bombay-textile-strike-1928|Bombay's mill workers]] in a six-month strike. The British answered with [[fs:meerut-conspiracy-case|the trial at Meerut]]. Many joined through the [[fs:congress-socialist-party|socialists in the Congress]]. In 1942, with the Soviet Union at war, the party opposed Quit India, for which many never forgave it."
+   ]
+  },
+  {
+   "heading": "Land to the tiller",
+   "when": "1943–1951",
+   "text": [
+    "In the famine it ran kitchens. In Bengal sharecroppers asked for two-thirds of the crop. In Telangana villagers, women like [[person:chakali-ilamma|Ilamma]] among them, rose against the landlords of the Nizam, shared out a million acres and fought on until 1951, first against him and then against India's army."
+   ]
+  },
+  {
+   "heading": "By the ballot",
+   "when": "1952–2011",
+   "text": [
+    "In the first parliament they were the largest opposition. In 1957 Kerala elected E. M. S. Namboodiripad. His land and school laws raised a storm, and Delhi dismissed him after two years. In 1964, after the war with China, the party split in two. In West Bengal a Left Front ruled for thirty-four years without a break, gave sharecroppers lasting rights and villages their own councils, and fell in 2011 over land taken for factories. Between 2004 and 2008 the Left's votes kept a Congress-led government in office and helped to win the job guarantee."
+   ]
+  },
+  {
+   "heading": "The other road",
+   "when": "1967–2026",
+   "text": [
+    "In 1967 a fight over land in Naxalbari, a village in north Bengal, started a movement that wanted no more elections. Crushed in the cities, it came back in the forests of central India. Read [[event:naxalite-insurgency|about the Naxalite war]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kerala's schools, hospitals and land reform owe much to the Left, though not to it alone. After the [[event:state-elections-2026|elections of 2026]] no state had a Left government, for the first time in decades."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Party papers, trial records, election results and oral histories."
+  },
+  {
+   "label": "debated",
+   "text": "Why Indian communism stayed a regional force; many point to its blindness to caste."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "S. A. Dange",
+   "when": "1925–1978",
+   "note": "Strike leader of Bombay"
+  },
+  {
+   "name": "E. M. S. Namboodiripad",
+   "when": "1957–59, 1967–69",
+   "note": "First elected communist chief minister in India"
+  },
+  {
+   "p": "a-k-gopalan",
+   "name": "A. K. Gopalan",
+   "when": "1952–1977",
+   "note": "Led the communists in Parliament"
+  },
+  {
+   "name": "Jyoti Basu",
+   "when": "1977–2000",
+   "note": "Chief minister of West Bengal for 23 years"
+  },
+  {
+   "name": "Charu Majumdar",
+   "when": "1967–1972",
+   "note": "Naxalbari"
+  }
+ ],
+ "members": [
+  "kalpana-datta",
+  "godavari-parulekar",
+  "chakali-ilamma",
+  "hijam-irabot"
+ ],
+ "events": [
+  "states-reorganisation",
+  "economic-reforms-1991",
+  "naxalite-insurgency",
+  "state-elections-2026"
+ ],
+ "chapters": [
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "congress",
+  "revolutionaries",
+  "hindu-nationalists",
+  "adivasi-risings"
+ ],
+ "sources": [
+  {
+   "title": "Communism in India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Communism_in_India",
+   "unverified": true
+  },
+  {
+   "title": "T. J. Nossiter, Communism in Kerala: A Study in Political Adaptation (Hurst, 1982)",
+   "url": "https://openlibrary.org/search?q=Communism+in+Kerala+Nossiter",
+   "unverified": true
+  },
+  {
+   "title": "Stree Shakti Sanghatana, We Were Making History: Women and the Telangana Uprising (Zed, 1989)",
+   "url": "https://openlibrary.org/search?q=We+Were+Making+History+Women+and+the+Telangana+Uprising",
+   "unverified": true
+  },
+  {
+   "title": "India's 2026 State Elections: Upsets in Tamil Nadu and West Bengal (Institute of South Asian Studies, National University of Singapore)",
+   "url": "https://www.isas.nus.edu.sg/papers/indias-2026-state-elections-upsets-in-tamil-nadu-and-west-bengal/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "rana-pratap",
+ "name": "Rana Pratap",
+ "tagline": "The ruler of Mewar who would not bow to Akbar",
+ "life": "1540–1597",
+ "summary": "Almost every Rajput king made his peace with the Mughals. Pratap Singh of Mewar refused for twenty-five years, lost a battle at Haldighati, lived in the hills and won back most of his land before he died. Rajasthan made him its hero.",
+ "story": [
+  {
+   "heading": "The unwanted crown",
+   "when": "1572",
+   "text": [
+    "His father Udai Singh had left Chittor before Akbar's great siege and founded Udaipur. He named a younger son, Jagmal, as heir. The nobles took Jagmal by the arm, moved him to a lower seat and crowned Pratap at Gogunda. Chittor itself stayed in Mughal hands."
+   ]
+  },
+  {
+   "heading": "Four envoys",
+   "when": "1572–1573",
+   "text": [
+    "[[person:akbar|Akbar]] sent four embassies, the second led by [[person:man-singh|Man Singh]] of Amber and the last by Todar Mal. Pratap received them politely, sent his son for a while, but would not go to court himself. That was the one thing Akbar wanted."
+   ]
+  },
+  {
+   "heading": "Haldighati",
+   "when": "18 June 1576",
+   "text": [
+    "Man Singh led the Mughal army into the hills. In the narrow ground near the pass of Haldighati, Pratap's horsemen, with the Afghan [[person:hakim-khan-sur|Hakim Khan Sur]] in front and Bhil archers from the hills, broke the first line. Then the numbers told. Pratap, wounded, was led away while [[person:jhala-man|Jhala Man]] took his royal umbrella and died in his place. His horse Chetak carried him across a stream and fell dead, say the ballads. Read [[event:battle-of-haldighati|the battle of Haldighati]]."
+   ]
+  },
+  {
+   "heading": "The hills",
+   "when": "1576–1585",
+   "text": [
+    "He emptied the plains so that the Mughals found no food and struck at their supply lines. The story of his family living on bread made of grass is later, but times were hard. His minister Bhamashah is said to have given him his whole fortune to pay soldiers. In 1582 he took the post of Dewair by storm, and one Mughal garrison after another left."
+   ]
+  },
+  {
+   "heading": "Chavand",
+   "when": "1585–1597",
+   "text": [
+    "From 1585 Akbar was busy in the northwest. Pratap got back nearly all of Mewar except Chittor and Mandalgarh, made Chavand his capital, and let poets and painters work there. He died in January 1597 from an injury got while drawing a stiff bow."
+   ]
+  }
+ ],
+ "legacy": [
+  "His son Amar Singh made peace with Jahangir in 1615, on the condition that no Rana need ever attend the court in person. Read more on [[dynasty:rajputs|the Rajputs]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Mughal accounts, especially Badauni, who fought at Haldighati, copper plates and Mewar records."
+  },
+  {
+   "label": "tradition",
+   "text": "Chetak's last leap, the grass bread and the vow to sleep on straw, shaped by ballads and by James Tod's Annals of 1829."
+  },
+  {
+   "label": "debated",
+   "text": "Who won at Haldighati. The Mughals held the field but failed to catch him."
+  }
+ ],
+ "related": [
+  "akbar",
+  "man-singh",
+  "jhala-man",
+  "hakim-khan-sur",
+  "rana-kumbha"
+ ],
+ "sources": [
+  {
+   "title": "Maharana Pratap (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maharana_Pratap",
+   "unverified": true
+  },
+  {
+   "title": "Rima Hooja, Maharana Pratap: The Invincible Warrior (Juggernaut, 2018)",
+   "url": "https://openlibrary.org/search?q=Maharana+Pratap+The+Invincible+Warrior+Hooja",
+   "unverified": true
+  },
+  {
+   "title": "G. N. Sharma, Mewar and the Mughal Emperors (Shiva Lal Agarwala, 1954)",
+   "url": "https://openlibrary.org/search?q=Mewar+and+the+Mughal+Emperors+Sharma",
+   "unverified": true
+  }
+ ]
+}

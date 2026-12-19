@@ -1,0 +1,193 @@
+{
+ "id": "marathas",
+ "kind": "dynasty",
+ "name": "The Marathas",
+ "names": {
+  "hi": "मराठा",
+  "kn": "ಮರಾಠರು",
+  "ta": "மராத்தியர்கள்",
+  "te": "మరాఠాలు",
+  "ml": "മറാഠർ"
+ },
+ "from": 1674,
+ "to": 1818,
+ "tagline": "From a few hill forts to the gates of Delhi: kings, Peshwas and captains",
+ "taglineTr": {
+  "hi": "कुछ पहाड़ी क़िलों से दिल्ली के द्वार तक: राजा, पेशवा और सरदार",
+  "kn": "ಕೆಲವು ಗಿರಿದುರ್ಗಗಳಿಂದ ದೆಹಲಿಯ ಬಾಗಿಲವರೆಗೆ: ರಾಜರು, ಪೇಶ್ವೆಗಳು, ಸರದಾರರು",
+  "ta": "சில மலைக்கோட்டைகளிலிருந்து தில்லி வாசல் வரை: மன்னர்கள், பேஷ்வாக்கள், தளபதிகள்",
+  "te": "కొన్ని కొండ కోటల నుంచి ఢిల్లీ ద్వారాల వరకు: రాజులు, పేష్వాలు, సర్దారులు",
+  "ml": "ഏതാനും മലങ്കോട്ടകളിൽനിന്ന് ഡൽഹിയുടെ കവാടംവരെ: രാജാക്കന്മാർ, പേഷ്വമാർ, സർദാർമാർ"
+ },
+ "regions": [
+  "deccan",
+  "central",
+  "west",
+  "ganga",
+  "south"
+ ],
+ "place": "pune",
+ "emblem": "flag",
+ "rows": [
+  "Maratha kingdom and confederacy",
+  "Marathas (Holkars, Scindias)",
+  "Gaekwads of Baroda",
+  "Thanjavur Marathas"
+ ],
+ "focus": {
+  "year": 1760,
+  "zoom": 4.4
+ },
+ "summary": "The Marathas were farmers and soldiers of the dry Deccan, who had long served the sultans there. Shivaji gave them a king. In the next century their horsemen collected tribute from Peshawar's edge to Tamil Nadu, and for a time it looked as if they, and not the British, would follow the Mughals.",
+ "story": [
+  {
+   "heading": "A state in the hills",
+   "when": "1646–1707",
+   "text": [
+    "[[person:shivaji|Shivaji]] built on three things: forts, light cavalry that went home for the harvest, and the pride of a land whose saints had sung in its own language. After his death the Mughals caught and killed his son, and had the whole war won except for the people. Without a capital, captains fought on their own for a share of the plunder. It wore Aurangzeb out, and it made the captains independent for good."
+   ]
+  },
+  {
+   "heading": "Peshwas",
+   "when": "1713–1761",
+   "text": [
+    "Shahu, brought up in the Mughal camp, left affairs to his ministers, a Brahmin family from the Konkan. From Pune the Peshwas claimed chauth, a quarter of the revenue, from half of India, in return for not plundering. Their clerks kept splendid accounts; a village in Maharashtra in 1760 is better documented than most in Europe. Beyond the homeland they were feared. Bengal's mothers sang children to sleep with a rhyme about the Maratha raiders who had eaten up the rice."
+   ]
+  },
+  {
+   "heading": "Panipat",
+   "when": "1761",
+   "text": [
+    "In 1758 they reached the Indus. On 14 January 1761, at Panipat, Ahmad Shah Durrani's Afghans destroyed their army; hardly a family in Maharashtra was without its dead. Read [[event:third-battle-of-panipat|the third battle of Panipat]]."
+   ]
+  },
+  {
+   "heading": "Five houses",
+   "when": "1761–1803",
+   "text": [
+    "They recovered within ten years, but as a league of states: the Peshwa at Pune, Shinde at Gwalior, Holkar at Indore, Gaekwad at Baroda, Bhonsle at Nagpur. Mahadji Shinde had the emperor of Delhi in his care and an army trained by a Frenchman. When he and the wise minister Nana Phadnavis died, the houses fought each other, and in 1802 the Peshwa ran to the British for help."
+   ]
+  },
+  {
+   "heading": "Three wars with the company",
+   "when": "1775–1818",
+   "text": [
+    "Arthur Wellesley called the battle of Assaye in 1803 the hardest he ever fought, Waterloo included. In 1818 the last Peshwa gave up. Read [[event:end-of-the-maratha-wars|the end of the Maratha wars]]. Four of the houses lived on as princes under British protection."
+   ]
+  }
+ ],
+ "legacy": [
+  "The saffron flag, the memory of swarajya, own rule, and the Peshwas' strict caste order all left their mark: the first inspired Tilak, the second is the target of the Dalits who gather every New Year at Bhima Koregaon, where Mahar soldiers fought the Peshwa in 1818."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The huge Peshwa archive in Pune, chronicles, and Mughal, Portuguese and English records."
+  },
+  {
+   "label": "debated",
+   "text": "Whether this was a Hindu empire, a machine for plunder or a state in the making. At different times it was each."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "shivaji",
+   "name": "Shivaji",
+   "when": "1674–1680",
+   "note": "Founder"
+  },
+  {
+   "name": "Sambhaji",
+   "when": "1681–1689",
+   "note": "Held out nine years; tortured to death"
+  },
+  {
+   "p": "tarabai",
+   "name": "Tarabai",
+   "when": "regent, 1700–1708",
+   "note": "Led the war against Aurangzeb"
+  },
+  {
+   "p": "shahu",
+   "name": "Shahu",
+   "when": "1708–1749",
+   "note": "Gave power to the Peshwas"
+  },
+  {
+   "p": "baji-rao-i",
+   "name": "Baji Rao I",
+   "when": "Peshwa, 1720–1740",
+   "note": "Carried the flag north"
+  },
+  {
+   "name": "Balaji Baji Rao",
+   "when": "Peshwa, 1740–1761",
+   "note": "Widest power, then Panipat"
+  },
+  {
+   "p": "mahadji-shinde",
+   "name": "Mahadji Shinde",
+   "when": "d. 1794",
+   "note": "Master of Delhi"
+  },
+  {
+   "p": "ahilyabai-holkar",
+   "name": "Ahilyabai Holkar",
+   "when": "1767–1795",
+   "note": "Best loved of the rulers"
+  },
+  {
+   "p": "baji-rao-ii",
+   "name": "Baji Rao II",
+   "when": "Peshwa, 1796–1818",
+   "note": "The last"
+  }
+ ],
+ "members": [
+  "jijabai",
+  "gaga-bhatt",
+  "sadashivrao-bhau",
+  "vishwasrao",
+  "ibrahim-khan-gardi",
+  "daulat-rao-scindia",
+  "bapu-gokhale",
+  "appa-sahib-bhonsle",
+  "nana-sahib"
+ ],
+ "events": [
+  "coronation-of-shivaji",
+  "death-of-aurangzeb",
+  "third-battle-of-panipat",
+  "end-of-the-maratha-wars"
+ ],
+ "chapters": [
+  "ch08",
+  "ch09",
+  "ch10"
+ ],
+ "related": [
+  "deccan-sultans",
+  "mughals",
+  "rajputs",
+  "mysore",
+  "nawabs-and-nizams",
+  "east-india-company"
+ ],
+ "sources": [
+  {
+   "title": "Maratha Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maratha_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (The New Cambridge History of India, Cambridge University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Gordon",
+   "unverified": true
+  },
+  {
+   "title": "Maratha Military Landscapes of India (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1739/",
+   "unverified": true
+  }
+ ]
+}

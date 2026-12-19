@@ -1,0 +1,89 @@
+{
+ "id": "akka-mahadevi",
+ "name": "Akka Mahadevi",
+ "names": {
+  "hi": "अक्का महादेवी",
+  "kn": "ಅಕ್ಕ ಮಹಾದೇವಿ",
+  "ta": "அக்கா மகாதேவி",
+  "te": "అక్క మహాదేవి",
+  "ml": "അക്ക മഹാദേവി"
+ },
+ "tagline": "The Kannada poet who left her king, her house and her clothes for Shiva",
+ "taglineTr": {
+  "hi": "वह कन्नड़ कवयित्री जिसने शिव के लिए राजा, घर और वस्त्र तक छोड़ दिए",
+  "kn": "ಶಿವನಿಗಾಗಿ ರಾಜನನ್ನು, ಮನೆಯನ್ನು, ಉಡುಪನ್ನೂ ಬಿಟ್ಟ ಕನ್ನಡ ಕವಯಿತ್ರಿ",
+  "ta": "சிவனுக்காக அரசனையும் வீட்டையும் ஆடையையும் துறந்த கன்னடக் கவிஞர்",
+  "te": "శివుని కోసం రాజును, ఇంటిని, వస్త్రాలను కూడా విడిచిన కన్నడ కవయిత్రి",
+  "ml": "ശിവനുവേണ്ടി രാജാവിനെയും വീടിനെയും വസ്ത്രത്തെയും ഉപേക്ഷിച്ച കന്നഡ കവയിത്രി"
+ },
+ "life": "12th century",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "kalyani"
+ ],
+ "summary": "Mahadevi, whom others called Akka, elder sister, wanted no husband who dies and decays. She walked out of a marriage with a local ruler, covered only by her long hair, and held her own among the sharpest minds of Kalyana. About 430 of her poems survive.",
+ "story": [
+  {
+   "heading": "Udutadi",
+   "when": "12th century",
+   "text": [
+    "She grew up at Udutadi in today's Shivamogga district, in love from childhood with the Shiva of her village, whom she calls Chennamallikarjuna, usually translated as \"lord white as jasmine\". A chief named Kaushika saw her and wanted her. Her family was afraid to refuse. In some versions she agreed to live with him on conditions, and when he broke them three times she left; in others she never married him."
+   ]
+  },
+  {
+   "heading": "The road",
+   "text": [
+    "\"To the shameless girl wearing the light of the Mallikarjuna, you fool, where is the need for cover and jewel?\" she answers someone who wants to dress her. She describes hunger and answers it with alms, thirst and answers it with streams, sleep and answers it with ruined temples."
+   ]
+  },
+  {
+   "heading": "At Kalyana",
+   "when": "c. 1160",
+   "text": [
+    "In the hall of the Sharanas, led by [[person:basavanna|Basavanna]] and Allama Prabhu, she was not simply welcomed. Allama tested her hard: who is your husband, and if you have given up shame, why hide behind your hair? Her answers won them over."
+   ]
+  },
+  {
+   "heading": "Srisailam",
+   "text": [
+    "She went on to the mountain of Srisailam, through forests whose trees, cuckoos and bees she asks in her poems whether they have seen her lord. She died there young, perhaps in her twenties."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is one of the first women whose own voice we can hear in Kannada. Women's hostels and a university at Vijayapura are named after her."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her vachanas, written down from the fifteenth century on."
+  },
+  {
+   "label": "tradition",
+   "text": "Her life, told by the Kannada poet Harihara around 1200 and later authors."
+  }
+ ],
+ "related": [
+  "basavanna",
+  "mirabai"
+ ],
+ "sources": [
+  {
+   "title": "Akka Mahadevi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Akka_Mahadevi",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Ramanujan, Speaking of Śiva (Penguin, 1973)",
+   "url": "https://openlibrary.org/search?q=Speaking+of+Siva+Ramanujan",
+   "unverified": true
+  },
+  {
+   "title": "Susie Tharu and K. Lalita (editors), Women Writing in India, volume I (Feminist Press, 1991)",
+   "url": "https://openlibrary.org/search?q=Women+Writing+in+India+Tharu+Lalita",
+   "unverified": true
+  }
+ ]
+}

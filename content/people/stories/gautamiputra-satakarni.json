@@ -1,0 +1,67 @@
+{
+ "id": "gautamiputra-satakarni",
+ "name": "Gautamiputra Satakarni",
+ "tagline": "The Satavahana king whose mother wrote his praise on a cave wall",
+ "life": "early 2nd century CE",
+ "summary": "When the Satavahanas had lost their homeland to the Shakas, Gautamiputra Satakarni won it back and pushed on to both coasts. We know him through a long poem in praise of him, put up at Nashik by his mother Gautami Balashri after his death.",
+ "story": [
+  {
+   "heading": "A kingdom half lost",
+   "when": "c. 100 CE",
+   "text": [
+    "The [[dynasty:satavahanas|Satavahanas]] had ruled the Deccan for generations, but a Shaka family, the Kshaharatas, had taken the western part with its passes and ports. Their ruler [[person:nahapana|Nahapana]] held Nashik, Karle and the harbour of Bharuch."
+   ]
+  },
+  {
+   "heading": "The victory",
+   "when": "around his 18th year",
+   "text": [
+    "Gautamiputra attacked, destroyed the Kshaharatas \"root and branch\", as his mother's poem says, and restored the glory of his family. The proof lies in silver: a hoard found at Jogalthambi near Nashik held more than 13,000 of Nahapana's coins, and about two thirds had been struck again with Gautamiputra's own stamp. Days after the war he wrote from his victorious camp to confirm land to Buddhist monks in the Nashik caves."
+   ]
+  },
+  {
+   "heading": "His mother's words",
+   "when": "after his death",
+   "text": [
+    "In the nineteenth year of his grandson or son Pulumavi, [[person:gautami-balashri|Gautami Balashri]] gave a cave to Buddhist monks and had a record carved over it. Her son, she says, was king of kings, whose horses had drunk the water of three oceans. He crushed the pride of the Kshatriyas, destroyed Shakas, Yavanas and Pahlavas, was the only Brahmana, stopped the mixing of the four varnas, and yet was kind even to enemies and taxed only according to justice. She calls herself a woman who loves truth, charity, patience and respect for life, and lives as a royal sage's wife should.",
+    "It is the portrait of a proud Brahmin king who still gave generously to Buddhists, seen through the eyes of a mother."
+   ]
+  }
+ ],
+ "legacy": [
+  "Many Satavahana kings put their mother's name in front of their own, Gautamiputra meaning son of Gautami. Whether that shows special respect for women or only a marriage custom is discussed. The family held the Deccan for about another century; see [[event:end-of-the-satavahanas|the end of the Satavahanas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Nashik cave inscriptions and the restruck coins of Nahapana."
+  },
+  {
+   "label": "debated",
+   "text": "His exact years; proposals run from the late first century to the first half of the second century CE."
+  }
+ ],
+ "related": [
+  "gautami-balashri",
+  "nahapana",
+  "vasishthiputra-satakarni",
+  "yajna-shri-satakarni"
+ ],
+ "sources": [
+  {
+   "title": "Gautamiputra Satakarni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni",
+   "unverified": true
+  },
+  {
+   "title": "Nashik Caves (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nasik_Caves",
+   "unverified": true
+  },
+  {
+   "title": "Himanshu Prabha Ray, Monastery and Guild: Commerce under the Sātavāhanas (Oxford University Press, 1986)",
+   "url": "https://openlibrary.org/search?q=Monastery+and+Guild+Commerce+under+the+Satavahanas",
+   "unverified": true
+  }
+ ]
+}

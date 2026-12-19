@@ -1,0 +1,149 @@
+{
+ "id": "travancore",
+ "kind": "dynasty",
+ "name": "The house of Travancore",
+ "names": {
+  "hi": "त्रावणकोर राजघराना",
+  "kn": "ತಿರುವಾಂಕೂರು ರಾಜಮನೆತನ",
+  "ta": "திருவிதாங்கூர் அரச குடும்பம்",
+  "te": "తిరువాన్కూరు రాజవంశం",
+  "ml": "തിരുവിതാംകൂർ രാജവംശം"
+ },
+ "from": 1729,
+ "to": 1949,
+ "tagline": "Servants of Padmanabha, whose crown passed through sisters",
+ "taglineTr": {
+  "hi": "पद्मनाभ के सेवक, जिनका ताज बहनों से होकर आगे बढ़ता था",
+  "kn": "ಸೋದರಿಯರ ಮೂಲಕ ಕಿರೀಟ ಸಾಗಿದ ಪದ್ಮನಾಭನ ಸೇವಕರು",
+  "ta": "சகோதரிகள் வழியே முடி சென்ற பத்மநாபரின் சேவகர்கள்",
+  "te": "సోదరీమణుల ద్వారా కిరీటం సాగిన పద్మనాభుని సేవకులు",
+  "ml": "സഹോദരിമാരിലൂടെ കിരീടം കൈമാറിയ പത്മനാഭദാസർ"
+ },
+ "regions": [
+  "south"
+ ],
+ "place": "trivandrum",
+ "emblem": "conch",
+ "rows": [
+  "Kingdom of Travancore"
+ ],
+ "focus": {
+  "year": 1750,
+  "zoom": 6.0
+ },
+ "summary": "In this royal family of southern Kerala the crown went from a king to his sister's son, so that sisters and nieces mattered as much as kings. The state began with a massacre of lords and ended with the highest literacy in India.",
+ "story": [
+  {
+   "heading": "Mothers of kings",
+   "text": [
+    "By the custom called marumakkathayam, a man's heirs were his sister's children. The Ranis of Attingal were queens in their own right and, when there was no grown prince, ruled. When the line ran out, girls were adopted from a related house, not boys."
+   ]
+  },
+  {
+   "heading": "Pepper state",
+   "when": "1729–1800",
+   "text": [
+    "[[person:marthanda-varma|Marthanda Varma]] broke the nobles, beat the Dutch and dedicated the land to Vishnu as Padmanabha. Trade in pepper became a state monopoly, which paid for army, temple and roads. In 1789 and 1790 [[dynasty:mysore|Tipu Sultan]] broke through the long wall on the northern border; floods and the British saved the kingdom. The price was a British Resident and a heavy yearly tribute. In 1809 the minister Velu Thampi rose against it and, beaten, cut his own throat."
+   ]
+  },
+  {
+   "heading": "Caste in its hardest form",
+   "text": [
+    "Swami Vivekananda called Kerala a madhouse of castes. Nayars had to keep steps away from Nambudiris, Ezhavas and Pulayas many more steps, and women of low caste were forbidden to cover their breasts. Protests over the breast cloth in the 1820s to 1850s, then the work of Sree Narayana Guru and Ayyankali, forced change, and rulers and missionaries helped, sometimes against their will. Read of the [[fs:sndp-yogam-founded|SNDP]] and the [[fs:vaikom-satyagraha|Vaikom satyagraha]]."
+   ]
+  },
+  {
+   "heading": "Schools, votes and the temple gate",
+   "when": "1817–1949",
+   "text": [
+    "The regent's order of 1817 said that the state should pay for the education of its people. By 1941 nearly half could read, men and women, three times as many as in India as a whole. In 1936 the [[fs:travancore-temple-entry-proclamation|Temple Entry Proclamation]] opened every state temple to all Hindus. In the same years the Diwan, C. P. Ramaswami Iyer, jailed those who wanted real democracy, hundreds died at [[fs:punnapra-vayalar|Punnapra and Vayalar]] in 1946, and he tried to keep the state independent in 1947, until an attacker's knife persuaded him to leave."
+   ]
+  }
+ ],
+ "legacy": [
+  "Travancore joined with Cochin in 1949 and became part of Kerala in 1956. In 2020 the Supreme Court confirmed the family's right to help run the Padmanabhaswamy temple, whose vaults hold a treasure no one has finished counting."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Palm-leaf records of the temple, state manuals and mission records."
+  },
+  {
+   "label": "debated",
+   "text": "How much of Kerala's lead in education is owed to rulers, missionaries or the pressure of the low castes themselves."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "marthanda-varma",
+   "name": "Marthanda Varma",
+   "when": "1729–1758",
+   "note": "Made the state"
+  },
+  {
+   "name": "Dharma Raja",
+   "when": "1758–1798",
+   "note": "Sheltered refugees from Tipu"
+  },
+  {
+   "name": "Gowri Lakshmi Bayi",
+   "when": "1810–1815",
+   "note": "Queen who freed slaves of the state"
+  },
+  {
+   "name": "Gowri Parvati Bayi",
+   "when": "regent, 1815–1829",
+   "note": "Declared schooling a duty of the state in 1817"
+  },
+  {
+   "name": "Swathi Thirunal",
+   "when": "1829–1846",
+   "note": "Composer king"
+  },
+  {
+   "name": "Sethu Lakshmi Bayi",
+   "when": "regent, 1924–1931",
+   "note": "Opened roads to all after Vaikom"
+  },
+  {
+   "name": "Chithira Thirunal",
+   "when": "1931–1949",
+   "note": "Opened temples to all in 1936"
+  }
+ ],
+ "members": [
+  "ramayyan-dalawa",
+  "eustachius-de-lannoy",
+  "velu-nachiyar"
+ ],
+ "events": [
+  "battle-of-colachel"
+ ],
+ "chapters": [
+  "ch09",
+  "ch10",
+  "ch11"
+ ],
+ "related": [
+  "mysore",
+  "european-companies",
+  "tamil-kings"
+ ],
+ "sources": [
+  {
+   "title": "Travancore (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Travancore",
+   "unverified": true
+  },
+  {
+   "title": "Robin Jeffrey, The Decline of Nayar Dominance: Society and Politics in Travancore, 1847–1908 (Sussex University Press, 1976)",
+   "url": "https://openlibrary.org/search?q=The+Decline+of+Nayar+Dominance+Jeffrey",
+   "unverified": true
+  },
+  {
+   "title": "Manu S. Pillai, The Ivory Throne: Chronicles of the House of Travancore (HarperCollins India, 2015)",
+   "url": "https://openlibrary.org/search?q=The+Ivory+Throne+Chronicles+of+the+House+of+Travancore",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "lal-bahadur-shastri",
+ "name": "Lal Bahadur Shastri",
+ "names": {
+  "hi": "लाल बहादुर शास्त्री",
+  "kn": "ಲಾಲ್ ಬಹದ್ದೂರ್ ಶಾಸ್ತ್ರಿ",
+  "ta": "லால் பகதூர் சாஸ்திரி",
+  "te": "లాల్ బహదూర్ శాస్త్రి",
+  "ml": "ലാൽ ബഹാദൂർ ശാസ്ത്രി"
+ },
+ "tagline": "The quiet prime minister who asked India to honour the soldier and the farmer",
+ "taglineTr": {
+  "hi": "वे शांत प्रधानमंत्री जिन्होंने भारत से जवान और किसान का सम्मान करने को कहा",
+  "kn": "ಸೈನಿಕನನ್ನೂ ರೈತನನ್ನೂ ಗೌರವಿಸಿ ಎಂದು ಭಾರತಕ್ಕೆ ಹೇಳಿದ ಶಾಂತ ಪ್ರಧಾನಿ",
+  "ta": "வீரரையும் விவசாயியையும் போற்றுங்கள் என்று இந்தியாவிடம் சொன்ன அமைதியான பிரதமர்",
+  "te": "సైనికుడిని, రైతును గౌరవించమని భారతదేశాన్ని కోరిన నిరాడంబర ప్రధాని",
+  "ml": "സൈനികനെയും കർഷകനെയും ആദരിക്കാൻ ഇന്ത്യയോടു പറഞ്ഞ ശാന്തനായ പ്രധാനമന്ത്രി"
+ },
+ "life": "1904–1966",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Small, soft-spoken and without money or a famous name, Shastri followed Nehru as prime minister. In nineteen months he faced food shortage, language riots and a war with Pakistan. He died in Tashkent hours after signing the peace.",
+ "story": [
+  {
+   "heading": "Swimming to school",
+   "when": "1904–1921",
+   "text": [
+    "He was born at Mughalsarai. His father, a clerk and schoolteacher, died when he was a baby. He grew up at his grandfather's house; stories tell of him swimming across the Ganga because he had no coin for the ferry. He dropped his caste name, Srivastava. Shastri, scholar, is the degree he got from the national college in Varanasi."
+   ]
+  },
+  {
+   "heading": "Prisons and ministries",
+   "when": "1921–1963",
+   "text": [
+    "He left school to follow Gandhi and spent about seven years in jail. After independence he was minister for police in Uttar Pradesh, where he ordered water jets in place of sticks against crowds, and for railways in Delhi. When a train crashed at Ariyalur in 1956 and about 140 people died, he resigned, though nobody blamed him. As home minister he settled quarrels by listening."
+   ]
+  },
+  {
+   "heading": "After Nehru, who?",
+   "when": "June 1964–1965",
+   "text": [
+    "The party chose him in June 1964. When 1965 brought deadly protests in Madras against Hindi, he promised that English would stay as long as the non-Hindi states wished. He supported the farm scientists who wanted to try new wheat seeds, and the spread of the dairy cooperative of Anand to the whole country. He asked families to skip one meal a week, and did so himself."
+   ]
+  },
+  {
+   "heading": "War",
+   "when": "August–September 1965",
+   "text": [
+    "Pakistan sent armed men into Kashmir in August 1965 to start a rising, and then tanks toward Akhnoor. Shastri let the army cross the international border toward Lahore, a step few had expected of him. After three weeks and a UN call both sides stopped. \"Jai jawan, jai kisan\", hail the soldier, hail the farmer, was his slogan."
+   ]
+  },
+  {
+   "heading": "Tashkent",
+   "when": "January 1966",
+   "text": [
+    "In Tashkent the Soviet premier Kosygin brought him and Ayub Khan together. On 10 January 1966 they agreed to return to the old lines. In the night Shastri had a heart attack and died. He left an unpaid car loan."
+   ]
+  }
+ ],
+ "legacy": [
+  "Because he died suddenly abroad, and no post-mortem was made public, rumours of poison have never stopped; no proof has been found. He was the first person to be given the Bharat Ratna after death."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government papers, newspapers and memoirs of officials, including his press adviser Kuldip Nayar."
+  },
+  {
+   "label": "debated",
+   "text": "The cause of his death, and whether giving back the Haji Pir pass at Tashkent was wise."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "indira-gandhi",
+  "m-s-swaminathan"
+ ],
+ "sources": [
+  {
+   "title": "Lal Bahadur Shastri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+   "unverified": true
+  },
+  {
+   "title": "C. P. Srivastava, Lal Bahadur Shastri, Prime Minister of India 1964–1966: A Life of Truth in Politics (Oxford University Press, 1995)",
+   "url": "https://openlibrary.org/search?q=Lal+Bahadur+Shastri+A+Life+of+Truth+in+Politics",
+   "unverified": true
+  },
+  {
+   "title": "Ramachandra Guha, India After Gandhi (2007)",
+   "url": "https://openlibrary.org/search?q=India+After+Gandhi+Guha",
+   "unverified": true
+  }
+ ]
+}

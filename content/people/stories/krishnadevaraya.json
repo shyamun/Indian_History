@@ -1,0 +1,103 @@
+{
+ "id": "krishnadevaraya",
+ "name": "Krishnadevaraya",
+ "names": {
+  "hi": "कृष्णदेवराय",
+  "kn": "ಕೃಷ್ಣದೇವರಾಯ",
+  "ta": "கிருஷ்ணதேவராயர்",
+  "te": "శ్రీకృష్ణదేవరాయలు",
+  "ml": "കൃഷ്ണദേവരായർ"
+ },
+ "tagline": "The greatest emperor of Vijayanagara, soldier by day and Telugu poet",
+ "taglineTr": {
+  "hi": "विजयनगर का सबसे महान सम्राट, योद्धा और तेलुगु कवि",
+  "kn": "ವಿಜಯನಗರದ ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ ಚಕ್ರವರ್ತಿ, ಯೋಧ ಮತ್ತು ತೆಲುಗು ಕವಿ",
+  "ta": "விஜயநகரத்தின் மிகச் சிறந்த பேரரசர், வீரர், தெலுங்குக் கவிஞர்",
+  "te": "విజయనగర గొప్ప చక్రవర్తి, యోధుడు, తెలుగు కవి",
+  "ml": "വിജയനഗരത്തിലെ ഏറ്റവും മഹാനായ ചക്രവർത്തി, യോദ്ധാവ്, തെലുങ്കു കവി"
+ },
+ "life": "r. 1509–1529",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi",
+  "talikota",
+  "warangal"
+ ],
+ "summary": "Under Krishnadevaraya, Vijayanagara won every war it fought and its capital amazed visitors from Portugal and Persia. He wrote one of the finest poems in Telugu, with a chapter on how a king should rule.",
+ "story": [
+  {
+   "heading": "The minister and the goat's eyes",
+   "when": "1509",
+   "text": [
+    "He was a younger son of Narasa Nayaka, a general of the Tuluva family who had become the real ruler. A famous tale says his dying half-brother ordered the minister Timmarasu to put out Krishnadevaraya's eyes, so that his own son could be king; the minister brought the eyes of a goat instead and crowned the prince. Krishnadevaraya always called him father."
+   ]
+  },
+  {
+   "heading": "Wars",
+   "when": "1509–1520",
+   "text": [
+    "Armies from Bidar and Bijapur attacked in his first year and were thrown back. He took the rebel island fort of Srirangapatna, then fought the Gajapati king of Odisha for six years, climbing from fort to fort, Udayagiri, Kondavidu, Kondapalli, as far as Simhachalam, where his inscription stands. The peace gave him a Gajapati princess and gave the Gajapati back his land north of the Krishna.",
+    "In 1520 he won the great battle of Raichur against Ismail Adil Shah of Bijapur, helped by Portuguese musketeers. He then demanded that the sultan kiss his foot, the kind of pride that his neighbours did not forget."
+   ]
+  },
+  {
+   "heading": "The city",
+   "when": "c. 1520",
+   "text": [
+    "The Portuguese horse trader Domingo Paes saw the capital at its height: as large as Rome, he wrote, with markets full of rubies, diamonds, silk and flowers, and the best provided city in the world. He describes the king as of medium height, fair, marked by smallpox, cheerful, with sudden rages, who rose before dawn, drank sesame oil, wrestled, fenced and rode before his bath. The king built a new town for his mother, added the great tower at Virupaksha and gave gold to Tirupati on seven visits."
+   ]
+  },
+  {
+   "heading": "The poet",
+   "when": "c. 1515–1525",
+   "text": [
+    "His Amuktamalyada tells the story of the Tamil poet-saint Andal. In it a king gets advice: hear the complaints of your people, make ports attractive to foreign merchants, build tanks, keep the hill peoples as friends. Tradition gives him eight great poets, the Ashtadiggajas, led by Allasani Peddana, whose palanquin he once carried himself."
+   ]
+  },
+  {
+   "heading": "A father's grief",
+   "when": "1524–1529",
+   "text": [
+    "His little son Tirumala, whom he had already crowned, died in 1524, poisoned it was said. The king blamed Timmarasu, had the old man blinded, and regretted it. He died in 1529, planning a war for Belgaum."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kannada, Telugu and Tamil readers all claim him. Thirty-six years later his son-in-law [[person:aliya-rama-raya|Rama Raya]] lost [[event:battle-of-talikota|the battle of Talikota]] and the great city was destroyed. More on [[dynasty:vijayanagara|Vijayanagara]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Many dated inscriptions, his poem, and the Portuguese accounts of Paes, Nunes and Barbosa."
+  },
+  {
+   "label": "tradition",
+   "text": "The goat's eyes, the tales of the witty Tenali Raman, and the exact list of eight poets."
+  }
+ ],
+ "related": [
+  "harihara-and-bukka",
+  "aliya-rama-raya",
+  "babur"
+ ],
+ "sources": [
+  {
+   "title": "Krishnadevaraya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire: Vijayanagar (Swan Sonnenschein, 1900), with the accounts of Paes and Nunes",
+   "url": "https://openlibrary.org/search?q=A+Forgotten+Empire+Vijayanagar+Sewell",
+   "unverified": true
+  },
+  {
+   "title": "Srinivas Reddy, Raya: Krishnadevaraya of Vijayanagara (Juggernaut, 2020)",
+   "url": "https://openlibrary.org/search?q=Raya+Krishnadevaraya+of+Vijayanagara+Reddy",
+   "unverified": true
+  }
+ ]
+}

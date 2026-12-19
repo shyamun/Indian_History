@@ -1,0 +1,181 @@
+{
+ "id": "nawabs-and-nizams",
+ "kind": "dynasty",
+ "name": "The Nawabs and the Nizams",
+ "names": {
+  "hi": "नवाब और निज़ाम",
+  "kn": "ನವಾಬರು ಮತ್ತು ನಿಜಾಮರು",
+  "ta": "நவாபுகளும் நிஜாம்களும்",
+  "te": "నవాబులు, నిజాములు",
+  "ml": "നവാബുമാരും നിസാമുമാരും"
+ },
+ "from": 1717,
+ "to": 1948,
+ "tagline": "Mughal governors who became kings without ever saying so",
+ "taglineTr": {
+  "hi": "मुग़ल सूबेदार, जो बिना कहे राजा बन गए",
+  "kn": "ಹೇಳದೆಯೇ ರಾಜರಾದ ಮೊಘಲ್ ಸುಬೇದಾರರು",
+  "ta": "சொல்லாமலேயே அரசர்களான முகலாய ஆளுநர்கள்",
+  "te": "చెప్పకుండానే రాజులైన మొఘల్ సుబేదార్లు",
+  "ml": "പറയാതെതന്നെ രാജാക്കന്മാരായ മുഗൾ ഗവർണർമാർ"
+ },
+ "regions": [
+  "deccan",
+  "ganga",
+  "east",
+  "south"
+ ],
+ "place": "hyderabad",
+ "emblem": "crown",
+ "rows": [
+  "Nawabs of Awadh",
+  "Nawabs of Bengal",
+  "Hyderabad State (Nizams)",
+  "Nawabs of Arcot"
+ ],
+ "focus": {
+  "year": 1750,
+  "zoom": 4.4
+ },
+ "summary": "As the Mughal emperor weakened, his governors in Bengal, Awadh, Hyderabad and Arcot stopped sending money and started leaving their posts to their sons. They kept his name on the coins. Their courts at Murshidabad, Lucknow and Hyderabad kept Mughal manners alive long after Delhi had lost its power.",
+ "story": [
+  {
+   "heading": "Quiet independence",
+   "when": "1717–1740",
+   "text": [
+    "Murshid Quli Khan in Bengal, Saadat Khan in Awadh and Nizam-ul-Mulk in the Deccan did the same three things: they took over the treasury, appointed their own men and leaned on local bankers and landlords, most of them Hindus. Nobody declared anything. Read [[event:nizams-of-hyderabad|how the Nizams began]]."
+   ]
+  },
+  {
+   "heading": "Bengal: the golden goose",
+   "when": "1717–1765",
+   "text": [
+    "Bengal was the richest province of the empire. Its silk and muslin went to Europe against silver. The [[dynasty:marathas|Maratha]] raids of the 1740s cost it dear; the banker's house of Jagat Seth could make and unmake rulers. In 1757 it sided with the [[dynasty:east-india-company|English company]]. After [[event:battle-of-plassey|Plassey]] a nawab was someone who paid; after 1765 he was a pensioner."
+   ]
+  },
+  {
+   "heading": "Awadh: the art of living",
+   "when": "1722–1856",
+   "text": [
+    "After [[event:battle-of-buxar|Buxar]] the company did not take Awadh but milked it for troops and loans. With less and less to rule, the nawabs spent what was left on Lucknow: the great Imambara, built as famine relief in 1784, Muharram mourning in which Hindus joined, kathak, thumri, kebabs and polite Urdu. In 1856 the company called it misrule and took the country. Read [[event:annexation-of-awadh|about it]]. The next year Awadh fought harder than any other region."
+   ]
+  },
+  {
+   "heading": "Hyderabad: the survivor",
+   "when": "1724–1948",
+   "text": [
+    "Between Marathas, Mysore and the British, the Nizams always chose the stronger side in time. Nizam Ali Khan signed the first subsidiary alliance in 1798: British troops for protection, and the end of a foreign policy. Theirs became the largest princely state, nine-tenths of whose people were Hindus and spoke Telugu, Marathi and Kannada under a small Urdu-speaking Muslim elite. It had a university that taught in Urdu, trams and oil lamps, landlords who kept bonded labour and a ruler who wore the same cap for thirty-five years. In 1948 [[event:gandhi-assassination-and-hyderabad|India took over]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Biryani, the Charminar's evenings, Lucknow's \"after you\" and many court families' law cases survive them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories, company records, court diaries and paintings."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the eighteenth century was decline or a shift of wealth and energy from Delhi to the regions."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "nizam-ul-mulk-asaf-jah-i",
+   "name": "Nizam-ul-Mulk Asaf Jah I",
+   "when": "Hyderabad, 1724–1748",
+   "note": "First Nizam"
+  },
+  {
+   "p": "saadat-khan",
+   "name": "Saadat Khan",
+   "when": "Awadh, 1722–1739",
+   "note": "First Nawab of Awadh"
+  },
+  {
+   "p": "shuja-ud-daula",
+   "name": "Shuja-ud-Daula",
+   "when": "Awadh, 1754–1775",
+   "note": "Beaten at Buxar, then rebuilt his state"
+  },
+  {
+   "p": "siraj-ud-daulah",
+   "name": "Siraj-ud-Daulah",
+   "when": "Bengal, 1756–1757",
+   "note": "Betrayed at Plassey"
+  },
+  {
+   "p": "mir-jafar",
+   "name": "Mir Jafar",
+   "when": "Bengal, 1757–1760, 1763–1765",
+   "note": "Put in and taken out by the company"
+  },
+  {
+   "p": "mir-qasim",
+   "name": "Mir Qasim",
+   "when": "Bengal, 1760–1763",
+   "note": "Tried to be a real ruler"
+  },
+  {
+   "p": "nizam-ali-khan",
+   "name": "Nizam Ali Khan",
+   "when": "Hyderabad, 1762–1803",
+   "note": "First to sign with the British"
+  },
+  {
+   "p": "wajid-ali-shah",
+   "name": "Wajid Ali Shah",
+   "when": "Awadh, 1847–1856",
+   "note": "Poet and dancer; deposed"
+  },
+  {
+   "p": "mir-osman-ali-khan",
+   "name": "Mir Osman Ali Khan",
+   "when": "Hyderabad, 1911–1948",
+   "note": "The last Nizam, richest man on earth"
+  }
+ ],
+ "members": [
+  "mubariz-khan",
+  "jagat-seth-mahtab-rai",
+  "purnaiah",
+  "begum-hazrat-mahal"
+ ],
+ "events": [
+  "nizams-of-hyderabad",
+  "battle-of-plassey",
+  "battle-of-buxar",
+  "annexation-of-awadh",
+  "gandhi-assassination-and-hyderabad"
+ ],
+ "chapters": [
+  "ch09",
+  "ch10",
+  "ch12"
+ ],
+ "related": [
+  "mughals",
+  "marathas",
+  "east-india-company",
+  "mysore"
+ ],
+ "sources": [
+  {
+   "title": "Nizam of Hyderabad (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad",
+   "unverified": true
+  },
+  {
+   "title": "Nawab of Awadh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh",
+   "unverified": true
+  },
+  {
+   "title": "Muzaffar Alam, The Crisis of Empire in Mughal North India: Awadh and the Punjab, 1707–48 (Oxford University Press, 1986)",
+   "url": "https://openlibrary.org/search?q=The+Crisis+of+Empire+in+Mughal+North+India+Alam",
+   "unverified": true
+  }
+ ]
+}

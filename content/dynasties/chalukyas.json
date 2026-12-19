@@ -1,0 +1,180 @@
+{
+ "id": "chalukyas",
+ "kind": "dynasty",
+ "name": "The Chalukyas",
+ "names": {
+  "hi": "चालुक्य वंश",
+  "kn": "ಚಾಲುಕ್ಯರು",
+  "ta": "சாளுக்கியர்கள்",
+  "te": "చాళుక్యులు",
+  "ml": "ചാലൂക്യർ"
+ },
+ "from": 543,
+ "to": 1189,
+ "approx": true,
+ "tagline": "One name, three kingdoms: Badami, Vengi and Kalyani",
+ "taglineTr": {
+  "hi": "एक नाम, तीन राज्य: बादामी, वेंगी और कल्याणी",
+  "kn": "ಒಂದೇ ಹೆಸರು, ಮೂರು ರಾಜ್ಯಗಳು: ಬಾದಾಮಿ, ವೆಂಗಿ ಮತ್ತು ಕಲ್ಯಾಣ",
+  "ta": "ஒரே பெயர், மூன்று அரசுகள்: வாதாபி, வேங்கி, கல்யாணி",
+  "te": "ఒకే పేరు, మూడు రాజ్యాలు: బాదామి, వేంగి, కల్యాణి",
+  "ml": "ഒരു പേര്, മൂന്നു രാജ്യങ്ങൾ: ബാദാമി, വെങ്ങി, കല്യാണി"
+ },
+ "regions": [
+  "deccan",
+  "south",
+  "central"
+ ],
+ "place": "badami",
+ "emblem": "boar",
+ "rows": [
+  "Chalukyas of Badami",
+  "Eastern Chalukyas of Vengi",
+  "Western Chalukyas of Kalyani"
+ ],
+ "focus": {
+  "year": 640,
+  "zoom": 5.0
+ },
+ "summary": "The Chalukyas rose at Badami in northern Karnataka, sent a branch to the east coast, lost everything to the Rashtrakutas and came back two centuries later at Kalyani. In the rocks and valleys around Aihole and Pattadakal their masons tried out almost every kind of Indian temple.",
+ "story": [
+  {
+   "heading": "Badami",
+   "when": "543–757",
+   "text": [
+    "The first Pulakeshin turned a red sandstone cliff above a lake into a fort. His family used the boar, Vishnu who lifts the earth, as seal, and said they were nursed by the Seven Mothers. They ruled through brothers, sons and loyal local lords, and controlled the passes between the two coasts. Queens and princesses governed districts and built temples in their own names.",
+    "They beat Harsha, lost and regained their capital against the [[dynasty:pallavas|Pallavas]], and threw back an Arab army in Gujarat around 738. Then, weakened by a century of war, they were pushed aside by their own vassal Dantidurga. Read [[event:rise-of-the-rashtrakutas|how the Rashtrakutas rose]]."
+   ]
+  },
+  {
+   "heading": "Laboratory of temples",
+   "when": "c. 550–750",
+   "text": [
+    "At Aihole more than a hundred temples stand among the houses: some like halls, some round-ended, some with northern curved towers and some with southern stepped ones. Pattadakal, where kings were crowned, has both kinds side by side. It is a World Heritage site."
+   ]
+  },
+  {
+   "heading": "Vengi",
+   "when": "624–1075",
+   "text": [
+    "The eastern line lived in the rice land between the Krishna and Godavari, always pulled between stronger neighbours. Its court backed the first great poet of Telugu, Nannaya, who began to put the Mahabharata into that language around 1050. Marriages with the [[dynasty:cholas|Cholas]] went on for so long that in 1070 one prince, half Chalukya and half Chola, sat on the Chola throne."
+   ]
+  },
+  {
+   "heading": "Kalyani",
+   "when": "973–1189",
+   "text": [
+    "Tailapa, who said he descended from the old line, overthrew the Rashtrakutas in 973. The Cholas and the Kalyani kings then fought for over a century. Under Vikramaditya VI the Deccan was rich and confident: the poet Bilhana came from Kashmir to write his life, and the jurist Vijnaneshwara wrote the Mitakshara, a law book on family property that Indian courts used into the twentieth century. In the time of the last kings, [[person:basavanna|Basavanna]] began his movement at Kalyana."
+   ]
+  }
+ ],
+ "legacy": [
+  "By 1189 their lands belonged to three former vassals: [[dynasty:hoysalas|Hoysalas]], [[dynasty:kakatiyas|Kakatiyas]] and Yadavas. Karnataka sees the family as its first imperial house."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Aihole inscription, hundreds of other inscriptions, copper plates and temples."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the kings of Kalyani really descended from those of Badami."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Pulakeshin I",
+   "when": "c. 543–566",
+   "note": "Fortified Badami"
+  },
+  {
+   "p": "mangalesha",
+   "name": "Mangalesha",
+   "when": "c. 597–610",
+   "note": "Regent who would not let go"
+  },
+  {
+   "p": "pulakeshin-ii",
+   "name": "Pulakeshin II",
+   "when": "c. 610–642",
+   "note": "Stopped Harsha"
+  },
+  {
+   "p": "vikramaditya-i",
+   "name": "Vikramaditya I",
+   "when": "c. 655–681",
+   "note": "Won the kingdom back"
+  },
+  {
+   "p": "vikramaditya-ii",
+   "name": "Vikramaditya II",
+   "when": "c. 733–746",
+   "note": "Took Kanchi and spared it"
+  },
+  {
+   "p": "kirtivarman-ii",
+   "name": "Kirtivarman II",
+   "when": "c. 746–757",
+   "note": "Last of Badami"
+  },
+  {
+   "p": "vishnuvardhana",
+   "name": "Vishnuvardhana",
+   "when": "from c. 624",
+   "note": "First of the Vengi line"
+  },
+  {
+   "name": "Tailapa II",
+   "when": "973–997",
+   "note": "Began the Kalyani line"
+  },
+  {
+   "name": "Vikramaditya VI",
+   "when": "1076–1126",
+   "note": "Fifty years of power and an era of his own"
+  }
+ ],
+ "members": [
+  "ravikirti",
+  "lokamahadevi",
+  "trailokyamahadevi",
+  "kulottunga-i",
+  "basavanna"
+ ],
+ "events": [
+  "pulakeshin-stops-harsha",
+  "aihole-inscription",
+  "pallavas-take-badami",
+  "chalukyas-take-kanchipuram",
+  "rise-of-the-rashtrakutas"
+ ],
+ "chapters": [
+  "ch04",
+  "ch05",
+  "ch06"
+ ],
+ "related": [
+  "pallavas",
+  "rashtrakutas",
+  "cholas",
+  "hoysalas",
+  "kakatiyas"
+ ],
+ "sources": [
+  {
+   "title": "Chalukya dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Group of Monuments at Pattadakal (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/239/",
+   "unverified": true
+  },
+  {
+   "title": "Durga Prasad Dikshit, Political History of the Chālukyas of Badami (Abhinav, 1980)",
+   "url": "https://openlibrary.org/search?q=Political+History+of+the+Chalukyas+of+Badami+Dikshit",
+   "unverified": true
+  }
+ ]
+}

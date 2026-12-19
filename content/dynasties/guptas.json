@@ -1,0 +1,183 @@
+{
+ "id": "guptas",
+ "kind": "dynasty",
+ "name": "The Guptas",
+ "names": {
+  "hi": "गुप्त वंश",
+  "kn": "ಗುಪ್ತರು",
+  "ta": "குப்தர்கள்",
+  "te": "గుప్తులు",
+  "ml": "ഗുപ്തർ"
+ },
+ "from": 320,
+ "to": 550,
+ "approx": true,
+ "tagline": "The house behind the age later India called golden",
+ "taglineTr": {
+  "hi": "वह वंश जिसके युग को बाद के भारत ने स्वर्ण युग कहा",
+  "kn": "ನಂತರದ ಭಾರತ ಸುವರ್ಣಯುಗ ಎಂದು ಕರೆದ ಕಾಲದ ವಂಶ",
+  "ta": "பிற்கால இந்தியா பொற்காலம் என்று அழைத்த காலத்தின் வம்சம்",
+  "te": "తర్వాతి భారతం స్వర్ణయుగమని పిలిచిన కాలపు వంశం",
+  "ml": "പിൽക്കാല ഇന്ത്യ സുവർണയുഗമെന്നു വിളിച്ച കാലത്തെ വംശം"
+ },
+ "regions": [
+  "ganga",
+  "east",
+  "central",
+  "west"
+ ],
+ "place": "pataliputra",
+ "emblem": "eagle",
+ "rows": [
+  "Gupta empire"
+ ],
+ "focus": {
+  "year": 410,
+  "zoom": 4.4
+ },
+ "summary": "In two centuries the Guptas went from a minor family in the middle Ganga plain to emperors of the north, and back. Their empire was smaller than the Mauryas' and looser, but its temples, coins, poems and mathematics set a standard that Indian courts copied for a thousand years.",
+ "story": [
+  {
+   "heading": "A good marriage",
+   "when": "c. 319–335",
+   "text": [
+    "The first two names on the family tree have modest titles. The third, Chandragupta, calls himself great king of kings and puts his wife's name, Kumaradevi of the Lichchhavis, beside his own on gold coins. The Lichchhavis were an ancient and honoured clan; the marriage probably brought land, men and dignity. Read [[event:rise-of-the-guptas|the rise of the Guptas]]."
+   ]
+  },
+  {
+   "heading": "Rule by circles",
+   "when": "c. 335–455",
+   "text": [
+    "Around the core the Guptas governed directly, in provinces called bhuktis and districts called vishayas, where leading merchants, bankers, craftsmen and scribes sat on the council, as copper plates from Bengal show. Beyond lay kings who had been beaten and reinstated, and beyond them those who merely sent gifts. They paid officers more and more with land instead of cash, and gave villages to Brahmins, with the right to tax and even to judge. It brought farming and temples to new regions and slowly hollowed out the centre."
+   ]
+  },
+  {
+   "heading": "The gold standard",
+   "text": [
+    "No Indian dynasty struck finer gold. Kings hunt lions, play the veena, ride horses, feed peacocks. The royal sign was Garuda, the eagle of Vishnu, whose devotees they were, though they also gave to Shaivas, Buddhists and Jains. In their time stone temples with towers begin, at Deogarh, Udayagiri and Bhitargaon, and Ajanta's finest caves were painted next door in the Deccan."
+   ]
+  },
+  {
+   "heading": "Not golden for all",
+   "text": [
+    "Women of good family married earlier, and the first record of a widow burned with her husband, at Eran, is of 510. People called untouchable had to live outside the towns. City life in many places was shrinking, as excavations show."
+   ]
+  },
+  {
+   "heading": "The Hunas",
+   "when": "c. 455–550",
+   "text": [
+    "Riders from Central Asia attacked again and again. They were beaten, but the cost shows in the coins, which hold less and less gold. Governors and vassals in Valabhi, Malwa and Bengal turned into kings. By 550 the name Gupta meant a local family in Magadha. Read [[event:skandagupta-and-the-hunas|about the Hunas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Decimal place value, the poems of Kalidasa and the Puranas in their present form all belong to these centuries or near them. The phrase \"golden age\" was popularised by historians of the freedom movement, who wanted to show what Indians could do when they ruled themselves."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Allahabad pillar, copper plates, gold coins, temples and Faxian's travels."
+  },
+  {
+   "label": "debated",
+   "text": "How centralised the empire was, and whether \"golden age\" says more about 1920 than about 420."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "shri-gupta",
+   "name": "Shri Gupta",
+   "when": "late 3rd century",
+   "note": "A local ruler; founder of the family"
+  },
+  {
+   "p": "ghatotkacha",
+   "name": "Ghatotkacha",
+   "when": "early 4th century",
+   "note": "Father of Chandragupta I"
+  },
+  {
+   "p": "chandragupta-i",
+   "name": "Chandragupta I",
+   "when": "c. 319–335",
+   "note": "Married a Lichchhavi princess; began the Gupta era"
+  },
+  {
+   "p": "samudragupta",
+   "name": "Samudragupta",
+   "when": "c. 335–375",
+   "note": "Conqueror of the Allahabad pillar"
+  },
+  {
+   "p": "chandragupta-ii",
+   "name": "Chandragupta II",
+   "when": "c. 375–415",
+   "note": "Took the west from the Shakas"
+  },
+  {
+   "p": "kumaragupta-i",
+   "name": "Kumaragupta I",
+   "when": "c. 415–455",
+   "note": "Forty years of peace; Nalanda"
+  },
+  {
+   "p": "skandagupta",
+   "name": "Skandagupta",
+   "when": "c. 455–467",
+   "note": "Beat back the Hunas"
+  },
+  {
+   "p": "narasimhagupta-baladitya",
+   "name": "Narasimhagupta Baladitya",
+   "when": "early 6th century",
+   "note": "Among the last"
+  }
+ ],
+ "members": [
+  "kumaradevi",
+  "prabhavatigupta",
+  "harishena",
+  "virasena",
+  "parnadatta",
+  "chakrapalita",
+  "kalidasa",
+  "aryabhata"
+ ],
+ "events": [
+  "rise-of-the-guptas",
+  "samudragupta-campaigns",
+  "chandragupta-ii-and-the-satraps",
+  "faxian-in-india",
+  "nalanda-founded",
+  "skandagupta-and-the-hunas",
+  "aryabhatiya",
+  "toramana-and-mihirakula"
+ ],
+ "chapters": [
+  "ch03"
+ ],
+ "related": [
+  "vakatakas",
+  "shakas",
+  "hunas",
+  "kushans"
+ ],
+ "sources": [
+  {
+   "title": "Gupta Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gupta_Empire",
+   "unverified": true
+  },
+  {
+   "title": "John Faithfull Fleet, Inscriptions of the Early Gupta Kings and Their Successors (Corpus Inscriptionum Indicarum III, 1888)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Early+Gupta+Kings+Fleet",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, The Penguin History of Early India: From the Origins to AD 1300 (Penguin, 2002)",
+   "url": "https://openlibrary.org/search?q=The+Penguin+History+of+Early+India+Thapar",
+   "unverified": true
+  }
+ ]
+}

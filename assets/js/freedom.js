@@ -3,8 +3,9 @@
 // The list comes from content/freedom/index.json (built by tools/build_freedom.py); one entry's
 // text from content/freedom/batches/<batch>.json and, when translated,
 // content/i18n/<lang>/freedom/<batch>.json. Untranslated text shows the "English" chip.
-import { eventById, place, regions } from './data.js';
+import { eventById, people, place, regions } from './data.js';
 import { eventTitle, getLang, localText, placeLabel, placeToday, regionName, t } from './i18n.js';
+import { linkNames } from './names.js';
 import { esc, fetchJSON } from './util.js';
 
 let index = null;
@@ -32,10 +33,54 @@ function head(e) {
   return { title: (tr && tr.name) || e.name, sub: (tr && tr.role) || e.role, ok: lang === 'en' || !!tr };
 }
 
+function source(s) {
+  return {
+    url: s.startsWith('wp:') ? `https://en.wikipedia.org/wiki/${encodeURIComponent(s.slice(3).replace(/ /g, '_'))}` : s,
+    title: s.startsWith('wp:') ? `${s.slice(3).replace(/_/g, ' ')} (Wikipedia)` : s.replace(/^https:\/\/(www\.)?/, '').split('/')[0],
+    unverified: true,
+  };
+}
+
 function srcLink(s) {
-  const url = s.startsWith('wp:') ? `https://en.wikipedia.org/wiki/${encodeURIComponent(s.slice(3).replace(/ /g, '_'))}` : s;
-  const label = s.startsWith('wp:') ? `${s.slice(3).replace(/_/g, ' ')} (Wikipedia)` : s.replace(/^https:\/\/(www\.)?/, '').split('/')[0];
-  return `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a> <span class="hint">(${esc(t('ui.event.unverified'))})</span></li>`;
+  const { url, title } = source(s);
+  return `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a> <span class="hint">(${esc(t('ui.event.unverified'))})</span></li>`;
+}
+
+// The address of an entry: fighters have their page in the People tab.
+function hrefOf(e) {
+  return e.kind === 'fighter' ? `#/person/${personIdOf(e.id)}` : `#/freedom/${e.id}`;
+}
+
+function personIdOf(id) {
+  const p = people().find((x) => x.fs === id);
+  return p ? p.id : id;
+}
+
+export function freedomTitle(e) {
+  return head(e).title;
+}
+
+// A fighter's text, sources and events, for the person's page in the People tab.
+export async function freedomEntry(id) {
+  await loadIndex();
+  const row = index.find((x) => x.id === id);
+  if (!row) return null;
+  const lang = getLang();
+  const [en, trBatch] = await Promise.all([
+    loadBatch(`content/freedom/batches/${row.b}.json`),
+    lang === 'en' ? null : loadBatch(`content/i18n/${lang}/freedom/${row.b}.json`),
+  ]);
+  const e = en && (en.entries || []).find((x) => x.id === id);
+  if (!e) return null;
+  const tr = trBatch && trBatch.entries && trBatch.entries[id];
+  const ids = [...(e.events || []), ...index.filter((x) => x.kind === 'event' && (x.people || []).includes(id)).map((x) => x.id)];
+  return {
+    text: (tr && tr.text) || e.text,
+    ok: lang === 'en' || !!tr,
+    english: e.text.join(' '),
+    sources: (e.src || []).map(source),
+    events: [...new Set(ids)].map((x) => index.find((r) => r.id === x)).filter((x) => x && x.kind === 'event'),
+  };
 }
 
 function regionChips(list) {
@@ -47,7 +92,7 @@ function item(e) {
   const p = e.place ? place(e.place) : null;
   const when = e.kind === 'event' ? (getLang() === 'en' ? e.when : String(e.y)) : e.life;
   return `<li class="ev-item">
-      <a class="ev-head" href="#/freedom/${e.id}"><span class="ev-when">${esc(when)}</span><span class="ev-title">${h.ok ? esc(h.title) : `<span lang="en">${esc(h.title)}</span>`}</span></a>
+      <a class="ev-head" href="${hrefOf(e)}"><span class="ev-when">${esc(when)}</span><span class="ev-title">${h.ok ? esc(h.title) : `<span lang="en">${esc(h.title)}</span>`}</span></a>
       <p class="ev-meta">${e.kind === 'fighter' ? `<span>${h.ok ? esc(h.sub) : `<span lang="en">${esc(h.sub)}</span>`}</span> ` : ''}${p ? `<span>${esc(placeLabel(p))}</span>` : ''} ${regionChips(e.regions)}</p>
     </li>`;
 }
@@ -128,7 +173,7 @@ function links(ids, label) {
   if (!rows.length) return '';
   return `<h2>${esc(label)}</h2><ul class="fs-links">${rows.map((x) => {
     const h = head(x);
-    return `<li><a href="#/freedom/${x.id}">${h.ok ? esc(h.title) : `<span lang="en">${esc(h.title)}</span>`}</a> <span class="hint">${esc(x.kind === 'event' ? String(x.y) : x.life)}</span></li>`;
+    return `<li><a href="${hrefOf(x)}">${h.ok ? esc(h.title) : `<span lang="en">${esc(h.title)}</span>`}</a> <span class="hint">${esc(x.kind === 'event' ? String(x.y) : x.life)}</span></li>`;
   }).join('')}</ul>`;
 }
 
@@ -143,6 +188,11 @@ export async function renderFreedomEntry(el, id) {
     lang === 'en' ? null : loadBatch(`content/i18n/${lang}/freedom/${row.b}.json`),
   ]) : [null, null];
   const e = en && (en.entries || []).find((x) => x.id === id);
+  if (row && row.kind === 'fighter') {
+    // Every person has one page, in the People tab.
+    location.replace(`#/person/${personIdOf(id)}`);
+    return head(row).title;
+  }
   if (!row || !e) {
     el.innerHTML = `<div class="page"><p class="notice">${esc(t('ui.freedom.notFound'))}</p><p><a class="ghost-btn" href="#/freedom">${esc(t('ui.freedom.title'))}</a></p></div>`;
     return null;
@@ -191,5 +241,6 @@ export async function renderFreedomEntry(el, id) {
         </aside>
       </div>
     </div>`;
+  linkNames(el, { year: row.y });
   return h.title;
 }

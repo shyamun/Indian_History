@@ -1,0 +1,156 @@
+{
+ "id": "kings-of-kamarupa",
+ "kind": "dynasty",
+ "name": "The kings of Kamarupa and Koch Bihar",
+ "names": {
+  "hi": "कामरूप और कोच बिहार के राजा",
+  "kn": "ಕಾಮರೂಪ ಮತ್ತು ಕೂಚ್ ಬಿಹಾರದ ಅರಸರು",
+  "ta": "காமரூப, கூச் பீகார் மன்னர்கள்",
+  "te": "కామరూప, కూచ్ బిహార్ రాజులు",
+  "ml": "കാമരൂപത്തിലെയും കൂച്ച് ബിഹാറിലെയും രാജാക്കന്മാർ"
+ },
+ "from": 350,
+ "to": 1949,
+ "approx": true,
+ "tagline": "Sixteen hundred years of kings around the hill of Kamakhya",
+ "taglineTr": {
+  "hi": "कामाख्या की पहाड़ी के चारों ओर सोलह सौ साल के राजा",
+  "kn": "ಕಾಮಾಖ್ಯ ಬೆಟ್ಟದ ಸುತ್ತ ಹದಿನಾರು ನೂರು ವರ್ಷಗಳ ಅರಸರು",
+  "ta": "காமாக்யா குன்றைச் சுற்றி ஆயிரத்து அறுநூறு ஆண்டுகள் ஆண்ட மன்னர்கள்",
+  "te": "కామాఖ్య కొండ చుట్టూ పదహారు వందల ఏళ్ల రాజులు",
+  "ml": "കാമാഖ്യാ കുന്നിനു ചുറ്റും ആയിരത്തി അറുനൂറു വർഷത്തെ രാജാക്കന്മാർ"
+ },
+ "regions": [
+  "northeast",
+  "east"
+ ],
+ "place": "guwahati",
+ "emblem": "elephant",
+ "rows": [
+  "Kamarupa: Varman dynasty",
+  "Kamarupa: Mlechchha dynasty",
+  "Kamarupa: Pala dynasty",
+  "Koch kingdom"
+ ],
+ "focus": {
+  "year": 640,
+  "zoom": 5.4
+ },
+ "summary": "Long before the Ahoms crossed the hills there was a kingdom on the lower Brahmaputra. It called itself after the god of love, Kama, who was reborn here. Three dynasties claimed the same ancestor, the demon Naraka, and a fourth, of hill people, gave the land its most famous temple.",
+ "story": [
+  {
+   "heading": "Children of Naraka",
+   "when": "c. 350–650",
+   "text": [
+    "Samudragupta's pillar names Kamarupa among the frontier kings. The Varmans traced themselves back through three thousand years to Naraka, son of Vishnu and the Earth. They kept elephants by the thousand. The last and greatest, [[person:bhaskaravarman|Bhaskaravarman]], sent Harsha a parasol that gave cool water in the heat, and an alliance. [[person:xuanzang|Xuanzang]] found short, dark, honest people who loved learning and had no Buddhists among them."
+   ]
+  },
+  {
+   "heading": "Tezpur and Durjaya",
+   "when": "c. 655–1100",
+   "text": [
+    "A chief whose descendants the records themselves call Mlechchha, outsiders to the Brahmin order, founded the next house. Its capital lay at today's Tezpur, where carved stones line the river. They too became kings with Sanskrit titles, and settled Brahmins to make the jungle into rice land. Then, \"as the people needed a lord\", Brahmapala was picked, and his family ruled from near Guwahati. In their age the Kalika Purana was written down, the book of the goddess, whose body, says the myth, fell on Nilachal hill.",
+    "Invasions from Bengal broke the kingdom up. Bakhtiyar Khalji, returning from a mad march to Tibet in 1206, lost his army in its rivers."
+   ]
+  },
+  {
+   "heading": "The Koch",
+   "when": "1515–1949",
+   "text": [
+    "Out of the many small chiefs the Koch, from the Bodo peoples, made a new kingdom. Naranarayan and his brother Chilarai, the kite king, who struck as fast as a bird, beat Ahoms, Kacharis and Jaintias. In 1565 they rebuilt the temple of Kamakhya, which had been destroyed. They sheltered the saint Shankardev when Brahmins and the Ahom court had driven him out; his songs, plays and prayer halls made Assamese culture.",
+    "In 1581 the kingdom was divided between cousins. The east went to the Mughals and then the [[dynasty:ahoms|Ahoms]]. The west, Cooch Behar, signed with the British in 1773, became a small modern state with a palace modelled on Buckingham Palace, and joined India in 1949."
+   ]
+  }
+ ],
+ "legacy": [
+  "Each June, when the goddess is said to bleed and the Brahmaputra turns red with silt, hundreds of thousands come to Kamakhya."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates, rock inscriptions, Xuanzang, Persian and Ahom chronicles."
+  },
+  {
+   "label": "debated",
+   "text": "How much of upper Assam these kings really ruled."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Pushyavarman",
+   "when": "c. 350",
+   "note": "First known king"
+  },
+  {
+   "p": "bhaskaravarman",
+   "name": "Bhaskaravarman",
+   "when": "c. 600–650",
+   "note": "Harsha's ally; host of Xuanzang"
+  },
+  {
+   "name": "Harjaravarman",
+   "when": "c. 815–832",
+   "note": "Great king of the second house"
+  },
+  {
+   "name": "Brahmapala",
+   "when": "c. 990",
+   "note": "Chosen by the people, say his heirs"
+  },
+  {
+   "name": "Biswa Singha",
+   "when": "1515–1540",
+   "note": "Founder of the Koch kingdom"
+  },
+  {
+   "name": "Naranarayan",
+   "when": "1540–1587",
+   "note": "Rebuilt Kamakhya; patron of Shankardev"
+  }
+ ],
+ "members": [
+  "harsha",
+  "xuanzang",
+  "samudragupta"
+ ],
+ "events": [
+  "samudragupta-campaigns",
+  "harsha-comes-to-power",
+  "xuanzang-in-india"
+ ],
+ "chapters": [
+  "ch03",
+  "ch04",
+  "ch05",
+  "ch06",
+  "ch08"
+ ],
+ "related": [
+  "ahoms",
+  "house-of-thanesar",
+  "palas-and-senas",
+  "guptas"
+ ],
+ "sources": [
+  {
+   "title": "Kamarupa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kamarupa",
+   "unverified": true
+  },
+  {
+   "title": "Koch dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Koch_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Nayanjot Lahiri, Pre-Ahom Assam: Studies in the Inscriptions of Assam between the Fifth and the Thirteenth Centuries AD (Munshiram Manoharlal, 1991)",
+   "url": "https://openlibrary.org/search?q=Pre-Ahom+Assam+Nayanjot+Lahiri",
+   "unverified": true
+  },
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  }
+ ]
+}

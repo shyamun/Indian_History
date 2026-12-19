@@ -1,0 +1,82 @@
+{
+ "id": "guru-gobind-singh",
+ "name": "Guru Gobind Singh",
+ "tagline": "The tenth Guru, who turned the Sikhs into the Khalsa and gave his four sons",
+ "life": "1666–1708",
+ "summary": "At nine he received his father's severed head. At thirty-two he asked a crowd for five people ready to die, and made them the first of the Khalsa. He lost all four sons in the wars that followed, and before his death told the Sikhs that from now on their Guru would be a book.",
+ "story": [
+  {
+   "heading": "His father's head",
+   "when": "1666–1675",
+   "text": [
+    "He was born at Patna, where his father [[person:guru-tegh-bahadur|Guru Tegh Bahadur]] was travelling, and grew up there and at Anandpur in the Himalayan foothills. In 1675 Kashmiri Brahmins, the tradition says, came for help against forced conversion. A great man must give his life, said the father. Then who is greater than you? asked the boy. Tegh Bahadur was beheaded in Delhi that November, and a follower carried the head to Anandpur."
+   ]
+  },
+  {
+   "heading": "Poet and fighter",
+   "when": "1675–1698",
+   "text": [
+    "He learned Persian, Sanskrit, Braj, riding and shooting, kept fifty-two poets and wrote himself, hymns to God as sword and as love. Hill rajas around Anandpur feared the growing crowds of Sikhs, many from humble castes. He beat them at Bhangani in 1688."
+   ]
+  },
+  {
+   "heading": "The five beloved",
+   "when": "1699",
+   "text": [
+    "On Baisakhi day 1699, before thousands at Anandpur, he drew his sword and asked for a head. After a long silence a shopkeeper from Lahore stood up. Four more followed: a farmer, a washerman, a water carrier and a barber. He took each into a tent and then brought all five out alive, dressed in saffron. He gave them sweetened water stirred with a sword, called them Singh, lion, and asked them to baptise him in turn. Women took the name Kaur. Read [[event:founding-of-the-khalsa|the founding of the Khalsa]]."
+   ]
+  },
+  {
+   "heading": "Chamkaur and Sirhind",
+   "when": "1704–1705",
+   "text": [
+    "Hill rajas and Mughal troops besieged Anandpur for months. Promised safe passage, he left on a December night and was attacked while crossing a river in flood. At Chamkaur his two elder sons, about eighteen and fourteen, died fighting beside forty men. The two younger boys, perhaps nine and six, were betrayed to the governor of Sirhind and bricked up alive when they would not change their faith. Their grandmother died the same day."
+   ]
+  },
+  {
+   "heading": "The letter of victory",
+   "when": "1705–1708",
+   "text": [
+    "He wrote [[person:aurangzeb|Aurangzeb]] a Persian poem, Zafarnama: you swore on the Quran and broke your oath; when all other ways have failed, it is right to take the sword. The emperor asked to meet him but died first. Gobind Singh supported his son Bahadur Shah and travelled south with him. At Nanded on the Godavari an assassin stabbed him. Before he died, in October 1708, he bowed to the Granth Sahib and ended the line of human Gurus."
+   ]
+  }
+ ],
+ "legacy": [
+  "[[person:banda-singh-bahadur|Banda Singh Bahadur]], whom he sent north, shook Mughal rule in the Punjab. The form he gave the Khalsa, uncut hair, steel bracelet, comb, sword and breeches, is what the world knows as Sikh today. Read on in [[dynasty:sikhs|the story of the Sikhs]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Zafarnama, letters of command, the court poet Sainapati's account of 1711 and Mughal news reports."
+  },
+  {
+   "label": "debated",
+   "text": "Which parts of the Dasam Granth he wrote himself, and exact dates of the sieges."
+  }
+ ],
+ "related": [
+  "guru-tegh-bahadur",
+  "guru-nanak",
+  "aurangzeb",
+  "mata-sahib-kaur",
+  "banda-singh-bahadur",
+  "sainapati"
+ ],
+ "sources": [
+  {
+   "title": "Guru Gobind Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh",
+   "unverified": true
+  },
+  {
+   "title": "J. S. Grewal and S. S. Bal, Guru Gobind Singh: A Biographical Study (Panjab University, 1967)",
+   "url": "https://openlibrary.org/search?q=Guru+Gobind+Singh+A+Biographical+Study+Grewal+Bal",
+   "unverified": true
+  },
+  {
+   "title": "Khushwant Singh, A History of the Sikhs, volume 1 (Princeton University Press, 1963)",
+   "url": "https://openlibrary.org/search?q=A+History+of+the+Sikhs+volume+1+Khushwant+Singh",
+   "unverified": true
+  }
+ ]
+}

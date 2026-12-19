@@ -1,0 +1,75 @@
+{
+ "id": "sher-shah-suri",
+ "name": "Sher Shah Suri",
+ "tagline": "The jagirdar's son who drove out the Mughals and gave India its rupee",
+ "life": "r. 1540–1545",
+ "summary": "Sher Shah was the grandson of an Afghan horse dealer. He learned to govern on his father's small estate in Bihar, chased Humayun out of India and, in five years as emperor, built roads, inns, a fair land tax and a silver coin that outlived every dynasty after him.",
+ "story": [
+  {
+   "heading": "A bad stepmother and a good estate",
+   "when": "c. 1486–1522",
+   "text": [
+    "Farid, as he was called, ran away from a father who favoured a younger wife and her sons, and studied in Jaunpur. When he was given charge of two districts around Sasaram, he measured the fields, dealt with the peasants directly and punished headmen who cheated them. He said that he knew the cultivators were the source of all prosperity.",
+    "He won the name Sher Khan, they say, by killing a tiger. For a short time he served under [[person:babur|Babur]], watched the Mughals closely and told friends that he could turn them out of India."
+   ]
+  },
+  {
+   "heading": "Chausa and Kannauj",
+   "when": "1537–1540",
+   "text": [
+    "As guardian of a boy king he became master of Bihar, and then of Bengal. [[person:humayun|Humayun]] marched against him. At Chausa in 1539 Sher Khan attacked at dawn and Humayun escaped across the Ganga on a water carrier's inflated skin. At Kannauj in 1540 he won again. Humayun fled to Iran, and Sher Shah was emperor. Read [[event:sher-shah-suri|the page about his rise and rule]]."
+   ]
+  },
+  {
+   "heading": "Five years of work",
+   "when": "1540–1545",
+   "text": [
+    "He took up the old highway from Bengal to the Indus, today's Grand Trunk Road, with fruit trees for shade and, so his historian says, 1,700 rest houses with separate kitchens for Hindus and Muslims, which served as post stations too. Fields were measured and the tax set at about a third of the average crop, on a written agreement. Village headmen had to find thieves or pay for the loss themselves. His silver rupya of about 11.5 grams became the model for the [[dynasty:mughals|Mughals]], the British and the republic.",
+    "In war he could be ruthless. At Raisen in 1543 he promised the Rajput garrison safety, and they were killed when they came out."
+   ]
+  },
+  {
+   "heading": "A rocket at Kalinjar",
+   "when": "1545",
+   "text": [
+    "Besieging the fort of Kalinjar, he was watching his men throw fire rockets when one bounced off the wall into a heap of ammunition. Burned all over, he lived just long enough to hear that the fort had fallen."
+   ]
+  }
+ ],
+ "legacy": [
+  "He lies at Sasaram in a tomb in the middle of a lake, one of the finest in India. His son ruled well, his family then tore itself apart, and [[person:akbar|Akbar]] built on his methods."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, buildings and orders, and the history by Abbas Sarwani, written about 1580 for Akbar, admiring and not always exact."
+  },
+  {
+   "label": "debated",
+   "text": "How many of the roads and inns were new, and how far his tax system reached beyond the north."
+  }
+ ],
+ "related": [
+  "humayun",
+  "babur",
+  "akbar",
+  "hemu"
+ ],
+ "sources": [
+  {
+   "title": "Sher Shah Suri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sher_Shah_Suri",
+   "unverified": true
+  },
+  {
+   "title": "Kalikaranjan Qanungo, Sher Shah (Calcutta, 1921)",
+   "url": "https://openlibrary.org/search?q=Sher+Shah+Qanungo",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part Two (Har-Anand, 1999)",
+   "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals+Part+Two",
+   "unverified": true
+  }
+ ]
+}

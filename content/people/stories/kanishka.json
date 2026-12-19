@@ -1,0 +1,78 @@
+{
+ "id": "kanishka",
+ "name": "Kanishka",
+ "tagline": "The Kushan emperor whose coins showed the gods of half of Asia",
+ "life": "r. from c. 127 CE (date debated)",
+ "summary": "Kanishka ruled from Purushapura (Peshawar) and Mathura over an empire that reached from Central Asia into the Ganga plain. He put Greek, Iranian and Indian gods and the Buddha on his gold coins, and Buddhist tradition remembers him as a second Ashoka.",
+ "story": [
+  {
+   "heading": "Great-grandson of nomads",
+   "when": "c. 127 CE",
+   "text": [
+    "The [[dynasty:kushans|Kushans]] were one of five clans of the Yuezhi, herders pushed west from the borders of China. In three generations they had become emperors. An inscription found at Rabatak in Afghanistan in 1993 gives Kanishka's own family tree: Kujula Kadphises, Vima Taktu, [[person:vima-kadphises|Vima Kadphises]] and himself. It says he had his orders written in the Aryan language, Bactrian, instead of Greek, and lists the cities of India that had submitted to him, as far as Pataliputra."
+   ]
+  },
+  {
+   "heading": "Gold and gods",
+   "when": "c. 127–150",
+   "text": [
+    "The silk and spice roads between China, India and Rome ran through his lands, and he struck fine gold coins of even weight. On one side stands the king, bearded, in heavy coat and felt boots, sacrificing at a small altar. On the other stands Shiva, the Iranian sun god Mihr, the moon god, the goddess Nana of Mesopotamia, or, on a few rare pieces, the Buddha with his name in Greek letters."
+   ]
+  },
+  {
+   "heading": "Patron of Buddhists",
+   "when": "2nd century CE",
+   "text": [
+    "Near Peshawar he built a stupa so tall that Chinese pilgrims called it the highest tower in the world; its base has been excavated, and a bronze casket from it, with his figure, is in the Peshawar Museum. In his third year the monk [[person:bala|Bala]] set up a huge Buddha image at Sarnath. Under Kushan rule the workshops of Gandhara and Mathura gave the Buddha a human face for the first time.",
+    "Tradition adds a great council of monks in Kashmir and the poet [[person:ashvaghosha|Ashvaghosha]] at his court. The monk [[person:lokakshema|Lokakshema]], who came from Kushan lands, translated the first Mahayana texts into Chinese."
+   ]
+  },
+  {
+   "heading": "An unkind end",
+   "when": "c. 150 CE",
+   "text": [
+    "A Chinese version of the legends says his own people, tired of endless wars, smothered him with a quilt when he fell ill. It may be only a story. His successor Huvishka ruled in peace for decades."
+   ]
+  }
+ ],
+ "legacy": [
+  "He counted years from his accession, and his era was used for about a century. Long taken to be the start of the [[event:shaka-era|Shaka era]] of 78 CE, it is now usually placed around 127 CE. A headless statue of him in boots and coat, from Mat near Mathura, is one of the most striking portraits of ancient India. More on [[event:kanishka|the page about Kanishka's reign]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Coins, the Rabatak inscription, the statue from Mat and dated images from Mathura and Sarnath."
+  },
+  {
+   "label": "tradition",
+   "text": "The council in Kashmir and the manner of his death."
+  },
+  {
+   "label": "debated",
+   "text": "The first year of his era: 78 CE, about 127 CE, or later."
+  }
+ ],
+ "related": [
+  "vima-kadphises",
+  "ashvaghosha",
+  "lokakshema",
+  "bala"
+ ],
+ "sources": [
+  {
+   "title": "Kanishka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kanishka",
+   "unverified": true
+  },
+  {
+   "title": "Rabatak inscription (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rabatak_inscription",
+   "unverified": true
+  },
+  {
+   "title": "John M. Rosenfield, The Dynastic Arts of the Kushans (University of California Press, 1967)",
+   "url": "https://openlibrary.org/search?q=The+Dynastic+Arts+of+the+Kushans+Rosenfield",
+   "unverified": true
+  }
+ ]
+}

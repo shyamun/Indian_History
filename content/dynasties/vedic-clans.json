@@ -1,0 +1,107 @@
+{
+ "id": "vedic-clans",
+ "kind": "group",
+ "name": "The Vedic clans",
+ "names": {
+  "hi": "वैदिक जन",
+  "kn": "ವೈದಿಕ ಕುಲಗಳು",
+  "ta": "வேதகாலக் குலங்கள்",
+  "te": "వైదిక గణాలు",
+  "ml": "വൈദിക ഗോത്രങ്ങൾ"
+ },
+ "from": -1500,
+ "to": -600,
+ "approx": true,
+ "tagline": "Herders and singers of the Punjab who became the kingdoms of the Ganga plain",
+ "taglineTr": {
+  "hi": "पंजाब के पशुपालक और गायक, जो गंगा के मैदान के राज्य बने",
+  "kn": "ಪಂಜಾಬಿನ ದನಗಾಹಿಗಳು ಮತ್ತು ಗಾಯಕರು, ಗಂಗಾ ಬಯಲಿನ ರಾಜ್ಯಗಳಾದವರು",
+  "ta": "பஞ்சாபின் மேய்ப்பர்களும் பாடகர்களும், கங்கைச் சமவெளி அரசுகளாக மாறியவர்கள்",
+  "te": "పంజాబ్ పశుపాలకులు, గాయకులు; గంగా మైదానపు రాజ్యాలుగా మారినవారు",
+  "ml": "പഞ്ചാബിലെ ഇടയരും ഗായകരും; ഗംഗാ സമതലത്തിലെ രാജ്യങ്ങളായവർ"
+ },
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "emblem": "fire",
+ "focus": {
+  "year": -322,
+  "zoom": 5.0
+ },
+ "summary": "The people who called themselves Arya left almost no buildings but an enormous body of words. Their hymns, learned by heart for three thousand years, show cattle-keeping clans who fought, feasted, sacrificed and slowly moved east, turned to the plough and became kingdoms.",
+ "story": [
+  {
+   "heading": "Cattle and chariots",
+   "when": "c. 1500–1000 BCE",
+   "text": [
+    "The Rigveda knows the Indus, the rivers of the Punjab and the Sarasvati. Wealth means cows; the word for war, gavishti, means looking for cows. Its clans, Bharatas, Purus, Yadus, Turvashas and others, followed a chief, the rajan, who shared out the booty. There was an assembly, and the poets were paid in gold and horses.",
+    "Their language, an early form of Sanskrit, belongs to the same family as Persian, Greek and Latin. Most linguists and recent studies of ancient DNA conclude that its speakers came in small groups from the steppes through Central Asia and mixed with the people who were already there. Some Indian scholars reject this and see the Veda as home-grown. Words from Dravidian and Munda languages in the hymns show that people met and mixed early."
+   ]
+  },
+  {
+   "heading": "Ten kings on the Ravi",
+   "when": "Rigveda, book 7",
+   "text": [
+    "One hymn tells how king [[person:sudas|Sudas]] of the Bharatas beat ten allied kings at the Ravi. His priest was [[person:vasishtha|Vasishtha]], the priest of the losers perhaps [[person:vishvamitra|Vishvamitra]]. Later the Bharatas and Purus joined and became the Kurus. India's own name, Bharat, remembers them. Read [[event:rigveda|the page on the Rigveda]]."
+   ]
+  },
+  {
+   "heading": "East to the Ganga",
+   "when": "c. 1000–600 BCE",
+   "text": [
+    "With iron tools and rice the Kurus and Panchalas settled around Delhi and the upper Ganga. The great sacrifices grew longer and dearer, Brahmins and Kshatriyas stood above Vaishyas and Shudras, and kings now took taxes. Memories of a Kuru family war may lie behind the Mahabharata.",
+    "In the Upanishads, thinkers, some of them kings and some women, such as Gargi, asked what lies behind the ritual: what is the self, and what becomes of it? Around 600 BCE clans had become territories, the [[event:mahajanapadas|mahajanapadas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Vedas were handed down by voice, with tricks of memory that kept even the accents, and UNESCO lists Vedic chanting as heritage of humanity. Hindu weddings still use verses from the Rigveda."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Vedic texts themselves and the painted grey ware villages of the upper Ganga plain."
+  },
+  {
+   "label": "debated",
+   "text": "When and how the speakers of early Sanskrit came, and the dates of the hymns."
+  }
+ ],
+ "members": [
+  "sudas",
+  "vasishtha",
+  "vishvamitra",
+  "sayana",
+  "max-muller"
+ ],
+ "events": [
+  "rigveda",
+  "mahajanapadas"
+ ],
+ "chapters": [
+  "ch00"
+ ],
+ "related": [
+  "indus-people",
+  "magadha-kings",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Vedic period (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vedic_period",
+   "unverified": true
+  },
+  {
+   "title": "Stephanie W. Jamison and Joel P. Brereton (translators), The Rigveda: The Earliest Religious Poetry of India (Oxford University Press, 2014)",
+   "url": "https://openlibrary.org/search?q=The+Rigveda+Jamison+Brereton",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, From Lineage to State (Oxford University Press, 1984)",
+   "url": "https://openlibrary.org/search?q=From+Lineage+to+State+Thapar",
+   "unverified": true
+  }
+ ]
+}

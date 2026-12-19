@@ -1,0 +1,78 @@
+{
+ "id": "bhoja",
+ "name": "Bhoja",
+ "tagline": "The Paramara king of Dhar who became India's model of a learned ruler",
+ "life": "r. c. 1010–1055",
+ "regions": [
+  "central",
+  "west"
+ ],
+ "places": [
+  "dhar",
+  "ujjain"
+ ],
+ "summary": "Bhoja of Malwa fought all his neighbours and lost in the end. India remembers something else: a king who knew grammar, medicine, architecture and poetry, and who paid for every good verse.",
+ "story": [
+  {
+   "heading": "King of Malwa",
+   "when": "c. 1010",
+   "text": [
+    "He belonged to the Paramaras, one of the [[dynasty:rajputs|Rajput]] houses that rose when the great empires of the north fell apart. His uncle Munja had also been a poet and a fighter, and had died a captive of the Chalukyas. Bhoja took over the capital, Dhar, and a long list of enemies."
+   ]
+  },
+  {
+   "heading": "Wars on every side",
+   "when": "c. 1015–1055",
+   "text": [
+    "He fought the Chalukyas of Kalyani, the Kalachuris, the Chandelas and the Chaulukyas of Gujarat, took the Konkan and held it for a while, and probably helped a league of kings against the Ghaznavids. Around 1055 he lay ill while the kings of Gujarat and Tripuri closed in from two sides. He died, and Dhar was sacked."
+   ]
+  },
+  {
+   "heading": "The learned king",
+   "when": "c. 1010–1055",
+   "text": [
+    "More than eighty books carry his name. Scholars surely helped, but his own hand is likely in several: Samarangana Sutradhara, on building, which also describes flying machines and mechanical servants; Sarasvatikanthabharana, on grammar; Shringaraprakasha, on poetry and love; and a commentary on the Yoga Sutras. He founded a school of Sanskrit at Dhar, with lessons cut in stone.",
+    "At Bhojpur near Bhopal he began a Shiva temple with one of the largest lingas in India and left it unfinished; the architect's drawings are still scratched on the rocks around it. Nearby his engineers made an enormous lake, drained four centuries later."
+   ]
+  }
+ ],
+ "legacy": [
+  "When he died, a poet wrote, Dhar lost its support, the goddess of learning her home and all pandits their living. Stories pair him, against all dates, with Kalidasa. In Hindi the saying \"Where is Raja Bhoj and where Gangu the oilman\" still means two things that cannot be compared. Bhopal is said to be named after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His copper plates, the inscriptions of his enemies, the temple of Bhojpur and the books."
+  },
+  {
+   "label": "tradition",
+   "text": "The Bhojaprabandha and other tales of his court, written centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "What building in Dhar housed his school; the complex now called Bhojshala and Kamal Maula mosque is in dispute before the courts."
+  }
+ ],
+ "related": [
+  "kalhana",
+  "bhima-i",
+  "mahmud-of-ghazni"
+ ],
+ "sources": [
+  {
+   "title": "Bhoja (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhoja",
+   "unverified": true
+  },
+  {
+   "title": "Sheldon Pollock, The Language of the Gods in the World of Men (University of California Press, 2006)",
+   "url": "https://openlibrary.org/search?q=The+Language+of+the+Gods+in+the+World+of+Men",
+   "unverified": true
+  },
+  {
+   "title": "K. C. Jain, Malwa Through the Ages (Motilal Banarsidass, 1972)",
+   "url": "https://openlibrary.org/search?q=Malwa+Through+the+Ages+Jain",
+   "unverified": true
+  }
+ ]
+}

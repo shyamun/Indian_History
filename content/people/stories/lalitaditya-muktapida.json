@@ -1,0 +1,84 @@
+{
+ "id": "lalitaditya-muktapida",
+ "name": "Lalitaditya Muktapida",
+ "tagline": "The Kashmir king who built the Martand sun temple and marched beyond the mountains",
+ "life": "r. c. 724–760",
+ "regions": [
+  "himalaya",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "martand",
+  "srinagar",
+  "kannauj"
+ ],
+ "summary": "For about a generation Kashmir was a great power. Its king Lalitaditya beat the ruler of Kannauj, allied with Tang China against Tibet and the Arabs, and filled the valley with temples and Buddhist monasteries. The poet Kalhana, four centuries later, made him a world conqueror.",
+ "story": [
+  {
+   "heading": "The third brother",
+   "when": "c. 724",
+   "text": [
+    "He belonged to the Karkota family, the first well-recorded dynasty of [[dynasty:kings-of-kashmir|the kings of Kashmir]], and came to the throne after two brothers. He sent envoys to the Tang emperor of China, telling him that he had blocked the passes against the Tibetans and offering to feed a Chinese army of 200,000 men by the Wular lake."
+   ]
+  },
+  {
+   "heading": "War with Kannauj",
+   "when": "c. 733",
+   "text": [
+    "He defeated Yashovarman, king of Kannauj, himself a famous conqueror. The poets at Yashovarman's court, Vakpati and Bhavabhuti, says Kalhana, now sang for Kashmir. Beyond that [[person:kalhana|Kalhana]] marches him in a great circle through Bengal, the Deccan, Gujarat, the land of the Turks and Tibet. Part of it must be true: he did hold the Punjab hills and Afghan valleys, and the eleventh-century scholar [[person:al-biruni|Al-Biruni]] heard that Kashmiris held a yearly festival for a victory over the Turks."
+   ]
+  },
+  {
+   "heading": "The builder",
+   "when": "c. 740–760",
+   "text": [
+    "On a plateau with a view over the whole valley he built the temple of the sun at Martand, with eighty-four columns around a courtyard. At his new city, Parihasapura, he put up a silver Vishnu, a giant copper Buddha and a stupa. A minister from Central Asia, Chankuna, was a Buddhist."
+   ]
+  },
+  {
+   "heading": "Advice for Kashmir",
+   "text": [
+    "Kalhana gives him a political testament: those who hold the valley should fear quarrels inside it more than enemies outside, and should not let villagers grow so rich that they can defy the king. He is said to have died far in the north, lost in the snow."
+   ]
+  }
+ ],
+ "legacy": [
+  "The ruins of Martand are still the grandest in Kashmir. For Kashmir's writers he remained the measure of a great king."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Chinese Tang records, his coins and the ruins of Martand and Parihasapura."
+  },
+  {
+   "label": "tradition",
+   "text": "The world conquest in Kalhana's Rajatarangini (1148–50)."
+  },
+  {
+   "label": "debated",
+   "text": "How far from Kashmir he really went; some historians accept much of it, others very little."
+  }
+ ],
+ "related": [
+  "suyya",
+  "xuanzang"
+ ],
+ "sources": [
+  {
+   "title": "Lalitaditya Muktapida (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lalitaditya_Muktapida",
+   "unverified": true
+  },
+  {
+   "title": "M. A. Stein (translator), Kalhaṇa's Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr (Constable, 1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana%27s+Rajatarangini+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Hermann Goetz, Studies in the History and Art of Kashmir and the Indian Himalaya (Harrassowitz, 1969)",
+   "url": "https://openlibrary.org/search?q=Studies+in+the+History+and+Art+of+Kashmir+Goetz",
+   "unverified": true
+  }
+ ]
+}

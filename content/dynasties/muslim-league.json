@@ -1,0 +1,141 @@
+{
+ "id": "muslim-league",
+ "kind": "group",
+ "name": "The Muslim League",
+ "names": {
+  "hi": "मुस्लिम लीग",
+  "kn": "ಮುಸ್ಲಿಂ ಲೀಗ್",
+  "ta": "முஸ்லிம் லீக்",
+  "te": "ముస్లిం లీగ్",
+  "ml": "മുസ്‌ലിം ലീഗ്"
+ },
+ "from": 1906,
+ "to": 1947,
+ "tagline": "From a club of nawabs to the party that won Pakistan",
+ "taglineTr": {
+  "hi": "नवाबों की एक संस्था से पाकिस्तान हासिल करने वाली पार्टी तक",
+  "kn": "ನವಾಬರ ಕೂಟದಿಂದ ಪಾಕಿಸ್ತಾನ ಗಳಿಸಿದ ಪಕ್ಷದವರೆಗೆ",
+  "ta": "நவாபுகளின் சங்கத்திலிருந்து பாகிஸ்தானைப் பெற்ற கட்சி வரை",
+  "te": "నవాబుల సంఘం నుంచి పాకిస్థాన్‌ను సాధించిన పార్టీ వరకు",
+  "ml": "നവാബുമാരുടെ സംഘത്തിൽനിന്ന് പാക്കിസ്ഥാൻ നേടിയ പാർട്ടിയിലേക്ക്"
+ },
+ "regions": [
+  "east",
+  "ganga",
+  "northwest"
+ ],
+ "place": "dhaka",
+ "emblem": "moon",
+ "focus": {
+  "year": 1940,
+  "zoom": 4.2
+ },
+ "summary": "The All-India Muslim League was founded at Dhaka in 1906 by landowners who feared that in a vote Muslims, a quarter of the people, would always lose. For thirty years it was small. In the seven years after 1940 it became the voice of most Muslim voters and got a country.",
+ "story": [
+  {
+   "heading": "A safe little party",
+   "when": "1906–1913",
+   "text": [
+    "It was loyal to the British and asked for seats and jobs. It got separate voters' lists in 1909. Read [[event:muslim-league-founded|how it was founded]]. When the British undid the partition of Bengal in 1911, younger men were angry and took over, among them [[person:muhammad-ali-jinnah|Jinnah]], who was also in the Congress."
+   ]
+  },
+  {
+   "heading": "Together",
+   "when": "1916–1922",
+   "text": [
+    "In 1916 League and Congress [[fs:lucknow-pact|agreed at Lucknow]] on a common plan. In the [[fs:khilafat-movement-begins|Khilafat]] years Hindus and Muslims went to jail side by side. Then the movement collapsed, riots followed, and the League shrank to a few quarrelling groups."
+   ]
+  },
+  {
+   "heading": "The shock of 1937",
+   "text": [
+    "In the elections of 1937 it won less than a quarter of the Muslim seats. The [[dynasty:congress|Congress]] formed governments without it. League speakers told of Congress rule as Hindu rule: cows, songs, schools. Historians find the stories exaggerated and the fear real."
+   ]
+  },
+  {
+   "heading": "Pakistan",
+   "when": "1940–1947",
+   "text": [
+    "On 23 March 1940 [[fs:lahore-resolution|the League at Lahore]] asked for \"independent states\" in the northwest and east. The word Pakistan is not in the text, and Jinnah left open what he meant. With the Congress in jail after 1942 he built his party: students from Aligarh, landlords of Punjab, peasants of Bengal hoping to be rid of Hindu landlords. In 1946 it won nearly nine in ten Muslim seats, though only people with some property or schooling, a minority of adults, could vote.",
+    "When talks on a loose federation failed, the League called a Direct Action Day on 16 August 1946. In Calcutta thousands were killed in four days, and killings spread to Noakhali, Bihar and Punjab. Ten months later all sides accepted [[event:independence-and-partition|Partition]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Pakistan the League soon fell apart; East Bengal voted it out in 1954. In India, where 35 million Muslims stayed, a successor has been a steady partner in Kerala's governments."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Party papers, Jinnah's letters, election figures and British records."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Jinnah wanted a separate country from the start or used the demand to bargain for a share of power in one India, as the historian Ayesha Jalal argued."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "aga-khan-iii",
+   "name": "Aga Khan III",
+   "when": "president, 1907–1913",
+   "note": "First permanent president"
+  },
+  {
+   "p": "mohammad-ali-jauhar",
+   "name": "Mohammad Ali Jauhar",
+   "when": "1910s–1920s",
+   "note": "Khilafat and unity"
+  },
+  {
+   "p": "muhammad-ali-jinnah",
+   "name": "Muhammad Ali Jinnah",
+   "when": "from 1913; president 1934–1947",
+   "note": "Made it a mass party"
+  },
+  {
+   "name": "Liaquat Ali Khan",
+   "when": "secretary, 1936–1947",
+   "note": "First prime minister of Pakistan"
+  }
+ ],
+ "members": [
+  "nawab-khwaja-salimullah",
+  "nawab-viqar-ul-mulk",
+  "nawab-mohsin-ul-mulk",
+  "syed-ameer-ali",
+  "khawaja-nazimuddin",
+  "sheikh-mujibur-rahman",
+  "syed-ahmad-khan"
+ ],
+ "events": [
+  "muslim-league-founded",
+  "independence-and-partition"
+ ],
+ "chapters": [
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "congress",
+  "british-raj",
+  "reformers"
+ ],
+ "sources": [
+  {
+   "title": "All-India Muslim League (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+   "unverified": true
+  },
+  {
+   "title": "Ayesha Jalal, The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan (Cambridge University Press, 1985)",
+   "url": "https://openlibrary.org/search?q=The+Sole+Spokesman+Jalal",
+   "unverified": true
+  },
+  {
+   "title": "Francis Robinson, Separatism among Indian Muslims (Cambridge University Press, 1974)",
+   "url": "https://openlibrary.org/search?q=Separatism+among+Indian+Muslims+Robinson",
+   "unverified": true
+  }
+ ]
+}

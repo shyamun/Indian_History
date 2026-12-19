@@ -1,0 +1,156 @@
+{
+ "id": "kushans",
+ "kind": "dynasty",
+ "name": "The Kushans",
+ "names": {
+  "hi": "कुषाण वंश",
+  "kn": "ಕುಶಾನರು",
+  "ta": "குஷாணர்கள்",
+  "te": "కుషాణులు",
+  "ml": "കുഷാനർ"
+ },
+ "from": 30,
+ "to": 375,
+ "approx": true,
+ "tagline": "Nomads who ruled the crossroads of Asia and gave the Buddha a face",
+ "taglineTr": {
+  "hi": "घुमंतू, जिन्होंने एशिया के चौराहे पर राज किया और बुद्ध को चेहरा दिया",
+  "kn": "ಏಷ್ಯಾದ ಕೂಡುದಾರಿಯನ್ನು ಆಳಿ ಬುದ್ಧನಿಗೆ ರೂಪ ಕೊಟ್ಟ ಅಲೆಮಾರಿಗಳು",
+  "ta": "ஆசியாவின் சந்திப்பை ஆண்டு, புத்தருக்கு உருவம் தந்த நாடோடிகள்",
+  "te": "ఆసియా కూడలిని పాలించి బుద్ధునికి రూపమిచ్చిన సంచారులు",
+  "ml": "ഏഷ്യയുടെ കവല ഭരിച്ച് ബുദ്ധന് മുഖം നൽകിയ നാടോടികൾ"
+ },
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "place": "peshawar",
+ "emblem": "fire",
+ "rows": [
+  "Kushan empire",
+  "Kushan empire (Mathura)",
+  "Yuezhi and early Kushans"
+ ],
+ "focus": {
+  "year": 140,
+  "zoom": 4.0
+ },
+ "summary": "The Kushans began as herders on the edge of China and ended as emperors with palaces at Mathura. Their land was where the roads from China, India, Iran and Rome met. They took what they liked from everyone, gods, letters, titles, clothes, and paid in good gold.",
+ "story": [
+  {
+   "heading": "Five clans",
+   "when": "c. 160 BCE–80 CE",
+   "text": [
+    "Chinese histories tell how the Yuezhi, beaten by the Xiongnu, trekked thousands of kilometres west and settled in Bactria under five chiefs. One, the Kushan, put down the other four and crossed the Hindu Kush. They learned writing from the Greeks, and their language, Bactrian, is the only Iranian one ever written in Greek letters."
+   ]
+  },
+  {
+   "heading": "Four kinds of king",
+   "text": [
+    "Their full title says it all: maharaja as in India, king of kings as in Iran, son of god as in China and caesar as in Rome. Near Mathura and at Surkh Kotal in Afghanistan stood shrines with statues of the royal family. The kings let satraps and local rulers govern for them, and collected tolls."
+   ]
+  },
+  {
+   "heading": "Gold, spice and silk",
+   "when": "c. 100–230 CE",
+   "text": [
+    "They melted down Roman gold and struck their own, of the same weight. Silk, indigo, pepper, ivory and horses passed through Taxila, Peshawar and Begram, where a sealed storeroom held Indian ivories, Chinese lacquer and glass from Alexandria side by side."
+   ]
+  },
+  {
+   "heading": "A face for the Buddha",
+   "text": [
+    "In earlier art the Buddha is only hinted at, by a footprint, a tree, an empty seat. Under the Kushans sculptors began to show him as a man: in Gandhara like a young Greek god in a robe, in Mathura broad, smiling and Indian. Hindu and Jain images took shape in the same workshops. Monks from Kushan lands carried the new Buddhism to China. Read [[event:kanishka|about Kanishka's time]]."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "c. 230–375",
+   "text": [
+    "The Sasanians of Iran took the west, small kings and republics the Ganga plain, the [[dynasty:guptas|Guptas]] the rest. The last Kushans, in the Punjab, sent presents to Samudragupta."
+   ]
+  }
+ ],
+ "legacy": [
+  "The long coat and trousers that kings wear in north Indian art for centuries came with them. Without the peace of their roads, Buddhism might never have become a religion of East Asia."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Coins, the Rabatak inscription found in 1993, statues from Mathura and Chinese histories."
+  },
+  {
+   "label": "debated",
+   "text": "The date of Kanishka, on which all other dates hang."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Kujula Kadphises",
+   "when": "c. 30–80 CE",
+   "note": "United the five Yuezhi clans"
+  },
+  {
+   "name": "Vima Taktu",
+   "when": "c. 80–95 CE",
+   "note": "\"The great saviour\" of the nameless coins"
+  },
+  {
+   "p": "vima-kadphises",
+   "name": "Vima Kadphises",
+   "when": "c. 95–127 CE",
+   "note": "First Indian gold coins in quantity; Shiva on them"
+  },
+  {
+   "p": "kanishka",
+   "name": "Kanishka",
+   "when": "from c. 127 CE",
+   "note": "Empire from the Oxus to the Ganga"
+  },
+  {
+   "name": "Huvishka",
+   "when": "c. 150–190 CE",
+   "note": "A long and peaceful reign"
+  },
+  {
+   "name": "Vasudeva I",
+   "when": "c. 190–230 CE",
+   "note": "An Indian name; the empire shrinks"
+  }
+ ],
+ "members": [
+  "ashvaghosha",
+  "lokakshema",
+  "bala"
+ ],
+ "events": [
+  "kanishka",
+  "shaka-era"
+ ],
+ "chapters": [
+  "ch02"
+ ],
+ "related": [
+  "indo-greeks",
+  "shakas",
+  "guptas",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Kushan Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kushan_Empire",
+   "unverified": true
+  },
+  {
+   "title": "John M. Rosenfield, The Dynastic Arts of the Kushans (University of California Press, 1967)",
+   "url": "https://openlibrary.org/search?q=The+Dynastic+Arts+of+the+Kushans+Rosenfield",
+   "unverified": true
+  },
+  {
+   "title": "Craig Benjamin, Empires of Ancient Eurasia: The First Silk Roads Era (Cambridge University Press, 2018)",
+   "url": "https://openlibrary.org/search?q=Empires+of+Ancient+Eurasia+The+First+Silk+Roads+Era",
+   "unverified": true
+  }
+ ]
+}

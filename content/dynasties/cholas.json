@@ -1,0 +1,202 @@
+{
+ "id": "cholas",
+ "kind": "dynasty",
+ "name": "The Cholas",
+ "names": {
+  "hi": "चोल वंश",
+  "kn": "ಚೋಳರು",
+  "ta": "சோழர்கள்",
+  "te": "చోళులు",
+  "ml": "ചോളർ"
+ },
+ "from": 848,
+ "to": 1279,
+ "tagline": "The delta kingdom that became an empire of land, sea and bronze",
+ "taglineTr": {
+  "hi": "नदी-मुहाने का वह राज्य जो धरती, समुद्र और काँसे का साम्राज्य बना",
+  "kn": "ನದೀಮುಖಜ ಭೂಮಿಯ ರಾಜ್ಯ, ನೆಲ, ಕಡಲು ಮತ್ತು ಕಂಚಿನ ಸಾಮ್ರಾಜ್ಯವಾಯಿತು",
+  "ta": "நிலமும் கடலும் வெண்கலமும் ஆண்ட காவிரிப்படுகைப் பேரரசு",
+  "te": "భూమి, సముద్రం, కంచు సామ్రాజ్యంగా ఎదిగిన డెల్టా రాజ్యం",
+  "ml": "കരയും കടലും വെങ്കലവും ഭരിച്ച സാമ്രാജ്യമായി വളർന്ന ഡെൽറ്റാ രാജ്യം"
+ },
+ "regions": [
+  "south",
+  "deccan",
+  "lanka",
+  "seasia"
+ ],
+ "place": "thanjavur",
+ "emblem": "tiger",
+ "rows": [
+  "Chola empire",
+  "Chola rule (north)"
+ ],
+ "focus": {
+  "year": 1025,
+  "zoom": 4.4
+ },
+ "summary": "The medieval Cholas rose in the rice fields of the Kaveri and stayed on top of the south for more than two hundred years. They had the best kept records of any Indian dynasty before the Mughals, cut into temple walls, and the only navy that crossed the Bay of Bengal in force.",
+ "story": [
+  {
+   "heading": "Back from the dark",
+   "when": "c. 848–985",
+   "text": [
+    "After centuries in the shadow of others they took Thanjavur around 848, as vassals of the [[dynasty:pallavas|Pallavas]], whom they then swallowed. A hundred years of growth ended at [[event:battle-of-takkolam|Takkolam]] in 949, where the Rashtrakutas killed the crown prince on his elephant. It took two generations to recover."
+   ]
+  },
+  {
+   "heading": "How it worked",
+   "when": "985–1120",
+   "text": [
+    "The core was the delta, with its canals and two or three harvests. Land was measured again and again, to fractions of an inch. Villages of farmers had their assembly, the ur; Brahmin villages had the sabha. At Uttaramerur the rules are carved on the wall: names of candidates, who must own land, know the Veda and be between thirty-five and seventy, were written on palm leaves, and a child drew them from a pot. Those who had not shown their accounts could not stand again.",
+    "The king's officers watched, collected and judged above this. War paid for much of it, and the armies, says even their own poetry, left fire behind them in Karnataka and Lanka."
+   ]
+  },
+  {
+   "heading": "Temple as town",
+   "text": [
+    "The big temples were landlords, banks, employers, hospitals, granaries and stages. Every gift, a lamp, ninety sheep for its ghee, a song, was recorded in stone. Bronze casters of the delta, working in wax and metal, gave Shiva as lord of the dance the form the whole world knows."
+   ]
+  },
+  {
+   "heading": "The sea",
+   "when": "c. 990–1120",
+   "text": [
+    "Merchant guilds such as the Five Hundred of Ayyavole sailed to Sumatra and China with cotton, pepper and horses. Kings sent embassies to the Song emperor and, around 1025, a war fleet against Srivijaya. Read [[event:chola-raid-on-srivijaya|about the raid]]. Guild inscriptions in Tamil have been found in Sumatra, Thailand and China."
+   ]
+  },
+  {
+   "heading": "Slow sunset",
+   "when": "1120–1279",
+   "text": [
+    "Lanka freed itself in 1070. Local lords grew strong, and [[dynasty:hoysalas|Hoysalas]] had to rescue one Chola king from the prison of his own vassal. In 1279 the [[dynasty:pandyas|Pandyas]] took the rest."
+   ]
+  }
+ ],
+ "legacy": [
+  "Three Chola temples are World Heritage monuments in daily use. In 2023 a Chola-style sceptre was placed in India's new parliament building, and people argued about what it meant."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "More than ten thousand inscriptions, copper plates, bronzes, temples and Chinese and Sri Lankan records."
+  },
+  {
+   "label": "debated",
+   "text": "How centralised the state was: an empire with a bureaucracy, or a holy centre surrounded by self-governing peasant regions."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "vijayalaya-chola",
+   "name": "Vijayalaya",
+   "when": "c. 848–871",
+   "note": "Took Thanjavur"
+  },
+  {
+   "p": "aditya-i",
+   "name": "Aditya I",
+   "when": "c. 871–907",
+   "note": "Ended the Pallavas"
+  },
+  {
+   "p": "parantaka-i",
+   "name": "Parantaka I",
+   "when": "907–955",
+   "note": "Took Madurai; beaten at Takkolam"
+  },
+  {
+   "p": "uttama-chola",
+   "name": "Uttama Chola",
+   "when": "c. 970–985",
+   "note": "Uncle for whom Rajaraja waited"
+  },
+  {
+   "p": "rajaraja-i",
+   "name": "Rajaraja I",
+   "when": "985–1014",
+   "note": "Built the empire and the great temple"
+  },
+  {
+   "p": "rajendra-i",
+   "name": "Rajendra I",
+   "when": "1014–1044",
+   "note": "To the Ganga and across the sea"
+  },
+  {
+   "p": "virarajendra",
+   "name": "Virarajendra",
+   "when": "1063–1070",
+   "note": "Fought the Chalukyas five times"
+  },
+  {
+   "p": "kulottunga-i",
+   "name": "Kulottunga I",
+   "when": "1070–1122",
+   "note": "Joined the Chola and Vengi crowns; abolished tolls"
+  },
+  {
+   "name": "Rajaraja II",
+   "when": "c. 1150–1173",
+   "note": "Temple of Darasuram"
+  },
+  {
+   "name": "Kulottunga III",
+   "when": "1178–1218",
+   "note": "The last great king"
+  },
+  {
+   "name": "Rajendra III",
+   "when": "to 1279",
+   "note": "The end"
+  }
+ ],
+ "members": [
+  "kundavai",
+  "rajaditya",
+  "kunjara-mallan-raja-raja-perunthachan"
+ ],
+ "events": [
+  "vijayalaya-takes-thanjavur",
+  "battle-of-takkolam",
+  "rajaraja-becomes-king",
+  "brihadishvara-temple",
+  "chola-raid-on-srivijaya",
+  "vijayabahu-ends-chola-rule-in-lanka"
+ ],
+ "chapters": [
+  "ch05",
+  "ch06",
+  "ch07"
+ ],
+ "related": [
+  "tamil-kings",
+  "pallavas",
+  "pandyas",
+  "chalukyas",
+  "kings-of-lanka",
+  "hoysalas"
+ ],
+ "sources": [
+  {
+   "title": "Chola Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chola_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Great Living Chola Temples (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/250/",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras, 1935; second edition 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Y. Subbarayalu, South India under the Cholas (Oxford University Press, 2012)",
+   "url": "https://openlibrary.org/search?q=South+India+under+the+Cholas+Subbarayalu",
+   "unverified": true
+  }
+ ]
+}

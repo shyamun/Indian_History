@@ -1,0 +1,159 @@
+{
+ "id": "house-of-thanesar",
+ "kind": "dynasty",
+ "name": "The houses of Thanesar and Kannauj",
+ "names": {
+  "hi": "थानेसर और कन्नौज के राजघराने",
+  "kn": "ಥಾನೇಸರ ಮತ್ತು ಕನೌಜಿನ ರಾಜಮನೆತನಗಳು",
+  "ta": "தானேசர், கன்னோசி அரச குடும்பங்கள்",
+  "te": "థానేసర్, కనౌజ్ రాజవంశాలు",
+  "ml": "ഥാനേസറിലെയും കനൗജിലെയും രാജവംശങ്ങൾ"
+ },
+ "from": 550,
+ "to": 740,
+ "approx": true,
+ "tagline": "Pushyabhutis and Maukharis: two families, one marriage and the empire of Harsha",
+ "taglineTr": {
+  "hi": "पुष्यभूति और मौखरि: दो घराने, एक विवाह और हर्ष का साम्राज्य",
+  "kn": "ಪುಷ್ಯಭೂತಿಗಳು ಮತ್ತು ಮೌಖರಿಗಳು: ಎರಡು ಮನೆತನ, ಒಂದು ಮದುವೆ, ಹರ್ಷನ ಸಾಮ್ರಾಜ್ಯ",
+  "ta": "புஷ்யபூதிகள், மௌகரிகள்: இரண்டு குடும்பங்கள், ஒரு திருமணம், ஹர்ஷரின் பேரரசு",
+  "te": "పుష్యభూతులు, మౌఖరులు: రెండు కుటుంబాలు, ఒక పెళ్లి, హర్షుని సామ్రాజ్యం",
+  "ml": "പുഷ്യഭൂതികളും മൗഖരികളും: രണ്ടു കുടുംബങ്ങൾ, ഒരു വിവാഹം, ഹർഷന്റെ സാമ്രാജ്യം"
+ },
+ "regions": [
+  "ganga",
+  "northwest",
+  "east"
+ ],
+ "place": "kannauj",
+ "emblem": "book",
+ "rows": [
+  "Maukharis and Later Guptas",
+  "Harsha's empire",
+  "Yashovarman of Kannauj",
+  "Gauda kingdom (Shashanka)"
+ ],
+ "focus": {
+  "year": 620,
+  "zoom": 4.6
+ },
+ "summary": "When the Guptas fell, the centre of the north moved west, from Pataliputra to Kannauj and Thanesar near the road from the passes. Two families there joined hands through a marriage, lost two kings in a year and left everything to a boy of sixteen.",
+ "story": [
+  {
+   "heading": "After the Guptas",
+   "when": "c. 550–600",
+   "text": [
+    "Former vassals shared the Ganga plain. The Maukharis held Kannauj and fought the so-called Later Guptas of Malwa and Magadha. Near Delhi the Pushyabhutis of Thanesar, sun worshippers, grew by fighting the [[dynasty:hunas|Hunas]]. [[person:shashanka|Shashanka]] made Gauda, in Bengal, a kingdom for the first time."
+   ]
+  },
+  {
+   "heading": "A marriage and two murders",
+   "when": "c. 600–606",
+   "text": [
+    "Prabhakaravardhana gave his daughter [[person:rajyashri|Rajyashri]] to the Maukhari king. The other two powers attacked at once. The bridegroom was killed, the bride locked up, and her elder brother, who came to free her, murdered at a meeting. Read [[event:harsha-comes-to-power|how Harsha came to power]]."
+   ]
+  },
+  {
+   "heading": "One court, two crowns",
+   "when": "606–647",
+   "text": [
+    "Harsha never had an easy title to Kannauj; he seems to have governed it at first in his sister's name, and she sat beside him in council. He moved his court there. It became the city whose possession made a king an emperor, an idea for which three dynasties would bleed for two hundred years. The state was lighter than the Guptas' had been: the king toured without rest, paid officers with land and left the edges to allies such as [[person:bhaskaravarman|Bhaskaravarman]] of Assam.",
+    "Read of the man himself, his plays, his quarrels and his gifts, in [[person:harsha|Harsha's story]], and of his guest in [[person:xuanzang|Xuanzang's]]."
+   ]
+  },
+  {
+   "heading": "No heir",
+   "when": "647–740",
+   "text": [
+    "He left no son. A minister took the throne, attacked a Chinese embassy and was carried off to China. Seventy years later Yashovarman shone for a moment; Bhavabhuti, the greatest playwright after Kalidasa, was at his court. [[person:lalitaditya-muktapida|Lalitaditya of Kashmir]] defeated him."
+   ]
+  }
+ ],
+ "legacy": [
+  "The pattern stayed until the sultans: many royal houses, one prize city, and no lasting empire in the north."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Bana's Harshacharita, Xuanzang, seals from Nalanda, copper plates signed by Harsha."
+  },
+  {
+   "label": "debated",
+   "text": "Shashanka's guilt; our only witnesses were on the other side."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Ishanavarman Maukhari",
+   "when": "c. 550",
+   "note": "First great king of the Maukharis"
+  },
+  {
+   "name": "Prabhakaravardhana",
+   "when": "c. 580–605",
+   "note": "Thanesar; held off the Hunas"
+  },
+  {
+   "p": "rajyavardhana",
+   "name": "Rajyavardhana",
+   "when": "c. 605–606",
+   "note": "Killed by Shashanka, says Bana"
+  },
+  {
+   "p": "shashanka",
+   "name": "Shashanka",
+   "when": "c. 590–626",
+   "note": "Their rival in Bengal"
+  },
+  {
+   "p": "harsha",
+   "name": "Harsha",
+   "when": "606–647",
+   "note": "Ruled from Kannauj over the north"
+  },
+  {
+   "name": "Yashovarman",
+   "when": "c. 725–740",
+   "note": "Last bright king of Kannauj"
+  }
+ ],
+ "members": [
+  "rajyashri",
+  "banabhatta",
+  "xuanzang",
+  "bhaskaravarman"
+ ],
+ "events": [
+  "harsha-comes-to-power",
+  "xuanzang-in-india",
+  "pulakeshin-stops-harsha"
+ ],
+ "chapters": [
+  "ch03",
+  "ch04"
+ ],
+ "related": [
+  "guptas",
+  "hunas",
+  "chalukyas",
+  "pratiharas",
+  "palas-and-senas"
+ ],
+ "sources": [
+  {
+   "title": "Pushyabhuti dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "D. Devahuti, Harsha: A Political Study (Clarendon Press, 1970; third edition Oxford University Press, 1998)",
+   "url": "https://openlibrary.org/search?q=Harsha+A+Political+Study+Devahuti",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The World of the Skandapurāṇa (Brill, 2014)",
+   "url": "https://openlibrary.org/search?q=The+World+of+the+Skandapurana+Bakker",
+   "unverified": true
+  }
+ ]
+}

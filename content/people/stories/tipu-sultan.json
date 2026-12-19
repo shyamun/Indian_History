@@ -1,0 +1,81 @@
+{
+ "id": "tipu-sultan",
+ "name": "Tipu Sultan",
+ "tagline": "The Tiger of Mysore, who died sword in hand at his own gate",
+ "life": "1751–1799",
+ "summary": "Tipu fought the East India Company for seventeen years and was the only major Indian ruler to fall in battle against it. He also introduced silk farming, new coins, a new calendar and state factories. In Karnataka and Kerala he is still both admired and resented, with reasons on each side.",
+ "story": [
+  {
+   "heading": "The heir",
+   "when": "1751–1782",
+   "text": [
+    "Son of [[person:hyder-ali|Hyder Ali]], he had good teachers and commanded troops at seventeen. French officers trained his infantry. In the second war he beat Colonel Braithwaite near Thanjavur, then heard that his father was dead and hurried back to secure the throne."
+   ]
+  },
+  {
+   "heading": "A state in a hurry",
+   "when": "1782–1790",
+   "text": [
+    "He made peace at Mangalore in 1784 as an equal. Then he set to work. He brought silkworms from Bengal and Muscat, dug the foundations of a dam on the Kaveri where one stands today, set up arsenals, opened trading posts as far as Oman, sent embassies to Istanbul and Paris, and renamed measures, months and towns. Farmers who planted new land got advances and tax relief. His rockets, iron tubes tied to swords, were later copied by the British."
+   ]
+  },
+  {
+   "heading": "Conquest and cruelty",
+   "when": "1783–1790",
+   "text": [
+    "In Coorg and Malabar he met revolts with mass deportations and forced conversions; tens of thousands were marched to Srirangapatna, among them the Catholics of Mangalore. Temples in rebel country were destroyed. Inside Mysore he kept paying temples, had Hindu ministers such as [[person:purnaiah|Purnaiah]], and when Maratha raiders plundered the monastery of Sringeri in 1791 he wrote respectful letters in Kannada to its head and sent money to restore the image."
+   ]
+  },
+  {
+   "heading": "Two sons as hostages",
+   "when": "1790–1792",
+   "text": [
+    "In the third war the company joined with the Nizam and the Marathas. Tipu lost half his kingdom, owed three crore rupees and had to hand over two young sons until it was paid."
+   ]
+  },
+  {
+   "heading": "The last stand",
+   "when": "4 May 1799",
+   "text": [
+    "He looked for help from France; Napoleon in Egypt wrote to him, but the letter never arrived. Governor-General [[person:richard-wellesley|Wellesley]] used the contact as a reason for war. On 4 May 1799 British troops stormed Srirangapatna at midday. Tipu ran from his meal to the wall, was wounded several times, refused to be taken and was shot by a soldier who wanted his jewelled belt. He had liked to say that a day as a tiger is better than a lifetime as a sheep. Read [[event:fall-of-srirangapatna|the fall of Srirangapatna]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Wodeyar family was put back on the throne. His mechanical tiger eating a red-coated soldier is in a museum in London. State celebrations of his birthday in Karnataka were begun in 2015 and stopped in 2019. Read on in [[dynasty:mysore|the story of Mysore]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own letters, orders and a book of dreams, and the records of the company, which wanted to paint him black."
+  },
+  {
+   "label": "debated",
+   "text": "The number of people deported and converted, and whether religion or rebellion was the main reason."
+  }
+ ],
+ "related": [
+  "hyder-ali",
+  "purnaiah",
+  "arthur-wellesley",
+  "richard-wellesley",
+  "nizam-ali-khan"
+ ],
+ "sources": [
+  {
+   "title": "Tipu Sultan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tipu_Sultan",
+   "unverified": true
+  },
+  {
+   "title": "Mohibbul Hasan, History of Tipu Sultan (Bibliophile, 1951; second edition 1971)",
+   "url": "https://openlibrary.org/search?q=History+of+Tipu+Sultan+Mohibbul+Hasan",
+   "unverified": true
+  },
+  {
+   "title": "Kate Brittlebank, Tipu Sultan's Search for Legitimacy (Oxford University Press, 1997)",
+   "url": "https://openlibrary.org/search?q=Tipu+Sultan%27s+Search+for+Legitimacy+Brittlebank",
+   "unverified": true
+  }
+ ]
+}

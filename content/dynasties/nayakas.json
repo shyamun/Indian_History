@@ -1,0 +1,147 @@
+{
+ "id": "nayakas",
+ "kind": "dynasty",
+ "name": "The Nayakas of the south",
+ "names": {
+  "hi": "दक्षिण के नायक",
+  "kn": "ದಕ್ಷಿಣದ ನಾಯಕರು",
+  "ta": "மதுரை, தஞ்சை நாயக்கர்கள்",
+  "te": "దక్షిణాది నాయకులు",
+  "ml": "തെക്കിലെ നായക്കന്മാർ"
+ },
+ "from": 1529,
+ "to": 1736,
+ "tagline": "Telugu captains who became kings of Madurai and Thanjavur",
+ "taglineTr": {
+  "hi": "तेलुगु सेनानायक, जो मदुरै और तंजावुर के राजा बने",
+  "kn": "ಮಧುರೈ, ತಂಜಾವೂರಿನ ಅರಸರಾದ ತೆಲುಗು ಸೇನಾನಾಯಕರು",
+  "ta": "மதுரை, தஞ்சாவூர் மன்னர்களான தெலுங்குத் தளபதிகள்",
+  "te": "మదురై, తంజావూరు రాజులైన తెలుగు సేనానులు",
+  "ml": "മധുരയിലെയും തഞ്ചാവൂരിലെയും രാജാക്കന്മാരായ തെലുങ്കു സേനാനായകർ"
+ },
+ "regions": [
+  "south"
+ ],
+ "place": "madurai",
+ "emblem": "temple",
+ "rows": [
+  "Nayakas of Madurai",
+  "Nayakas of Thanjavur"
+ ],
+ "focus": {
+  "year": 1640,
+  "zoom": 6.0
+ },
+ "summary": "Sent south as governors by the kings of Vijayanagara, these Telugu families stayed as rulers when the empire shrank. They never claimed old royal blood. They turned pleasure, food, music and giving into a style of kingship, and gave the Tamil country its tallest temple towers.",
+ "story": [
+  {
+   "heading": "From governor to king",
+   "when": "1529–1600",
+   "text": [
+    "[[person:krishnadevaraya|Krishnadevaraya]]'s officer Viswanatha got Madurai. The story says he took it from his own rebellious father. He and his minister Ariyanatha divided the land among seventy-two chiefs, the palaiyakkarar, each with a fort, a bastion of Madurai's wall to defend and soldiers to bring. Two centuries later the British would spend years fighting the descendants of these \"Poligars\". After [[event:battle-of-talikota|Talikota]] the Nayakas paid the old dynasty in respect rather than money."
+   ]
+  },
+  {
+   "heading": "A court on stage",
+   "when": "c. 1600–1660",
+   "text": [
+    "In Thanjavur Raghunatha wrote Telugu poems and tuned the veena to the form it still has. Women such as Ramabhadramba and Madhuravani were scholars and court poets. Plays about the king's loves and feasts were performed before the king himself. He rented a fishing village to the Danes: Tranquebar.",
+    "In Madurai Tirumala built a palace with giant round pillars, mixed from Tamil, Persian and Portuguese ideas. He moved a village festival so that the wedding of the goddess [[dynasty:pandyas|Meenakshi]] and the journey of Vishnu fell together, and reconciled followers of two gods in one fair that now draws a million people. The towers of the Meenakshi temple, crowded with painted figures, and the thousand-pillared halls are mostly of his time."
+   ]
+  },
+  {
+   "heading": "War of noses, peace of a queen",
+   "when": "1656–1706",
+   "text": [
+    "In a brutal war with Mysore both armies cut off the noses of prisoners. In 1673 Madurai took Thanjavur because its old king would not give his daughter. Two years later it fell to a half-brother of Shivaji, whose [[dynasty:marathas|Maratha]] line ruled there until 1855.",
+    "Rani Mangammal, regent for her grandson, preferred to pay and talk. She built the highway from Madurai to Kanyakumari, shady trees and inns, and let Jesuits preach."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "1736",
+   "text": [
+    "The last queen, Meenakshi, trusted an oath that Chanda Sahib of Arcot swore on the Quran; it is said that only a brick was under the cloth. She lost the kingdom, and soon her life."
+   ]
+  }
+ ],
+ "legacy": [
+  "Much of what visitors see as \"Dravidian\" temple art is Nayaka art, and Carnatic concerts still sing in the Nayakas' Telugu."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Temple inscriptions, palace plays, Jesuit letters and chronicles."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the oath and the brick."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Viswanatha Nayaka",
+   "when": "Madurai, 1529–1564",
+   "note": "Founder; divided the land among 72 forts"
+  },
+  {
+   "name": "Raghunatha Nayaka",
+   "when": "Thanjavur, 1600–1634",
+   "note": "Poet, musician, general"
+  },
+  {
+   "name": "Tirumala Nayaka",
+   "when": "Madurai, 1623–1659",
+   "note": "The great palace and the festival of Chithirai"
+  },
+  {
+   "name": "Vijayaraghava Nayaka",
+   "when": "Thanjavur, 1634–1673",
+   "note": "Died sword in hand at over seventy"
+  },
+  {
+   "name": "Mangammal",
+   "when": "Madurai, regent 1689–1706",
+   "note": "Roads, inns and peace"
+  },
+  {
+   "name": "Meenakshi",
+   "when": "Madurai, 1731–1736",
+   "note": "Last queen; betrayed"
+  }
+ ],
+ "members": [
+  "krishnadevaraya",
+  "velu-nachiyar"
+ ],
+ "events": [
+  "battle-of-talikota"
+ ],
+ "chapters": [
+  "ch08",
+  "ch09"
+ ],
+ "related": [
+  "vijayanagara",
+  "pandyas",
+  "marathas",
+  "european-companies"
+ ],
+ "sources": [
+  {
+   "title": "Madurai Nayak dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Velcheru Narayana Rao, David Shulman and Sanjay Subrahmanyam, Symbols of Substance: Court and State in Nayaka Period Tamilnadu (Oxford University Press, 1992)",
+   "url": "https://openlibrary.org/search?q=Symbols+of+Substance+Nayaka+Period+Tamilnadu",
+   "unverified": true
+  },
+  {
+   "title": "R. Sathyanatha Aiyar, History of the Nayaks of Madura (Oxford University Press, 1924)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Nayaks+of+Madura+Sathyanatha+Aiyar",
+   "unverified": true
+  }
+ ]
+}

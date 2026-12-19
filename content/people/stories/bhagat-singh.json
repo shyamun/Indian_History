@@ -1,0 +1,83 @@
+{
+ "id": "bhagat-singh",
+ "name": "Bhagat Singh",
+ "tagline": "The student from Lahore who read until the hangman came",
+ "life": "1907–1931",
+ "summary": "Bhagat Singh was twenty-three when he was hanged. In two years he had shot a policeman, thrown a bomb that was meant to hurt no one, starved himself for prisoners' rights and turned a courtroom into a stage. He wanted not only a free India but a socialist one, and said so in clear, sharp prose.",
+ "story": [
+  {
+   "heading": "A family of rebels",
+   "when": "1907–1923",
+   "text": [
+    "He was born at Banga, now in Pakistani Punjab; his uncle [[person:ajit-singh|Ajit Singh]] was in exile for leading the farmers' protests of 1907. At twelve, the family says, he brought home a bottle of earth from [[event:jallianwala-bagh|Jallianwala Bagh]]. When his parents wanted him to marry, he ran away to Kanpur, leaving a note that his life was already given."
+   ]
+  },
+  {
+   "heading": "Saunders",
+   "when": "1924–1928",
+   "text": [
+    "He read all he could find on Ireland, Russia and Italy, wrote for Punjabi, Urdu and Hindi papers and helped found the [[fs:hsra-founded|Hindustan Socialist Republican Association]]. In October 1928 the police beat [[person:lala-lajpat-rai|Lala Lajpat Rai]] during a protest, and he died soon after. On 17 December Bhagat Singh and [[person:shivaram-rajguru|Rajguru]] shot the young officer J. P. Saunders in Lahore; they had been waiting for his superior. Chandrashekhar Azad killed an Indian constable who ran after them. Bhagat Singh cut his hair and beard and left by train dressed as a rich man, with Durga Devi, a comrade's wife, and her child. Read [[fs:saunders-killing|about the killing]]."
+   ]
+  },
+  {
+   "heading": "To make the deaf hear",
+   "when": "8 April 1929",
+   "text": [
+    "With [[person:batukeshwar-dutt|Batukeshwar Dutt]] he threw two weak bombs onto empty benches of the Central Assembly in Delhi, scattered leaflets and waited to be arrested. \"Inquilab zindabad\", long live the revolution, they called. The court was to be their loudspeaker. Read [[fs:assembly-bomb-1929|the Assembly bomb]]."
+   ]
+  },
+  {
+   "heading": "Hunger",
+   "when": "1929–1930",
+   "text": [
+    "In jail they fasted for the rights of political prisoners: decent food, books, newspapers. [[person:jatindra-nath-das|Jatin Das]] died on the sixty-third day. Bhagat Singh held out for 116 days. He filled a notebook with Marx, Tagore, Mill and Omar Khayyam, and wrote Why I Am an Atheist: it would be easier to die believing in heaven, he says, but he would not fool himself."
+   ]
+  },
+  {
+   "heading": "23 March 1931",
+   "text": [
+    "A special tribunal, sitting without the accused, sentenced him, Rajguru and [[person:sukhdev-thapar|Sukhdev]] to death. Gandhi asked the Viceroy to spare them, too gently in the eyes of many. They were hanged at Lahore eleven hours early, in the evening. He was reading a life of Lenin and asked for a moment to finish the page. Read [[fs:bhagat-singh-execution|the execution]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Every party likes his picture; fewer quote his essays on communal hatred, caste and religion. In Lahore, citizens have for years asked to name the square where the gallows stood after him. Read on in [[dynasty:revolutionaries|the revolutionaries]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His articles, letters, jail notebook and the trial records."
+  },
+  {
+   "label": "debated",
+   "text": "How much Gandhi could have done to save him, and whether he would have moved further toward mass politics, as his last letters suggest."
+  }
+ ],
+ "related": [
+  "ajit-singh",
+  "chandrashekhar-azad",
+  "shivaram-rajguru",
+  "sukhdev-thapar",
+  "batukeshwar-dutt",
+  "jatindra-nath-das",
+  "lala-lajpat-rai",
+  "udham-singh"
+ ],
+ "sources": [
+  {
+   "title": "Bhagat Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+   "unverified": true
+  },
+  {
+   "title": "Chaman Lal (editor), The Bhagat Singh Reader (HarperCollins India, 2019)",
+   "url": "https://openlibrary.org/search?q=The+Bhagat+Singh+Reader+Chaman+Lal",
+   "unverified": true
+  },
+  {
+   "title": "Kama Maclean, A Revolutionary History of Interwar India (Hurst, 2015)",
+   "url": "https://openlibrary.org/search?q=A+Revolutionary+History+of+Interwar+India+Maclean",
+   "unverified": true
+  }
+ ]
+}

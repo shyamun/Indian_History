@@ -1,0 +1,125 @@
+{
+ "id": "bhakti-saints",
+ "kind": "group",
+ "name": "The bhakti saints",
+ "names": {
+  "hi": "भक्ति संत",
+  "kn": "ಭಕ್ತಿ ಸಂತರು",
+  "ta": "பக்தி இயக்க அடியார்கள்",
+  "te": "భక్తి సాధువులు",
+  "ml": "ഭക്തി പ്രസ്ഥാനത്തിലെ സന്തുക്കൾ"
+ },
+ "from": 600,
+ "to": 1700,
+ "approx": true,
+ "tagline": "Weavers, cobblers, queens and Brahmins who spoke to God in their mother tongue",
+ "taglineTr": {
+  "hi": "जुलाहे, मोची, रानियाँ और ब्राह्मण, जो अपनी मातृभाषा में ईश्वर से बोले",
+  "kn": "ತಾಯ್ನುಡಿಯಲ್ಲೇ ದೇವರೊಂದಿಗೆ ಮಾತನಾಡಿದ ನೇಕಾರರು, ಚಮ್ಮಾರರು, ರಾಣಿಯರು, ಬ್ರಾಹ್ಮಣರು",
+  "ta": "தாய்மொழியில் இறைவனோடு பேசிய நெசவாளர், செருப்புத் தைப்பவர், அரசியர், அந்தணர்",
+  "te": "మాతృభాషలోనే దేవుడితో మాట్లాడిన నేతపనివారు, చెప్పులు కుట్టేవారు, రాణులు, బ్రాహ్మణులు",
+  "ml": "മാതൃഭാഷയിൽ ദൈവത്തോടു സംസാരിച്ച നെയ്ത്തുകാരും ചെരുപ്പുകുത്തികളും രാജ്ഞിമാരും ബ്രാഹ്മണരും"
+ },
+ "regions": [
+  "south",
+  "deccan",
+  "ganga",
+  "west",
+  "northwest",
+  "east"
+ ],
+ "emblem": "veena",
+ "focus": {
+  "year": 1500,
+  "zoom": 4.2
+ },
+ "summary": "Bhakti means love and sharing. For a thousand years men and women of every caste sang that God can be reached without Sanskrit, priests or wealth. They were not one movement with a plan; they were many voices in many languages, and they changed how India prays, sings and speaks.",
+ "story": [
+  {
+   "heading": "Tamil country",
+   "when": "c. 600–900",
+   "text": [
+    "It began in the south, in the time of the [[dynasty:pallavas|Pallavas]]. Sixty-three Nayanars sang to Shiva, twelve Alvars to Vishnu. They walked from shrine to shrine, and the places they sang of became the great temples. Among them were a hunter, a potter, the woman Karaikkal Ammaiyar, who asked Shiva to make her ugly, and Andal, a girl who would marry no one but Vishnu. They sang against Jains and Buddhists, sometimes bitterly. Later, Brahmin teachers such as [[person:ramanuja|Ramanuja]] gave their songs a place beside the Veda."
+   ]
+  },
+  {
+   "heading": "Karnataka and Maharashtra",
+   "when": "c. 1150–1650",
+   "text": [
+    "[[person:basavanna|Basavanna]] and the Sharanas threw out temple, priest and caste together. In Maharashtra young Jnaneshwar, whose family had been made outcaste, retold the Gita in Marathi in 1290; after him came Namdev the tailor, Chokhamela the Mahar, who had to stand outside the temple, his wife Soyrabai, Eknath, and Tukaram the bankrupt grocer, whose songs millions sing every summer on the walk to Pandharpur."
+   ]
+  },
+  {
+   "heading": "The north",
+   "when": "c. 1400–1650",
+   "text": [
+    "\"Bhakti was born in the Dravida land, Ramananda brought it north, Kabir spread it over seven islands and nine continents\", says a verse. [[person:kabir|Kabir]] the weaver, Ravidas the leather worker and [[person:guru-nanak|Nanak]] sang of one God without form and laughed at caste. [[person:tulsidas|Tulsidas]], Surdas and [[person:mirabai|Mirabai]] loved Rama or Krishna in form and story. In Bengal and Odisha Chaitanya danced in the streets, and in Assam Shankardev founded halls of prayer where all could sit."
+   ]
+  },
+  {
+   "heading": "What changed, and what did not",
+   "text": [
+    "Kannada, Marathi, Hindi, Bengali, Assamese and Punjabi owe much of their first great literature to these singers. They gave the poor dignity and some of them leaders. But caste did not fall. Followers became new sects and castes, Brahmins often wrote the saints' lives, and rebels were turned into mild, pious pictures."
+   ]
+  }
+ ],
+ "legacy": [
+  "Their verses are in the scripture of the [[dynasty:sikhs|Sikhs]], in Gandhi's prayers, in Ambedkar's books and in film songs. Millions who cannot read a page of history know them by heart."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The poems, handed down by singing and written down later, and inscriptions about temple services."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of the saints' life stories."
+  },
+  {
+   "label": "debated",
+   "text": "Whether one should speak of a single \"bhakti movement\" at all; the idea took its present form only in the twentieth century."
+  }
+ ],
+ "members": [
+  "appar",
+  "ramanuja",
+  "basavanna",
+  "akka-mahadevi",
+  "kabir",
+  "guru-nanak",
+  "mirabai",
+  "tulsidas",
+  "adi-shankara",
+  "vidyaranya"
+ ],
+ "chapters": [
+  "ch04",
+  "ch05",
+  "ch06",
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "sufis",
+  "sikhs",
+  "pallavas",
+  "dalit-movement"
+ ],
+ "sources": [
+  {
+   "title": "Bhakti movement (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhakti_movement",
+   "unverified": true
+  },
+  {
+   "title": "John Stratton Hawley, A Storm of Songs: India and the Idea of the Bhakti Movement (Harvard University Press, 2015)",
+   "url": "https://openlibrary.org/search?q=A+Storm+of+Songs+Hawley",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Ramanujan, Hymns for the Drowning: Poems for Viṣṇu by Nammāḻvār (Princeton University Press, 1981)",
+   "url": "https://openlibrary.org/search?q=Hymns+for+the+Drowning+Ramanujan",
+   "unverified": true
+  }
+ ]
+}

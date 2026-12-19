@@ -1,0 +1,162 @@
+{
+ "id": "mysore",
+ "kind": "dynasty",
+ "name": "The rulers of Mysore",
+ "names": {
+  "hi": "मैसूर के शासक",
+  "kn": "ಮೈಸೂರಿನ ಅರಸರು",
+  "ta": "மைசூர் ஆட்சியாளர்கள்",
+  "te": "మైసూరు పాలకులు",
+  "ml": "മൈസൂരിലെ ഭരണാധികാരികൾ"
+ },
+ "from": 1399,
+ "to": 1950,
+ "approx": true,
+ "tagline": "Wodeyars, Hyder and Tipu, and Wodeyars again: the state that modernised first",
+ "taglineTr": {
+  "hi": "वोडेयार, हैदर और टीपू, फिर वोडेयार: वह राज्य जो सबसे पहले आधुनिक बना",
+  "kn": "ಒಡೆಯರು, ಹೈದರ್ ಮತ್ತು ಟಿಪ್ಪು, ಮತ್ತೆ ಒಡೆಯರು: ಮೊದಲು ಆಧುನಿಕವಾದ ರಾಜ್ಯ",
+  "ta": "உடையார்கள், ஹைதர், திப்பு, மீண்டும் உடையார்கள்: முதலில் நவீனமான அரசு",
+  "te": "ఒడెయార్లు, హైదర్, టిప్పు, మళ్ళీ ఒడెయార్లు: మొదట ఆధునికమైన రాజ్యం",
+  "ml": "വൊഡെയാർമാർ, ഹൈദർ, ടിപ്പു, പിന്നെയും വൊഡെയാർമാർ: ആദ്യം ആധുനികമായ രാജ്യം"
+ },
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "place": "srirangapatna",
+ "emblem": "eagle",
+ "rows": [
+  "Kingdom of Mysore"
+ ],
+ "focus": {
+  "year": 1785,
+  "zoom": 5.4
+ },
+ "summary": "A small family of chiefs at Mysore used the fall of Vijayanagara to build a kingdom. A cavalry officer and his son turned it into the East India Company's most dangerous enemy. Their defeat brought the old family back, and under it Mysore became the model state of princely India.",
+ "story": [
+  {
+   "heading": "Chiefs of a small fort",
+   "when": "1399–1704",
+   "text": [
+    "The story tells of two brothers from Dwarka who saved a local princess. For two centuries the Wodeyars were vassals of [[dynasty:vijayanagara|Vijayanagara]]. In 1610 Raja Wodeyar took the island town of Srirangapatna from its governor, and with it the golden throne and the Dasara festival, which he continued. The curse of the governor's wife, that the kings should have no children, is still told, and the family really did have to adopt many of its heirs.",
+    "Chikka Devaraja cut canals, set up eighteen departments and a post, and left a full treasury."
+   ]
+  },
+  {
+   "heading": "The usurpers",
+   "when": "1734–1799",
+   "text": [
+    "Ministers ruled for weak kings, until Hyder Ali, an officer of their army, ruled for himself. He and [[person:tipu-sultan|Tipu]] kept a Wodeyar in the palace. They paid soldiers in cash, dealt directly with farmers, and built arsenals, rockets and a navy. In four wars between 1767 and 1799 it took the British, the [[dynasty:nawabs-and-nizams|Nizam]] and the [[dynasty:marathas|Marathas]] together to bring them down. Read [[event:fall-of-srirangapatna|the fall of Srirangapatna]]."
+   ]
+  },
+  {
+   "heading": "The throne given back",
+   "when": "1799–1881",
+   "text": [
+    "The company took half the land and gave the rest to a five-year-old Wodeyar, under the same minister, [[person:purnaiah|Purnaiah]], who had served Tipu. In 1831 a peasant revolt gave the British a reason to take over the government, and for fifty years they kept it. The old king, powerless, spent his time on music, chess and painting. In 1881, as a sort of experiment, they gave it back."
+   ]
+  },
+  {
+   "heading": "Model state",
+   "when": "1881–1950",
+   "text": [
+    "Mysore got a representative assembly in 1881, the first in India. Diwans such as Seshadri Iyer and the engineer M. Visvesvaraya built the first large hydroelectric plant in Asia, the Krishnaraja Sagar dam, a university, a steel works and a soap factory. Bangalore had electric street lamps in 1905. After 1918 non-Brahmins got reserved places in the administration. In 1947 crowds marched for a government of the people, and the last Maharaja signed and became the first governor."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Mysore palace, lit by a hundred thousand bulbs, and the Dasara procession draw millions. Sandal soap, silk and the science institutes of Bengaluru go back to Wodeyar times."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Kannada chronicles, inscriptions, state records and the writings of British residents."
+  },
+  {
+   "label": "debated",
+   "text": "How to judge Hyder and Tipu; and whether \"model state\" hides how little say ordinary people had."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Yaduraya",
+   "when": "from 1399",
+   "note": "Founder, by tradition"
+  },
+  {
+   "name": "Raja Wodeyar I",
+   "when": "1578–1617",
+   "note": "Took Srirangapatna; began the Dasara"
+  },
+  {
+   "name": "Kanthirava Narasaraja I",
+   "when": "1638–1659",
+   "note": "Strong man with his own gold coins"
+  },
+  {
+   "name": "Chikka Devaraja",
+   "when": "1673–1704",
+   "note": "Administrator; \"Navakoti Narayana\""
+  },
+  {
+   "p": "hyder-ali",
+   "name": "Hyder Ali",
+   "when": "1761–1782",
+   "note": "Soldier who became master"
+  },
+  {
+   "p": "tipu-sultan",
+   "name": "Tipu Sultan",
+   "when": "1782–1799",
+   "note": "Fell defending his capital"
+  },
+  {
+   "name": "Krishnaraja Wodeyar III",
+   "when": "1799–1868",
+   "note": "Restored as a child; poet and patron"
+  },
+  {
+   "name": "Krishnaraja Wodeyar IV",
+   "when": "1894–1940",
+   "note": "\"Rajarshi\": dams, schools, industry"
+  }
+ ],
+ "members": [
+  "purnaiah"
+ ],
+ "events": [
+  "fall-of-srirangapatna",
+  "battle-of-talikota"
+ ],
+ "chapters": [
+  "ch08",
+  "ch09",
+  "ch10",
+  "ch11"
+ ],
+ "related": [
+  "vijayanagara",
+  "marathas",
+  "nawabs-and-nizams",
+  "travancore",
+  "east-india-company"
+ ],
+ "sources": [
+  {
+   "title": "Kingdom of Mysore (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore",
+   "unverified": true
+  },
+  {
+   "title": "C. Hayavadana Rao, History of Mysore (1399–1799), 3 volumes (Government Press, Bangalore, 1943–1946)",
+   "url": "https://openlibrary.org/search?q=History+of+Mysore+Hayavadana+Rao",
+   "unverified": true
+  },
+  {
+   "title": "Janaki Nair, Mysore Modern: Rethinking the Region under Princely Rule (University of Minnesota Press, 2011)",
+   "url": "https://openlibrary.org/search?q=Mysore+Modern+Nair",
+   "unverified": true
+  }
+ ]
+}

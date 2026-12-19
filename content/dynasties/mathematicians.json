@@ -1,0 +1,170 @@
+{
+ "id": "mathematicians",
+ "kind": "group",
+ "name": "The astronomers and mathematicians",
+ "names": {
+  "hi": "खगोलशास्त्री और गणितज्ञ",
+  "kn": "ಖಗೋಳಶಾಸ್ತ್ರಜ್ಞರು ಮತ್ತು ಗಣಿತಜ್ಞರು",
+  "ta": "வானியலாளர்களும் கணிதவியலாளர்களும்",
+  "te": "ఖగోళ శాస్త్రవేత్తలు, గణిత శాస్త్రవేత్తలు",
+  "ml": "ജ്യോതിശ്ശാസ്ത്രജ്ഞരും ഗണിതജ്ഞരും"
+ },
+ "from": -700,
+ "to": 1743,
+ "approx": true,
+ "tagline": "From the rope and the altar to zero, the sine and the series for pi",
+ "taglineTr": {
+  "hi": "रस्सी और वेदी से शून्य, ज्या और पाई की श्रेणी तक",
+  "kn": "ಹಗ್ಗ ಮತ್ತು ಯಜ್ಞವೇದಿಯಿಂದ ಸೊನ್ನೆ, ಜ್ಯಾ ಮತ್ತು ಪೈ ಶ್ರೇಣಿಯವರೆಗೆ",
+  "ta": "கயிறும் வேள்விப் பீடமும் முதல் சுழியம், சைன், பை தொடர் வரை",
+  "te": "తాడు, యజ్ఞవేదిక నుంచి సున్నా, జ్యా, పై శ్రేణి వరకు",
+  "ml": "കയറും യാഗവേദിയും മുതൽ പൂജ്യവും ജ്യാവും പൈ ശ്രേണിയും വരെ"
+ },
+ "regions": [
+  "ganga",
+  "west",
+  "central",
+  "deccan",
+  "south"
+ ],
+ "place": "ujjain",
+ "emblem": "sun",
+ "focus": {
+  "year": 628,
+  "zoom": 4.2
+ },
+ "summary": "The numbers with which the whole world counts today were made in India, and so was the idea that nothing is a number. Those who worked this out were mostly Brahmins and Jains who needed calendars for festivals and horoscopes for kings. They wrote in verse, so that pupils could learn it by heart.",
+ "story": [
+  {
+   "heading": "Altars and stars",
+   "when": "c. 700 BCE–400 CE",
+   "text": [
+    "Priests who built fire altars in the shape of falcons knew what we call the theorem of Pythagoras, and gave rules for it with ropes. Jain thinkers sorted different kinds of infinity. Later, Greek astronomy came with the traders and the [[dynasty:shakas|Shakas]]; words such as hora, hour, and kendra, centre, are Greek. Indian scholars took what they could use and went on."
+   ]
+  },
+  {
+   "heading": "Place and zero",
+   "when": "c. 400–700",
+   "text": [
+    "By about 500 numbers were written with nine signs and a place value. A dot or circle for the empty place followed. [[person:brahmagupta|Brahmagupta]] in 628 wrote how to add, take away and multiply with zero and with debts, as he called negative numbers. He also tried to divide by zero, and failed, as everyone must.",
+    "[[person:aryabhata|Aryabhata]] had let the Earth turn. His own followers found that so hard to believe that they explained it away. Read [[event:aryabhatiya|about his book]]."
+   ]
+  },
+  {
+   "heading": "Out into the world",
+   "when": "c. 770–1200",
+   "text": [
+    "Around 770 an embassy from Sindh brought a Sanskrit book on astronomy to Baghdad. Al-Khwarizmi explained the \"Indian reckoning\"; from his name we have the word algorithm. In 1202 Fibonacci of Pisa taught it to Europe."
+   ]
+  },
+  {
+   "heading": "Two late flowers",
+   "when": "1150–1600",
+   "text": [
+    "Bhaskara of Bijjalavida dressed up his sums as riddles about bees, monkeys and swans, for a girl named Lilavati, his daughter, says tradition. In Kerala, Madhava and a chain of teachers and pupils found, around 1400, how to write pi and the sine as sums that never end. Europe did the same in the 1670s. Nobody has shown that it knew."
+   ]
+  },
+  {
+   "heading": "Stone instruments",
+   "when": "1724–1743",
+   "text": [
+    "Jai Singh, prince of Jaipur, read Ptolemy, Euclid and the newest French tables, and built five observatories, with a sundial twenty-seven metres high that shows time to two seconds."
+   ]
+  }
+ ],
+ "legacy": [
+  "In 1913 a clerk in Madras, Srinivasa Ramanujan, sent a letter full of formulas to Cambridge. Indian satellites and prizes bear the old names."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Manuscripts, inscriptions with dates, Arabic translations and the observatories."
+  },
+  {
+   "label": "debated",
+   "text": "How old the written zero is; the dates of the Bakhshali manuscript range over centuries. How much came from Greece, and whether Kerala's series travelled."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "aryabhata",
+   "name": "Aryabhata",
+   "when": "499",
+   "note": "The spinning Earth; table of sines"
+  },
+  {
+   "p": "varahamihira",
+   "name": "Varahamihira",
+   "when": "c. 550",
+   "note": "Collected five systems; omens and weather"
+  },
+  {
+   "p": "brahmagupta",
+   "name": "Brahmagupta",
+   "when": "628",
+   "note": "Rules for zero and negative numbers"
+  },
+  {
+   "p": "bhaskara-i",
+   "name": "Bhaskara I",
+   "when": "629",
+   "note": "Explained Aryabhata"
+  },
+  {
+   "name": "Bhaskara II",
+   "when": "1150",
+   "note": "Lilavati: arithmetic in verse"
+  },
+  {
+   "name": "Madhava",
+   "when": "c. 1340–1425",
+   "note": "Infinite series for pi and the sine"
+  },
+  {
+   "p": "nilakantha-somayaji",
+   "name": "Nilakantha Somayaji",
+   "when": "1501",
+   "note": "Planets that circle the Sun"
+  },
+  {
+   "name": "Jai Singh II",
+   "when": "1724–1743",
+   "note": "Observatories of stone"
+  }
+ ],
+ "members": [
+  "al-biruni"
+ ],
+ "events": [
+  "aryabhatiya"
+ ],
+ "chapters": [
+  "ch03",
+  "ch04",
+  "ch06",
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "guptas",
+  "cheras-and-zamorins",
+  "travellers"
+ ],
+ "sources": [
+  {
+   "title": "Indian mathematics (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indian_mathematics",
+   "unverified": true
+  },
+  {
+   "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker",
+   "unverified": true
+  },
+  {
+   "title": "The Jantar Mantar, Jaipur (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1338/",
+   "unverified": true
+  }
+ ]
+}

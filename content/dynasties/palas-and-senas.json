@@ -1,0 +1,165 @@
+{
+ "id": "palas-and-senas",
+ "kind": "dynasty",
+ "name": "The Palas and the Senas of Bengal",
+ "names": {
+  "hi": "बंगाल के पाल और सेन",
+  "kn": "ಬಂಗಾಳದ ಪಾಲರು ಮತ್ತು ಸೇನರು",
+  "ta": "வங்காளத்தின் பாலர்களும் சேனர்களும்",
+  "te": "బెంగాల్ పాలులు, సేనులు",
+  "ml": "ബംഗാളിലെ പാലരും സേനരും"
+ },
+ "from": 750,
+ "to": 1230,
+ "approx": true,
+ "tagline": "Bengal's own empires: one Buddhist, one Brahmin",
+ "taglineTr": {
+  "hi": "बंगाल के अपने साम्राज्य: एक बौद्ध, एक ब्राह्मण",
+  "kn": "ಬಂಗಾಳದ ಸ್ವಂತ ಸಾಮ್ರಾಜ್ಯಗಳು: ಒಂದು ಬೌದ್ಧ, ಒಂದು ಬ್ರಾಹ್ಮಣ",
+  "ta": "வங்காளத்தின் சொந்தப் பேரரசுகள்: ஒன்று பௌத்தம், ஒன்று வைதிகம்",
+  "te": "బెంగాల్ సొంత సామ్రాజ్యాలు: ఒకటి బౌద్ధ, ఒకటి బ్రాహ్మణ",
+  "ml": "ബംഗാളിന്റെ സ്വന്തം സാമ്രാജ്യങ്ങൾ: ഒന്നു ബൗദ്ധം, ഒന്നു ബ്രാഹ്മണം"
+ },
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "place": "vikramashila",
+ "emblem": "wheel",
+ "rows": [
+  "Pala empire",
+  "Sena dynasty"
+ ],
+ "focus": {
+  "year": 820,
+  "zoom": 5.0
+ },
+ "summary": "For four centuries the Palas gave Bengal and Bihar a state of their own and Buddhism its last great home in India. The Senas, who came from Karnataka, replaced them and leaned to the Brahmins. Bengal's language, its way of painting and many of its social habits took shape under these two houses.",
+ "story": [
+  {
+   "heading": "Elected by the people?",
+   "when": "c. 750",
+   "text": [
+    "After the death of Shashanka, Bengal had a hundred years without a ruler, when, says an inscription, the strong ate the weak like fish. \"To put an end to the law of the fishes\" the people, or rather the leading men, made Gopala king. It is one of the very few cases in Indian history of a king who owed his crown to a choice. Read [[event:gopala-and-the-palas|about it]]."
+   ]
+  },
+  {
+   "heading": "The last Buddhist empire",
+   "when": "c. 770–1100",
+   "text": [
+    "All the Pala kings called themselves devoted followers of the Buddha, and most had Brahmin ministers. They fed Nalanda and founded Vikramashila, Odantapuri and Somapura, which worked together almost like one university. Students came from Tibet, and a king of Sumatra paid for a hostel. The Buddhism practised there, Vajrayana, with its rituals, mantras and goddesses, lives on in Tibet, Nepal and Bhutan.",
+    "Pala artists cast black stone and bronze images and painted tiny pictures on palm-leaf books, the oldest Indian miniatures we have. The Charyapada, mystic songs of the same world, are the first texts in which Bengalis, Assamese and Odias each recognise their own language."
+   ]
+  },
+  {
+   "heading": "Revolt of the Kaivartas",
+   "when": "c. 1070–1082",
+   "text": [
+    "In northern Bengal a chief named Divya, of a community of boatmen and farmers, threw the Palas out, and his family ruled for three generations. The poem Ramacharita tells how Ramapala bought allies and won the land back. It can be read in two ways at once, as the story of Rama and as that of the king."
+   ]
+  },
+  {
+   "heading": "The Senas",
+   "when": "c. 1097–1230",
+   "text": [
+    "Soldiers from Karnataka who had settled in western Bengal took over as the Palas weakened. They supported temples, Sanskrit and a strict order of caste; the custom of kulin rank, which later led to men marrying dozens of wives, is traced to them. Jayadeva wrote the Gita Govinda in their time.",
+    "In about 1204 [[person:muhammad-bin-bakhtiyar-khalji|Bakhtiyar Khalji]] rode into the Sena town of Nadia with eighteen men, who were taken for horse dealers, and the old king fled by the back door in the middle of his meal. The family held eastern Bengal for another generation."
+   ]
+  }
+ ],
+ "legacy": [
+  "Nalanda's ruins and Paharpur are World Heritage sites. Durga, the buffalo slayer, loved by Pala and Sena sculptors, is still the great goddess of Bengal."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates, dated images and manuscripts, monasteries and Tibetan histories."
+  },
+  {
+   "label": "debated",
+   "text": "What \"chosen by the people\" meant, and how much the Senas had to do with the decline of Buddhism."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "gopala",
+   "name": "Gopala",
+   "when": "c. 750–770",
+   "note": "Chosen to end a century of chaos"
+  },
+  {
+   "p": "dharmapala",
+   "name": "Dharmapala",
+   "when": "c. 770–810",
+   "note": "Held court at Kannauj"
+  },
+  {
+   "p": "devapala",
+   "name": "Devapala",
+   "when": "c. 810–850",
+   "note": "The widest empire"
+  },
+  {
+   "name": "Mahipala I",
+   "when": "c. 988–1038",
+   "note": "Second founder; met the Chola army"
+  },
+  {
+   "name": "Ramapala",
+   "when": "c. 1077–1130",
+   "note": "Won the north back from rebel fishermen-farmers"
+  },
+  {
+   "name": "Vijayasena",
+   "when": "c. 1097–1160",
+   "note": "Made the Senas masters of Bengal"
+  },
+  {
+   "name": "Ballalasena",
+   "when": "c. 1160–1179",
+   "note": "Reformed the ranks of Bengal's castes, by tradition"
+  },
+  {
+   "name": "Lakshmanasena",
+   "when": "c. 1179–1206",
+   "note": "Patron of Jayadeva; surprised by Bakhtiyar"
+  }
+ ],
+ "members": [
+  "atisha-dipankara-shrijnana",
+  "taranatha",
+  "muhammad-bin-bakhtiyar-khalji"
+ ],
+ "events": [
+  "gopala-and-the-palas",
+  "nalanda-founded",
+  "borobudur",
+  "delhi-sultanate-begins"
+ ],
+ "chapters": [
+  "ch05",
+  "ch06"
+ ],
+ "related": [
+  "pratiharas",
+  "rashtrakutas",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Pala Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pala_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Sena dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sena_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  }
+ ]
+}

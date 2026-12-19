@@ -1,0 +1,75 @@
+{
+ "id": "jyotirao-phule",
+ "name": "Jyotirao Phule",
+ "tagline": "The gardener's son from Pune who opened schools for those who were not allowed to learn",
+ "life": "1827–1890",
+ "summary": "Phule was pushed out of a friend's wedding because of his caste, and spent his life asking why. With his wife Savitribai he opened a school for girls in 1848 and then schools for untouchable children. He founded the Satyashodhak Samaj, the society of truth seekers.",
+ "story": [
+  {
+   "heading": "Flowers and school",
+   "when": "1827–1848",
+   "text": [
+    "His family were Malis, gardeners, who had supplied flowers to the Peshwas. A teacher and a Christian neighbour persuaded his father to let the boy go back to school, and he studied at the Scottish mission in Pune. In 1848 relatives of a Brahmin friend abused him for walking in a wedding procession as if he were their equal. The same year he read Thomas Paine's Rights of Man."
+   ]
+  },
+  {
+   "heading": "The school at Bhide Wada",
+   "when": "1848–1855",
+   "text": [
+    "He taught his wife [[person:savitribai-phule|Savitribai]] to read, and together they opened a girls' school in Pune. Orthodox people threw stones and cow dung at her, and his father, under pressure, put them out of the house. [[person:usman-sheikh|Usman Sheikh]] gave them a room, and his sister [[person:fatima-sheikh|Fatima]] taught with them. Read [[event:phules-girls-school|the story of the school]]. Schools for Mahars and Mangs followed, and later night classes for workers.",
+    "In 1863 they opened a home where pregnant widows, whom their families would have driven to suicide, could give birth in safety. They adopted the son of one of them. In 1868 he opened his own well to people called untouchable."
+   ]
+  },
+  {
+   "heading": "Slavery",
+   "when": "1873",
+   "text": [
+    "His book Gulamgiri, slavery, is dedicated to the people of the United States who freed the slaves. Brahmins, he argued, came as conquerors and invented caste to rule the farmers and workers who were the country's first people. In September 1873 he founded the [[fs:satyashodhak-samaj|Satyashodhak Samaj]], whose members married without priests."
+   ]
+  },
+  {
+   "heading": "The farmer's whip",
+   "when": "1881–1890",
+   "text": [
+    "In Shetkaryacha Asud he described how moneylenders, officials and priests strip the peasant bare. When the Duke of Connaught was received in Pune in 1888, Phule came to the banquet dressed as a poor farmer and told the prince not to think that the people with the diamonds were India. That year a public meeting in Bombay gave him the name Mahatma, great soul. Half paralysed, he wrote his last book with his left hand and died in November 1890."
+   ]
+  }
+ ],
+ "legacy": [
+  "[[person:b-r-ambedkar|B. R. Ambedkar]] counted him with the Buddha and Kabir as one of his three teachers. Read on in [[dynasty:dalit-movement|the Dalit movement]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His writings, school reports and the records of the Satyashodhak Samaj."
+  },
+  {
+   "label": "debated",
+   "text": "His theory of an Aryan conquest, which reused the scholarship of his day for his own purpose."
+  }
+ ],
+ "related": [
+  "savitribai-phule",
+  "fatima-sheikh",
+  "shivaji",
+  "b-r-ambedkar",
+  "mahadev-govind-ranade"
+ ],
+ "sources": [
+  {
+   "title": "Jyotirao Phule (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jyotirao_Phule",
+   "unverified": true
+  },
+  {
+   "title": "Rosalind O'Hanlon, Caste, Conflict and Ideology: Mahatma Jotirao Phule and Low Caste Protest in Nineteenth-Century Western India (Cambridge University Press, 1985)",
+   "url": "https://openlibrary.org/search?q=Caste+Conflict+and+Ideology+O%27Hanlon",
+   "unverified": true
+  },
+  {
+   "title": "G. P. Deshpande (editor), Selected Writings of Jotirao Phule (LeftWord, 2002)",
+   "url": "https://openlibrary.org/search?q=Selected+Writings+of+Jotirao+Phule+Deshpande",
+   "unverified": true
+  }
+ ]
+}

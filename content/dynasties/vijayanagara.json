@@ -1,0 +1,171 @@
+{
+ "id": "vijayanagara",
+ "kind": "dynasty",
+ "name": "The kings of Vijayanagara",
+ "names": {
+  "hi": "विजयनगर के राजवंश",
+  "kn": "ವಿಜಯನಗರದ ಅರಸರು",
+  "ta": "விஜயநகர மன்னர்கள்",
+  "te": "విజయనగర రాజులు",
+  "ml": "വിജയനഗര രാജാക്കന്മാർ"
+ },
+ "from": 1336,
+ "to": 1646,
+ "tagline": "Four families, one City of Victory, three hundred years",
+ "taglineTr": {
+  "hi": "चार वंश, एक विजय नगरी, तीन सौ साल",
+  "kn": "ನಾಲ್ಕು ವಂಶಗಳು, ಒಂದು ವಿಜಯದ ನಗರ, ಮುನ್ನೂರು ವರ್ಷಗಳು",
+  "ta": "நான்கு வம்சங்கள், ஒரு வெற்றி நகரம், முந்நூறு ஆண்டுகள்",
+  "te": "నాలుగు వంశాలు, ఒక విజయనగరం, మూడు వందల ఏళ్లు",
+  "ml": "നാലു വംശങ്ങൾ, ഒരു വിജയനഗരം, മുന്നൂറു വർഷം"
+ },
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "place": "hampi",
+ "emblem": "boar",
+ "rows": [
+  "Vijayanagara empire",
+  "Vijayanagara rule"
+ ],
+ "focus": {
+  "year": 1520,
+  "zoom": 5.2
+ },
+ "summary": "Out of the Deccan wars of the 1330s came a state that held the peninsula south of the Krishna for more than two centuries. Four families sat on its throne, the Sangamas, Saluvas, Tuluvas and Aravidus. Its capital on the Tungabhadra was, around 1500, one of the biggest cities on earth.",
+ "story": [
+  {
+   "heading": "A fortress for the south?",
+   "when": "1336–1485",
+   "text": [
+    "[[event:founding-of-vijayanagara|The founders]] came after Delhi's armies had broken the old kingdoms. Later writers saw a Hindu wall against Islam. The kings did protect temples and Brahmins. They also called themselves \"sultan among Hindu kings\", wore long Persian-style coats and caps, hired thousands of Muslim horsemen and built a mosque for them, and fought Hindu kings of Odisha as hard as the [[dynasty:deccan-sultans|Bahmani sultans]]. The main prize was always the same: the Raichur lands between two rivers."
+   ]
+  },
+  {
+   "heading": "The city",
+   "text": [
+    "Seven walls ran between hills of granite. Aqueducts and tanks watered gardens, bazaars sold diamonds, horses and roses, and at Mahanavami, nine days in autumn, the whole empire came to show its tribute, dancers, elephants and wrestlers to the king on his platform. Persian, Italian and Portuguese visitors all ran out of words. Perhaps 300,000 people lived there."
+   ]
+  },
+  {
+   "heading": "How it was held together",
+   "when": "c. 1500",
+   "text": [
+    "The king gave lands to captains, nayakas, against soldiers and a yearly payment. They cleared dry country, dug tanks and settled Telugu soldiers and farmers deep in the Tamil land. Temples with tall gate towers and thousand-pillared halls became centres of trade and credit. Horses from Arabia, on which the army depended, came through Bhatkal and, after 1510, through Portuguese Goa."
+   ]
+  },
+  {
+   "heading": "Talikota and after",
+   "when": "1565–1646",
+   "text": [
+    "Rama Raya played the sultans against each other until they joined. On 23 January 1565 they killed him, and the undefended city was plundered for months. Read [[event:battle-of-talikota|the battle of Talikota]]. The family moved to Penukonda and Chandragiri, where in 1639 one of them let the English build a fort at a fishing village called Madraspatnam. The nayakas of Madurai, Thanjavur and Ikkeri and the Wodeyars of [[dynasty:mysore|Mysore]] went their own way."
+   ]
+  }
+ ],
+ "legacy": [
+  "Hampi is a World Heritage site. Carnatic music, the plan of most big south Indian temples and the mixture of peoples in the Tamil and Kannada country took shape under this empire."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Thousands of inscriptions, the ruins, foreign travellers and court poems."
+  },
+  {
+   "label": "debated",
+   "text": "How far religion drove its wars, and whether it was a tight empire or a loose league of captains."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "harihara-i",
+   "name": "Harihara I",
+   "when": "1336–1356",
+   "note": "Founder"
+  },
+  {
+   "p": "bukka-i",
+   "name": "Bukka I",
+   "when": "1356–1377",
+   "note": "From coast to coast; Madurai"
+  },
+  {
+   "name": "Devaraya II",
+   "when": "1424–1446",
+   "note": "Hired Muslim horsemen; the city at its first height"
+  },
+  {
+   "name": "Saluva Narasimha",
+   "when": "1485–1491",
+   "note": "A general who saved the state by taking it"
+  },
+  {
+   "p": "krishnadevaraya",
+   "name": "Krishnadevaraya",
+   "when": "1509–1529",
+   "note": "The greatest; poet and conqueror"
+  },
+  {
+   "name": "Achyutadevaraya",
+   "when": "1529–1542",
+   "note": "Krishnadevaraya's brother"
+  },
+  {
+   "p": "aliya-rama-raya",
+   "name": "Aliya Rama Raya",
+   "when": "1542–1565",
+   "note": "Ruled behind the throne; killed at Talikota"
+  },
+  {
+   "p": "tirumala-deva-raya",
+   "name": "Tirumala Deva Raya",
+   "when": "1570–1572",
+   "note": "Began again at Penukonda"
+  }
+ ],
+ "members": [
+  "harihara-and-bukka",
+  "kumara-kampana",
+  "gangadevi",
+  "vidyaranya",
+  "sayana"
+ ],
+ "events": [
+  "founding-of-vijayanagara",
+  "battle-of-talikota",
+  "vasco-da-gama-at-calicut"
+ ],
+ "chapters": [
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "hoysalas",
+  "kakatiyas",
+  "deccan-sultans",
+  "eastern-gangas",
+  "mysore"
+ ],
+ "sources": [
+  {
+   "title": "Vijayanagara Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Group of Monuments at Hampi (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/241/",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire: Vijayanagar (Swan Sonnenschein, 1900)",
+   "url": "https://openlibrary.org/search?q=A+Forgotten+Empire+Vijayanagar+Sewell",
+   "unverified": true
+  }
+ ]
+}

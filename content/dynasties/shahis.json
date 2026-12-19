@@ -1,0 +1,153 @@
+{
+ "id": "shahis",
+ "kind": "dynasty",
+ "name": "The Shahis of Kabul and the Indus",
+ "names": {
+  "hi": "काबुल और सिंधु के शाही",
+  "kn": "ಕಾಬೂಲ್ ಮತ್ತು ಸಿಂಧೂವಿನ ಶಾಹಿಗಳು",
+  "ta": "காபூல், சிந்துவின் ஷாகிகள்",
+  "te": "కాబూల్, సింధు ప్రాంతపు షాహీలు",
+  "ml": "കാബൂളിലെയും സിന്ധുവിലെയും ഷാഹികൾ"
+ },
+ "from": 665,
+ "to": 1026,
+ "approx": true,
+ "tagline": "Buddhist, then Hindu kings who guarded the passes for 350 years",
+ "taglineTr": {
+  "hi": "पहले बौद्ध, फिर हिंदू राजा, जिन्होंने 350 साल दर्रों की रखवाली की",
+  "kn": "ಮೊದಲು ಬೌದ್ಧ, ನಂತರ ಹಿಂದೂ ರಾಜರು: 350 ವರ್ಷ ಕಣಿವೆದಾರಿಗಳನ್ನು ಕಾಯ್ದವರು",
+  "ta": "முதலில் பௌத்த, பின் இந்து மன்னர்கள்: 350 ஆண்டுகள் கணவாய்களைக் காத்தவர்கள்",
+  "te": "మొదట బౌద్ధ, తర్వాత హిందూ రాజులు: 350 ఏళ్లు కనుమలను కాచినవారు",
+  "ml": "ആദ്യം ബൗദ്ധർ, പിന്നെ ഹിന്ദു രാജാക്കന്മാർ: 350 വർഷം ചുരങ്ങൾ കാത്തവർ"
+ },
+ "regions": [
+  "northwest"
+ ],
+ "place": "kabul",
+ "emblem": "bull",
+ "rows": [
+  "Turk Shahis",
+  "Hindu Shahis"
+ ],
+ "focus": {
+  "year": 900,
+  "zoom": 5.0
+ },
+ "summary": "Between the fall of Persia and the rise of Ghazni two families held the gate to India, first from Kabul and then from Hund on the Indus. Few Indians know their names. Their enemy's own scholar wrote their epitaph: in all their grandeur they never tired of doing what is good and right.",
+ "story": [
+  {
+   "heading": "Kings with a wolf's head",
+   "when": "c. 665–822",
+   "text": [
+    "Turks in the service of the [[dynasty:hunas|Hunas]] took over Kabul and Gandhara around 665. They were Buddhists and friends of Tang China. For 150 years they beat off the Arab governors of Sistan, sometimes by arms, sometimes by tribute. In 815 one of them had to become a Muslim and send his throne and a golden idol to the Kaaba at Mecca."
+   ]
+  },
+  {
+   "heading": "The Brahmin minister",
+   "when": "c. 822",
+   "text": [
+    "[[person:al-biruni|Al-Biruni]] tells how Kallar, a Brahmin, found a treasure, won friends with it, locked up his loose-living king and took the throne. In 870 Kabul fell to a Persian coppersmith turned conqueror, and the family moved to Udabhandapura, today Hund, where the Indus could be forded. Their silver coins, with a bull and a horseman, were so trusted that people from Delhi to Kabul copied them for four hundred years."
+   ]
+  },
+  {
+   "heading": "Temples in the Salt Range",
+   "when": "c. 900–1000",
+   "text": [
+    "In the hills of today's Pakistan, at Kafir Kot, Amb and Katas, their tall temples of porous stone still stand. They mixed the Greek-looking columns of Gandhara with Indian towers. Princesses married into Kashmir."
+   ]
+  },
+  {
+   "heading": "Ghazni",
+   "when": "986–1026",
+   "text": [
+    "When Turkish slave officers made a state at Ghazni, the two neighbours fought for the passes. [[person:jayapala|Jayapala]] lost to the father and, in 1001 near Peshawar, to the son, [[person:mahmud-of-ghazni|Mahmud]]. Taken prisoner and set free for a ransom, he gave his throne to his son and walked into a funeral fire. Anandapala once offered Mahmud help against other Turks: beaten by him, he did not want to see him beaten by anyone else. By 1026 the last of them was dead, and the road to [[event:mahmud-of-ghazni-raids|Mathura and Somnath]] lay open."
+   ]
+  }
+ ],
+ "legacy": [
+  "For Kalhana, in Kashmir, it was already a dream a century later: people ask, he writes, whether the Shahis ever really were."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Coins, a few inscriptions, Arab and Persian histories, al-Biruni and Kalhana."
+  },
+  {
+   "label": "debated",
+   "text": "Their descent, and whether Jayapala ruled the Punjab by right or by conquest."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Barha Tegin",
+   "when": "from c. 665",
+   "note": "Founder of the Turk Shahis"
+  },
+  {
+   "name": "Lagaturman",
+   "when": "to c. 822",
+   "note": "Their last king"
+  },
+  {
+   "name": "Kallar",
+   "when": "from c. 822",
+   "note": "Minister who founded the Hindu Shahis"
+  },
+  {
+   "name": "Bhima",
+   "when": "mid-10th century",
+   "note": "Grandfather of Queen Didda of Kashmir"
+  },
+  {
+   "p": "jayapala",
+   "name": "Jayapala",
+   "when": "c. 964–1001",
+   "note": "Beaten by Sabuktigin and Mahmud"
+  },
+  {
+   "name": "Anandapala",
+   "when": "1001–c. 1010",
+   "note": "Rallied other kings, in vain"
+  },
+  {
+   "name": "Trilochanapala",
+   "when": "to 1021",
+   "note": "Fought on with one fort after another"
+  }
+ ],
+ "members": [
+  "mahmud-of-ghazni",
+  "al-biruni"
+ ],
+ "events": [
+  "mahmud-of-ghazni-raids",
+  "arab-conquest-of-sindh"
+ ],
+ "chapters": [
+  "ch04",
+  "ch05",
+  "ch06"
+ ],
+ "related": [
+  "kushans",
+  "hunas",
+  "kings-of-kashmir"
+ ],
+ "sources": [
+  {
+   "title": "Hindu Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindu_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Turk Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Turk_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Śāhis (Centre for the Study of the Civilizations of Central Asia, Quaid-i-Azam University, 1979)",
+   "url": "https://openlibrary.org/search?q=The+Last+Two+Dynasties+of+the+Sahis+Abdur+Rehman",
+   "unverified": true
+  }
+ ]
+}

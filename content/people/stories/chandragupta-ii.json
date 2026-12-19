@@ -1,0 +1,80 @@
+{
+ "id": "chandragupta-ii",
+ "name": "Chandragupta II",
+ "tagline": "The Gupta emperor who ended Shaka rule in the west and gave his name to a golden memory",
+ "life": "r. c. 375–415",
+ "summary": "Chandragupta II, who took the title Vikramaditya, Sun of Valour, joined the trade of the western ports to the rich Ganga plain. The Chinese monk Faxian walked through his kingdom and found it quiet and kind. Later ages made him, or a king very like him, the hero of a hundred tales.",
+ "story": [
+  {
+   "heading": "A dark story about a brother",
+   "when": "c. 375",
+   "text": [
+    "He was the son of [[person:samudragupta|Samudragupta]] and queen Dattadevi. A lost play, known from quotations, says that an elder brother, Ramagupta, was trapped by a Shaka king and agreed to hand over his own queen, Dhruvadevi. Chandragupta went in her place, dressed as a woman, killed the Shaka, and later killed his brother and married the queen. For a long time this was thought to be pure fiction, until Jain images with the name of a king Ramagupta were found near Vidisha."
+   ]
+  },
+  {
+   "heading": "Marriage as policy",
+   "when": "c. 380–390",
+   "text": [
+    "He married his daughter [[person:prabhavatigupta|Prabhavatigupta]] to Rudrasena II of the [[dynasty:vakatakas|Vakatakas]], who held the Deccan. Her husband died young and she ruled for her sons for about twenty years, so the Guptas had a friend behind the Shakas' back."
+   ]
+  },
+  {
+   "heading": "The western war",
+   "when": "c. 388–409",
+   "text": [
+    "With his minister [[person:virasena|Virasena]], \"seeking to conquer the whole earth\", as a cave inscription at Udayagiri near Vidisha says, he attacked the Shaka satraps who had ruled Gujarat and Malwa for over three hundred years. Their coins stop, and Gupta silver coins in the same style begin. Bharuch, Khambhat and Ujjain were now his. The story is on [[event:chandragupta-ii-and-the-satraps|the page about the satraps]]."
+   ]
+  },
+  {
+   "heading": "What Faxian saw",
+   "when": "405–411",
+   "text": [
+    "[[person:faxian|Faxian]] wrote that people did not need to register their households, that criminals were usually fined and not executed, and that in Magadha the rich ran free hospitals. He also saw that Chandalas, treated as untouchable, had to live outside the town and strike a piece of wood so that others could avoid them."
+   ]
+  }
+ ],
+ "legacy": [
+  "The iron pillar now at Mehrauli in Delhi praises a king Chandra, almost certainly him; it has hardly rusted in sixteen centuries. Tradition places nine gems at Vikramaditya's court, among them [[person:kalidasa|Kalidasa]], although the nine lived in different times. More on [[dynasty:guptas|the Guptas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions at Mathura, Udayagiri and Sanchi, the Mehrauli pillar, coins and Faxian's travel account."
+  },
+  {
+   "label": "tradition",
+   "text": "The nine gems and the tales of king Vikramaditya."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Ramagupta really ruled and how he ended."
+  }
+ ],
+ "related": [
+  "samudragupta",
+  "prabhavatigupta",
+  "rudrasimha-iii",
+  "faxian",
+  "kalidasa",
+  "kumaragupta-i",
+  "virasena"
+ ],
+ "sources": [
+  {
+   "title": "Chandragupta II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chandragupta_II",
+   "unverified": true
+  },
+  {
+   "title": "Iron pillar of Delhi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+   "unverified": true
+  },
+  {
+   "title": "James Legge (translator), A Record of Buddhistic Kingdoms: the travels of Fa-Hien (Clarendon Press, 1886)",
+   "url": "https://openlibrary.org/search?q=A+Record+of+Buddhistic+Kingdoms+Legge",
+   "unverified": true
+  }
+ ]
+}

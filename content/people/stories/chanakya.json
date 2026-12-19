@@ -1,0 +1,74 @@
+{
+ "id": "chanakya",
+ "name": "Chanakya (Kautilya)",
+ "tagline": "The strategist of tradition who made a king, and the name on India's great book of statecraft",
+ "life": "4th century BCE (by tradition)",
+ "summary": "Chanakya, also called Kautilya and Vishnugupta, is remembered as the Brahmin teacher who destroyed the Nandas and put Chandragupta on the throne. The same name stands on the Arthashastra, the most complete ancient Indian book on how to run a state. Whether one man did both is one of the old puzzles of Indian history.",
+ "story": [
+  {
+   "heading": "The insult",
+   "when": "4th century BCE, by tradition",
+   "text": [
+    "The stories, all written long after him, begin with a quarrel. Chanakya, learned and ugly, sits down in the seat of honour at the court of [[person:dhana-nanda|Dhana Nanda]] in Pataliputra. The king has him dragged out by his hair. Chanakya loosens the knot of his hair and swears not to tie it again until the Nandas are destroyed."
+   ]
+  },
+  {
+   "heading": "The boy who played king",
+   "when": "before 322 BCE",
+   "text": [
+    "In a village he sees a boy, Chandragupta, playing at being king, handing out justice and gifts with perfect confidence. Chanakya buys him, takes him to Taxila and teaches him for seven or eight years. Together they raise money and men, fail once, learn, and try again from the borders. The Jain, Buddhist and Brahmanical versions differ in many details, but all agree that [[event:chandragupta-takes-magadha|the taking of Magadha]] needed a planner.",
+    "The play Mudrarakshasa, written perhaps in the fifth century CE or later, shows what came next: Chanakya uses forged letters, a signet ring and double agents to win over the Nandas' loyal minister Rakshasa, because a good enemy is worth more as a friend."
+   ]
+  },
+  {
+   "heading": "The book",
+   "when": "c. 2nd century BCE to 3rd century CE",
+   "text": [
+    "The Arthashastra describes a king's day hour by hour, the pay of officials, taxes, mines, weights, spies dressed as monks and merchants, the rights of widows and workers, and how to deal with neighbours: the state next door is a natural enemy, and the one beyond it a natural friend. It is often cold, but it also says that a king's happiness lies in the happiness of his people.",
+    "Its verses name Kautilya as the author who destroyed the Nandas. Modern study of its language and of the coins and goods it mentions suggests that several hands worked on it, and that most of it is later than the [[dynasty:mauryas|Mauryas]]."
+   ]
+  },
+  {
+   "heading": "Lost and found",
+   "when": "1905–1909",
+   "text": [
+    "For centuries only quotations were known. In 1905 a Brahmin from Thanjavur brought a palm-leaf copy to the library in Mysore, where the librarian, R. Shamasastry, recognised it and published it in 1909. It changed the old belief that ancient India thought only about religion."
+   ]
+  }
+ ],
+ "legacy": [
+  "In everyday talk a clever planner is still called a Chanakya. New Delhi's diplomatic quarter is named Chanakyapuri after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything about his life; no writer of his own time mentions him, not even Megasthenes."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Chanakya the minister and Kautilya the author were the same man, and when the book was written."
+  }
+ ],
+ "related": [
+  "chandragupta-maurya",
+  "dhana-nanda",
+  "bindusara"
+ ],
+ "sources": [
+  {
+   "title": "Chanakya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chanakya",
+   "unverified": true
+  },
+  {
+   "title": "Patrick Olivelle, King, Governance, and Law in Ancient India: Kauṭilya's Arthaśāstra (Oxford University Press, 2013)",
+   "url": "https://openlibrary.org/search?q=King+Governance+and+Law+in+Ancient+India+Olivelle",
+   "unverified": true
+  },
+  {
+   "title": "Thomas Trautmann, Arthashastra: The Science of Wealth (Penguin, 2012)",
+   "url": "https://openlibrary.org/search?q=Arthashastra+The+Science+of+Wealth+Trautmann",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ranjit-singh",
+ "name": "Ranjit Singh",
+ "tagline": "The one-eyed Maharaja who united the Punjab and kept the British on the other bank",
+ "life": "1780–1839",
+ "summary": "Ranjit Singh was small, marked by smallpox and blind in one eye. Out of a dozen quarrelling Sikh bands he made an empire from the Sutlej to the Khyber, with Muslim, Hindu, Sikh and even French ministers and officers. Ten years after his death it was gone.",
+ "story": [
+  {
+   "heading": "The boy chief",
+   "when": "1780–1799",
+   "text": [
+    "He was born at Gujranwala. His father led the Sukerchakia band, one of the twelve [[dynasty:sikhs|Sikh misls]] that had shared out the Punjab after the Mughals and Afghans lost it. At ten he was in battle; at twelve he was chief. His mother-in-law [[person:sada-kaur|Sada Kaur]], head of another band, gave him soldiers and advice, and in 1799, invited by the citizens, he took Lahore."
+   ]
+  },
+  {
+   "heading": "Maharaja",
+   "when": "1801–1809",
+   "text": [
+    "He was proclaimed Maharaja in 1801, but put the name of Guru Nanak and not his own on the coins, and called his government the Sarkar Khalsa. In 1809 the company drew a line at the Sutlej. He looked at its army, signed, and never broke the treaty. \"It will all become red,\" he is said to have remarked when shown a map of India with the British parts coloured."
+   ]
+  },
+  {
+   "heading": "An empire",
+   "when": "1809–1834",
+   "text": [
+    "He took Multan in 1818, Kashmir in 1819 and Peshawar by 1834, the first time in eight centuries that an Indian state had pushed back the line of the northwest. Veterans of Napoleon, Allard, Ventura, Avitabile and Court, drilled his infantry and cast his guns. He had the diamond Koh-i-Noor from the exiled Afghan king Shah Shuja and wore it on his arm.",
+    "His foreign minister was a Muslim, Fakir Azizuddin, his finance minister a Hindu, Dina Nath. Asked which of the emperor's eyes was blind, Azizuddin told an Englishman that his face shone so brightly that he had never dared to look. He covered the Golden Temple with gold and gave to mosques and Hindu temples as well. He had hardly anyone put to death."
+   ]
+  },
+  {
+   "heading": "Death",
+   "when": "1839",
+   "text": [
+    "Strokes and drink broke his health. He died in June 1839. Four wives and seven slave girls burned with him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Murder followed murder at Lahore. Two wars with the company ended in 1849 with the [[event:annexation-of-punjab|annexation of the Punjab]]; his youngest son, [[person:maharaja-duleep-singh|Duleep Singh]], a child, signed away the kingdom and the diamond."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Persian diary of his court news-writer Sohan Lal Suri and the accounts of many European visitors."
+  },
+  {
+   "label": "tradition",
+   "text": "The remark about the map."
+  }
+ ],
+ "related": [
+  "sada-kaur",
+  "maharani-jind-kaur",
+  "maharaja-duleep-singh",
+  "gulab-singh",
+  "zorawar-singh",
+  "guru-gobind-singh"
+ ],
+ "sources": [
+  {
+   "title": "Ranjit Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ranjit_Singh",
+   "unverified": true
+  },
+  {
+   "title": "Khushwant Singh, Ranjit Singh: Maharajah of the Punjab (Allen and Unwin, 1962)",
+   "url": "https://openlibrary.org/search?q=Ranjit+Singh+Maharajah+of+the+Punjab+Khushwant+Singh",
+   "unverified": true
+  },
+  {
+   "title": "J. S. Grewal, The Sikhs of the Punjab (The New Cambridge History of India, Cambridge University Press, 1990)",
+   "url": "https://openlibrary.org/search?q=The+Sikhs+of+the+Punjab+Grewal",
+   "unverified": true
+  }
+ ]
+}

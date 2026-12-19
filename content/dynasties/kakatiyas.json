@@ -1,0 +1,136 @@
+{
+ "id": "kakatiyas",
+ "kind": "dynasty",
+ "name": "The Kakatiyas",
+ "names": {
+  "hi": "काकतीय वंश",
+  "kn": "ಕಾಕತೀಯರು",
+  "ta": "காகத்தியர்கள்",
+  "te": "కాకతీయులు",
+  "ml": "കാകതീയർ"
+ },
+ "from": 1163,
+ "to": 1323,
+ "tagline": "The Telugu kings of Warangal, who dug lakes and crowned a woman",
+ "taglineTr": {
+  "hi": "वारंगल के तेलुगु राजा, जिन्होंने झीलें खुदवाईं और एक स्त्री को राजगद्दी दी",
+  "kn": "ಕೆರೆಗಳನ್ನು ತೋಡಿಸಿ, ಮಹಿಳೆಗೆ ಪಟ್ಟ ಕಟ್ಟಿದ ವರಂಗಲ್ಲಿನ ತೆಲುಗು ಅರಸರು",
+  "ta": "ஏரிகள் வெட்டி, ஒரு பெண்ணுக்கு முடிசூட்டிய வாரங்கல் தெலுங்கு மன்னர்கள்",
+  "te": "చెరువులు తవ్వించి, ఒక స్త్రీకి పట్టం కట్టిన ఓరుగల్లు తెలుగు రాజులు",
+  "ml": "തടാകങ്ങൾ കുഴിച്ച്, ഒരു സ്ത്രീയെ കിരീടമണിയിച്ച വാറങ്കലിലെ തെലുങ്കു രാജാക്കന്മാർ"
+ },
+ "regions": [
+  "deccan"
+ ],
+ "place": "warangal",
+ "emblem": "temple",
+ "rows": [
+  "Kakatiyas"
+ ],
+ "focus": {
+  "year": 1260,
+  "zoom": 5.6
+ },
+ "summary": "The Kakatiyas brought the coast and the dry uplands, all who spoke Telugu, under one rule for the first time. They called themselves by no high caste, honoured soldiers and farmers, and covered Telangana with tanks that still water its fields.",
+ "story": [
+  {
+   "heading": "Out of the uplands",
+   "when": "c. 1000–1199",
+   "text": [
+    "They served Rashtrakutas and Chalukyas around Hanamkonda, and in most records say openly that they were Shudras, people of the fourth class. Rudradeva threw off the [[dynasty:chalukyas|Chalukyas]] in 1163."
+   ]
+  },
+  {
+   "heading": "Tank, temple, town",
+   "when": "1199–1262",
+   "text": [
+    "The Telangana plateau has rock, red soil and little rain. The kings and their officers dammed every small valley. Their rule was tank, temple, town: first water, then a god, then people. Ramappa and Pakhal lakes are still in use. In Warangal they built a round city with a wall of stone and one of earth, and four tall stone gateways that are now the emblem of Telangana.",
+    "At Motupalli on the coast, Ganapati's inscription of 1244 promises sea merchants safety: whoever is shipwrecked will not lose his goods to the king, \"out of pity, for those who risk their lives for wealth\"."
+   ]
+  },
+  {
+   "heading": "A woman as king",
+   "when": "c. 1262–1289",
+   "text": [
+    "Having no son, Ganapati trained his daughter. Rudrama Devi took a man's title, wore a man's dress at court and led armies against the Yadavas, the Gajapatis and her own rebel lords. Inscriptions show that she gave army commands to men of all communities, the nayakas, each with land in return for a fixed number of soldiers. Marco Polo heard that the queen of the land of Mutfili loved justice and peace. A record of 1289 suggests that she died in battle."
+   ]
+  },
+  {
+   "heading": "Against Delhi",
+   "when": "1303–1323",
+   "text": [
+    "Armies from [[dynasty:delhi-sultans|Delhi]] came again and again. In 1310 [[event:malik-kafur-in-the-south|Malik Kafur]] took enormous treasure, perhaps with the diamond later called Koh-i-Noor, though nobody can prove it. In 1323 Warangal fell. Prataparudra, carried off to Delhi, drowned himself in the Narmada, says a later inscription."
+   ]
+  }
+ ],
+ "legacy": [
+  "Their nayakas scattered over the south and became the kings and captains of the next age; some historians trace the founders of [[dynasty:vijayanagara|Vijayanagara]] to them. The Ramappa temple became a World Heritage site in 2021."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "About a thousand inscriptions, buildings and tanks, and the Telugu Prataparudra Charitramu of the sixteenth century."
+  },
+  {
+   "label": "debated",
+   "text": "The Koh-i-Noor story and the end of Rudrama Devi."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Rudradeva",
+   "when": "c. 1158–1195",
+   "note": "Declared independence; Thousand Pillar temple"
+  },
+  {
+   "name": "Ganapatideva",
+   "when": "1199–1262",
+   "note": "United the Telugu lands; opened the port of Motupalli"
+  },
+  {
+   "name": "Rudrama Devi",
+   "when": "c. 1262–1289",
+   "note": "Ruled as a king, in men's dress"
+  },
+  {
+   "p": "prataparudra",
+   "name": "Prataparudra",
+   "when": "1289–1323",
+   "note": "Held off Delhi four times; died a captive"
+  }
+ ],
+ "members": [
+  "harihara-and-bukka"
+ ],
+ "events": [
+  "malik-kafur-in-the-south"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07"
+ ],
+ "related": [
+  "chalukyas",
+  "hoysalas",
+  "eastern-gangas",
+  "delhi-sultans",
+  "deccan-sultans"
+ ],
+ "sources": [
+  {
+   "title": "Kakatiya dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Cynthia Talbot, Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra (Oxford University Press, 2001)",
+   "url": "https://openlibrary.org/search?q=Precolonial+India+in+Practice+Talbot",
+   "unverified": true
+  },
+  {
+   "title": "Kakatiya Rudreshwara (Ramappa) Temple, Telangana (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1570/",
+   "unverified": true
+  }
+ ]
+}

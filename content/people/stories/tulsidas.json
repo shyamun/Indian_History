@@ -1,0 +1,97 @@
+{
+ "id": "tulsidas",
+ "name": "Tulsidas",
+ "names": {
+  "hi": "तुलसीदास",
+  "kn": "ತುಳಸೀದಾಸ",
+  "ta": "துளசிதாசர்",
+  "te": "తులసీదాసు",
+  "ml": "തുളസീദാസ്"
+ },
+ "tagline": "The poet who gave the story of Rama to the people of the north in their own language",
+ "taglineTr": {
+  "hi": "वे कवि जिन्होंने राम की कथा उत्तर भारत के लोगों को उनकी अपनी भाषा में दी",
+  "kn": "ರಾಮನ ಕಥೆಯನ್ನು ಉತ್ತರ ಭಾರತದ ಜನರಿಗೆ ಅವರದೇ ಭಾಷೆಯಲ್ಲಿ ಕೊಟ್ಟ ಕವಿ",
+  "ta": "இராமர் கதையை வட இந்திய மக்களுக்கு அவர்கள் மொழியிலேயே தந்த கவிஞர்",
+  "te": "రాముని కథను ఉత్తర భారత ప్రజలకు వారి భాషలోనే ఇచ్చిన కవి",
+  "ml": "രാമകഥ വടക്കേ ഇന്ത്യയിലെ ജനങ്ങൾക്ക് അവരുടെ ഭാഷയിൽ നൽകിയ കവി"
+ },
+ "life": "c. 1532–1623",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "prayagraj"
+ ],
+ "summary": "Sanskrit had told the story of Rama for learned people. Tulsidas told it in Awadhi, the speech of the villages around Ayodhya. His Ramcharitmanas is recited, sung and acted every autumn across north India, and many who cannot read know long parts of it by heart.",
+ "story": [
+  {
+   "heading": "An unwanted child",
+   "when": "c. 1532",
+   "text": [
+    "In his later poems he says that his parents gave him up right after birth and that he begged from door to door. A story explains that he was born under an unlucky star. Wandering holy men took him in and told him about Rama again and again, he writes, until even his small mind understood."
+   ]
+  },
+  {
+   "heading": "The wife's word",
+   "when": "by tradition",
+   "text": [
+    "He married Ratnavali and could not bear to be away from her. When she went to visit her family he followed, crossing a river in flood at night. She told him that if he had half as much love for Rama as for her body of skin and bone, he would be free of all fear. He left that night and never came back."
+   ]
+  },
+  {
+   "heading": "Ramcharitmanas",
+   "when": "from 1574",
+   "text": [
+    "On Rama's birthday in 1574, at Ayodhya, he began his great poem, and finished it in Varanasi. He calls it a lake of the deeds of Rama, with four banks on which four pairs of people tell the story. His Rama is God and at the same time the perfect son, brother and king. \"Ramrajya\", his picture of a land without poverty and fear, entered the language of politics.",
+    "Pandits in Varanasi were angry that a sacred story should be told in a common tongue. One legend says they put the book at the bottom of a pile in the temple of Shiva and found it on top next morning, signed by the god."
+   ]
+  },
+  {
+   "heading": "Plague and pain",
+   "when": "c. 1615–1623",
+   "text": [
+    "In Varanasi he saw hunger, plague and his own arms swell with pain, and wrote of it with bitter honesty: the farmer has no field, the beggar no alms, the merchant no trade. He died there in 1623 at the ghat that has his name."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Hanuman Chalisa, forty verses many Hindus say every day, is his by tradition. Critics point to lines on women and low castes that wound many readers; admirers answer that those words belong to characters in the story. The argument is very much alive. See [[dynasty:bhakti-saints|the bhakti saints]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own poems, above all Ramcharitmanas, Kavitavali and Vinaya Patrika."
+  },
+  {
+   "label": "tradition",
+   "text": "The marriage story, the meeting with Hanuman and the signature of Shiva."
+  },
+  {
+   "label": "debated",
+   "text": "His year and place of birth."
+  }
+ ],
+ "related": [
+  "kabir",
+  "mirabai",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Tulsidas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tulsidas",
+   "unverified": true
+  },
+  {
+   "title": "Philip Lutgendorf, The Life of a Text: Performing the Rāmcaritmānas of Tulsidas (University of California Press, 1991)",
+   "url": "https://openlibrary.org/search?q=The+Life+of+a+Text+Lutgendorf",
+   "unverified": true
+  },
+  {
+   "title": "F. R. Allchin (translator), Kavitāvalī (Allen and Unwin, 1964)",
+   "url": "https://openlibrary.org/search?q=Kavitavali+Allchin+Tulsidas",
+   "unverified": true
+  }
+ ]
+}
