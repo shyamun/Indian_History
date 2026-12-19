@@ -1,0 +1,333 @@
+{
+ "batch": "e03",
+ "entries": [
+  {
+   "id": "phulaguri-dhewa",
+   "kind": "event",
+   "y": 1861,
+   "when": "October 1861",
+   "title": "The Phulaguri uprising in Assam",
+   "place": "nagaon",
+   "regions": [
+    "northeast"
+   ],
+   "text": [
+    "In 1860–61 the British banned the growing of opium by peasants in Assam, so that they would have to buy it from government shops, and there were rumours of new taxes on betel nut and pan. At Phulaguri, in Nagaon district, peasants of many communities, among them Tiwa (Lalung) villagers, met in large assemblies called raij mel to discuss the burden and asked the officials for relief.",
+    "When the officials refused to listen and tried to break up the meetings, the protest turned into a clash. On 18 October 1861 a British officer, Lieutenant Singer, was killed in a scuffle with the crowd. Troops and police were sent; they fired on the peasants, killing many, and leaders were hanged or transported. The Phulaguri Dhewa, 'rising', is remembered in Assam as one of the first peasant revolts against British rule there."
+   ],
+   "src": [
+    "wp:Phulaguri_Dhawa"
+   ]
+  },
+  {
+   "id": "anglo-manipur-war",
+   "kind": "event",
+   "y": 1891,
+   "when": "March–August 1891",
+   "title": "The Anglo-Manipur war",
+   "place": "imphal",
+   "regions": [
+    "northeast"
+   ],
+   "text": [
+    "Manipur was an independent kingdom under British influence. In 1890 a palace quarrel led the princes Kulachandra and Tikendrajit, the army commander, to push aside their brother, Maharaja Surachandra. The British decided to recognise Kulachandra but to arrest Tikendrajit. In March 1891 the chief commissioner of Assam, James Quinton, came to Imphal with troops to seize him. The attack failed, and after a parley Quinton and four other British officers were killed.",
+    "The British then invaded Manipur from three sides. At Khongjom, on 23 April 1891, Manipuri soldiers under Paona Brajabashi fought to the end against the advancing troops; the day is remembered as Khongjom Day. Imphal was occupied. Tikendrajit and the general Thangal were tried and hanged publicly at Imphal on 13 August 1891, and Kulachandra was sent to the Andaman Islands. Manipur became a princely state under British control, with a young boy put on the throne."
+   ],
+   "people": [
+    "tikendrajit-singh",
+    "paona-brajabashi"
+   ],
+   "src": [
+    "wp:Anglo-Manipur_War"
+   ]
+  },
+  {
+   "id": "age-of-consent-act",
+   "kind": "event",
+   "y": 1891,
+   "when": "1891",
+   "title": "The debate over the Age of Consent Act",
+   "place": "calcutta",
+   "regions": [
+    "east",
+    "west"
+   ],
+   "text": [
+    "In 1889 an eleven-year-old girl in Calcutta, Phulmoni, died after her much older husband consummated their marriage. The case, together with the campaigns of the social reformer Behramji Malabari and the court battle of Rukhmabai, who refused to live with the husband she had been married to as a child, led the government to raise the age of consent for girls from ten to twelve in March 1891.",
+    "The law split Indian opinion. Reformers welcomed it. Others, including Bal Gangadhar Tilak in Poona, opposed it, arguing that a foreign government should not interfere in Hindu religious custom, and huge meetings were held against it in Calcutta. The debate showed how social reform and nationalism could pull in different directions, a tension that ran through the freedom movement."
+   ],
+   "src": [
+    "wp:Age_of_Consent_Act,_1891"
+   ]
+  },
+  {
+   "id": "vivekananda-at-chicago",
+   "kind": "event",
+   "y": 1893,
+   "when": "11 September 1893",
+   "title": "Swami Vivekananda speaks at Chicago",
+   "place": "calcutta",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "On 11 September 1893 Swami Vivekananda, a young monk from Calcutta and a disciple of Sri Ramakrishna, addressed the World's Parliament of Religions in Chicago. His opening words, 'Sisters and brothers of America', drew long applause, and his talks on Vedanta and the harmony of religions made him well known in America and Britain.",
+    "He returned to India in 1897 to a hero's welcome and founded the Ramakrishna Mission for service to the poor. He called on young Indians to build strength and self-confidence and to serve the people. He did not take part in politics, but many nationalists and revolutionaries of the next generation, among them Subhas Chandra Bose, said his words had inspired them. His birthday, 12 January, is now National Youth Day in India."
+   ],
+   "src": [
+    "wp:Swami_Vivekananda"
+   ]
+  },
+  {
+   "id": "ganapati-and-shivaji-festivals",
+   "kind": "event",
+   "y": 1893,
+   "when": "1893–1896",
+   "title": "Tilak's public Ganapati and Shivaji festivals",
+   "place": "pune",
+   "regions": [
+    "west",
+    "deccan"
+   ],
+   "text": [
+    "In 1893 Bal Gangadhar Tilak, editor of the Marathi weekly Kesari, encouraged the people of Poona to celebrate the Ganapati festival in public, with large processions, songs and speeches, instead of only in homes. In 1895–96 he started a festival in honour of Shivaji, the seventeenth-century Maratha king, including gatherings at Raigad fort.",
+    "The festivals brought people of different castes and classes together and carried political messages to many who could not read newspapers. Tilak used them to spread national feeling and pride in Indian history. Historians also note that they gave politics a strongly Hindu colour, which some Muslims and non-Brahmins in Maharashtra found excluding, especially after riots in Bombay in 1893."
+   ],
+   "people": [
+    "bal-gangadhar-tilak"
+   ],
+   "src": [
+    "wp:Ganesh_Chaturthi",
+    "wp:Bal_Gangadhar_Tilak"
+   ]
+  },
+  {
+   "id": "gandhi-in-south-africa",
+   "kind": "event",
+   "y": 1893,
+   "when": "1893–1914",
+   "title": "Gandhi's struggle in South Africa",
+   "regions": [],
+   "text": [
+    "In 1893 Mohandas Karamchand Gandhi, a young lawyer from Gujarat, went to South Africa to work on a legal case. In June that year he was thrown off a first-class train compartment at Pietermaritzburg because he was not white. He stayed on to fight the laws against Indians there, founded the Natal Indian Congress in 1894 and later started the newspaper Indian Opinion.",
+    "In 1906 the Transvaal government passed a law requiring all Indians to register and carry passes. Gandhi led a campaign of open, peaceful refusal that he named satyagraha, 'holding to truth'. Thousands went to jail. In 1913 he led a march of striking Indian miners and their families, in which women such as Thambi Naidoo's family and the young Valliamma took part; Valliamma died after her release from prison in 1914. A compromise in 1914 removed some of the worst laws. Gandhi returned to India in January 1915 with a method he would use against British rule."
+   ],
+   "people": [
+    "mahatma-gandhi"
+   ],
+   "src": [
+    "wp:Mahatma_Gandhi",
+    "wp:Satyagraha"
+   ]
+  },
+  {
+   "id": "patharughat-1894",
+   "kind": "event",
+   "y": 1894,
+   "when": "28 January 1894",
+   "title": "Firing on peasants at Patharughat",
+   "place": "mangaldoi",
+   "regions": [
+    "northeast"
+   ],
+   "text": [
+    "In 1893 the government raised the land revenue in Assam steeply, in many places by half or more. In Darrang district peasants held raij mel assemblies and decided not to pay the increase. The officials banned the meetings and arrested leaders.",
+    "On 28 January 1894 a large crowd of peasants gathered at Patharughat to protest. The police and troops opened fire. Official figures said fifteen people were killed; local accounts speak of many more. Patharughat is remembered in Assam as a massacre of peasants, and a memorial stands there. Similar protests against the revenue increase took place in Kamrup and other districts."
+   ],
+   "src": [
+    "wp:Patharughat"
+   ]
+  },
+  {
+   "id": "plague-and-rand-assassination",
+   "kind": "event",
+   "y": 1897,
+   "when": "1896–1897",
+   "title": "The plague measures and the killing of Rand",
+   "place": "pune",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "Bubonic plague reached Bombay in 1896 and Poona early in 1897. To stop it, the government set up a Special Plague Committee in Poona under W. C. Rand. Soldiers searched houses, took the sick and suspected to hospitals and camps, destroyed property and inspected people, including women, in ways that many found humiliating. Anger spread through the city.",
+    "On the night of 22 June 1897, as celebrations of Queen Victoria's Diamond Jubilee ended, the brothers Damodar and Balkrishna Chapekar shot Rand and another officer, Lieutenant Ayerst. Ayerst died at once and Rand a few days later. The brothers were caught after informers gave them away, and they and their younger brother Vasudeo, who killed the informers, were hanged in 1898–99. It was one of the first political killings by Indian revolutionaries."
+   ],
+   "people": [
+    "chapekar-brothers"
+   ],
+   "src": [
+    "wp:Chapekar_brothers"
+   ]
+  },
+  {
+   "id": "tilak-sedition-trial-1897",
+   "kind": "event",
+   "y": 1897,
+   "when": "1897",
+   "title": "Tilak is jailed for sedition",
+   "place": "bombay",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "After the killing of Rand, the government blamed the Kesari and its editor, Bal Gangadhar Tilak. Tilak had written sharply about the plague measures, and the paper had printed a poem and a report on the Shivaji festival that discussed Shivaji's killing of the Bijapur general Afzal Khan. In July 1897 Tilak was arrested and tried in Bombay for sedition, 'exciting disaffection' against the government.",
+    "The judge told the jury that 'disaffection' meant the absence of affection for the government, a very wide reading. Tilak was sentenced to eighteen months in prison. The trial made him famous across India as a leader willing to suffer for his views; people began to call him Lokmanya, 'respected by the people'. He was released early in 1898."
+   ],
+   "people": [
+    "bal-gangadhar-tilak"
+   ],
+   "src": [
+    "wp:Bal_Gangadhar_Tilak"
+   ]
+  },
+  {
+   "id": "bijolia-movement",
+   "kind": "event",
+   "y": 1897,
+   "when": "1897–1941",
+   "title": "The Bijolia peasant movement",
+   "place": "bijolia",
+   "regions": [
+    "west",
+    "central"
+   ],
+   "text": [
+    "Bijolia was an estate of the princely state of Mewar in Rajasthan. Its peasants, mostly of the Dhakad community, paid not only land revenue but a long list of other dues and forced labour to their jagirdar. From 1897 they protested, first by sending representatives to the Maharana of Udaipur, then by refusing to pay and leaving fields unploughed.",
+    "From 1916 the movement was led by Vijay Singh Pathik, a revolutionary who had escaped from prison, and later by Manikyalal Verma. Peasants organised a panchayat of their own, refused new dues and kept up the struggle for decades; it was reported in national newspapers and supported by Congress leaders. An agreement in 1922 reduced many dues, and the movement went on in different forms until 1941. It became a model for peasant and praja mandal movements across the princely states of Rajasthan."
+   ],
+   "people": [
+    "vijay-singh-pathik"
+   ],
+   "src": [
+    "wp:Bijolia_movement"
+   ]
+  },
+  {
+   "id": "munda-ulgulan",
+   "kind": "event",
+   "y": 1899,
+   "when": "1899–1900",
+   "title": "Birsa Munda's ulgulan",
+   "place": "ranchi",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "The Munda people of Chotanagpur had long held their land in common as khuntkatti, but outsiders, landlords, moneylenders and missions, had taken much of it, and many Mundas were forced into labour. In the 1890s Birsa Munda, a young man from Ulihatu, began to preach a new faith that called his people to give up liquor and superstitions and to take back their land and dignity. Thousands followed him, and the British jailed him from 1895 to 1897.",
+    "At Christmas 1899 Birsa's followers launched the ulgulan, the 'great tumult', attacking police stations, churches and the houses of landlords and officials in the Khunti and Ranchi area. In January 1900 troops attacked a gathering on Dombari hill and killed many, including women and children. Birsa was captured on 3 February 1900 and died in Ranchi jail on 9 June 1900, aged about twenty-five. The Chotanagpur Tenancy Act of 1908 gave some protection to Adivasi land. Jharkhand was created on his birth anniversary, 15 November, in 2000."
+   ],
+   "people": [
+    "birsa-munda"
+   ],
+   "src": [
+    "wp:Birsa_Munda"
+   ]
+  },
+  {
+   "id": "anushilan-samiti",
+   "kind": "event",
+   "y": 1902,
+   "when": "1902",
+   "title": "The Anushilan Samiti is founded in Calcutta",
+   "place": "calcutta",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "In 1902 a group of young men in Calcutta formed the Anushilan Samiti, a society for 'cultivation' of body and mind. On the surface it was a club for physical exercise, wrestling and lathi play, but its inner circle prepared for armed revolution against British rule. Pramathanath Mitra, a barrister, was its first leader, and Aurobindo Ghose and his younger brother Barindra Kumar Ghose were linked with it.",
+    "After the partition of Bengal in 1905 the Samiti grew fast, with hundreds of branches. The Dhaka Anushilan Samiti, led by Pulin Behari Das, became the largest. A group around Barindra Kumar Ghose formed the Jugantar circle, which planned bombings and killings of officials. Anushilan and Jugantar shaped revolutionary politics in Bengal for three decades; many of their members spent years in the Andaman jail, and some later turned to the Congress or to communism."
+   ],
+   "people": [
+    "aurobindo-ghose",
+    "barindra-kumar-ghose",
+    "pulin-behari-das"
+   ],
+   "src": [
+    "wp:Anushilan_Samiti"
+   ]
+  },
+  {
+   "id": "sndp-yogam-founded",
+   "kind": "event",
+   "y": 1903,
+   "when": "1903",
+   "title": "The SNDP Yogam and the fight against caste in Kerala",
+   "place": "trivandrum",
+   "regions": [
+    "south"
+   ],
+   "text": [
+    "In Travancore and Kerala, caste rules were among the strictest in India: people of the Ezhava and lower castes were kept out of temples, schools, government jobs and even public roads. In 1888 the spiritual leader Sree Narayana Guru consecrated a Shiva idol at Aruvippuram himself, defying the rule that only Brahmins could do so. In 1891 the Malayali Memorial, and in 1896 the Ezhava Memorial led by Dr P. Palpu, petitioned the Maharaja of Travancore for fair access to jobs.",
+    "In 1903 the Sree Narayana Dharma Paripalana Yogam was founded, with the Guru as its president and the poet Kumaran Asan as secretary. It built schools and temples open to all and campaigned for equal rights. Its motto, 'one caste, one religion, one God for humankind', spread widely. These movements prepared the ground for the Vaikom and Guruvayur temple-entry satyagrahas of the 1920s and 1930s."
+   ],
+   "people": [
+    "sree-narayana-guru"
+   ],
+   "src": [
+    "wp:Sree_Narayana_Dharma_Paripalana_Yogam"
+   ]
+  },
+  {
+   "id": "utkal-sammilani",
+   "kind": "event",
+   "y": 1903,
+   "when": "December 1903",
+   "title": "The Utkal Sammilani is formed",
+   "place": "cuttack",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "At the start of the twentieth century the Odia-speaking areas were divided among the Bengal Presidency, the Madras Presidency, the Central Provinces and many princely states, and in some places there were moves to replace Odia with Bengali or Hindi in schools and courts. In December 1903 Madhusudan Das, a lawyer of Cuttack known as Utkal Gourab, and others founded the Utkal Sammilani to bring these areas together and protect the language.",
+    "The Sammilani held yearly meetings and campaigned for a single Odia province. Bihar and Orissa became a province in 1912, and in 1936 Orissa became a separate province, the first in India formed on the basis of language. Later leaders such as Gopabandhu Das linked the Sammilani's work to the national movement led by the Congress."
+   ],
+   "people": [
+    "madhusudan-das",
+    "gopabandhu-das"
+   ],
+   "src": [
+    "wp:Utkal_Sammilani"
+   ]
+  },
+  {
+   "id": "abhinav-bharat-founded",
+   "kind": "event",
+   "y": 1904,
+   "when": "1899–1904",
+   "title": "Abhinav Bharat is founded in Nashik",
+   "place": "nashik",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "In 1899 the brothers Ganesh and Vinayak Damodar Savarkar and their friends in Nashik formed a secret group called the Mitra Mela. In 1904 it was renamed Abhinav Bharat, 'young India', after the Italian revolutionary Mazzini's Young Italy. Its members took oaths to fight for independence by armed means, collected arms and printed pamphlets.",
+    "When Vinayak went to study law in London in 1906 he carried its ideas to India House there. In 1909 the group's members were linked to the killing of A. M. T. Jackson, the collector of Nashik, and many were tried in the Nashik conspiracy case. Ganesh Savarkar was transported for life to the Andaman Islands for publishing revolutionary poems, and Vinayak was later sentenced to two terms of transportation. The society was formally dissolved in 1952."
+   ],
+   "people": [
+    "vinayak-damodar-savarkar"
+   ],
+   "src": [
+    "wp:Abhinav_Bharat_Society"
+   ]
+  },
+  {
+   "id": "india-house-london",
+   "kind": "event",
+   "y": 1905,
+   "when": "1905–1910",
+   "title": "India House in London",
+   "regions": [],
+   "text": [
+    "In 1905 Shyamji Krishna Varma, a Sanskrit scholar and lawyer from Kutch, founded the Indian Home Rule Society in London and opened India House, a hostel for Indian students in Highgate. He started a monthly paper, The Indian Sociologist, and offered scholarships to young Indians who promised not to take jobs under the British government.",
+    "India House became a meeting place for young radicals, among them V. D. Savarkar, Madan Lal Dhingra, V. V. S. Aiyar and Senapati Bapat, who studied revolutions abroad and learned to make bombs. After Dhingra shot Sir Curzon Wyllie in London in 1909, the police closed in. Krishna Varma had already moved to Paris, and India House broke up in 1910. Its members carried revolutionary ideas back to India and to Europe and America."
+   ],
+   "people": [
+    "shyamji-krishna-varma",
+    "madan-lal-dhingra"
+   ],
+   "src": [
+    "wp:India_House"
+   ]
+  }
+ ]
+}
