@@ -1,0 +1,87 @@
+{
+ "id": "tarabai",
+ "name": "Tarabai",
+ "tagline": "The Maratha queen regent who led the war against Aurangzeb after her husband's death",
+ "life": "1675–1761; regent 1700–1707",
+ "summary": "Tarabai was the wife of Rajaram, Shivaji's younger son. When Rajaram died in 1700, in the middle of the long war with the Mughals, she made her small son king and led the Maratha state herself. For seven years she directed the commanders who raided Mughal territory as far as Malwa and Gujarat, while Aurangzeb besieged one fort after another. After the emperor's death the Mughals released Shahu, Sambhaji's son, and Tarabai lost the struggle for the throne, but she founded the separate house of Kolhapur and stayed a force in Maratha politics until she died at about eighty-six.",
+ "story": [
+  {
+   "heading": "A commander's daughter",
+   "when": "1675–1700",
+   "text": [
+    "Tarabai was a daughter of Hambirrao Mohite, Shivaji's commander-in-chief, and was married young to Shivaji's son Rajaram. After [[person:sambhaji|Sambhaji]] was captured and killed in 1689, Rajaram escaped from the Mughal net to Jinji, far to the south in the Tamil country, and held it through an eight-year siege. Tarabai joined him there. In 1698 Jinji fell and Rajaram returned to Maharashtra, where he died at Sinhagad in March 1700."
+   ]
+  },
+  {
+   "heading": "Regent for her son",
+   "when": "1700",
+   "text": [
+    "With Sambhaji's son [[person:shahu|Shahu]] a prisoner in the Mughal camp, Tarabai had her four-year-old son proclaimed king as Shivaji II and took charge of the government. Rajaram's other widow and some ministers opposed her, but she won over the leading commanders.",
+    "Her opponent was the emperor [[person:aurangzeb|Aurangzeb]] himself, then over eighty, who had been campaigning in the Deccan since 1682 and was taking the Maratha hill forts one by one."
+   ]
+  },
+  {
+   "heading": "A war without a capital",
+   "when": "1700–1707",
+   "text": [
+    "Tarabai did not try to hold every fort. She let the Mughals spend months on sieges while Maratha horsemen under commanders such as Dhanaji Jadhav moved around them, cut their supplies and raided far beyond the Deccan, into Khandesh, Berar, Malwa and Gujarat. Forts the Mughals took were often bought back or retaken soon after.",
+    "The Mughal historian Khafi Khan, no friend of the Marathas, wrote that she managed the army and the government with great energy, and that after Rajaram's death the Maratha power grew from day to day. Aurangzeb died at Ahmednagar in March 1707 with the war unwon. See [[event:death-of-aurangzeb|the death of Aurangzeb]]."
+   ]
+  },
+  {
+   "heading": "Shahu returns",
+   "when": "1707–1714",
+   "text": [
+    "In 1707 the Mughals released Shahu, hoping, as one adviser said, to split the Marathas. Tarabai declared that he was an impostor and that the kingdom had been won by Rajaram, not inherited. The two sides fought at Khed in October 1707, and most commanders went over to Shahu. With the help of his minister Balaji Vishwanath, the first of the peshwas, Shahu was crowned at Satara in 1708.",
+    "Tarabai set up her own court at Panhala and then Kolhapur. In 1714 a palace coup by Rajaram's other widow put a different son on the Kolhapur throne, and Tarabai was confined. In 1731 the treaty of Warna fixed the two kingdoms of Satara and Kolhapur."
+   ]
+  },
+  {
+   "heading": "The last challenge",
+   "when": "1730–1761",
+   "text": [
+    "Tarabai later moved to Satara and was reconciled with Shahu. When Shahu was dying childless in 1749, she produced a young man she said was her grandson, Rajaram II, and he was adopted as heir. She then tried to rule through him against the peshwa Balaji Bajirao, and when he would not obey she had him confined in Satara fort, declaring him an impostor after all. Her attempt to overthrow the peshwa failed in 1750–1751, and she lived on in Satara until her death in December 1761, months after the [[event:third-battle-of-panipat|third battle of Panipat]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Historians agree that the seven years of her regency were a turning point: the Maratha state survived the full force of the Mughal empire and came out of the war spread across western and central India. She is remembered in Maharashtra as one of the strongest rulers of the Maratha house, and the Kolhapur line she founded ruled until 1949."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Maratha letters and orders issued in her name, the Mughal histories of Khafi Khan and Bhimsen Saxena, and the treaty of Warna."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Marathi bakhars written in Shahu's and the peshwas' time, which were often hostile to her."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Rajaram II was really her grandson, and how much of the Maratha strategy after 1700 was hers rather than her commanders'."
+  }
+ ],
+ "related": [
+  "shivaji",
+  "sambhaji",
+  "shahu",
+  "aurangzeb"
+ ],
+ "sources": [
+  {
+   "title": "Tarabai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tarabai",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (Cambridge University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Stewart+Gordon",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, History of Aurangzib, volume 5 (1924)",
+   "url": "https://openlibrary.org/search?q=History+of+Aurangzib+Jadunath+Sarkar",
+   "unverified": true
+  }
+ ]
+}
