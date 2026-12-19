@@ -1,0 +1,536 @@
+{
+ "batch": "f04",
+ "entries": [
+  {
+   "id": "mahatma-gandhi",
+   "kind": "fighter",
+   "name": "Mahatma Gandhi",
+   "life": "1869–1948",
+   "y": 1930,
+   "role": "leader of the national movement",
+   "place": "sabarmati",
+   "regions": [
+    "west",
+    "ganga",
+    "east",
+    "south",
+    "deccan",
+    "northwest"
+   ],
+   "text": [
+    "Mohandas Karamchand Gandhi was born at Porbandar in Gujarat, studied law in London and spent twenty years in South Africa, where he developed satyagraha, non-violent resistance. Back in India from 1915, he led campaigns at Champaran, Kheda and Ahmedabad and then turned the Congress into a mass movement through non-cooperation (1920–22), civil disobedience and the Salt March (1930), and Quit India (1942). He spent about six years of his life in Indian jails.",
+    "He tied the struggle for freedom to a 'constructive programme': spinning and khadi, Hindu–Muslim unity, the end of untouchability, village industries and basic education. People called him Mahatma, great soul, and Bapu, father. He opposed partition and spent the months around independence trying to stop communal killing in Noakhali, Calcutta and Delhi. On 30 January 1948 he was shot dead in Delhi by Nathuram Godse."
+   ],
+   "full": "salt-march",
+   "src": [
+    "wp:Mahatma_Gandhi"
+   ]
+  },
+  {
+   "id": "kasturba-gandhi",
+   "kind": "fighter",
+   "name": "Kasturba Gandhi",
+   "life": "1869–1944",
+   "y": 1942,
+   "role": "satyagrahi and wife of Mahatma Gandhi",
+   "place": "pune",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "Kasturba Kapadia was married to Mohandas Gandhi at thirteen. She lived through his experiments in simple living in South Africa and took part in satyagraha there herself; in 1913 she was jailed for three months for joining a protest against a law that refused to recognise Hindu and Muslim marriages.",
+    "In India she ran the ashram households, taught women and children in Champaran about health and hygiene, and was jailed several times, including at Rajkot in 1939. Arrested with Gandhi in August 1942, she was held in the Aga Khan Palace at Poona, where she died on 22 February 1944. People called her 'Ba', mother."
+   ],
+   "src": [
+    "wp:Kasturba_Gandhi"
+   ]
+  },
+  {
+   "id": "jawaharlal-nehru",
+   "kind": "fighter",
+   "name": "Jawaharlal Nehru",
+   "life": "1889–1964",
+   "y": 1929,
+   "role": "Congress leader, first prime minister of India",
+   "place": "prayagraj",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Jawaharlal Nehru, son of Motilal Nehru, was educated at Harrow and Cambridge and became a lawyer in Allahabad. He joined Gandhi's movement in 1920 after meeting the peasants of Awadh, and became the leader of the younger, more radical Congress members. As Congress president at Lahore in 1929 he declared the goal of complete independence. He was jailed nine times, for about nine years in all, and wrote his Autobiography, Glimpses of World History and The Discovery of India in prison.",
+    "He pressed for socialism, planning and an outward-looking India, and was the chief author of the Karachi resolution on fundamental rights. He led the interim government from 1946 and became India's first prime minister in August 1947, holding the post until his death in 1964."
+   ],
+   "src": [
+    "wp:Jawaharlal_Nehru"
+   ]
+  },
+  {
+   "id": "motilal-nehru",
+   "kind": "fighter",
+   "name": "Motilal Nehru",
+   "life": "1861–1931",
+   "y": 1923,
+   "role": "lawyer and founder of the Swaraj Party",
+   "place": "prayagraj",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Motilal Nehru was one of the most successful lawyers in India, living in grand style at Anand Bhavan in Allahabad. At first a moderate, he joined Gandhi in 1920, gave up his practice and his luxuries and went to jail. He was president of the Congress in 1919 and 1928.",
+    "With C. R. Das he founded the Swaraj Party in 1923 to fight within the councils, and led it in the Central Legislative Assembly. In 1928 he chaired the committee that wrote the Nehru Report, a draft constitution for India. He gave Anand Bhavan to the nation and died in February 1931."
+   ],
+   "src": [
+    "wp:Motilal_Nehru"
+   ]
+  },
+  {
+   "id": "vallabhbhai-patel",
+   "kind": "fighter",
+   "name": "Vallabhbhai Patel",
+   "life": "1875–1950",
+   "y": 1928,
+   "role": "organiser of peasant satyagrahas, 'Sardar'",
+   "place": "bardoli",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "Vallabhbhai Patel was a successful barrister in Ahmedabad when he joined Gandhi in the Kheda satyagraha of 1918. He became the great organiser of the movement in Gujarat, leading the Nagpur flag satyagraha, the Borsad satyagraha and, in 1928, the Bardoli satyagraha, after which he was called 'Sardar', leader. He was Congress president at Karachi in 1931 and was jailed many times.",
+    "As the Congress's chief party manager in the 1930s and 1940s, he shaped its organisation and its dealings with the British. As India's first deputy prime minister and home minister, he led the integration of more than five hundred princely states into India in 1947–49. He died in December 1950."
+   ],
+   "src": [
+    "wp:Vallabhbhai_Patel"
+   ]
+  },
+  {
+   "id": "subhas-chandra-bose",
+   "kind": "fighter",
+   "name": "Subhas Chandra Bose",
+   "life": "1897–1945",
+   "y": 1943,
+   "role": "leader of the Indian National Army, 'Netaji'",
+   "place": "singapore",
+   "regions": [
+    "east",
+    "seasia"
+   ],
+   "text": [
+    "Subhas Chandra Bose was born at Cuttack, passed the Indian Civil Service examination in 1920 and resigned in 1921 to join the national movement under C. R. Das. He was jailed many times, became mayor of Calcutta and was Congress president in 1938 and 1939. After clashing with Gandhi over how to fight Britain, he resigned and founded the Forward Bloc.",
+    "Escaping from house arrest in 1941, he went to Germany and then to South-East Asia, where in 1943 he led the Indian National Army and the Azad Hind government with Japanese support. His calls 'Dilli chalo' and 'Jai Hind' became famous. He died of injuries after an air crash in Taipei in August 1945, though some refused to believe it for decades. He is remembered as 'Netaji', respected leader."
+   ],
+   "src": [
+    "wp:Subhas_Chandra_Bose"
+   ]
+  },
+  {
+   "id": "b-r-ambedkar",
+   "kind": "fighter",
+   "name": "B. R. Ambedkar",
+   "life": "1891–1956",
+   "y": 1927,
+   "role": "leader of the Dalit movement and chief architect of the Constitution",
+   "place": "mahad",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "Bhimrao Ramji Ambedkar was born at Mhow into a Mahar family, one of the 'untouchable' castes, and faced exclusion at school. He earned doctorates from Columbia University and the London School of Economics. From the 1920s he led the struggle of the depressed classes for dignity and rights: the Mahad satyagraha, the Kalaram temple satyagraha, and the demand for political representation at the Round Table Conferences, which led to the Poona Pact of 1932.",
+    "He argued that freedom from British rule meant little without freedom from caste, and he often disagreed with Gandhi and the Congress. He founded the Independent Labour Party in 1936 and wrote Annihilation of Caste. He served on the viceroy's council from 1942, chaired the drafting committee of the Constitution and became India's first law minister. In 1956 he became a Buddhist with hundreds of thousands of followers, shortly before his death."
+   ],
+   "src": [
+    "wp:B._R._Ambedkar"
+   ]
+  },
+  {
+   "id": "rajendra-prasad",
+   "kind": "fighter",
+   "name": "Rajendra Prasad",
+   "life": "1884–1963",
+   "y": 1917,
+   "role": "Bihar leader, first president of India",
+   "place": "patna",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Rajendra Prasad was born at Zeradei in Bihar and became a leading lawyer. He joined Gandhi at Champaran in 1917, gave up his practice during non-cooperation and became the foremost Congress leader of Bihar. He led relief work after the Bihar earthquake of 1934 and was Congress president three times.",
+    "He was jailed during civil disobedience and the Quit India movement. In December 1946 he was elected president of the Constituent Assembly, and in 1950 he became the first president of the Republic of India, serving until 1962."
+   ],
+   "src": [
+    "wp:Rajendra_Prasad"
+   ]
+  },
+  {
+   "id": "abul-kalam-azad",
+   "kind": "fighter",
+   "name": "Maulana Abul Kalam Azad",
+   "life": "1888–1958",
+   "y": 1940,
+   "role": "scholar and Congress president",
+   "place": "calcutta",
+   "regions": [
+    "east",
+    "ganga"
+   ],
+   "text": [
+    "Abul Kalam Azad was born in Mecca and grew up in Calcutta, a brilliant scholar of Islam who started the Urdu weekly Al-Hilal in 1912 to call Muslims to the national cause; the British banned it and interned him. He was a leader of the Khilafat movement and in 1923, at thirty-five, became the youngest president of the Congress.",
+    "He was Congress president again from 1940 to 1946, through the Quit India movement, when he was jailed in Ahmednagar fort, and led its talks with the Cripps mission and the Cabinet Mission. He strongly opposed partition and the idea that Hindus and Muslims were separate nations. He became independent India's first education minister. His memoir India Wins Freedom tells his view of those years."
+   ],
+   "src": [
+    "wp:Abul_Kalam_Azad"
+   ]
+  },
+  {
+   "id": "c-rajagopalachari",
+   "kind": "fighter",
+   "name": "C. Rajagopalachari",
+   "life": "1878–1972",
+   "y": 1930,
+   "role": "Congress leader of the Madras Presidency, 'Rajaji'",
+   "place": "vedaranyam",
+   "regions": [
+    "south"
+   ],
+   "text": [
+    "Chakravarti Rajagopalachari was a lawyer of Salem who joined Gandhi in 1919 and became the leading Congressman of the Tamil country. He led the salt march to Vedaranyam in 1930, worked against untouchability and liquor, and was premier of the Madras Presidency from 1937 to 1939.",
+    "He opposed the Quit India movement in 1942 and proposed a formula for agreement with the Muslim League, which led to the Gandhi–Jinnah talks of 1944. After independence he was governor of West Bengal and then, in 1948–50, the only Indian governor-general of India. Later he founded the Swatantra Party. He was also a writer in Tamil and English."
+   ],
+   "src": [
+    "wp:C._Rajagopalachari"
+   ]
+  },
+  {
+   "id": "sarojini-naidu",
+   "kind": "fighter",
+   "name": "Sarojini Naidu",
+   "life": "1879–1949",
+   "y": 1930,
+   "role": "poet and Congress leader, 'Nightingale of India'",
+   "place": "hyderabad",
+   "regions": [
+    "deccan",
+    "west"
+   ],
+   "text": [
+    "Sarojini Chattopadhyay was born in Hyderabad, studied in England and became a celebrated poet in English, known as the 'Nightingale of India'. She joined the national movement during the swadeshi years and campaigned for women's rights and Hindu–Muslim unity.",
+    "In 1925 she became the first Indian woman president of the Congress. She walked with Gandhi in the Salt March and led the raid on the Dharasana salt works in 1930 after his arrest. She was jailed several times, including during Quit India. In 1947 she became governor of the United Provinces, the first woman governor in India."
+   ],
+   "src": [
+    "wp:Sarojini_Naidu"
+   ]
+  },
+  {
+   "id": "muhammad-ali-jinnah",
+   "kind": "fighter",
+   "name": "Muhammad Ali Jinnah",
+   "life": "1876–1948",
+   "y": 1940,
+   "role": "leader of the Muslim League, founder of Pakistan",
+   "place": "bombay",
+   "regions": [
+    "west",
+    "northwest"
+   ],
+   "text": [
+    "Muhammad Ali Jinnah was born in Karachi and became one of the leading barristers of Bombay. He began as a member of the Congress and a liberal nationalist, defended Tilak in court, and was called an 'ambassador of Hindu–Muslim unity' after he helped make the Lucknow Pact of 1916. He left the Congress in 1920, opposing Gandhi's mass non-cooperation.",
+    "From the mid-1930s he rebuilt the Muslim League and argued that Muslims were a separate nation. Under his leadership the League adopted the Lahore resolution of 1940 and won most Muslim seats in the elections of 1945–46. In August 1947 he became the first governor-general of Pakistan, and he died in September 1948. In Pakistan he is honoured as Quaid-i-Azam, the great leader."
+   ],
+   "src": [
+    "wp:Muhammad_Ali_Jinnah"
+   ]
+  },
+  {
+   "id": "khan-abdul-ghaffar-khan",
+   "kind": "fighter",
+   "name": "Khan Abdul Ghaffar Khan",
+   "life": "1890–1988",
+   "y": 1930,
+   "role": "leader of the Khudai Khidmatgar, 'Frontier Gandhi'",
+   "place": "peshawar",
+   "regions": [
+    "northwest"
+   ],
+   "text": [
+    "Abdul Ghaffar Khan, from Utmanzai near Peshawar, opened schools among the Pashtuns and in 1929 founded the Khudai Khidmatgar, 'servants of God', a movement of volunteers sworn to non-violence and service, in a land known for its feuds. His followers wore red shirts. He became one of Gandhi's closest companions and was called 'Badshah Khan' and 'Frontier Gandhi'.",
+    "He was jailed many times by the British, and his movement made the North-West Frontier Province a Congress stronghold. He opposed partition. After 1947 he was jailed for long periods by the government of Pakistan, and he spent much of his life in prison or exile. India gave him the Bharat Ratna in 1987. He died in 1988."
+   ],
+   "src": [
+    "wp:Abdul_Ghaffar_Khan"
+   ]
+  },
+  {
+   "id": "chittaranjan-das",
+   "kind": "fighter",
+   "name": "Chittaranjan Das",
+   "life": "1870–1925",
+   "y": 1923,
+   "role": "lawyer and Bengal leader, 'Deshbandhu'",
+   "place": "calcutta",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "Chittaranjan Das became famous as the lawyer who defended Aurobindo Ghose in the Alipore bomb case in 1908–09. In 1920 he gave up one of the largest legal practices in India to join non-cooperation, and became the leader of the movement in Bengal. He was jailed in 1921.",
+    "With Motilal Nehru he founded the Swaraj Party in 1923, and in Bengal he made a pact with Muslim leaders to share jobs and seats fairly. He became the first mayor of Calcutta in 1924, with Subhas Bose as his chief executive. He died at Darjeeling in June 1925. He was called 'Deshbandhu', friend of the country."
+   ],
+   "src": [
+    "wp:Chittaranjan_Das"
+   ]
+  },
+  {
+   "id": "mohammad-ali-jauhar",
+   "kind": "fighter",
+   "name": "Mohammad Ali Jauhar",
+   "life": "1878–1931",
+   "y": 1920,
+   "role": "journalist and Khilafat leader",
+   "place": "delhi",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Mohammad Ali, who wrote under the name Jauhar, studied at Aligarh and Oxford and started the English weekly Comrade and the Urdu daily Hamdard. Interned by the British during the First World War for his sympathy with Turkey, he became with his brother Shaukat Ali the leader of the Khilafat movement and a partner of Gandhi in non-cooperation.",
+    "He was jailed again in 1921 and was president of the Congress in 1923. Later he drifted away from the Congress. He went to London for the first Round Table Conference in 1930 though seriously ill, saying he would not return to a slave country, and died there in January 1931. He was buried in Jerusalem."
+   ],
+   "src": [
+    "wp:Maulana_Mohammad_Ali_Jauhar"
+   ]
+  },
+  {
+   "id": "shaukat-ali",
+   "kind": "fighter",
+   "name": "Shaukat Ali",
+   "life": "1873–1938",
+   "y": 1920,
+   "role": "Khilafat leader",
+   "place": "bombay",
+   "regions": [
+    "ganga",
+    "west"
+   ],
+   "text": [
+    "Shaukat Ali was the elder brother of Mohammad Ali Jauhar and, like him, a product of Aligarh. A big, forceful man, he was the chief organiser of the Khilafat movement, travelling across India with Gandhi in 1920–21. He was interned during the war and jailed in 1921 with his brother after the Karachi Khilafat conference.",
+    "In the later 1920s he grew apart from the Congress and joined the Muslim League in the 1930s. He died in 1938."
+   ],
+   "src": [
+    "wp:Shaukat_Ali_(Indian_politician)"
+   ]
+  },
+  {
+   "id": "hakim-ajmal-khan",
+   "kind": "fighter",
+   "name": "Hakim Ajmal Khan",
+   "life": "1868–1927",
+   "y": 1921,
+   "role": "physician and Congress president",
+   "place": "delhi",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Hakim Ajmal Khan was a famous physician of Unani medicine in Delhi who founded the Tibbiya College there. He joined the national movement during the Rowlatt and Khilafat agitations and was president of the Congress in 1921, at its Ahmedabad session, and of the Khilafat Committee.",
+    "He was one of the founders of the Jamia Millia Islamia and its first chancellor, and he worked all his life for Hindu–Muslim unity. He died in 1927."
+   ],
+   "src": [
+    "wp:Hakim_Ajmal_Khan"
+   ]
+  },
+  {
+   "id": "jamnalal-bajaj",
+   "kind": "fighter",
+   "name": "Jamnalal Bajaj",
+   "life": "1889–1942",
+   "y": 1923,
+   "role": "businessman and Gandhian, treasurer of the Congress",
+   "place": "wardha",
+   "regions": [
+    "central",
+    "west"
+   ],
+   "text": [
+    "Jamnalal Bajaj was a rich businessman of Wardha who gave up his title of Rai Bahadur and joined Gandhi in 1920. He became the Congress's treasurer, funded much of its constructive work, and gave the land on which the Sevagram ashram was built. Gandhi called him his fifth son.",
+    "He organised the Nagpur flag satyagraha in 1923, opened his family's temple at Wardha to Dalits in 1928, and led the praja mandal movement in Jaipur state. He was jailed several times and died in 1942. His business house grew into one of India's largest companies."
+   ],
+   "src": [
+    "wp:Jamnalal_Bajaj"
+   ]
+  },
+  {
+   "id": "vinoba-bhave",
+   "kind": "fighter",
+   "name": "Vinoba Bhave",
+   "life": "1895–1982",
+   "y": 1940,
+   "role": "Gandhian, first individual satyagrahi",
+   "place": "wardha",
+   "regions": [
+    "central",
+    "west"
+   ],
+   "text": [
+    "Vinoba Bhave left his studies in 1916 to join Gandhi's ashram, and became one of his closest followers, known for his learning and austerity. He took part in the flag satyagraha and was jailed several times. In October 1940 Gandhi chose him as the first person to offer individual satyagraha against the war.",
+    "He was jailed again during the Quit India years. After independence he walked across India asking landowners to give land to the landless, the Bhoodan movement, which began in Telangana in 1951."
+   ],
+   "src": [
+    "wp:Vinoba_Bhave"
+   ]
+  },
+  {
+   "id": "jayaprakash-narayan",
+   "kind": "fighter",
+   "name": "Jayaprakash Narayan",
+   "life": "1902–1979",
+   "y": 1942,
+   "role": "socialist leader and hero of the Quit India underground",
+   "place": "patna",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Jayaprakash Narayan, called JP, was born in Bihar and studied in the United States, where he became a Marxist. He returned in 1929, joined the Congress and in 1934 became general secretary of the Congress Socialist Party.",
+    "Jailed in 1942, on the night of Diwali in November he and five comrades climbed over the wall of Hazaribagh jail and escaped. He organised underground resistance during the Quit India movement until he was caught in 1943 and tortured in the Lahore fort. After independence he worked in the socialist and Sarvodaya movements and in the 1970s led the movement against the Emergency."
+   ],
+   "src": [
+    "wp:Jayaprakash_Narayan"
+   ]
+  },
+  {
+   "id": "ram-manohar-lohia",
+   "kind": "fighter",
+   "name": "Ram Manohar Lohia",
+   "life": "1910–1967",
+   "y": 1942,
+   "role": "socialist leader",
+   "place": "bombay",
+   "regions": [
+    "ganga",
+    "west"
+   ],
+   "text": [
+    "Ram Manohar Lohia, from Akbarpur in the United Provinces, earned a doctorate in Berlin and returned to join the Congress Socialist Party. During the Quit India movement he went underground, helped run the secret Congress Radio and organised resistance; arrested in 1944, he was held and tortured in the Lahore fort.",
+    "In June 1946 he defied the Portuguese ban on public meetings in Goa, starting the Goan freedom movement. After independence he led the socialist movement, spoke for the use of Indian languages and against caste, and was a fierce critic of Nehru's government."
+   ],
+   "src": [
+    "wp:Ram_Manohar_Lohia"
+   ]
+  },
+  {
+   "id": "acharya-narendra-dev",
+   "kind": "fighter",
+   "name": "Acharya Narendra Dev",
+   "life": "1889–1956",
+   "y": 1934,
+   "role": "educator and socialist leader",
+   "place": "patna",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "Narendra Dev, from Sitapur in the United Provinces, gave up law during non-cooperation to teach at the new national university, Kashi Vidyapith, of which he later became principal; he was called 'Acharya', teacher. He was a scholar of Buddhism and of Marxism.",
+    "He was the first president of the Congress Socialist Party in 1934, was jailed many times, and was held in Ahmednagar fort with the Congress leaders in 1942–45. After independence he led the Socialist Party and served as vice-chancellor of Lucknow and Banaras Hindu universities."
+   ],
+   "src": [
+    "wp:Acharya_Narendra_Dev"
+   ]
+  },
+  {
+   "id": "kamaladevi-chattopadhyay",
+   "kind": "fighter",
+   "name": "Kamaladevi Chattopadhyay",
+   "life": "1903–1988",
+   "y": 1930,
+   "role": "socialist, women's leader and later revivalist of crafts",
+   "place": "bombay",
+   "regions": [
+    "west",
+    "south"
+   ],
+   "text": [
+    "Kamaladevi was born in Mangalore and was widowed young. In 1926 she became the first woman in India to stand for election to a legislature, in Madras. During the salt satyagraha in 1930 she sold contraband salt on the Bombay stock exchange and was arrested.",
+    "She was a founder of the Congress Socialist Party and a leader of the All India Women's Conference, travelled abroad to speak for India's freedom and was jailed several times. After independence she organised the resettlement of refugees from Pakistan and led the revival of Indian handicrafts, theatre and the arts."
+   ],
+   "src": [
+    "wp:Kamaladevi_Chattopadhyay"
+   ]
+  },
+  {
+   "id": "aruna-asaf-ali",
+   "kind": "fighter",
+   "name": "Aruna Asaf Ali",
+   "life": "1909–1996",
+   "y": 1942,
+   "role": "heroine of the Quit India movement",
+   "place": "bombay",
+   "regions": [
+    "west",
+    "ganga"
+   ],
+   "text": [
+    "Aruna Ganguly married the Congress leader Asaf Ali and joined the salt satyagraha in 1930, for which she was jailed. On 9 August 1942, after the leaders had been arrested, she raised the national flag at the Gowalia Tank maidan in Bombay, starting the Quit India movement.",
+    "She then went underground for four years, helping to lead the resistance and edit the Congress paper Inquilab; the government offered a reward for her capture. She supported the naval ratings in 1946. After independence she became the first mayor of Delhi in 1958 and was awarded the Bharat Ratna after her death in 1996."
+   ],
+   "src": [
+    "wp:Aruna_Asaf_Ali"
+   ]
+  },
+  {
+   "id": "e-v-ramasamy",
+   "kind": "fighter",
+   "name": "E. V. Ramasamy (Periyar)",
+   "life": "1879–1973",
+   "y": 1925,
+   "role": "social reformer, founder of the Self-Respect movement",
+   "place": "erode",
+   "regions": [
+    "south"
+   ],
+   "text": [
+    "Erode Venkatappa Ramasamy, later known as Periyar, was a merchant of Erode who joined the Congress in 1919, picketed liquor shops during non-cooperation and was twice jailed in the Vaikom satyagraha of 1924. He left the Congress in 1925, convinced that it would not fight caste and Brahmin dominance.",
+    "He founded the Self-Respect movement, attacking caste, religious superstition and the subordination of women, and led the protests against compulsory Hindi in 1937–40. He led the Justice Party from 1938 and founded the Dravidar Kazhagam in 1944. He saw independence under the Congress as a transfer of power to the north and to the upper castes, and called on his followers to mark 15 August 1947 as a day of mourning."
+   ],
+   "src": [
+    "wp:Periyar"
+   ]
+  },
+  {
+   "id": "pattabhi-sitaramayya",
+   "kind": "fighter",
+   "name": "Pattabhi Sitaramayya",
+   "life": "1880–1959",
+   "y": 1939,
+   "role": "Congress leader of Andhra and its historian",
+   "place": "rajahmundry",
+   "regions": [
+    "south",
+    "deccan"
+   ],
+   "text": [
+    "Bhogaraju Pattabhi Sitaramayya was a doctor from Machilipatnam who became a leader of the Congress in the Telugu country and a champion of a separate Andhra province. He founded the Andhra Bank in 1923 and wrote the official History of the Indian National Congress, published in 1935.",
+    "In 1939 he was Gandhi's candidate for Congress president and was defeated by Subhas Chandra Bose. He was jailed during Quit India with the Working Committee in Ahmednagar fort. He became Congress president in 1948 and later governor of Madhya Pradesh."
+   ],
+   "src": [
+    "wp:Bhogaraju_Pattabhi_Sitaramayya"
+   ]
+  },
+  {
+   "id": "bhulabhai-desai",
+   "kind": "fighter",
+   "name": "Bhulabhai Desai",
+   "life": "1877–1946",
+   "y": 1945,
+   "role": "lawyer and defender of the INA officers",
+   "place": "delhi",
+   "regions": [
+    "west",
+    "ganga"
+   ],
+   "text": [
+    "Bhulabhai Desai was one of the leading lawyers of Bombay. He represented the peasants of Bardoli before the inquiry of 1928 and led the Congress members in the Central Legislative Assembly in the 1930s. In 1945 he made a proposal with Liaquat Ali Khan of the Muslim League for an interim government, which the Congress did not accept.",
+    "In November 1945, though ill, he led the defence of the Indian National Army officers at the Red Fort trial, arguing that they had fought as soldiers of a free government. His defence won wide admiration. He died in May 1946."
+   ],
+   "src": [
+    "wp:Bhulabhai_Desai"
+   ]
+  }
+ ]
+}
