@@ -24,7 +24,7 @@ Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged an
 
 Done on `v0.4-people-and-dynasties`:
 
-- **People tab** (`#/people`, `#/person/<id>`): 947 people, each with a page and a drawn portrait. 96 have complete life stories (`content/people/stories/`), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **People tab** (`#/people`, `#/person/<id>`): 947 people, each with a page and a drawn portrait. 111 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 66 pages (42 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
 - **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **31 new event pages** from Naxalbari (1967) to December 2026 (list in section 4, item 4).
 - `tools/check_content.py`: 0 errors, about 330 warnings (unverified sources, untranslated new content, short new events).
@@ -78,8 +78,9 @@ Found while testing, still open:
 - [ ] Some role lines repeat the years ("king of Magadha, 6th–5th century BCE" under "6th–5th century BCE").
 - [ ] Indian powers in the ruler list with no dynasty page yet: Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras of Sindh, Sikkim, Kalabhras, Maitrakas of Valabhi, Gonds of Garha, Somavamshis of Odisha, Maldives sultanate.
 
-### 2. More complete life stories (96 of 947)
-Next ones: Humayun, Jahangir, Iltutmish, Balban, Muhammad bin Tughlaq, Sambhaji, Tarabai, Didda, Rudrama Devi, Malik Ambar, Guru Arjan, Ibn Battuta, Srinivasa Ramanujan, C. V. Raman, Sree Narayana Guru. Then others who appear often in chapters and events. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
+### 2. More complete life stories (111 of 947)
+Written on 19 December 2026: Humayun, Jahangir, Iltutmish, Balban, Muhammad bin Tughlaq, Sambhaji, Tarabai, Didda, Rudrama Devi, Malik Ambar, Guru Arjan, Ibn Battuta, Srinivasa Ramanujan, C. V. Raman, Sree Narayana Guru.
+Next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Sher Shah Suri's rival Hemu, Bairam Khan, Nur Jahan, Shahu, Guru Tegh Bahadur, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 3. Translations of everything new
 Kannada first, then Hindi, Tamil, Telugu, Malayalam. Until then English shows with the "English" chip.
@@ -88,7 +89,7 @@ Kannada first, then Hindi, Tamil, Telugu, Malayalam. Until then English shows wi
 |---|---|---|---|---|---|---|
 | Chapter 13 story pages | 5 pages | ✘ | ✘ | ✘ | ✘ | ✘ |
 | New event pages | 31 | ✘ | ✘ | ✘ | ✘ | ✘ |
-| Life stories | 96 | ✘ | ✘ | ✘ | ✘ | ✘ |
+| Life stories | 111 | ✘ | ✘ | ✘ | ✘ | ✘ |
 | Dynasty and group pages | 66 | ✘ | ✘ | ✘ | ✘ | ✘ |
 | Names of people (no translated name yet) | 279 | ✘ | ✘ | ✘ | ✘ | ✘ |
 
@@ -99,7 +100,7 @@ They are about 900–1,400 words; the guide is 2,000–3,500 (background 300–6
 `article-370`, `ayodhya`, `bangladesh-uprising-2024`, `bhopal-gas-disaster`, `chandrayaan-3`, `citizenship-law-protests`, `covid-19-in-india`, `demonetisation-and-gst`, `election-2014`, `election-2024`, `farmers-protest`, `galwan-clash`, `gujarat-2002`, `indian-ocean-tsunami`, `kashmir-1990`, `mandal-commission`, `manipur-violence-2023`, `mumbai-attacks-2008`, `naxalite-insurgency`, `nepal-earthquake-2015`, `nepal-uprising-2025`, `operation-sindoor`, `protests-2011-2012`, `rights-judgments-2018`, `rights-laws-2005`, `sri-lanka-crisis-2022`, `state-elections-2026`, `taliban-return-2021`, `telangana-statehood`, `violence-of-1984`, `womens-reservation-and-delimitation`.
 
 ### 5. Pictures of people
-Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 96 life stories. Never use a picture without a clear licence.
+Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 111 life stories. Never use a picture without a clear licence.
 
 ### 6. Check sources
 Most event, story and dynasty sources are marked `unverified` (nobody opened them). Open each, fix or replace broken or wrong ones, add book sources, and remove `unverified`. The older plan named `tools/check_links.py`, but that file does not exist yet; write it, or check by hand.
