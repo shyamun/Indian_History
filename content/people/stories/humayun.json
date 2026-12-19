@@ -1,0 +1,98 @@
+{
+ "id": "humayun",
+ "name": "Humayun",
+ "tagline": "The second Mughal emperor, who lost his father's kingdom and won it back fifteen years later",
+ "life": "1508–1556; r. 1530–1540 and 1555–1556",
+ "summary": "Humayun inherited a new and unsettled kingdom from his father Babur. Within ten years he had lost it to Sher Shah Suri and spent fifteen years as a wanderer, in Sind, Persia and Afghanistan; his son Akbar was born on that road. He came back in 1555, took Delhi, and died a few months later after a fall on the stairs of his library. His tomb in Delhi became the model for the Taj Mahal.",
+ "story": [
+  {
+   "heading": "Babur's eldest son",
+   "when": "1508–1530",
+   "text": [
+    "Nasir-ud-din Muhammad, called Humayun (\"fortunate\"), was born in Kabul in 1508, the eldest son of [[person:babur|Babur]] and his wife Maham Begum. He grew up in Babur's camp in Afghanistan and led one wing of the army at the [[event:first-battle-of-panipat|first battle of Panipat]] in 1526. Babur's own memoirs show a father who loved him, scolded his spelling and worried about his health.",
+    "His sister Gulbadan Begum later wrote that when Humayun fell gravely ill in 1530, Babur walked three times around his bed and prayed to give his own life for his son's. Humayun recovered and Babur died a few months later. The story was told in the family as a fact; historians treat it as a family tradition."
+   ]
+  },
+  {
+   "heading": "A kingdom with too many claimants",
+   "when": "1530–1539",
+   "text": [
+    "Following Timurid custom, Humayun shared the lands among his brothers: Kamran received Kabul and the Punjab, and Askari and Hindal received commands of their own. This left him the newest and least settled part of the conquest, the Ganga plain, while the brothers held the road to the soldiers and horses of the northwest. [[person:kamran-mirza|Kamran]] in particular went his own way for the next twenty years.",
+    "Humayun's first great campaign was against [[person:bahadur-shah-of-gujarat|Bahadur Shah of Gujarat]], who had grown strong in the west. In 1535 he took the forts of Mandu and Champaner, the second by having his men climb the cliff with iron spikes, but he could not hold Gujarat and lost it again within a year. Meanwhile in Bihar and Bengal an Afghan officer, Sher Khan, was gathering power."
+   ]
+  },
+  {
+   "heading": "Chausa and Kannauj",
+   "when": "1539–1540",
+   "text": [
+    "Humayun marched east to Bengal, stayed there for months, and on the way back found the road blocked by Sher Khan. At Chausa on the Ganga in June 1539 the Afghans attacked his camp at dawn. The army broke and Humayun is said to have crossed the river with the help of a water-carrier, whom he later allowed to sit on the throne for half a day as a reward.",
+    "Sher Khan now called himself Sher Shah. In May 1540, near Kannauj, he defeated Humayun a second time. The Mughals were driven out of the Ganga plain, and the brothers refused to give Humayun a base in the Punjab or Kabul. See [[event:sher-shah-suri|Sher Shah's rule]]."
+   ]
+  },
+  {
+   "heading": "Fifteen years on the road",
+   "when": "1540–1554",
+   "text": [
+    "Humayun tried his luck in Sind and Marwar and found no friends. In Sind in 1541 he married Hamida Banu Begum, and on the march in 1542 she gave birth to their son [[person:akbar|Akbar]] at Amarkot (Umerkot), in the house of its Rajput ruler. When the family had to flee towards Kandahar, the baby was left behind and grew up for a time in the hands of his uncle Askari.",
+    "In 1544 Humayun went to Persia and was received by Shah Tahmasp. The shah gave him an army in return for Kandahar and, according to some sources, pressed him to profess Shia Islam. With Persian help Humayun took Kandahar and then Kabul from his brothers, lost Kabul and won it back several times, and in 1553 had Kamran blinded after years of betrayals. Persian painters who came with him from Tabriz began the workshop from which Mughal painting grew."
+   ]
+  },
+  {
+   "heading": "Return and fall",
+   "when": "1555–1556",
+   "text": [
+    "After Sher Shah's death in 1545 his empire weakened under his successors and split among rival Afghan claimants. In 1555 Humayun marched from Kabul with his general [[person:bairam-khan|Bairam Khan]], won the battle of Sirhind and entered Delhi again in July 1555.",
+    "He had little time. In January 1556, hearing the call to prayer while on the steps of his library in the Purana Qila, he turned to kneel, caught his foot in his robe and fell. He died two days later. His death was kept secret for some days until his thirteen-year-old son Akbar could be proclaimed in the Punjab, and within months the empire had to be fought for again at the [[event:second-battle-of-panipat|second battle of Panipat]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Humayun is remembered as a cultivated man, fond of astronomy, poetry and books, and generous to friends and to defeated enemies, but too slow and too trusting for the hard politics of a new kingdom. Recent historians add that his task was very hard: Babur had won battles, not a settled state.",
+  "His tomb in Delhi, built in the 1560s under the care of his widow Bega Begum and designed by the Persian architect Mirak Mirza Ghiyas, was the first great garden tomb in India. With its double dome and red sandstone and white marble, it set the pattern that the [[event:taj-mahal|Taj Mahal]] perfected. It is a UNESCO World Heritage Site."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Humayun-nama of his half-sister Gulbadan Begum, the memoir of his ewer-bearer Jauhar Aftabchi, Babur's memoirs, and his tomb and the Purana Qila."
+  },
+  {
+   "label": "tradition",
+   "text": "The water-carrier who sat on the throne, and Babur giving his life for his son's, come from family memory written down decades later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his losses came mainly from his own character or from the shared inheritance and the strength of the Afghans, and how far he accepted the shah's demands in Persia."
+  }
+ ],
+ "related": [
+  "babur",
+  "kamran-mirza",
+  "sher-shah-suri",
+  "bahadur-shah-of-gujarat",
+  "akbar",
+  "bairam-khan",
+  "hemu"
+ ],
+ "sources": [
+  {
+   "title": "Humayun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Humayun",
+   "unverified": true
+  },
+  {
+   "title": "Gulbadan Begum, The History of Humayun (Humayun-nama), translated by Annette Beveridge (1902)",
+   "url": "https://openlibrary.org/search?q=Gulbadan+Begum+History+of+Humayun",
+   "unverified": true
+  },
+  {
+   "title": "Ishwari Prasad, The Life and Times of Humayun (1955)",
+   "url": "https://openlibrary.org/search?q=Life+and+Times+of+Humayun+Ishwari+Prasad",
+   "unverified": true
+  },
+  {
+   "title": "Humayun's Tomb, Delhi (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/232/",
+   "unverified": true
+  }
+ ]
+}
