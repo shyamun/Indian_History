@@ -1,0 +1,443 @@
+{
+ "batch": "e05",
+ "entries": [
+  {
+   "id": "india-in-first-world-war",
+   "kind": "event",
+   "y": 1914,
+   "when": "1914–1918",
+   "title": "India in the First World War",
+   "regions": [
+    "northwest",
+    "ganga",
+    "west",
+    "iran"
+   ],
+   "text": [
+    "When Britain went to war with Germany in August 1914, India was drawn in without being asked. About 1.3 million Indian soldiers and labourers served overseas, in France and Belgium, at Gallipoli, in East Africa, Egypt and Palestine, and above all in Mesopotamia (today's Iraq), where a British-Indian army was besieged and forced to surrender at Kut in 1916. Around 74,000 Indians died. Punjab alone gave a large share of the recruits, often under heavy pressure from officials.",
+    "At home, prices rose sharply, taxes and war loans were raised, and the government gave itself new powers under the Defence of India Act of 1915 to arrest people without trial. Most Congress leaders, including Gandhi, supported the war effort, hoping for self-government in return. When the reforms after the war fell short, that hope turned into anger, and the returning soldiers had seen a wider world."
+   ],
+   "src": [
+    "wp:Indian_Army_during_World_War_I"
+   ]
+  },
+  {
+   "id": "ghadar-rising-1915",
+   "kind": "event",
+   "y": 1915,
+   "when": "February 1915",
+   "title": "The failed Ghadar rising",
+   "place": "lahore",
+   "regions": [
+    "northwest"
+   ],
+   "text": [
+    "After the war began, several thousand Ghadar members and other Indians returned from North America and East Asia to start a revolution. Many were arrested on landing, but others reached Punjab and contacted soldiers in the cantonments. With Rash Behari Bose's help, they fixed 21 February 1915 as the day for a general rising of the army regiments from Punjab to Bengal.",
+    "A police informer, Kirpal Singh, had joined the group. When the leaders moved the date forward to 19 February, he passed it on; regiments were disarmed and leaders arrested. In the Lahore conspiracy trials that followed, dozens were sentenced to death or transportation. On 16 November 1915 Kartar Singh Sarabha, aged nineteen, Vishnu Ganesh Pingle and five others were hanged in Lahore. Rash Behari Bose escaped to Japan."
+   ],
+   "people": [
+    "kartar-singh-sarabha",
+    "vishnu-ganesh-pingle",
+    "rash-behari-bose",
+    "sohan-singh-bhakna"
+   ],
+   "src": [
+    "wp:Ghadar_Mutiny",
+    "wp:Lahore_Conspiracy_Case_trial"
+   ]
+  },
+  {
+   "id": "singapore-mutiny-1915",
+   "kind": "event",
+   "y": 1915,
+   "when": "15 February 1915",
+   "title": "The Singapore mutiny",
+   "place": "singapore",
+   "regions": [
+    "seasia"
+   ],
+   "text": [
+    "The 5th Light Infantry, a regiment of Muslim Rajput (Ranghar) sepoys from the Delhi region, was stationed in Singapore in 1915. Rumours that it would be sent to fight Muslim Turkey, the influence of Ghadar propaganda and grievances inside the regiment led about half of its men to rise on 15 February 1915. They killed their officers and a number of British civilians and freed German prisoners.",
+    "The rising was put down within a week with the help of British volunteers and sailors from French, Russian and Japanese ships. After courts martial, forty-seven sepoys were shot in public outside Singapore's Outram prison, and many others were imprisoned. The mutiny alarmed the British about the loyalty of Indian troops during the war."
+   ],
+   "src": [
+    "wp:1915_Singapore_Mutiny"
+   ]
+  },
+  {
+   "id": "balasore-1915",
+   "kind": "event",
+   "y": 1915,
+   "when": "9–10 September 1915",
+   "title": "Bagha Jatin's last fight at Balasore",
+   "place": "balasore",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "Jatindranath Mukherjee, called 'Bagha Jatin' because as a young man he had killed a tiger (bagh) with a knife, led the Jugantar revolutionaries of Bengal. During the war his group planned, with German agents in America and Asia, to bring shiploads of arms to the coast of Bengal and Orissa and start an uprising. The ships never arrived, and the British learned of the plan.",
+    "Jatin and four comrades hid in the forests near Balasore in Orissa. When police and troops found them, they fought from a trench by the Burhabalang river on 9 September 1915. Chittapriya Ray Chaudhuri was killed and Jatin was badly wounded; he died in Balasore hospital on 10 September. Manoranjan Sengupta and Niren Dasgupta were hanged, and Jyotish Pal was transported for life."
+   ],
+   "people": [
+    "bagha-jatin"
+   ],
+   "src": [
+    "wp:Bagha_Jatin",
+    "wp:Hindu–German_Conspiracy"
+   ]
+  },
+  {
+   "id": "provisional-government-kabul",
+   "kind": "event",
+   "y": 1915,
+   "when": "1 December 1915",
+   "title": "A provisional government of India in Kabul",
+   "place": "kabul",
+   "regions": [
+    "centralasia",
+    "northwest"
+   ],
+   "text": [
+    "During the war a German and Turkish mission travelled to Afghanistan to persuade its ruler, Amir Habibullah, to attack British India. With it went Indian revolutionaries, among them Raja Mahendra Pratap of Hathras and Maulana Barkatullah of Bhopal. In Kabul they were joined by Maulana Ubaidullah Sindhi, sent by the Deoband scholar Mahmud Hasan.",
+    "On 1 December 1915 they declared a Provisional Government of India in Kabul, with Mahendra Pratap as president, Barkatullah as prime minister and Ubaidullah Sindhi as home minister. It sent letters and envoys to Russia, Japan and Turkey seeking help. The Amir stayed neutral, and the government achieved little, but it was the first Indian government in exile, and an idea that Subhas Chandra Bose took up again in 1943."
+   ],
+   "people": [
+    "mahendra-pratap",
+    "barkatullah",
+    "ubaidullah-sindhi"
+   ],
+   "src": [
+    "wp:Provisional_Government_of_India"
+   ]
+  },
+  {
+   "id": "gandhi-returns-1915",
+   "kind": "event",
+   "y": 1915,
+   "when": "January 1915–1916",
+   "title": "Gandhi returns to India",
+   "place": "ahmedabad",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "Mohandas Gandhi landed in Bombay on 9 January 1915 after more than twenty years in South Africa; the day is now marked as Pravasi Bharatiya Divas. On the advice of his political guide, Gopal Krishna Gokhale, who died a month later, he spent his first year travelling across India, mostly in third-class railway carriages, to learn about the country before taking a position.",
+    "In May 1915 he set up an ashram at Kochrab near Ahmedabad, which moved in 1917 to the bank of the Sabarmati. He admitted a Dalit family to the ashram, which upset some of its supporters. In a speech at the opening of the Banaras Hindu University in February 1916 he criticised the rich and the princes on the platform for their display while the poor went hungry, and said that India's self-rule must come from its own people."
+   ],
+   "people": [
+    "mahatma-gandhi",
+    "gopal-krishna-gokhale"
+   ],
+   "src": [
+    "wp:Mahatma_Gandhi",
+    "wp:Sabarmati_Ashram"
+   ]
+  },
+  {
+   "id": "tana-bhagat-movement",
+   "kind": "event",
+   "y": 1914,
+   "when": "1914–1920s",
+   "title": "The Tana Bhagat movement",
+   "place": "ranchi",
+   "regions": [
+    "east"
+   ],
+   "text": [
+    "In 1914 Jatra Bhagat, a young Oraon of Gumla in the Chotanagpur plateau, began to preach that his people should give up spirit worship, animal sacrifice and liquor, and that they should refuse to pay rent or work as labourers for landlords and the government. His followers came to be called Tana Bhagats. The movement drew on the same grievances about land and forced labour that had driven Birsa Munda's ulgulan.",
+    "The British arrested Jatra Bhagat, but the movement grew. In the 1920s many Tana Bhagats joined Gandhi's campaigns, wore khadi, and refused to pay land revenue; some lost their land as a result. They remained loyal to the Congress and the national flag, and after independence a law in Bihar returned land that had been taken from them."
+   ],
+   "src": [
+    "wp:Tana_Bhagat"
+   ]
+  },
+  {
+   "id": "home-rule-leagues",
+   "kind": "event",
+   "y": 1916,
+   "when": "1916–1918",
+   "title": "The Home Rule Leagues",
+   "place": "madras",
+   "regions": [
+    "west",
+    "south",
+    "deccan",
+    "ganga"
+   ],
+   "text": [
+    "In 1916 two leagues were started to demand home rule, self-government within the British Empire, like Ireland's Home Rule movement. Bal Gangadhar Tilak founded his Indian Home Rule League at Belgaum in April 1916, working in Maharashtra, Karnataka and the Central Provinces. Annie Besant, the Irish-born leader of the Theosophical Society in Madras, founded the All India Home Rule League in September 1916, with branches across the rest of India.",
+    "The leagues held meetings, sold pamphlets and set up reading rooms, drawing in many young people, including Jawaharlal Nehru, for the first time. In June 1917 the Madras government interned Besant at Ootacamund; protests across India forced her release in September, and she was elected president of the Congress that December. The leagues faded after 1918, but they had shown how to run a nationwide political campaign."
+   ],
+   "people": [
+    "annie-besant",
+    "bal-gangadhar-tilak"
+   ],
+   "src": [
+    "wp:All_India_Home_Rule_League"
+   ]
+  },
+  {
+   "id": "lucknow-pact",
+   "kind": "event",
+   "y": 1916,
+   "when": "December 1916",
+   "title": "The Lucknow Pact",
+   "place": "lucknow",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "At Lucknow in December 1916 the Congress and the Muslim League held their annual sessions at the same time and agreed on a joint scheme of reforms to put to the British. The Congress, its moderates and extremists reunited after the Surat split, accepted separate electorates for Muslims, which it had opposed, and agreed that Muslims would have more seats in provinces where they were a minority, in return for fewer in Bengal and Punjab, where they were a majority.",
+    "Muhammad Ali Jinnah, then a member of both bodies, and Tilak played large parts in the agreement. The pact was a high point of Hindu–Muslim cooperation in politics and gave the national movement a united voice for a few years. Critics later argued that by accepting separate electorates the Congress had made religious division a permanent part of Indian politics."
+   ],
+   "people": [
+    "muhammad-ali-jinnah",
+    "bal-gangadhar-tilak"
+   ],
+   "src": [
+    "wp:Lucknow_Pact"
+   ]
+  },
+  {
+   "id": "silk-letter-movement",
+   "kind": "event",
+   "y": 1916,
+   "when": "1913–1916",
+   "title": "The silk letters",
+   "place": "deoband",
+   "regions": [
+    "ganga",
+    "centralasia"
+   ],
+   "text": [
+    "Maulana Mahmud Hasan, the head of the Darul Uloom seminary at Deoband and known as Shaikh-ul-Hind, planned with his students to free India with help from Turkey and Afghanistan. He sent Ubaidullah Sindhi to Kabul, and in 1915 went himself to the Hejaz in Arabia to seek Turkish support.",
+    "In 1916 Ubaidullah wrote letters about their plans on pieces of yellow silk sewn into the lining of a coat, to be carried to Mahmud Hasan. The letters were intercepted and reached the Punjab police. Mahmud Hasan was arrested in Mecca by the forces of the Sharif, who was allied to Britain, and held in Malta until 1920. On his return he supported the Khilafat and non-cooperation movements."
+   ],
+   "people": [
+    "mahmud-hasan",
+    "ubaidullah-sindhi"
+   ],
+   "src": [
+    "wp:Silk_Letter_Movement"
+   ]
+  },
+  {
+   "id": "non-brahmin-manifesto",
+   "kind": "event",
+   "y": 1916,
+   "when": "1916–1920",
+   "title": "The non-Brahmin movement and the Justice Party",
+   "place": "madras",
+   "regions": [
+    "south"
+   ],
+   "text": [
+    "In the Madras Presidency, Brahmins, a small share of the population, held most posts in government service, the professions and the early nationalist bodies. In November 1916 T. M. Nair, P. Theagaraya Chetty and C. Natesa Mudaliar founded the South Indian Liberal Federation, called the Justice Party after its paper. In December it issued a 'Non-Brahmin Manifesto' asking for fair representation of non-Brahmin communities.",
+    "The party distrusted the Home Rule movement and the Congress, which it saw as led by Brahmins, and it cooperated with the British reforms. It won the first elections under the 1919 reforms and governed Madras through most of the 1920s, bringing in reservations in government jobs for non-Brahmins. Its ideas fed the Self-Respect movement of E. V. Ramasamy and the Dravidian politics of later decades."
+   ],
+   "src": [
+    "wp:Justice_Party_(India)"
+   ]
+  },
+  {
+   "id": "champaran-satyagraha",
+   "kind": "event",
+   "y": 1917,
+   "when": "April 1917–1918",
+   "title": "The Champaran satyagraha",
+   "place": "champaran",
+   "regions": [
+    "ganga"
+   ],
+   "text": [
+    "In Champaran in north Bihar, European planters forced tenants to grow indigo on three-twentieths of their land, the tinkathia system, and when indigo lost value they demanded large payments to release them. A peasant, Rajkumar Shukla, followed Gandhi around for months until he agreed to come. Gandhi arrived at Motihari in April 1917. The district magistrate ordered him to leave; he refused and said he would accept the punishment. The government withdrew the case.",
+    "Gandhi, with Bihari lawyers such as Rajendra Prasad, Brajkishore Prasad and Mazharul Haque and the teacher J. B. Kripalani, recorded the statements of thousands of peasants. The government set up an inquiry with Gandhi as a member, and the Champaran Agrarian Act of 1918 abolished the tinkathia system and made planters repay part of the money. It was Gandhi's first satyagraha in India and made him known across the country."
+   ],
+   "people": [
+    "mahatma-gandhi",
+    "rajendra-prasad",
+    "rajkumar-shukla"
+   ],
+   "src": [
+    "wp:Champaran_Satyagraha"
+   ]
+  },
+  {
+   "id": "montagu-declaration",
+   "kind": "event",
+   "y": 1917,
+   "when": "20 August 1917",
+   "title": "The Montagu declaration",
+   "regions": [
+    "ganga",
+    "east",
+    "west",
+    "south"
+   ],
+   "text": [
+    "On 20 August 1917, with the war going badly and Indian demands growing, the British secretary of state for India, Edwin Montagu, told the House of Commons that British policy was 'the progressive realisation of responsible government in India as an integral part of the British Empire'. It was the first time Britain had said that India would one day govern itself.",
+    "Montagu then visited India and, with the viceroy Lord Chelmsford, wrote a report on how to begin. Many Indian leaders welcomed the promise but were disappointed by the slow pace and by the idea that Britain alone would decide each step. The release of Annie Besant in September 1917 was part of an effort to calm opinion."
+   ],
+   "src": [
+    "wp:Montagu–Chelmsford_Reforms"
+   ]
+  },
+  {
+   "id": "kheda-satyagraha",
+   "kind": "event",
+   "y": 1918,
+   "when": "March–June 1918",
+   "title": "The Kheda satyagraha",
+   "place": "kheda",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "In 1917–18 the crops failed in Kheda district of Gujarat, and plague and high prices added to the peasants' troubles. By the government's own rules, land revenue should be suspended when the harvest was less than a quarter of normal. The peasants asked for this, but officials insisted on full payment and began seizing cattle and property.",
+    "In March 1918 Gandhi and a young lawyer of Ahmedabad, Vallabhbhai Patel, led a campaign in which peasants pledged not to pay. Officials seized goods and land, but most peasants held firm. In June the government quietly ordered that revenue be collected only from those who could pay. The campaign drew Patel into full-time public work and showed that Gujarat's peasants could be organised for satyagraha."
+   ],
+   "people": [
+    "vallabhbhai-patel",
+    "mahatma-gandhi"
+   ],
+   "src": [
+    "wp:Kheda_Satyagraha_of_1918"
+   ]
+  },
+  {
+   "id": "ahmedabad-mill-strike",
+   "kind": "event",
+   "y": 1918,
+   "when": "February–March 1918",
+   "title": "The Ahmedabad mill strike",
+   "place": "ahmedabad",
+   "regions": [
+    "west"
+   ],
+   "text": [
+    "In 1918 the cotton mill owners of Ahmedabad stopped a special 'plague bonus' they had paid workers, while prices were rising fast. The workers asked for a large rise in wages. Anasuya Sarabhai, a social worker, led the workers, while her brother Ambalal Sarabhai was among the leading mill owners. Gandhi was asked to help and proposed a 35 per cent rise.",
+    "When the owners refused, the workers struck. After some weeks, as their resolve weakened, Gandhi began a fast on 15 March 1918, his first fast for a public cause in India, to hold them to their pledge. The owners agreed to arbitration, which gave the workers their 35 per cent. In 1920 the Textile Labour Association, the Majoor Mahajan Sangh, was formed in Ahmedabad on Gandhi's principles of arbitration and peaceful bargaining."
+   ],
+   "people": [
+    "mahatma-gandhi",
+    "anasuya-sarabhai"
+   ],
+   "src": [
+    "wp:Ahmedabad_mill_strike"
+   ]
+  },
+  {
+   "id": "madras-labour-union",
+   "kind": "event",
+   "y": 1918,
+   "when": "April 1918",
+   "title": "The Madras Labour Union",
+   "place": "madras",
+   "regions": [
+    "south"
+   ],
+   "text": [
+    "In April 1918 the workers of the Buckingham and Carnatic textile mills in Madras formed the Madras Labour Union, with B. P. Wadia, an associate of Annie Besant, as president. It is often described as the first modern trade union in India. Its members wanted shorter hours, better pay, decent treatment and a weekly holiday.",
+    "During a lockout in 1921 the mill owners went to court, which ordered the union's leaders to pay damages for the losses caused by a strike. The case showed that unions had no legal protection. It helped lead to the Trade Unions Act of 1926, which allowed unions to register and protected them from such suits. The All India Trade Union Congress, founded in 1920, brought the workers' movement into national politics."
+   ],
+   "src": [
+    "wp:Madras_Labour_Union"
+   ]
+  },
+  {
+   "id": "kuki-rising",
+   "kind": "event",
+   "y": 1917,
+   "when": "1917–1919",
+   "title": "The Kuki rising",
+   "place": "imphal",
+   "regions": [
+    "northeast"
+   ],
+   "text": [
+    "During the First World War the British tried to recruit men from the hills of Manipur and nearby areas to serve in a labour corps in France. The Kuki chiefs refused to send their men. When officials tried to force them, in late 1917 the Kukis rose under chiefs such as Chengjapao Doungel and Tintong, and fought the Assam Rifles in the hills for more than a year.",
+    "The British answered with columns that burned villages, destroyed crops and drove away livestock; many people died of hunger and disease. By 1919 the chiefs had surrendered and were imprisoned. The rising, called the Anglo-Kuki war, is remembered by the Kuki people as their war of independence, and it was one of the largest revolts in the northeast during British rule."
+   ],
+   "src": [
+    "wp:Anglo-Kuki_War"
+   ]
+  },
+  {
+   "id": "rowlatt-satyagraha",
+   "kind": "event",
+   "y": 1919,
+   "when": "March–April 1919",
+   "title": "The Rowlatt satyagraha",
+   "place": "bombay",
+   "regions": [
+    "west",
+    "ganga",
+    "northwest",
+    "south",
+    "east"
+   ],
+   "full": "jallianwala-bagh",
+   "text": [
+    "In March 1919 the government passed the Rowlatt Act, based on the report of a committee led by Justice Sidney Rowlatt. It allowed the government to keep wartime powers to jail people without trial and to try cases without juries. Indians called it 'no vakil, no dalil, no appeal': no lawyer, no argument, no appeal. Every Indian member of the imperial council voted against it.",
+    "Gandhi formed a Satyagraha Sabha and called for a nationwide hartal, a day of strike, fasting and prayer. In Delhi it was held on 30 March, when police fired on protesters and Swami Shraddhanand led a crowd that included Hindus and Muslims; elsewhere it was held on 6 April. Towns across India closed. When Gandhi was stopped from entering Punjab, there were riots in Ahmedabad, Amritsar and Lahore. Gandhi called off the campaign, calling it a 'Himalayan miscalculation' to begin before people were trained in non-violence. In Amritsar the crisis ended in the Jallianwala Bagh massacre."
+   ],
+   "people": [
+    "mahatma-gandhi",
+    "swami-shraddhanand"
+   ],
+   "src": [
+    "wp:Rowlatt_Act"
+   ]
+  },
+  {
+   "id": "khilafat-movement-begins",
+   "kind": "event",
+   "y": 1919,
+   "when": "1919–1920",
+   "title": "The Khilafat movement begins",
+   "place": "bombay",
+   "regions": [
+    "ganga",
+    "west",
+    "south",
+    "northwest",
+    "east"
+   ],
+   "text": [
+    "After the First World War, Turkey was defeated and the victorious powers planned to divide the Ottoman Empire. Many Indian Muslims saw the Ottoman sultan as the khalifa, the spiritual head of Muslims, and feared for him and for Islam's holy places. In 1919 the brothers Mohammad Ali and Shaukat Ali, Maulana Abul Kalam Azad, Hakim Ajmal Khan and others formed the Khilafat Committee in Bombay. 17 October 1919 was kept as Khilafat Day across India.",
+    "Gandhi saw a chance to unite Hindus and Muslims against British rule and joined the movement, presiding over a Khilafat conference in Delhi in November 1919. In 1920 the Khilafat Committee adopted non-cooperation, and the two movements merged. Some leaders worried about mixing religion and politics, but for two years Hindus and Muslims worked together on a scale never seen before."
+   ],
+   "people": [
+    "mohammad-ali-jauhar",
+    "shaukat-ali",
+    "abul-kalam-azad",
+    "hakim-ajmal-khan"
+   ],
+   "src": [
+    "wp:Khilafat_movement"
+   ]
+  },
+  {
+   "id": "montford-reforms-1919",
+   "kind": "event",
+   "y": 1919,
+   "when": "December 1919",
+   "title": "The Government of India Act of 1919",
+   "regions": [
+    "ganga",
+    "east",
+    "west",
+    "south",
+    "deccan",
+    "northwest"
+   ],
+   "text": [
+    "The Government of India Act of December 1919 put the Montagu–Chelmsford reforms into law. In the provinces it brought in 'dyarchy': some subjects, such as education, health and agriculture, were given to Indian ministers answerable to elected councils, while law and order, land revenue and finance stayed with officials answerable to the governor. More Indians could vote, though still only about one in ten adult men, chosen by property and education.",
+    "The central government stayed firmly under British control. At its Amritsar session in December 1919 the Congress called the reforms 'inadequate, unsatisfactory and disappointing'. Moderates who wanted to work them left to form the Liberal Federation, while the Congress, after the Punjab massacres and the Khilafat question, turned to non-cooperation and boycotted the first elections in 1920."
+   ],
+   "src": [
+    "wp:Government_of_India_Act_1919"
+   ]
+  }
+ ]
+}

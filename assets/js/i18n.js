@@ -180,16 +180,18 @@ export function localText(text, translated) {
 //   [[event:kalinga-war|the Kalinga war]]          the event page
 //   [[event:kalinga-war#step-2|Ashoka's remorse]]  a part of it: #step-N (Nth story heading), #background, #aftermath, #people, #how
 //   [[person:mahatma-gandhi|Gandhi]]               a person page
+//   [[fs:bardoli-satyagraha|Bardoli]]               a page of the freedom struggle collection (#/freedom/<id>)
 export function richText(text) {
   return esc(text)
     .replace(/\[\[event:([a-z0-9-]+)(?:#([a-z0-9-]+))?\|([^\]]+)\]\]/g, (m, id, part, label) =>
       `<a class="event-link${part ? ' part-link' : ''}" href="#/event/${id}${part ? `/${part}` : ''}">${label}</a>`)
-    .replace(/\[\[person:([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="person-link" href="#/person/${id}">${label}</a>`);
+    .replace(/\[\[person:([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="person-link" href="#/person/${id}">${label}</a>`)
+    .replace(/\[\[fs:([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="event-link" href="#/freedom/${id}">${label}</a>`);
 }
 
 // Removes the [[event:…|…]] and [[person:…|…]] markup and keeps the words (for titles and report context).
 export function plainText(text) {
-  return String(text ?? '').replace(/\[\[(?:event|person):[a-z0-9-]+(?:#[a-z0-9-]+)?\|([^\]]+)\]\]/g, '$1');
+  return String(text ?? '').replace(/\[\[(?:event|person|fs):[a-z0-9-]+(?:#[a-z0-9-]+)?\|([^\]]+)\]\]/g, '$1');
 }
 
 export function englishOnly() {

@@ -364,6 +364,28 @@
       "countOf": "{n} of {total} events",
       "read": "Read the full story",
       "none": "No events match. Try another era, region or word."
+    },
+    "freedom": {
+      "title": "The freedom struggle, 1857–1947",
+      "intro": "Short pages on many more events of the struggle against British rule, and on the people who took part, from every region. Pick events or freedom fighters, then a decade, a region or a word.",
+      "events": "Events",
+      "fighters": "Freedom fighters",
+      "decade": "Decade",
+      "allDecades": "All decades",
+      "filter": "Find a name or word",
+      "note": "Drafts, not yet checked by a historian. The sources listed beside each page have not been checked yet either.",
+      "eventsCount": "{n} events",
+      "eventsCountOf": "{n} of {total} events",
+      "fightersCount": "{n} freedom fighters",
+      "fightersCountOf": "{n} of {total} freedom fighters",
+      "notFound": "Page not found.",
+      "eventKicker": "Freedom struggle · event",
+      "fighterKicker": "Freedom struggle · freedom fighter",
+      "fullPage": "The full story",
+      "relatedEvents": "Events",
+      "relatedPeople": "People",
+      "sourcesNote": "Starting points for checking this page. None has been checked yet.",
+      "more": "More events and freedom fighters of 1857–1947"
     }
   }
 }

@@ -80,6 +80,7 @@ export function renderEventList(el, params) {
     <div class="page events-page">
       <h1 class="page-title">${esc(t('ui.events.title'))}</h1>
       <p class="page-intro">${esc(t('ui.events.intro'))}</p>
+      <p class="freedom-link"><a class="ghost-btn" href="#/freedom">${esc(t('ui.freedom.more'))} →</a></p>
       <form class="ev-filters" role="search" onsubmit="return false">
         <label>${esc(t('ui.events.era'))}
           <select name="era"><option value="">${esc(t('ui.events.allEras'))}</option>${eraOptions}</select></label>

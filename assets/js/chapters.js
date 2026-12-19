@@ -120,7 +120,8 @@ export function renderChapter(el, id, pageArg) {
     const p = tp.place ? place(tp.place) : null;
     const when = en ? tp.when : fmtYear(tp.y);
     const yearLink = tp.y >= CONFIG.minYear ? `<a href="#/map?year=${tp.y}">${esc(when)}</a>` : esc(when);
-    const read = tp.event ? ` <a class="read-event" href="#/event/${esc(tp.event)}">${esc(t('ui.chapter.readStory'))} →</a>` : '';
+    const read = tp.event ? ` <a class="read-event" href="#/event/${esc(tp.event)}">${esc(t('ui.chapter.readStory'))} →</a>`
+      : tp.fs ? ` <a class="read-event" href="#/freedom/${esc(tp.fs)}">${esc(t('ui.chapter.readStory'))} →</a>` : '';
     return `<li><span class="when">${yearLink}</span>${trHtml(tp.text, at$('turningPoints', i).text)}${p ? ` <span class="hint">(${esc(placeLabel(p))})</span>` : ''}${read}</li>`;
   }).join('');
   const people = ch.people.map((p, i) => {
@@ -172,7 +173,8 @@ export function renderChapter(el, id, pageArg) {
     <h2>${esc(t('ui.chapter.pages'))}</h2>
     <ol class="page-toc">${toc}</ol>
     ${story.length ? '' : `<p class="notice">${esc(t('ui.chapter.morePagesSoon'))}</p>`}
-    ${chEvents.length ? `<h2>${esc(t('ui.chapter.eventsInChapter'))}</h2><ul class="item-list">${chEvents.map(eventItem).join('')}</ul>` : ''}`;
+    ${chEvents.length ? `<h2>${esc(t('ui.chapter.eventsInChapter'))}</h2><ul class="item-list">${chEvents.map(eventItem).join('')}</ul>` : ''}
+    ${ch.id === 'ch10' || ch.id === 'ch11' ? `<p class="freedom-link"><a class="ghost-btn" href="#/freedom">${esc(t('ui.freedom.more'))} →</a></p>` : ''}`;
   pages[total - 2].html = `
     ${section(t('ui.chapter.regions'), regionsHtml, at(t('ui.chapter.regions')))}
     ${section(t('ui.chapter.turningPoints'), `<ul class="item-list">${tps}</ul>`, at(t('ui.chapter.turningPoints')))}
