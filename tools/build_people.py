@@ -331,7 +331,11 @@ def build():
             e.setdefault('full', r['name'])
             e['rulers'].append([d['id'], i])
             e['when'] = e['when'] or r.get('when', '')
-            e['role'] = e['role'] or r.get('note', '')
+            # The note is written for the list on the dynasty page; on its own it needs the house's name.
+            if not e['role'] and r.get('note'):
+                house = re.sub(r'^The ', '', d['name'])
+                house = house[:1].upper() + house[1:]
+                e['role'] = f"{house} · {r['note']}"
             e['ofDynasty'] = e['ofDynasty'] or d['kind'] == 'dynasty'
             add_list(e['regions'], d.get('regions'))
 

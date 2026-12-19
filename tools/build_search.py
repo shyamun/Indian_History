@@ -60,9 +60,11 @@ def build(lang):
     # The Dynasties & groups tab (content/dynasties/index.json, built by tools/build_dynasties.py).
     pages = load('content/dynasties/index.json')['dynasties'] if os.path.exists(os.path.join(ROOT, 'content/dynasties/index.json')) else []
     row_page = {n: d['id'] for d in pages for n in d.get('rows', [])}
+    page_entry = {}
     for d in pages:
         name = (d.get('names') or {}).get(lang) or d['name']
         add('dynasty', name, plain((d.get('taglineTr') or {}).get(lang) or d['tagline']), f"#/dynasty/{d['id']}", d['name'])
+        page_entry[d['id']] = out[-1]
 
     for e in load('content/events/index.json')['events']:
         title = ((e.get('tr') or {}).get(lang) or {}).get('title') or plain(e['title'])
@@ -95,9 +97,18 @@ def build(lang):
         seen.add(d['n'])
         name = (d.get('names') or {}).get(lang) or d['n']
         mid = (max(d['f'], -322) + max(d['t'], -322)) // 2
-        # A power that is told on a page of the Dynasties & groups tab opens that page, others the map.
-        href = f"#/dynasty/{row_page[d['n']]}" if d['n'] in row_page else f'#/map?year={mid}'
-        add('dynasty', name, f"{year(d['f'], lang, ui)} – {year(d['t'], lang, ui)}", href, d['n'])
+        if d['n'] in row_page:
+            # A power that is told on a page of the Dynasties & groups tab is found through that page:
+            # its names become other names of the page's entry, so search shows the page once.
+            e = page_entry[row_page[d['n']]]
+            alias = [x for x in (e.get('a') or '').split(' / ') if x]
+            for n in (name, d['n']):
+                if n != e['t'] and n not in alias:
+                    alias.append(n)
+            if alias:
+                e['a'] = ' / '.join(alias)
+            continue
+        add('dynasty', name, f"{year(d['f'], lang, ui)} – {year(d['t'], lang, ui)}", f'#/map?year={mid}', d['n'])
 
     for st in load('data/states.json')['states']:
         add('state', (st.get('names') or {}).get(lang) or st['n'], '', f"#/state/{st['id']}", st['n'])

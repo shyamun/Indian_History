@@ -691,7 +691,6 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .layout-menu .size-row { display: flex; gap: 6px; margin: 0 4px 6px; }
 .layout-menu .size-row button { flex: 1; text-align: center; border: 1px solid var(--line); font-weight: 600; }
 .layout-menu .size-row button:disabled { opacity: 0.4; cursor: default; }
-.layout-menu #dark-toggle[aria-checked="true"]::after { content: " ✓"; }
 .page-tools { display: contents; }
 .page-tools [aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }
 .share-menu {
