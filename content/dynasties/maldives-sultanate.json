@@ -1,0 +1,131 @@
+{
+ "id": "maldives-sultanate",
+ "kind": "dynasty",
+ "name": "The Sultanate of the Maldives",
+ "names": {
+  "hi": "मालदीव सल्तनत",
+  "kn": "ಮಾಲ್ಡೀವ್ಸ್ ಸುಲ್ತಾನಶಾಹಿ",
+  "ta": "மாலத்தீவு சுல்தானியம்",
+  "te": "మాల్దీవుల సుల్తానత్",
+  "ml": "മാലദ്വീപ് സുൽത്താനേറ്റ്"
+ },
+ "from": 1153,
+ "to": 1968,
+ "tagline": "Island kings of the cowrie trade, India's neighbours in the ocean",
+ "taglineTr": {
+  "hi": "कौड़ी-व्यापार के द्वीपीय राजा, समुद्र में भारत के पड़ोसी",
+  "kn": "ಕವಡೆ ವ್ಯಾಪಾರದ ದ್ವೀಪ ರಾಜರು, ಸಮುದ್ರದಲ್ಲಿ ಭಾರತದ ನೆರೆಯವರು",
+  "ta": "சோழி வணிகத்தின் தீவு அரசர்கள், கடலில் இந்தியாவின் அண்டை நாட்டவர்",
+  "te": "గవ్వల వర్తకపు ద్వీప రాజులు, సముద్రంలో భారతదేశపు పొరుగువారు",
+  "ml": "കവടിവ്യാപാരത്തിന്റെ ദ്വീപുരാജാക്കന്മാർ, കടലിൽ ഇന്ത്യയുടെ അയൽക്കാർ"
+ },
+ "regions": [
+  "lanka"
+ ],
+ "place": "male",
+ "emblem": "ship",
+ "rows": [
+  "Sultanate of the Maldives"
+ ],
+ "focus": {
+  "year": 1500,
+  "zoom": 5
+ },
+ "summary": "The islands of the Maldives, south-west of India, became Muslim in 1153 and were ruled by sultans for the next eight centuries. Their wealth was the cowrie shell, which served as small money in Bengal and far beyond. The sultanate kept its independence against the Portuguese, accepted British protection in 1887 and became a republic in 1968.",
+ "story": [
+  {
+   "heading": "Conversion",
+   "when": "1153",
+   "text": [
+    "The islanders were Buddhists before the 12th century. Island tradition says that a visiting Muslim teacher, Abu al-Barakat, converted King Dhovemi in 1153, and the king took the title of sultan. Copper-plate grants of the following decades, the loamaafaanu, are the oldest written records of the islands."
+   ]
+  },
+  {
+   "heading": "Cowries and visitors",
+   "when": "c. 1300–1550",
+   "text": [
+    "Cowrie shells gathered in the islands were shipped to Bengal, where they served as small change for centuries, and on to Africa. Traders from Malabar and Gujarat came for coir rope, dried fish and shells. [[person:ibn-battuta|Ibn Battuta]] spent about nine months there in 1343–1344, served as a judge, married into leading families, and described the queen, Khadija, who held the throne three times in the 14th century."
+   ]
+  },
+  {
+   "heading": "Portuguese and British",
+   "when": "1558–1965",
+   "text": [
+    "In 1558 the Portuguese, from Goa, took Malé. Muhammad Thakurufaanu and his brothers fought from the northern atolls and drove them out in 1573; he is the national hero of the Maldives. The Ali Rajas of Kannur, on the Kerala coast, claimed the islands and raided them more than once. Later sultans sent gifts to the Dutch and then the British rulers of Ceylon, and in 1887 the islands became a British protectorate that ran its own affairs. A first written constitution came in 1932."
+   ]
+  },
+  {
+   "heading": "From sultanate to republic",
+   "when": "1953–1968",
+   "text": [
+    "A first republic, in 1953, lasted less than a year. The Maldives became independent of Britain on 26 July 1965, and in 1968 a referendum ended the sultanate; Ibrahim Nasir became the first president of the new republic. India was among the first countries to recognise the new state, and in 1988 Indian troops, flown in at the government's request, ended a coup attempt in Malé."
+   ]
+  }
+ ],
+ "legacy": [
+  "Dhivehi, the islands' language, is related to Sinhala; its present script, Thaana, came into use under the sultans after the Portuguese were driven out."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The loamaafaanu copper plates, the royal chronicles, Ibn Battuta's account, and Portuguese, Dutch and British records."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the conversion in 1153."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Muhammad al-Adil",
+   "when": "from 1153",
+   "note": "King Dhovemi, the first sultan"
+  },
+  {
+   "name": "Khadija of the Maldives",
+   "when": "14th century",
+   "note": "Queen who held the throne three times"
+  },
+  {
+   "name": "Muhammad Thakurufaanu",
+   "when": "1573–1585",
+   "note": "Drove out the Portuguese"
+  },
+  {
+   "name": "Muhammad Fareed Didi",
+   "when": "1954–1968",
+   "note": "Last sultan"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch06",
+  "ch07",
+  "ch08",
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "kings-of-lanka",
+  "european-companies",
+  "cheras-and-zamorins"
+ ],
+ "sources": [
+  {
+   "title": "History of the Maldives (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_Maldives",
+   "unverified": true
+  },
+  {
+   "title": "Ibn Battuta, The Travels of Ibn Battuta, translated by H. A. R. Gibb",
+   "url": "https://openlibrary.org/search?q=Travels+of+Ibn+Battuta+Gibb",
+   "unverified": true
+  },
+  {
+   "title": "Clarence Maloney, People of the Maldive Islands (1980)",
+   "url": "https://openlibrary.org/search?q=People+of+the+Maldive+Islands+Maloney",
+   "unverified": true
+  }
+ ]
+}

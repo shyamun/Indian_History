@@ -1,0 +1,112 @@
+{
+ "id": "indus-people",
+ "kind": "group",
+ "name": "The people of the Indus cities",
+ "names": {
+  "hi": "सिंधु नगरों के लोग",
+  "kn": "ಸಿಂಧೂ ನಗರಗಳ ಜನರು",
+  "ta": "சிந்து நகரங்களின் மக்கள்",
+  "te": "సింధు నగరాల ప్రజలు",
+  "ml": "സിന്ധു നഗരങ്ങളിലെ ജനങ്ങൾ"
+ },
+ "from": -2600,
+ "to": -1900,
+ "approx": true,
+ "tagline": "Town planners without palaces, whose writing nobody can read",
+ "taglineTr": {
+  "hi": "महलों के बिना नगर बसाने वाले, जिनकी लिपि कोई पढ़ नहीं पाया",
+  "kn": "ಅರಮನೆಗಳಿಲ್ಲದ ನಗರ ಕಟ್ಟಿದವರು, ಇವರ ಲಿಪಿಯನ್ನು ಯಾರೂ ಓದಲಾರರು",
+  "ta": "அரண்மனை இல்லாத நகரங்களைத் திட்டமிட்டவர்கள்; அவர்கள் எழுத்தை யாராலும் படிக்க முடியவில்லை",
+  "te": "రాజభవనాలు లేని నగరాలను కట్టినవారు; వారి లిపిని ఎవరూ చదవలేకపోయారు",
+  "ml": "കൊട്ടാരങ്ങളില്ലാത്ത നഗരങ്ങൾ പണിതവർ; അവരുടെ എഴുത്ത് ആർക്കും വായിക്കാനായിട്ടില്ല"
+ },
+ "regions": [
+  "northwest",
+  "west",
+  "ganga"
+ ],
+ "place": "mohenjodaro",
+ "emblem": "bull",
+ "focus": {
+  "year": -322,
+  "zoom": 5.0
+ },
+ "summary": "For about seven centuries, from Balochistan to Gujarat and Haryana, hundreds of towns and villages shared the same brick sizes, weights, seals and drains. We know how these people washed, cooked and traded. We do not know what they called themselves, who ruled them or what language they spoke.",
+ "story": [
+  {
+   "heading": "From villages to cities",
+   "when": "c. 7000–2600 BCE",
+   "text": [
+    "At Mehrgarh in Balochistan people were growing barley and keeping cattle by 7000 BCE. Over four thousand years farming villages spread down to the Indus plain. Around 2600 BCE, within a few generations, some of them became planned cities: Harappa, Mohenjo-daro, Dholavira, Rakhigarhi, Ganweriwala. [[event:indus-cities|The page on the cities]] walks through them."
+   ]
+  },
+  {
+   "heading": "A society of makers",
+   "when": "c. 2600–1900 BCE",
+   "text": [
+    "Streets ran roughly north to south and east to west. Many houses had their own well and bathroom, joined to covered drains. Weights of polished stone followed the same series everywhere. Potters, bead drillers, shell cutters and copper smiths worked in their own quarters, and their goods travelled to Oman, Bahrain and Mesopotamia, where texts speak of a land called Meluhha.",
+    "What is missing is just as striking: no sure palace, no royal tomb, no picture of a king in battle. Perhaps merchants, priests or councils ran the cities. Graves show differences between people, but small ones."
+   ]
+  },
+  {
+   "heading": "Signs and animals",
+   "text": [
+    "About four thousand short texts survive, mostly on seals, above a unicorn, a bull or a tiger. The longest has only a few dozen signs. Without a long text or one in two languages the script stays closed. Many scholars look for an early form of Dravidian behind it; others disagree, and some doubt that it writes a language at all."
+   ]
+  },
+  {
+   "heading": "Going home to the villages",
+   "when": "from c. 1900 BCE",
+   "text": [
+    "There was no sudden end. Rains weakened, a great river in the east, the Ghaggar-Hakra, carried less water, trade with the west shrank, and people moved to smaller places toward Gujarat and the Ganga plain. Read [[event:decline-of-indus-cities|how the cities declined]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The old-looking bullock carts, bangles, some pots and the way of firing beads in Khambhat still remind visitors of Harappa. Ancient DNA from one woman at Rakhigarhi shows ancestors shared with many people of India today."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Excavations since the 1920s at more than a thousand sites known in Pakistan and India."
+  },
+  {
+   "label": "debated",
+   "text": "The script, the language, the kind of government and how much climate had to do with the end."
+  }
+ ],
+ "members": [
+  "daya-ram-sahni",
+  "rakhal-das-banerji",
+  "john-marshall",
+  "mortimer-wheeler",
+  "r-s-bisht"
+ ],
+ "events": [
+  "indus-cities",
+  "decline-of-indus-cities"
+ ],
+ "chapters": [
+  "ch00"
+ ],
+ "related": [
+  "vedic-clans"
+ ],
+ "sources": [
+  {
+   "title": "Indus Valley Civilisation (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+   "unverified": true
+  },
+  {
+   "title": "Archaeological Ruins at Moenjodaro (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/138/",
+   "unverified": true
+  },
+  {
+   "title": "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization (Oxford University Press, 1998)",
+   "url": "https://openlibrary.org/search?q=Ancient+Cities+of+the+Indus+Valley+Civilization+Kenoyer",
+   "unverified": true
+  }
+ ]
+}

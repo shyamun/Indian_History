@@ -1,0 +1,131 @@
+{
+ "id": "tamil-kings",
+ "kind": "dynasty",
+ "name": "The three crowned kings of the Tamils",
+ "names": {
+  "hi": "तमिल देश के तीन मुकुटधारी राजवंश",
+  "kn": "ತಮಿಳುನಾಡಿನ ಮೂವರು ಮುಕುಟಧಾರಿ ರಾಜವಂಶಗಳು",
+  "ta": "மூவேந்தர்கள்",
+  "te": "తమిళ దేశపు ముగ్గురు కిరీట రాజులు",
+  "ml": "മൂവേന്തർ: തമിഴകത്തെ മൂന്നു രാജവംശങ്ങൾ"
+ },
+ "from": -300,
+ "to": 250,
+ "approx": true,
+ "tagline": "Early Cheras, Cholas and Pandyas, seen through the poems of the Sangam",
+ "taglineTr": {
+  "hi": "आरंभिक चेर, चोल और पांड्य, संगम कविताओं की नज़र से",
+  "kn": "ಸಂಗಂ ಕವಿತೆಗಳ ಕಣ್ಣಲ್ಲಿ ಆರಂಭಿಕ ಚೇರರು, ಚೋಳರು, ಪಾಂಡ್ಯರು",
+  "ta": "சங்கப் பாடல்களில் தெரியும் சேரர், சோழர், பாண்டியர்",
+  "te": "సంగం కవితల్లో కనిపించే తొలి చేరులు, చోళులు, పాండ్యులు",
+  "ml": "സംഘകാല കവിതകളിൽ കാണുന്ന ആദ്യകാല ചേരരും ചോളരും പാണ്ഡ്യരും"
+ },
+ "regions": [
+  "south"
+ ],
+ "place": "puhar",
+ "emblem": "bow",
+ "rows": [
+  "Sangam-age Cheras, Cholas and Pandyas"
+ ],
+ "focus": {
+  "year": 100,
+  "zoom": 5.2
+ },
+ "summary": "Ashoka names the Cholas, Pandyas and Cheras as neighbours beyond his border. They had bow, tiger and fish as signs, and fought one another without end. About 2,400 Tamil poems, the Sangam anthologies, let us hear their world: war drums, lovers' quarrels, pepper ships and kings who feared a poet's scorn.",
+ "story": [
+  {
+   "heading": "Three rivers, three crowns",
+   "when": "c. 300 BCE–250 CE",
+   "text": [
+    "The Cheras held today's Kerala and the Kongu hills, the Cholas the Kaveri delta, the Pandyas the dry south with Madurai and the pearl banks. Between them ruled smaller chiefs, the Velir, some of them, like Pari, more loved than any king for their giving. The great kings joined forces to destroy him."
+   ]
+  },
+  {
+   "heading": "Cattle raids and hero stones",
+   "text": [
+    "Kings were first of all war leaders. A raid on cattle opened a war; the dead were honoured with stones, which were fed with rice and liquor. Their income came from tribute, plunder, tolls and the fields by the rivers. Courts moved about; there was little that we would call an administration."
+   ]
+  },
+  {
+   "heading": "Pepper and gold",
+   "when": "c. 50 BCE–200 CE",
+   "text": [
+    "Greek and Roman ships came with the monsoon to Muziris on the Chera coast. \"They come with gold and go with pepper\", says a poem. A contract on papyrus found in Egypt values one ship's cargo from Muziris at a fortune. Pandya pearls and Chola cotton went the same way. Excavations at Arikamedu, Pattanam and Keeladi have brought up Italian wine jars and scratched names in Tamil letters."
+   ]
+  },
+  {
+   "heading": "Poets",
+   "text": [
+    "Poets, men and women, walked from court to court. Love poems are set in five landscapes, hills, forest, fields, shore and wasteland, each with its own mood. Poets told kings to lower taxes and made peace between armies. \"Every place is my town, everyone is my kin\", wrote Kaniyan Pungundranar."
+   ]
+  },
+  {
+   "heading": "Into the dark",
+   "when": "after c. 250",
+   "text": [
+    "Roman trade shrank, and for three centuries the sources fall silent or speak of evil rulers called Kalabhras. When [[dynasty:pallavas|Pallavas]], [[dynasty:pandyas|Pandyas]] and [[dynasty:cholas|Cholas]] step into the light again, they rule states of a new kind."
+   ]
+  }
+ ],
+ "legacy": [
+  "The poems were nearly forgotten until scholars such as U. V. Swaminatha Iyer found the palm leaves in the nineteenth century. They made Tamil one of India's classical languages."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Sangam poems, short cave inscriptions in Tamil-Brahmi, coins and finds of Roman goods."
+  },
+  {
+   "label": "debated",
+   "text": "The dates of the poems and how far one can read history out of them."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "karikala-chola",
+   "name": "Karikala Chola",
+   "when": "c. 1st–2nd century CE",
+   "note": "Won at Venni; made Puhar great"
+  },
+  {
+   "name": "Senguttuvan Chera",
+   "when": "c. 2nd century CE",
+   "note": "Hero of the epic Silappatikaram"
+  },
+  {
+   "name": "Nedunjeliyan Pandya",
+   "when": "c. 2nd–3rd century CE",
+   "note": "Won at Talaiyalanganam as a boy"
+  }
+ ],
+ "events": [
+  "kharavela-hathigumpha"
+ ],
+ "chapters": [
+  "ch01",
+  "ch02"
+ ],
+ "related": [
+  "cholas",
+  "pandyas",
+  "pallavas"
+ ],
+ "sources": [
+  {
+   "title": "Sangam period (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sangam_period",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Ramanujan, Poems of Love and War (Columbia University Press, 1985)",
+   "url": "https://openlibrary.org/search?q=Poems+of+Love+and+War+Ramanujan",
+   "unverified": true
+  },
+  {
+   "title": "Rajan Gurukkal, Social Formations of Early South India (Oxford University Press, 2010)",
+   "url": "https://openlibrary.org/search?q=Social+Formations+of+Early+South+India+Gurukkal",
+   "unverified": true
+  }
+ ]
+}

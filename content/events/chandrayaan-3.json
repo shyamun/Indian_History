@@ -1,0 +1,207 @@
+{
+ "id": "chandrayaan-3",
+ "chapter": "ch13",
+ "y": 2023,
+ "when": "23 August 2023",
+ "title": "India lands on the Moon",
+ "places": [
+  "sriharikota",
+  "bengaluru",
+  "trivandrum"
+ ],
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "focus": {
+  "year": 2023,
+  "place": "sriharikota",
+  "zoom": 4.6
+ },
+ "summary": "At four minutes past six in the evening on 23 August 2023 a small Indian spacecraft named Vikram set down softly on the Moon. Schools, tea stalls and Parliament had been watching the green line on the screen. India was the fourth country to land there, after the Soviet Union, the United States and China, and the first to do so near the south pole, where there may be ice. The whole mission cost about as much as an airliner.",
+ "background": [
+  "India's space programme began in 1963 when [[person:vikram-sarabhai|Vikram Sarabhai]]'s young team fired a rocket from a fishing village near Trivandrum. He wanted satellites for weather, telephones and village schools, not for glory. After 1974, when India exploded a nuclear device, others refused to sell it parts, and it had to build its own engines.",
+  "The early days were improvised. The scientists at Thumba used a church as their office and workshop, carried rocket parts on bicycles and once on a bullock cart, and launched American and French sounding rockets to study the upper air. India's first satellite, Aryabhata, went up on a Soviet rocket in 1975, and in 1980 an Indian rocket, the SLV-3, put a satellite into orbit for the first time; its project director was the young engineer A. P. J. Abdul Kalam. In 1984 Rakesh Sharma flew to a Soviet space station and told the prime minister that India looked \"better than the whole world\".",
+  "The hardest lesson was the cryogenic engine, which burns liquid hydrogen and oxygen and is needed to lift heavy satellites. In 1993 Russia agreed to sell India the engines and the know-how, but under American pressure it sold only the engines. Indian engineers spent two decades building their own, and the first fully successful flight of a rocket with an Indian-made cryogenic stage came in 2014.",
+  "In 2008 Chandrayaan-1 circled the Moon and helped to find molecules of water in its soil. In 2014 India's first probe to Mars reached its orbit at the first attempt, for less money than the film Gravity had cost.",
+  "Chandrayaan-1 carried a small probe that was dropped onto the Moon on purpose, and an American instrument on board found the signs of water spread thinly across the surface, a result announced in 2009. Chandrayaan-2's orbiter, unlike its lander, worked well, and it was still circling the Moon in 2023, ready to relay messages if needed.",
+  "In September 2019 Chandrayaan-2's lander crashed in the last two kilometres. On live television the prime minister held the weeping head of the agency in his arms."
+ ],
+ "story": [
+  {
+   "heading": "Building on failure",
+   "when": "2019–2023",
+   "text": [
+    "Most teams plan for success; this one, its head S. Somanath said, planned for failure. What if an engine stops? If the height meter is wrong? They gave the new lander stronger legs, more fuel, a larger landing field and eyes to look for rocks. More than fifty women were among the engineers.",
+    "The new mission was built to be cheap and careful. It cost about 615 crore rupees, less than many films made in Hollywood at the time, and it carried no orbiter of its own, because the orbiter of Chandrayaan-2 was still working and could pass on its messages. The engineers made the lander's legs stronger, gave it more fuel and more solar panels, and widened the area where it was allowed to come down from a patch half a kilometre long to one four kilometres long and two and a half wide."
+   ]
+  },
+  {
+   "heading": "Forty days",
+   "when": "14 July–23 August 2023",
+   "text": [
+    "The rocket rose from Sriharikota on 14 July 2023. To save fuel the craft did not fly straight to the Moon. It swung itself outwards in wider and wider loops around the Earth, firing its engine each time it passed closest, until the last loop carried it far enough to be pulled in by the Moon.",
+    "The rocket was the LVM3, India's heaviest, which had earlier carried Chandrayaan-2 and dozens of commercial satellites. It placed the craft, a lander with the rover inside and a propulsion module to carry them, into an orbit around the Earth. On 5 August the craft was captured by the Moon's gravity, and on 17 August the lander separated from the propulsion module and began to lower its orbit step by step.",
+    "As it circled lower, the lander's cameras sent back pictures of the cratered ground below, including parts of the far side, which can never be seen from the Earth. The engineers used them to check the maps they had prepared for the landing, and the space agency put them out for the public, so that people could follow the approach day by day."
+   ]
+  },
+  {
+   "heading": "Nineteen minutes",
+   "when": "23 August",
+   "text": [
+    "At 5.44 in the afternoon the computer on board took over. Nobody on the ground could steer any more. From thirty kilometres it fell, braked, hung for a moment at 150 metres, looked for a flat spot and sank down. \"India is on the Moon\", said Somanath. Strangers hugged each other in the streets; in mosques, temples and churches people had prayed for the machine.",
+    "The descent had four stages. In the first, the rough braking, the engines slowed the lander from more than six thousand kilometres an hour, while it dropped from thirty kilometres to about seven. Then it turned upright, held its height for a few seconds, and in the fine braking came down to 150 metres, where its cameras compared the ground below with maps made from orbit. It chose a spot free of boulders and lowered itself the last stretch at walking pace. In the control room in Bengaluru the screens showed each stage turn green, and nobody spoke until the lander's signal reported contact with the ground at 6.04 in the evening.",
+    "More than eight million people watched the landing live on the space agency's YouTube channel at the same moment, a record for that site at the time. The prime minister, attending a summit in Johannesburg, joined by video and waved a small flag. Within minutes the space agency's account posted a message in the lander's voice: \"India, I reached my destination, and you too.\"",
+    "The lander came down at about 69 degrees south, closer to the Moon's south pole than any craft before it. The region matters because some craters near the pole never see the Sun, and scientists think they may hold frozen water, which future visitors could drink, split into oxygen or turn into rocket fuel. A Russian probe, Luna-25, had been racing for the same region, but it crashed on 19 August, four days before Vikram landed."
+   ]
+  },
+  {
+   "heading": "Two weeks of work",
+   "when": "24 August–3 September",
+   "text": [
+    "A few hours after the landing a rover of twenty-six kilos, Pragyan, rolled down a ramp on to the grey dust. Over the next ten days it drove about a hundred metres, running on sunlight. A probe on the lander pushed a thermometer ten centimetres into the ground: it showed more than fifty degrees at the surface and ten below zero eight centimetres down, so the soil holds heat very badly.",
+    "Pragyan carried two instruments that fired a laser and X-rays at the soil and read the light that came back. They found sulphur, which no one had measured directly on the surface near the pole before, and also aluminium, calcium, iron, chromium, titanium, manganese, silicon and oxygen. The rover moved slowly, a centimetre a second, and its controllers had to steer it around a crater four metres wide that appeared in its path. Its wheels left prints showing the emblem of the space agency and the national lion capital.",
+    "Before the night fell, the engineers tried one more thing. On 3 September they fired Vikram's engines again, and the lander rose about forty centimetres off the ground and set down again a short distance away, showing that a craft could lift off from the Moon, a step needed for any future mission to bring samples home. The propulsion module that had carried the lander to the Moon was later steered back into orbit around the Earth."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "S. Somanath",
+   "role": "Head of the space agency, 2022–2025",
+   "text": "Son of a Hindi teacher in Kerala. His predecessor's failure, he said, was the real teacher of the mission."
+  },
+  {
+   "name": "P. Veeramuthuvel",
+   "role": "Project director",
+   "text": "A railway technician's son from Villupuram in Tamil Nadu who had studied at a polytechnic."
+  },
+  {
+   "name": "Kalpana Kalahasti",
+   "role": "Associate project director",
+   "text": "Led the work through the pandemic; said on that evening that her team had breathed nothing but this mission for four years."
+  }
+ ],
+ "aftermath": [
+  "The landing place is named Shiv Shakti, and 23 August is now National Space Day. The measurements, published in 2024, support the idea that the young Moon was once covered by an ocean of molten rock.",
+  "The place where Chandrayaan-2's lander had crashed in 2019 was named Tiranga, after the national flag, so that the failure would be remembered as part of the same story. After the Sun set over Vikram and Pragyan in early September 2023, the space agency sent commands for two weeks once daylight returned, but neither woke up again. They had been built to last one lunar day, and they did.",
+  "Ten days later India sent a probe, Aditya-L1, to watch the Sun. In January 2025 two Indian satellites joined up in orbit, a first step to bringing back samples from the Moon.",
+  "In the summer of 2025 the pilot Shubhanshu Shukla spent eighteen days on the International Space Station, the first Indian there. India's own ship for people, Gaganyaan, has been put off several times. At the end of 2026 its first flight, without a crew but with a robot named Vyommitra, was expected for February 2027 at the earliest.",
+  "The landing came during a wider change. In 2020 the government opened space work to private companies and set up a body, IN-SPACe, to license them. In November 2022 a young firm from Hyderabad, Skyroot, flew Vikram-S, the first rocket built by a private Indian company, on a short flight to the edge of space, and in 2024 a firm from Chennai, Agnikul, flew a rocket with a 3D-printed engine. Hundreds of small space companies were working in the country by 2025.",
+  "In September 2024 the government approved Chandrayaan-4, which is meant to land, scoop up lunar soil and bring it back to Earth, a task that needs two launches and craft that join up in orbit. A later mission with Japan, called LUPEX or Chandrayaan-5, is meant to send a heavier rover to search the shadowed craters for ice. The government also set two goals further away: an Indian space station, Bharatiya Antariksh Station, by 2035, and an Indian walking on the Moon by 2040.",
+  "In January 2025 S. Somanath handed the space agency to V. Narayanan, an engineer who had spent decades on the rocket engines that run on liquid hydrogen. The work on the Moon went on as before, from the same buildings in Bengaluru and the same launch pads at Sriharikota, by many of the people who had sat at the consoles on the evening of 23 August 2023."
+ ],
+ "acrossRegions": [
+  {
+   "r": "south",
+   "text": "Kerala and Tamil Nadu made the engines and lived with their roar; the launch island belongs to Andhra Pradesh."
+  },
+  {
+   "r": "deccan",
+   "text": "Bengaluru is the agency's home, where the control room stands. Some 300 private space firms have been founded since the state opened the field in 2020."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Data from the instruments, pictures by Indian and American orbiters, and papers in scientific journals."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the landing place, at 69 degrees south, should be called the south pole. It is closer to it than any before, but 600 kilometres away."
+  }
+ ],
+ "debates": [
+  "Can a country with hungry children afford the Moon? Sarabhai answered that India must be second to none in using science for the real problems of people. The critics ask whether the money follows his words."
+ ],
+ "timeline": [
+  {
+   "y": 1963,
+   "when": "21 November 1963",
+   "text": "First rocket from Thumba."
+  },
+  {
+   "y": 1975,
+   "when": "April 1975",
+   "text": "First Indian satellite, Aryabhata."
+  },
+  {
+   "y": 2008,
+   "when": "October 2008",
+   "text": "Chandrayaan-1."
+  },
+  {
+   "y": 2014,
+   "when": "24 September 2014",
+   "text": "Mangalyaan reaches Mars."
+  },
+  {
+   "y": 2019,
+   "when": "7 September 2019",
+   "text": "Chandrayaan-2's lander crashes."
+  },
+  {
+   "y": 2023,
+   "when": "23 August 2023",
+   "text": "Chandrayaan-3 lands."
+  },
+  {
+   "y": 2025,
+   "when": "June–July 2025",
+   "text": "Shubhanshu Shukla on the space station."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Space Museum, Thumba, Trivandrum",
+   "place": "trivandrum",
+   "text": "In the old church of St Mary Magdalene, where the first rockets were put together."
+  },
+  {
+   "name": "Visitors' gallery, Sriharikota",
+   "place": "sriharikota",
+   "text": "Open for launches; seats must be booked."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Gopal Raj, Reach for the Stars: The Evolution of India's Rocket Programme (2000)"
+  },
+  {
+   "level": "deeper",
+   "text": "Asif Siddiqi, Science, Geography, and Nation: The Global Creation of Thumba, in History and Technology (2015)"
+  },
+  {
+   "level": "primary",
+   "text": "S. V. Vadawale and others, Chandrayaan-3 APXS elemental abundance measurements at lunar high latitude, in Nature (2024)"
+  }
+ ],
+ "related": [
+  "nuclear-tests-1998",
+  "aryabhatiya",
+  "economic-reforms-1991"
+ ],
+ "sources": [
+  {
+   "title": "Chandrayaan-3 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+   "unverified": true
+  },
+  {
+   "title": "Chandrayaan-3 (Indian Space Research Organisation)",
+   "url": "https://www.isro.gov.in/",
+   "unverified": true
+  },
+  {
+   "title": "S. V. Vadawale and others, \"Chandrayaan-3 APXS elemental abundance measurements at lunar high latitude\", Nature (2024)",
+   "url": "https://doi.org/10.1038/s41586-024-07870-7",
+   "unverified": true
+  },
+  {
+   "title": "When will Indians fly to space? Gaganyaan may face another launch delay (Business Today, 23 November 2026)",
+   "url": "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23",
+   "unverified": true
+  }
+ ]
+}

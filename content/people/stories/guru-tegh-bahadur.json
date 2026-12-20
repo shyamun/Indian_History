@@ -1,0 +1,77 @@
+{
+ "id": "guru-tegh-bahadur",
+ "name": "Guru Tegh Bahadur",
+ "tagline": "Ninth Sikh Guru, poet of detachment, beheaded in Delhi in 1675",
+ "life": "1621–1675",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "amritsar",
+  "anandpur",
+  "patna",
+  "delhi"
+ ],
+ "summary": "Tegh Bahadur, the youngest son of the sixth Guru, spent twenty quiet years in a village before he was recognised as the ninth Guru of the Sikhs. He travelled as far as Assam, founded Anandpur, and wrote hymns on the passing of all things that stand in the Guru Granth Sahib. In 1675 he was executed in Delhi on Aurangzeb's orders; Sikhs remember him as a martyr for the freedom of faith.",
+ "story": [
+  {
+   "heading": "The youngest son",
+   "when": "1621–1664",
+   "text": [
+    "He was born in Amritsar in 1621, the youngest son of [[person:guru-hargobind|Guru Hargobind]], and named Tyag Mal. Tradition says that he fought beside his father against a Mughal force at Kartarpur in 1635, at fourteen, and earned there the name Tegh Bahadur, 'brave with the sword'. Yet he was drawn to prayer more than to war. For some twenty years he lived quietly at Bakala, near the river Beas, with his mother Nanaki and his wife Gujri."
+   ]
+  },
+  {
+   "heading": "Guru",
+   "when": "1664–1675",
+   "text": [
+    "In 1664 the boy Guru Har Krishan, dying of smallpox in Delhi, said only that his successor was 'at Bakala'. Many relatives there claimed the title. Sikh tradition tells how a trader, Makhan Shah, who had vowed five hundred gold coins to the Guru, gave two to each claimant, and only Tegh Bahadur asked where the rest was. He travelled widely, to Benares, Patna, Dhaka and with a Mughal army into Assam, and his only son, later [[person:guru-gobind-singh|Guru Gobind Singh]], was born at Patna in 1666. Back in Punjab he bought land in the hills and founded Anandpur.",
+    "More than a hundred of his hymns were later placed in the Guru Granth Sahib. They speak of a world that is like a dream and of a mind free of fear: 'one who frightens no one and fears no one, says Nanak, call him wise'."
+   ]
+  },
+  {
+   "heading": "Delhi",
+   "when": "1675",
+   "text": [
+    "In 1675, Sikh tradition says, a group of Brahmins from Kashmir came to Anandpur to ask for help against forced conversion by the Mughal governor. The Guru set out for Delhi and was arrested on the way. On the orders of [[person:aurangzeb|Aurangzeb]] he was asked to give up his faith or perform a miracle, and refused. Three companions were killed in front of him, one sawn apart, one burned and one boiled, and on 24 November 1675 he was beheaded in Chandni Chowk. A follower carried his head to Anandpur, and another burned down his own house in Delhi to cremate the body in secret. The temples of Sis Ganj and Rakab Ganj stand on the two places."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sikhs call him Hind di Chadar, the shield of India. His death turned his son towards arms and, in 1699, to the founding of the [[event:founding-of-the-khalsa|Khalsa]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His hymns in the Guru Granth Sahib, Sikh chronicles and family records of the 18th century, and short notices in Persian histories."
+  },
+  {
+   "label": "debated",
+   "text": "Why he was executed: Sikh sources speak of a stand for the freedom of others, while some Persian writers call him a rebel who gathered armed followers; the story of the Kashmiri Brahmins rests on Sikh tradition."
+  }
+ ],
+ "related": [
+  "guru-hargobind",
+  "guru-gobind-singh",
+  "aurangzeb",
+  "guru-arjan"
+ ],
+ "sources": [
+  {
+   "title": "Guru Tegh Bahadur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+   "unverified": true
+  },
+  {
+   "title": "J. S. Grewal, The Sikhs of the Punjab (Cambridge University Press, 1990)",
+   "url": "https://openlibrary.org/search?q=Grewal+The+Sikhs+of+the+Punjab",
+   "unverified": true
+  },
+  {
+   "title": "Louis E. Fenech, Martyrdom in the Sikh Tradition (Oxford University Press, 2000)",
+   "url": "https://openlibrary.org/search?q=Fenech+Martyrdom+in+the+Sikh+Tradition",
+   "unverified": true
+  }
+ ]
+}

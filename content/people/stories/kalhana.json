@@ -1,0 +1,86 @@
+{
+ "id": "kalhana",
+ "name": "Kalhana",
+ "names": {
+  "hi": "कल्हण",
+  "kn": "ಕಲ್ಹಣ",
+  "ta": "கல்ஹணர்",
+  "te": "కల్హణుడు",
+  "ml": "കൽഹണൻ"
+ },
+ "tagline": "The poet who wrote the history of Kashmir and asked for a judge's fairness",
+ "taglineTr": {
+  "hi": "वह कवि जिसने कश्मीर का इतिहास लिखा और न्यायाधीश जैसी निष्पक्षता माँगी",
+  "kn": "ಕಾಶ್ಮೀರದ ಇತಿಹಾಸವನ್ನು ಬರೆದು ನ್ಯಾಯಾಧೀಶನ ನಿಷ್ಪಕ್ಷತೆ ಬೇಕೆಂದ ಕವಿ",
+  "ta": "காஷ்மீரின் வரலாற்றை எழுதி, நீதிபதியின் நடுநிலைமை வேண்டும் என்ற கவிஞர்",
+  "te": "కశ్మీర్ చరిత్ర రాసి, న్యాయమూర్తి నిష్పక్షపాతం కావాలన్న కవి",
+  "ml": "കശ്മീരിന്റെ ചരിത്രമെഴുതി ന്യായാധിപന്റെ നിഷ്പക്ഷത വേണമെന്നു പറഞ്ഞ കവി"
+ },
+ "life": "12th century",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar",
+  "martand"
+ ],
+ "summary": "Kalhana's Rajatarangini, the River of Kings, tells the story of Kashmir in nearly eight thousand Sanskrit verses. He compared older chronicles with inscriptions and coins, and criticised kings, courtiers and his own class. No other Sanskrit book comes so close to what we now call history.",
+ "story": [
+  {
+   "heading": "A minister's son without a post",
+   "when": "c. 1100–1148",
+   "text": [
+    "His father, Champaka, had been a minister of King Harsha of Kashmir, a gifted and cruel ruler murdered in 1101. When the new dynasty came, the family stayed loyal to the dead king and lost its place. Kalhana grew up close enough to power to know how it works, and far enough away to say so. He was a devotee of Shiva who wrote with sympathy about Buddhists."
+   ]
+  },
+  {
+   "heading": "The River of Kings",
+   "when": "1148–1150",
+   "text": [
+    "In two years he wrote eight books, or waves. He had read eleven earlier chronicles, he says, and had looked at orders of kings, temple inscriptions, coins and family papers to clear up mistakes. That noble poet alone deserves praise, he writes near the beginning, whose word, like that of a judge, keeps free of love and hatred when telling the facts of the past.",
+    "The early waves are full of legends and impossible reigns. From about the seventh century his dates become firm, and for the hundred years before him he is an eyewitness or nearly so: he describes sieges, famine, river floods, greedy officials, the damaras or rural lords who kept the valley at war, and the queen Didda, who ruled for half a century."
+   ]
+  },
+  {
+   "heading": "A mood",
+   "text": [
+    "He says the ruling mood of his book is calm, the peace that comes from seeing how quickly kings pass. Power, he writes, is like a wet nurse, at home with whoever feeds her."
+   ]
+  }
+ ],
+ "legacy": [
+  "Jonaraja, Shrivara and others carried his chronicle on to Akbar's time, and [[person:zain-ul-abidin|Zain-ul-Abidin]] had it put into Persian. Without him Kashmir's early kings, among them [[person:lalitaditya-muktapida|Lalitaditya]], would be mostly names. See [[dynasty:kings-of-kashmir|the kings of Kashmir]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Rajatarangini itself and the later chronicles that continue it."
+  },
+  {
+   "label": "debated",
+   "text": "How far to trust the first three books, which use legends and stretch reigns to fit old dates."
+  }
+ ],
+ "related": [
+  "lalitaditya-muktapida",
+  "zain-ul-abidin",
+  "suyya"
+ ],
+ "sources": [
+  {
+   "title": "Kalhana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalhana",
+   "unverified": true
+  },
+  {
+   "title": "M. A. Stein (translator), Kalhaṇa's Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr (Constable, 1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana%27s+Rajatarangini+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Shonaleeka Kaul, The Making of Early Kashmir: Landscape and Identity in the Rajatarangini (Oxford University Press, 2018)",
+   "url": "https://openlibrary.org/search?q=The+Making+of+Early+Kashmir+Kaul",
+   "unverified": true
+  }
+ ]
+}

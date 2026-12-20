@@ -1,0 +1,140 @@
+{
+ "id": "gonds-of-garha",
+ "kind": "dynasty",
+ "name": "The Gond kings of Garha",
+ "names": {
+  "hi": "गढ़ा का गोंड राज्य",
+  "kn": "ಗಢಾದ ಗೊಂಡ ರಾಜ್ಯ",
+  "ta": "கர்ஹாவின் கோண்டு அரசு",
+  "te": "గఢా గోండ్ రాజ్యం",
+  "ml": "ഗഢയിലെ ഗോണ്ട് രാജ്യം"
+ },
+ "from": 1480,
+ "to": 1781,
+ "approx": true,
+ "tagline": "A Gond kingdom of fifty-two forts in the hills of the Narmada",
+ "taglineTr": {
+  "hi": "नर्मदा की पहाड़ियों में बावन गढ़ों वाला एक गोंड राज्य",
+  "kn": "ನರ್ಮದೆಯ ಬೆಟ್ಟಗಳಲ್ಲಿ ಐವತ್ತೆರಡು ಕೋಟೆಗಳನ್ನು ಹೊಂದಿದ್ದ ಗೊಂಡ ರಾಜ್ಯ",
+  "ta": "நர்மதை மலைகளில் ஐம்பத்திரண்டு கோட்டைகளைக் கொண்ட ஒரு கோண்டு அரசு",
+  "te": "నర్మదా కొండల్లో యాభై రెండు కోటలున్న ఒక గోండు రాజ్యం",
+  "ml": "നർമദയിലെ കുന്നുകളിൽ അമ്പത്തിരണ്ടു കോട്ടകളുള്ള ഒരു ഗോണ്ട് രാജ്യം"
+ },
+ "regions": [
+  "central"
+ ],
+ "place": "mandla",
+ "emblem": "elephant",
+ "rows": [
+  "Gond kingdom of Garha"
+ ],
+ "focus": {
+  "year": 1560,
+  "zoom": 6
+ },
+ "summary": "For three centuries a Gond family ruled the upper Narmada valley from Garha, near today's Jabalpur, and later from Mandla. Its best-remembered ruler is Rani Durgavati, who died fighting a Mughal army in 1564. The kingdom lived on as a vassal of the Mughals and then of the Marathas until 1781.",
+ "story": [
+  {
+   "heading": "Fifty-two forts",
+   "when": "c. 1480–1550",
+   "text": [
+    "The Gonds are one of India's largest Adivasi peoples, and from the 15th century several Gond kingdoms grew up in central India: at Garha, at Deogarh, at Chanda and at Kherla. Sangram Shah of Garha, in the early 16th century, extended his rule, as the family's tradition says, over fifty-two forts."
+   ]
+  },
+  {
+   "heading": "Rani Durgavati",
+   "when": "1550–1564",
+   "text": [
+    "Sangram Shah's son Dalpat Shah married Durgavati, a Chandela princess of Mahoba. After his early death she ruled for their young son Vir Narayan for about fifteen years, beat back the sultan of Malwa, Baz Bahadur, and kept a strong army.",
+    "In 1564 Asaf Khan, [[person:akbar|Akbar]]'s governor in the region, invaded. Durgavati fought him near Narai, between Garha and Mandla; wounded, she killed herself rather than be captured, and Vir Narayan died defending the fort of Chauragarh. Abul Fazl, Akbar's own historian, wrote of her with admiration."
+   ]
+  },
+  {
+   "heading": "Vassals",
+   "when": "1564–1781",
+   "text": [
+    "The [[dynasty:mughals|Mughals]] gave the kingdom back to a member of the family, Chandra Shah, in return for part of its land. His successors ruled as Mughal vassals, moved the capital to Mandla in the 17th century, and quarrelled among themselves. In the 18th century the [[dynasty:marathas|Marathas]], first the Bhonsles of Nagpur and then the Peshwa's governors at Sagar, took more and more of the land, and in 1781 they ended the kingdom."
+   ]
+  },
+  {
+   "heading": "1857",
+   "when": "1857",
+   "text": [
+    "The family was not forgotten. In 1857 its heirs, Raja Shankar Shah and his son Raghunath Shah, were accused of plotting against the British and blown from cannon at Jabalpur. [[person:shankar-shah-raghunath-shah|Shankar Shah and Raghunath Shah]] are remembered today among the fighters of 1857."
+   ]
+  }
+ ],
+ "legacy": [
+  "Durgavati is honoured across Madhya Pradesh: the university at Jabalpur bears her name, and the day of her death, 24 June, is kept in her memory."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Abul Fazl's Akbarnama, Mughal and Maratha records, and an inscription of 1667 at Ramnagar near Mandla that lists the kings."
+  },
+  {
+   "label": "tradition",
+   "text": "The early kings and the fifty-two forts."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Sangram Shah",
+   "when": "early 16th century",
+   "note": "Ruled fifty-two forts"
+  },
+  {
+   "name": "Dalpat Shah",
+   "when": "died c. 1550",
+   "note": "Husband of Durgavati"
+  },
+  {
+   "name": "Rani Durgavati",
+   "when": "1550–1564",
+   "note": "Regent; died fighting the Mughals"
+  },
+  {
+   "name": "Vir Narayan",
+   "when": "1550–1564",
+   "note": "Died defending Chauragarh"
+  },
+  {
+   "name": "Hirde Shah",
+   "when": "17th century",
+   "note": "Ruled from Ramnagar near Mandla"
+  }
+ ],
+ "members": [
+  "shankar-shah-raghunath-shah"
+ ],
+ "events": [],
+ "chapters": [
+  "ch07",
+  "ch08",
+  "ch09",
+  "ch11"
+ ],
+ "related": [
+  "mughals",
+  "marathas",
+  "adivasi-risings",
+  "rajputs"
+ ],
+ "sources": [
+  {
+   "title": "Garha Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Garha_Kingdom",
+   "unverified": true
+  },
+  {
+   "title": "Rani Durgavati (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rani_Durgavati",
+   "unverified": true
+  },
+  {
+   "title": "Abu'l-Fazl, The Akbarnama, translated by H. Beveridge (1897–1921)",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "id": "congress",
+ "kind": "group",
+ "name": "The Indian National Congress",
+ "names": {
+  "hi": "भारतीय राष्ट्रीय कांग्रेस",
+  "kn": "ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ಕಾಂಗ್ರೆಸ್",
+  "ta": "இந்திய தேசிய காங்கிரஸ்",
+  "te": "భారత జాతీయ కాంగ్రెస్",
+  "ml": "ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ്"
+ },
+ "from": 1885,
+ "to": 2026,
+ "tagline": "From a lawyers' meeting to a mass movement to the party of government",
+ "taglineTr": {
+  "hi": "वकीलों की सभा से जन-आंदोलन और फिर सत्ताधारी दल तक",
+  "kn": "ವಕೀಲರ ಸಭೆಯಿಂದ ಜನಾಂದೋಲನ, ಅಲ್ಲಿಂದ ಆಡಳಿತ ಪಕ್ಷದವರೆಗೆ",
+  "ta": "வழக்கறிஞர் கூட்டத்திலிருந்து மக்கள் இயக்கமாக, பின் ஆளுங்கட்சியாக",
+  "te": "న్యాయవాదుల సభ నుంచి ప్రజా ఉద్యమం, అక్కడి నుంచి పాలక పక్షం వరకు",
+  "ml": "വക്കീലന്മാരുടെ യോഗത്തിൽനിന്ന് ജനകീയ പ്രസ്ഥാനത്തിലേക്കും ഭരണകക്ഷിയിലേക്കും"
+ },
+ "regions": [
+  "west",
+  "ganga",
+  "east",
+  "northwest",
+  "central",
+  "deccan",
+  "south",
+  "northeast"
+ ],
+ "place": "bombay",
+ "emblem": "charkha",
+ "focus": {
+  "year": 1931,
+  "zoom": 4.0
+ },
+ "summary": "Seventy-two gentlemen met in Bombay in December 1885 to ask the British, politely, for a share in government. Fifty years later their Congress had millions of members and filled the jails. After 1947 it governed India for most of five decades, and then had to learn to lose.",
+ "story": [
+  {
+   "heading": "Asking politely",
+   "when": "1885–1905",
+   "text": [
+    "The first sessions were three days of speeches in English by lawyers, editors and landowners from every province. That they sat in one hall at all was new. Their real weapon was arithmetic: they showed how India was being made poorer. Read [[event:indian-national-congress-founded|how it began]]."
+   ]
+  },
+  {
+   "heading": "Split and mended",
+   "when": "1905–1918",
+   "text": [
+    "The [[event:partition-of-bengal-and-swadeshi|partition of Bengal]] brought boycott and a new temper. Moderates and \"extremists\" under [[person:bal-gangadhar-tilak|Tilak]] parted [[fs:surat-split-1907|at Surat in 1907]], with flying shoes, and met again at Lucknow in 1916, where the Congress also made [[fs:lucknow-pact|a pact with the Muslim League]]."
+   ]
+  },
+  {
+   "heading": "A movement",
+   "when": "1919–1942",
+   "text": [
+    "[[person:mahatma-gandhi|Gandhi]] gave it a membership of four annas, committees down to the village, provinces drawn by language, homespun cloth and a method: breaking the law without violence and going to jail. Three great waves followed, in 1920, [[event:salt-march|1930]] and [[event:quit-india|1942]]. Between them it fought elections and in 1937 formed governments in most provinces.",
+    "It tried to hold everyone: mill owners and socialists, Hindu traditionalists and Muslim scholars. Two groups it did not hold. Most Muslim voters had left it by 1946, and [[person:b-r-ambedkar|Ambedkar]] thought it a party of high castes."
+   ]
+  },
+  {
+   "heading": "In power",
+   "when": "1947–1989",
+   "text": [
+    "It took over the state, wrote most of [[event:constitution-of-india|the constitution]] and won the first three general elections with ease. In 1969 [[person:indira-gandhi|Indira Gandhi]] split it. The [[event:the-emergency|Emergency]] cost it its first defeat, in 1977; in 1984, after her murder, it won more than 400 seats, the most any party has ever had."
+   ]
+  },
+  {
+   "heading": "One party among others",
+   "when": "since 1989",
+   "text": [
+    "Coalitions, caste parties and the [[dynasty:hindu-nationalists|BJP]] ended its natural majority. It led governments in 1991–96 and 2004–14. In 2014 it fell to 44 seats; in 2024 it won 99 and led the opposition. Critics inside and outside blame its dependence on one family. In 2022 Mallikarjun Kharge became the first president from outside that family in twenty-four years."
+   ]
+  }
+ ],
+ "legacy": [
+  "India's flag, anthem and many of its habits of politics, the march, the fast, the court arrest, were first Congress habits."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Reports of every session, private papers, newspapers and election results."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Congress spoke for all Indians or for the upper classes, and whether it could have prevented Partition."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "w-c-bonnerjee",
+   "name": "W. C. Bonnerjee",
+   "when": "president, 1885",
+   "note": "First president"
+  },
+  {
+   "p": "dadabhai-naoroji",
+   "name": "Dadabhai Naoroji",
+   "when": "1886, 1893, 1906",
+   "note": "First to ask for swaraj from the chair"
+  },
+  {
+   "p": "gopal-krishna-gokhale",
+   "name": "G. K. Gokhale",
+   "when": "1905",
+   "note": "Leader of the moderates"
+  },
+  {
+   "p": "annie-besant",
+   "name": "Annie Besant",
+   "when": "1917",
+   "note": "First woman"
+  },
+  {
+   "p": "mahatma-gandhi",
+   "name": "Mahatma Gandhi",
+   "when": "1924",
+   "note": "President once, leader for decades"
+  },
+  {
+   "p": "sarojini-naidu",
+   "name": "Sarojini Naidu",
+   "when": "1925",
+   "note": "First Indian woman"
+  },
+  {
+   "p": "jawaharlal-nehru",
+   "name": "Jawaharlal Nehru",
+   "when": "1929, 1936–37, 1951–54",
+   "note": "Full independence"
+  },
+  {
+   "p": "subhas-chandra-bose",
+   "name": "Subhas Chandra Bose",
+   "when": "1938–39",
+   "note": "Elected twice, then pushed out"
+  },
+  {
+   "p": "abul-kalam-azad",
+   "name": "Abul Kalam Azad",
+   "when": "1940–46",
+   "note": "The war years and the last talks"
+  },
+  {
+   "p": "k-kamaraj",
+   "name": "K. Kamaraj",
+   "when": "1964–67",
+   "note": "Maker of prime ministers"
+  },
+  {
+   "p": "indira-gandhi",
+   "name": "Indira Gandhi",
+   "when": "1959, 1978–84",
+   "note": "Split the party and remade it"
+  },
+  {
+   "p": "sonia-gandhi",
+   "name": "Sonia Gandhi",
+   "when": "1998–2017, 2019–22",
+   "note": "Longest-serving"
+  }
+ ],
+ "members": [
+  "allan-octavian-hume",
+  "pherozeshah-mehta",
+  "badruddin-tyabji",
+  "surendranath-banerjea",
+  "bal-gangadhar-tilak",
+  "lala-lajpat-rai",
+  "motilal-nehru",
+  "chittaranjan-das",
+  "vallabhbhai-patel",
+  "rajendra-prasad",
+  "c-rajagopalachari",
+  "khan-abdul-ghaffar-khan",
+  "sucheta-kripalani",
+  "lal-bahadur-shastri",
+  "rajiv-gandhi",
+  "p-v-narasimha-rao",
+  "manmohan-singh"
+ ],
+ "events": [
+  "indian-national-congress-founded",
+  "partition-of-bengal-and-swadeshi",
+  "salt-march",
+  "quit-india",
+  "independence-and-partition",
+  "the-emergency",
+  "economic-reforms-1991"
+ ],
+ "chapters": [
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "muslim-league",
+  "revolutionaries",
+  "hindu-nationalists",
+  "communists",
+  "british-raj",
+  "reformers"
+ ],
+ "sources": [
+  {
+   "title": "Indian National Congress (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indian_National_Congress",
+   "unverified": true
+  },
+  {
+   "title": "Bipan Chandra and others, India's Struggle for Independence, 1857–1947 (Penguin, 1988)",
+   "url": "https://openlibrary.org/search?q=India%27s+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Election results (Election Commission of India)",
+   "url": "https://www.eci.gov.in/",
+   "unverified": true
+  },
+  {
+   "title": "B. Pattabhi Sitaramayya, The History of the Indian National Congress (Congress Working Committee, 1935)",
+   "url": "https://openlibrary.org/search?q=The+History+of+the+Indian+National+Congress+Sitaramayya",
+   "unverified": true
+  }
+ ]
+}

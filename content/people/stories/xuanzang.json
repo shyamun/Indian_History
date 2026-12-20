@@ -1,0 +1,83 @@
+{
+ "id": "xuanzang",
+ "name": "Xuanzang",
+ "tagline": "The Chinese monk who walked to India for books and described the whole country",
+ "life": "602–664",
+ "summary": "Xuanzang left China in secret, crossed deserts and snow mountains, and spent about fourteen years in India. He studied at Nalanda, argued before Harsha and went home with hundreds of Sanskrit books. His Record of the Western Regions is still the best guide to seventh-century India.",
+ "story": [
+  {
+   "heading": "A monk who wanted to be sure",
+   "when": "602–629",
+   "text": [
+    "Born in Henan in China, he became a monk as a boy. The Buddhist texts available in Chinese contradicted each other, and his teachers could not settle the questions. He decided to go to India and learn Sanskrit. The emperor had forbidden travel abroad, so in 629 (some say 627) he slipped past the frontier at night."
+   ]
+  },
+  {
+   "heading": "Over the mountains",
+   "when": "629–631",
+   "text": [
+    "He nearly died of thirst in the desert, lost companions in the ice of the Tian Shan, and charmed kings along the way, one of whom wanted to keep him by force until he went on hunger strike. Through Samarkand, Balkh and Bamiyan, whose giant Buddhas he describes, he came to Gandhara and found many monasteries in ruins."
+   ]
+  },
+  {
+   "heading": "Student at Nalanda",
+   "when": "c. 631–642",
+   "text": [
+    "He studied in Kashmir for two years, crossed the Punjab, was robbed more than once, and reached Nalanda around 637. [[person:shilabhadra|Shilabhadra]], its aged head, taught him Yogachara philosophy for some fifteen months. Xuanzang describes thousands of monks, strict gatekeepers who turned away most candidates, and lectures from morning till night. He then travelled down the east coast to Kanchi and up through the Deccan, where he was struck by the pride of [[person:pulakeshin-ii|Pulakeshin]]'s people. See [[event:nalanda-founded|the page on Nalanda]]."
+   ]
+  },
+  {
+   "heading": "Guest of kings",
+   "when": "642–643",
+   "text": [
+    "[[person:bhaskaravarman|Bhaskaravarman]] of Kamarupa and Harsha nearly quarrelled over who should have him. At Kannauj, Harsha held a great debate in which nobody could beat him, and then took him to the gift festival at Prayag. The story is told on [[event:xuanzang-in-india|the page on Xuanzang in India]]."
+   ]
+  },
+  {
+   "heading": "Home with 657 books",
+   "when": "643–664",
+   "text": [
+    "He went back with 657 texts, relics and images on twenty horses, losing some in the Indus. In 645 crowds filled the streets of Chang'an to see him. The emperor asked him to become a minister; he asked for a quiet place to translate. In nineteen years he and his team turned 75 works into Chinese, many of which are lost in Sanskrit."
+   ]
+  }
+ ],
+ "legacy": [
+  "In the nineteenth century, archaeologists such as Alexander Cunningham walked with his book in hand and found Nalanda, Kushinagar and many other lost places. In China he became the hero of the novel Journey to the West, helped by a clever monkey."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Record of 646 and the biography by his disciple Huili."
+  },
+  {
+   "label": "debated",
+   "text": "Some distances and places; he also repeats miracle stories, and he saw India as a Buddhist and as a guest of Harsha."
+  }
+ ],
+ "related": [
+  "harsha",
+  "shilabhadra",
+  "bhaskaravarman",
+  "pulakeshin-ii",
+  "faxian",
+  "yijing",
+  "huili"
+ ],
+ "sources": [
+  {
+   "title": "Xuanzang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Xuanzang",
+   "unverified": true
+  },
+  {
+   "title": "Samuel Beal (translator), Si-Yu-Ki: Buddhist Records of the Western World (Trübner, 1884)",
+   "url": "https://openlibrary.org/search?q=Si-Yu-Ki+Buddhist+Records+of+the+Western+World+Beal",
+   "unverified": true
+  },
+  {
+   "title": "Sally Hovey Wriggins, Xuanzang: A Buddhist Pilgrim on the Silk Road (Westview Press, 1996)",
+   "url": "https://openlibrary.org/search?q=Xuanzang+A+Buddhist+Pilgrim+on+the+Silk+Road+Wriggins",
+   "unverified": true
+  }
+ ]
+}

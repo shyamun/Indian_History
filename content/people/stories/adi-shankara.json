@@ -1,0 +1,81 @@
+{
+ "id": "adi-shankara",
+ "name": "Adi Shankara",
+ "tagline": "The young philosopher from Kerala who taught that all is one",
+ "life": "c. 8th century (dates debated)",
+ "regions": [
+  "south",
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "kanchipuram",
+  "puri",
+  "srinagar"
+ ],
+ "summary": "Shankara explained the Upanishads in clear, sharp prose: behind the many things of the world there is one reality, Brahman, and the self in each of us is that same reality. Tradition says he walked the length of India, won over every opponent and died at thirty-two.",
+ "story": [
+  {
+   "heading": "Kaladi",
+   "when": "c. 700s",
+   "text": [
+    "He was born, tradition says, at Kaladi on the Periyar river in Kerala, to Brahmin parents who had long prayed for a child. His father died early. The boy wanted to become a monk; his mother refused, until a crocodile caught his leg in the river and she agreed so that he might at least die as one. The crocodile let go. He promised to come back for her funeral, and did, although monks were not supposed to."
+   ]
+  },
+  {
+   "heading": "The teacher and the works",
+   "when": "c. 8th century",
+   "text": [
+    "On the Narmada he found his teacher, Govinda, a pupil of the line of Gaudapada. At Varanasi he began to teach, and he wrote the works that made him famous: commentaries on the Brahma Sutras, on ten or so of the Upanishads and on the Bhagavad Gita. The world of separate things, he argued, is like a rope taken for a snake in the dark: the fear is real, the snake is not. Only knowledge, not ritual, removes the mistake.",
+    "Critics called him a hidden Buddhist, because his teaching on illusion was close to theirs, though he argued hard against them."
+   ]
+  },
+  {
+   "heading": "The four corners",
+   "when": "by tradition",
+   "text": [
+    "The biographies, written centuries later, send him around the whole country. He defeats the ritual scholar Mandana Mishra in a debate judged by Mandana's learned wife. In Varanasi he tells a Chandala to move out of his way, and the man asks him whether it is the body or the self that should move; Shankara bows to him as a teacher. He is said to have founded four monasteries: Sringeri in the south, Dwarka in the west, Puri in the east and Jyotirmath in the north.",
+    "He died at thirty-two, at Kedarnath by one account and at Kanchi by another."
+   ]
+  }
+ ],
+ "legacy": [
+  "His school, Advaita Vedanta, became the best-known Indian philosophy outside India, largely through [[person:vivekananda|Swami Vivekananda]]. The heads of his monasteries are still called Shankaracharyas. Later thinkers such as [[person:ramanuja|Ramanuja]] built their systems by disagreeing with him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His commentaries, which other scholars soon quoted and criticised."
+  },
+  {
+   "label": "tradition",
+   "text": "The life story, the debates, the journeys and the four monasteries."
+  },
+  {
+   "label": "debated",
+   "text": "His dates. 788–820 is the old guess; many scholars now place him in the first half of the eighth century. Many hymns under his name are probably by others."
+  }
+ ],
+ "related": [
+  "nagarjuna",
+  "the-buddha",
+  "vidyaranya"
+ ],
+ "sources": [
+  {
+   "title": "Adi Shankara (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Adi_Shankara",
+   "unverified": true
+  },
+  {
+   "title": "Jonathan Bader, Conquest of the Four Quarters: Traditional Accounts of the Life of Śaṅkara (Aditya Prakashan, 2000)",
+   "url": "https://openlibrary.org/search?q=Conquest+of+the+Four+Quarters+Bader+Sankara",
+   "unverified": true
+  },
+  {
+   "title": "Karl H. Potter (editor), Encyclopedia of Indian Philosophies III: Advaita Vedānta up to Śaṃkara and His Pupils (Motilal Banarsidass, 1981)",
+   "url": "https://openlibrary.org/search?q=Advaita+Vedanta+up+to+Samkara+and+His+Pupils+Potter",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "adivasi-risings",
+ "kind": "group",
+ "name": "The Adivasi risings",
+ "names": {
+  "hi": "आदिवासी विद्रोह",
+  "kn": "ಆದಿವಾಸಿ ಬಂಡಾಯಗಳು",
+  "ta": "பழங்குடியினர் எழுச்சிகள்",
+  "te": "ఆదివాసీ తిరుగుబాట్లు",
+  "ml": "ആദിവാസി കലാപങ്ങൾ"
+ },
+ "from": 1770,
+ "to": 1947,
+ "approx": true,
+ "tagline": "Bows against muskets for land, forest and the right to be left alone",
+ "taglineTr": {
+  "hi": "ज़मीन, जंगल और अपने ढंग से जीने के हक़ के लिए बंदूक़ों के सामने तीर-कमान",
+  "kn": "ನೆಲ, ಕಾಡು ಮತ್ತು ತಮ್ಮಂತೆ ಬದುಕುವ ಹಕ್ಕಿಗಾಗಿ ಬಂದೂಕಿನೆದುರು ಬಿಲ್ಲುಬಾಣ",
+  "ta": "நிலம், காடு, தம் வழியில் வாழும் உரிமைக்காகத் துப்பாக்கிக்கு எதிரே வில்லம்பு",
+  "te": "భూమి, అడవి, తమ తీరున బతికే హక్కు కోసం తుపాకులకు ఎదురుగా విల్లంబులు",
+  "ml": "മണ്ണിനും കാടിനും സ്വന്തം രീതിയിൽ ജീവിക്കാനുള്ള അവകാശത്തിനും വേണ്ടി തോക്കിനെതിരെ അമ്പും വില്ലും"
+ },
+ "regions": [
+  "east",
+  "central",
+  "deccan",
+  "west",
+  "northeast",
+  "south"
+ ],
+ "place": "ranchi",
+ "emblem": "bow",
+ "focus": {
+  "year": 1900,
+  "zoom": 4.6
+ },
+ "summary": "Adivasi means first inhabitant. Santhals, Mundas, Bhils, Gonds, Nagas and hundreds of other peoples had lived in India's hills and forests with their own languages, lands and laws. Under British rule they rose more often than any other group, long before there was a national movement.",
+ "story": [
+  {
+   "heading": "What was taken",
+   "text": [
+    "In the village of the Mundas land belonged to the families who had cleared it. British law knew only owners with papers. Landlords, moneylenders and liquor sellers from the plains, whom the Santhals called dikus, came in behind the courts and the police. Then the Forest Acts of 1865 and 1878 made thieves of people who gathered wood where their grandparents had. A law of 1871 branded whole communities as criminal from birth."
+   ]
+  },
+  {
+   "heading": "Early fires",
+   "when": "1770–1832",
+   "text": [
+    "The Paharias of the Rajmahal hills fought in the 1770s and 1780s; their remembered hero, Tilka Manjhi, is said to have killed a British collector. Bhils rose in Khandesh, Kols in Chotanagpur in 1831."
+   ]
+  },
+  {
+   "heading": "Hul and Ulgulan",
+   "when": "1855–1900",
+   "text": [
+    "In 1855 [[person:sidhu-and-kanhu-murmu|Sidhu and Kanhu]] called ten thousand Santhals to the village of Bhognadih and declared their own rule. Read [[fs:santhal-hul|about the Hul]]. They fought with bows, and perhaps fifteen thousand of them died. In 1899 [[person:birsa-munda|Birsa]], who was not yet twenty-five, led the [[fs:munda-ulgulan|Ulgulan, the great tumult]], of the Mundas."
+   ]
+  },
+  {
+   "heading": "From the hills to the nation",
+   "when": "1910–1947",
+   "text": [
+    "Bastar rose in [[person:gundadhur|1910]], the Kukis of Manipur [[fs:kuki-rising|in 1917]], the Rampa hills in 1922 under [[person:alluri-sitarama-raju|Alluri Sitarama Raju]], the Zeliangrong Nagas under [[person:haipou-jadonang|Jadonang]] and the girl [[person:rani-gaidinliu|Gaidinliu]]. Some, such as the Tana Bhagats, took up Gandhi's way. Congress speeches praised them; Congress leaders seldom came from them."
+   ]
+  }
+ ],
+ "legacy": [
+  "The risings forced laws that protect tribal land, such as the Chotanagpur Tenancy Act of 1908. In the Constituent Assembly Jaipal Singh Munda spoke for those whose land India had been first. Special schedules of the constitution, the states of Jharkhand and Chhattisgarh, made in 2000, and the [[event:rights-laws-2005|Forest Rights Act of 2006]] go back to these struggles, and so do today's fights over mines and dams. Birsa's birthday, 15 November, has been a national day since 2021. In 2022 Droupadi Murmu, a Santhal, became President of India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British reports and court records, missionaries' letters, songs and family memory."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the risings looked back to a lost golden age or forward to a new order; to their own people they were often both, with a prophet at the head."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Tilka Manjhi",
+   "when": "d. 1785, by tradition",
+   "note": "First remembered hero, in the Rajmahal hills"
+  },
+  {
+   "p": "sidhu-and-kanhu-murmu",
+   "name": "Sidhu and Kanhu Murmu",
+   "when": "1855",
+   "note": "The Santhal Hul"
+  },
+  {
+   "p": "birsa-munda",
+   "name": "Birsa Munda",
+   "when": "1875–1900",
+   "note": "Prophet and leader of the Ulgulan"
+  },
+  {
+   "p": "alluri-sitarama-raju",
+   "name": "Alluri Sitarama Raju",
+   "when": "1922–1924",
+   "note": "The Rampa hills"
+  },
+  {
+   "p": "rani-gaidinliu",
+   "name": "Rani Gaidinliu",
+   "when": "1915–1993",
+   "note": "Led the Zeliangrong Nagas at sixteen"
+  },
+  {
+   "name": "Jaipal Singh Munda",
+   "when": "1903–1970",
+   "note": "Hockey captain; spoke for Adivasis when the Constitution was made"
+  }
+ ],
+ "members": [
+  "tantia-bhil",
+  "bhima-nayak",
+  "veer-narayan-singh",
+  "nilambar-and-pitambar",
+  "shankar-shah-raghunath-shah",
+  "u-kiang-nangbah",
+  "gundadhur",
+  "haipou-jadonang",
+  "komaram-bheem",
+  "laxman-naik",
+  "godavari-parulekar"
+ ],
+ "events": [
+  "revolt-of-1857"
+ ],
+ "chapters": [
+  "ch09",
+  "ch10",
+  "ch11"
+ ],
+ "related": [
+  "british-raj",
+  "reformers",
+  "dalit-movement"
+ ],
+ "sources": [
+  {
+   "title": "Adivasi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Adivasi",
+   "unverified": true
+  },
+  {
+   "title": "Ranajit Guha, Elementary Aspects of Peasant Insurgency in Colonial India (Oxford University Press, 1983)",
+   "url": "https://openlibrary.org/search?q=Elementary+Aspects+of+Peasant+Insurgency+in+Colonial+India+Guha",
+   "unverified": true
+  },
+  {
+   "title": "K. S. Singh, Birsa Munda and His Movement, 1874–1901 (Oxford University Press, 1983)",
+   "url": "https://openlibrary.org/search?q=Birsa+Munda+and+His+Movement+Singh",
+   "unverified": true
+  }
+ ]
+}

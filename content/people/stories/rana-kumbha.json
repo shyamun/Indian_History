@@ -1,0 +1,79 @@
+{
+ "id": "rana-kumbha",
+ "name": "Rana Kumbha",
+ "tagline": "The Rana of Mewar who built a wall of forts and a tower of victory",
+ "life": "r. 1433–1468",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "chittorgarh",
+  "ajmer"
+ ],
+ "summary": "Between three hostile sultanates, Rana Kumbha kept Mewar free for thirty-five years. Of the many forts of Mewar he is said to have built more than thirty, among them Kumbhalgarh, whose wall runs for kilometres over the hills. He also wrote on music and played the veena.",
+ "story": [
+  {
+   "heading": "A murdered father",
+   "when": "1433",
+   "text": [
+    "His father Mokal was killed by his own uncles. Kumbha, still young, hunted the murderers down with help from his grandmother's Rathor family of Marwar, then found that the Rathors had taken over his court. He had their chief killed in 1438 and made peace with the rest by marriage."
+   ]
+  },
+  {
+   "heading": "Malwa, Gujarat and Nagaur",
+   "when": "1437–1457",
+   "text": [
+    "He beat Sultan Mahmud Khalji of Malwa, so Mewar's records say, and kept him prisoner for six months before letting him go. Mahmud came back nearly every year. In 1456–57 the sultans of Malwa and Gujarat attacked together and planned to divide Mewar, and failed. Both sides claimed every battle as a win."
+   ]
+  },
+  {
+   "heading": "Stone",
+   "when": "c. 1440–1460",
+   "text": [
+    "At Chittor he raised the nine-storeyed Tower of Victory, carved inside and out with gods, seasons and the names of the builders; even the word Allah is cut there in Arabic letters. Kumbhalgarh, designed by the architect Mandan, rises more than a thousand metres above the sea. During his reign a Jain merchant built the marble temple of Ranakpur, with 1,444 pillars, no two alike, it is said."
+   ]
+  },
+  {
+   "heading": "Music and murder",
+   "when": "to 1468",
+   "text": [
+    "He wrote Sangitaraja, a very large work on music, and a commentary on the Gita Govinda. In his last years his mind was clouded. In 1468 his own son Uda stabbed him as he prayed beside a tank at Kumbhalgarh. The nobles refused to sit with a man who had killed his father, and five years later drove Uda out."
+   ]
+  }
+ ],
+ "legacy": [
+  "The kingdom he left was the base from which his grandson Sanga could challenge Babur in 1527. Chittorgarh and Kumbhalgarh are World Heritage sites. More on [[dynasty:rajputs|the Rajputs]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The long inscriptions at Chittor, Kumbhalgarh and Ranakpur, and the books that carry his name."
+  },
+  {
+   "label": "debated",
+   "text": "The outcome of many battles, and how much of the books he wrote himself."
+  }
+ ],
+ "related": [
+  "rana-pratap",
+  "mirabai"
+ ],
+ "sources": [
+  {
+   "title": "Kumbha of Mewar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kumbha_of_Mewar",
+   "unverified": true
+  },
+  {
+   "title": "Hill Forts of Rajasthan (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/247/",
+   "unverified": true
+  },
+  {
+   "title": "Har Bilas Sarda, Maharana Kumbha (Ajmer, 1917)",
+   "url": "https://openlibrary.org/search?q=Maharana+Kumbha+Sarda",
+   "unverified": true
+  }
+ ]
+}

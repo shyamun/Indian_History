@@ -1,0 +1,139 @@
+{
+ "id": "hoysalas",
+ "kind": "dynasty",
+ "name": "The Hoysalas",
+ "names": {
+  "hi": "होयसल वंश",
+  "kn": "ಹೊಯ್ಸಳರು",
+  "ta": "ஹொய்சளர்கள்",
+  "te": "హొయసలులు",
+  "ml": "ഹൊയ്സളർ"
+ },
+ "from": 1026,
+ "to": 1343,
+ "approx": true,
+ "tagline": "Hill chiefs of Karnataka who carved soapstone like ivory",
+ "taglineTr": {
+  "hi": "कर्नाटक के पहाड़ी सरदार, जिन्होंने पत्थर को हाथीदाँत की तरह तराशा",
+  "kn": "ಬಳಪದ ಕಲ್ಲನ್ನು ದಂತದಂತೆ ಕೆತ್ತಿಸಿದ ಮಲೆನಾಡಿನ ಅರಸರು",
+  "ta": "மாக்கல்லைத் தந்தம் போலச் செதுக்கிய கர்நாடக மலைத் தலைவர்கள்",
+  "te": "సబ్బురాతిని దంతంలా చెక్కించిన కర్ణాటక కొండ ప్రభువులు",
+  "ml": "സോപ്പുകല്ലിനെ ദന്തംപോലെ കൊത്തിയ കർണാടകത്തിലെ മലനാട്ടു തലവന്മാർ"
+ },
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "place": "dwarasamudra",
+ "emblem": "lion",
+ "rows": [
+  "Hoysalas"
+ ],
+ "focus": {
+  "year": 1220,
+  "zoom": 5.6
+ },
+ "summary": "The Hoysalas began as chiefs in the wooded hills of the Western Ghats and became the leading power of southern Karnataka for two centuries. They fought every neighbour and served several. What people travel to see today is their temples, at Belur, Halebidu and Somanathapura.",
+ "story": [
+  {
+   "heading": "\"Strike, Sala!\"",
+   "when": "c. 950–1108",
+   "text": [
+    "The family legend tells of a boy, Sala, who killed a tiger, or a lion, at a Jain teacher's command: Hoy, Sala! The scene became the royal crest and stands, larger than life, on their temples. In history they were useful vassals of the [[dynasty:chalukyas|Chalukyas of Kalyani]], who used them against the [[dynasty:cholas|Cholas]]."
+   ]
+  },
+  {
+   "heading": "A kingdom",
+   "when": "c. 1108–1220",
+   "text": [
+    "Vishnuvardhana drove the Cholas out of Gangavadi in 1116, and began the temple at Belur to celebrate. He was born a Jain. Tradition makes him a convert of [[person:ramanuja|Ramanuja]]; his queen Shantala, a famous dancer, stayed a Jain, and both faiths kept their temples. It was his grandson Ballala II who dared to call himself emperor, around 1193, when the Chalukyas had fallen.",
+    "In the 1220s and 1230s Hoysala armies marched into the Tamil country to save the Chola king, and stayed at Kannanur near Srirangam."
+   ]
+  },
+  {
+   "heading": "Stone like wood",
+   "text": [
+    "The local stone, chloritic schist, is soft when quarried and hardens in the air. Temples stand on star-shaped platforms so that people can walk around them, and every band of the wall has its line of elephants, horsemen, scrolls and scenes from the epics. Unlike most Indian artists, the sculptors signed their names: Dasoja, Mallitamma, Chavana. Some 1,500 temples were built; about a hundred survive. Three were made World Heritage sites in 2023."
+   ]
+  },
+  {
+   "heading": "The last stand",
+   "when": "1311–1343",
+   "text": [
+    "In 1311 [[event:malik-kafur-in-the-south|Malik Kafur]] took Dwarasamudra's treasure, and later armies of Delhi came back. Ballala III rebuilt, moved his court from place to place and guarded the south against the new sultan of Madurai. In battle near Tiruchirappalli in 1342 the old king, over seventy, was captured, strangled and skinned. Within a few years his lands belonged to [[dynasty:vijayanagara|Vijayanagara]], whose founders had probably served him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kannada flourished at their court: Janna, Harihara and Raghavanka wrote here, in metres that anyone could sing."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions in Kannada, many of them hero stones, and the temples."
+  },
+  {
+   "label": "debated",
+   "text": "The story of Vishnuvardhana's conversion."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Vishnuvardhana Hoysala",
+   "when": "c. 1108–1152",
+   "note": "Freed Talakad from the Cholas; temple of Belur"
+  },
+  {
+   "name": "Veera Ballala II",
+   "when": "c. 1173–1220",
+   "note": "Independent king; beat Yadavas, helped Cholas"
+  },
+  {
+   "name": "Narasimha III Hoysala",
+   "when": "c. 1254–1291",
+   "note": "Temple of Somanathapura"
+  },
+  {
+   "p": "ballala-iii",
+   "name": "Ballala III",
+   "when": "1292–1343",
+   "note": "Fought Delhi and Madurai to the end"
+  }
+ ],
+ "members": [
+  "ramanuja",
+  "harihara-and-bukka"
+ ],
+ "events": [
+  "malik-kafur-in-the-south",
+  "founding-of-vijayanagara"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07"
+ ],
+ "related": [
+  "chalukyas",
+  "cholas",
+  "kakatiyas",
+  "vijayanagara",
+  "kadambas-and-gangas"
+ ],
+ "sources": [
+  {
+   "title": "Hoysala Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hoysala_Kingdom",
+   "unverified": true
+  },
+  {
+   "title": "Sacred Ensembles of the Hoysalas (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1670/",
+   "unverified": true
+  },
+  {
+   "title": "J. Duncan M. Derrett, The Hoysaḷas: A Medieval Indian Royal Family (Oxford University Press, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Hoysalas+A+Medieval+Indian+Royal+Family+Derrett",
+   "unverified": true
+  }
+ ]
+}

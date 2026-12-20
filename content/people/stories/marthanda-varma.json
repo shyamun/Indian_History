@@ -1,0 +1,73 @@
+{
+ "id": "marthanda-varma",
+ "name": "Marthanda Varma",
+ "tagline": "The maker of Travancore who beat the Dutch at Colachel",
+ "life": "1706–1758",
+ "summary": "Marthanda Varma inherited a tiny, quarrelling kingdom at the tip of India. He crushed its lords without mercy, defeated a European army, took over the pepper trade and then gave the whole country to a god.",
+ "story": [
+  {
+   "heading": "A prince on the run",
+   "when": "1706–1729",
+   "text": [
+    "Venad, around today's Thiruvananthapuram, was ruled by kings whom eight noble houses and the managers of the great Padmanabhaswamy temple kept weak. In [[dynasty:travancore|this family]] the crown went to a sister's son, and the previous king's own sons wanted to change that. As a young man Marthanda Varma hid in villages and, they say, once inside a hollow jackfruit tree."
+   ]
+  },
+  {
+   "heading": "Iron hand",
+   "when": "1729–1735",
+   "text": [
+    "King from 1729, he hired soldiers from the Tamil country, broke the eight houses, executed their leaders and sold their women and children to fishermen. His cousins were killed. It was done so thoroughly that no lord of Travancore ever rebelled again."
+   ]
+  },
+  {
+   "heading": "Colachel",
+   "when": "1741",
+   "text": [
+    "One by one he swallowed his neighbours: Quilon, Kayamkulam, Attingal. The Dutch company, which bought pepper from these small kings, threatened war. He answered that he might invade Holland with his fishing boats. In 1741 a Dutch force landed at Colachel and began to plunder. His army shut it in and it surrendered in August. Read [[event:battle-of-colachel|the battle of Colachel]].",
+    "Among the prisoners was [[person:eustachius-de-lannoy|Eustachius De Lannoy]], a Flemish officer, whom he won over; De Lannoy trained his army in the European way for the next thirty-six years."
+   ]
+  },
+  {
+   "heading": "The servant of Padmanabha",
+   "when": "1750",
+   "text": [
+    "In January 1750 he laid his sword before the image in the temple and gave the kingdom to Vishnu. From then on he and all kings after him ruled as Padmanabha Dasa, servants of the god. Nobody could now attack the king without attacking the deity. He made pepper a state monopoly, measured the land, and with his minister [[person:ramayyan-dalawa|Ramayyan]] built roads and canals."
+   ]
+  }
+ ],
+ "legacy": [
+  "Before he died in 1758 he told his nephew to keep friendship with the English company above all. Travancore lived on until 1949, and the secret vaults of the temple he rebuilt, opened in 2011, turned out to hold one of the largest treasures in the world."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The palm-leaf records of the temple, Dutch letters and local chronicles."
+  },
+  {
+   "label": "tradition",
+   "text": "The jackfruit tree."
+  }
+ ],
+ "related": [
+  "eustachius-de-lannoy",
+  "ramayyan-dalawa",
+  "gustaaf-willem-van-imhoff"
+ ],
+ "sources": [
+  {
+   "title": "Marthanda Varma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marthanda_Varma",
+   "unverified": true
+  },
+  {
+   "title": "Mark de Lannoy, The Kulasekhara Perumals of Travancore: History and State Formation in Travancore from 1671 to 1758 (Leiden University, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Kulasekhara+Perumals+of+Travancore+Lannoy",
+   "unverified": true
+  },
+  {
+   "title": "P. Shungoonny Menon, A History of Travancore from the Earliest Times (Higginbotham, 1878)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Travancore+from+the+Earliest+Times+Menon",
+   "unverified": true
+  }
+ ]
+}

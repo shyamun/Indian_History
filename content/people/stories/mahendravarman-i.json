@@ -1,0 +1,86 @@
+{
+ "id": "mahendravarman-i",
+ "name": "Mahendravarman I",
+ "names": {
+  "hi": "महेंद्रवर्मन प्रथम",
+  "kn": "ಒಂದನೇ ಮಹೇಂದ್ರವರ್ಮ",
+  "ta": "முதலாம் மகேந்திரவர்மன்",
+  "te": "మొదటి మహేంద్రవర్మ",
+  "ml": "മഹേന്ദ്രവർമൻ ഒന്നാമൻ"
+ },
+ "tagline": "Pallava king of Kanchipuram, about 600–630, who carved the first rock temples of the Tamil country and wrote a comic play",
+ "life": "reigned c. 600–630",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "kanchipuram",
+  "mamallapuram"
+ ],
+ "summary": "Mahendravarman I ruled the Pallava kingdom from Kanchipuram at the start of the seventh century. His inscriptions say he made the first temples in the south carved out of living rock, 'without brick, timber, metal or mortar'. He wrote a Sanskrit comedy that makes fun of monks and ascetics, took many playful titles, and, Tamil tradition says, turned from Jainism to the worship of Shiva. Late in his reign the Chalukya king Pulakeshin II invaded his lands.",
+ "story": [
+  {
+   "heading": "The curious king",
+   "when": "c. 600–620",
+   "text": [
+    "He was the son of [[person:simhavishnu|Simhavishnu]], who had made the Pallavas the leading power between the Krishna and the Kaveri. His capital, Kanchipuram, was a city of temples, monasteries and learning. His inscriptions give him titles that show his interests: Vichitrachitta, the curious-minded; Mattavilasa, the delight of the merry; Chaityakari, the temple-maker; and Gunabhara, the one full of virtues.",
+    "At Mandagapattu, near Gingee, an inscription says that Vichitrachitta made a shrine for Brahma, Shiva and Vishnu 'without brick, timber, metal or mortar'. It is a cave cut into a granite boulder, with pillars and guardian figures, and it marks the beginning of stone temples in the Tamil country, where earlier shrines had been built of perishable materials. He had more such cave temples cut at Mamandur, Dalavanur, Tiruchirappalli and elsewhere, and his successors carried the art on at Mamallapuram."
+   ]
+  },
+  {
+   "heading": "Play and faith",
+   "when": "c. 600–630",
+   "text": [
+    "His Sanskrit one-act farce, the Mattavilasa Prahasana, 'the farce of the drunken revels', is set in Kanchipuram. A drunken Shaiva ascetic accuses a Buddhist monk of stealing his begging bowl, which turns out to have been taken by a dog, and a Jain and a corrupt judge join the quarrel. It is one of the oldest comedies in Sanskrit and is still performed in Kerala's Kutiyattam theatre.",
+    "The Tamil Shaiva tradition, written down centuries later in the Periya Puranam, says that the king was at first a Jain and persecuted the poet-saint [[person:appar|Appar]], then was won over and became a devotee of Shiva. Historians accept that he patronised Shiva worship but treat the story of persecution with care. A long inscription on music at Kudumiyanmalai has also been linked to him, though this is debated."
+   ]
+  },
+  {
+   "heading": "War with the Chalukyas",
+   "when": "c. 620–630",
+   "text": [
+    "In his later years the Chalukya king [[person:pulakeshin-ii|Pulakeshin II]] marched south. The Chalukya [[event:aihole-inscription|inscription at Aihole]] claims that the Pallava lord was forced to hide behind the walls of Kanchipuram; Pallava records say that Mahendravarman destroyed his enemies at Pullalur, near the capital. The north of his kingdom was probably lost for a time. His son [[person:narasimhavarman-i|Narasimhavarman I]] took revenge by capturing the Chalukya capital at Badami in 642."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began the stone architecture of the south that led to the shore temple of Mamallapuram, the Kailasanatha at Kanchi and, later, the great Chola temples, and he left one of India's earliest comedies."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His inscriptions in the cave temples, the play Mattavilasa Prahasana, and the Chalukya inscription at Aihole."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of his conversion by Appar comes from the Periya Puranam of the twelfth century."
+  },
+  {
+   "label": "debated",
+   "text": "Who won the war with Pulakeshin II, and whether the music inscription at Kudumiyanmalai is his."
+  }
+ ],
+ "related": [
+  "simhavishnu",
+  "narasimhavarman-i",
+  "pulakeshin-ii"
+ ],
+ "sources": [
+  {
+   "title": "Mahendravarman I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahendravarman_I",
+   "unverified": true
+  },
+  {
+   "title": "Michael Lockwood and others, Mattavilasa Prahasana, translated (1981), Open Library",
+   "url": "https://openlibrary.org/search?q=Mattavilasa+Prahasana",
+   "unverified": true
+  },
+  {
+   "title": "Group of Monuments at Mahabalipuram (UNESCO World Heritage)",
+   "url": "https://whc.unesco.org/en/list/249/",
+   "unverified": true
+  }
+ ]
+}

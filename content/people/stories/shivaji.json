@@ -1,0 +1,83 @@
+{
+ "id": "shivaji",
+ "name": "Shivaji",
+ "tagline": "The founder of the Maratha kingdom, crowned in the hills above the Konkan",
+ "life": "1630–1680",
+ "summary": "Shivaji began with a few hill forts near Pune and his mother's stories. He fooled generals, escaped from Aurangzeb's own city and in 1674 was crowned king. The state he made lived on after him and in the next century became the strongest in India.",
+ "story": [
+  {
+   "heading": "Pune",
+   "when": "1630–1647",
+   "text": [
+    "He was born in the fort of Shivneri. His father Shahaji, a Maratha commander, served the [[dynasty:deccan-sultans|Deccan sultans]] and lived far away in Bangalore; [[person:jijabai|Jijabai]], his mother, and the steward Dadaji Konddev brought him up on the family land at Pune. He roamed the Sahyadri hills with the Mavale farmers, who became his first soldiers."
+   ]
+  },
+  {
+   "heading": "Forts and claws",
+   "when": "1646–1663",
+   "text": [
+    "As a teenager he began taking forts that Bijapur held only loosely: Torna, Kondhana, Purandar. In 1659 Bijapur sent the tall general Afzal Khan, who damaged temples on his way. The two met alone below Pratapgad. Shivaji wore mail under his shirt and steel claws hidden in his hand. Who struck first is disputed; Afzal Khan died, and his army was destroyed. In 1663 Shivaji slipped into Pune at night and attacked the Mughal governor Shaista Khan in his own bedroom. The next year he plundered the rich port of Surat."
+   ]
+  },
+  {
+   "heading": "Agra",
+   "when": "1665–1666",
+   "text": [
+    "The Mughals sent Jai Singh of Amber, who forced him to give up twenty-three forts and persuaded him to visit [[person:aurangzeb|Aurangzeb]]. At court in Agra, in May 1666, he was made to stand behind lesser men and protested aloud. He was put under guard. Pretending to be ill, he sent out large baskets of sweets every day, and one evening, it is said, he and his son Sambhaji left inside them. He was home within weeks."
+   ]
+  },
+  {
+   "heading": "King",
+   "when": "1674",
+   "text": [
+    "He took back his forts. But by the rules of the time a man without proof of Kshatriya birth could not be crowned. The scholar [[person:gaga-bhatt|Gaga Bhatt]] of Varanasi accepted a family tree that led back to the Sisodias of Mewar, and on 6 June 1674 Shivaji became Chhatrapati at Raigad. Read [[event:coronation-of-shivaji|the coronation]].",
+    "He had eight ministers, paid officers in cash instead of land, dealt directly with farmers and asked for chauth, a quarter of the revenue, from lands outside his own. He built a navy and sea forts such as Sindhudurg. He was a devout Hindu and replaced Persian words of state with Sanskrit ones; he also had Muslim officers, and the Mughal historian Khafi Khan, who called him many bad names, says he strictly forbade his men to harm mosques, the Quran or women."
+   ]
+  },
+  {
+   "heading": "The southern march",
+   "when": "1677–1680",
+   "text": [
+    "In his last great campaign he went deep into the south and took Gingee and Vellore, which would later save the Maratha state. His last years were clouded by the behaviour of Sambhaji, who for a time went over to the Mughals. He died at Raigad in April 1680, aged fifty."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed that the Mughals could be fought and a new state built. [[person:jyotirao-phule|Jyotirao Phule]] sang of him as the peasants' king, [[person:bal-gangadhar-tilak|Tilak]] as a national hero. Read on in [[dynasty:marathas|the story of the Marathas]]; twelve Maratha forts became a World Heritage site in 2025."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Marathi letters and early chronicles such as the Sabhasad Bakhar (1694), the poem Shivabharata, Mughal, Dutch, Portuguese and English records."
+  },
+  {
+   "label": "debated",
+   "text": "His family's origin, his relation to the saint Ramdas, and who broke the truce with Afzal Khan."
+  }
+ ],
+ "related": [
+  "jijabai",
+  "aurangzeb",
+  "gaga-bhatt",
+  "henry-oxenden",
+  "baji-rao-i",
+  "tarabai"
+ ],
+ "sources": [
+  {
+   "title": "Shivaji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shivaji",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, Shivaji and His Times (1919)",
+   "url": "https://openlibrary.org/search?q=Shivaji+and+His+Times+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (The New Cambridge History of India, Cambridge University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Gordon",
+   "unverified": true
+  }
+ ]
+}

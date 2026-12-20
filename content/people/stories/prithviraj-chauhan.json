@@ -1,0 +1,74 @@
+{
+ "id": "prithviraj-chauhan",
+ "name": "Prithviraj Chauhan",
+ "tagline": "The young king of Ajmer and Delhi who beat Muhammad of Ghor once and lost everything the next year",
+ "life": "r. c. 1177–1192",
+ "summary": "Prithviraj III was a boy when he became king and about twenty-six when he died. In those years he fought most of his neighbours, won a famous victory at Tarain and then lost the battle that opened the north to the Ghurids. Ballads made him the last great hero of an age.",
+ "story": [
+  {
+   "heading": "A crown at eleven",
+   "when": "c. 1177–1182",
+   "text": [
+    "He was the son of Someshvara, king of the Chahamanas, or Chauhans, of Ajmer, one of the [[dynasty:rajputs|Rajput]] houses. His mother Karpuradevi and able ministers ruled for him at first. A cousin, Nagarjuna, rebelled and was crushed. Soon the young king was leading armies himself."
+   ]
+  },
+  {
+   "heading": "Neighbours as enemies",
+   "when": "1182–1187",
+   "text": [
+    "He raided the Chandelas of Bundelkhand, fought the Chaulukyas of Gujarat and was on bad terms with Jayachandra of Kannauj. Legend explains the quarrel by love: he carries off Jayachandra's daughter Samyukta on his horse from her own wedding choice. No early source knows the story. The result of the feuds was real enough; when danger came, few stood with him."
+   ]
+  },
+  {
+   "heading": "Two battles",
+   "when": "1191–1192",
+   "text": [
+    "[[person:muhammad-of-ghor|Muhammad of Ghor]] had taken the Punjab and then the fort of Tabarhindh. In 1191 at Tarain, in today's Haryana, Prithviraj's brother-in-arms [[person:govindaraja|Govindaraja]] of Delhi wounded the sultan in the arm, and the Ghurid army fled. Prithviraj did not chase it.",
+    "In 1192 Muhammad returned with perhaps 120,000 horsemen and a plan. His mounted archers wheeled, shot and withdrew all day until the Rajputs were tired; then fresh cavalry struck the centre. Prithviraj was caught and killed. Read [[event:battles-of-tarain|the battles of Tarain]]."
+   ]
+  },
+  {
+   "heading": "Legend takes over",
+   "when": "from the 13th century",
+   "text": [
+    "In the epic Prithviraj Raso, credited to his friend [[person:chand-bardai|Chand Bardai]], he is taken to Ghazni, blinded, and kills the sultan with an arrow by listening to his voice. In fact Muhammad lived for fourteen more years. Coins with both names suggest that Prithviraj may have been kept on as a vassal for a short time before his execution."
+   ]
+  }
+ ],
+ "legacy": [
+  "His son was set on the throne at Ajmer as a Ghurid vassal, and the sultan's general [[person:qutb-ud-din-aibak|Qutb-ud-din Aibak]] took Delhi. In nationalist writing he became \"the last Hindu emperor\", a title that forgets the many Hindu kings of the south and east who ruled for centuries after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Sanskrit poem Prithviraja Vijaya, written in his lifetime and only partly preserved, inscriptions, coins and Persian histories."
+  },
+  {
+   "label": "tradition",
+   "text": "The love of Samyukta and the revenge at Ghazni, from the Raso, which grew over several centuries."
+  }
+ ],
+ "related": [
+  "muhammad-of-ghor",
+  "chand-bardai",
+  "govindaraja",
+  "qutb-ud-din-aibak"
+ ],
+ "sources": [
+  {
+   "title": "Prithviraj Chauhan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan",
+   "unverified": true
+  },
+  {
+   "title": "Cynthia Talbot, The Last Hindu Emperor: Prithviraj Chauhan and the Indian Past, 1200–2000 (Cambridge University Press, 2016)",
+   "url": "https://openlibrary.org/search?q=The+Last+Hindu+Emperor+Talbot",
+   "unverified": true
+  },
+  {
+   "title": "Dasharatha Sharma, Early Chauhān Dynasties (S. Chand, 1959)",
+   "url": "https://openlibrary.org/search?q=Early+Chauhan+Dynasties+Dasharatha+Sharma",
+   "unverified": true
+  }
+ ]
+}

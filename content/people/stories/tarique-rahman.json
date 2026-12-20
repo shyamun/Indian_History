@@ -1,0 +1,83 @@
+{
+ "id": "tarique-rahman",
+ "name": "Tarique Rahman",
+ "names": {
+  "hi": "तारिक़ रहमान",
+  "kn": "ತಾರಿಕ್ ರಹಮಾನ್",
+  "ta": "தாரிக் ரஹ்மான்",
+  "te": "తారిక్ రెహమాన్",
+  "ml": "താരിഖ് റഹ്മാൻ"
+ },
+ "tagline": "Son of Ziaur Rahman and Khaleda Zia; seventeen years in exile, prime minister of Bangladesh since 2026",
+ "life": "born 1968",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "dhaka"
+ ],
+ "summary": "Tarique Rahman was the heir of Bangladesh's Nationalist Party long before he led it: admired by its workers, accused by its enemies of running a second government from his office. He spent seventeen years in exile in London, convicted at home in cases he called political. After the fall of Sheikh Hasina he returned, and in February 2026 he became prime minister.",
+ "story": [
+  {
+   "heading": "Heir",
+   "when": "1968–2007",
+   "text": [
+    "He was born on 20 November 1968, the elder son of the army officer Ziaur Rahman, who declared Bangladesh's independence on the radio in 1971 and later became president, and of [[person:khaleda-zia|Khaleda Zia]]. As a small child he was held with his mother by the Pakistani army during the [[event:bangladesh-liberation-war|war of 1971]]. His father was killed in a military revolt in 1981. During his mother's second government, from 2001, his office at a house called Hawa Bhaban became a centre of power; critics accused it of taking bribes and deciding who got contracts."
+   ]
+  },
+  {
+   "heading": "Prison and exile",
+   "when": "2007–2024",
+   "text": [
+    "In March 2007 the army-backed caretaker government arrested him; he said he was tortured in custody. Released in 2008, he left for treatment in London and stayed there. Under [[person:sheikh-hasina|Sheikh Hasina]] dozens of cases were brought against him, and he was convicted in his absence in several, among them the grenade attack of 21 August 2004 on a rally of Hasina's that killed 24 people, for which he was sentenced to life in prison in 2018. From 2018, with his mother in jail, he led the party from London as its acting chairman."
+   ]
+  },
+  {
+   "heading": "Return",
+   "when": "2024–2026",
+   "text": [
+    "After the [[event:bangladesh-uprising-2024|uprising of 2024]] the courts overturned his convictions on appeal. He returned to Dhaka in December 2025, days before his mother's death, and became chairman of the party. In the election of 12 February 2026 the alliance of the Bangladesh Nationalist Party won 212 seats, and on 17 February he took office as prime minister from [[person:muhammad-yunus|Muhammad Yunus]]. India, which had been close to Hasina, now had to deal with the son of the leader it had trusted least."
+   ]
+  }
+ ],
+ "legacy": [
+  "Too early to judge. He leads Bangladesh's first elected government since the fall of Sheikh Hasina."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court judgments, election results, party statements and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the cases against him were proof of corruption and violence or the work of a hostile government; courts under different governments have answered differently."
+  }
+ ],
+ "related": [
+  "khaleda-zia",
+  "sheikh-hasina",
+  "muhammad-yunus"
+ ],
+ "sources": [
+  {
+   "title": "Tarique Rahman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tarique_Rahman",
+   "unverified": true
+  },
+  {
+   "title": "2026 Bangladeshi general election (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2026_Bangladeshi_general_election",
+   "unverified": true
+  },
+  {
+   "title": "2004 Dhaka grenade attack (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2004_Dhaka_grenade_attack",
+   "unverified": true
+  },
+  {
+   "title": "Tarique Rahman sworn in as new Bangladesh prime minister (Al Jazeera, 17 February 2026)",
+   "url": "https://www.aljazeera.com/news/2026/2/17/incoming-bangladesh-pm-tarique-rahman-lawmakers-sworn-into-parliament",
+   "unverified": true
+  }
+ ]
+}

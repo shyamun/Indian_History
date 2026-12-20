@@ -1,136 +1,117 @@
 # Pending work: read this first
 
-Hand-off for the next person or Claude session (for example Claude Duet) continuing Itihāsa.
-Last updated: 18 December 2026 (evening). Working branch: `v0.2-session-14`. Update the "Where things stand" and progress tables at the end of every session.
+Hand-off for the next person or Claude session continuing Itihāsa.
+Last updated: 20 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`; [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main` open, not merged).
+Finished work is not listed as a to-do here; its history is in [Changes.md](Changes.md). When something below is done, delete it from section 4 and say so in Changes.md. Write new pending work into section 4.
 
-## 1. What the owner wants now (18 December 2026)
+## 1. What the owner wants (19 December 2026)
 
-1. **Long chapters with pages.** Each of the 13 chapters must be **5 to 10 pages** of reading (today each is only about 700 words, about one and a half pages). Show them with **pagination**: page numbers, Previous and Next, and one page on screen at a time.
-2. **Links to the events inside that text.** When a chapter page mentions an event, the words link to that event's own page. Where it helps, the link jumps straight to the right part (subtopic) of the event, for example the part about Ashoka's remorse inside the Kalinga war page.
-3. **A "Specific Events" tab** in the top menu, between Chapters and Timeline: every event in time order, each opening its detailed story.
-4. **Everything translated in place** (no Google Translate links): event pages and the new chapter pages in Hindi, Kannada, Tamil, Telugu and Malayalam.
-5. Still true from before: India-centric everywhere; "Draft, not verified" banner; sources beside every chapter and event; Report a problem on every section; desktop and phone layouts with the switch; no length limits.
+1. **A "People" tab** in the main menu: everyone who appears anywhere in the app, each with a picture and a link to their **complete story**. In the chapters, a person's name links to that story.
+2. **A "Dynasties & groups" tab** in the main menu: the important dynasties and groups, each with one combined story, told only from the side of the dynasty or group. Anything personal about one king or leader belongs in that person's own story.
+3. **Stories until 2026**, as far as possible.
+4. This file lists what is pending: delete finished things, write in the new ones.
+
+Still true from before: India-centric everywhere; "Draft, not verified" banner; sources beside every page; Report a problem on every section; desktop and phone layouts with the switch; text shown in place in six languages (no Google Translate links); no length limits.
 
 ## 2. Where things stand
 
-**All work now happens on one branch: `v0.2-session-14` (PR #3).** Pull before you start and push after every small chunk, because more than one session may be working on it.
-
-| Branch / PR | What it holds | State |
+| Branch | What it holds | State |
 |---|---|---|
-| `main` | Version 0.2 sessions 1–13 | merged |
-| PR #3 `v0.2-session-14` | Everything since: people pages, glossary taps, offline app, post-1947 map changes, the Specific events tab, chapter pagination, subtopic links, chapter 11 written out, this file, and all event translations so far | **open: the working branch** |
-| PR #5 `v0.2-batch2-translations` | Kannada translations of the batch 2 events | already merged into `v0.2-session-14`; can be closed |
-| PR #6 `v0.2-chapters-and-events` | Events tab, pagination, chapter 11 | already merged into `v0.2-session-14`; can be closed |
+| `main` | Everything up to the freedom struggle collection (pull request #7); live on GitHub Pages | merged |
+| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 33 new events (1967–2026) | **open: [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main`, not merged** |
 
-**Chapter pages in English: done for all 13 chapters** (18 December 2026). Every chapter now has 7 story pages (chapter 12 has 8), about 37,000 words in all, so each chapter shows 10 pages (11 for chapter 12) with pagination. Every event of every chapter is linked from the story text, with subtopic links (`#step-N`) and person links. Each chapter also gained 3–4 book sources.
+Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. Pull request #8 (`v0.4-people-and-dynasties`) is the only one open.
 
-Chapter pages in the other languages: **done for all 13 chapters in Hindi, Kannada, Tamil, Telugu and Malayalam** (18 December 2026). Same pages, paragraphs and links as the English; machine-drafted, not yet read by native speakers.
+Done on `v0.4-people-and-dynasties`:
 
-Event translations (of 110 events): **all 110 in Hindi, Kannada, Tamil, Telugu and Malayalam** (18 December 2026). Teasers, people and search indexes rebuilt; `check_content.py` reports 0 errors.
+- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page and a drawn portrait. 159 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 76 pages (52 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
+- **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **36 new event pages** from Naxalbari (1967) to December 2026, most of them 2,000–2,700 words, in all six languages.
+- `tools/check_content.py`: 0 errors, 220 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
+- Opened in headless Chrome with no errors: every page in English on desktop; all chapters, events and dynasties plus every third person in the other five languages on desktop and in English on a phone.
 
-## 3. How the new pieces work (now in `v0.2-session-14`)
+## 3. How the new pieces work
 
-- **Chapter pages** come from a new `pages` array in `content/chapters/chNN.json`:
-  ```json
-  "pages": [
-    { "title": "From Company to Crown", "when": "1858–1880",
-      "body": ["Paragraph with [[event:crown-rule-begins|the Crown took over]] …", "…"] }
-  ]
-  ```
-  Route `#/chapter/ch11/3` opens page 3. Page 1 is the overview (in brief, big picture, the list of pages, the chapter's events). Then the story pages, then "Across the regions", then "People, evidence and reading".
-- **Links inside text:**
-  - `[[event:salt-march|the Salt March]]` opens the event page.
-  - `[[event:salt-march#step-3|salt at Dandi]]` opens it at the third part of its "story" (count the headings in the event file, starting at 1). Other targets: `#background`, `#aftermath`, `#people`, `#how`.
-  - `[[person:mahatma-gandhi|Gandhi]]` opens a person page (ids in `content/people/index.json`).
-- **Events tab** `#/events`: all events in time order, grouped by chapter, with filters for era, region and words. Teasers come from `content/events/teasers.json`, built by `python3 tools/build_event_teasers.py`. Rerun it after adding or translating events.
+### People
+- `content/people/index.json` is **built**, never edited: run `tools/build_people.py`. People come from the chapters' and events' `people` lists, the freedom fighters, the life stories and the dynasties' `rulers` lists. `SAME` in the script joins different spellings of one person; `SPLIT` separates two people with one name; `NOT_PEOPLE` lists groups.
+- `content/people/extra.json`: small hand corrections per person id: `kind` (ruler, queen, warrior, saint, monk, poet, scholar, traveller, leader, fighter, reformer, official, merchant, artist, person: decides the drawn portrait and the filter), `f: 1` for a woman, `y` a year of activity, `also`/`alsoTr` other names to link, `nolink`, `nopage`.
+- `content/people/links/<lang>.json` (built): the names that become links in texts.
+- **Life story**: `content/people/stories/<id>.json` with `id, name, tagline, life, summary, story [{heading, when, text: [...]}], legacy, howWeKnow [{label, text}], related, sources`. Copy `ashoka.json` as the model. The format is described at the top of `tools/build_people.py`.
+- **Pictures**: `data/portraits.json` (empty so far). Key = person id; `src` (file under `assets/img/people/`), `credit`, `license`, `url`. A person without an entry keeps the drawn symbol (`assets/js/portrait.js`); it is a symbol for the role, not a likeness.
+
+### Dynasties & groups
+- One file per page, `content/dynasties/<id>.json`; the format is at the top of `tools/build_dynasties.py`. Copy `mauryas.json` as the model. `rows` ties a page to the names in `data/dynasties.json`, which is how the map, the panel and the timeline find it. `emblem` is a sign from `assets/js/emblem.js`.
+- `content/dynasties/index.json` is built by `tools/build_dynasties.py`.
+- Told from the side of the house or group. Personal matters go in the person's life story.
+
+### Links inside text
+`[[person:id|label]]`, `[[event:id|label]]` (also `#step-N`, `#background`, `#aftermath`, `#people`, `#how`), `[[dynasty:id|label]]`, `[[fs:id|label]]` for the freedom collection. In translations keep the link and translate only the words after `|`.
+
+### Translations
+All new content is translated into hi, kn, ta, te and ml (machine drafts, not yet read by native speakers). Files: `content/i18n/<lang>/chapters/ch13.json` (`pages`), `content/i18n/<lang>/events/<id>.json`, `content/i18n/<lang>/people/<id>.json`, `content/i18n/<lang>/dynasties/<id>.json`. A missing name is filled when the text that names the person is translated (a chapter, an event, or the `rulers` list of a translated dynasty page), or with a `names` entry in the life story.
+
+### Build order after changing content (run in `tools/`)
+1. `build_freedom.py` (only if freedom pages changed)
+2. `build_people.py`
+3. `build_dynasties.py`
+4. `build_people.py` again (it reads dynasty membership)
+5. `build_event_teasers.py`
+6. `build_search.py`
+7. `check_content.py`: 0 errors before every commit
+
+The last session made its JSON with small scripts that are not in the repo. Edit the JSON files directly.
 
 ## 4. Work still to do, in order
 
-### A. Write the chapter pages (English): DONE
+### 1. Tests still open
 
-All 13 chapters are written. The notes below stay as the rules for any later rewrite or new chapter. If you change the number of paragraphs on a page that is already translated, change the translations in the same commit, or check_content.py will report an error.
+Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in all six languages, map popups, timeline rows and panel names through to dynasty pages, offline reading after "Keep every chapter offline". Still open:
+- [ ] Indic text on a real phone and on Windows (headless Chrome on Linux shows all five scripts correctly with the app's Noto fonts).
 
-For each chapter without `pages`, write 6–8 story pages of 400–650 words each (2,500–4,500 words per chapter; chapter 11 is the model: 7 pages, about 2,800 words), in time order:
+### 2. History up to December 2026: gaps
+Checked 20 December 2026. Chapter 13 runs to December 2026, and the 36 new event pages reach 2026. The gaps:
+- [ ] **Present-day people with a page but no life story:** 163 people active since 1940 still have only a short page (life stories for 18 of them were written on 20 December 2026). Next, because the texts name them most: P. V. Narasimha Rao, Sanjay Gandhi, Nawaz Sharif, M. G. Ramachandran, Pushpa Kamal Dahal, Velupillai Prabhakaran, Yahya Khan, J. R. Jayewardene, Lord Mountbatten.
+- [ ] **Event pages a little under the 2,000-word guide:** Doklam (2017) and Pulwama and Balakot (2019).
 
-- Give each page a title and years. Tell the story: who came to power, what they did, who they fought, what changed. Plain, calm language.
-- Move across the regions: north, Deccan, far south, east, northeast, west, Kashmir and the Himalaya, Sri Lanka. Do not let the Ganga plain take over.
-- Link every event of the chapter at least once, and add subtopic links (`#step-N`) where the text discusses one part of an event. Link important people with `[[person:…]]`.
-- Say how we know: "inscriptions say…", "later chronicles claim…", "historians disagree…".
-- India-centric: name foreign rulers and states only where they act in or on India, and say how.
-- Add any new sources to the chapter's `sources` (aim for two or more that are not Wikipedia). Never invent a source.
-- After each chapter: `python3 tools/check_content.py`, look at it in the browser, commit and push. One chapter per commit.
+### 3. More complete life stories (159 of 1,016)
+The next ones, chosen because chapters, events and dynasty pages name them often: Bhaskaravarman, Malik Kafur, Minhaj-us-Siraj, Banabhatta, Rudradaman I, Bimbisara, Bindusara, Megasthenes, Begum Hazrat Mahal, Mir Jafar, Devapala, Govinda III, Zorawar Singh. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
-Suggested order (one chapter per sitting): ch01, ch08, ch06, ch07, ch09, ch12, ch02, ch03, ch04, ch05, ch10, ch00.
+### 4. Pictures of people
+Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 159 life stories. Never use a picture without a clear licence.
+Not possible in the sessions so far, including the one of 20 December 2026: the network refuses commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org and api.wikimedia.org, the web-fetch tool is held to the same rules, and the request to allow these sites was rejected by the environment service. Tried again on 20 December 2026 (later session): the shell still cannot reach Wikimedia, and the web-fetch tool, which can now read stored copies of Wikipedia pages, could not open the Commons API and cannot download picture files into the repository anyway. It needs a machine that can reach Wikimedia Commons, or pictures the owner supplies. Quickest route: the Wikipedia API `action=query&prop=pageimages&piprop=name` for 50 names at a time gives each person's lead picture; the Commons API `action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=400` gives its licence, author and a 400-pixel copy.
 
-### B. Translate the chapter pages: DONE
+### 5. Check sources
+1,885 of the 2,052 sources (1,586 different addresses: 922 Wikipedia, 365 Open Library searches, 100 Britannica, 50 UNESCO and about 150 others; counted by `tools/check_links.py` on 20 December 2026) are marked `unverified`: nobody has opened them.
+- **New route:** in the later session of 20 December 2026 the web-fetch tool could open stored copies of many pages, Wikipedia included, though the shell (and so `check_links.py --online`) still could not. Use it to read sources page by page. Pages opened that day and found to support the text, now without `unverified`: the ISAS paper on the 2026 elections (Tamil Nadu 108/59/47/1, Stalin's defeat at Kolathur, BJP 207 in Bengal), All India Radio on Suvendu Adhikari's oath of 9 May 2026, Amnesty International (August 2026) and Dawn (December 2025) on Imran Khan, ThePrint on Mayawati's announcement of 15 January 2026. The India TV results page gives Bengal as both 206 and 207, so it stays `unverified`. The Wikipedia pages on the 2013 and 2018 floods and the G20 summit support most but not all of the new event pages' claims, so they stay `unverified`.
+- `tools/check_links.py` does the mechanical part: `--list` prints every source, the plain run finds malformed or doubled addresses (none left), and `--online` opens every address and reports its status. On 20 December 2026 it was run with `--online` in a cloud session whose network refuses Wikipedia, Britannica, Open Library and UNESCO, so every address failed there; asking for those sites to be allowed was rejected by the environment service. Run it on a machine with ordinary internet access and replace what does not answer 200.
+- Then read each page and remove `unverified` only when the page supports the text. Add a book where a page cites only Wikipedia.
+- **2026 claims, checked by web search on 20 December 2026** (search results only; the pages themselves were not opened, so the sources stay `unverified`): the state elections (Bengal, Tamil Nadu, Kerala, Assam, Puducherry; the swearing-in dates; Dharmendra Pradhan's resignation on 25 July), the delimitation and women's seats laws (the April defeat, the votes of 1 and 3 December, ratification by the states and the President's assent on 12 December), Nepal's election of 5 March and Balendra Shah's swearing-in on 27 March, Manipur's new government of 4 February, Bangladesh's election of 12 February, and chapter 13 (Amit Shah's statement on the Maoists, 30 March). Corrected: the BJP won 207 seats in Bengal, not 206; the Congress front 98 in Kerala, not 99; 354 votes were needed in the Lok Sabha, not about 353; and on 12 December the delimitation laws received the President's assent, they did not come into force (they start on dates the government notifies). The news reports found were added as sources.
+- The Tamil Nadu figures (AIADMK 47, BJP 1) are now checked. Still to check by opening: everything else, older pages first.
 
-All 13 chapters in all five languages (18 December 2026). The notes below stay as the rules for any later change. For each chapter, add `"pages"` to `content/i18n/<lang>/chapters/chNN.json` for `hi`, `kn`, `ta`, `te`, `ml`: the same number of pages and paragraphs, in the same order. Keep every `[[event:…]]` and `[[person:…]]` link, translating only the words after `|`. Use the glossary terms and era formats already in `content/i18n/glossary.json`. Natural, school-textbook language; not word for word.
-
-```json
-"pages": [
-  { "title": "ಮೌರ್ಯರ ಉದಯ", "when": "ಸುಮಾರು ಕ್ರಿ.ಪೂ. 322–297",
-    "body": ["… [[event:chandragupta-takes-magadha#step-3|ನಂದರನ್ನು ಸೋಲಿಸಿದನು]] …", "…"] }
-]
-```
-
-- Suggested order: Kannada first (the owner reads it), then Hindi, Tamil, Telugu, Malayalam; chapters in order ch00 to ch12.
-- One chapter in one language per commit, then push. A chapter is about 2,500–3,500 English words.
-- Keep years, numbers and names the same as the English; write years in the language's own era words (see the `era` entries in `content/i18n/<lang>.json`).
-- After each commit run `python3 tools/check_content.py`: it reports a page or paragraph count that does not match the English, and a link that points nowhere.
-
-### C. Finish the event translations: DONE
-
-All 110 events in all five languages (18 December 2026).
-
-Tamil, Telugu and Malayalam for the remaining batch 2 events (and anything missing in Hindi and Kannada). Same structure as the English file. Then run `python3 tools/build_event_teasers.py` and `python3 tools/build_search.py`.
-
-### D. Keep the indexes in step
-
-After content changes: `tools/build_event_teasers.py`, `tools/build_search.py`, `tools/check_content.py`.
+### 6. Older open points
+- Native-speaker review of all translations (they are machine drafts).
+- FormSubmit inbox activation (owner only; see README).
+- Sources in the reader's language (Changes.md section 3).
+- Places named in events but missing from `data/places.json`; check event text against it when editing.
+- `data/places.json` gives only the ancient name for some cities in the five languages (Guwahati as Pragjyotishpur, Peshawar as Purushapura, Thane with a note): translators of modern pages wrote the modern names in the text instead. A separate modern name per place would help.
+- Telugu spells Farooq Abdullah two ways (ఫరూఖ్ in the people index, ఫారూక్ in his own story); pick one.
 
 ## 5. How to work
 
 - Run locally: `python3 -m http.server 8000`, open <http://localhost:8000>.
 - Test in headless Chrome (Playwright) at 1440×900 and 390×844 in all six languages; launch Chrome with `--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist` so the map draws.
-- Push after every small chunk (one chapter, or 5 to 10 translated events), so little is lost if a session stops.
-- Never send a test report: the form emails the owner.
+- Commit and push after every small chunk (one story, one dynasty page, 5 to 10 translated items), so little is lost if a session stops. Pull before you start: more than one session may work on the branch.
+- When the list of files in `sw.js` changes, change its `VERSION` too.
+- **Never send a test report**: the form emails the owner.
 - If `gh pr create` fails, use `gh api repos/shyamun/Indian_History/pulls -f title=… -f head=… -f base=main -f body=…`.
 
-## 6. Progress
+## 6. Writing and translation rules
 
-### Chapter pages (✔ done, ✘ not yet)
-
-| Chapter | English pages | hi | kn | ta | te | ml |
-|---|---|---|---|---|---|---|
-| ch00 Prologue | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch01 Mauryan empire | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch02 Many kingdoms | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch03 Gupta age | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch04 Harsha, Chalukyas, Pallavas | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch05 Contest for Kannauj | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch06 Cholas, Rajputs, raids | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch07 Sultanates, southern empires | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch08 Mughals and rivals | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch09 Long 18th century | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch10 Company rule | ✔ (7 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch11 Raj and freedom struggle | ✔ (7 pages, model) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ch12 Independent South Asia | ✔ (8 pages) | ✔ | ✔ | ✔ | ✔ | ✔ |
-
-### App changes
-
-- [x] Events tab (`#/events`) between Chapters and Timeline, desktop and phone menus
-- [x] Chapter pagination (`#/chapter/chNN/N`)
-- [x] Subtopic links (`#step-N`, `#background`, …) and person links in text
-- [x] Event teasers file and script
-- [x] check_content.py checks the new pages and links
-
-### What is still open (needs the owner or a machine with a browser)
-
-- Native-speaker review of all translations (they are drafts).
-- Browser tests at 1440×900 and 390×844 in all six languages (no browser could be installed in the session that did the translations).
-- Check every source link (`tools/check_links.py`) and replace broken ones; all event sources are marked unverified.
-- Places named in events but missing from `data/places.json`: Pokhran, Kargil, Tawang, Jaffna and Kushinagar were added on 18 December 2026 and pinned on their events (Kargil war, 1998 nuclear tests, India–China war, Sri Lankan civil war, and the Buddha, Faxian and Xuanzang pages). Samarkand is left out, because it is outside South Asia and only named as Babur's homeland. Others may remain; check event text against `places.json` when editing.
-- Changes.md open items: sources in the reader's language, FormSubmit inbox activation (owner only), Indic rendering on a real phone and on Windows.
-- English `treaty-of-yandabo`: the two paragraphs of the last story section were swapped on 18 December 2026, in English and all five translations, so Scott is introduced before he is named.
-- PR #5 and PR #6 are already merged into this branch and can be closed.
-
+- Plain, calm language. Say how we know: "inscriptions say…", "later chronicles claim…", "historians disagree…". Never invent a source.
+- India-centric: name foreign rulers and states only where they act in or on India, and say how.
+- Move across the regions; do not let the Ganga plain take over.
+- Living politicians and disputed events are described neutrally, with each side's view and what courts or official inquiries found.
+- Private people named in one event only get no page (`nopage` in `extra.json`). A 15-year-old girl in the COVID page is left unnamed. Do not name minors.
+- Translations: the same pages, sections and paragraphs, in the same order as the English. Keep every link, translating only the words after `|`. Use the glossary terms and era words in `content/i18n/glossary.json` and `content/i18n/<lang>.json`. Natural, school-textbook language, not word for word. Keep years, numbers and names the same.
+- `check_content.py` reports a page or paragraph count that does not match the English, and a link that points nowhere.
+- Grep for `U+FFFD` (�) before committing a translation.

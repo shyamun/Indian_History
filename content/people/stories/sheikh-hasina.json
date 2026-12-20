@@ -1,0 +1,107 @@
+{
+ "id": "sheikh-hasina",
+ "name": "Sheikh Hasina",
+ "names": {
+  "hi": "शेख़ हसीना",
+  "kn": "ಶೇಖ್ ಹಸೀನಾ",
+  "ta": "ஷேக் ஹசீனா",
+  "te": "షేక్ హసీనా",
+  "ml": "ഷെയ്ഖ് ഹസീന"
+ },
+ "tagline": "Daughter of Mujib; prime minister of Bangladesh for twenty years, driven out in 2024",
+ "taglineTr": {
+  "hi": "मुजीब की बेटी; बीस साल बांग्लादेश की प्रधानमंत्री, 2024 में सत्ता से बेदख़ल",
+  "kn": "ಮುಜೀಬ್‌ರ ಮಗಳು; ಇಪ್ಪತ್ತು ವರ್ಷ ಬಾಂಗ್ಲಾದೇಶದ ಪ್ರಧಾನಿ, 2024ರಲ್ಲಿ ಪದಚ್ಯುತ",
+  "ta": "முஜிபின் மகள்; இருபது ஆண்டுகள் வங்காளதேசப் பிரதமர்; 2024இல் வெளியேற்றப்பட்டார்",
+  "te": "ముజీబ్ కుమార్తె; ఇరవై ఏళ్లు బంగ్లాదేశ్ ప్రధాని; 2024లో గద్దె దిగారు",
+  "ml": "മുജീബിന്റെ മകൾ; ഇരുപതു വർഷം ബംഗ്ലാദേശ് പ്രധാനമന്ത്രി; 2024-ൽ പുറത്താക്കപ്പെട്ടു"
+ },
+ "life": "born 1947",
+ "lifeTr": {
+  "hi": "जन्म 1947",
+  "kn": "ಜನನ 1947",
+  "ta": "பிறப்பு 1947",
+  "te": "జననం 1947",
+  "ml": "ജനനം 1947"
+ },
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "dhaka"
+ ],
+ "summary": "Sheikh Hasina lost almost her whole family in one night and spent the next decades bringing her father's party back to power. She governed Bangladesh longer than anyone else. In her time the country grew faster than most of its neighbours, and its democracy withered. In 2024 a movement of students drove her out, and a court later sentenced her to death in her absence.",
+ "story": [
+  {
+   "heading": "Mujib's daughter",
+   "when": "1947–1975",
+   "text": [
+    "She was born on 28 September 1947 at Tungipara, a village among rivers, the eldest child of [[person:sheikh-mujibur-rahman|Sheikh Mujibur Rahman]]. Her father was often in prison. She studied literature in Dhaka, was active among the students, and in 1967 married the nuclear physicist Wazed Miah. In [[event:bangladesh-liberation-war|1971]] she was held under guard by the Pakistani army with her mother, and her son was born.",
+    "On 15 August 1975 officers murdered her parents, three brothers, their wives and servants in Dhaka. She and her sister Rehana were in Germany. Indira Gandhi gave them refuge in Delhi, where they lived for six years under other names."
+   ]
+  },
+  {
+   "heading": "Back home",
+   "when": "1981–1996",
+   "text": [
+    "In 1981 the Awami League elected her its president, and she returned. Against the military ruler Ershad she marched side by side with Khaleda Zia, widow of another murdered president. After his fall in 1990 the two women turned into bitter rivals; people spoke of the battling begums."
+   ]
+  },
+  {
+   "heading": "In and out of office",
+   "when": "1996–2008",
+   "text": [
+    "As prime minister from 1996 to 2001 she signed a treaty on the water of the Ganga with India and a peace agreement with the hill peoples of Chittagong. In August 2004 grenades were thrown at one of her rallies; more than twenty people died, and her hearing was damaged."
+   ]
+  },
+  {
+   "heading": "The long rule",
+   "when": "2009–2024",
+   "text": [
+    "She came back with a huge majority. Trials of men who had helped Pakistan's army in 1971 were welcomed by many and criticised for their haste. Garment exports, farm harvests and girls' schooling grew; there was electricity in nearly every village and a bridge across the Padma. In 2017 she let in some 700,000 Rohingya fleeing from Myanmar.",
+    "At the same time opponents were jailed or disappeared, newspapers lived in fear, and three elections in a row were without real choice. Her father's picture hung everywhere."
+   ]
+  },
+  {
+   "heading": "July 2024 and after",
+   "text": [
+    "She met a student protest over job quotas with force. Read [[event:bangladesh-uprising-2024|what happened in July]]. On 5 August 2024 she resigned and flew to India, where she still lives. On 17 November 2025 a tribunal in Dhaka, set up by her own government for the crimes of 1971, found her guilty of crimes against humanity. She calls the verdict political. Bangladesh has asked India to hand her over; a year later nothing had been decided."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her party was shut out of the election of 2026. Bangladesh now argues about how to remember both her and her father."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Speeches, economic figures, reports of the United Nations and of rights groups, the judgment of 2025."
+  },
+  {
+   "label": "debated",
+   "text": "How far she personally ordered the shooting in 2024; the tribunal relied on recorded telephone calls."
+  }
+ ],
+ "related": [
+  "sheikh-mujibur-rahman",
+  "indira-gandhi",
+  "sirimavo-bandaranaike"
+ ],
+ "sources": [
+  {
+   "title": "Sheikh Hasina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+   "unverified": true
+  },
+  {
+   "title": "Appeal unheard, extradition stuck a year after Sheikh Hasina's death sentence (bdnews24.com, 17 November 2026)",
+   "url": "https://bdnews24.com/bangladesh/p2cdih0ya1",
+   "unverified": true
+  },
+  {
+   "title": "Ali Riaz, Bangladesh: A Political History since Independence (I. B. Tauris, 2016)",
+   "url": "https://openlibrary.org/search?q=Bangladesh+A+Political+History+since+Independence+Riaz",
+   "unverified": true
+  }
+ ]
+}

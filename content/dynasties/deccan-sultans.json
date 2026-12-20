@@ -1,0 +1,162 @@
+{
+ "id": "deccan-sultans",
+ "kind": "dynasty",
+ "name": "The Bahmanis and the Deccan sultans",
+ "names": {
+  "hi": "बहमनी और दक्कन के सुल्तान",
+  "kn": "ಬಹಮನಿಗಳು ಮತ್ತು ದಖ್ಖನ್ನಿನ ಸುಲ್ತಾನರು",
+  "ta": "பாமினிகளும் தக்காணச் சுல்தான்களும்",
+  "te": "బహమనీలు, దక్కన్ సుల్తానులు",
+  "ml": "ബാഹ്മനികളും ഡെക്കാൻ സുൽത്താന്മാരും"
+ },
+ "from": 1347,
+ "to": 1687,
+ "tagline": "Bidar, Bijapur, Golconda, Ahmadnagar, Berar: courts of poets, painters and cannon",
+ "taglineTr": {
+  "hi": "बीदर, बीजापुर, गोलकुंडा, अहमदनगर, बरार: कवियों, चित्रकारों और तोपों के दरबार",
+  "kn": "ಬೀದರ್, ಬಿಜಾಪುರ, ಗೋಲ್ಕೊಂಡ, ಅಹ್ಮದ್‌ನಗರ, ಬೇರಾರ್: ಕವಿಗಳು, ಚಿತ್ರಕಾರರು, ಫಿರಂಗಿಗಳ ಆಸ್ಥಾನಗಳು",
+  "ta": "பீதர், பீஜப்பூர், கோல்கொண்டா, அகமதுநகர், பேரார்: கவிஞர், ஓவியர், பீரங்கிகளின் அவைகள்",
+  "te": "బీదర్, బీజాపూర్, గోల్కొండ, అహ్మద్‌నగర్, బేరార్: కవులు, చిత్రకారులు, ఫిరంగుల దర్బారులు",
+  "ml": "ബീദർ, ബിജാപ്പൂർ, ഗോൽക്കൊണ്ട, അഹമ്മദ്‌നഗർ, ബേരാർ: കവികളുടെയും ചിത്രകാരന്മാരുടെയും പീരങ്കികളുടെയും കൊട്ടാരങ്ങൾ"
+ },
+ "regions": [
+  "deccan"
+ ],
+ "place": "bijapur",
+ "emblem": "moon",
+ "rows": [
+  "Bahmani Sultanate",
+  "Deccan sultanates"
+ ],
+ "focus": {
+  "year": 1600,
+  "zoom": 5.4
+ },
+ "summary": "In 1347 the officers of Delhi in the Deccan made themselves independent. Their sultanate, and the five that came out of it, were for three centuries the bridge between north and south, between Iran, Africa and India. They gave the land the Gol Gumbaz, the Charminar and a language, Dakhni.",
+ "story": [
+  {
+   "heading": "The Bahmanis",
+   "when": "1347–1518",
+   "text": [
+    "From Gulbarga, and after 1425 from Bidar, they fought [[dynasty:vijayanagara|Vijayanagara]] for the Raichur country ten times or more. Read [[event:bahmani-sultanate-founded|how it began]]. Their court split into two camps: Dakhnis, settled in the land, with Ethiopians and converts among them, and Afaqis, newcomers from Iran and Central Asia, Persian-speaking and often Shia. The best minister of the age, the Iranian [[person:mahmud-gawan|Mahmud Gawan]], who built a great college at Bidar, was beheaded in 1481 because of a forged letter. The state broke up soon after."
+   ]
+  },
+  {
+   "heading": "Five kingdoms",
+   "when": "1490–1600",
+   "text": [
+    "Governors founded Ahmadnagar, Bijapur, Berar, Golconda and Bidar. They made war and marriages with each other and with Vijayanagara, joined only once, in 1565, at [[event:battle-of-talikota|Talikota]], and quarrelled over the booty. Their cannon were among the best in the world; Malik-i-Maidan at Bijapur weighs fifty-five tonnes."
+   ]
+  },
+  {
+   "heading": "Mixed courts",
+   "text": [
+    "Marathi and Telugu Brahmins kept the accounts, and Maratha families such as the Bhonsles and Jadhavs led horsemen. Ibrahim Adil Shah II wrote songs that call on Ganesh and Sarasvati as well as the Prophet. Muhammad Quli Qutb Shah founded Hyderabad in 1591 and wrote Dakhni verses to the rains, to basant and to seventeen women. Out of Dakhni grew modern Urdu poetry."
+   ]
+  },
+  {
+   "heading": "The Mughal century",
+   "when": "1595–1687",
+   "text": [
+    "Ahmadnagar's last great man was Malik Ambar, sold as a boy in Ethiopia, who taught his Maratha horsemen to fight by raid and ambush. It fell in 1636, Bijapur in 1686 and Golconda in 1687, after an eight-month siege and a bribed gatekeeper. By then one of Bijapur's own captains' sons, Shivaji, had begun something new."
+   ]
+  }
+ ],
+ "legacy": [
+  "From Golconda's mines came the Koh-i-Noor's companions, the great Indian diamonds. The [[dynasty:marathas|Marathas]] learned war and government here."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The histories of Firishta and others, Dakhni poetry, buildings, paintings and European travellers."
+  },
+  {
+   "label": "debated",
+   "text": "Why the five joined against Vijayanagara: religion, fear or Rama Raya's arrogance."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "alauddin-hasan-bahman-shah",
+   "name": "Alauddin Hasan Bahman Shah",
+   "when": "1347–1358",
+   "note": "Founder at Gulbarga"
+  },
+  {
+   "name": "Firuz Shah Bahmani",
+   "when": "1397–1422",
+   "note": "Scholar and builder; married a Vijayanagara princess"
+  },
+  {
+   "p": "ibrahim-qutb-shah",
+   "name": "Ibrahim Qutb Shah",
+   "when": "1550–1580",
+   "note": "Golconda; loved Telugu poetry"
+  },
+  {
+   "p": "ali-adil-shah-i",
+   "name": "Ali Adil Shah I",
+   "when": "1558–1580",
+   "note": "Bijapur; victor of Talikota"
+  },
+  {
+   "p": "hussain-nizam-shah-i",
+   "name": "Hussain Nizam Shah I",
+   "when": "1553–1565",
+   "note": "Ahmadnagar; led at Talikota"
+  },
+  {
+   "p": "chand-bibi",
+   "name": "Chand Bibi",
+   "when": "regent, 1580–84 and 1595–99",
+   "note": "Defended Ahmadnagar"
+  },
+  {
+   "name": "Ibrahim Adil Shah II",
+   "when": "1580–1627",
+   "note": "Musician king who praised Sarasvati"
+  },
+  {
+   "name": "Malik Ambar",
+   "when": "regent, 1607–1626",
+   "note": "Ethiopian slave who beat the Mughals"
+  }
+ ],
+ "members": [
+  "mahmud-gawan",
+  "gesu-daraz",
+  "ismail-mukh"
+ ],
+ "events": [
+  "bahmani-sultanate-founded",
+  "battle-of-talikota"
+ ],
+ "chapters": [
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "vijayanagara",
+  "delhi-sultans",
+  "mughals",
+  "marathas",
+  "sufis"
+ ],
+ "sources": [
+  {
+   "title": "Deccan sultanates (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Deccan_sultanates",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761: Eight Indian Lives (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+Eight+Indian+Lives+Eaton",
+   "unverified": true
+  },
+  {
+   "title": "H. K. Sherwani, The Bahmanis of the Deccan (Krishnavas, 1953)",
+   "url": "https://openlibrary.org/search?q=The+Bahmanis+of+the+Deccan+Sherwani",
+   "unverified": true
+  }
+ ]
+}

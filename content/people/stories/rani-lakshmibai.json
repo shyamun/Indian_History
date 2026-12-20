@@ -1,0 +1,85 @@
+{
+ "id": "rani-lakshmibai",
+ "name": "Rani Lakshmibai",
+ "tagline": "The queen of Jhansi who rode to war in 1857 with her adopted son behind her",
+ "life": "c. 1828–1858",
+ "summary": "Lakshmibai asked the British in good legal English to leave her kingdom to her adopted son. They refused. When the revolt of 1857 gave her the city back she governed it, then defended it, then fought on until a cavalry soldier cut her down near Gwalior.",
+ "story": [
+  {
+   "heading": "Manu",
+   "when": "c. 1828–1842",
+   "text": [
+    "She was born Manikarnika in Varanasi. Her father worked at the court of the exiled Peshwa at Bithur, where she grew up among boys, among them, the stories say, [[person:nana-sahib|Nana Sahib]] and [[person:tatya-tope|Tatya Tope]], and learned to ride and fence. In 1842 she was married to Gangadhar Rao, the Raja of Jhansi, and given the name Lakshmibai."
+   ]
+  },
+  {
+   "heading": "\"I will not give up my Jhansi\"",
+   "when": "1851–1854",
+   "text": [
+    "Her baby son died at four months. The day before the Raja himself died, in November 1853, they adopted a boy, Damodar Rao, with a British officer as witness. Governor-General [[person:lord-dalhousie|Dalhousie]] refused to accept the adoption and annexed the state. She hired an Australian lawyer, John Lang, wrote appeals to London, and lost."
+   ]
+  },
+  {
+   "heading": "The revolt reaches Jhansi",
+   "when": "June 1857–March 1858",
+   "text": [
+    "In June 1857 sepoys in Jhansi rose and killed about sixty British men, women and children who had surrendered. The Rani said she had no part in it and had been threatened herself; the British officer of the next district at first asked her to govern in their name. Later they decided she was guilty. She enrolled soldiers, men and women, cast cannon and beat off the armies of two neighbouring states."
+   ]
+  },
+  {
+   "heading": "Siege",
+   "when": "March–April 1858",
+   "text": [
+    "General Hugh Rose attacked in March. Women carried ammunition on the walls. When the city fell, his soldiers killed thousands in the streets. At night, with her son tied behind her, she rode out, by tradition jumping her horse from the wall, and covered over 150 kilometres to Kalpi. Read [[fs:siege-of-jhansi|the siege of Jhansi]]."
+   ]
+  },
+  {
+   "heading": "Gwalior",
+   "when": "June 1858",
+   "text": [
+    "With Tatya Tope and Rao Sahib she took the great fort of Gwalior without much of a fight. On 17 or 18 June, at Kotah-ki-Serai, dressed as a horseman, she was killed in a skirmish with the Eighth Hussars. Rose wrote that she had been the best and bravest of the rebel leaders."
+   ]
+  }
+ ],
+ "legacy": [
+  "Subhadra Kumari Chauhan's Hindi poem about her is known to almost every schoolchild in the north. In 1943 [[person:subhas-chandra-bose|Subhas Bose]] named the women's regiment of the Indian National Army after her. Read [[event:revolt-of-1857|the revolt of 1857]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her letters, British military reports and the travel book of the priest Vishnubhat Godse, who was in Jhansi during the siege."
+  },
+  {
+   "label": "tradition",
+   "text": "The leap from the wall and her childhood with Nana Sahib."
+  },
+  {
+   "label": "debated",
+   "text": "Her part in the massacre of June 1857; most historians find no proof against her."
+  }
+ ],
+ "related": [
+  "tatya-tope",
+  "nana-sahib",
+  "jhalkari-bai",
+  "lord-dalhousie",
+  "velu-nachiyar"
+ ],
+ "sources": [
+  {
+   "title": "Rani of Jhansi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi",
+   "unverified": true
+  },
+  {
+   "title": "Joyce Lebra-Chapman, The Rani of Jhansi: A Study in Female Heroism in India (University of Hawaii Press, 1986)",
+   "url": "https://openlibrary.org/search?q=The+Rani+of+Jhansi+Lebra-Chapman",
+   "unverified": true
+  },
+  {
+   "title": "Vishnubhat Godse, 1857: The Real Story of the Great Uprising, translated by Mrinal Pande (HarperCollins India, 2011)",
+   "url": "https://openlibrary.org/search?q=1857+The+Real+Story+of+the+Great+Uprising+Godse",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "hyder-ali",
+ "name": "Hyder Ali",
+ "tagline": "The soldier who could not read and frightened the British at Madras",
+ "life": "c. 1720–1782",
+ "summary": "Hyder Ali rose from an ordinary cavalryman to master of Mysore. He could dictate several letters at once though he could sign only one letter of his name. Twice he fought the English company, and once he made it sign a peace under the walls of Madras.",
+ "story": [
+  {
+   "heading": "A soldier's rise",
+   "when": "c. 1720–1761",
+   "text": [
+    "He was born at Budikote near Kolar, son of an officer who died when he was small. At the siege of Devanahalli in 1749 he was noticed for his courage. He studied how the French fought, hired French gunners, collected captured cannon and paid his men on time. When the Wodeyar king of [[dynasty:mysore|Mysore]] had become a prisoner of his own ministers, Hyder pushed the ministers aside. By 1761 he ruled, and the king appeared once a year at Dasara."
+   ]
+  },
+  {
+   "heading": "Bednur and the coast",
+   "when": "1763–1766",
+   "text": [
+    "He took the rich kingdom of Bednur, built ships and pushed into Malabar, where the Nairs fought him fiercely. The Marathas beat him several times and made him pay."
+   ]
+  },
+  {
+   "heading": "The gates of Madras",
+   "when": "1767–1769",
+   "text": [
+    "In the first war with the company he was defeated in open battle, then rode round its army with 6,000 horsemen, covered about 200 kilometres in three days and appeared outside Madras. The frightened council signed a treaty: each side would help the other if attacked. When the Marathas attacked him in 1771, the company did nothing. He never forgave it."
+   ]
+  },
+  {
+   "heading": "Pollilur",
+   "when": "1780–1782",
+   "text": [
+    "In 1780 he came down into the Carnatic with some 80,000 men. Near Pollilur he and his son [[person:tipu-sultan|Tipu]] destroyed a British force, helped by iron rockets. It was the company's worst defeat in India until then. But Eyre Coote beat him at Porto Novo the next year. He died of a tumour on his back in December 1782, in camp. \"I can defeat them on land,\" he is said to have told his officers, \"but I cannot dry up the sea.\""
+   ]
+  }
+ ],
+ "legacy": [
+  "He left Tipu a full treasury, 88,000 soldiers and a state that worked. Travellers noted that he did not care what religion a man had, only whether he did his job."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "French, English, Dutch and Portuguese reports, Marathi letters and a Persian history by Kirmani."
+  },
+  {
+   "label": "tradition",
+   "text": "The saying about the sea."
+  }
+ ],
+ "related": [
+  "tipu-sultan",
+  "purnaiah",
+  "hector-munro",
+  "nizam-ali-khan"
+ ],
+ "sources": [
+  {
+   "title": "Hyder Ali (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hyder_Ali",
+   "unverified": true
+  },
+  {
+   "title": "Narendra Krishna Sinha, Haidar Ali (Calcutta, 1941; fourth edition 1969)",
+   "url": "https://openlibrary.org/search?q=Haidar+Ali+Narendra+Krishna+Sinha",
+   "unverified": true
+  },
+  {
+   "title": "Irfan Habib (editor), Confronting Colonialism: Resistance and Modernization under Haidar Ali and Tipu Sultan (Tulika, 1999)",
+   "url": "https://openlibrary.org/search?q=Confronting+Colonialism+Haidar+Ali+Tipu+Sultan+Habib",
+   "unverified": true
+  }
+ ]
+}

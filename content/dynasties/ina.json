@@ -1,0 +1,114 @@
+{
+ "id": "ina",
+ "kind": "group",
+ "name": "The Indian National Army",
+ "names": {
+  "hi": "आज़ाद हिंद फ़ौज",
+  "kn": "ಆಜಾದ್ ಹಿಂದ್ ಫೌಜ್",
+  "ta": "இந்திய தேசிய இராணுவம்",
+  "te": "ఆజాద్ హింద్ ఫౌజ్",
+  "ml": "ആസാദ് ഹിന്ദ് ഫൗജ്"
+ },
+ "from": 1942,
+ "to": 1946,
+ "tagline": "Prisoners of war and plantation workers who marched for Delhi",
+ "taglineTr": {
+  "hi": "युद्धबंदी और बाग़ान मज़दूर, जो दिल्ली के लिए निकल पड़े",
+  "kn": "ದೆಹಲಿಗೆ ಹೊರಟ ಯುದ್ಧಕೈದಿಗಳು ಮತ್ತು ತೋಟ ಕಾರ್ಮಿಕರು",
+  "ta": "தில்லி நோக்கி அணிவகுத்த போர்க்கைதிகளும் தோட்டத் தொழிலாளர்களும்",
+  "te": "ఢిల్లీ వైపు కదం తొక్కిన యుద్ధఖైదీలు, తోట కార్మికులు",
+  "ml": "ഡൽഹിയിലേക്കു മാർച്ച് ചെയ്ത യുദ്ധത്തടവുകാരും തോട്ടം തൊഴിലാളികളും"
+ },
+ "regions": [
+  "northeast",
+  "seasia"
+ ],
+ "place": "kohima",
+ "emblem": "tiger",
+ "focus": {
+  "year": 1944,
+  "zoom": 4.4
+ },
+ "summary": "When Singapore fell to Japan in February 1942, some 60,000 Indian soldiers of the British army became prisoners. Out of them, and out of Tamil workers from the rubber estates, grew an army that meant to free India from the east. It lost its battles. Its trial, in Delhi, shook the empire more than its guns had.",
+ "story": [
+  {
+   "heading": "A first try",
+   "when": "1942",
+   "text": [
+    "Captain [[person:mohan-singh|Mohan Singh]] formed the first Indian National Army. Some men joined out of conviction, some to escape hunger and the camps; others refused and suffered for it. By December the Japanese had shown that they wanted helpers, not allies, and he dissolved it and was arrested."
+   ]
+  },
+  {
+   "heading": "Give me blood",
+   "when": "1943",
+   "text": [
+    "The old revolutionary [[person:rash-behari-bose|Rash Behari Bose]] kept the idea alive until [[person:subhas-chandra-bose|Subhas Chandra Bose]] came by submarine from Germany. He spoke, and people gave jewels, savings, sons. Recruits from all faiths ate together, which in the British army they had not. Their greeting, Jai Hind, is India's official greeting today. In October he proclaimed [[fs:azad-hind-government|a government of Free India]]. Dr [[person:lakshmi-sahgal|Lakshmi Swaminathan]] led [[fs:rani-of-jhansi-regiment|a regiment of women]], many of them daughters of estate workers who had never seen India."
+   ]
+  },
+  {
+   "heading": "Imphal",
+   "when": "1944–1945",
+   "text": [
+    "In spring 1944 some thousands marched with the Japanese toward Imphal and [[fs:ina-imphal-kohima|raised the flag at Moirang]] in Manipur. They had little food, no air cover and no medicine. The monsoon finished what British and Indian troops of the other side had begun. In Burma the following year the rest fought, deserted or surrendered. Bose died after an air crash on Taiwan in August 1945."
+   ]
+  },
+  {
+   "heading": "The trial",
+   "when": "1945–1946",
+   "text": [
+    "The British put three officers, a Hindu, a Muslim and a Sikh, on trial in the Red Fort. Read [[fs:ina-trials|about the trials]]. The Congress, which had opposed Bose's alliance with Japan, defended them; Nehru put on his barrister's gown again. Crowds filled the streets of Calcutta and Bombay. The three were found guilty and set free. In February 1946 sailors of the Indian navy mutinied. Britain could no longer count on its own army."
+   ]
+  }
+ ],
+ "legacy": [
+  "Free India gave the men pensions late and did not take them back into the army."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British intelligence files, Japanese records, memoirs of members and photographs."
+  },
+  {
+   "label": "debated",
+   "text": "Numbers, about 40,000 at most; how free they were in choosing; and how much the army and its trial hastened independence."
+  }
+ ],
+ "members": [
+  "mohan-singh",
+  "rash-behari-bose",
+  "subhas-chandra-bose",
+  "lakshmi-sahgal",
+  "shah-nawaz-khan",
+  "prem-kumar-sahgal",
+  "gurbaksh-singh-dhillon",
+  "bhulabhai-desai"
+ ],
+ "events": [
+  "quit-india"
+ ],
+ "chapters": [
+  "ch11"
+ ],
+ "related": [
+  "revolutionaries",
+  "congress",
+  "british-raj"
+ ],
+ "sources": [
+  {
+   "title": "Indian National Army (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indian_National_Army",
+   "unverified": true
+  },
+  {
+   "title": "Peter Ward Fay, The Forgotten Army: India's Armed Struggle for Independence, 1942–1945 (University of Michigan Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Forgotten+Army+Fay",
+   "unverified": true
+  },
+  {
+   "title": "Sugata Bose, His Majesty's Opponent: Subhas Chandra Bose and India's Struggle against Empire (Harvard University Press, 2011)",
+   "url": "https://openlibrary.org/search?q=His+Majesty%27s+Opponent+Sugata+Bose",
+   "unverified": true
+  }
+ ]
+}

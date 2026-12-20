@@ -1,0 +1,144 @@
+{
+ "id": "eastern-gangas",
+ "kind": "dynasty",
+ "name": "The Gangas and Gajapatis of Odisha",
+ "names": {
+  "hi": "ओडिशा के गंग और गजपति",
+  "kn": "ಒಡಿಶಾದ ಗಂಗರು ಮತ್ತು ಗಜಪತಿಗಳು",
+  "ta": "ஒடிசாவின் கங்கர்களும் கஜபதிகளும்",
+  "te": "ఒడిశా గంగులు, గజపతులు",
+  "ml": "ഒഡിഷയിലെ ഗംഗരും ഗജപതികളും"
+ },
+ "from": 1078,
+ "to": 1541,
+ "tagline": "Servants of Jagannath and lords of elephants",
+ "taglineTr": {
+  "hi": "जगन्नाथ के सेवक और हाथियों के स्वामी",
+  "kn": "ಜಗನ್ನಾಥನ ಸೇವಕರು, ಆನೆಗಳ ಒಡೆಯರು",
+  "ta": "ஜெகந்நாதரின் சேவகர்கள், யானைகளின் தலைவர்கள்",
+  "te": "జగన్నాథుని సేవకులు, ఏనుగుల అధిపతులు",
+  "ml": "ജഗന്നാഥന്റെ സേവകർ, ആനകളുടെ അധിപർ"
+ },
+ "regions": [
+  "east",
+  "deccan"
+ ],
+ "place": "puri",
+ "emblem": "elephant",
+ "rows": [
+  "Eastern Gangas (Odisha)",
+  "Gajapatis (Odisha)"
+ ],
+ "focus": {
+  "year": 1250,
+  "zoom": 5.4
+ },
+ "summary": "While the sultans of Delhi and Bengal took most of the north, Odisha kept its own kings until 1568. The Gangas built Puri and Konark. The Gajapatis after them called themselves only deputies of a god carved from a log of wood.",
+ "story": [
+  {
+   "heading": "A southern family in the north",
+   "when": "1078–1211",
+   "text": [
+    "The Gangas had long been small kings on the border of today's Andhra and Odisha. Anantavarman, son of a Ganga king and a [[dynasty:cholas|Chola]] princess, hence Chodaganga, ruled for about seventy years and won the coast from the Godavari to the Ganga. He moved to Cuttack and began the great temple of Jagannath at Puri."
+   ]
+  },
+  {
+   "heading": "The god as king",
+   "when": "1230",
+   "text": [
+    "Jagannath, with his brother and sister, has no hands or feet and huge round eyes; priests of tribal descent still serve beside Brahmins. In 1230 Anangabhima III declared that Jagannath was the true ruler and he himself only his rauta, his deputy. It gave a young kingdom one centre for many peoples. At the yearly car festival the king, with a golden broom, sweeps the road before the god. His descendant still does."
+   ]
+  },
+  {
+   "heading": "Konark",
+   "when": "c. 1250",
+   "text": [
+    "Narasimha I marched into Bengal twice and beat its Turkish governors. To celebrate, it is thought, he built at Konark a temple for the sun as a stone chariot with twenty-four wheels and seven horses. The tower, perhaps seventy metres high, has fallen; the hall and the wheels still stop every visitor."
+   ]
+  },
+  {
+   "heading": "Lords of elephants",
+   "when": "1434–1541",
+   "text": [
+    "Kapilendra, an officer, took the throne in 1434 and for a few years held a strip of land along the whole east coast. He called himself lord of elephants, of Bengal and of Karnataka. In his time Sarala Das, a farmer, wrote the Mahabharata in Odia. After 1510 the saint Chaitanya lived at Puri, and the last great Gajapati became his follower. Wars with [[dynasty:vijayanagara|Vijayanagara]] cost the south. In 1568 the sultan of Bengal's general conquered Odisha."
+   ]
+  }
+ ],
+ "legacy": [
+  "Our word juggernaut comes from the cars of Puri. Konark's wheel is on an Indian banknote, and the temple is a World Heritage site."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates, temple inscriptions, the temple chronicle Madala Panji and Persian histories."
+  },
+  {
+   "label": "debated",
+   "text": "Why Konark fell, and how old the cult of Jagannath is."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Anantavarman Chodaganga",
+   "when": "1078–1147",
+   "note": "Began the Jagannath temple at Puri"
+  },
+  {
+   "name": "Anangabhima III",
+   "when": "1211–1238",
+   "note": "Gave the kingdom to Jagannath"
+  },
+  {
+   "name": "Narasimha I of Odisha",
+   "when": "1238–1264",
+   "note": "Sun temple of Konark; beat Bengal's governors"
+  },
+  {
+   "name": "Kapilendra",
+   "when": "1434–1466",
+   "note": "Founder of the Gajapatis; from the Ganga to the Kaveri"
+  },
+  {
+   "name": "Purushottama Gajapati",
+   "when": "1466–1497",
+   "note": "Hero of the Kanchi legend"
+  },
+  {
+   "name": "Prataparudra Gajapati",
+   "when": "1497–1540",
+   "note": "Friend of Chaitanya; lost the south to Krishnadevaraya"
+  }
+ ],
+ "members": [
+  "krishnadevaraya",
+  "kharavela"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "cholas",
+  "kakatiyas",
+  "vijayanagara",
+  "palas-and-senas"
+ ],
+ "sources": [
+  {
+   "title": "Eastern Ganga dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Sun Temple, Konârak (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/246/",
+   "unverified": true
+  },
+  {
+   "title": "Anncharlott Eschmann, Hermann Kulke and Gaya Charan Tripathi (editors), The Cult of Jagannath and the Regional Tradition of Orissa (Manohar, 1978)",
+   "url": "https://openlibrary.org/search?q=The+Cult+of+Jagannath+and+the+Regional+Tradition+of+Orissa",
+   "unverified": true
+  }
+ ]
+}

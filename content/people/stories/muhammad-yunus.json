@@ -1,0 +1,76 @@
+{
+ "id": "muhammad-yunus",
+ "name": "Muhammad Yunus",
+ "tagline": "Banker to the poor and Nobel laureate; head of Bangladesh's interim government 2024–2026",
+ "life": "born 1940",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "chittagong",
+  "dhaka"
+ ],
+ "summary": "Muhammad Yunus lent small sums without security to poor village women, founded the Grameen Bank and shared the Nobel Peace Prize in 2006. Sheikh Hasina's government pursued him for years. When she fell in 2024 the students who had driven her out asked him to lead the country, and he held power until an elected government took over in February 2026.",
+ "story": [
+  {
+   "heading": "From Chittagong to Jobra",
+   "when": "1940–1983",
+   "text": [
+    "He was born on 28 June 1940 in Chittagong, the son of a jeweller, studied economics in Dhaka and at Vanderbilt University in the United States, and campaigned there for Bangladesh's independence in 1971. Back home, teaching at Chittagong University after the famine of 1974, he lent 27 dollars of his own money to 42 women of the village of Jobra so that they could buy materials without going to moneylenders. The loans were repaid. In 1983 the project became the Grameen ('village') Bank, owned mostly by its borrowers."
+   ]
+  },
+  {
+   "heading": "Nobel and quarrel",
+   "when": "1983–2024",
+   "text": [
+    "Small loans of this kind, microcredit, spread across the world, and in 2006 he and the bank shared the Nobel Peace Prize. Critics said that the loans had not ended poverty and that some lenders drove borrowers deeper into debt. In 2007 he briefly started a party; [[person:sheikh-hasina|Sheikh Hasina]] later called microlenders bloodsuckers of the poor. In 2011 her government removed him from the bank, dozens of cases followed, and in January 2024 a labour court sentenced him to six months in prison, a verdict he called political."
+   ]
+  },
+  {
+   "heading": "Chief adviser",
+   "when": "2024–2026",
+   "text": [
+    "On 8 August 2024, three days after Hasina fled, he was sworn in as chief adviser of an interim government; read [[event:bangladesh-uprising-2024|about July 2024]]. He set up commissions to reform the constitution, the police and the elections, banned the activities of Hasina's Awami League in 2025, and drew closer to Pakistan and China while relations with India cooled. He promised not to stand for office. After the election of 12 February 2026, which the BNP won, he handed over to its leader Tarique Rahman on 17 February."
+   ]
+  }
+ ],
+ "legacy": [
+  "Microcredit, which he did more than anyone to spread, is used in more than a hundred countries; how much it reduces poverty is still argued over. Bangladesh's election of 2026 was held under his government, without the Awami League."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His books, the Grameen Bank's figures, court records, the decrees of the interim government and news reports."
+  },
+  {
+   "label": "debated",
+   "text": "Whether microcredit lifts people out of poverty, and whether the ban on the Awami League made the election of 2026 less fair."
+  }
+ ],
+ "related": [
+  "sheikh-hasina",
+  "sheikh-mujibur-rahman"
+ ],
+ "sources": [
+  {
+   "title": "Muhammad Yunus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Yunus",
+   "unverified": true
+  },
+  {
+   "title": "Muhammad Yunus, Facts (The Nobel Prize, 2006)",
+   "url": "https://www.nobelprize.org/prizes/peace/2006/yunus/facts/",
+   "unverified": true
+  },
+  {
+   "title": "Muhammad Yunus, Banker to the Poor (1998)",
+   "url": "https://openlibrary.org/search?q=Yunus+Banker+to+the+Poor",
+   "unverified": true
+  },
+  {
+   "title": "BNP chief Tarique Rahman sworn in as Prime Minister (All India Radio News, 17 February 2026)",
+   "url": "https://www.newsonair.gov.in/bangladesh-bnp-chief-tarique-rahman-sworn-in-as-prime-minister",
+   "unverified": true
+  }
+ ]
+}

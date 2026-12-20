@@ -1,0 +1,517 @@
+{
+  "id": "ch13",
+  "num": 13,
+  "from": 2009,
+  "to": 2026,
+  "approx": false,
+  "span": "2009–2026",
+  "title": "Our own time",
+  "oneLine": "Phones in every hand, strong leaders, crowded streets and a landing on the Moon: the years that are still being argued about.",
+  "summary": "Since 2009 South Asia has changed faster than ever. Most people now carry a telephone with the internet; hundreds of millions have left the worst poverty. In India protests over corruption and the safety of women were followed in 2014 by the long government of Narendra Modi. Kashmir lost its special status, a pandemic stopped all life for months, farmers camped around Delhi for a year, and a spacecraft landed on the Moon. Young people brought down governments in Sri Lanka, Bangladesh and Nepal, and in 2025 India and Pakistan fought for four days. This chapter ends in December 2026. Much of it is still disputed, and it will have to be rewritten.",
+  "bigPicture": [
+    "The economy grew, with a deep break in 2020. India passed China as the country with the most people in 2023 and is among the six largest economies, though income per head is low. A free system of payment by telephone, identity numbers and bank accounts for nearly everyone changed daily life. Work did not grow as fast as the number of young people looking for it, and wealth gathered at the top.",
+    "Politics moved from coalitions to strong parties and leaders. The BJP won its own majority in India in 2014 and 2019 and governed with allies from 2024. Supporters speak of welfare, order and pride; opponents of pressure on Muslims, courts, journalists and universities. Courts, street protests and elections have each, at times, set limits. In Bangladesh, Sri Lanka and Nepal it was the young who did so, at a high price in Bangladesh.",
+    "Borders stayed dangerous. Chinese and Indian soldiers fought with clubs in Ladakh in 2020, and India and Pakistan with missiles and drones in 2025. Heat, floods and melting glaciers, which know no borders, hit all of South Asia harder from year to year; Pakistan's floods of 2022 covered a large part of the country. The region's states meet less often than they did in 1985."
+  ],
+  "regions": [
+    {
+      "r": "ganga",
+      "text": "Delhi was the stage of the great protests. Uttar Pradesh, with its 80 seats, decided elections, and Ayodhya got its temple. Bihar counted its castes in 2023, and millions from both states went on working far from home."
+    },
+    {
+      "r": "northwest",
+      "text": "Pakistan saw its first change from one elected government to another in 2013, floods in 2010 and 2022, the fall and jailing of Prime Minister Imran Khan, and an ever stronger army. In Afghanistan the Taliban returned in 2021."
+    },
+    {
+      "r": "himalaya",
+      "text": "Jammu and Kashmir lost its special status in 2019 and elected an assembly again in 2024. Nepal got a constitution in 2015 and a government of the young in 2026. In Bhutan elections have become routine."
+    },
+    {
+      "r": "east",
+      "text": "Bangladesh became a garment factory of the world, took in hundreds of thousands of Rohingya refugees in 2017, and drove out its ruler in 2024. West Bengal changed from the Left to Mamata Banerjee in 2011 and to the BJP in 2026."
+    },
+    {
+      "r": "northeast",
+      "text": "New bridges and trains reached the Northeast, and several old insurgencies ended in agreements. Assam argued over who is a citizen. Manipur broke apart in violence in 2023."
+    },
+    {
+      "r": "west",
+      "text": "Gujarat sent its chief minister to Delhi and drew much of the country's new industry. In Rajasthan and Haryana solar fields grew in the desert, and wells ran dry."
+    },
+    {
+      "r": "deccan",
+      "text": "Telangana became a state in 2014. Hyderabad, Pune and Bengaluru wrote software for the world and choked in their own traffic. In Maharashtra alliances broke and re-formed, and farmers of cotton and onions lived with debt."
+    },
+    {
+      "r": "south",
+      "text": "Kerala and Tamil Nadu, with the best schools and hospitals, worried about losing weight in Parliament to the faster-growing north. Floods struck Chennai in 2015 and Kerala in 2018. In 2026 both states changed their governments."
+    },
+    {
+      "r": "central",
+      "text": "The forests of Bastar were the last battlefield of the Maoists, whose insurgency the government declared ended in March 2026. In Madhya Pradesh cheetahs from Africa were let loose in 2022."
+    },
+    {
+      "r": "lanka",
+      "text": "Sri Lanka's civil war ended in May 2009 with heavy loss of life. Bombs on Easter Sunday 2019, bankruptcy and the uprising of 2022, and a cyclone in 2025 followed. The Maldives moved back and forth between India and China."
+    },
+    {
+      "r": "seasia",
+      "text": "Myanmar opened up after 2011, drove out the Rohingya in 2017, and fell back under the generals in 2021. The civil war sent refugees into Mizoram and Manipur."
+    }
+  ],
+  "turningPoints": [
+    {
+      "event": "protests-2011-2012",
+      "y": 2011,
+      "when": "2011",
+      "text": "Crowds fill Delhi against corruption and, a year later, for the safety of women.",
+      "place": "delhi"
+    },
+    {
+      "event": "telangana-statehood",
+      "y": 2014,
+      "when": "2014",
+      "text": "Telangana becomes a state of its own.",
+      "place": "hyderabad"
+    },
+    {
+      "event": "election-2014",
+      "y": 2014,
+      "when": "2014",
+      "text": "The BJP under Narendra Modi wins the first single-party majority in thirty years.",
+      "place": "delhi"
+    },
+    {
+      "event": "nepal-earthquake-2015",
+      "y": 2015,
+      "when": "2015",
+      "text": "An earthquake shatters Nepal, which then adopts a new constitution.",
+      "place": "gorkha"
+    },
+    {
+      "event": "demonetisation-and-gst",
+      "y": 2016,
+      "when": "2016",
+      "text": "India withdraws most of its banknotes overnight, then brings in a single sales tax.",
+      "place": "delhi"
+    },
+    {
+      "event": "rights-judgments-2018",
+      "y": 2018,
+      "when": "2018",
+      "text": "The Supreme Court decides on privacy, love and equality.",
+      "place": "delhi"
+    },
+    {
+      "event": "article-370",
+      "y": 2019,
+      "when": "2019",
+      "text": "India ends the special status of Jammu and Kashmir and divides the state.",
+      "place": "srinagar"
+    },
+    {
+      "event": "citizenship-law-protests",
+      "y": 2019,
+      "when": "2019",
+      "text": "A new citizenship law brings people out in protest across India.",
+      "place": "delhi"
+    },
+    {
+      "event": "covid-19-in-india",
+      "y": 2020,
+      "when": "2020",
+      "text": "COVID-19 and a sudden lockdown change every life.",
+      "place": "delhi"
+    },
+    {
+      "event": "galwan-clash",
+      "y": 2020,
+      "when": "2020",
+      "text": "Indian and Chinese soldiers fight hand to hand in Ladakh; twenty Indians die.",
+      "place": "galwan"
+    },
+    {
+      "event": "farmers-protest",
+      "y": 2020,
+      "when": "2020",
+      "text": "Farmers camp around Delhi for a year until three laws are withdrawn.",
+      "place": "singhu"
+    },
+    {
+      "event": "taliban-return-2021",
+      "y": 2021,
+      "when": "2021",
+      "text": "The Taliban return to power in Afghanistan.",
+      "place": "kabul"
+    },
+    {
+      "event": "sri-lanka-crisis-2022",
+      "y": 2022,
+      "when": "2022",
+      "text": "Sri Lanka runs out of money, and its people drive out the president.",
+      "place": "colombo"
+    },
+    {
+      "event": "manipur-violence-2023",
+      "y": 2023,
+      "when": "2023",
+      "text": "Manipur breaks apart in violence between the valley and the hills.",
+      "place": "imphal"
+    },
+    {
+      "event": "chandrayaan-3",
+      "y": 2023,
+      "when": "2023",
+      "text": "India's Chandrayaan-3 lands near the Moon's south pole.",
+      "place": "sriharikota"
+    },
+    {
+      "event": "election-2024",
+      "y": 2024,
+      "when": "2024",
+      "text": "Narendra Modi wins a third term, but his party loses its own majority.",
+      "place": "delhi"
+    },
+    {
+      "event": "bangladesh-uprising-2024",
+      "y": 2024,
+      "when": "2024",
+      "text": "Students bring down the government of Bangladesh.",
+      "place": "dhaka"
+    },
+    {
+      "event": "operation-sindoor",
+      "y": 2025,
+      "when": "2025",
+      "text": "After a massacre at Pahalgam, India and Pakistan fight for four days.",
+      "place": "pahalgam"
+    },
+    {
+      "event": "nepal-uprising-2025",
+      "y": 2025,
+      "when": "2025",
+      "text": "Young protesters bring down Nepal's government.",
+      "place": "kathmandu"
+    },
+    {
+      "event": "state-elections-2026",
+      "y": 2026,
+      "when": "2026",
+      "text": "Voters overturn old orders in West Bengal, Tamil Nadu and Kerala.",
+      "place": "calcutta"
+    },
+    {
+      "event": "womens-reservation-and-delimitation",
+      "y": 2026,
+      "when": "2026",
+      "text": "Parliament enlarges the Lok Sabha and reserves a third of the seats for women.",
+      "place": "delhi"
+    }
+  ],
+  "recent": [
+    {
+      "y": 2026,
+      "text": "27 January: India and the European Union conclude a trade agreement after almost twenty years of talks.",
+      "url": "https://en.wikipedia.org/wiki/2026_in_India"
+    },
+    {
+      "y": 2026,
+      "text": "4 February: an elected government returns to Manipur after a year of rule from Delhi.",
+      "url": "https://scroll.in/latest/1090503/scroll_in"
+    },
+    {
+      "y": 2026,
+      "text": "17 February: Tarique Rahman becomes prime minister of Bangladesh after the first election since the uprising.",
+      "url": "https://www.pbs.org/newshour/world/new-bangladesh-prime-minister-sworn-in-after-partys-landslide-win"
+    },
+    {
+      "y": 2026,
+      "text": "27 March: Balendra Shah, thirty-five, becomes prime minister of Nepal.",
+      "url": "https://www.dawn.com/news/1986102"
+    },
+    {
+      "y": 2026,
+      "text": "30 March: the home minister tells Parliament that the Maoist insurgency has ended.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/31/india-declares-victory-over-maoist-insurgency"
+    },
+    {
+      "y": 2026,
+      "text": "1 April: the listing of houses begins for the first census since 2011. People will be counted in February 2027, for the first time since 1931 with their caste.",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+    },
+    {
+      "y": 2026,
+      "text": "4 May: results of elections in West Bengal, Tamil Nadu, Kerala, Assam and Puducherry.",
+      "url": "https://www.isas.nus.edu.sg/papers/indias-2026-state-elections-upsets-in-tamil-nadu-and-west-bengal/"
+    },
+    {
+      "y": 2026,
+      "text": "1 July: a new law takes the place of the rural work guarantee of 2005.",
+      "url": "https://en.wikipedia.org/wiki/2026_in_India"
+    },
+    {
+      "y": 2026,
+      "text": "25 July: the education minister resigns after weeks of student protest over leaked examination papers.",
+      "url": "https://www.oneindia.com/india/2026-year-ender-how-elections-gen-z-protests-and-delimitation-reshaped-indian-politics-8282669.html"
+    },
+    {
+      "y": 2026,
+      "text": "12–13 September: the leaders of the BRICS countries meet in New Delhi.",
+      "url": "https://en.wikipedia.org/wiki/2026_in_India"
+    },
+    {
+      "y": 2026,
+      "text": "12 December: the laws that enlarge the Lok Sabha and reserve a third of its seats for women come into force.",
+      "url": "https://www.scconline.com/blog/post/2026/12/15/women-reservation-delimitation-acts-2026/"
+    }
+  ],
+  "people": [
+    {
+      "name": "Manmohan Singh",
+      "when": "1932–2024",
+      "text": "Prime minister of India until 2014; growth, the rights laws, and the years of scandal."
+    },
+    {
+      "name": "Narendra Modi",
+      "when": "born 1950",
+      "text": "Prime minister of India since 2014."
+    },
+    {
+      "name": "Anna Hazare",
+      "when": "born 1937",
+      "text": "Village reformer whose fasts against corruption filled Delhi in 2011."
+    },
+    {
+      "name": "Droupadi Murmu",
+      "when": "born 1958",
+      "text": "A Santhal teacher from Odisha, since 2022 President of India, the first from an Adivasi people."
+    },
+    {
+      "name": "Sheikh Hasina",
+      "when": "born 1947",
+      "text": "Prime minister of Bangladesh until the uprising of 2024."
+    },
+    {
+      "name": "Muhammad Yunus",
+      "when": "born 1940",
+      "text": "Banker to the poor, Nobel Peace Prize winner of 2006, head of Bangladesh's interim government from 2024 to 2026."
+    },
+    {
+      "name": "Anura Kumara Dissanayake",
+      "when": "born 1968",
+      "text": "President of Sri Lanka since 2024, the first from outside the old political families."
+    },
+    {
+      "name": "Sushila Karki",
+      "when": "born 1952",
+      "text": "Former chief justice who led Nepal's interim government after the protests of 2025."
+    },
+    {
+      "name": "S. Somanath",
+      "when": "born 1963",
+      "text": "Engineer who headed India's space agency when Chandrayaan-3 landed on the Moon."
+    }
+  ],
+  "howWeKnow": [
+    {
+      "label": "evidence",
+      "text": "Laws, court judgments, election results and official statistics, most of them online, though some series have been stopped, delayed or changed."
+    },
+    {
+      "label": "evidence",
+      "text": "Films, messages and pictures from millions of telephones. They show what no reporter saw, and they can be cut, staged or invented."
+    },
+    {
+      "label": "evidence",
+      "text": "Newspapers, surveys and reports of Indian and international organisations, which often disagree with the government's figures."
+    },
+    {
+      "label": "debated",
+      "text": "Almost every interpretation. The archives are closed, and the people concerned are alive. These pages name both sides and do not judge between them."
+    }
+  ],
+  "debates": [
+    "Has Indian democracy grown stronger, because more people vote and welfare reaches them, or weaker, because critics and minorities live with more fear?",
+    "Who has gained from growth? Official surveys show less poverty than ever; studies of incomes show the richest one per cent with a larger share than at any time in a hundred years.",
+    "Were the uprisings in Sri Lanka, Bangladesh and Nepal revolutions, or only changes at the top?"
+  ],
+  "connections": [
+    "More than thirty million people of Indian origin live abroad. Men and women with family roots in India have led governments in Britain and Ireland and some of the world's largest companies.",
+    "India buys oil from Russia, weapons from Russia, France and America, and telephones' parts from China, and belongs to circles that include America as well as to BRICS, which does not.",
+    "Since 2023 the war in Ukraine, wars in the Middle East and new American tariffs have changed prices, sea routes and jobs in all of South Asia."
+  ],
+  "readNext": [
+    {
+      "level": "start",
+      "text": "Ramachandra Guha, India After Gandhi (third edition, 2023)"
+    },
+    {
+      "level": "start",
+      "text": "Snigdha Poonam, Dreamers: How Young Indians Are Changing Their World (2018)"
+    },
+    {
+      "level": "deeper",
+      "text": "Christophe Jaffrelot, Modi's India: Hindu Nationalism and the Rise of Ethnic Democracy (2021)"
+    },
+    {
+      "level": "deeper",
+      "text": "Swapan Dasgupta, Awakening Bharat Mata: The Political Beliefs of the Indian Right (2019)"
+    },
+    {
+      "level": "deeper",
+      "text": "Ashoka Mody, India Is Broken (2023), and Arvind Panagariya, New India: Reclaiming the Lost Glory (2020), two opposite views of the economy"
+    },
+    {
+      "level": "primary",
+      "text": "Debates of Parliament and judgments of the Supreme Court, both online"
+    }
+  ],
+  "goSee": [
+    {
+      "name": "New Parliament building, New Delhi",
+      "place": "delhi",
+      "text": "Opened in 2023; the old round building beside it is now a museum of the Constitution."
+    },
+    {
+      "name": "Visitors' gallery, Sriharikota (Andhra Pradesh)",
+      "place": "sriharikota",
+      "text": "Watch a rocket leave for space."
+    },
+    {
+      "name": "Statue of Unity, Gujarat",
+      "place": "ahmedabad",
+      "text": "Figure of Vallabhbhai Patel, 182 metres high, the tallest in the world, opened in 2018."
+    },
+    {
+      "name": "Ram temple, Ayodhya",
+      "place": "ayodhya",
+      "text": "The new temple, built between 2020 and 2025."
+    }
+  ],
+  "places": [
+    "delhi",
+    "srinagar",
+    "leh",
+    "galwan",
+    "pahalgam",
+    "ayodhya",
+    "singhu",
+    "hyderabad",
+    "sriharikota",
+    "imphal",
+    "calcutta",
+    "madras",
+    "trivandrum",
+    "bombay",
+    "dhaka",
+    "kathmandu",
+    "colombo",
+    "kabul",
+    "islamabad",
+    "kedarnath",
+    "chengannur"
+  ],
+  "sources": [
+    {
+      "title": "Ramachandra Guha, India After Gandhi: The History of the World's Largest Democracy (third edition, 2023)",
+      "url": "https://openlibrary.org/search?q=India+After+Gandhi+Guha"
+    },
+    {
+      "title": "2026 in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/2026_in_India"
+    },
+    {
+      "title": "Election results (Election Commission of India)",
+      "url": "https://www.eci.gov.in/"
+    },
+    {
+      "title": "The May 2025 border conflict (United States Institute of Peace)",
+      "url": "https://www.usip.org/india-pakistan/"
+    },
+    {
+      "title": "Nepal, September 2025 (International IDEA)",
+      "url": "https://www.idea.int/democracytracker/report/nepal/september-2025"
+    },
+    {
+      "title": "Bangladesh, August 2024 (International IDEA)",
+      "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024"
+    },
+    {
+      "title": "India's 2026 State Elections: Upsets in Tamil Nadu and West Bengal (Institute of South Asian Studies, Singapore)",
+      "url": "https://www.isas.nus.edu.sg/papers/indias-2026-state-elections-upsets-in-tamil-nadu-and-west-bengal/"
+    },
+    {
+      "title": "2026 Year-Ender: How Elections, Gen Z Protests and Delimitation Reshaped Indian Politics (Oneindia, December 2026)",
+      "url": "https://www.oneindia.com/india/2026-year-ender-how-elections-gen-z-protests-and-delimitation-reshaped-indian-politics-8282669.html"
+    },
+    {
+      "title": "Christophe Jaffrelot, Modi's India: Hindu Nationalism and the Rise of Ethnic Democracy (Princeton University Press, 2021)",
+      "url": "https://openlibrary.org/search?q=Modi%27s+India+Hindu+Nationalism+and+the+Rise+of+Ethnic+Democracy"
+    },
+    {
+      "title": "Arvind Panagariya, New India: Reclaiming the Lost Glory (Oxford University Press, 2020)",
+      "url": "https://openlibrary.org/search?q=New+India+Reclaiming+the+Lost+Glory+Panagariya"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Protest and promise",
+      "when": "2009–2014",
+      "body": [
+        "In May 2009 Indians gave [[person:manmohan-singh|Manmohan Singh]]'s coalition a second term. It had brought the [[event:rights-laws-2005|right to information and a hundred days of paid work]]; in 2010 every child got a right to schooling, and in 2013 two-thirds of the people a right to cheap grain. In the same month, across the water, Sri Lanka's army destroyed the Tamil Tigers and their leader [[person:velupillai-prabhakaran|Prabhakaran]]. [[event:sri-lankan-civil-war|Twenty-six years of war]] were over. Tens of thousands of civilians had been trapped on a beach between the two sides, and how they died has never been cleared up.",
+        "India's economy was growing by more than eight per cent a year. New airports and glass towers rose, and mobile phones reached villages that had never had a telephone wire. But the state sold land, coal and radio waves behind closed doors. When the auditor reported in 2010 how cheaply licences had gone to the well connected, people were furious.",
+        "In 2011 an old man in a white cap, Anna Hazare, fasted in Delhi for a law against corruption, and the capital filled with flags. In December 2012 a student was raped and fatally hurt on a Delhi bus, and young women and men marched up to the President's palace in the winter fog. [[event:protests-2011-2012|These two waves of protest]] brought new laws, a new party and a feeling that the government was finished.",
+        "The map changed too. After fasts, strikes and sixty years of argument [[event:telangana-statehood|Telangana]] became India's twenty-ninth state on 2 June 2014, with Hyderabad as its capital. In Pakistan an elected government handed over to another elected government in 2013 for the first time. In Myanmar the generals let [[event:treaty-of-yandabo|Burma]]'s people vote, for a while. In June 2013 rain and a bursting glacial lake [[event:uttarakhand-floods-2013|destroyed the pilgrim town of Kedarnath]] in Uttarakhand, and thousands died.",
+        "In the spring of 2014 more than 550 million Indians voted. The chief minister of Gujarat, [[person:narendra-modi|Narendra Modi]], promised good days, strong government and toilets before temples. His party, the BJP, won 282 seats, the first majority of a single party in thirty years. Read [[event:election-2014|about the election of 2014]] and about the movement he comes from, [[dynasty:hindu-nationalists|the Hindu nationalists]]."
+      ]
+    },
+    {
+      "title": "A new majority",
+      "when": "2014–2019",
+      "body": [
+        "The new government worked like a campaign. Within a few years hundreds of millions of poor people had a bank account, an identity number and a telephone, and welfare money was paid straight into the account. Toilets, gas bottles, electricity and later water pipes followed, each with the prime minister's picture. In September 2014 a small Indian probe reached Mars at the first attempt.",
+        "In April 2015 an earthquake killed nearly nine thousand people in Nepal. The shock pushed its parties to finish [[event:nepal-earthquake-2015|a constitution]], which made Nepal a federal republic and left the people of its plains angry. For months no petrol came over the Indian border.",
+        "On 8 November 2016 the prime minister announced on television that most banknotes would be worthless at midnight. [[event:demonetisation-and-gst|The country stood in line]] for weeks. Nearly all the notes came back to the banks, so little hidden money was caught; small firms and labourers paid the price. In July 2017 a single goods and services tax replaced seventeen others. Both steps pushed Indians toward paying by telephone, at which they now lead the world.",
+        "The [[event:rights-judgments-2018|Supreme Court]] found in 2017 that Indians have a right to privacy, and ended instant divorce among Muslims. In 2018 it struck down a colonial law against gay people, to dancing in the streets, and opened the hill temple of Sabarimala to women, to angry crowds on the road. In the summer of 2017 Indian soldiers stood for 73 days in the way of a Chinese road on [[event:doklam-standoff|the plateau of Doklam]], on Bhutan's border. In August 2018 [[event:kerala-floods-2018|Kerala had its worst floods in almost a century]], and fishermen brought their boats inland to rescue strangers.",
+        "Other things grew darker. Crowds calling themselves protectors of cows killed men whom they suspected of carrying beef, most of them Muslims. Writers and journalists such as Gauri Lankesh were shot at their doors. In Kashmir police fired pellets at young protesters in the summer of 2016. That September, after soldiers were killed at Uri, Indian commandos crossed the line for a night.",
+        "In February 2019 [[event:pulwama-balakot|a bomber killed forty policemen at Pulwama]], and Indian jets bombed a place inside Pakistan, for the first time since [[event:bangladesh-liberation-war|1971]]. An Indian pilot was shot down, given tea by his captors and sent home. Two months later the BJP won 303 seats, more than before. On Easter Sunday bombs killed 269 people in churches and hotels in Sri Lanka."
+      ]
+    },
+    {
+      "title": "Law, protest and pandemic",
+      "when": "2019–2021",
+      "body": [
+        "On 5 August 2019 the government ended the special position of Jammu and Kashmir and divided the state in two. Telephones were dead, and the valley's leaders under arrest. Read [[event:article-370|how it was done and what came after]]. In November the Supreme Court gave the disputed ground at [[event:ayodhya|Ayodhya]] to the Hindus for a temple.",
+        "In December Parliament changed the law on citizenship. It offered a faster way to refugees of six religions from three neighbouring countries, but not to Muslims. Students, and grandmothers at a place called Shaheen Bagh, led [[event:citizenship-law-protests|protests all over India]]. In February 2020 riots in Delhi killed fifty-three people, most of them Muslims.",
+        "Then everything stopped. On 24 March 2020, with about five hundred known cases of COVID-19, Indians were told to stay at home from midnight. Millions of workers walked hundreds of kilometres to their villages. A year later a second wave filled hospitals and burning grounds. The official number of dead is 533,000; the World Health Organization believes it was nearly ten times as many. By the summer of 2022 India had given two billion injections. Read [[event:covid-19-in-india|the story of the pandemic]].",
+        "In June 2020, while the country was locked in, Indian and Chinese soldiers fought with clubs and stones at night in an icy valley in Ladakh. [[event:galwan-clash|Twenty Indians and at least four Chinese died]]. It was the worst fight on that border since 1975, and it took four years until the armies stepped back.",
+        "That autumn three laws on the farm trade were hurried through Parliament. Farmers from Punjab, Haryana and Uttar Pradesh drove to Delhi on their tractors, were stopped at the city's edge and stayed. [[event:farmers-protest|For a year]] their camps stood on the highways, with kitchens, libraries and their own newspaper. In November 2021 the prime minister took the laws back.",
+        "In August 2021 the Taliban walked into Kabul while the last American aeroplanes were still flying people out. [[event:taliban-return-2021|Afghan girls lost their schools again]], and India lost a friendly government."
+      ]
+    },
+    {
+      "title": "Streets and stars",
+      "when": "2022–2024",
+      "body": [
+        "In the spring of 2022 Sri Lanka ran out of money. There was no fuel, no medicine and no paper for school examinations. People of all communities camped by the sea in Colombo until, on 9 July, they walked into the president's palace and he fled. Read [[event:sri-lanka-crisis-2022|about Sri Lanka's struggle]]. The same summer floods killed more than 1,700 people in Pakistan and drowned the homes and fields of millions. In April its prime minister, the former cricketer Imran Khan, had been voted out by Parliament; a year later he was in jail.",
+        "In May 2023 [[event:manipur-violence-2023|Manipur broke apart]]. Meiteis from the valley and Kuki-Zo from the hills burned each other's houses. Some 260 people were killed and about 60,000 driven out, and the state was divided by lines that neither side could cross.",
+        "On 23 August 2023 schools and tea stalls stopped to watch a green line on a screen. [[event:chandrayaan-3|Chandrayaan-3]] landed softly near the Moon's south pole, where nobody had landed before. Two weeks later the leaders of the world's largest economies came to Delhi for the [[event:g20-delhi-2023|G20 summit]]. India had passed China as the country with the most people.",
+        "On 22 January 2024 the new temple at [[event:ayodhya|Ayodhya]] was opened with the prime minister in the role of the chief sponsor. Nearly everyone expected him to win again by a landslide. In June the count showed something else: the BJP was the largest party but had lost sixty-three seats and its own majority, even in Ayodhya. [[event:election-2024|Modi governs with allies]] since then, for a third term, as only [[person:jawaharlal-nehru|Nehru]] did before him.",
+        "A month later students in Bangladesh protested against job quotas, and Prime Minister [[person:sheikh-hasina|Sheikh Hasina]] had them shot at. Up to 1,400 people died. On 5 August 2024 she fled to India by helicopter. The students asked Muhammad Yunus, the banker to the poor, to lead the country until elections. Read [[event:bangladesh-uprising-2024|about the July uprising]].",
+        "In September voters in Sri Lanka chose a president from a party of former rebels, Anura Kumara Dissanayake, who promised clean government. In October Jammu and Kashmir had an elected assembly again, though not yet the rights of a state."
+      ]
+    },
+    {
+      "title": "War, youth and votes",
+      "when": "2025–2026",
+      "body": [
+        "On 22 April 2025 gunmen murdered twenty-six men, nearly all of them Hindu tourists, in a meadow at Pahalgam in Kashmir. India blamed Pakistan, suspended the treaty on the waters of the Indus and, on 7 May, fired missiles at nine places across the border. For four days the two nuclear powers fought with jets, missiles and drones. Read [[event:operation-sindoor|about Operation Sindoor]]. The guns fell silent on 10 May. The treaty is still suspended.",
+        "In September 2025 the government of Nepal switched off Facebook and YouTube. Schoolchildren and students marched against corruption, and police shot nineteen of them. [[event:nepal-uprising-2025|The next day the prime minister resigned and the parliament burned]]. Six months later voters gave a huge majority to the party of a thirty-five-year-old engineer and rapper, Balendra Shah. In Bangladesh an election in February 2026 brought the old opposition to power. A court in Dhaka had meanwhile sentenced Sheikh Hasina to death in her absence.",
+        "For India 2026 was a year of beginnings and ends. It signed trade agreements with the European Union and others, after America had put heavy duties on Indian goods. In March the home minister told Parliament that the [[event:naxalite-insurgency|war with the Maoists]], which had begun at Naxalbari in 1967, was over. In April officials began to list every house for the first census since 2011, which is also to ask for caste.",
+        "In May [[event:state-elections-2026|five elections]] overturned old orders. The BJP won West Bengal for the first time. In Tamil Nadu the film star Vijay beat both the parties of the [[dynasty:dravidian-movement|Dravidian movement]], which had governed in turn since 1967. The [[dynasty:communists|Left]] lost Kerala, its last state. Behind it all stood a quarrel about the voters' lists, from which millions of names had been struck.",
+        "In the summer leaked examination papers brought students to the streets of Delhi under the banner of an internet joke, the Cockroach Janta Party, and in July the education minister resigned.",
+        "In December Parliament changed its own shape. The Lok Sabha may grow from 543 to as many as 850 seats, every state keeps its share, and [[event:womens-reservation-and-delimitation|a third of the seats will go to women]]. Here this story stops for now, on the day these lines were written. What comes next is in the hands of those who read it."
+      ]
+    }
+  ]
+}

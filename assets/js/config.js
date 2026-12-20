@@ -11,5 +11,5 @@ export const CONFIG = {
   minYear: -322,
   maxYear: 2026,
   defaultYear: -250,
-  version: '0.1.0'
+  version: '0.4.0'
 };

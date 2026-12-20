@@ -1,0 +1,140 @@
+{
+ "id": "kadambas-and-gangas",
+ "kind": "dynasty",
+ "name": "The Kadambas and the Western Gangas",
+ "names": {
+  "hi": "कदंब और पश्चिमी गंग",
+  "kn": "ಕದಂಬರು ಮತ್ತು ಪಶ್ಚಿಮ ಗಂಗರು",
+  "ta": "கதம்பர்களும் மேலைக் கங்கர்களும்",
+  "te": "కదంబులు, పశ్చిమ గంగులు",
+  "ml": "കദംബരും പശ്ചിമ ഗംഗരും"
+ },
+ "from": 345,
+ "to": 1000,
+ "approx": true,
+ "tagline": "The first kingdoms to govern in Kannada",
+ "taglineTr": {
+  "hi": "कन्नड़ भाषा में शासन करने वाले पहले राज्य",
+  "kn": "ಕನ್ನಡದಲ್ಲಿ ಆಡಳಿತ ನಡೆಸಿದ ಮೊದಲ ರಾಜ್ಯಗಳು",
+  "ta": "கன்னடத்தில் ஆட்சி நடத்திய முதல் அரசுகள்",
+  "te": "కన్నడంలో పాలన సాగించిన తొలి రాజ్యాలు",
+  "ml": "കന്നഡയിൽ ഭരണം നടത്തിയ ആദ്യ രാജ്യങ്ങൾ"
+ },
+ "regions": [
+  "deccan"
+ ],
+ "place": "banavasi",
+ "emblem": "lion",
+ "rows": [
+  "Kadambas",
+  "Western Gangas"
+ ],
+ "focus": {
+  "year": 500,
+  "zoom": 5.4
+ },
+ "summary": "In the fourth century two families, one at Banavasi in the hills behind the west coast, one around Kolar and Talakad in the south, made the first states rooted in the Kannada country. They are older than the great empires of Badami and Manyakheta and gave them much of their language and style.",
+ "story": [
+  {
+   "heading": "The insulted student",
+   "when": "c. 345",
+   "text": [
+    "The Talagunda pillar tells how Mayurasharma, a Brahmin, went to Kanchi to finish his studies, was insulted by a Pallava horse guard, took up a sword \"to conquer the world\" and won a kingdom between the sea and the Malaprabha from the [[dynasty:pallavas|Pallavas]]. His descendants changed the ending of the family name from sharma, for priests, to varma, for warriors."
+   ]
+  },
+  {
+   "heading": "Kannada in stone",
+   "when": "c. 450",
+   "text": [
+    "Until then even Karnataka's kings wrote in Prakrit or Sanskrit. The inscription of Halmidi, set up under the Kadambas around 450, is the oldest long text in Kannada, sixteen short lines about a gift to a hero. The seven-lettered Kadamba script grew into both Kannada and Telugu writing.",
+    "Kadamba kings gave to Brahmins, Jains and Buddhists in the same breath, and after about 540 became vassals of the [[dynasty:chalukyas|Chalukyas]]. A later branch ruled Goa until the fourteenth century."
+   ]
+  },
+  {
+   "heading": "The Gangas and their hill",
+   "when": "c. 350–1000",
+   "text": [
+    "The Gangas of Talakad were almost always somebody's ally, Pallavas, Chalukyas, Rashtrakutas, and lasted longer than most of their masters. Their elephants were famous, and one king wrote a book on how to treat them. They stood close to the Jains. Around 981 Chavundaraya, minister and general, had a single hill of granite at Shravanabelagola carved into the naked saint Gommateshvara, about 17.5 metres high, still, with vines growing up his legs."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "c. 1000",
+   "text": [
+    "The [[dynasty:cholas|Cholas]] took Talakad around 1000. Out of the same hills came the next Kannada power, the [[dynasty:hoysalas|Hoysalas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Karnataka's oldest state award, the Pampa, and a warship base at Karwar called INS Kadamba keep the names alive. Every twelve years or so hundreds of thousands watch the great statue being bathed in milk, saffron and flowers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Talagunda and Halmidi inscriptions, copper plates and the monuments of Shravanabelagola."
+  },
+  {
+   "label": "debated",
+   "text": "The date of Halmidi and of Mayurasharma."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Mayurasharma",
+   "when": "c. 345–365",
+   "note": "A scholar who became a king"
+  },
+  {
+   "name": "Kakusthavarma",
+   "when": "c. 405–430",
+   "note": "Married daughters to Guptas and Vakatakas"
+  },
+  {
+   "name": "Durvinita",
+   "when": "c. 495–555",
+   "note": "Ganga king and writer"
+  },
+  {
+   "p": "butuga-ii",
+   "name": "Butuga II",
+   "when": "mid-10th century",
+   "note": "Killed the Chola prince at Takkolam"
+  },
+  {
+   "name": "Chavundaraya",
+   "when": "c. 975–990",
+   "note": "Ganga minister; had the great statue carved"
+  }
+ ],
+ "events": [
+  "battle-of-takkolam"
+ ],
+ "chapters": [
+  "ch03",
+  "ch04",
+  "ch05"
+ ],
+ "related": [
+  "pallavas",
+  "chalukyas",
+  "rashtrakutas",
+  "hoysalas"
+ ],
+ "sources": [
+  {
+   "title": "Kadamba dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kadamba_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Western Ganga dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Western_Ganga_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "George M. Moraes, The Kadamba Kula: A History of Ancient and Mediaeval Karnataka (B. X. Furtado, 1931)",
+   "url": "https://openlibrary.org/search?q=The+Kadamba+Kula+Moraes",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "hemu",
+ "name": "Hemu",
+ "tagline": "Trader who became the general of the Afghan Sur kings and ruled Delhi as Raja Vikramaditya in 1556",
+ "life": "c. 1501–1556",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "rewari",
+  "agra",
+  "delhi",
+  "panipat"
+ ],
+ "summary": "Hemu, a Hindu trader from Rewari, rose in the service of the Afghan Sur dynasty from supplier of the army to chief minister and general. In 1556 he took Agra and Delhi from the Mughals and crowned himself Raja Vikramaditya. A month later, at Panipat, an arrow in the eye turned his victory into defeat, and the young Akbar's regent had him beheaded.",
+ "story": [
+  {
+   "heading": "From the bazaar",
+   "when": "c. 1501–1553",
+   "text": [
+    "He came of a family of traders and grew up at Rewari, south-west of Delhi; tradition says that he sold saltpetre and grain to the army of [[person:sher-shah-suri|Sher Shah Suri]]. Under Sher Shah's son Islam Shah he became superintendent of the markets of Delhi, and then head of the intelligence service. When the weak Adil Shah came to the throne in 1553, Hemu became his chief minister and the real commander of his armies."
+   ]
+  },
+  {
+   "heading": "Twenty-two battles",
+   "when": "1553–1556",
+   "text": [
+    "The Afghan nobles rose against Adil Shah one after another, and Hemu beat them one after another: [[person:akbar|Akbar]]'s own historian, Abu'l Fazl, who hated him, counts twenty-two victories. Hemu was small and frail and commanded from the back of an elephant. In January 1556 [[person:humayun|Humayun]], who had just won back Delhi, died after a fall on the stairs of his library. Hemu marched from Bengal, took Agra, and on 7 October beat the Mughal governor outside Delhi. He entered the city and took the old royal title Vikramaditya."
+   ]
+  },
+  {
+   "heading": "Panipat",
+   "when": "5 November 1556",
+   "text": [
+    "The Mughal army, led by the regent [[person:bairam-khan|Bairam Khan]] in the name of thirteen-year-old Akbar, met him at [[event:second-battle-of-panipat|Panipat]] on 5 November. Hemu had more men and some 1,500 elephants, and his charge was breaking the Mughal flanks when an arrow struck him in the eye. Seeing his elephant without a rider, his army fled. He was brought before Akbar half-conscious and beheaded; his head was sent to Kabul and his body hung at a gate of Delhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "A memorial at Panipat marks the place of his death. Some remember him as the last Hindu king of Delhi; others as a gifted minister of an Afghan dynasty who used an old title."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Mughal histories, above all Abu'l Fazl's Akbarnama and Badauni, written by his enemies, and a few Afghan chronicles."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the boy Akbar struck the first blow, as some writers say, or refused and left it to Bairam Khan, as Abu'l Fazl writes; and how far Hemu meant to found a Hindu kingdom."
+  }
+ ],
+ "related": [
+  "akbar",
+  "bairam-khan",
+  "sher-shah-suri",
+  "humayun"
+ ],
+ "sources": [
+  {
+   "title": "Hemu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hemu",
+   "unverified": true
+  },
+  {
+   "title": "Abu'l Fazl, The Akbarnama, translated by H. Beveridge (1897–1921)",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, part 2 (Har-Anand, 1999)",
+   "url": "https://openlibrary.org/search?q=Satish+Chandra+Medieval+India+Sultanat+Mughals",
+   "unverified": true
+  }
+ ]
+}

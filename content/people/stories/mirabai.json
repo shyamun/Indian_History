@@ -1,0 +1,89 @@
+{
+ "id": "mirabai",
+ "name": "Mirabai",
+ "names": {
+  "hi": "मीराबाई",
+  "kn": "ಮೀರಾಬಾಯಿ",
+  "ta": "மீராபாய்",
+  "te": "మీరాబాయి",
+  "ml": "മീരാബായി"
+ },
+ "tagline": "The Rajput princess who left a palace to sing for Krishna",
+ "taglineTr": {
+  "hi": "वह राजपूत राजकुमारी जिसने कृष्ण के भजन गाने के लिए महल छोड़ दिया",
+  "kn": "ಕೃಷ್ಣನಿಗಾಗಿ ಹಾಡಲು ಅರಮನೆಯನ್ನು ಬಿಟ್ಟ ರಜಪೂತ ರಾಜಕುಮಾರಿ",
+  "ta": "கண்ணனுக்காகப் பாட அரண்மனையை விட்டு வெளியேறிய ராஜபுத்திர இளவரசி",
+  "te": "కృష్ణుని కోసం పాడటానికి రాజభవనాన్ని విడిచిన రాజపుత్ర రాకుమారి",
+  "ml": "കൃഷ്ണനുവേണ്ടി പാടാൻ കൊട്ടാരം വിട്ട രജപുത്ര രാജകുമാരി"
+ },
+ "life": "c. 1498–c. 1546",
+ "regions": [
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "chittorgarh",
+  "mathura"
+ ],
+ "summary": "Mira was married into the proudest royal house of Rajasthan and said she already had a husband: Krishna. She danced in temples with holy men, sang as she liked and would not be stopped. Her songs are sung all over India, in many more versions than she can ever have written.",
+ "story": [
+  {
+   "heading": "Merta",
+   "when": "c. 1498–1516",
+   "text": [
+    "She was born into the Rathor family of Merta, in today's Rajasthan. Her mother died early, and her grandfather Duda, a devotee of Vishnu, brought her up. The story goes that as a small child she saw a wedding procession and asked who her own bridegroom would be. Her mother, to quiet her, pointed to an image of Krishna."
+   ]
+  },
+  {
+   "heading": "Daughter-in-law of Mewar",
+   "when": "1516–c. 1530s",
+   "text": [
+    "In 1516 she was married to Bhojraj, eldest son of Rana Sanga of Mewar, the [[dynasty:rajputs|Rajput]] king who would fight Babur. Bhojraj died within a few years, and she refused to die with him on the pyre. Sanga died after his defeat in 1527, and the new Rana found a singing, dancing widow in the company of wandering saints an insult to the family.",
+    "Her songs tell of a basket with a snake, which became a garland, and of a cup of poison that she drank and that turned into nectar. \"I have lost my honour among people\", she sings, \"sitting with the holy ones\". She names Ravidas, a leather worker, as her teacher."
+   ]
+  },
+  {
+   "heading": "Away",
+   "when": "c. 1534–1546",
+   "text": [
+    "She left Chittor, went to her own family, then to Vrindavan. There a famous monk would not receive her because he did not speak with women. She sent word that she had thought there was only one man in Vrindavan, Krishna. He came out to greet her. She spent her last years at Dwarka. When Brahmins came to bring her back, the legend ends, she went into the temple to say goodbye to the god and melted into the image."
+   ]
+  }
+ ],
+ "legacy": [
+  "Women of low caste sang her songs while high families in Mewar for a long time did not mention her name. [[person:mahatma-gandhi|Gandhi]] called her a fighter by truth, a satyagrahi, and M. S. Subbulakshmi played her in a film of 1945. See also [[dynasty:bhakti-saints|the bhakti saints]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Nearly everything about her life, told from around 1600 on in the stories of the saints."
+  },
+  {
+   "label": "debated",
+   "text": "Which songs are hers: only a handful are found in manuscripts near her own time, while more than a thousand carry her name."
+  }
+ ],
+ "related": [
+  "rana-kumbha",
+  "kabir",
+  "tulsidas",
+  "rana-pratap"
+ ],
+ "sources": [
+  {
+   "title": "Meera (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Meera",
+   "unverified": true
+  },
+  {
+   "title": "John Stratton Hawley, Three Bhakti Voices: Mirabai, Surdas, and Kabir in Their Time and Ours (Oxford University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=Three+Bhakti+Voices+Hawley",
+   "unverified": true
+  },
+  {
+   "title": "Parita Mukta, Upholding the Common Life: The Community of Mirabai (Oxford University Press, 1994)",
+   "url": "https://openlibrary.org/search?q=Upholding+the+Common+Life+Mirabai+Mukta",
+   "unverified": true
+  }
+ ]
+}

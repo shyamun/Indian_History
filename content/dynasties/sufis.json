@@ -1,0 +1,152 @@
+{
+ "id": "sufis",
+ "kind": "group",
+ "name": "The Sufis",
+ "names": {
+  "hi": "सूफ़ी",
+  "kn": "ಸೂಫಿಗಳು",
+  "ta": "சூஃபிகள்",
+  "te": "సూఫీలు",
+  "ml": "സൂഫികൾ"
+ },
+ "from": 1192,
+ "to": 1800,
+ "approx": true,
+ "tagline": "Muslim mystics whose open kitchens drew people of every faith",
+ "taglineTr": {
+  "hi": "मुस्लिम रहस्यवादी, जिनके खुले लंगर में हर धर्म के लोग आते थे",
+  "kn": "ಎಲ್ಲ ಧರ್ಮದವರನ್ನೂ ಸೆಳೆದ ತೆರೆದ ಅಡುಗೆಮನೆಯ ಮುಸ್ಲಿಂ ಅನುಭಾವಿಗಳು",
+  "ta": "எல்லா மதத்தவரையும் ஈர்த்த திறந்த சமையற்கூடங்களின் இசுலாமிய ஞானிகள்",
+  "te": "అన్ని మతాల వారినీ ఆకర్షించిన ఉచిత వంటశాలల ముస్లిం మార్మికులు",
+  "ml": "എല്ലാ മതക്കാരെയും ആകർഷിച്ച തുറന്ന അടുക്കളകളുടെ മുസ്‌ലിം യോഗികൾ"
+ },
+ "regions": [
+  "ganga",
+  "northwest",
+  "west",
+  "deccan",
+  "himalaya",
+  "east"
+ ],
+ "place": "ajmer",
+ "emblem": "lamp",
+ "focus": {
+  "year": 1300,
+  "zoom": 4.4
+ },
+ "summary": "Sufis came to India as poor wanderers, scholars or the companions of armies, and looked for God through love, music and service. Their hospices fed travellers and beggars. Their tombs, the dargahs, are still among the few places where Hindus and Muslims stand in the same line.",
+ "story": [
+  {
+   "heading": "Garib Nawaz",
+   "when": "1192–1236",
+   "text": [
+    "Muin-ud-din Chishti, from Sistan, settled at Ajmer around the time of the battles of Tarain. He taught his followers to have a generosity like the sea's, a kindness like the sun's and a humility like the earth's. People call him Garib Nawaz, friend of the poor."
+   ]
+  },
+  {
+   "heading": "Chishtis of Delhi and the Punjab",
+   "when": "c. 1200–1356",
+   "text": [
+    "Baba Farid at Pakpattan wrote the first Punjabi verses we have; 134 of them are in the Sikh scripture. His pupil Nizamuddin Auliya lived in Delhi under seven sultans and visited none of them. My house has two doors, he said; if the sultan comes in by one, I shall leave by the other. His kitchen fed thousands. [[person:amir-khusrau|Amir Khusrau]] sang for him. \"Give me a needle, not scissors\", Farid once told a visitor; \"I sew, I do not cut.\"",
+    "The Chishtis loved music, which strict scholars condemned. Other orders, the Suhrawardis of Multan and later the Naqshbandis, stood closer to the court and to the letter of the law."
+   ]
+  },
+  {
+   "heading": "The Deccan, Bengal, Kashmir",
+   "when": "c. 1300–1600",
+   "text": [
+    "[[person:gesu-daraz|Gesu Daraz]] brought the order to Gulbarga. Sufis wrote songs in Dakhni for women at the grindstone and the spinning wheel. In Bengal men who cleared the forest and dug ponds are remembered as holy pioneers. In Kashmir Nund Rishi and his followers ate no meat and planted trees. In Awadh poets such as [[person:malik-muhammad-jayasi|Jayasi]] dressed the soul's search for God in Hindi love stories about princes and yoginis."
+   ]
+  },
+  {
+   "heading": "Saints after death",
+   "text": [
+    "When a master died his grave became the centre: a yearly festival, the urs, or wedding with God, threads tied for a wish, qawwali at night. Keepers of the shrine became rich landlords, and reformers have attacked the worship of graves for centuries, from Delhi's scholars to the Deobandis and, with bombs, the Taliban of our time."
+   ]
+  }
+ ],
+ "legacy": [
+  "Many historians see in the slow pull of these shrines, more than in the sword, the reason why so many in Bengal and the Punjab became Muslims. Akbar walked barefoot to Ajmer; prime ministers still send a cloth for the tomb."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The recorded talks of masters, above all Nizamuddin's in Fawaid al-Fuad, royal grants and the buildings."
+  },
+  {
+   "label": "debated",
+   "text": "The part of Sufis in conversion and in wars; some carried weapons."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Muin-ud-din Chishti",
+   "when": "d. 1236",
+   "note": "Garib Nawaz, the friend of the poor, at Ajmer"
+  },
+  {
+   "name": "Baba Farid",
+   "when": "c. 1173–1266",
+   "note": "Saint of Pakpattan; first poet of Punjabi"
+  },
+  {
+   "name": "Nizamuddin Auliya",
+   "when": "1238–1325",
+   "note": "Saint of Delhi who would not meet a sultan"
+  },
+  {
+   "p": "amir-khusrau",
+   "name": "Amir Khusrau",
+   "when": "1253–1325",
+   "note": "Poet and musician"
+  },
+  {
+   "p": "gesu-daraz",
+   "name": "Gesu Daraz",
+   "when": "d. 1422",
+   "note": "Brought the Chishtis to the Deccan"
+  },
+  {
+   "name": "Nund Rishi",
+   "when": "c. 1377–1440",
+   "note": "Saint of Kashmir, honoured by Hindus and Muslims"
+  },
+  {
+   "p": "malik-muhammad-jayasi",
+   "name": "Malik Muhammad Jayasi",
+   "when": "16th century",
+   "note": "Poet of the Padmavat"
+  }
+ ],
+ "members": [
+  "kabir"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "bhakti-saints",
+  "delhi-sultans",
+  "deccan-sultans",
+  "kings-of-kashmir"
+ ],
+ "sources": [
+  {
+   "title": "Sufism in India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sufism_in_India",
+   "unverified": true
+  },
+  {
+   "title": "Carl W. Ernst and Bruce B. Lawrence, Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond (Palgrave Macmillan, 2002)",
+   "url": "https://openlibrary.org/search?q=Sufi+Martyrs+of+Love+Ernst+Lawrence",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204–1760 (University of California Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+Islam+and+the+Bengal+Frontier+Eaton",
+   "unverified": true
+  }
+ ]
+}

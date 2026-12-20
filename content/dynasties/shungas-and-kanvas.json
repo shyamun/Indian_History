@@ -1,0 +1,152 @@
+{
+ "id": "shungas-and-kanvas",
+ "kind": "dynasty",
+ "name": "The Shungas and the Kanvas",
+ "names": {
+  "hi": "शुंग और कण्व वंश",
+  "kn": "ಶುಂಗರು ಮತ್ತು ಕಣ್ವರು",
+  "ta": "சுங்கர்களும் கண்வர்களும்",
+  "te": "శుంగులు, కణ్వులు",
+  "ml": "ശുംഗരും കണ്വരും"
+ },
+ "from": -185,
+ "to": -28,
+ "approx": true,
+ "tagline": "A general, then a minister: two houses of Brahmins after the Mauryas",
+ "taglineTr": {
+  "hi": "पहले सेनापति, फिर मंत्री: मौर्यों के बाद दो ब्राह्मण घराने",
+  "kn": "ಮೊದಲು ಸೇನಾಪತಿ, ನಂತರ ಮಂತ್ರಿ: ಮೌರ್ಯರ ನಂತರದ ಎರಡು ಬ್ರಾಹ್ಮಣ ಮನೆತನಗಳು",
+  "ta": "முதலில் தளபதி, பின் அமைச்சர்: மௌரியருக்குப் பின் இரண்டு அந்தணக் குடும்பங்கள்",
+  "te": "మొదట సేనాని, తర్వాత మంత్రి: మౌర్యుల తర్వాత రెండు బ్రాహ్మణ వంశాలు",
+  "ml": "ആദ്യം സേനാപതി, പിന്നെ മന്ത്രി: മൗര്യർക്കു ശേഷം രണ്ടു ബ്രാഹ്മണവംശങ്ങൾ"
+ },
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "place": "vidisha",
+ "emblem": "horse",
+ "rows": [
+  "Shunga empire",
+  "Kanva dynasty"
+ ],
+ "focus": {
+  "year": -150,
+  "zoom": 4.8
+ },
+ "summary": "The Shungas came to power by murder in 185 BCE and lost it the same way. They held only the middle of the old Mauryan empire. Yet in their century Indian stone carving found its voice, grammar reached its peak, and a Greek ambassador set up a pillar to Vishnu.",
+ "story": [
+  {
+   "heading": "The parade",
+   "when": "c. 185 BCE",
+   "text": [
+    "[[event:end-of-the-mauryas|At a review of the army]] the general Pushyamitra cut down his master, the last Maurya. He went on calling himself senapati, general. He twice performed the horse sacrifice, which kings of old had used to claim land; an inscription at Ayodhya says so."
+   ]
+  },
+  {
+   "heading": "Friend or enemy of Buddhists?",
+   "text": [
+    "Buddhist books written centuries later tell that he burned monasteries and put a price on monks' heads. The stones tell something else: in his family's time the stupa at Sanchi was doubled in size and that at Bharhut got its railing. Both were paid for by merchants, nuns, gardeners, queens, whose names are cut beside their gifts. Perhaps he did harm monks in the northwest, as allies of the Greeks. Perhaps Buddhists never forgave the end of their best patrons. Read [[event:shunga-dynasty|what is known]]."
+   ]
+  },
+  {
+   "heading": "Neighbours from Bactria",
+   "text": [
+    "[[dynasty:indo-greeks|Greeks]] raided as far as Ayodhya and perhaps Pataliputra. The grammarian [[person:patanjali|Patanjali]], who lived then, uses it as an example for a past tense one has seen oneself: \"the Yavana was besieging Saketa.\" Later there was peace. Around 110 BCE the envoy [[person:heliodorus|Heliodorus]] of Taxila put up a Garuda pillar at Vidisha, the Shungas' second capital, and called himself a devotee of Vasudeva, an early name of Krishna."
+   ]
+  },
+  {
+   "heading": "The Kanvas",
+   "when": "c. 73–28 BCE",
+   "text": [
+    "The last Shunga, says Bana's Harshacharita, was killed by a slave girl dressed as his queen, on the order of his minister Vasudeva Kanva. Four Kanva kings followed, Brahmins again. Then the [[dynasty:satavahanas|Satavahanas]] of the Deccan swept them away."
+   ]
+  }
+ ],
+ "legacy": [
+  "At Bharhut and Sanchi we first see India's own people: elephants and snake kings, houses with balconies, mothers, monkeys and merchants."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Ayodhya, Bharhut and Vidisha inscriptions, coins and lists in the Puranas."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Pushyamitra persecuted Buddhists, and whether the kings at Vidisha were Shungas at all."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "pushyamitra-shunga",
+   "name": "Pushyamitra",
+   "when": "c. 185–149 BCE",
+   "note": "General who killed his king"
+  },
+  {
+   "p": "agnimitra",
+   "name": "Agnimitra",
+   "when": "c. 149–141 BCE",
+   "note": "Hero of a play by Kalidasa"
+  },
+  {
+   "p": "vasumitra",
+   "name": "Vasumitra",
+   "when": "c. 131–124 BCE",
+   "note": "Guarded the sacrificial horse"
+  },
+  {
+   "name": "Bhagabhadra",
+   "when": "c. 110 BCE",
+   "note": "Received the Greek envoy Heliodorus"
+  },
+  {
+   "p": "devabhuti",
+   "name": "Devabhuti",
+   "when": "c. 83–73 BCE",
+   "note": "Killed on a minister's order"
+  },
+  {
+   "name": "Vasudeva Kanva",
+   "when": "c. 73–64 BCE",
+   "note": "The minister who had Devabhuti killed; first Kanva king"
+  }
+ ],
+ "members": [
+  "brihadratha",
+  "patanjali",
+  "heliodorus",
+  "kalidasa"
+ ],
+ "events": [
+  "end-of-the-mauryas",
+  "shunga-dynasty",
+  "menander-of-sagala"
+ ],
+ "chapters": [
+  "ch01",
+  "ch02"
+ ],
+ "related": [
+  "mauryas",
+  "indo-greeks",
+  "satavahanas"
+ ],
+ "sources": [
+  {
+   "title": "Shunga Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shunga_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Buddhist Monuments at Sanchi (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/524/",
+   "unverified": true
+  }
+ ]
+}

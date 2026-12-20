@@ -408,14 +408,109 @@ if not os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
     errors.append('content/people/index.json is missing: run python3 tools/build_people.py')
 elif load('content/people/index.json').get('people') != build_people.build():
     errors.append('content/people/index.json is out of date: run python3 tools/build_people.py')
+else:
+    for lang, rows in build_people.link_names(load('content/people/index.json')['people']).items():
+        path = f'content/people/links/{lang}.json'
+        if not os.path.exists(os.path.join(ROOT, path)) or load(path).get('names') != rows:
+            errors.append(f'{path} is out of date: run python3 tools/build_people.py')
+
+# The Dynasties & groups tab (content/dynasties), checked by tools/build_dynasties.py.
+import build_dynasties
+dy_errors, dy_warnings = build_dynasties.check()
+errors += dy_errors
+warnings += dy_warnings
 
 # Chapter story pages ("pages"): 5 to 10 pages in all is the aim; every link must point somewhere real.
-LINK = re.compile(r'\[\[(event|person|fs):([a-z0-9-]+)(?:#([a-z0-9-]+))?\|[^\]]+\]\]')
+LINK = re.compile(r'\[\[(event|person|fs|dynasty):([a-z0-9-]+)(?:#([a-z0-9-]+))?\|[^\]]+\]\]')
 FS_IDS = {e['id'] for e in load('content/freedom/index.json')['entries']} if os.path.exists(os.path.join(ROOT, 'content/freedom/index.json')) else set()
 PARTS = {'background', 'story', 'people', 'aftermath', 'across', 'how'}
 person_ids = set()
 if os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
     person_ids = {x['id'] for x in load('content/people/index.json').get('people', [])}
+dynasty_ids = {d['id'] for d in load('content/dynasties/index.json')['dynasties']} if os.path.exists(os.path.join(ROOT, 'content/dynasties/index.json')) else set()
+
+
+def check_links(value, where):
+    """Every [[event:…]], [[person:…]], [[fs:…]] and [[dynasty:…]] in a text must point to a page that exists."""
+    for kind, target, part in LINK.findall(json.dumps(value, ensure_ascii=False)):
+        known = {'event': event_ids, 'person': person_ids, 'fs': FS_IDS, 'dynasty': dynasty_ids}[kind]
+        if known and target not in known:
+            errors.append(f'{where}: [[{kind}:{target}|…]] points to a page that does not exist')
+        if kind == 'event' and part.startswith('step-') and target in ev_by_id and ev_by_id[target].get('written'):
+            steps = len(load(f'content/events/{target}.json').get('story', []))
+            if not part[5:].isdigit() or not 1 <= int(part[5:]) <= steps:
+                errors.append(f'{where}: {target}#{part} but that event has {steps} story parts')
+    for odd in re.findall(r'\[\[[^\]]*\]\]', json.dumps(value, ensure_ascii=False)):
+        if not LINK.fullmatch(odd):
+            errors.append(f'{where}: cannot read the link {odd}')
+
+
+# Life stories (content/people/stories) and the links in event and dynasty pages.
+STORY_FIELDS = ['id', 'name', 'tagline', 'summary', 'story', 'legacy', 'howWeKnow', 'sources']
+stories_dir = os.path.join(ROOT, 'content/people/stories')
+story_files = sorted(f for f in os.listdir(stories_dir) if f.endswith('.json')) if os.path.isdir(stories_dir) else []
+for fn in story_files:
+    where = f'people/stories/{fn}'
+    st = load(f'content/people/stories/{fn}')
+    for field in STORY_FIELDS:
+        if not st.get(field):
+            errors.append(f'{where}: missing "{field}"')
+    if st.get('id') != fn[:-5]:
+        errors.append(f'{where}: id is {st.get("id")!r}')
+    for rid in st.get('related', []):
+        if rid not in person_ids:
+            errors.append(f'{where}: "related" names unknown person {rid!r}')
+    for pid in st.get('places', []):
+        if pid not in places:
+            errors.append(f'{where}: unknown place {pid!r}')
+    for h in st.get('howWeKnow', []):
+        if h.get('label') not in LABELS:
+            errors.append(f'{where}: howWeKnow label {h.get("label")!r} is not one of {sorted(LABELS)}')
+    for s in st.get('sources', []):
+        if not str(s.get('url', '')).startswith('https://'):
+            errors.append(f'{where}: source without an https link: {s.get("title")!r}')
+    if st.get('sources') and all('wikipedia.org' in s.get('url', '') for s in st['sources']):
+        errors.append(f'{where}: every source is Wikipedia (add a book, inscription, report, museum or university page)')
+    check_links(st, where)
+    for lang in LANGS:
+        path = f'content/i18n/{lang}/people/{fn}'
+        if not os.path.exists(os.path.join(ROOT, path)):
+            continue
+        tr = load(path)
+        if [len(x.get('text', [])) for x in tr.get('story', [])] != [len(x['text']) for x in st['story']]:
+            errors.append(f'{path}: the story must have the same parts and paragraphs as English')
+        for key in ('legacy', 'howWeKnow'):
+            if key in tr and len(tr[key]) != len(st.get(key, [])):
+                errors.append(f'{path}: "{key}" has {len(tr[key])} items, English has {len(st.get(key, []))}')
+        check_links(tr, path)
+for e in ev_index:
+    if e.get('written'):
+        check_links(load(f"content/events/{e['id']}.json"), f"events/{e['id']}.json")
+        for lang in e.get('translated', []):
+            check_links(load(f"content/i18n/{lang}/events/{e['id']}.json"), f"i18n/{lang}/events/{e['id']}.json")
+for did in dynasty_ids:
+    check_links(load(f'content/dynasties/{did}.json'), f'dynasties/{did}.json')
+    for lang in LANGS:
+        if os.path.exists(os.path.join(ROOT, f'content/i18n/{lang}/dynasties/{did}.json')):
+            check_links(load(f'content/i18n/{lang}/dynasties/{did}.json'), f'i18n/{lang}/dynasties/{did}.json')
+for lang in LANGS:
+    n_people = sum(1 for fn in story_files if os.path.exists(os.path.join(ROOT, f'content/i18n/{lang}/people/{fn}')))
+    n_dyn = sum(1 for did in dynasty_ids if os.path.exists(os.path.join(ROOT, f'content/i18n/{lang}/dynasties/{did}.json')))
+    if n_people < len(story_files) or n_dyn < len(dynasty_ids):
+        warnings.append(f'{lang}: {n_people} of {len(story_files)} life stories and {n_dyn} of {len(dynasty_ids)} dynasty pages are translated')
+print(f'{len(person_ids)} people ({len(story_files)} complete life stories), {len(dynasty_ids)} dynasty and group pages')
+
+# Pictures of people added by the maintainer (data/portraits.json).
+for pid, pic in load('data/portraits.json').get('portraits', {}).items():
+    where = f'portraits.json: {pid}'
+    if pid not in person_ids:
+        errors.append(f'{where}: no such person')
+    for field in ('src', 'credit', 'license', 'url'):
+        if not pic.get(field):
+            errors.append(f'{where}: missing "{field}"')
+    if pic.get('src') and not pic['src'].startswith('https://') and not os.path.exists(os.path.join(ROOT, pic['src'])):
+        errors.append(f'{where}: file {pic["src"]} is missing')
+
 pages_done = 0
 for cid in index:
     ch = load(f'content/chapters/{cid}.json')
@@ -442,6 +537,10 @@ for cid in index:
                 if kind == 'fs':
                     if target not in FS_IDS:
                         errors.append(f'{where}: unknown freedom struggle page {target!r}')
+                    continue
+                if kind == 'dynasty':
+                    if target not in dynasty_ids:
+                        errors.append(f'{where}: unknown dynasty page {target!r}')
                     continue
                 path = os.path.join(ROOT, 'content/events', f'{target}.json')
                 if not os.path.exists(path):

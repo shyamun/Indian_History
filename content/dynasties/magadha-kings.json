@@ -1,0 +1,140 @@
+{
+ "id": "magadha-kings",
+ "kind": "dynasty",
+ "name": "The first kings of Magadha",
+ "names": {
+  "hi": "मगध के पहले राजवंश",
+  "kn": "ಮಗಧದ ಮೊದಲ ರಾಜವಂಶಗಳು",
+  "ta": "மகதத்தின் முதல் வம்சங்கள்",
+  "te": "మగధ తొలి రాజవంశాలు",
+  "ml": "മഗധയിലെ ആദ്യ രാജവംശങ്ങൾ"
+ },
+ "from": -544,
+ "to": -322,
+ "approx": true,
+ "tagline": "Haryankas, Shishunagas and Nandas: two centuries that made one kingdom the master of the Ganga",
+ "taglineTr": {
+  "hi": "हर्यंक, शिशुनाग और नंद: दो सदियाँ जिन्होंने एक राज्य को गंगा का स्वामी बनाया",
+  "kn": "ಹರ್ಯಂಕರು, ಶಿಶುನಾಗರು, ನಂದರು: ಒಂದು ರಾಜ್ಯವನ್ನು ಗಂಗೆಯ ಒಡೆಯನನ್ನಾಗಿಸಿದ ಎರಡು ಶತಮಾನಗಳು",
+  "ta": "ஹரியங்கர், சிசுநாகர், நந்தர்: ஓர் அரசைக் கங்கையின் தலைவனாக்கிய இரு நூற்றாண்டுகள்",
+  "te": "హర్యంకులు, శిశునాగులు, నందులు: ఒక రాజ్యాన్ని గంగకు అధిపతిని చేసిన రెండు శతాబ్దాలు",
+  "ml": "ഹര്യങ്കർ, ശിശുനാഗർ, നന്ദർ: ഒരു രാജ്യത്തെ ഗംഗയുടെ അധിപരാക്കിയ രണ്ടു നൂറ്റാണ്ടുകൾ"
+ },
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "place": "rajgir",
+ "emblem": "elephant",
+ "rows": [
+  "Nanda empire"
+ ],
+ "focus": {
+  "year": -322,
+  "zoom": 5.0
+ },
+ "summary": "Around 600 BCE sixteen big states shared north India. Two hundred and fifty years later one was left. Magadha, in southern Bihar, had iron ore, elephants, good rice land and the rivers. Its kings came from three families, few of them died in bed, and each left the kingdom larger than before.",
+ "story": [
+  {
+   "heading": "Why Magadha?",
+   "when": "6th century BCE",
+   "text": [
+    "Old Brahmin books call its people unclean, outside the good land of sacrifices. That may have helped: there was less in the way of a hard, practical king. The hills around Rajagriha gave iron and a natural fortress; the forests gave war elephants; the Ganga, Son and Gandak gave toll roads of water. Read [[event:mahajanapadas|about the sixteen states]]."
+   ]
+  },
+  {
+   "heading": "Fathers and sons",
+   "when": "5th century BCE",
+   "text": [
+    "The Haryanka kings mixed marriage and war: brides from Kosala and Vaishali, then the conquest of Anga with its river port. They listened to the Buddha and Mahavira and gave them parks. Buddhist writers say that four of them in a row gained the throne by killing their fathers, until the people of the city had enough and put a minister, Shishunaga, in their place.",
+    "A fifteen-year war against the Vajjis of Vaishali, a league without a king, decided whether clan assemblies or monarchs would rule the plain. Magadha won by sowing quarrels, and by two new machines: a catapult and a chariot with a swinging mace."
+   ]
+  },
+  {
+   "heading": "The Nandas: money and soldiers",
+   "when": "c. 345–322 BCE",
+   "text": [
+    "The last family was said to descend from a barber. It broke the old warrior clans, dug canals, perhaps as far as Kalinga, and counted everything: taxes were laid even on skins, gums and stones. Greek writers heard of 200,000 foot soldiers, 20,000 horsemen and 3,000 elephants, and Alexander's men, tired and far from home, refused to go on and meet them."
+   ]
+  }
+ ],
+ "legacy": [
+  "They had built the machine: a capital at the meeting of rivers, a treasury, a standing army, weights and punch-marked coins. The [[dynasty:mauryas|Mauryas]] had only to take the driver's seat. Read [[event:chandragupta-takes-magadha|how they did]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Punch-marked silver coins and the walls of Rajgir."
+  },
+  {
+   "label": "tradition",
+   "text": "Buddhist, Jain and Puranic lists, which disagree on names, order and length of reigns."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "bimbisara",
+   "name": "Bimbisara",
+   "when": "c. 6th–5th century BCE",
+   "note": "Built the kingdom by marriage and one war"
+  },
+  {
+   "p": "ajatashatru",
+   "name": "Ajatashatru",
+   "when": "5th century BCE",
+   "note": "Broke the Vajji league; fortified Pataligrama"
+  },
+  {
+   "name": "Udayin",
+   "when": "5th century BCE",
+   "note": "Moved the capital to Pataliputra"
+  },
+  {
+   "name": "Shishunaga",
+   "when": "c. 4th century BCE",
+   "note": "Took Avanti, Magadha's old rival"
+  },
+  {
+   "name": "Mahapadma Nanda",
+   "when": "c. 345 BCE",
+   "note": "First of the Nandas, said to be of low birth"
+  },
+  {
+   "p": "dhana-nanda",
+   "name": "Dhana Nanda",
+   "when": "to c. 322 BCE",
+   "note": "The last Nanda, rich and disliked"
+  }
+ ],
+ "events": [
+  "mahajanapadas",
+  "buddha-and-mahavira",
+  "chandragupta-takes-magadha"
+ ],
+ "chapters": [
+  "ch00",
+  "ch01"
+ ],
+ "related": [
+  "vedic-clans",
+  "mauryas",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Magadha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Magadha",
+   "unverified": true
+  },
+  {
+   "title": "Nanda Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nanda_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

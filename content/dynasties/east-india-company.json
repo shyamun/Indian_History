@@ -1,0 +1,202 @@
+{
+ "id": "east-india-company",
+ "kind": "group",
+ "name": "The English East India Company",
+ "names": {
+  "hi": "अंग्रेज़ी ईस्ट इंडिया कंपनी",
+  "kn": "ಇಂಗ್ಲಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿ",
+  "ta": "ஆங்கிலேயக் கிழக்கிந்திய நிறுவனம்",
+  "te": "ఇంగ్లీషు ఈస్టిండియా కంపెనీ",
+  "ml": "ഇംഗ്ലീഷ് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനി"
+ },
+ "from": 1600,
+ "to": 1858,
+ "tagline": "A firm with shareholders that ended up owning an empire",
+ "taglineTr": {
+  "hi": "शेयरधारकों की एक कंपनी, जो अंत में एक साम्राज्य की मालिक बन बैठी",
+  "kn": "ಷೇರುದಾರರ ಒಂದು ಕಂಪನಿ, ಕೊನೆಗೆ ಸಾಮ್ರಾಜ್ಯದ ಒಡೆಯನಾಯಿತು",
+  "ta": "பங்குதாரர்களின் ஒரு நிறுவனம், கடைசியில் ஒரு பேரரசின் உரிமையாளரானது",
+  "te": "వాటాదారుల ఒక సంస్థ, చివరికి ఒక సామ్రాజ్యానికి యజమాని అయింది",
+  "ml": "ഓഹരിയുടമകളുടെ ഒരു കമ്പനി, ഒടുവിൽ ഒരു സാമ്രാജ്യത്തിന്റെ ഉടമയായി"
+ },
+ "regions": [
+  "east",
+  "ganga",
+  "south",
+  "west",
+  "deccan",
+  "central",
+  "northwest"
+ ],
+ "place": "calcutta",
+ "emblem": "lion",
+ "rows": [
+  "East India Company"
+ ],
+ "focus": {
+  "year": 1805,
+  "zoom": 4.2
+ },
+ "summary": "In 1600 some London merchants got a paper from their queen that let them trade with the East. By 1818 their company taxed, judged and policed most of India with an army twice the size of Britain's. It answered to its shareholders and, only slowly, to Parliament.",
+ "story": [
+  {
+   "heading": "Guests",
+   "when": "1600–1757",
+   "text": [
+    "The first Englishmen stood in line at the [[dynasty:mughals|Mughal]] court with gifts. They got leave to trade at Surat, and later land at Madras, Bombay and Calcutta, which they walled and filled with weavers, brokers and clerks. They paid for cloth with silver from America. When they tried force in 1686 Aurangzeb's men beat them, and they had to beg pardon."
+   ]
+  },
+  {
+   "heading": "Takers of Bengal",
+   "when": "1757–1793",
+   "text": [
+    "[[event:battle-of-plassey|Plassey]] in 1757 was won with bribes as much as with guns. In 1765 the emperor gave them the right to collect Bengal's taxes, and from then on Bengal paid for its own exports. In the famine of 1770 perhaps a third of its people died while the tax was collected almost in full. \"Nabobs\" came home so rich that Parliament began to ask questions."
+   ]
+  },
+  {
+   "heading": "How a company conquers",
+   "text": [
+    "Its soldiers were Indians, paid on time; by 1805 there were some 260,000 of them. Indian bankers lent it money because it paid its debts. It offered princes \"protection\": troops, whom the prince had to pay and could not command. If he fell behind with the money, it took land. One by one [[dynasty:mysore|Mysore]], the [[dynasty:marathas|Marathas]], Sindh and the Punjab fell, and Awadh was taken without a war."
+   ]
+  },
+  {
+   "heading": "What it did to the country",
+   "text": [
+    "It made the collectors of land tax into landlords in Bengal; in the south and west it taxed each farmer, high and in cash. From about 1815 machine-made cloth from Lancashire came in almost free of duty and ruined many weavers. It grew opium in Bihar to sell in China. It also mapped the land, founded colleges, read Sanskrit and Persian and, pushed by Indian and English reformers, banned sati."
+   ]
+  },
+  {
+   "heading": "Wound up",
+   "when": "1857–1874",
+   "text": [
+    "In 1857 its own sepoys rose. Read [[event:revolt-of-1857|the revolt]]. The Crown took over in 1858; the shareholders went on drawing their dividend, out of Indian taxes, until 1874."
+   ]
+  }
+ ],
+ "legacy": [
+  "Its three cities are still among India's biggest. \"Loot\" is a Hindi word that English learned in those years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The company's own archive, kilometres of it, in London and Indian cities."
+  },
+  {
+   "label": "debated",
+   "text": "Whether it conquered by plan or was pulled on by its men on the spot, and how much it harmed Indian industry."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "robert-clive",
+   "name": "Robert Clive",
+   "when": "Bengal, 1757–1767",
+   "note": "Plassey and the Diwani"
+  },
+  {
+   "name": "Warren Hastings",
+   "when": "1772–1785",
+   "note": "First governor-general; tried in London"
+  },
+  {
+   "name": "Lord Cornwallis",
+   "when": "1786–1793",
+   "note": "Fixed Bengal's land tax; barred Indians from high office"
+  },
+  {
+   "p": "richard-wellesley",
+   "name": "Richard Wellesley",
+   "when": "1798–1805",
+   "note": "Mysore, Marathas, treaties of \"protection\""
+  },
+  {
+   "p": "lord-hastings",
+   "name": "Lord Hastings",
+   "when": "1813–1823",
+   "note": "End of the Maratha wars"
+  },
+  {
+   "p": "lord-william-bentinck",
+   "name": "William Bentinck",
+   "when": "1828–1835",
+   "note": "Ban on sati; English schools"
+  },
+  {
+   "p": "lord-dalhousie",
+   "name": "Lord Dalhousie",
+   "when": "1848–1856",
+   "note": "Punjab, Awadh, railways, telegraph"
+  },
+  {
+   "p": "lord-canning",
+   "name": "Lord Canning",
+   "when": "1856–1858",
+   "note": "The revolt; last of the line"
+  }
+ ],
+ "members": [
+  "elizabeth-i",
+  "sir-thomas-smythe",
+  "william-hawkins",
+  "sir-thomas-roe",
+  "hector-munro",
+  "arthur-wellesley",
+  "henry-oxenden",
+  "sir-charles-napier",
+  "lord-ellenborough",
+  "henry-lawrence",
+  "james-outram",
+  "david-scott",
+  "william-sleeman",
+  "james-prinsep",
+  "siraj-ud-daulah",
+  "jagat-seth-mahtab-rai"
+ ],
+ "events": [
+  "east-india-company-chartered",
+  "battle-of-plassey",
+  "battle-of-buxar",
+  "fall-of-srirangapatna",
+  "end-of-the-maratha-wars",
+  "treaty-of-yandabo",
+  "conquest-of-sindh",
+  "annexation-of-punjab",
+  "annexation-of-awadh",
+  "revolt-of-1857"
+ ],
+ "chapters": [
+  "ch08",
+  "ch09",
+  "ch10"
+ ],
+ "related": [
+  "british-raj",
+  "mughals",
+  "nawabs-and-nizams",
+  "marathas",
+  "mysore",
+  "european-companies"
+ ],
+ "sources": [
+  {
+   "title": "East India Company (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/East_India_Company",
+   "unverified": true
+  },
+  {
+   "title": "P. J. Marshall, Bengal: The British Bridgehead (The New Cambridge History of India, Cambridge University Press, 1987)",
+   "url": "https://openlibrary.org/search?q=Bengal+The+British+Bridgehead+Marshall",
+   "unverified": true
+  },
+  {
+   "title": "William Dalrymple, The Anarchy: The Relentless Rise of the East India Company (Bloomsbury, 2019)",
+   "url": "https://openlibrary.org/search?q=The+Anarchy+Relentless+Rise+of+the+East+India+Company+Dalrymple",
+   "unverified": true
+  },
+  {
+   "title": "Philip J. Stern, The Company-State (Oxford University Press, 2011)",
+   "url": "https://openlibrary.org/search?q=The+Company-State+Stern",
+   "unverified": true
+  }
+ ]
+}

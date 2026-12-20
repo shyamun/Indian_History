@@ -1,0 +1,154 @@
+{
+ "id": "dravidian-movement",
+ "kind": "group",
+ "name": "The Dravidian movement",
+ "names": {
+  "hi": "द्रविड़ आंदोलन",
+  "kn": "ದ್ರಾವಿಡ ಚಳವಳಿ",
+  "ta": "திராவிட இயக்கம்",
+  "te": "ద్రావిడ ఉద్యమం",
+  "ml": "ദ്രാവിഡ പ്രസ്ഥാനം"
+ },
+ "from": 1916,
+ "to": 2026,
+ "tagline": "Self-respect, Tamil pride and sixty years of government in Madras",
+ "taglineTr": {
+  "hi": "आत्मसम्मान, तमिल गर्व और मद्रास में साठ साल की सरकार",
+  "kn": "ಸ್ವಾಭಿಮಾನ, ತಮಿಳು ಹೆಮ್ಮೆ ಮತ್ತು ಮದ್ರಾಸಿನಲ್ಲಿ ಅರವತ್ತು ವರ್ಷಗಳ ಆಡಳಿತ",
+  "ta": "சுயமரியாதை, தமிழ்ப் பெருமை, சென்னையில் அறுபது ஆண்டுக்கால ஆட்சி",
+  "te": "ఆత్మగౌరవం, తమిళ గర్వం, మద్రాసులో అరవై ఏళ్ల పాలన",
+  "ml": "ആത്മാഭിമാനം, തമിഴ് അഭിമാനം, മദ്രാസിൽ അറുപതു വർഷത്തെ ഭരണം"
+ },
+ "regions": [
+  "south"
+ ],
+ "place": "madras",
+ "emblem": "people",
+ "focus": {
+  "year": 1950,
+  "zoom": 5.6
+ },
+ "summary": "In Madras of 1912 Brahmins were three in a hundred of the people and held most of the government posts open to Indians. The movement that rose against this joined caste, language and region in one idea: that the south was a Dravidian land with a civilisation of its own. It has shaped Tamil Nadu ever since.",
+ "story": [
+  {
+   "heading": "Justice",
+   "when": "1916–1937",
+   "text": [
+    "Doctors, lawyers and landlords of other castes published [[fs:non-brahmin-manifesto|a manifesto]] and formed the Justice Party. It ruled Madras in the 1920s, reserved posts by community and gave women the vote in 1921. Scholars had meanwhile shown that Tamil, Telugu, Kannada and Malayalam are a family of their own and had found again the poems of [[dynasty:tamil-kings|the Sangam age]]."
+   ]
+  },
+  {
+   "heading": "Self-respect",
+   "when": "1925–1949",
+   "text": [
+    "[[person:e-v-ramasamy|Periyar]] took the idea to the villages: no god, no priest, no caste, and equal rights for wives. Read [[fs:self-respect-movement|about it]]. When Hindi was made a school subject in 1937, [[fs:anti-hindi-agitation-1937|thousands protested]] and two young men died in prison. He asked for a separate Dravida Nadu and called 15 August 1947 a day of mourning."
+   ]
+  },
+  {
+   "heading": "From the stage to power",
+   "when": "1949–1967",
+   "text": [
+    "His gifted pupil Annadurai broke away in 1949. His party, the DMK, talked through theatre, newspapers and films. In 1962 he gave up the demand for a separate country. When Hindi was to replace English in January 1965, students filled the streets, some burned themselves and police fired; dozens or hundreds died. Delhi promised to keep English as long as any state wanted it. In 1967 the DMK swept the Congress out of Madras. Two years later the state became Tamil Nadu."
+   ]
+  },
+  {
+   "heading": "Two parties and a star",
+   "when": "1972–2026",
+   "text": [
+    "[[person:m-g-ramachandran|M. G. Ramachandran]], hero of the poor on the screen, split the party. From then on the two, DMK and AIADMK, took turns, with free lunches for every school child, 69 per cent reservation, hospitals and industry, and with corruption cases, giant cut-outs and leaders treated like gods. The state became one of the richest and healthiest in India. In May 2026 voters chose a new party led by another film star, Vijay, the first time since 1967 that neither of the two formed the government. Read [[event:state-elections-2026|about 2026]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "India keeps two official languages at the centre, and no state can be made to take a third. That compromise was won in Madras."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Party papers, speeches, films and government records."
+  },
+  {
+   "label": "debated",
+   "text": "Whether it ended caste rule or moved power to middle castes; Dalits often say the second."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "T. M. Nair",
+   "when": "1916–1919",
+   "note": "Doctor; a founder of the Justice Party"
+  },
+  {
+   "name": "P. Theagaraya Chetty",
+   "when": "1916–1925",
+   "note": "Founder of the Justice Party; declined to be chief minister"
+  },
+  {
+   "p": "e-v-ramasamy",
+   "name": "E. V. Ramasamy (Periyar)",
+   "when": "1925–1973",
+   "note": "Self-Respect Movement; Dravidar Kazhagam"
+  },
+  {
+   "name": "C. N. Annadurai",
+   "when": "1949–1969",
+   "note": "Founder of the DMK; chief minister 1967"
+  },
+  {
+   "name": "M. Karunanidhi",
+   "when": "1969–2018",
+   "note": "Writer; five times chief minister"
+  },
+  {
+   "p": "m-g-ramachandran",
+   "name": "M. G. Ramachandran",
+   "when": "1972–1987",
+   "note": "Film star; founder of the ADMK"
+  },
+  {
+   "name": "J. Jayalalithaa",
+   "when": "1991–2016",
+   "note": "Film star; \"Amma\""
+  },
+  {
+   "name": "M. K. Stalin",
+   "when": "2021–2026",
+   "note": "Chief minister"
+  }
+ ],
+ "events": [
+  "states-reorganisation"
+ ],
+ "chapters": [
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "dalit-movement",
+  "reformers",
+  "congress",
+  "tamil-kings"
+ ],
+ "sources": [
+  {
+   "title": "Dravidian movement (Wikipedia: Dravidian parties)",
+   "url": "https://en.wikipedia.org/wiki/Dravidian_parties",
+   "unverified": true
+  },
+  {
+   "title": "V. Geetha and S. V. Rajadurai, Towards a Non-Brahmin Millennium: From Iyothee Thass to Periyar (Samya, 1998)",
+   "url": "https://openlibrary.org/search?q=Towards+a+Non-Brahmin+Millennium+Geetha+Rajadurai",
+   "unverified": true
+  },
+  {
+   "title": "Robert L. Hardgrave, The Dravidian Movement (Popular Prakashan, 1965)",
+   "url": "https://openlibrary.org/search?q=The+Dravidian+Movement+Hardgrave",
+   "unverified": true
+  },
+  {
+   "title": "India's 2026 State Elections: Upsets in Tamil Nadu and West Bengal (Institute of South Asian Studies, National University of Singapore)",
+   "url": "https://www.isas.nus.edu.sg/papers/indias-2026-state-elections-upsets-in-tamil-nadu-and-west-bengal/",
+   "unverified": true
+  }
+ ]
+}

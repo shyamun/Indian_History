@@ -1,0 +1,72 @@
+{
+ "id": "karikala-chola",
+ "name": "Karikala Chola",
+ "tagline": "The early Chola king of the Sangam poems who tamed the Kaveri",
+ "life": "c. 1st–2nd century CE",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "puhar",
+  "thanjavur"
+ ],
+ "summary": "Karikala is the first Chola whose deeds we can see, through the eyes of Tamil poets. They sing of a prince who escaped a burning prison, beat the Pandyas and Cheras together at Venni and made the harbour of Puhar rich. Later ages gave him the credit for the great dam on the Kaveri.",
+ "story": [
+  {
+   "heading": "The man with the burnt leg",
+   "when": "c. 1st–2nd century CE",
+   "text": [
+    "His name is usually explained as \"the man with the charred leg\". The story goes that rivals locked him up as a boy and set fire to the prison, and that he climbed out burnt but alive. Others read the name as \"death to elephants\". The poem Pattinappalai compares him to a tiger cub that grew up in a cage and broke out when its strength was full."
+   ]
+  },
+  {
+   "heading": "The battle of Venni",
+   "when": "c. 2nd century CE",
+   "text": [
+    "At Venni near Thanjavur he met the Pandya and Chera kings with eleven smaller chiefs, and won. The Chera king, wounded in the back, was so ashamed that he sat down facing north and starved himself to death. A woman poet of Venni, Venni Kuyattiyar, wrote to the winner that the loser who died for honour was perhaps the better man. That a poet could say so to a king tells us much about the [[dynasty:tamil-kings|early Tamil courts]]."
+   ]
+  },
+  {
+   "heading": "Puhar and the river",
+   "when": "c. 2nd century CE",
+   "text": [
+    "Pattinappalai, written in his praise by Kadiyalur Uruttirangannanar, walks through Puhar at the mouth of the Kaveri: horses that came by sea, sacks of pepper, gems from the north, food from Ceylon, goods stamped with the Chola tiger by customs men who never slept, foreigners of many tongues living side by side.",
+    "He is said to have cleared forests, dug tanks and raised the banks of the Kaveri. The Kallanai or Grand Anicut near Tiruchirappalli, a dam of unshaped stones that still works, is traditionally his, though the records that say so are many centuries later."
+   ]
+  }
+ ],
+ "legacy": [
+  "When the Cholas rose again in the ninth century they put Karikala at the head of their family tree. Chola land grants a thousand years after him tell how he made captives carry earth for the river banks."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Sangam poems, and finds of Roman coins and pottery on the Tamil coast that fit the trade they describe."
+  },
+  {
+   "label": "tradition",
+   "text": "The escape from fire, the dam and a march to the Himalaya, all told or enlarged in later texts."
+  }
+ ],
+ "related": [
+  "vijayalaya-chola",
+  "rajaraja-i"
+ ],
+ "sources": [
+  {
+   "title": "Karikala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Karikala",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras, 1935; second edition 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Ramanujan, Poems of Love and War (Columbia University Press, 1985)",
+   "url": "https://openlibrary.org/search?q=Poems+of+Love+and+War+Ramanujan",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "mughals",
+ "kind": "dynasty",
+ "name": "The Mughals",
+ "names": {
+  "hi": "मुग़ल वंश",
+  "kn": "ಮೊಘಲರು",
+  "ta": "முகலாயர்கள்",
+  "te": "మొఘలులు",
+  "ml": "മുഗളർ"
+ },
+ "from": 1526,
+ "to": 1857,
+ "tagline": "Six great emperors, eleven faded ones, and the shape of modern north India",
+ "taglineTr": {
+  "hi": "छह महान सम्राट, ग्यारह फीके, और आज के उत्तर भारत की शक्ल",
+  "kn": "ಆರು ಮಹಾನ್ ಚಕ್ರವರ್ತಿಗಳು, ಹನ್ನೊಂದು ಮಂಕಾದವರು, ಇಂದಿನ ಉತ್ತರ ಭಾರತದ ರೂಪ",
+  "ta": "ஆறு பெரும் பேரரசர்கள், மங்கிய பதினொருவர், இன்றைய வட இந்தியாவின் வடிவம்",
+  "te": "ఆరుగురు గొప్ప చక్రవర్తులు, పదకొండు మంది మసకబారినవారు, నేటి ఉత్తర భారతపు రూపం",
+  "ml": "ആറു മഹാചക്രവർത്തിമാർ, മങ്ങിപ്പോയ പതിനൊന്നു പേർ, ഇന്നത്തെ ഉത്തരേന്ത്യയുടെ രൂപം"
+ },
+ "regions": [
+  "ganga",
+  "northwest",
+  "west",
+  "central",
+  "east",
+  "deccan",
+  "himalaya"
+ ],
+ "place": "agra",
+ "emblem": "dome",
+ "rows": [
+  "Mughal empire (Babur, Humayun)",
+  "Mughal empire",
+  "Mughal Kashmir",
+  "Mughal Bengal",
+  "Mughal Gujarat",
+  "Mughal Malwa",
+  "Mughal Deccan"
+ ],
+ "focus": {
+  "year": 1690,
+  "zoom": 4.0
+ },
+ "summary": "A family from Central Asia came with guns in 1526, learned Hindi lullabies within two generations and ruled more and more of India until 1707. After that the emperors shrank while the idea of the empire stayed so strong that rebels, Marathas and even the British ruled in their name.",
+ "story": [
+  {
+   "heading": "A family business",
+   "text": [
+    "They called themselves Gurkani, after Timur; Mughal, Mongol, was what others said. They had no rule that the eldest son inherits. \"Throne or coffin\", said the princes, and fought it out. It made for able emperors and for terrible wars between brothers. Women of the house, Gulbadan, Nur Jahan, Jahanara, wrote, traded, owned ships and gave advice; Nur Jahan's name stood on coins."
+   ]
+  },
+  {
+   "heading": "The machine",
+   "when": "1556–1707",
+   "text": [
+    "Every officer had a rank, a mansab, with a number of horsemen to keep, and was paid by the revenue of a piece of land, changed every few years. Iranians, Turks, Afghans, Indian Muslims, [[dynasty:rajputs|Rajputs]] and later Marathas sat in the same hall. Land was measured, and the tax, a third or more of the crop, was paid mostly in cash. Around 1600 a hundred million or more people lived under them, perhaps a sixth of the human race, and Indian cloth dressed half the world, against silver from America."
+   ]
+  },
+  {
+   "heading": "Garden, book and dome",
+   "text": [
+    "They planned gardens with four running streams, as in paradise. Painters from Iran and from Gujarat worked on one page together. Persian was the language of office, and camp talk in the bazaars became Urdu. Emperors asked yogis, Jains and Jesuits to explain themselves, or, like Aurangzeb, asked the scholars of law."
+   ]
+  },
+  {
+   "heading": "The long evening",
+   "when": "1707–1857",
+   "text": [
+    "Read [[event:death-of-aurangzeb|what came after Aurangzeb]]. Seven emperors in fifty years were made, blinded or killed by their ministers. [[event:nadir-shah-sacks-delhi|Nadir Shah]] carried off the Peacock Throne in 1739. Governors became [[dynasty:nawabs-and-nizams|nawabs and nizams]]. After 1803 the emperor was a pensioner of the [[dynasty:east-india-company|East India Company]]. Yet in 1857 the soldiers who rose went first of all to him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Food, dress, manners, law words, land records, carpets and the skyline of Delhi, Agra and Lahore come from them. Whether they count as Indian rulers or foreign ones is a question of politics today; all emperors after Humayun were born in India, most of them of Indian mothers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Memoirs and court histories, millions of documents, paintings, coins, buildings and European travellers."
+  },
+  {
+   "label": "debated",
+   "text": "Why the empire declined: religious policy, the Deccan war, too few lands for too many nobles, or the rise of rich regions that no longer needed Delhi."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "babur",
+   "name": "Babur",
+   "when": "1526–1530",
+   "note": "Won Panipat"
+  },
+  {
+   "p": "humayun",
+   "name": "Humayun",
+   "when": "1530–1540, 1555–1556",
+   "note": "Lost India and won it back"
+  },
+  {
+   "p": "akbar",
+   "name": "Akbar",
+   "when": "1556–1605",
+   "note": "Made the empire"
+  },
+  {
+   "p": "jahangir",
+   "name": "Jahangir",
+   "when": "1605–1627",
+   "note": "Painter's eye, and a powerful wife"
+  },
+  {
+   "name": "Nur Jahan",
+   "when": "1611–1627",
+   "note": "Jahangir's empress, the power behind him"
+  },
+  {
+   "p": "shah-jahan",
+   "name": "Shah Jahan",
+   "when": "1628–1658",
+   "note": "Built the Taj Mahal"
+  },
+  {
+   "name": "Dara Shikoh",
+   "when": "1615–1659",
+   "note": "Scholar prince who lost the war of the brothers"
+  },
+  {
+   "p": "aurangzeb",
+   "name": "Aurangzeb",
+   "when": "1658–1707",
+   "note": "Largest extent, endless war"
+  },
+  {
+   "p": "bahadur-shah-i",
+   "name": "Bahadur Shah I",
+   "when": "1707–1712",
+   "note": "Old man in a hurry"
+  },
+  {
+   "p": "muhammad-shah",
+   "name": "Muhammad Shah",
+   "when": "1719–1748",
+   "note": "King when Nadir Shah came"
+  },
+  {
+   "p": "shah-alam-ii",
+   "name": "Shah Alam II",
+   "when": "1759–1806",
+   "note": "Gave the company Bengal's revenue"
+  },
+  {
+   "p": "bahadur-shah-zafar",
+   "name": "Bahadur Shah Zafar",
+   "when": "1837–1857",
+   "note": "Poet; exiled after 1857"
+  }
+ ],
+ "members": [
+  "kamran-mirza",
+  "gulbadan-begum",
+  "bairam-khan",
+  "man-singh",
+  "mumtaz-mahal",
+  "ustad-ahmad-lahori",
+  "amanat-khan",
+  "mir-jumla",
+  "azam-shah",
+  "abd-al-qadir-badauni"
+ ],
+ "events": [
+  "first-battle-of-panipat",
+  "sher-shah-suri",
+  "second-battle-of-panipat",
+  "battle-of-haldighati",
+  "taj-mahal",
+  "battle-of-saraighat",
+  "death-of-aurangzeb",
+  "nadir-shah-sacks-delhi",
+  "battle-of-buxar",
+  "revolt-of-1857"
+ ],
+ "chapters": [
+  "ch08",
+  "ch09",
+  "ch10"
+ ],
+ "related": [
+  "delhi-sultans",
+  "rajputs",
+  "marathas",
+  "sikhs",
+  "deccan-sultans",
+  "nawabs-and-nizams",
+  "ahoms"
+ ],
+ "sources": [
+  {
+   "title": "Mughal Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mughal_Empire",
+   "unverified": true
+  },
+  {
+   "title": "John F. Richards, The Mughal Empire (The New Cambridge History of India, Cambridge University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Mughal+Empire+Richards",
+   "unverified": true
+  },
+  {
+   "title": "Irfan Habib, The Agrarian System of Mughal India (Asia Publishing House, 1963; revised 1999)",
+   "url": "https://openlibrary.org/search?q=The+Agrarian+System+of+Mughal+India+Habib",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, India in the Persianate Age, 1000–1765 (Allen Lane, 2019)",
+   "url": "https://openlibrary.org/search?q=India+in+the+Persianate+Age+Eaton",
+   "unverified": true
+  }
+ ]
+}

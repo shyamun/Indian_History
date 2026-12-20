@@ -1,0 +1,187 @@
+{
+ "id": "kings-of-nepal",
+ "kind": "dynasty",
+ "name": "The kings of Nepal",
+ "names": {
+  "hi": "नेपाल के राजा",
+  "kn": "ನೇಪಾಳದ ಅರಸರು",
+  "ta": "நேபாள மன்னர்கள்",
+  "te": "నేపాల్ రాజులు",
+  "ml": "നേപ്പാളിലെ രാജാക്കന്മാർ"
+ },
+ "from": 400,
+ "to": 2008,
+ "approx": true,
+ "tagline": "Licchavis, Mallas and Shahs: from valley cities to a Himalayan state",
+ "taglineTr": {
+  "hi": "लिच्छवि, मल्ल और शाह: घाटी के नगरों से हिमालयी राज्य तक",
+  "kn": "ಲಿಚ್ಛವಿಗಳು, ಮಲ್ಲರು, ಶಾಹರು: ಕಣಿವೆಯ ನಗರಗಳಿಂದ ಹಿಮಾಲಯದ ರಾಜ್ಯದವರೆಗೆ",
+  "ta": "லிச்சவிகள், மல்லர்கள், ஷாக்கள்: பள்ளத்தாக்கு நகரங்களிலிருந்து இமய அரசு வரை",
+  "te": "లిచ్ఛవులు, మల్లులు, షాలు: లోయ నగరాల నుంచి హిమాలయ రాజ్యం వరకు",
+  "ml": "ലിച്ഛവികൾ, മല്ലർ, ഷാമാർ: താഴ്‌വരയിലെ നഗരങ്ങളിൽനിന്ന് ഹിമാലയരാജ്യത്തിലേക്ക്"
+ },
+ "regions": [
+  "himalaya"
+ ],
+ "place": "kathmandu",
+ "emblem": "swords",
+ "rows": [
+  "Licchavi kings (Nepal)",
+  "Thakuri kings (Nepal)",
+  "Malla kings (Nepal)",
+  "Kingdom of Nepal (Shah dynasty)"
+ ],
+ "focus": {
+  "year": 1800,
+  "zoom": 5.8
+ },
+ "summary": "For most of its history \"Nepal\" meant one green valley on the road between India and Tibet, with three rival cities. A hill king from Gorkha made it the name of a whole country in 1768. His family wore the crown for 240 years, for a century of them without power.",
+ "story": [
+  {
+   "heading": "A valley of inscriptions",
+   "when": "c. 400–1200",
+   "text": [
+    "The Licchavis, who said they came from the old republic of Vaishali, left Sanskrit inscriptions from 464 on. Their kings lived at peace with two religions: Pashupatinath for Shiva, Swayambhu and Boudha for the Buddha. Chinese envoys admired a seven-storey palace. Indian monks, and later artists, passed through to Tibet."
+   ]
+  },
+  {
+   "heading": "Mallas: three cities, one goddess",
+   "when": "1201–1769",
+   "text": [
+    "After a great earthquake in 1255 that killed a third of the people, and raids from Bengal and the west, Jayasthiti Malla put order into the valley, with sixty-four occupational castes for Hindus and Buddhists alike. Yaksha Malla's sons divided it into Kathmandu, Patan and Bhaktapur. They competed in palaces, bronze windows and bathing tanks, and minted the silver money of Tibet. The squares that visitors see today come from this rivalry. All three houses worshipped Taleju; she still lives in Kathmandu in the form of a small girl, the Kumari."
+   ]
+  },
+  {
+   "heading": "The Gorkha kings",
+   "when": "1743–1846",
+   "text": [
+    "[[person:prithvi-narayan-shah|Prithvi Narayan Shah]] took twenty-five years. Read [[event:gorkha-conquest-of-kathmandu|the conquest of the valley]]. His heirs pushed east to Sikkim and west to the Sutlej until they met the British. The war of 1814–16 cost Nepal a third of its land; the British were so impressed that they have recruited Gurkhas ever since."
+   ]
+  },
+  {
+   "heading": "Kings in a golden cage",
+   "when": "1846–1951",
+   "text": [
+    "In one night of 1846 Jung Bahadur had the leading nobles killed, and his family, the Ranas, held the office of prime minister by inheritance. Kings reigned in name. The country was never colonised, and it was kept poor, closed and unlettered. In 1950 King Tribhuvan drove with his family into the Indian embassy, and the Ranas fell."
+   ]
+  },
+  {
+   "heading": "The last act",
+   "when": "1951–2008",
+   "text": [
+    "Kings tried democracy, took it back in 1960 and lost control again in 1990. Villages that had gained nothing joined a Maoist war in 1996; some 17,000 people died. On 1 June 2001 King Birendra, the queen and seven of their family were shot at a dinner in the palace, according to the inquiry by the crown prince, who also died. Birendra's brother Gyanendra took all power into his hands in 2005 and lost everything. Read [[event:nepal-becomes-a-republic|the end of the monarchy]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Seven groups of monuments in the Kathmandu valley are World Heritage. Royalist marches still take place, though [[event:nepal-uprising-2025|the young people who brought down a government in 2025]] asked for honest rulers, not for a king."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Licchavi inscriptions, chronicles, Tibetan and Chinese reports and modern archives."
+  },
+  {
+   "label": "debated",
+   "text": "Many Nepalis do not believe the official account of the palace killings."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Manadeva",
+   "when": "c. 464–505",
+   "note": "First dated king"
+  },
+  {
+   "name": "Amshuvarman",
+   "when": "c. 605–621",
+   "note": "Minister who became king; trade with Tibet"
+  },
+  {
+   "name": "Jayasthiti Malla",
+   "when": "1382–1395",
+   "note": "Order of castes and laws"
+  },
+  {
+   "name": "Yaksha Malla",
+   "when": "1428–1482",
+   "note": "Last king of the undivided valley"
+  },
+  {
+   "p": "jaya-prakash-malla",
+   "name": "Jaya Prakash Malla",
+   "when": "1735–1768",
+   "note": "Last king of Kathmandu"
+  },
+  {
+   "p": "ranajit-malla",
+   "name": "Ranajit Malla",
+   "when": "1722–1769",
+   "note": "Last king of Bhaktapur"
+  },
+  {
+   "p": "prithvi-narayan-shah",
+   "name": "Prithvi Narayan Shah",
+   "when": "1743–1775",
+   "note": "Made Nepal one country"
+  },
+  {
+   "name": "King Tribhuvan",
+   "when": "1911–1955",
+   "note": "Fled to India and ended Rana rule"
+  },
+  {
+   "name": "King Mahendra",
+   "when": "1955–1972",
+   "note": "Banned parties in 1960"
+  },
+  {
+   "name": "King Birendra",
+   "when": "1972–2001",
+   "note": "Gave way to democracy in 1990; killed in the palace"
+  },
+  {
+   "p": "gyanendra-shah",
+   "name": "Gyanendra",
+   "when": "2001–2008",
+   "note": "The last"
+  }
+ ],
+ "members": [
+  "kalu-pande",
+  "father-giuseppe-of-rovato"
+ ],
+ "events": [
+  "gorkha-conquest-of-kathmandu",
+  "nepal-becomes-a-republic"
+ ],
+ "chapters": [
+  "ch03",
+  "ch07",
+  "ch09",
+  "ch10",
+  "ch12"
+ ],
+ "related": [
+  "guptas",
+  "sangha",
+  "east-india-company"
+ ],
+ "sources": [
+  {
+   "title": "Shah dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shah_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "John Whelpton, A History of Nepal (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Nepal+Whelpton",
+   "unverified": true
+  },
+  {
+   "title": "Kathmandu Valley (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/121/",
+   "unverified": true
+  }
+ ]
+}

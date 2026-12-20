@@ -1,0 +1,196 @@
+{
+ "id": "travellers",
+ "kind": "group",
+ "name": "The travellers",
+ "names": {
+  "hi": "यात्री",
+  "kn": "ಪ್ರವಾಸಿಗರು",
+  "ta": "பயணிகள்",
+  "te": "యాత్రికులు",
+  "ml": "സഞ്ചാരികൾ"
+ },
+ "from": -515,
+ "to": 1680,
+ "approx": true,
+ "tagline": "Guests from Greece, China, Persia, Morocco and Venice, through whose eyes we see old India",
+ "taglineTr": {
+  "hi": "यूनान, चीन, फ़ारस, मोरक्को और वेनिस के मेहमान, जिनकी आँखों से हम पुराना भारत देखते हैं",
+  "kn": "ಗ್ರೀಸ್, ಚೀನಾ, ಪರ್ಷಿಯಾ, ಮೊರಾಕೊ, ವೆನಿಸ್‌ನ ಅತಿಥಿಗಳು: ಅವರ ಕಣ್ಣಿನಿಂದಲೇ ನಾವು ಹಳೆಯ ಭಾರತವನ್ನು ಕಾಣುತ್ತೇವೆ",
+  "ta": "கிரேக்கம், சீனம், பாரசீகம், மொராக்கோ, வெனிஸ் விருந்தினர்கள்: அவர்கள் கண்களால்தான் பழைய இந்தியாவைக் காண்கிறோம்",
+  "te": "గ్రీసు, చైనా, పర్షియా, మొరాకో, వెనిస్ అతిథులు: వారి కళ్లతోనే పాత భారతాన్ని చూస్తున్నాం",
+  "ml": "ഗ്രീസ്, ചൈന, പേർഷ്യ, മൊറോക്കോ, വെനീസ് എന്നിവിടങ്ങളിലെ അതിഥികൾ: അവരുടെ കണ്ണിലൂടെ നാം പഴയ ഇന്ത്യയെ കാണുന്നു"
+ },
+ "regions": [
+  "northwest",
+  "ganga",
+  "south",
+  "west"
+ ],
+ "emblem": "lamp",
+ "focus": {
+  "year": 637,
+  "zoom": 3.8
+ },
+ "summary": "Old Indian writers rarely described ordinary things: what bread cost, how a bed was made, what a king looked like in the morning. Strangers did. Half of what we know about daily life before 1700 comes from a few dozen curious men who had travelled very far.",
+ "story": [
+  {
+   "heading": "Wonder and gossip",
+   "text": [
+    "The Greeks came first. [[person:megasthenes|Megasthenes]] lived at the Mauryan court, described its palisade and its inspectors, and also reported gold-digging ants and men with feet turned backwards. He said there were seven classes and no slaves, and scholars have argued about both ever since."
+   ]
+  },
+  {
+   "heading": "Pilgrims with notebooks",
+   "text": [
+    "Chinese monks came for books. They counted monasteries and monks, measured distances and noted miracles with the same care. Without [[person:xuanzang|Xuanzang]] nobody could have found the sites of the Buddha's life again; Alexander Cunningham, in the nineteenth century, dug with his book in hand. Read [[event:faxian-in-india|Faxian's journey]] and [[event:xuanzang-in-india|Xuanzang's]]."
+   ]
+  },
+  {
+   "heading": "The scholar",
+   "when": "c. 1030",
+   "text": [
+    "[[person:al-biruni|Al-Biruni]] came in the train of an army that he disliked. He asked Brahmins for their books and wrote what they thought in their own terms, without mockery. He complains, like many guests after him, that Hindus think no country is like theirs."
+   ]
+  },
+  {
+   "heading": "Judges, merchants, ambassadors",
+   "text": [
+    "Ibn Battuta of Morocco counted the gifts and the corpses at the gate of [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]]. Domingo Paes, a horse dealer, watched [[person:krishnadevaraya|Krishnadevaraya]] oil himself and wrestle before sunrise. François Bernier, a French doctor, sent home an account of [[person:aurangzeb|Aurangzeb]]'s war with his brothers, and a theory of \"oriental despotism\" that did harm for two centuries.",
+    "Women travelled too, but seldom published. [[person:gulbadan-begum|Gulbadan Begum]], Babur's daughter, led a party of ladies to Mecca and was away for seven years."
+   ]
+  }
+ ],
+ "legacy": [
+  "Read them, but ask each time: what did they come for, whom did they talk to, and whom did they want to please at home?"
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Their own books, most of them known through later copies; Megasthenes only through quotations."
+  },
+  {
+   "label": "debated",
+   "text": "What each of them saw himself and what he heard or copied. Marco Polo's and Ibn Battuta's routes have gaps."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "scylax-of-caryanda",
+   "name": "Scylax",
+   "when": "c. 515 BCE",
+   "note": "Greek captain in Persian service; sailed down the Indus"
+  },
+  {
+   "p": "megasthenes",
+   "name": "Megasthenes",
+   "when": "c. 300 BCE",
+   "note": "Greek envoy at Pataliputra"
+  },
+  {
+   "p": "faxian",
+   "name": "Faxian",
+   "when": "399–414 CE",
+   "note": "Walked from China at over sixty"
+  },
+  {
+   "p": "xuanzang",
+   "name": "Xuanzang",
+   "when": "629–645",
+   "note": "Studied at Nalanda; took home 657 books"
+  },
+  {
+   "p": "yijing",
+   "name": "Yijing",
+   "when": "671–695",
+   "note": "Came by sea; notes on monks' daily life"
+  },
+  {
+   "p": "al-biruni",
+   "name": "Al-Biruni",
+   "when": "c. 1017–1030",
+   "note": "Learned Sanskrit; the best book of all"
+  },
+  {
+   "name": "Marco Polo",
+   "when": "c. 1292",
+   "note": "Pearls and horses of the Tamil coast"
+  },
+  {
+   "name": "Ibn Battuta",
+   "when": "1333–1342",
+   "note": "Judge at Delhi"
+  },
+  {
+   "name": "Abdur Razzaq",
+   "when": "1443",
+   "note": "Persian envoy; Vijayanagara under Devaraya II"
+  },
+  {
+   "name": "Domingo Paes",
+   "when": "c. 1520",
+   "note": "Portuguese horse dealer; Vijayanagara in its glory"
+  },
+  {
+   "p": "sir-thomas-roe",
+   "name": "Thomas Roe",
+   "when": "1615–1619",
+   "note": "Jahangir's drinking companion"
+  },
+  {
+   "p": "jean-baptiste-tavernier",
+   "name": "Jean-Baptiste Tavernier",
+   "when": "1638–1668",
+   "note": "Jeweller; saw the Peacock Throne"
+  }
+ ],
+ "members": [
+  "deimachus",
+  "daozheng",
+  "huijing",
+  "huili",
+  "william-hawkins",
+  "gulbadan-begum"
+ ],
+ "events": [
+  "faxian-in-india",
+  "xuanzang-in-india",
+  "vasco-da-gama-at-calicut"
+ ],
+ "chapters": [
+  "ch00",
+  "ch01",
+  "ch03",
+  "ch04",
+  "ch06",
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "sangha",
+  "mauryas",
+  "mughals",
+  "vijayanagara"
+ ],
+ "sources": [
+  {
+   "title": "Travel in India before 1700: Indica (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indica_(Megasthenes)",
+   "unverified": true
+  },
+  {
+   "title": "Samuel Beal (translator), Si-Yu-Ki: Buddhist Records of the Western World, 2 volumes (Trübner, 1884)",
+   "url": "https://openlibrary.org/search?q=Si-Yu-Ki+Buddhist+Records+of+the+Western+World+Beal",
+   "unverified": true
+  },
+  {
+   "title": "Edward C. Sachau (translator), Alberuni's India (Trübner, 1888)",
+   "url": "https://openlibrary.org/search?q=Alberuni%27s+India+Sachau",
+   "unverified": true
+  },
+  {
+   "title": "H. A. R. Gibb (translator), The Travels of Ibn Battuta, A.D. 1325–1354, volume III (Hakluyt Society, 1971)",
+   "url": "https://openlibrary.org/search?q=The+Travels+of+Ibn+Battuta+Gibb",
+   "unverified": true
+  }
+ ]
+}

@@ -27,7 +27,9 @@
     <nav class="topnav" aria-label="Main" data-i18n-aria="ui.nav.label">
       <a href="#/map" data-view="map" data-i18n="ui.nav.map">Map</a>
       <a href="#/chapters" data-view="chapters" data-i18n="ui.nav.chapters">Chapters</a>
-      <a href="#/events" data-view="events" data-i18n="ui.nav.eventsLong">Specific events</a>
+      <a href="#/events" data-view="events"><span class="nav-long" data-i18n="ui.nav.eventsLong">Specific events</span><span class="nav-short" data-i18n="ui.nav.events">Events</span></a>
+      <a href="#/people" data-view="people" data-i18n="ui.nav.people">People</a>
+      <a href="#/dynasties" data-view="dynasties"><span class="nav-long" data-i18n="ui.nav.dynastiesLong">Dynasties &amp; groups</span><span class="nav-short" data-i18n="ui.nav.dynasties">Dynasties</span></a>
       <a href="#/timeline" data-view="timeline" data-i18n="ui.nav.timeline">Timeline</a>
       <a href="#/about" data-view="about" data-i18n="ui.nav.about">About</a>
     </nav>
@@ -134,6 +136,9 @@
     <!-- People: #/people and #/person/<id> -->
     <section class="view view-person" id="view-person" data-view="person" hidden></section>
 
+    <!-- Dynasties and groups: #/dynasties and #/dynasty/<id> -->
+    <section class="view view-dynasty" id="view-dynasty" data-view="dynasty" hidden></section>
+
     <section class="view view-timeline" id="view-timeline" data-view="timeline" hidden></section>
 
     <!-- About -->
@@ -152,6 +157,14 @@
     <a href="#/events" data-view="events">
       <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 3v3M12 18v3M5 12H3M21 12h-2"/><circle cx="12" cy="12" r="6"/><path d="M12 9v3l2 2"/></svg>
       <span data-i18n="ui.nav.events">Events</span>
+    </a>
+    <a href="#/people" data-view="people">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-4 2.700-6.500 6.500-6.500s6.500 2.500 6.500 6.500M15.500 5a3.300 3.300 0 010 6.300M17.500 14c2.500.6 4 2.800 4 6"/></svg>
+      <span data-i18n="ui.nav.people">People</span>
+    </a>
+    <a href="#/dynasties" data-view="dynasties">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4 17L3 7l5 4 4-7 4 7 5-4-1 10zM5 20.500h14"/></svg>
+      <span data-i18n="ui.nav.dynasties">Dynasties</span>
     </a>
     <a href="#/timeline" data-view="timeline">
       <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/></svg>

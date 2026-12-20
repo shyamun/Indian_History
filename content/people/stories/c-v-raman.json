@@ -1,0 +1,77 @@
+{
+ "id": "c-v-raman",
+ "name": "C. V. Raman",
+ "tagline": "The physicist who found a new effect of light in Calcutta and won India's first Nobel Prize in science",
+ "life": "1888–1970",
+ "summary": "Chandrasekhara Venkata Raman was a brilliant student who, unable to go abroad, joined the government's finance service and did physics in his free time at a scientific society in Calcutta. He became a professor, and in 1928, with K. S. Krishnan, discovered that light scattered by a substance changes colour slightly in a way that reveals its molecules: the Raman effect. It won him the Nobel Prize in Physics in 1930, the first for an Asian in science. He later led the Indian Institute of Science and founded the Raman Research Institute in Bangalore.",
+ "story": [
+  {
+   "heading": "A student in a hurry",
+   "when": "1888–1907",
+   "text": [
+    "Raman was born in November 1888 at Thiruvanaikaval near Tiruchirappalli, and grew up in Visakhapatnam, where his father taught physics and mathematics. He finished school at eleven and his B.A. at Presidency College, Madras, at fifteen, first in his class. While still a student he published a paper on light in the Philosophical Magazine of London.",
+    "Doctors said he was not strong enough for the English climate, so he took the competitive examination for the Indian Finance Department instead, came first, and was posted to Calcutta in 1907 as an assistant accountant-general."
+   ]
+  },
+  {
+   "heading": "Physics after office hours",
+   "when": "1907–1917",
+   "text": [
+    "In Calcutta he found the Indian Association for the Cultivation of Science, founded in 1876 by the doctor Mahendralal Sircar, with a laboratory that was hardly used. Raman worked there in the early mornings and evenings, studying the vibrations of strings and the sound of Indian drums such as the mridangam and tabla, and explaining why they sound musical.",
+    "In 1917 the University of Calcutta offered him the new Palit chair of physics. He left a well-paid government post for a lower salary and became a full-time scientist, gathering students from across India."
+   ]
+  },
+  {
+   "heading": "The blue of the sea and the Raman effect",
+   "when": "1921–1930",
+   "text": [
+    "Sailing to Europe in 1921, he looked at the deep blue of the Mediterranean and doubted the accepted explanation that it only reflected the sky. On board he tested it with a small prism and showed that water itself scatters light. Back in Calcutta he and his students studied how light is scattered by liquids, gases and crystals.",
+    "On 28 February 1928 Raman and K. S. Krishnan saw clearly that when a beam of single-coloured light passes through a liquid, a small part of the scattered light comes out with a different colour, shifted by amounts that depend on the vibrations of the molecules. The discovery, made with simple apparatus, became a tool for studying matter. Raman was knighted in 1929 and received the Nobel Prize in Physics in 1930."
+   ]
+  },
+  {
+   "heading": "Bangalore",
+   "when": "1933–1970",
+   "text": [
+    "In 1933 he became the first Indian director of the Indian Institute of Science in Bangalore. His ambitious plans and sharp temper led to conflicts, and he gave up the directorship in 1937 but stayed as professor of physics. In 1934 he founded the Indian Academy of Sciences, and in 1948 the Raman Research Institute, where he worked on crystals, diamonds, colour and vision until his death in November 1970.",
+    "He was strongly against scientists serving the government and refused to be drawn into politics. Independent India awarded him the Bharat Ratna in 1954."
+   ]
+  }
+ ],
+ "legacy": [
+  "Raman showed that world-class science could be done in India, with Indian money and students, at a time when that was widely doubted. Raman spectroscopy is now used everywhere, from chemistry labs to the analysis of rocks on Mars. India celebrates 28 February, the day of the discovery, as National Science Day. His nephew Subrahmanyan Chandrasekhar won the Nobel Prize in Physics in 1983. See [[dynasty:scientists|the scientists of modern India]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His papers, including the 1928 report in Nature, the Nobel Foundation's records and lecture, and the archives of the institutions he led."
+  },
+  {
+   "label": "debated",
+   "text": "How much credit for the discovery belongs to K. S. Krishnan, and the quarrels of his years at the Indian Institute of Science."
+  }
+ ],
+ "related": [
+  "srinivasa-ramanujan",
+  "jagadish-chandra-bose",
+  "satyendra-nath-bose",
+  "meghnad-saha"
+ ],
+ "sources": [
+  {
+   "title": "C. V. Raman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/C._V._Raman",
+   "unverified": true
+  },
+  {
+   "title": "Sir Venkata Raman: Biographical (The Nobel Prize)",
+   "url": "https://www.nobelprize.org/prizes/physics/1930/raman/biographical/",
+   "unverified": true
+  },
+  {
+   "title": "G. Venkataraman, Journey into Light: Life and Science of C. V. Raman (Indian Academy of Sciences, 1988)",
+   "url": "https://openlibrary.org/search?q=Journey+into+Light+Raman+Venkataraman",
+   "unverified": true
+  }
+ ]
+}

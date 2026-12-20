@@ -1,0 +1,210 @@
+{
+ "id": "british-raj",
+ "kind": "group",
+ "name": "The British Raj",
+ "names": {
+  "hi": "ब्रिटिश राज",
+  "kn": "ಬ್ರಿಟಿಷ್ ರಾಜ್",
+  "ta": "பிரித்தானிய ஆட்சி",
+  "te": "బ్రిటిష్ రాజ్",
+  "ml": "ബ്രിട്ടീഷ് രാജ്"
+ },
+ "from": 1858,
+ "to": 1947,
+ "tagline": "Viceroys, civil servants and princes: how a thousand men governed 300 million",
+ "taglineTr": {
+  "hi": "वायसराय, अफ़सर और राजे-रजवाड़े: एक हज़ार लोगों ने तीस करोड़ पर राज कैसे किया",
+  "kn": "ವೈಸರಾಯ್‌ಗಳು, ಅಧಿಕಾರಿಗಳು, ರಾಜರು: ಸಾವಿರ ಮಂದಿ ಮೂವತ್ತು ಕೋಟಿ ಜನರನ್ನು ಆಳಿದ್ದು ಹೇಗೆ",
+  "ta": "வைசிராய்கள், அதிகாரிகள், சிற்றரசர்கள்: ஆயிரம் பேர் முப்பது கோடி மக்களை ஆண்டது எப்படி",
+  "te": "వైస్రాయ్‌లు, అధికారులు, సంస్థానాధీశులు: వెయ్యి మంది ముప్పై కోట్ల మందిని ఎలా పాలించారు",
+  "ml": "വൈസ്രോയിമാർ, ഉദ്യോഗസ്ഥർ, നാട്ടുരാജാക്കന്മാർ: ആയിരം പേർ മുപ്പതു കോടിയെ ഭരിച്ചതെങ്ങനെ"
+ },
+ "regions": [
+  "ganga",
+  "east",
+  "northeast",
+  "northwest",
+  "west",
+  "central",
+  "deccan",
+  "south",
+  "lanka"
+ ],
+ "place": "delhi",
+ "emblem": "crown",
+ "rows": [
+  "British Raj",
+  "British rule (Sindh, Punjab)",
+  "British rule (Assam)",
+  "British rule and princely states",
+  "Princely states under British rule",
+  "British rule (Bombay and Madras presidencies)",
+  "Madras Presidency",
+  "British Ceylon",
+  "British Burma"
+ ],
+ "focus": {
+  "year": 1911,
+  "zoom": 4.0
+ },
+ "summary": "After 1857 the British Crown ruled three-fifths of India directly and the rest through more than 560 princes. It did so with about a thousand senior officials, an army of Indian soldiers under British officers, and the cooperation of many Indians. When that cooperation ended, so did the Raj.",
+ "story": [
+  {
+   "heading": "After the revolt",
+   "when": "1858–1880",
+   "text": [
+    "[[event:crown-rule-begins|The queen's proclamation]] promised equal treatment and respect for religion. In practice fear and race stood between rulers and ruled: separate quarters, clubs with \"no Indians\", army units mixed so that no group could trust another. Princes and landlords who had stood by the British were now protected as \"natural leaders\"."
+   ]
+  },
+  {
+   "heading": "Rails, canals and famines",
+   "text": [
+    "By 1947 India had some 65,000 kilometres of railway, big canals in the Punjab, a post and law codes used to this day. Indians paid for all of it. The trains took wheat to the ports while people starved: in 1876–78 more than five million died, in the late 1890s millions more. The state spent far more on the army than on schools; in 1951 still fewer than one Indian in five could read.",
+    "Taxes paid for pensions and interest in London, the drain that [[person:dadabhai-naoroji|Dadabhai Naoroji]] added up. Income per head hardly grew in ninety years."
+   ]
+  },
+  {
+   "heading": "Counting and dividing",
+   "text": [
+    "Officials counted people by caste and religion and then treated them in those boxes. In 1909 Muslims got their own voters' lists. Seats for this group and that followed each reform, and politics grew around them."
+   ]
+  },
+  {
+   "heading": "Reform and jail",
+   "when": "1909–1939",
+   "text": [
+    "The acts of 1909, 1919 and 1935 gave Indians first advice, then some ministries, then provinces, each time later and less than asked. Beside them stood detention without trial, press laws and [[event:jallianwala-bagh|Amritsar]]. More than a million Indians served in each of the world wars."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "1940–1947",
+   "text": [
+    "[[event:quit-india|Quit India]], [[event:bengal-famine|the famine in Bengal]], a mutiny in the navy, and a bankrupt Britain left nothing to stay for. The last viceroy moved the date forward by ten months, and [[event:independence-and-partition|the line across Punjab and Bengal]] was drawn in five weeks."
+   ]
+  }
+ ],
+ "legacy": [
+  "Parliament, the courts, the civil service, cricket and English stayed. So did the borders, and the quarrels over them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government archives, censuses, newspapers, memoirs of both sides."
+  },
+  {
+   "label": "debated",
+   "text": "Railways and law against famine and drain: India's share of the world's output fell from about a quarter around 1700 to some four per cent in 1950. How much of this was British policy, and how much the growth of others, is argued over."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "queen-victoria",
+   "name": "Queen Victoria",
+   "when": "1858–1901",
+   "note": "Empress of India from 1877; never came"
+  },
+  {
+   "p": "lord-canning",
+   "name": "Lord Canning",
+   "when": "1858–1862",
+   "note": "First viceroy"
+  },
+  {
+   "name": "Lord Lytton",
+   "when": "1876–1880",
+   "note": "Great durbar in the middle of a famine"
+  },
+  {
+   "name": "Lord Ripon",
+   "when": "1880–1884",
+   "note": "Local councils; liked by Indians"
+  },
+  {
+   "p": "lord-curzon",
+   "name": "Lord Curzon",
+   "when": "1899–1905",
+   "note": "Saved monuments, divided Bengal"
+  },
+  {
+   "p": "lord-minto",
+   "name": "Lord Minto",
+   "when": "1905–1910",
+   "note": "Separate voters' lists for Muslims"
+  },
+  {
+   "name": "Lord Chelmsford",
+   "when": "1916–1921",
+   "note": "Rowlatt Act and Amritsar"
+  },
+  {
+   "p": "lord-irwin",
+   "name": "Lord Irwin",
+   "when": "1926–1931",
+   "note": "Talked with Gandhi"
+  },
+  {
+   "p": "lord-linlithgow",
+   "name": "Lord Linlithgow",
+   "when": "1936–1943",
+   "note": "Declared war for India without asking it"
+  },
+  {
+   "p": "lord-wavell",
+   "name": "Lord Wavell",
+   "when": "1943–1947",
+   "note": "Saw that it was over"
+  },
+  {
+   "p": "lord-mountbatten",
+   "name": "Lord Mountbatten",
+   "when": "1947",
+   "note": "Last viceroy; brought the date forward"
+  }
+ ],
+ "members": [
+  "lord-stanley",
+  "michael-o-dwyer",
+  "reginald-dyer",
+  "cyril-radcliffe",
+  "allan-octavian-hume",
+  "max-muller",
+  "john-marshall"
+ ],
+ "events": [
+  "crown-rule-begins",
+  "partition-of-bengal-and-swadeshi",
+  "jallianwala-bagh",
+  "bengal-famine",
+  "independence-and-partition"
+ ],
+ "chapters": [
+  "ch10",
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "east-india-company",
+  "congress",
+  "muslim-league",
+  "reformers",
+  "revolutionaries"
+ ],
+ "sources": [
+  {
+   "title": "British Raj (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/British_Raj",
+   "unverified": true
+  },
+  {
+   "title": "Barbara D. Metcalf and Thomas R. Metcalf, A Concise History of Modern India (Cambridge University Press, 2002)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+Modern+India+Metcalf",
+   "unverified": true
+  },
+  {
+   "title": "Sumit Sarkar, Modern India, 1885–1947 (Macmillan, 1983)",
+   "url": "https://openlibrary.org/search?q=Modern+India+1885-1947+Sumit+Sarkar",
+   "unverified": true
+  }
+ ]
+}

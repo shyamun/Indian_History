@@ -1,0 +1,73 @@
+{
+ "id": "jagadish-chandra-bose",
+ "name": "Jagadish Chandra Bose",
+ "tagline": "Physicist who sent radio waves across a room in Calcutta in the 1890s and then studied how plants respond",
+ "life": "1858–1937",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta",
+  "dhaka"
+ ],
+ "summary": "Jagadish Chandra Bose was one of the first scientists anywhere to work with very short radio waves, and built detectors that were among the first semiconductor devices. He would not patent his radio work for profit. Later he turned to plants, measuring their growth and their responses with instruments he designed, and in 1917 founded the Bose Institute in Calcutta.",
+ "story": [
+  {
+   "heading": "Village school and Cambridge",
+   "when": "1858–1885",
+   "text": [
+    "He was born on 30 November 1858 at Mymensingh in eastern Bengal. His father, a magistrate, sent him to the village school so that he would know the children of farmers and fishermen and their language. He studied at St Xavier's in Calcutta and then natural science at Cambridge. In 1885 he became professor of physics at Presidency College, Calcutta. Offered two-thirds of an English professor's salary, he refused to take any pay at all for three years, until the college gave him the full amount."
+   ]
+  },
+  {
+   "heading": "Invisible light",
+   "when": "1894–1900",
+   "text": [
+    "In a small room with no proper laboratory he made waves only a few millimetres long and showed that they could be reflected, bent and polarised like light. In public demonstrations in Calcutta, the story goes, his waves passed through walls to ring a bell. He built a detector from a crystal of galena, which he patented in the United States in 1904, one of the first devices of its kind. He showed his work at the Royal Institution in London in 1897. Unlike Marconi he did not seek to profit from radio, and others built on what he had shown."
+   ]
+  },
+  {
+   "heading": "The life of plants",
+   "when": "1900–1937",
+   "text": [
+    "He went on to study how metals, and then plants, respond to stimuli. His crescograph could magnify a plant's growth ten thousand times. He argued that plants have something like a nervous system; some colleagues found his claims exaggerated, and much of this work was later set aside, though plant signalling is studied again today. He was knighted in 1917 and opened the Bose Institute that year. A friend of [[person:rabindranath-tagore|Tagore]], he also wrote one of the first science-fiction stories in Bengali. He died at Giridih on 23 November 1937."
+   ]
+  }
+ ],
+ "legacy": [
+  "In 2012 the IEEE, the world's largest body of engineers, put up a plaque in Kolkata for his work on millimetre waves, the band used today by radar, satellites and fast mobile networks. The Bose Institute still works on plants and biology."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His papers in the Proceedings of the Royal Society and other journals, his patent, his books, and letters with Tagore and others."
+  },
+  {
+   "label": "debated",
+   "text": "How far his plant experiments supported his idea of plant feeling; and how much credit he deserves in the early history of radio."
+  }
+ ],
+ "related": [
+  "rabindranath-tagore",
+  "c-v-raman",
+  "satyendra-nath-bose",
+  "vivekananda"
+ ],
+ "sources": [
+  {
+   "title": "Jagadish Chandra Bose (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+   "unverified": true
+  },
+  {
+   "title": "Patrick Geddes, The Life and Work of Sir Jagadis C. Bose (Longmans, 1920)",
+   "url": "https://openlibrary.org/search?q=Geddes+Life+and+Work+of+Sir+Jagadis+C+Bose",
+   "unverified": true
+  },
+  {
+   "title": "Milestones: First Millimeter-wave Communication Experiments by J. C. Bose, 1894–96 (IEEE, Engineering and Technology History Wiki)",
+   "url": "https://ethw.org/Milestones:First_Millimeter-wave_Communication_Experiments_by_J.C._Bose,_1894-96",
+   "unverified": true
+  }
+ ]
+}

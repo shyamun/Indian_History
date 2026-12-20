@@ -1,0 +1,87 @@
+{
+ "id": "srinivasa-ramanujan",
+ "name": "Srinivasa Ramanujan",
+ "tagline": "The self-taught mathematician from Kumbakonam whose notebooks still keep mathematicians busy",
+ "life": "1887–1920",
+ "summary": "Srinivasa Ramanujan grew up in a poor family in Tamil Nadu, failed his college exams because he studied nothing but mathematics, and worked as a clerk in the Madras Port Trust. In 1913 he wrote to the Cambridge mathematician G. H. Hardy, who brought him to England. In five years he produced work on numbers, series and functions that made him a Fellow of the Royal Society at thirty. He fell ill, returned to India and died at thirty-two, leaving notebooks of results that mathematicians are still proving.",
+ "story": [
+  {
+   "heading": "A boy and a book",
+   "when": "1887–1907",
+   "text": [
+    "Ramanujan was born in December 1887 at Erode and grew up in Kumbakonam, where his father was a clerk in a cloth shop and his mother sang at the temple. He was a top student, and at about fifteen he found a copy of G. S. Carr's Synopsis of Elementary Results in Pure Mathematics, a dry list of thousands of formulas without proofs. He worked through them all and went on to find results of his own.",
+    "He won a scholarship to the Government College at Kumbakonam, but he neglected every subject except mathematics and lost it. He tried again at Pachaiyappa's College in Madras and failed again. For several years he worked alone and in poverty, filling notebooks with formulas."
+   ]
+  },
+  {
+   "heading": "Clerk at the port",
+   "when": "1909–1913",
+   "text": [
+    "In 1909 he married Janaki, then a girl of about ten, as was common at the time; she joined him some years later. He looked for work and for patrons, carrying his notebooks from office to office. The founder of the Indian Mathematical Society, V. Ramaswamy Aiyer, and the collector R. Ramachandra Rao helped him, and in 1912 he got a post as a clerk in the Madras Port Trust, whose officers, Indian and British, encouraged him. He published his first papers in the journal of the Indian Mathematical Society."
+   ]
+  },
+  {
+   "heading": "The letter to Hardy",
+   "when": "1913–1914",
+   "text": [
+    "In January 1913 he wrote to G. H. Hardy at Trinity College, Cambridge, enclosing about 120 theorems without proofs. Hardy at first thought he might be a crank, then decided that formulas of that kind \"must be true, because, if they were not true, no one would have had the imagination to invent them\". He arranged a scholarship from the University of Madras and invited Ramanujan to Cambridge.",
+    "As a strict Brahmin, Ramanujan was unwilling to cross the sea. His mother is said to have dreamed that the goddess Namagiri gave permission, and he sailed in March 1914."
+   ]
+  },
+  {
+   "heading": "Cambridge",
+   "when": "1914–1919",
+   "text": [
+    "Hardy and his colleague J. E. Littlewood found that he knew almost nothing of the proofs and methods that every student learned, yet saw results no one else could. They worked together for five years. With Hardy he found a formula for the partition numbers, the number of ways a whole number can be written as a sum, and he wrote on highly composite numbers, on mock theta functions and on series for pi that are still used in computers.",
+    "He found the English food, cold and war-time shortages very hard; as a vegetarian he cooked for himself. In 1917 he fell seriously ill, perhaps with tuberculosis or, as later doctors suggested, a liver infection. In 1918 he was elected a Fellow of the Royal Society, the second Indian after the engineer Ardaseer Cursetjee, and a Fellow of Trinity College."
+   ]
+  },
+  {
+   "heading": "Return and death",
+   "when": "1919–1920",
+   "text": [
+    "He came back to India in 1919, already very ill, and continued to work in bed in Madras and Kumbakonam. He died in April 1920 at thirty-two. Among his papers was a \"lost notebook\" of his last year, found in a Cambridge library in 1976."
+   ]
+  }
+ ],
+ "legacy": [
+  "Ramanujan's work opened whole fields, and his formulas have found uses he could not have imagined, in physics and computing. Hardy said that the one romantic incident of his own life was his meeting with Ramanujan. India celebrates his birthday, 22 December, as National Mathematics Day. He belongs to the long line of Indian mathematicians told in [[dynasty:mathematicians|the astronomers and mathematicians]] and to the [[dynasty:scientists|scientists of modern India]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His notebooks, letters and published papers, Hardy's writings about him, and the records of Cambridge and the Madras Port Trust."
+  },
+  {
+   "label": "tradition",
+   "text": "The goddess Namagiri giving him formulas in dreams, a story he and his family told."
+  },
+  {
+   "label": "debated",
+   "text": "The cause of his illness and death, and how he arrived at results without proofs."
+  }
+ ],
+ "related": [
+  "c-v-raman",
+  "jagadish-chandra-bose",
+  "satyendra-nath-bose",
+  "meghnad-saha"
+ ],
+ "sources": [
+  {
+   "title": "Srinivasa Ramanujan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+   "unverified": true
+  },
+  {
+   "title": "Robert Kanigel, The Man Who Knew Infinity: A Life of the Genius Ramanujan (Scribner, 1991)",
+   "url": "https://openlibrary.org/search?q=Man+Who+Knew+Infinity+Kanigel",
+   "unverified": true
+  },
+  {
+   "title": "G. H. Hardy, Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work (1940)",
+   "url": "https://openlibrary.org/search?q=Ramanujan+Twelve+Lectures+Hardy",
+   "unverified": true
+  }
+ ]
+}

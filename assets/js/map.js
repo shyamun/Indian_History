@@ -3,7 +3,7 @@
 // decides which labels fit: the turning-point place first, then kingdoms by size,
 // then other place names, then mountains, seas and passes.
 /* global maplibregl */
-import { allPlaces, connection, eventsNear, peopleAtPlace, place, polityName, territoryFileFor } from './data.js';
+import { allPlaces, connection, dynastyPageOnMap, eventsNear, peopleAtPlace, place, polityName, territoryFileFor } from './data.js';
 import { eventTitle, fmtYear, getLang, localText, personName, pick, placeLabel, placeToday, plainText, t } from './i18n.js';
 import { PALETTE, esc, fetchJSON, wikiUrl } from './util.js';
 
@@ -438,10 +438,12 @@ function showTerritoryPopup(e) {
   const blocks = items.map((p) => {
     const where = `${t('ui.report.types.map')} · ${p.n} · ${fmtYear(currentYear)}`;
     const link = p.w ? `<a class="chip-btn" href="${wikiUrl(p.w)}" target="_blank" rel="noopener">${esc(t('ui.map.wikipedia'))}</a>` : '';
+    const page = dynastyPageOnMap(p.n, currentYear);
+    const story = page ? `<a class="chip-btn strong" href="#/dynasty/${page.id}">${esc(t('ui.dynasty.read'))}</a>` : '';
     return `
       <h3${p.k === 'b' ? ' class="tier-b"' : ''}>${esc(polityName(p.n, lang))}</h3>
       <p>${esc(t('ui.map.shapeYears', { from: fmtYear(p.f), to: fmtYear(p.t) }))}</p>${p.k === 'b' ? connectionHtml(p) : ''}
-      <div class="actions">${link}
+      <div class="actions">${story}${link}
         <button type="button" class="chip-btn" data-report="map" data-where="${esc(where)}">${esc(t('ui.map.reportShape'))}</button>
       </div>`;
   }).join('<hr>');

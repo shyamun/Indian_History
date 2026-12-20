@@ -4019,6 +4019,46 @@
    }
   },
   {
+   "id": "naxalite-insurgency",
+   "chapter": "ch12",
+   "y": 1967,
+   "when": "1967–2026",
+   "title": "A rising at Naxalbari begins a long Maoist war.",
+   "place": "naxalbari",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "east",
+    "deccan",
+    "central",
+    "ganga"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नक्सलवादी युद्ध, नक्सलबाड़ी से 2026 तक"
+    },
+    "kn": {
+     "title": "ನಕ್ಸಲ್ ಯುದ್ಧ, ನಕ್ಸಲ್‌ಬಾರಿಯಿಂದ 2026ರವರೆಗೆ"
+    },
+    "ta": {
+     "title": "நக்சல்பாரியிலிருந்து 2026 வரை நக்சலைட் போர்"
+    },
+    "te": {
+     "title": "నక్సలైట్ యుద్ధం, నక్సల్‌బరీ నుండి 2026 వరకు"
+    },
+    "ml": {
+     "title": "നക്സലൈറ്റ് യുദ്ധം, നക്സൽബാരി മുതൽ 2026 വരെ"
+    }
+   }
+  },
+  {
    "id": "bangladesh-liberation-war",
    "chapter": "ch12",
    "y": 1971,
@@ -4145,6 +4185,159 @@
    }
   },
   {
+   "id": "violence-of-1984",
+   "chapter": "ch12",
+   "y": 1984,
+   "when": "June–November 1984",
+   "title": "The army storms the Golden Temple, Indira Gandhi is killed, and thousands of Sikhs are murdered.",
+   "place": "amritsar",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "northwest",
+    "ganga"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पंजाब और 1984 की हत्याएँ"
+    },
+    "kn": {
+     "title": "ಪಂಜಾಬ್ ಮತ್ತು 1984ರ ಹತ್ಯೆಗಳು"
+    },
+    "ta": {
+     "title": "பஞ்சாபும் 1984 படுகொலைகளும்"
+    },
+    "te": {
+     "title": "పంజాబ్, 1984 హత్యలు"
+    },
+    "ml": {
+     "title": "പഞ്ചാബും 1984-ലെ കൊലപാതകങ്ങളും"
+    }
+   }
+  },
+  {
+   "id": "bhopal-gas-disaster",
+   "chapter": "ch12",
+   "y": 1984,
+   "when": "2–3 December 1984",
+   "title": "Poison gas from a pesticide factory kills thousands in Bhopal.",
+   "place": "bhopal",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "central"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भोपाल गैस त्रासदी"
+    },
+    "kn": {
+     "title": "ಭೋಪಾಲ್ ಅನಿಲ ದುರಂತ"
+    },
+    "ta": {
+     "title": "போபால் விஷவாயுப் பேரழிவு"
+    },
+    "te": {
+     "title": "భోపాల్ గ్యాస్ దుర్ఘటన"
+    },
+    "ml": {
+     "title": "ഭോപ്പാൽ വാതകദുരന്തം"
+    }
+   }
+  },
+  {
+   "id": "kashmir-1990",
+   "chapter": "ch12",
+   "y": 1990,
+   "when": "1987–2004",
+   "title": "An armed revolt begins in Kashmir, and most Kashmiri Pandits flee.",
+   "place": "srinagar",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "northwest"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "कश्मीर में उग्रवाद और पंडितों का पलायन"
+    },
+    "kn": {
+     "title": "ಕಾಶ್ಮೀರದಲ್ಲಿ ದಂಗೆ ಮತ್ತು ಪಂಡಿತರ ಪಲಾಯನ"
+    },
+    "ta": {
+     "title": "காஷ்மீர் கிளர்ச்சியும் பண்டிட்டுகளின் வெளியேற்றமும்"
+    },
+    "te": {
+     "title": "కాశ్మీర్‌లో తిరుగుబాటు, పండిట్ల వలస"
+    },
+    "ml": {
+     "title": "കശ്മീരിലെ കലാപവും പണ്ഡിറ്റുകളുടെ പലായനവും"
+    }
+   }
+  },
+  {
+   "id": "mandal-commission",
+   "chapter": "ch12",
+   "y": 1990,
+   "when": "7 August 1990",
+   "title": "The government reserves jobs for the backward classes, and politics changes.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "deccan",
+    "south"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "मंडल: नौकरियाँ, जाति और नई राजनीति"
+    },
+    "kn": {
+     "title": "ಮಂಡಲ್: ಉದ್ಯೋಗಗಳು, ಜಾತಿ ಮತ್ತು ಹೊಸ ರಾಜಕೀಯ"
+    },
+    "ta": {
+     "title": "மண்டல்: வேலைகள், சாதி, புதிய அரசியல்"
+    },
+    "te": {
+     "title": "మండల్: ఉద్యోగాలు, కులం, కొత్త రాజకీయాలు"
+    },
+    "ml": {
+     "title": "മണ്ഡൽ: ജോലികളും ജാതിയും പുതിയ രാഷ്ട്രീയവും"
+    }
+   }
+  },
+  {
    "id": "economic-reforms-1991",
    "chapter": "ch12",
    "y": 1991,
@@ -4181,6 +4374,45 @@
     },
     "ml": {
      "title": "1991-ലെ ഇന്ത്യയുടെ സാമ്പത്തിക പരിഷ്കാരങ്ങൾ"
+    }
+   }
+  },
+  {
+   "id": "ayodhya",
+   "chapter": "ch12",
+   "y": 1992,
+   "when": "1949–2024",
+   "title": "A crowd tears down the Babri mosque at Ayodhya.",
+   "place": "ayodhya",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "deccan"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अयोध्या: मस्जिद और मंदिर"
+    },
+    "kn": {
+     "title": "ಅಯೋಧ್ಯೆ: ಮಸೀದಿ ಮತ್ತು ದೇವಾಲಯ"
+    },
+    "ta": {
+     "title": "அயோத்தி: மசூதியும் கோயிலும்"
+    },
+    "te": {
+     "title": "అయోధ్య: మసీదు, ఆలయం"
+    },
+    "ml": {
+     "title": "അയോധ്യ: പള്ളിയും ക്ഷേത്രവും"
     }
    }
   },
@@ -4264,6 +4496,123 @@
    }
   },
   {
+   "id": "gujarat-2002",
+   "chapter": "ch12",
+   "y": 2002,
+   "when": "February–May 2002",
+   "title": "A train burns at Godhra, and more than a thousand people are killed in Gujarat.",
+   "place": "godhra",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "west"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "गोधरा और 2002 की गुजरात हिंसा"
+    },
+    "kn": {
+     "title": "ಗೋಧ್ರಾ ಮತ್ತು 2002ರ ಗುಜರಾತ್ ಹಿಂಸೆ"
+    },
+    "ta": {
+     "title": "கோத்ராவும் 2002 குஜராத் வன்முறையும்"
+    },
+    "te": {
+     "title": "గోధ్రా, 2002 గుజరాత్ హింస"
+    },
+    "ml": {
+     "title": "ഗോധ്രയും 2002-ലെ ഗുജറാത്ത് അക്രമവും"
+    }
+   }
+  },
+  {
+   "id": "indian-ocean-tsunami",
+   "chapter": "ch12",
+   "y": 2004,
+   "when": "26 December 2004",
+   "title": "A tsunami strikes the coasts of the Indian Ocean.",
+   "place": "nagapattinam",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "south",
+    "lanka",
+    "seasia"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "हिंद महासागर की सुनामी"
+    },
+    "kn": {
+     "title": "ಹಿಂದೂ ಮಹಾಸಾಗರದ ಸುನಾಮಿ"
+    },
+    "ta": {
+     "title": "இந்தியப் பெருங்கடல் சுனாமி"
+    },
+    "te": {
+     "title": "హిందూ మహాసముద్ర సునామీ"
+    },
+    "ml": {
+     "title": "ഇന്ത്യൻ മഹാസമുദ്രത്തിലെ സുനാമി"
+    }
+   }
+  },
+  {
+   "id": "rights-laws-2005",
+   "chapter": "ch12",
+   "y": 2005,
+   "when": "2005–2013",
+   "title": "New laws give citizens a right to information, to work and to the forest.",
+   "place": "beawar",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "west",
+    "ganga",
+    "central",
+    "east",
+    "deccan"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "अधिकारों के क़ानून: सूचना, काम, जंगल, स्कूल, भोजन"
+    },
+    "kn": {
+     "title": "ಹಕ್ಕುಗಳ ಕಾನೂನುಗಳು: ಮಾಹಿತಿ, ಕೆಲಸ, ಅರಣ್ಯ, ಶಾಲೆ, ಆಹಾರ"
+    },
+    "ta": {
+     "title": "உரிமைச் சட்டங்கள்: தகவல், வேலை, காடு, பள்ளி, உணவு"
+    },
+    "te": {
+     "title": "హక్కుల చట్టాలు: సమాచారం, పని, అడవి, పాఠశాల, ఆహారం"
+    },
+    "ml": {
+     "title": "അവകാശനിയമങ്ങൾ: വിവരം, ജോലി, വനം, സ്കൂൾ, ഭക്ഷണം"
+    }
+   }
+  },
+  {
    "id": "nepal-becomes-a-republic",
    "chapter": "ch12",
    "y": 2008,
@@ -4298,6 +4647,1054 @@
     },
     "ml": {
      "title": "നേപ്പാൾ റിപ്പബ്ലിക്കാകുന്നു"
+    }
+   }
+  },
+  {
+   "id": "mumbai-attacks-2008",
+   "chapter": "ch12",
+   "y": 2008,
+   "when": "26–29 November 2008",
+   "title": "Ten gunmen attack Mumbai and kill 166 people.",
+   "place": "bombay",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "deccan",
+    "west",
+    "northwest"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "मुंबई पर हमला"
+    },
+    "kn": {
+     "title": "ಮುಂಬೈ ಮೇಲೆ ದಾಳಿ"
+    },
+    "ta": {
+     "title": "மும்பைத் தாக்குதல்"
+    },
+    "te": {
+     "title": "ముంబైపై దాడి"
+    },
+    "ml": {
+     "title": "മുംബൈയ്ക്കു നേരെയുള്ള ആക്രമണം"
+    }
+   }
+  },
+  {
+   "id": "protests-2011-2012",
+   "chapter": "ch13",
+   "y": 2011,
+   "when": "2011–2013",
+   "title": "Crowds fill Delhi against corruption and, a year later, for the safety of women.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "deccan"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "आंदोलन के वर्ष: भ्रष्टाचार और महिलाओं की सुरक्षा"
+    },
+    "kn": {
+     "title": "ಪ್ರತಿಭಟನೆಯ ವರ್ಷಗಳು: ಭ್ರಷ್ಟಾಚಾರ ಮತ್ತು ಮಹಿಳೆಯರ ಸುರಕ್ಷತೆ"
+    },
+    "ta": {
+     "title": "போராட்ட ஆண்டுகள்: ஊழலும் பெண்களின் பாதுகாப்பும்"
+    },
+    "te": {
+     "title": "నిరసనల సంవత్సరాలు: అవినీతి, మహిళల భద్రత"
+    },
+    "ml": {
+     "title": "പ്രതിഷേധത്തിന്റെ വർഷങ്ങൾ: അഴിമതിയും സ്ത്രീസുരക്ഷയും"
+    }
+   }
+  },
+  {
+   "id": "uttarakhand-floods-2013",
+   "chapter": "ch13",
+   "y": 2013,
+   "when": "June 2013",
+   "title": "Rain and a bursting glacial lake destroy Kedarnath and cut off the hills of Uttarakhand; thousands of pilgrims die.",
+   "place": "kedarnath",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "ganga",
+    "northwest"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "केदारनाथ की बाढ़"
+    },
+    "kn": {
+     "title": "ಕೇದಾರನಾಥದ ಪ್ರವಾಹ"
+    },
+    "ta": {
+     "title": "கேதார்நாத் வெள்ளம்"
+    },
+    "te": {
+     "title": "కేదార్‌నాథ్ వరద"
+    },
+    "ml": {
+     "title": "കേദാർനാഥിലെ പ്രളയം"
+    }
+   }
+  },
+  {
+   "id": "telangana-statehood",
+   "chapter": "ch13",
+   "y": 2014,
+   "when": "1969–2014",
+   "title": "Telangana becomes a state of its own.",
+   "place": "hyderabad",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "deccan"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "तेलंगाना, भारत का उनतीसवाँ राज्य"
+    },
+    "kn": {
+     "title": "ತೆಲಂಗಾಣ, ಭಾರತದ ಇಪ್ಪತ್ತೊಂಬತ್ತನೇ ರಾಜ್ಯ"
+    },
+    "ta": {
+     "title": "தெலங்கானா, இந்தியாவின் இருபத்தொன்பதாவது மாநிலம்"
+    },
+    "te": {
+     "title": "తెలంగాణ, భారతదేశపు ఇరవై తొమ్మిదవ రాష్ట్రం"
+    },
+    "ml": {
+     "title": "തെലങ്കാന, ഇന്ത്യയുടെ ഇരുപത്തൊമ്പതാമത്തെ സംസ്ഥാനം"
+    }
+   }
+  },
+  {
+   "id": "election-2014",
+   "chapter": "ch13",
+   "y": 2014,
+   "when": "April–May 2014",
+   "title": "The BJP under Narendra Modi wins the first single-party majority in thirty years.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "central",
+    "deccan",
+    "south",
+    "east"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "2014 का चुनाव"
+    },
+    "kn": {
+     "title": "2014ರ ಚುನಾವಣೆ"
+    },
+    "ta": {
+     "title": "2014 தேர்தல்"
+    },
+    "te": {
+     "title": "2014 ఎన్నిక"
+    },
+    "ml": {
+     "title": "2014-ലെ തിരഞ്ഞെടുപ്പ്"
+    }
+   }
+  },
+  {
+   "id": "nepal-earthquake-2015",
+   "chapter": "ch13",
+   "y": 2015,
+   "when": "April–September 2015",
+   "title": "An earthquake shatters Nepal, which then adopts a new constitution.",
+   "place": "gorkha",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "ganga"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नेपाल: भूकंप और नया संविधान"
+    },
+    "kn": {
+     "title": "ನೇಪಾಳ: ಭೂಕಂಪ ಮತ್ತು ಹೊಸ ಸಂವಿಧಾನ"
+    },
+    "ta": {
+     "title": "நேபாளம்: நிலநடுக்கமும் புதிய அரசியலமைப்பும்"
+    },
+    "te": {
+     "title": "నేపాల్: భూకంపం, కొత్త రాజ్యాంగం"
+    },
+    "ml": {
+     "title": "നേപ്പാൾ: ഭൂകമ്പവും പുതിയ ഭരണഘടനയും"
+    }
+   }
+  },
+  {
+   "id": "demonetisation-and-gst",
+   "chapter": "ch13",
+   "y": 2016,
+   "when": "November 2016–July 2017",
+   "title": "India withdraws most of its banknotes overnight, then brings in a single sales tax.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "deccan",
+    "west"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नोटबंदी और जीएसटी: उलट-पुलट हुआ पैसा"
+    },
+    "kn": {
+     "title": "ನೋಟು ಅಮಾನ್ಯೀಕರಣ ಮತ್ತು ಜಿಎಸ್‌ಟಿ: ತಲೆಕೆಳಗಾದ ಹಣ"
+    },
+    "ta": {
+     "title": "பணமதிப்பிழப்பும் ஜிஎஸ்டியும்: தலைகீழான பணம்"
+    },
+    "te": {
+     "title": "నోట్‌బందీ, జీఎస్టీ: తలకిందులైన డబ్బు"
+    },
+    "ml": {
+     "title": "നോട്ടുനിരോധനവും ജിഎസ്ടിയും: തലകീഴായ പണം"
+    }
+   }
+  },
+  {
+   "id": "doklam-standoff",
+   "chapter": "ch13",
+   "y": 2017,
+   "when": "June–August 2017",
+   "title": "Indian soldiers stop a Chinese road on a plateau claimed by Bhutan; a 73-day standoff follows.",
+   "place": "doklam",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "tibetchina",
+    "northeast"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "डोकलाम में आमना-सामना"
+    },
+    "kn": {
+     "title": "ಡೋಕ್ಲಾಮ್‌ನಲ್ಲಿ ಮುಖಾಮುಖಿ"
+    },
+    "ta": {
+     "title": "டோக்லாமில் நேருக்குநேர்"
+    },
+    "te": {
+     "title": "డోక్లామ్‌లో ముఖాముఖి"
+    },
+    "ml": {
+     "title": "ഡോക്‌ലാമിലെ മുഖാമുഖം"
+    }
+   }
+  },
+  {
+   "id": "rights-judgments-2018",
+   "chapter": "ch13",
+   "y": 2018,
+   "when": "2017–2018",
+   "title": "The Supreme Court decides on privacy, love and equality.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "south"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "न्यायाधीश और निजी जीवन"
+    },
+    "kn": {
+     "title": "ನ್ಯಾಯಾಧೀಶರು ಮತ್ತು ಖಾಸಗಿ ಜೀವನ"
+    },
+    "ta": {
+     "title": "நீதிபதிகளும் தனிப்பட்ட வாழ்க்கையும்"
+    },
+    "te": {
+     "title": "న్యాయమూర్తులు, వ్యక్తిగత జీవితం"
+    },
+    "ml": {
+     "title": "ജഡ്ജിമാരും സ്വകാര്യജീവിതവും"
+    }
+   }
+  },
+  {
+   "id": "kerala-floods-2018",
+   "chapter": "ch13",
+   "y": 2018,
+   "when": "August 2018",
+   "title": "Kerala's worst floods since 1924; fishermen, soldiers and volunteers rescue people from rooftops.",
+   "place": "chengannur",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "south",
+    "deccan"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पानी में डूबा केरल"
+    },
+    "kn": {
+     "title": "ನೀರಿನಲ್ಲಿ ಮುಳುಗಿದ ಕೇರಳ"
+    },
+    "ta": {
+     "title": "நீரில் மூழ்கிய கேரளம்"
+    },
+    "te": {
+     "title": "నీట మునిగిన కేరళ"
+    },
+    "ml": {
+     "title": "വെള്ളത്തിനടിയിലായ കേരളം"
+    }
+   }
+  },
+  {
+   "id": "article-370",
+   "chapter": "ch13",
+   "y": 2019,
+   "when": "5 August 2019",
+   "title": "India ends the special status of Jammu and Kashmir and divides the state.",
+   "place": "srinagar",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "जम्मू और कश्मीर के विशेष दर्जे का अंत"
+    },
+    "kn": {
+     "title": "ಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರದ ವಿಶೇಷ ಸ್ಥಾನಮಾನದ ಅಂತ್ಯ"
+    },
+    "ta": {
+     "title": "ஜம்மு காஷ்மீரின் சிறப்பு அந்தஸ்தின் முடிவு"
+    },
+    "te": {
+     "title": "జమ్మూ కాశ్మీర్ ప్రత్యేక హోదా ముగింపు"
+    },
+    "ml": {
+     "title": "ജമ്മു കശ്മീരിന്റെ പ്രത്യേക പദവിയുടെ അവസാനം"
+    }
+   }
+  },
+  {
+   "id": "citizenship-law-protests",
+   "chapter": "ch13",
+   "y": 2019,
+   "when": "December 2019–March 2020",
+   "title": "A new citizenship law brings people out in protest across India.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "northeast",
+    "east",
+    "south"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नागरिक कौन है? 2019 का क़ानून और आंदोलन"
+    },
+    "kn": {
+     "title": "ನಾಗರಿಕರು ಯಾರು? 2019ರ ಕಾನೂನು ಮತ್ತು ಪ್ರತಿಭಟನೆಗಳು"
+    },
+    "ta": {
+     "title": "குடிமகன் யார்? 2019 சட்டமும் போராட்டங்களும்"
+    },
+    "te": {
+     "title": "పౌరుడు ఎవరు? 2019 చట్టం, నిరసనలు"
+    },
+    "ml": {
+     "title": "ആരാണ് പൗരൻ? 2019-ലെ നിയമവും പ്രതിഷേധങ്ങളും"
+    }
+   }
+  },
+  {
+   "id": "pulwama-balakot",
+   "chapter": "ch13",
+   "y": 2019,
+   "when": "February 2019",
+   "title": "A suicide bomber kills forty policemen in Kashmir; Indian jets strike inside Pakistan.",
+   "place": "pulwama",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "northwest"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पुलवामा और बालाकोट"
+    },
+    "kn": {
+     "title": "ಪುಲ್ವಾಮಾ ಮತ್ತು ಬಾಲಾಕೋಟ್"
+    },
+    "ta": {
+     "title": "புல்வாமாவும் பாலாகோட்டும்"
+    },
+    "te": {
+     "title": "పుల్వామా, బాలాకోట్"
+    },
+    "ml": {
+     "title": "പുൽവാമയും ബാലാക്കോട്ടും"
+    }
+   }
+  },
+  {
+   "id": "covid-19-in-india",
+   "chapter": "ch13",
+   "y": 2020,
+   "when": "2020–2022",
+   "title": "COVID-19 and a sudden lockdown change every life.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "deccan",
+    "west",
+    "south",
+    "east"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "महामारी"
+    },
+    "kn": {
+     "title": "ಸಾಂಕ್ರಾಮಿಕ"
+    },
+    "ta": {
+     "title": "பெருந்தொற்று"
+    },
+    "te": {
+     "title": "మహమ్మారి"
+    },
+    "ml": {
+     "title": "മഹാമാരി"
+    }
+   }
+  },
+  {
+   "id": "galwan-clash",
+   "chapter": "ch13",
+   "y": 2020,
+   "when": "15 June 2020",
+   "title": "Indian and Chinese soldiers fight hand to hand in Ladakh; twenty Indians die.",
+   "place": "galwan",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "tibetchina"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "गलवान घाटी की लड़ाई"
+    },
+    "kn": {
+     "title": "ಗಲ್ವಾನ್ ಕಣಿವೆಯ ಕಾದಾಟ"
+    },
+    "ta": {
+     "title": "கல்வான் பள்ளத்தாக்கு மோதல்"
+    },
+    "te": {
+     "title": "గల్వాన్ లోయలో పోరాటం"
+    },
+    "ml": {
+     "title": "ഗൽവാൻ താഴ്‌വരയിലെ ഏറ്റുമുട്ടൽ"
+    }
+   }
+  },
+  {
+   "id": "farmers-protest",
+   "chapter": "ch13",
+   "y": 2020,
+   "when": "September 2020–December 2021",
+   "title": "Farmers camp around Delhi for a year until three laws are withdrawn.",
+   "place": "singhu",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "northwest",
+    "ganga"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "दिल्ली की सरहदों पर किसानों का एक साल"
+    },
+    "kn": {
+     "title": "ದೆಹಲಿಯ ದ್ವಾರಗಳಲ್ಲಿ ರೈತರ ಒಂದು ವರ್ಷ"
+    },
+    "ta": {
+     "title": "டெல்லியின் வாயில்களில் விவசாயிகளின் ஓராண்டு"
+    },
+    "te": {
+     "title": "ఢిల్లీ ద్వారాల వద్ద రైతుల సంవత్సరం"
+    },
+    "ml": {
+     "title": "ഡൽഹിയുടെ കവാടങ്ങളിൽ കർഷകരുടെ വർഷം"
+    }
+   }
+  },
+  {
+   "id": "taliban-return-2021",
+   "chapter": "ch13",
+   "y": 2021,
+   "when": "15 August 2021",
+   "title": "The Taliban return to power in Afghanistan.",
+   "place": "kabul",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "northwest",
+    "himalaya",
+    "ganga"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "तालिबान काबुल लौटते हैं"
+    },
+    "kn": {
+     "title": "ತಾಲಿಬಾನ್ ಕಾಬೂಲ್‌ಗೆ ಮರಳುತ್ತದೆ"
+    },
+    "ta": {
+     "title": "தாலிபான் காபூலுக்குத் திரும்புகிறது"
+    },
+    "te": {
+     "title": "తాలిబన్లు కాబూల్‌కు తిరిగి వస్తారు"
+    },
+    "ml": {
+     "title": "താലിബാൻ കാബൂളിലേക്കു തിരിച്ചുവരുന്നു"
+    }
+   }
+  },
+  {
+   "id": "sri-lanka-crisis-2022",
+   "chapter": "ch13",
+   "y": 2022,
+   "when": "March–July 2022",
+   "title": "Sri Lanka runs out of money, and its people drive out the president.",
+   "place": "colombo",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "lanka",
+    "south"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "श्रीलंका का 2022 का संघर्ष"
+    },
+    "kn": {
+     "title": "ಶ್ರೀಲಂಕಾದ 2022ರ ಹೋರಾಟ"
+    },
+    "ta": {
+     "title": "2022 இல் இலங்கையின் போராட்டம்"
+    },
+    "te": {
+     "title": "2022లో శ్రీలంక పోరాటం"
+    },
+    "ml": {
+     "title": "ശ്രീലങ്കയുടെ 2022-ലെ പോരാട്ടം"
+    }
+   }
+  },
+  {
+   "id": "manipur-violence-2023",
+   "chapter": "ch13",
+   "y": 2023,
+   "when": "May 2023–2026",
+   "title": "Manipur breaks apart in violence between the valley and the hills.",
+   "place": "imphal",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "northeast"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बँटा हुआ मणिपुर"
+    },
+    "kn": {
+     "title": "ವಿಭಜಿತ ಮಣಿಪುರ"
+    },
+    "ta": {
+     "title": "பிளவுபட்ட மணிப்பூர்"
+    },
+    "te": {
+     "title": "విభజించబడిన మణిపూర్"
+    },
+    "ml": {
+     "title": "വിഭജിതമായ മണിപ്പൂർ"
+    }
+   }
+  },
+  {
+   "id": "chandrayaan-3",
+   "chapter": "ch13",
+   "y": 2023,
+   "when": "23 August 2023",
+   "title": "India's Chandrayaan-3 lands near the Moon's south pole.",
+   "place": "sriharikota",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "south",
+    "deccan"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "भारत चाँद पर उतरता है"
+    },
+    "kn": {
+     "title": "ಭಾರತ ಚಂದ್ರನ ಮೇಲೆ ಇಳಿಯುತ್ತದೆ"
+    },
+    "ta": {
+     "title": "இந்தியா நிலவில் இறங்குகிறது"
+    },
+    "te": {
+     "title": "భారతదేశం చంద్రునిపై దిగుతుంది"
+    },
+    "ml": {
+     "title": "ഇന്ത്യ ചന്ദ്രനിൽ ഇറങ്ങുന്നു"
+    }
+   }
+  },
+  {
+   "id": "g20-delhi-2023",
+   "chapter": "ch13",
+   "y": 2023,
+   "when": "September 2023",
+   "title": "India chairs the G20; at the Delhi summit the African Union joins and the leaders agree on a declaration.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "south"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "जी20 दिल्ली आया"
+    },
+    "kn": {
+     "title": "ಜಿ20 ದೆಹಲಿಗೆ ಬರುತ್ತದೆ"
+    },
+    "ta": {
+     "title": "ஜி20 தில்லிக்கு வருகிறது"
+    },
+    "te": {
+     "title": "జీ20 ఢిల్లీకి వచ్చింది"
+    },
+    "ml": {
+     "title": "ജി20 ഡൽഹിയിലെത്തുന്നു"
+    }
+   }
+  },
+  {
+   "id": "election-2024",
+   "chapter": "ch13",
+   "y": 2024,
+   "when": "April–June 2024",
+   "title": "Narendra Modi wins a third term, but his party loses its own majority.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "deccan",
+    "south",
+    "east",
+    "central"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "2024 का चुनाव"
+    },
+    "kn": {
+     "title": "2024ರ ಚುನಾವಣೆ"
+    },
+    "ta": {
+     "title": "2024 தேர்தல்"
+    },
+    "te": {
+     "title": "2024 ఎన్నిక"
+    },
+    "ml": {
+     "title": "2024-ലെ തിരഞ്ഞെടുപ്പ്"
+    }
+   }
+  },
+  {
+   "id": "bangladesh-uprising-2024",
+   "chapter": "ch13",
+   "y": 2024,
+   "when": "July–August 2024",
+   "title": "Students bring down the government of Bangladesh.",
+   "place": "dhaka",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "east"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "बांग्लादेश: जुलाई का विद्रोह"
+    },
+    "kn": {
+     "title": "ಬಾಂಗ್ಲಾದೇಶ: ಜುಲೈ ದಂಗೆ"
+    },
+    "ta": {
+     "title": "வங்கதேசம்: ஜூலை எழுச்சி"
+    },
+    "te": {
+     "title": "బంగ్లాదేశ్: జూలై తిరుగుబాటు"
+    },
+    "ml": {
+     "title": "ബംഗ്ലാദേശ്: ജൂലൈ പ്രക്ഷോഭം"
+    }
+   }
+  },
+  {
+   "id": "operation-sindoor",
+   "chapter": "ch13",
+   "y": 2025,
+   "when": "22 April–10 May 2025",
+   "title": "After a massacre at Pahalgam, India and Pakistan fight for four days.",
+   "place": "pahalgam",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "northwest",
+    "west"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "पहलगाम और ऑपरेशन सिंदूर"
+    },
+    "kn": {
+     "title": "ಪಹಲ್ಗಾಮ್ ಮತ್ತು ಆಪರೇಷನ್ ಸಿಂದೂರ್"
+    },
+    "ta": {
+     "title": "பஹல்காமும் ஆபரேஷன் சிந்தூரும்"
+    },
+    "te": {
+     "title": "పహల్గామ్, ఆపరేషన్ సిందూర్"
+    },
+    "ml": {
+     "title": "പഹൽഗാമും ഓപ്പറേഷൻ സിന്ദൂറും"
+    }
+   }
+  },
+  {
+   "id": "nepal-uprising-2025",
+   "chapter": "ch13",
+   "y": 2025,
+   "when": "September 2025–March 2026",
+   "title": "Young protesters bring down Nepal's government.",
+   "place": "kathmandu",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "नेपाल के युवा एक सरकार गिराते हैं"
+    },
+    "kn": {
+     "title": "ನೇಪಾಳದ ಯುವಜನರು ಸರ್ಕಾರವನ್ನು ಉರುಳಿಸುತ್ತಾರೆ"
+    },
+    "ta": {
+     "title": "நேபாள இளைஞர்கள் ஓர் அரசைக் கவிழ்க்கின்றனர்"
+    },
+    "te": {
+     "title": "నేపాల్ యువత ఒక ప్రభుత్వాన్ని కూల్చివేస్తుంది"
+    },
+    "ml": {
+     "title": "നേപ്പാളിലെ യുവാക്കൾ ഒരു സർക്കാരിനെ വീഴ്ത്തുന്നു"
+    }
+   }
+  },
+  {
+   "id": "state-elections-2026",
+   "chapter": "ch13",
+   "y": 2026,
+   "when": "April–May 2026",
+   "title": "Voters overturn old orders in West Bengal, Tamil Nadu and Kerala.",
+   "place": "calcutta",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "east",
+    "south",
+    "northeast"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "2026 के विधानसभा चुनाव"
+    },
+    "kn": {
+     "title": "2026ರ ರಾಜ್ಯ ಚುನಾವಣೆಗಳು"
+    },
+    "ta": {
+     "title": "2026 மாநிலத் தேர்தல்கள்"
+    },
+    "te": {
+     "title": "2026 రాష్ట్ర ఎన్నికలు"
+    },
+    "ml": {
+     "title": "2026-ലെ സംസ്ഥാന തിരഞ്ഞെടുപ്പുകൾ"
+    }
+   }
+  },
+  {
+   "id": "womens-reservation-and-delimitation",
+   "chapter": "ch13",
+   "y": 2026,
+   "when": "November–December 2026",
+   "title": "Parliament enlarges the Lok Sabha and reserves a third of the seats for women.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "west",
+    "deccan",
+    "south",
+    "east",
+    "northeast",
+    "central"
+   ],
+   "translated": [
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "ml"
+   ],
+   "tr": {
+    "hi": {
+     "title": "ज़्यादा सीटें, और एक-तिहाई महिलाओं के लिए"
+    },
+    "kn": {
+     "title": "ಹೆಚ್ಚು ಸ್ಥಾನಗಳು, ಮತ್ತು ಮಹಿಳೆಯರಿಗೆ ಮೂರನೇ ಒಂದು ಭಾಗ"
+    },
+    "ta": {
+     "title": "கூடுதல் இடங்கள், பெண்களுக்கு மூன்றில் ஒரு பங்கு"
+    },
+    "te": {
+     "title": "ఎక్కువ సీట్లు, మహిళలకు మూడో వంతు"
+    },
+    "ml": {
+     "title": "കൂടുതൽ സീറ്റുകളും സ്ത്രീകൾക്കു മൂന്നിലൊന്നും"
     }
    }
   }

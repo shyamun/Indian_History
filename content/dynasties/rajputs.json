@@ -1,0 +1,182 @@
+{
+ "id": "rajputs",
+ "kind": "group",
+ "name": "The Rajput houses",
+ "names": {
+  "hi": "राजपूत घराने",
+  "kn": "ರಜಪೂತ ಮನೆತನಗಳು",
+  "ta": "ராஜபுத்திரக் குலங்கள்",
+  "te": "రాజపుత్ర వంశాలు",
+  "ml": "രജപുത്ര കുലങ്ങൾ"
+ },
+ "from": 734,
+ "to": 1949,
+ "approx": true,
+ "tagline": "Clans of horsemen, forts and songs, who lived by honour and quarrelled over it",
+ "taglineTr": {
+  "hi": "घुड़सवारों, क़िलों और गीतों के कुल, जो सम्मान से जीते और उसी पर लड़ते थे",
+  "kn": "ಕುದುರೆ ಸವಾರರು, ಕೋಟೆಗಳು ಮತ್ತು ಹಾಡುಗಳ ಕುಲಗಳು, ಮಾನವೇ ಪ್ರಾಣವಾದವರು",
+  "ta": "குதிரைவீரர், கோட்டை, பாடல் நிறைந்த குலங்கள்; மானமே உயிராக வாழ்ந்தவர்கள்",
+  "te": "రౌతులు, కోటలు, పాటల వంశాలు; మానమే ప్రాణంగా బతికినవారు",
+  "ml": "കുതിരപ്പടയുടെയും കോട്ടകളുടെയും പാട്ടുകളുടെയും കുലങ്ങൾ; മാനമായിരുന്നു ജീവൻ"
+ },
+ "regions": [
+  "west",
+  "central",
+  "ganga"
+ ],
+ "place": "chittorgarh",
+ "emblem": "sun",
+ "rows": [
+  "Chahamanas of Ajmer",
+  "Guhilas and Sisodias of Mewar",
+  "Paramaras of Malwa",
+  "Chandelas",
+  "Gahadavalas",
+  "Chaulukyas (Solankis) of Gujarat"
+ ],
+ "focus": {
+  "year": 1150,
+  "zoom": 4.8
+ },
+ "summary": "Rajput means son of a king. From about the eighth century, families in Rajasthan, Gujarat, Malwa and Bundelkhand made kingdoms, married among themselves and slowly became one great community of rulers. They fought the sultans, each other and later, very often, for the Mughals.",
+ "story": [
+  {
+   "heading": "Making a Kshatriya",
+   "when": "c. 700–1200",
+   "text": [
+    "Some houses had been governors of the [[dynasty:pratiharas|Pratiharas]]; others came from farming, herding or forest chiefs, or from people who had come in with the [[dynasty:hunas|Hunas]]. Brahmins and bards gave them family trees that went back to the sun, the moon or a fire pit on Mount Abu. What made a Rajput was land, a fort, a share in the clan and the right marriages.",
+    "Around 1000 there were a dozen strong kingdoms: the Solankis of Gujarat, rich from the sea; the Paramaras of Dhar; the Chandelas, who built Khajuraho; the Chauhans of Ajmer; the Guhilas of Mewar; the Gahadavalas of Varanasi."
+   ]
+  },
+  {
+   "heading": "Against the Ghurids and the sultans",
+   "when": "1178–1303",
+   "text": [
+    "In 1178 the Gujarat army, with a queen mother at its head, beat Muhammad of Ghor below Mount Abu. Read [[event:battle-of-kasahrada|about it]]. Fourteen years later the Chauhans lost at [[event:battles-of-tarain|Tarain]]. The houses rarely stood together. In the desert and the hills they held out, lost and returned for three hundred years. In the last hour of a siege the women might walk into the fire, jauhar, and the men ride out to die, saka. Songs have made of this a glory that should not hide what it cost."
+   ]
+  },
+  {
+   "heading": "Partners of the Mughals",
+   "when": "1562–1707",
+   "text": [
+    "Akbar offered them rank, pay and respect, and asked for daughters and horsemen. The Kachhwahas of Amber came first, then nearly all except Mewar. Rajput generals conquered Bengal, Kabul and the Deccan for [[dynasty:mughals|the Mughals]]; court and clan borrowed each other's dress, painting and architecture. Aurangzeb's interference in Marwar after 1678 broke the trust."
+   ]
+  },
+  {
+   "heading": "Princes of the Raj",
+   "when": "1818–1949",
+   "text": [
+    "[[dynasty:marathas|Maratha]] demands in the eighteenth century drove them to sign treaties with the British in 1818. They kept their palaces and lost their wars. James Tod's romantic Annals, of 1829, taught them and the world how to see their past. In 1949 their states were joined as Rajasthan."
+   ]
+  }
+ ],
+ "legacy": [
+  "Forts, miniature paintings, the poetry of Dingal and a fierce pride remain; so do the memory of daughters killed at birth and of widows burned, practices against which Rajputs also fought. The former rulers kept their titles and a yearly allowance from the state, the privy purse, until 1971, when [[person:indira-gandhi|Indira Gandhi]]'s government ended both by amending the Constitution, after the Supreme Court had struck down its first attempt."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, bardic chronicles, Nainsi's survey of the 1660s, Persian histories and state papers."
+  },
+  {
+   "label": "debated",
+   "text": "The origin of the Rajputs, and how old the sense of being one community is."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "bhima-i",
+   "name": "Bhima I Chaulukya",
+   "when": "c. 1022–1064",
+   "note": "Gujarat; king when Somnath was sacked"
+  },
+  {
+   "p": "bhoja",
+   "name": "Bhoja Paramara",
+   "when": "c. 1010–1055",
+   "note": "Malwa; the learned king"
+  },
+  {
+   "p": "prithviraj-chauhan",
+   "name": "Prithviraj Chauhan",
+   "when": "c. 1177–1192",
+   "note": "Ajmer and Delhi; Tarain"
+  },
+  {
+   "p": "ratnasimha",
+   "name": "Ratnasimha Guhila",
+   "when": "c. 1302–1303",
+   "note": "Chittor; besieged by Alauddin"
+  },
+  {
+   "p": "rana-kumbha",
+   "name": "Rana Kumbha",
+   "when": "1433–1468",
+   "note": "Mewar; builder of forts"
+  },
+  {
+   "p": "rana-pratap",
+   "name": "Rana Pratap",
+   "when": "1572–1597",
+   "note": "Mewar; would not bow to Akbar"
+  },
+  {
+   "p": "man-singh",
+   "name": "Man Singh Kachhwaha",
+   "when": "1589–1614",
+   "note": "Amber; Akbar's general"
+  }
+ ],
+ "members": [
+  "naikidevi",
+  "mularaja-ii",
+  "kirtipala",
+  "govindaraja",
+  "chand-bardai",
+  "mirabai",
+  "jhala-man",
+  "raja-ram-singh"
+ ],
+ "events": [
+  "battles-of-tarain",
+  "battle-of-kasahrada",
+  "siege-of-chittor-1303",
+  "battle-of-haldighati",
+  "sack-of-somnath"
+ ],
+ "chapters": [
+  "ch05",
+  "ch06",
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "pratiharas",
+  "delhi-sultans",
+  "mughals",
+  "marathas"
+ ],
+ "sources": [
+  {
+   "title": "Rajput (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rajput",
+   "unverified": true
+  },
+  {
+   "title": "B. D. Chattopadhyaya, The Making of Early Medieval India (Oxford University Press, 1994)",
+   "url": "https://openlibrary.org/search?q=The+Making+of+Early+Medieval+India+Chattopadhyaya",
+   "unverified": true
+  },
+  {
+   "title": "Rima Hooja, A History of Rajasthan (Rupa, 2006)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Rajasthan+Hooja",
+   "unverified": true
+  },
+  {
+   "title": "Privy Purse in India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Privy_Purse_in_India",
+   "unverified": true
+  }
+ ]
+}

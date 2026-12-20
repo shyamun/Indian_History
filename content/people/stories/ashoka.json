@@ -1,0 +1,99 @@
+{
+ "id": "ashoka",
+ "name": "Ashoka",
+ "tagline": "The emperor who regretted a war and wrote to his people in stone",
+ "life": "r. c. 268–232 BCE",
+ "summary": "Ashoka ruled more of India than anyone before him. After the bloody conquest of Kalinga he said publicly that he was sorry, which almost no conqueror has done. For the rest of his reign he had messages about kindness, tolerance and honest government cut on rocks and pillars from Afghanistan to Karnataka. They are the oldest readable writings of an Indian king.",
+ "story": [
+  {
+   "heading": "A prince among rivals",
+   "when": "c. 304–268 BCE",
+   "text": [
+    "He was a son of [[person:bindusara|Bindusara]] and a grandson of Chandragupta Maurya. Buddhist stories say he was plain-looking and not his father's favourite. He was sent to govern Taxila and Ujjain; at Vidisha he met Devi, a merchant's daughter, who by Sri Lankan tradition was the mother of [[person:mahinda|Mahinda]] and [[person:sanghamitta|Sanghamitta]].",
+    "When Bindusara died there was a struggle. The stories say he killed ninety-nine brothers, which cannot be true, since his own inscriptions speak of brothers living years later. But about four years seem to have passed between his taking power and his coronation. See [[event:ashoka-becomes-king|how Ashoka became king]]."
+   ]
+  },
+  {
+   "heading": "Kalinga",
+   "when": "c. 261 BCE",
+   "text": [
+    "Eight years after his coronation he conquered Kalinga on the east coast. His thirteenth rock edict gives the numbers: 150,000 people carried away, 100,000 killed and many times that number dead. Then come the famous words of remorse. The killing, death and deportation of people, he says, is deeply painful to the Beloved of the Gods, and even a hundredth part of it would now trouble him. In Kalinga itself he left that edict out and put up others, telling his officers to be patient and fair. Read [[event:kalinga-war|the story of the Kalinga war]]."
+   ]
+  },
+  {
+   "heading": "Dhamma",
+   "when": "c. 260–240 BCE",
+   "text": [
+    "He became a lay follower of the Buddha. What he preached to the public was wider than any one religion, and he called it dhamma: respect for parents and teachers, kindness to servants and animals, truthfulness, few possessions, little violence. He honoured all sects and said that whoever praises his own and insults others only harms his own.",
+    "He limited the killing of animals for the royal kitchen, planted shade trees and dug wells along the roads, arranged medical care for people and animals, and appointed officers of dhamma to look after prisoners, the old and women. He went on tours to meet villagers instead of hunting."
+   ]
+  },
+  {
+   "heading": "Letters on stone",
+   "when": "c. 258–240 BCE",
+   "text": [
+    "Most inscriptions are in Prakrit, the spoken language, in Brahmi script; in the northwest they are in Kharoshthi, and at Kandahar in Greek and Aramaic. Officials read them aloud on festival days. Polished pillars of Chunar sandstone, some over twelve metres high, carried animal capitals. The four lions of Sarnath are now India's national emblem.",
+    "Buddhist tradition says a [[event:third-buddhist-council|council at Pataliputra]] in his reign sent teachers to many lands, and that his son took Buddhism to king Devanampiya Tissa in Sri Lanka."
+   ]
+  },
+  {
+   "heading": "The last years",
+   "when": "to c. 232 BCE",
+   "text": [
+    "The legends of his old age are sad: his young queen Tissarakkha harms the Bodhi tree and blinds his son Kunala, and the emperor, giving everything away, is left with half a myrobalan fruit to offer the monks. History knows only that he [[event:death-of-ashoka|died around 232 BCE]] and that the empire soon began to come apart. Why it did is still argued: weak successors, money troubles, distance, or too much trust in persuasion."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was almost forgotten in India. In 1837 [[person:james-prinsep|James Prinsep]] in Calcutta read the Brahmi letters, with the help of many Indian and European copyists, and the king who called himself Piyadasi could speak again. In 1915 an edict found at Maski in Karnataka gave his personal name.",
+  "Independent India took his wheel for its flag and his lions for its seal."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "More than thirty inscriptions put up in his own lifetime."
+  },
+  {
+   "label": "tradition",
+   "text": "The Ashokavadana and the Sri Lankan chronicles, written centuries later for believers, which love to contrast a cruel and a pious Ashoka."
+  },
+  {
+   "label": "debated",
+   "text": "How far dhamma was Buddhism, how far it was policy, and how much of the empire he really controlled."
+  }
+ ],
+ "related": [
+  "bindusara",
+  "chandragupta-maurya",
+  "susima",
+  "devi-of-vidisha",
+  "karuvaki",
+  "mahinda",
+  "sanghamitta",
+  "moggaliputta-tissa",
+  "devanampiya-tissa",
+  "james-prinsep"
+ ],
+ "sources": [
+  {
+   "title": "Ashoka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ashoka",
+   "unverified": true
+  },
+  {
+   "title": "Nayanjot Lahiri, Ashoka in Ancient India (Permanent Black and Harvard University Press, 2015)",
+   "url": "https://openlibrary.org/search?q=Ashoka+in+Ancient+India+Lahiri",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Patrick Olivelle, Ashoka: Portrait of a Philosopher King (HarperCollins India and Yale University Press, 2023)",
+   "url": "https://openlibrary.org/search?q=Ashoka+Portrait+of+a+Philosopher+King+Olivelle",
+   "unverified": true
+  }
+ ]
+}

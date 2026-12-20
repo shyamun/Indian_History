@@ -1,0 +1,92 @@
+{
+ "id": "iltutmish",
+ "name": "Iltutmish",
+ "tagline": "The slave who became sultan and made Delhi the capital of a lasting kingdom",
+ "life": "d. 1236; r. 1211–1236",
+ "summary": "Shams-ud-din Iltutmish was a Turkic boy sold as a slave, who rose in the service of Qutb-ud-din Aibak and became sultan of Delhi in 1211. In twenty-five years he turned a group of conquered garrisons into a kingdom: he beat his rivals in the Punjab and Bengal, kept the Mongols away by staying out of their path, received the caliph's recognition, issued the silver tanka, and named his daughter Razia as his heir.",
+ "story": [
+  {
+   "heading": "Sold twice",
+   "when": "c. 1180s–1206",
+   "text": [
+    "Iltutmish came from the Ilbari, a Turkic people of the steppe north of the Black Sea. The historian Minhaj-us-Siraj, who knew him, writes that he was handsome and clever as a boy, that jealous brothers sold him, and that after passing through Bukhara and Ghazni he was bought at Delhi by [[person:qutb-ud-din-aibak|Qutb-ud-din Aibak]], the general of Muhammad of Ghor.",
+    "Aibak made him a commander, married him to his daughter and gave him charge of Gwalior, Baran and then Badaun. He fought for Muhammad of Ghor against the Khokhars in the Punjab, and the sultan is said to have ordered that he be freed."
+   ]
+  },
+  {
+   "heading": "Taking Delhi",
+   "when": "1206–1215",
+   "text": [
+    "After the [[event:battles-of-tarain|battles of Tarain]] Delhi was ruled for the Ghorids by Aibak, who became an independent sultan when Muhammad of Ghor died in 1206. See [[event:delhi-sultanate-begins|the beginning of the Delhi Sultanate]]. When Aibak died in a polo accident at Lahore in 1210, the nobles of Delhi passed over his successor Aram Shah and called Iltutmish from Badaun. He defeated Aram Shah and took the throne in 1211.",
+    "He was one of three rivals. Taj-ud-din Yildiz held Ghazni and claimed the Punjab, and Nasir-ud-din Qabacha held Multan and Sind. Iltutmish defeated Yildiz at Tarain in 1216 and later drove Qabacha into the Indus, where he drowned in 1228."
+   ]
+  },
+  {
+   "heading": "The Mongol storm",
+   "when": "1221",
+   "text": [
+    "In 1221 Jalal-ud-din, prince of the Khwarazm empire, fled across the Indus from Chinggis Khan and asked Iltutmish for shelter. Iltutmish refused politely, reportedly saying that the climate of Delhi would not suit him. The Mongols turned back from the Indus, and the Delhi kingdom escaped the destruction that fell on Persia and Central Asia. Many scholars, poets and craftsmen fled from those lands to Delhi in the following years."
+   ]
+  },
+  {
+   "heading": "Building a kingdom",
+   "when": "1225–1236",
+   "text": [
+    "He then turned east and south. He brought the Khalji governors of Bengal back under Delhi, took Ranthambhor, Mandu and Gwalior, and raided as far as Ujjain. In 1229 envoys of the Abbasid caliph in Baghdad brought him robes of honour, which gave the young sultanate a place in the wider Islamic world.",
+    "To hold the land he gave his officers iqtas, the right to collect revenue from a district in return for keeping troops, a system later sultans built on. His own slave officers, later called the Forty, became the core of the nobility. He introduced the silver tanka and the copper jital, coins that lasted for centuries, and completed the Qutb Minar that Aibak had begun."
+   ]
+  },
+  {
+   "heading": "A daughter as heir",
+   "when": "1236",
+   "text": [
+    "His eldest son, Nasir-ud-din Mahmud, died young. Minhaj writes that Iltutmish then named his daughter [[person:razia-sultan|Razia]] as heir, saying she was worth more than his other sons. When he died in April 1236, the nobles first put his son Rukn-ud-din on the throne; within months the people of Delhi raised Razia instead. See [[event:razia-sultan|Razia Sultan]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Historians often call Iltutmish the real founder of the Delhi Sultanate: Aibak conquered, but Iltutmish made Delhi a capital, gave it coins, officers and recognition, and kept it apart from the Mongol empire. His tomb near the Qutb Minar, with its carved red sandstone, is one of the oldest Islamic tombs in India.",
+  "His slave-officers, the Forty, fought one another for thirty years after his death, until one of them, [[person:ghiyas-ud-din-balban|Balban]], crushed the rest."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tabaqat-i Nasiri of Minhaj-us-Siraj, written in Delhi in about 1260 by a scholar who served Iltutmish and his children, and his coins and inscriptions, including those on the Qutb Minar."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories of his boyhood and his brothers' jealousy, told in the manner of the Biblical and Quranic story of Joseph."
+  },
+  {
+   "label": "debated",
+   "text": "How far the Forty were a real group in his time, and how much of the iqta system he created rather than inherited."
+  }
+ ],
+ "related": [
+  "qutb-ud-din-aibak",
+  "razia-sultan",
+  "ghiyas-ud-din-balban"
+ ],
+ "sources": [
+  {
+   "title": "Iltutmish (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Iltutmish",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=Delhi+Sultanate+Political+and+Military+History+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Sunil Kumar, The Emergence of the Delhi Sultanate (Permanent Black, 2007)",
+   "url": "https://openlibrary.org/search?q=Emergence+of+the+Delhi+Sultanate+Sunil+Kumar",
+   "unverified": true
+  },
+  {
+   "title": "Minhaj-us-Siraj, Tabaqat-i Nasiri, translated by H. G. Raverty (1881)",
+   "url": "https://openlibrary.org/search?q=Tabakat-i-Nasiri+Raverty",
+   "unverified": true
+  }
+ ]
+}

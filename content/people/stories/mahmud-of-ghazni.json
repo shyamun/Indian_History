@@ -1,0 +1,81 @@
+{
+ "id": "mahmud-of-ghazni",
+ "name": "Mahmud of Ghazni",
+ "tagline": "The sultan of Ghazni who raided India again and again, and the long quarrel over what it meant",
+ "life": "971–1030",
+ "summary": "Between 1000 and 1027 Mahmud led about seventeen campaigns into India for money, fame and, as his poets said, the faith. He broke the Hindu Shahi kingdom, plundered Mathura, Kannauj and Somnath, and kept only the Punjab. Few men have been used so much by later politics.",
+ "story": [
+  {
+   "heading": "Son of a slave general",
+   "when": "971–998",
+   "text": [
+    "His father Sabuktigin had been a Turkish slave soldier who became ruler of Ghazni in Afghanistan and fought [[person:jayapala|Jayapala]] of the Hindu Shahis. When he died, Mahmud pushed aside his younger brother and took the throne. The caliph in Baghdad gave him titles, and he is said to have promised to raid India every year."
+   ]
+  },
+  {
+   "heading": "The raids",
+   "when": "1000–1027",
+   "text": [
+    "In 1001 he captured Jayapala near Peshawar; released for a ransom, the old king burned himself on a pyre. Mahmud fought Multan, whose rulers were Muslims of the Ismaili branch he hated, as fiercely as he fought Hindu kings. Nagarkot, Thanesar, Mathura and Kannauj were stripped of centuries of gifts. Two attempts on Kashmir failed in the snow. See [[event:mahmud-of-ghazni-raids|the page on the raids]].",
+    "In 1025–26 he crossed the desert to the rich Shiva temple of Somnath in Gujarat, broke the image, killed its defenders and lost many men on the way home. Read [[event:sack-of-somnath|the story of Somnath]]."
+   ]
+  },
+  {
+   "heading": "What the money paid for",
+   "when": "c. 1000–1030",
+   "text": [
+    "The raids fed an empire that looked mainly west, to Iran and Central Asia, where he fought other Muslim kings. With Indian gold, Indian slaves and Indian elephants he built Ghazni into a city of gardens and libraries. [[person:al-biruni|Al-Biruni]] worked there, and Firdausi finished the Persian epic Shahnama, though he is said to have been badly paid for it. Hindu soldiers and a commander named Tilak served in the Ghaznavid army, and some of his coins for the Punjab carried the Muslim creed in Sanskrit."
+   ]
+  },
+  {
+   "heading": "Death",
+   "when": "1030",
+   "text": [
+    "He died at Ghazni, worn out, in 1030. Within ten years the Seljuk Turks had taken most of his lands, and his family lived on in Lahore."
+   ]
+  }
+ ],
+ "legacy": [
+  "Persian writers praised him as the ideal holy warrior, and made the numbers grow. The British used him to show that Muslims and Hindus could never live together. Many Hindus remember the hurt of Somnath, whose temple was rebuilt after independence; in Pakistan a missile has his name. Historians ask readers to look at what people of his own time wrote, on all sides."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The court historian al-Utbi, Al-Biruni, coins, and the Jain and Sanskrit inscriptions of Gujarat, which say surprisingly little."
+  },
+  {
+   "label": "debated",
+   "text": "His motives, the size of the armies and the booty, and how much memory of Somnath was made in later centuries."
+  }
+ ],
+ "related": [
+  "jayapala",
+  "rajyapala",
+  "al-biruni",
+  "al-utbi",
+  "bhima-i",
+  "farrukhi-sistani"
+ ],
+ "sources": [
+  {
+   "title": "Mahmud of Ghazni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni",
+   "unverified": true
+  },
+  {
+   "title": "Mohammad Habib, Sultan Mahmud of Ghaznin (Aligarh, 1927; revised 1951)",
+   "url": "https://openlibrary.org/search?q=Sultan+Mahmud+of+Ghaznin+Habib",
+   "unverified": true
+  },
+  {
+   "title": "C. E. Bosworth, The Ghaznavids (Edinburgh University Press, 1963)",
+   "url": "https://openlibrary.org/search?q=The+Ghaznavids+Bosworth",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Somanatha: The Many Voices of a History (Penguin, 2004)",
+   "url": "https://openlibrary.org/search?q=Somanatha+The+Many+Voices+of+a+History",
+   "unverified": true
+  }
+ ]
+}

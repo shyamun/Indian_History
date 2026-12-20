@@ -1,0 +1,90 @@
+{
+ "id": "vivekananda",
+ "name": "Swami Vivekananda",
+ "names": {
+  "hi": "स्वामी विवेकानंद",
+  "kn": "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ",
+  "ta": "சுவாமி விவேகானந்தர்",
+  "te": "స్వామి వివేకానంద",
+  "ml": "സ്വാമി വിവേകാനന്ദൻ"
+ },
+ "tagline": "The monk who told Chicago about tolerance and India about its poor",
+ "taglineTr": {
+  "hi": "वह संन्यासी जिसने शिकागो को सहिष्णुता और भारत को उसके ग़रीबों के बारे में बताया",
+  "kn": "ಚಿಕಾಗೋಗೆ ಸಹಿಷ್ಣುತೆಯನ್ನೂ ಭಾರತಕ್ಕೆ ಅದರ ಬಡವರನ್ನೂ ತೋರಿಸಿದ ಸನ್ಯಾಸಿ",
+  "ta": "சிகாகோவுக்குச் சகிப்புத்தன்மையையும் இந்தியாவுக்கு அதன் ஏழைகளையும் எடுத்துச் சொன்ன துறவி",
+  "te": "చికాగోకు సహనాన్ని, భారతానికి దాని పేదలను గుర్తుచేసిన సన్యాసి",
+  "ml": "ചിക്കാഗോയോട് സഹിഷ്ണുതയെക്കുറിച്ചും ഇന്ത്യയോട് അതിന്റെ ദരിദ്രരെക്കുറിച്ചും പറഞ്ഞ സന്ന്യാസി"
+ },
+ "life": "1863–1902",
+ "regions": [
+  "east",
+  "south"
+ ],
+ "places": [
+  "calcutta"
+ ],
+ "summary": "Narendranath Datta was a law student full of doubt until he met the temple priest Ramakrishna. As Swami Vivekananda he made Vedanta known in America, and came home with a new idea for monks: serve the hungry first.",
+ "story": [
+  {
+   "heading": "The doubter",
+   "when": "1863–1886",
+   "text": [
+    "Born in Calcutta to a lawyer's family, he studied Western philosophy, sang beautifully and asked every holy man the same question: have you seen God? Ramakrishna, the half-literate priest of the Kali temple at Dakshineswar, said yes, as clearly as I see you. Narendra resisted him for years. Then his father died bankrupt, he could find no work, and he went hungry. By the time Ramakrishna died of throat cancer in 1886 he was the leader of a small band of young disciples."
+   ]
+  },
+  {
+   "heading": "Walking India",
+   "when": "1888–1893",
+   "text": [
+    "He crossed the country on foot and by train, staying with princes and sweepers alike. At the southern tip, at Kanyakumari, at the end of 1892, he sat on a rock in the sea and decided that a religion that does not feed the hungry is worth nothing. Friends in Madras and the Raja of Khetri paid for a ticket to America."
+   ]
+  },
+  {
+   "heading": "Chicago",
+   "when": "September 1893",
+   "text": [
+    "At the World's Parliament of Religions he began with the words \"Sisters and brothers of America\", and several thousand people stood up and cheered. He spoke of a tradition that accepts all religions as true. Read [[fs:vivekananda-at-chicago|the page on Chicago]]. He lectured in America and Britain for over three years; the Irish teacher Margaret Noble, later Sister Nivedita, followed him to India."
+   ]
+  },
+  {
+   "heading": "The mission",
+   "when": "1897–1902",
+   "text": [
+    "He landed at Colombo in 1897 as a hero and told crowds from Ramnad to Almora to give up weakness, priestcraft and \"don't-touchism\". On 1 May 1897 he founded the Ramakrishna Mission, whose monks run hospitals, schools and relief camps. Worn out by diabetes and asthma, he died at Belur, near Calcutta, on 4 July 1902. He was thirty-nine."
+   ]
+  }
+ ],
+ "legacy": [
+  "[[person:subhas-chandra-bose|Subhas Bose]] and many revolutionaries grew up on his books. His birthday, 12 January, is National Youth Day. Very different political groups in India quote him today; his words on caste, on the poor and on the truth of all religions do not fit easily into any one of them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His letters and lectures, nine volumes of them, and memoirs of people who knew him."
+  }
+ ],
+ "related": [
+  "adi-shankara",
+  "ram-mohan-roy",
+  "subhas-chandra-bose",
+  "aurobindo-ghose"
+ ],
+ "sources": [
+  {
+   "title": "Swami Vivekananda (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+   "unverified": true
+  },
+  {
+   "title": "Amiya P. Sen, Swami Vivekananda (Oxford University Press, 2000)",
+   "url": "https://openlibrary.org/search?q=Swami+Vivekananda+Amiya+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Tapan Raychaudhuri, Europe Reconsidered: Perceptions of the West in Nineteenth-Century Bengal (Oxford University Press, 1988)",
+   "url": "https://openlibrary.org/search?q=Europe+Reconsidered+Raychaudhuri",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "muhammad-of-ghor",
+ "name": "Muhammad of Ghor",
+ "names": {
+  "hi": "मुहम्मद ग़ोरी",
+  "kn": "ಮಹಮ್ಮದ್ ಘೋರಿ",
+  "ta": "முகமது கோரி",
+  "te": "మహమ్మద్ ఘోరీ",
+  "ml": "മുഹമ്മദ് ഗോറി"
+ },
+ "tagline": "Ghurid sultan from the mountains of Afghanistan whose victory at Tarain in 1192 opened north India to the rule of the Delhi sultans",
+ "life": "c. 1144–1206",
+ "regions": [
+  "northwest",
+  "ganga",
+  "centralasia"
+ ],
+ "places": [
+  "ghazni",
+  "tarain",
+  "lahore"
+ ],
+ "summary": "Mu'izz-ud-din Muhammad bin Sam, called Muhammad of Ghor or Ghori, ruled Ghazni for his elder brother and led his armies into India for thirty years. He lost to the Chaulukyas of Gujarat in 1178 and to Prithviraj Chauhan at Tarain in 1191, came back the next year and won. His slave-commanders, led by Qutb-ud-din Aibak, held north India after he was killed in 1206, and founded the Delhi Sultanate.",
+ "story": [
+  {
+   "heading": "From Ghor to Ghazni",
+   "when": "c. 1144–1186",
+   "text": [
+    "Ghor is a land of high valleys in central Afghanistan whose chiefs, the Shansabanis, rose in the twelfth century from vassals of the Ghaznavids to rulers of an empire. Muhammad was born around 1144. His elder brother Ghiyas-ud-din became sultan at Firozkoh and in 1173 gave Muhammad the city of Ghazni to rule; the brothers worked together for thirty years, the elder fighting in the west, the younger in the east.",
+    "Muhammad marched into India almost every year. He took Multan and Uch in 1175. In 1178 he crossed the desert to attack Gujarat, and the army of the young Chaulukya king Mularaja II, led, Gujarati sources say, by his mother [[person:naikidevi|Naikidevi]], defeated him at Kasahrada near Mount Abu. He turned to Punjab instead, took Peshawar and Sialkot, and in 1186 ended the last Ghaznavid kingdom at Lahore."
+   ]
+  },
+  {
+   "heading": "Tarain",
+   "when": "1191–1194",
+   "text": [
+    "In 1191 he attacked the fort of Tabarhindh (Bathinda) and was met at Tarain, near Thanesar, by [[person:prithviraj-chauhan|Prithviraj Chauhan]] of Ajmer and his allies. His army broke, and he himself was wounded and carried from the field. The next year he returned with a larger army of mounted archers and, in the [[event:battles-of-tarain|second battle of Tarain]] in 1192, defeated and captured Prithviraj, who was later put to death. In 1194, at Chandawar near Etawah, he defeated Jaichand, the Gahadavala king of Kanauj.",
+    "He left the conquered lands to his Turkish slave-commanders, above all [[person:qutb-ud-din-aibak|Qutb-ud-din Aibak]] at Delhi, while [[person:muhammad-bin-bakhtiyar-khalji|Bakhtiyar Khalji]] went east into Bihar and Bengal. Gold coins struck in his name in India kept the old design with the goddess Lakshmi and his name in Nagari letters."
+   ]
+  },
+  {
+   "heading": "Sultan and death",
+   "when": "1203–1206",
+   "text": [
+    "When Ghiyas-ud-din died in 1203 Muhammad became sole sultan. In 1204 the Khwarazm Shah defeated him badly at Andkhud on the Oxus, and rumours of his death set off a rising of the Khokhars in Punjab, which he crushed in the winter of 1205. On the way back, on 15 March 1206, he was killed in his tent at Damyak on the Jhelum while at prayer, by Ismaili assassins according to some chroniclers, by Khokhars according to others. He had no son. His commanders divided his empire: Yildiz took Ghazni, Qubacha Multan and Aibak Lahore and Delhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "His victory at Tarain began nearly seven centuries in which much of north India was ruled by dynasties of Turkish, Afghan and Central Asian origin, from the [[event:delhi-sultanate-begins|Delhi Sultanate]] to the Mughals.",
+  "In Pakistan a missile and many streets bear his name; in Indian memory Tarain is often told as the fall of Prithviraj."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, inscriptions, and the chronicles of Minhaj-us-Siraj and Hasan Nizami; Persian and Sanskrit sources from both sides."
+  },
+  {
+   "label": "tradition",
+   "text": "The Prithviraj Raso, a later poem, tells of Prithviraj's captivity and his killing of Muhammad; historians do not accept this story."
+  },
+  {
+   "label": "debated",
+   "text": "Who killed him, and why the Indian kings failed to unite against him."
+  }
+ ],
+ "related": [
+  "prithviraj-chauhan",
+  "qutb-ud-din-aibak",
+  "naikidevi"
+ ],
+ "sources": [
+  {
+   "title": "Muhammad of Ghor (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Ghurids (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/ghurids",
+   "unverified": true
+  }
+ ]
+}

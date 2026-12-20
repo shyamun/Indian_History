@@ -1,0 +1,76 @@
+{
+ "id": "shah-jahan",
+ "name": "Shah Jahan",
+ "tagline": "The builder of the Taj Mahal, who ended as his own son's prisoner",
+ "life": "1592–1666",
+ "summary": "Under Shah Jahan the Mughal court reached the top of its splendour. He lost the wife he loved, built her the most famous tomb on earth, founded a new Delhi, and spent his last eight years looking at the Taj from a window in Agra fort.",
+ "story": [
+  {
+   "heading": "The favourite grandson",
+   "when": "1592–1628",
+   "text": [
+    "Prince Khurram was brought up by his grandfather [[person:akbar|Akbar]]. He married Arjumand Banu, later [[person:mumtaz-mahal|Mumtaz Mahal]], in 1612, defeated Mewar and the Deccan for his father [[person:jahangir|Jahangir]], and was named King of the World. Then he rebelled, partly out of fear of the powerful empress Nur Jahan, and wandered for years as an outlaw. When his father died, he had his brother and several cousins and nephews killed and took the throne in 1628."
+   ]
+  },
+  {
+   "heading": "Mumtaz",
+   "when": "1631",
+   "text": [
+    "She went with him on every campaign and gave birth to fourteen children. The last killed her, at Burhanpur in June 1631. The court historian writes that his beard turned white within days, and that for two years he would not hear music. For her he built the Taj Mahal, with the architect [[person:ustad-ahmad-lahori|Ustad Ahmad Lahori]] and perhaps twenty thousand workers. Read [[event:taj-mahal|the story of the Taj Mahal]]."
+   ]
+  },
+  {
+   "heading": "Splendour and its cost",
+   "when": "1628–1657",
+   "text": [
+    "He sat on the Peacock Throne, heavy with rubies and emeralds, built the Red Fort and the Jama Masjid in his new city of Shahjahanabad, today's Old Delhi, and collected the finest painters. Golconda and Bijapur bowed. But the wars to win back his family's old lands in Central Asia and the city of Kandahar cost a fortune and gained nothing. A famine in Gujarat and the Deccan in 1630–32 killed enormous numbers of people; he opened soup kitchens, far too few.",
+    "He was stricter in religion than his father and grandfather and had some new temples pulled down, yet Hindu nobles, poets and musicians stayed at his court, and his eldest son Dara Shukoh had the Upanishads translated into Persian."
+   ]
+  },
+  {
+   "heading": "Four sons",
+   "when": "1657–1666",
+   "text": [
+    "When he fell ill in 1657 his four sons went to war. [[person:aurangzeb|Aurangzeb]] beat the others, put Dara to death and locked his father up in Agra fort. His daughter Jahanara stayed with him until he died in January 1666. He was laid beside Mumtaz; his grave is the only thing in the Taj that breaks the balance of the plan."
+   ]
+  }
+ ],
+ "legacy": [
+  "When people picture the [[dynasty:mughals|Mughals]], they mostly picture his white marble. [[person:rabindranath-tagore|Tagore]] called the Taj a tear on the face of time."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The official Padshahnama, its paintings, buildings, and European travellers such as Bernier and Tavernier."
+  },
+  {
+   "label": "tradition",
+   "text": "That he cut off the builders' hands, or planned a black Taj across the river; there is no evidence for either."
+  }
+ ],
+ "related": [
+  "jahangir",
+  "mumtaz-mahal",
+  "aurangzeb",
+  "ustad-ahmad-lahori",
+  "amanat-khan",
+  "jean-baptiste-tavernier"
+ ],
+ "sources": [
+  {
+   "title": "Shah Jahan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shah_Jahan",
+   "unverified": true
+  },
+  {
+   "title": "Taj Mahal (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/252/",
+   "unverified": true
+  },
+  {
+   "title": "Ebba Koch, The Complete Taj Mahal and the Riverfront Gardens of Agra (Thames and Hudson, 2006)",
+   "url": "https://openlibrary.org/search?q=The+Complete+Taj+Mahal+Koch",
+   "unverified": true
+  }
+ ]
+}

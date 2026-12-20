@@ -1,0 +1,143 @@
+{
+ "id": "kalachuris-of-tripuri",
+ "kind": "dynasty",
+ "name": "The Kalachuris of Tripuri",
+ "names": {
+  "hi": "त्रिपुरी के कलचुरि",
+  "kn": "ತ್ರಿಪುರಿಯ ಕಳಚುರಿಗಳು",
+  "ta": "திரிபுரியின் கலச்சூரிகள்",
+  "te": "త్రిపురి కలచురులు",
+  "ml": "ത്രിപുരിയിലെ കലചൂരികൾ"
+ },
+ "from": 675,
+ "to": 1212,
+ "approx": true,
+ "tagline": "Kings of the upper Narmada who struck gold coins of the goddess Lakshmi",
+ "taglineTr": {
+  "hi": "ऊपरी नर्मदा के राजा, जिन्होंने देवी लक्ष्मी की छवि वाले सोने के सिक्के ढाले",
+  "kn": "ಲಕ್ಷ್ಮೀದೇವಿಯ ಚಿತ್ರವಿರುವ ಚಿನ್ನದ ನಾಣ್ಯಗಳನ್ನು ಟಂಕಿಸಿದ ಮೇಲಿನ ನರ್ಮದಾ ಪ್ರದೇಶದ ರಾಜರು",
+  "ta": "லட்சுமி தேவியின் உருவம் பொறித்த பொற்காசுகளை வெளியிட்ட மேல் நர்மதைப் பகுதி அரசர்கள்",
+  "te": "లక్ష్మీదేవి బొమ్మ ఉన్న బంగారు నాణేలను ముద్రించిన ఎగువ నర్మదా ప్రాంత రాజులు",
+  "ml": "ലക്ഷ്മീദേവിയുടെ രൂപമുള്ള സ്വർണനാണയങ്ങൾ അടിച്ച മേൽനർമദാ പ്രദേശത്തെ രാജാക്കന്മാർ"
+ },
+ "regions": [
+  "central"
+ ],
+ "place": "jabalpur",
+ "emblem": "bull",
+ "rows": [
+  "Kalachuris of Tripuri"
+ ],
+ "focus": {
+  "year": 1050,
+  "zoom": 5.4
+ },
+ "summary": "From Tripuri, near today's Jabalpur, the Kalachuris ruled the Chedi country on the upper Narmada for about five centuries. They married into the great houses of the Deccan and the north and fought most of them. Under Gangeyadeva and his son Lakshmi-Karna, in the 11th century, they were for a short time the strongest power in central India.",
+ "story": [
+  {
+   "heading": "The Chedi country",
+   "when": "c. 675–1015",
+   "text": [
+    "The family claimed descent from the Haihayas of the epics. Its records call its land Dahala, the country around Tripuri, today the village of Tewar a few kilometres west of Jabalpur. The first king known from inscriptions, Vamaraja, lived around 675. Kokalla I, in the late 9th century, made the house known: his inscriptions say he supported kings on every side, and one of his daughters married the [[dynasty:rashtrakutas|Rashtrakuta]] king Krishna II.",
+    "Tripuri had a court worth visiting. The playwright Rajashekhara, who had worked for the [[dynasty:pratiharas|Pratiharas]] at Kannauj, wrote a play for the Kalachuri king Yuvarajadeva I in the 10th century."
+   ]
+  },
+  {
+   "heading": "Gold of the goddess",
+   "when": "c. 1015–1073",
+   "text": [
+    "Gangeyadeva took the title Vikramaditya and pushed east to Prayag and Varanasi. His gold coins, with the seated goddess Lakshmi on one side and his name on the other, were trusted so widely that later kings copied the design, among them [[person:muhammad-of-ghor|Muhammad of Ghor]] after he took the north.",
+    "His son Lakshmi-Karna fought nearly every neighbour: the [[dynasty:palas-and-senas|Palas]] of Bengal, the Chandelas, the [[dynasty:chalukyas|Chalukyas]] of Kalyani and the Paramaras of Malwa. Allied with Bhima I of Gujarat, he helped to bring down [[person:bhoja|Bhoja]] of Malwa around 1055, and he built a temple called Karnameru at Varanasi. Tibetan tradition says that the Buddhist teacher Atisha made peace between Karna and the Pala king Nayapala."
+   ]
+  },
+  {
+   "heading": "Slow decline",
+   "when": "c. 1073–1212",
+   "text": [
+    "Karna's last years went badly. The Chandela king Kirtivarman defeated him, a victory celebrated in a Sanskrit play written at the Chandela court, the Prabodhachandrodaya. Karna's successors held the Narmada country for more than a century, pressed by the Chandelas, the Paramaras and the Gahadavalas. The last known king, Trailokyamalla, appears in an inscription of 1212. How the house ended is not clear."
+   ]
+  },
+  {
+   "heading": "Other Kalachuris",
+   "text": [
+    "The name was shared. A Kalachuri family ruled from Mahishmati on the Narmada in the 6th century, until the Chalukyas of Badami defeated it. A branch of the Tripuri house ruled from Ratanpur in Chhattisgarh until the Marathas took it in the 18th century. In the 12th century Bijjala, a Kalachuri vassal, took the Chalukya throne of Kalyani for a time, in the years of [[person:basavanna|Basavanna]]. The Kalachuri or Chedi era, counted from 248–249 CE, was used in inscriptions across central and western India."
+   ]
+  }
+ ],
+ "legacy": [
+  "The circle of the sixty-four yoginis above the marble gorge at Bheraghat and the old temples of Amarkantak date from their time.",
+  "Their gold coin of the seated Lakshmi became a model for north Indian coins for two centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper-plate grants and stone inscriptions, collected by V. V. Mirashi in 1955, and their coins."
+  },
+  {
+   "label": "tradition",
+   "text": "The descent from the Haihayas of the epics."
+  },
+  {
+   "label": "debated",
+   "text": "How and when the house came to an end."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Kokalla I",
+   "when": "c. 850–890",
+   "note": "Married a daughter to the Rashtrakuta king"
+  },
+  {
+   "name": "Yuvarajadeva I",
+   "when": "c. 915–945",
+   "note": "Patron of the playwright Rajashekhara"
+  },
+  {
+   "name": "Gangeyadeva",
+   "when": "c. 1015–1041",
+   "note": "Gold coins of Lakshmi; reached Prayag"
+  },
+  {
+   "name": "Lakshmi-Karna",
+   "when": "c. 1041–1073",
+   "note": "Wars on every side; temple at Varanasi"
+  },
+  {
+   "name": "Yashahkarna",
+   "when": "c. 1073–1123",
+   "note": "Kept the core after his father's defeats"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch04",
+  "ch05",
+  "ch06"
+ ],
+ "related": [
+  "rashtrakutas",
+  "pratiharas",
+  "palas-and-senas",
+  "chalukyas",
+  "rajputs"
+ ],
+ "sources": [
+  {
+   "title": "Kalachuris of Tripuri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalachuris_of_Tripuri",
+   "unverified": true
+  },
+  {
+   "title": "V. V. Mirashi, Inscriptions of the Kalachuri-Chedi Era (Corpus Inscriptionum Indicarum IV, 1955)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Kalachuri-Chedi+Era+Mirashi",
+   "unverified": true
+  },
+  {
+   "title": "R. K. Sharma, The Kalachuris and Their Times (1980)",
+   "url": "https://openlibrary.org/search?q=The+Kalachuris+and+their+times+Sharma",
+   "unverified": true
+  }
+ ]
+}

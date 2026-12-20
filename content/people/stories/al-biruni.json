@@ -1,0 +1,74 @@
+{
+ "id": "al-biruni",
+ "name": "Al-Biruni",
+ "tagline": "The scholar who came with an invader and tried to understand India",
+ "life": "973–c. 1050",
+ "summary": "Al-Biruni was taken to Ghazni as part of the booty of war. While Mahmud raided India, he learned Sanskrit, sat with Brahmin scholars and wrote a book on Indian religion, science and customs so fair that it still surprises readers.",
+ "story": [
+  {
+   "heading": "From Khwarazm to Ghazni",
+   "when": "973–1017",
+   "text": [
+    "He was born in Khwarazm, south of the Aral Sea. By thirty he had written on calendars, eclipses and the shape of the earth, and had exchanged sharp letters with the philosopher Ibn Sina. In 1017 [[person:mahmud-of-ghazni|Mahmud]] conquered his country and carried off its scholars."
+   ]
+  },
+  {
+   "heading": "Learning India",
+   "when": "c. 1017–1030",
+   "text": [
+    "He spent time in the Punjab, perhaps under orders not to leave. At a fort called Nandana he measured a mountain and the dip of the horizon, and calculated the radius of the earth very closely. He bought Sanskrit books wherever he could and hired pandits to explain them. At first, he says, he stood before Indian astronomers like a pupil before a master; soon he was explaining things to them, and they asked who his teacher was."
+   ]
+  },
+  {
+   "heading": "The book on India",
+   "when": "c. 1030",
+   "text": [
+    "His Kitab fi Tahqiq ma li'l-Hind runs to eighty chapters, on God and the soul, caste, marriage, festivals, weights, geography and above all astronomy. He quotes the Gita, the Puranas and Patanjali, and compares them with the Greeks. He does not hide what he dislikes, the pride of the Brahmins and the treatment of those they call unclean, and he is just as open about his own side. Mahmud, he wrote, ruined the prosperity of the country, and the Hindus became like dust scattered in all directions; that is why they hate Muslims and why their sciences have moved away to Kashmir and Benares.",
+    "He says his aim is not to argue but to give a simple record of facts, and to let Hindus speak in their own words."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1030–c. 1050",
+   "text": [
+    "Mahmud's son Masud treated him well and received a great astronomical handbook in return. He is said to have written over 140 works; on his deathbed he was still asking a visitor about a point of law."
+   ]
+  }
+ ],
+ "legacy": [
+  "Edward Sachau's translation of 1888 made him one of the first sources historians turn to for eleventh-century India. Few writers anywhere have described a people at war with their own ruler with such care."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own books."
+  },
+  {
+   "label": "debated",
+   "text": "How far into India he travelled and whom exactly he learned from."
+  }
+ ],
+ "related": [
+  "mahmud-of-ghazni",
+  "brahmagupta",
+  "varahamihira",
+  "al-utbi"
+ ],
+ "sources": [
+  {
+   "title": "Al-Biruni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Al-Biruni",
+   "unverified": true
+  },
+  {
+   "title": "Edward C. Sachau (translator), Alberuni's India (Trübner, 1888)",
+   "url": "https://openlibrary.org/search?q=Alberuni%27s+India+Sachau",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Somanatha: The Many Voices of a History (Penguin, 2004)",
+   "url": "https://openlibrary.org/search?q=Somanatha+The+Many+Voices+of+a+History",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "alauddin-khalji",
+ "name": "Alauddin Khalji",
+ "tagline": "The sultan of Delhi who kept the Mongols out, fixed the price of bread and emptied the treasuries of the south",
+ "life": "r. 1296–1316",
+ "summary": "Alauddin took the throne by murdering his uncle and held it by leaving nothing to chance. He beat back the Mongols, conquered Gujarat and Rajasthan, sent armies to the tip of India and controlled the price of everything from grain to needles.",
+ "story": [
+  {
+   "heading": "Blood and gold",
+   "when": "1296",
+   "text": [
+    "As governor of Kara he raided Devagiri in the Deccan without telling his uncle and father-in-law, Sultan Jalal-ud-din. He came home with enormous treasure, and when the old man, who loved him, came to congratulate him, he had him killed at their embrace. He rode to Delhi throwing gold coins to the crowd."
+   ]
+  },
+  {
+   "heading": "Against the Mongols",
+   "when": "1297–1306",
+   "text": [
+    "Mongol armies from Central Asia came almost every year, and twice reached Delhi. Alauddin fought them in the open at Kili in 1299, then built the new walled city of Siri, repaired the western forts and kept a large standing army, branding its horses so that officers could not cheat. After 1306 the great attacks stopped."
+   ]
+  },
+  {
+   "heading": "Conquests",
+   "when": "1299–1311",
+   "text": [
+    "His generals took Gujarat, and he himself besieged Ranthambore and, in 1303, [[event:siege-of-chittor-1303|Chittor]]. The story that he wanted its queen Padmini comes from a poem of 1540. In the south his slave general [[person:malik-kafur|Malik Kafur]] took tribute from Devagiri, Warangal and Dwarasamudra and marched as far as Madurai. He asked for treasure and elephants, not for land. See [[event:malik-kafur-in-the-south|Malik Kafur in the south]]."
+   ]
+  },
+  {
+   "heading": "The market and the spies",
+   "when": "c. 1303–1316",
+   "text": [
+    "To pay his soldiers he took half the crop in tax from the fields around Delhi, measured field by field, and ended the privileges of village headmen. Prices of grain, cloth, slaves and horses were fixed by order; merchants who gave short weight had the missing flesh cut from their own bodies, says the historian Barani. Spies reported from markets and noblemen's houses, and nobles needed permission to hold parties or marry into each other's families. Asked whether his rules agreed with religious law, he said he did not know; he did what he thought good for the state."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "1316",
+   "text": [
+    "Ill and suspicious of everyone but Kafur, he locked up his wife and sons and died in January 1316. The price controls died with him, and within four years so did his dynasty."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Alai Darwaza beside the Qutb Minar and the tank at Hauz Khas remain. He showed how much a sultan of Delhi could control, and how quickly it vanished when he was gone. More on [[dynasty:delhi-sultans|the sultans of Delhi]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Amir Khusrau, who praised him in his lifetime, inscriptions and coins."
+  },
+  {
+   "label": "tradition",
+   "text": "Padmini of Chittor, from Jayasi's Padmavat (1540)."
+  },
+  {
+   "label": "debated",
+   "text": "Barani, our main source for the market rules, wrote forty years later and liked to teach lessons."
+  }
+ ],
+ "related": [
+  "malik-kafur",
+  "amir-khusrau",
+  "ratnasimha",
+  "khizr-khan",
+  "prataparudra",
+  "ballala-iii"
+ ],
+ "sources": [
+  {
+   "title": "Alauddin Khalji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "unverified": true
+  },
+  {
+   "title": "Kishori Saran Lal, History of the Khaljis (The Indian Press, 1950)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Khaljis+Lal",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part One (Har-Anand, 1997)",
+   "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals+Satish+Chandra",
+   "unverified": true
+  }
+ ]
+}

@@ -17,6 +17,13 @@ Many of us learned history in bits and pieces: the Mauryas in one class, the Cho
 - **Languages**: English (default), Hindi, Kannada, Tamil, Telugu and Malayalam. Menus, region names and each chapter's title and summary are translated (draft translations); text not yet translated is shown in English with a small "English" chip.
 - **No reading limits**: chapters are as long as they need to be.
 
+## New in version 0.4 (branch `v0.4-people-and-dynasties`, work in progress)
+
+- **People tab**: 994 people who appear anywhere in the app, each with a page and a drawn symbol for their role (real pictures can be added in `data/portraits.json`). 128 have complete life stories; the others gather what the chapters, events and dynasty pages say about them. Names in chapters, events and other pages link to these pages.
+- **Dynasties & groups tab**: 76 pages (52 dynasties and 24 groups, such as the Bhakti saints or the Congress), each one story told from the side of the house or group, linked from the map, the panel and the timeline.
+- **Chapter 13, "Our own time" (2009–2026)**, and 33 new event pages from 1967 to 2026.
+- All new texts are in all six languages (the five translations are machine drafts, not yet read by native speakers). What is still open is in [PENDING_WORK.md](PENDING_WORK.md).
+
 ## Run it on your computer
 
 It is a static site with no build step. Any web server works:
@@ -56,14 +63,17 @@ index.html                 the single page
 assets/css/app.css         styles for both layouts
 assets/js/                 plain JavaScript modules, no framework
   main.js                  start-up and routing (#/map, #/chapters, #/chapter/ch03, #/event/kalinga-war,
-                           #/region/south, #/state/karnataka, #/people, #/person/<id>, #/glossary,
-                           #/timeline, #/about)
+                           #/region/south, #/state/karnataka, #/people, #/person/<id>, #/dynasties,
+                           #/dynasty/<id>, #/events, #/freedom, #/glossary, #/timeline, #/about)
   map.js                   MapLibre map, labels, places, popups
   panel.js, timebar.js     brief panel and time slider
   chapters.js, event.js     chapter pages and event pages (#/event/<id>)
   region.js, state.js      region pages and "My state through time"
   search.js                search (content/search/<lang>.json)
   person.js                people pages (#/people, #/person/<id>)
+  portrait.js              drawn portraits, or a picture from data/portraits.json
+  dynasty.js, emblem.js    Dynasties & groups pages (#/dynasties, #/dynasty/<id>) and their signs
+  events.js, freedom.js    the Specific events list and the freedom struggle collection
   glossary.js              glossary taps on chapter and event pages, and #/glossary
   offline.js               install as an app, offline note, "Keep every chapter offline" (with sw.js)
   reader.js                text size, dark mode, saved pages, share, read aloud, print
@@ -74,8 +84,11 @@ assets/js/                 plain JavaScript modules, no framework
   config.js                report inbox, repository link
 assets/vendor/maplibre-gl/ MapLibre GL JS 5.24.2 (BSD-3-Clause)
 assets/fonts/              Noto Sans for the five Indian scripts (SIL OFL)
-content/chapters/          the 13 chapters, one JSON file each
-content/events/            event pages (one JSON file per written event) and index.json (all 110 planned pages)
+content/chapters/          the 14 chapters (ch00–ch13), one JSON file each
+content/events/            event pages (one JSON file each, 141) and index.json
+content/freedom/           the freedom struggle collection (1857–1947), built by tools/build_freedom.py
+content/people/stories/    complete life stories, one JSON file per person
+content/dynasties/         Dynasties & groups pages, one JSON file each; index.json built by tools/build_dynasties.py
 content/i18n/              interface text and chapter briefs, one file per language
 data/territories/          territories by century (1947 onwards: modern.geojson)
 data/basemap/              coast, lakes, rivers
@@ -83,7 +96,8 @@ data/places.json           places shown on the map
 data/states.json           today's states and union territories ("My state through time")
 data/state_rulers.json     built by tools/build_states.py: map shapes covering each state's places
 content/search/            search lists, built by tools/build_search.py
-content/people/index.json  people pages, built by tools/build_people.py
+content/people/index.json  the people list, built by tools/build_people.py (extra.json: hand corrections)
+data/portraits.json        pictures of people, with credit and licence
 data/regions.json          the 14 story regions
 data/dynasties.json        who ruled each region, for the panel and the timeline
 tools/                     scripts that build the map data and check the content

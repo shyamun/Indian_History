@@ -1,6 +1,7 @@
 // Languages: English by default, plus Hindi, Kannada, Tamil, Telugu and Malayalam.
 // UI strings and chapter briefs come from content/i18n/<lang>.json. Any text not yet
 // translated is shown in English with a small grey "English" chip (no external link).
+import { CONFIG } from './config.js';
 import { esc, fetchJSON } from './util.js';
 
 export const LANGS = {
@@ -147,6 +148,27 @@ export function personWhen(p) {
   return (lang !== 'en' && p.whenTr && p.whenTr[lang]) || p.when || '';
 }
 
+// One line on who the person was (from the story, the freedom collection or an event page).
+export function personRole(p) {
+  if (lang !== 'en' && p.roleTr && p.roleTr[lang]) return { text: p.roleTr[lang], translated: true };
+  return { text: p.role || '', translated: lang === 'en' || !p.role };
+}
+
+// A page of the Dynasties & groups tab: its name, its one line and its years.
+export function dynastyPageName(d) {
+  return (lang !== 'en' && d.names && d.names[lang]) || d.name;
+}
+
+export function dynastyTagline(d) {
+  if (lang !== 'en' && d.taglineTr && d.taglineTr[lang]) return { text: d.taglineTr[lang], translated: true };
+  return { text: d.tagline, translated: lang === 'en' };
+}
+
+export function dynastySpan(d) {
+  const s = `${fmtYear(d.from)} – ${fmtYear(d.to)}`;
+  return d.approx ? t('era.approx', { s }) : s;
+}
+
 export function regionName(id, fallback) {
   return lookup(dict, `regions.${id}`) || lookup(en, `regions.${id}`) || fallback || id;
 }
@@ -159,7 +181,7 @@ export function fmtYear(y) {
 export function fmtSpan(ch) {
   if (ch.id === 'ch00') return t('era.prologue', { y: fmtYear(-322) });
   if (lang === 'en' && ch.span) return ch.span;
-  const end = ch.id === 'ch12' ? ch.to : ch.to + 1;
+  const end = ch.to >= CONFIG.maxYear ? ch.to : ch.to + 1;
   const s = `${fmtYear(ch.from)} – ${fmtYear(end === 0 ? 1 : end)}`;
   return ch.approx ? t('era.approx', { s }) : s;
 }
@@ -180,18 +202,20 @@ export function localText(text, translated) {
 //   [[event:kalinga-war|the Kalinga war]]          the event page
 //   [[event:kalinga-war#step-2|Ashoka's remorse]]  a part of it: #step-N (Nth story heading), #background, #aftermath, #people, #how
 //   [[person:mahatma-gandhi|Gandhi]]               a person page
+//   [[dynasty:mauryas|the Mauryas]]                a page of the Dynasties & groups tab
 //   [[fs:bardoli-satyagraha|Bardoli]]               a page of the freedom struggle collection (#/freedom/<id>)
 export function richText(text) {
   return esc(text)
     .replace(/\[\[event:([a-z0-9-]+)(?:#([a-z0-9-]+))?\|([^\]]+)\]\]/g, (m, id, part, label) =>
       `<a class="event-link${part ? ' part-link' : ''}" href="#/event/${id}${part ? `/${part}` : ''}">${label}</a>`)
     .replace(/\[\[person:([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="person-link" href="#/person/${id}">${label}</a>`)
+    .replace(/\[\[dynasty:([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="person-link" href="#/dynasty/${id}">${label}</a>`)
     .replace(/\[\[fs:([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="event-link" href="#/freedom/${id}">${label}</a>`);
 }
 
 // Removes the [[event:…|…]] and [[person:…|…]] markup and keeps the words (for titles and report context).
 export function plainText(text) {
-  return String(text ?? '').replace(/\[\[(?:event|person|fs):[a-z0-9-]+(?:#[a-z0-9-]+)?\|([^\]]+)\]\]/g, '$1');
+  return String(text ?? '').replace(/\[\[(?:event|person|dynasty|fs):[a-z0-9-]+(?:#[a-z0-9-]+)?\|([^\]]+)\]\]/g, '$1');
 }
 
 export function englishOnly() {

@@ -1,0 +1,189 @@
+{
+ "id": "reformers",
+ "kind": "group",
+ "name": "The reformers of the nineteenth century",
+ "names": {
+  "hi": "उन्नीसवीं सदी के समाज सुधारक",
+  "kn": "ಹತ್ತೊಂಬತ್ತನೇ ಶತಮಾನದ ಸಮಾಜ ಸುಧಾರಕರು",
+  "ta": "பத்தொன்பதாம் நூற்றாண்டின் சமூகச் சீர்திருத்தவாதிகள்",
+  "te": "పందొమ్మిదో శతాబ్దపు సంఘ సంస్కర్తలు",
+  "ml": "പത്തൊമ്പതാം നൂറ്റാണ്ടിലെ സാമൂഹിക പരിഷ്കർത്താക്കൾ"
+ },
+ "from": 1815,
+ "to": 1929,
+ "approx": true,
+ "tagline": "They argued about widows, schools, caste and God, and changed ordinary life",
+ "taglineTr": {
+  "hi": "विधवा, स्कूल, जाति और ईश्वर पर बहस की और रोज़मर्रा की ज़िंदगी बदल दी",
+  "kn": "ವಿಧವೆಯರು, ಶಾಲೆ, ಜಾತಿ, ದೇವರ ಬಗ್ಗೆ ವಾದಿಸಿ ದಿನನಿತ್ಯದ ಬದುಕನ್ನೇ ಬದಲಿಸಿದರು",
+  "ta": "கைம்பெண், பள்ளி, சாதி, கடவுள் பற்றி விவாதித்து அன்றாட வாழ்வையே மாற்றியவர்கள்",
+  "te": "వితంతువులు, బడులు, కులం, దేవుడి గురించి వాదించి రోజువారీ జీవితాన్నే మార్చారు",
+  "ml": "വിധവകളെയും വിദ്യാലയങ്ങളെയും ജാതിയെയും ദൈവത്തെയും കുറിച്ചു വാദിച്ച് നിത്യജീവിതം മാറ്റിയവർ"
+ },
+ "regions": [
+  "east",
+  "deccan",
+  "west",
+  "northwest",
+  "ganga",
+  "south"
+ ],
+ "place": "calcutta",
+ "emblem": "book",
+ "focus": {
+  "year": 1860,
+  "zoom": 4.0
+ },
+ "summary": "Between 1815 and the 1920s men and women of every region asked hard questions of their own society. Some wanted to clean an old religion, some to break with it, some only to open a school. They disagreed on almost everything and were shouted at by their neighbours. Most Indians today live by rules they won.",
+ "story": [
+  {
+   "heading": "Bengal begins",
+   "when": "1815–1856",
+   "text": [
+    "[[person:ram-mohan-roy|Ram Mohan Roy]] read the Upanishads, the Quran and the Bible and found one God in all. His Brahmo Samaj dropped images and, later, caste. He wrote against the burning of widows, which was [[event:ban-on-sati|banned in 1829]]. Ishwar Chandra Vidyasagar, a Sanskrit scholar, proved from the old texts that widows may marry again; the law came in 1856, and he paid for weddings from his own pocket."
+   ]
+  },
+  {
+   "heading": "Maharashtra: from below",
+   "when": "1848–1890",
+   "text": [
+    "[[person:jyotirao-phule|Jyotirao]] and [[person:savitribai-phule|Savitribai Phule]] did not ask Brahmins for reform but taught girls and outcastes themselves. Read [[event:phules-girls-school|about their school]]. Their [[fs:satyashodhak-samaj|Society of Truth-seekers]] married people without priests. Judge [[person:mahadev-govind-ranade|Ranade]] and his friends took a gentler road. Pandita Ramabai, a widow and scholar, opened homes for widows and shocked everyone by becoming a Christian."
+   ]
+  },
+  {
+   "heading": "Back to the Vedas, on to the world",
+   "when": "1863–1902",
+   "text": [
+    "In the north Dayananda's [[fs:arya-samaj-founded|Arya Samaj]] called idols and caste by birth a later error and founded hundreds of schools; it also set out to win back converts, which made enemies. [[person:vivekananda|Vivekananda]] told Hindus to be proud and to serve the poor.",
+    "[[person:syed-ahmad-khan|Syed Ahmad Khan]] asked Muslims to learn English and science and founded [[fs:aligarh-college-founded|the college at Aligarh]]; the scholars of Deoband, since 1866, chose a purified tradition instead. Sikhs and Parsis had reform societies of their own."
+   ]
+  },
+  {
+   "heading": "The south",
+   "when": "1870–1929",
+   "text": [
+    "In Kerala [[person:sree-narayana-guru|Narayana Guru]] taught \"one caste, one religion, one God for man\". In Andhra Veeresalingam fought for widows and for plain Telugu.",
+    "Laws followed slowly. In 1891 the age at which a wife could be made to live as one was raised from ten to twelve, against a storm of protest that [[person:bal-gangadhar-tilak|Tilak]] led. Only in 1929 was child marriage itself forbidden."
+   ]
+  }
+ ],
+ "legacy": [
+  "The women whom men had argued about soon spoke for themselves, in magazines, colleges and, from 1927, in [[fs:aiwc-founded|the All India Women's Conference]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Books, newspapers, letters and law reports."
+  },
+  {
+   "label": "debated",
+   "text": "How far reform reached beyond the towns and high castes, and how much was owed to British rule or to missionaries."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "ram-mohan-roy",
+   "name": "Ram Mohan Roy",
+   "when": "1772–1833",
+   "note": "One God, no burning of widows"
+  },
+  {
+   "name": "Ishwar Chandra Vidyasagar",
+   "when": "1820–1891",
+   "note": "Remarriage of widows; schools for girls"
+  },
+  {
+   "p": "jyotirao-phule",
+   "name": "Jyotirao Phule",
+   "when": "1827–1890",
+   "note": "Reform from below"
+  },
+  {
+   "p": "savitribai-phule",
+   "name": "Savitribai Phule",
+   "when": "1831–1897",
+   "note": "First woman teacher of modern India"
+  },
+  {
+   "name": "Dayananda Saraswati",
+   "when": "1824–1883",
+   "note": "Founder of the Arya Samaj"
+  },
+  {
+   "p": "syed-ahmad-khan",
+   "name": "Syed Ahmad Khan",
+   "when": "1817–1898",
+   "note": "College at Aligarh"
+  },
+  {
+   "p": "mahadev-govind-ranade",
+   "name": "M. G. Ranade",
+   "when": "1842–1901",
+   "note": "Judge and patient reformer"
+  },
+  {
+   "name": "Kandukuri Veeresalingam",
+   "when": "1848–1919",
+   "note": "Widows and plain Telugu"
+  },
+  {
+   "name": "Pandita Ramabai",
+   "when": "1858–1922",
+   "note": "Scholar; homes for widows"
+  },
+  {
+   "p": "vivekananda",
+   "name": "Swami Vivekananda",
+   "when": "1863–1902",
+   "note": "Pride and service"
+  },
+  {
+   "p": "sree-narayana-guru",
+   "name": "Sree Narayana Guru",
+   "when": "1856–1928",
+   "note": "One caste, one religion, one God"
+  }
+ ],
+ "members": [
+  "mrityunjay-vidyalankar",
+  "jagannath-shankarshet",
+  "fatima-sheikh",
+  "cynthia-farrar",
+  "satyendranath-tagore",
+  "swami-shraddhanand",
+  "annie-besant",
+  "radhakanta-deb"
+ ],
+ "events": [
+  "ban-on-sati",
+  "phules-girls-school"
+ ],
+ "chapters": [
+  "ch10",
+  "ch11"
+ ],
+ "related": [
+  "dalit-movement",
+  "dravidian-movement",
+  "congress",
+  "bhakti-saints",
+  "british-raj"
+ ],
+ "sources": [
+  {
+   "title": "Indian social reform (Wikipedia: Bengal Renaissance)",
+   "url": "https://en.wikipedia.org/wiki/Bengal_Renaissance",
+   "unverified": true
+  },
+  {
+   "title": "Kenneth W. Jones, Socio-Religious Reform Movements in British India (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Socio-Religious+Reform+Movements+in+British+India+Jones",
+   "unverified": true
+  },
+  {
+   "title": "Charles H. Heimsath, Indian Nationalism and Hindu Social Reform (Princeton University Press, 1964)",
+   "url": "https://openlibrary.org/search?q=Indian+Nationalism+and+Hindu+Social+Reform+Heimsath",
+   "unverified": true
+  }
+ ]
+}

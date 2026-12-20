@@ -1,0 +1,69 @@
+{
+ "id": "samudragupta",
+ "name": "Samudragupta",
+ "tagline": "Conqueror and musician, the king of the Allahabad pillar",
+ "life": "r. c. 335–375",
+ "summary": "On the pillar that already carried Ashoka's words on peace, Samudragupta's minister carved a hymn to war. It lists the kings he uprooted, captured or made to pay, from the Punjab to Kanchi. His coins show another side of him: a king sitting cross-legged, playing the veena.",
+ "story": [
+  {
+   "heading": "Chosen before his brothers",
+   "when": "c. 335",
+   "text": [
+    "He was the son of [[person:chandragupta-i|Chandragupta I]] and the Lichchhavi princess [[person:kumaradevi|Kumaradevi]], and liked to call himself daughter's son of the Lichchhavis. The pillar describes his father, in tears of joy before the whole court, embracing him and saying \"Protect the whole earth\", while his brothers looked on with pale faces. There may have been a struggle; a prince named Kacha struck a few gold coins and then vanishes."
+   ]
+  },
+  {
+   "heading": "The wars",
+   "when": "c. 335–360",
+   "text": [
+    "His poet and minister [[person:harishena|Harishena]] sorted the conquests into classes. Nine kings of the Ganga plain were violently uprooted and their lands taken. Forest chiefs became servants. Twelve kings of the Deccan and the east coast, as far as [[person:vishnugopa-of-kanchi|Vishnugopa of Kanchi]], were captured and then released, because lands so far away could be raided but not held. Frontier kingdoms such as Nepal and Kamarupa and the warrior republics of the west paid tribute and came to bow. See [[event:samudragupta-campaigns|Samudragupta's campaigns]].",
+    "Farther rulers, the Kushans, the Shakas and the people of Lanka, sent presents, and a Chinese source tells how king [[person:meghavarna|Meghavarna]] of Lanka got leave to build a monastery for his pilgrims at Bodh Gaya."
+   ]
+  },
+  {
+   "heading": "Horse and veena",
+   "when": "c. 350–375",
+   "text": [
+    "To mark his power he held the old horse sacrifice, long out of use, and struck gold coins with the horse standing before the altar. Other coins show him with bow, with battle-axe, trampling a tiger, and with a veena on his knee. The pillar calls him a king of poets, though not one verse of his is known."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made the [[dynasty:guptas|Gupta]] family the first power of the north for more than a century. A British historian once called him the Indian Napoleon; the comparison hides how much of his empire rested on tribute and respect rather than direct rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Allahabad pillar inscription and his gold coins."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his brothers fought him, who exactly some of the defeated kings were, and how long the tribute lasted."
+  }
+ ],
+ "related": [
+  "chandragupta-i",
+  "kumaradevi",
+  "harishena",
+  "chandragupta-ii",
+  "vishnugopa-of-kanchi",
+  "meghavarna"
+ ],
+ "sources": [
+  {
+   "title": "Samudragupta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Samudragupta",
+   "unverified": true
+  },
+  {
+   "title": "Allahabad Pillar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Allahabad_Pillar",
+   "unverified": true
+  },
+  {
+   "title": "John Faithfull Fleet, Inscriptions of the Early Gupta Kings and Their Successors (Corpus Inscriptionum Indicarum III, 1888)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Early+Gupta+Kings+Fleet",
+   "unverified": true
+  }
+ ]
+}

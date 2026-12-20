@@ -1,0 +1,143 @@
+{
+ "id": "revolutionaries",
+ "kind": "group",
+ "name": "The revolutionaries",
+ "names": {
+  "hi": "क्रांतिकारी",
+  "kn": "ಕ್ರಾಂತಿಕಾರಿಗಳು",
+  "ta": "புரட்சியாளர்கள்",
+  "te": "విప్లవకారులు",
+  "ml": "വിപ്ലവകാരികൾ"
+ },
+ "from": 1897,
+ "to": 1934,
+ "tagline": "Students with pistols, pamphlets and a date with the gallows",
+ "taglineTr": {
+  "hi": "पिस्तौल, पर्चे और फाँसी के फंदे से दोस्ती रखने वाले नौजवान",
+  "kn": "ಪಿಸ್ತೂಲು, ಕರಪತ್ರ ಹಿಡಿದು ನೇಣುಗಂಬಕ್ಕೂ ಅಂಜದ ಯುವಕರು",
+  "ta": "கைத்துப்பாக்கியும் துண்டறிக்கையும் ஏந்தி, தூக்குமேடைக்கும் அஞ்சாத இளைஞர்கள்",
+  "te": "పిస్తోళ్లు, కరపత్రాలతో ఉరికొయ్యకూ వెరవని యువకులు",
+  "ml": "തോക്കും ലഘുലേഖയുമായി കഴുമരത്തെപ്പോലും ഭയക്കാത്ത യുവാക്കൾ"
+ },
+ "regions": [
+  "east",
+  "deccan",
+  "northwest",
+  "ganga",
+  "south"
+ ],
+ "place": "lahore",
+ "emblem": "torch",
+ "focus": {
+  "year": 1928,
+  "zoom": 4.0
+ },
+ "summary": "Beside the great peaceful movement ran another, small and secret. Its members, most of them students in their twenties, believed that an empire held by force would go only by force. They killed a few officials and informers, robbed treasuries, printed books and died on the scaffold. Millions who followed Gandhi also hung their pictures on the wall.",
+ "story": [
+  {
+   "heading": "Pune and Bengal",
+   "when": "1897–1911",
+   "text": [
+    "The [[person:chapekar-brothers|Chapekar brothers]] shot a hated plague officer in Pune in 1897. In Bengal, after the partition of 1905, wrestling clubs such as [[fs:anushilan-samiti|the Anushilan Samiti]] turned into bomb-making societies. In 1908 [[person:khudiram-bose|Khudiram Bose]], eighteen years old, threw [[fs:muzaffarpur-bomb-1908|a bomb at a judge's carriage]] and killed two women who were not his target. He went smiling to his death, and weavers put his name into the borders of saris."
+   ]
+  },
+  {
+   "heading": "From London to San Francisco",
+   "when": "1905–1915",
+   "text": [
+    "At [[fs:india-house-london|India House]] in London [[person:vinayak-damodar-savarkar|Savarkar]] wrote that 1857 had been a war of independence. In California Punjabi farmers and students founded the [[fs:ghadar-party-founded|Ghadar party]]. When war came in 1914 several thousand sailed home to raise the army. Police spies knew the date. Read [[fs:ghadar-rising-1915|how the plan failed]]."
+   ]
+  },
+  {
+   "heading": "From bomb to book",
+   "when": "1923–1931",
+   "text": [
+    "A new group in the north [[fs:kakori-train-action|stopped a train at Kakori]] in 1925 to rob the government's cash. Four were hanged, among them the friends [[person:ram-prasad-bismil|Bismil]] and [[person:ashfaqulla-khan|Ashfaqulla]], a Hindu and a Muslim. Those who were left read Marx, put the word socialist into their name and began to think about farmers and workers. [[person:bhagat-singh|Bhagat Singh]]'s story belongs here."
+   ]
+  },
+  {
+   "heading": "Chittagong",
+   "when": "1930–1934",
+   "text": [
+    "In Chittagong a schoolteacher, [[person:surya-sen|Surya Sen]], and some sixty young men attacked two armouries on one night. Read [[fs:chittagong-armoury-raid|about the raid]]. They held out in villages for three years. Women joined them, and [[person:pritilata-waddedar|Pritilata Waddedar]] led an attack herself. By 1934 thousands were in camps without trial, and the movement was over. In the prisons most of its members turned to [[dynasty:communists|communism]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Gandhi honoured their courage and condemned their way; they thought his way too slow. Together they made the British feel that there was no loyal India left to rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records, secret police reports, letters from prison and memoirs."
+  },
+  {
+   "label": "debated",
+   "text": "The word. The British said terrorists; India says revolutionaries. They rarely attacked the public, but bystanders did die."
+  }
+ ],
+ "members": [
+  "vasudev-balwant-phadke",
+  "chapekar-brothers",
+  "khudiram-bose",
+  "prafulla-chaki",
+  "aurobindo-ghose",
+  "barindra-kumar-ghose",
+  "pulin-behari-das",
+  "bagha-jatin",
+  "shyamji-krishna-varma",
+  "bhikaiji-cama",
+  "vinayak-damodar-savarkar",
+  "madan-lal-dhingra",
+  "vanchinathan",
+  "v-v-s-aiyar",
+  "rash-behari-bose",
+  "kartar-singh-sarabha",
+  "lala-har-dayal",
+  "sohan-singh-bhakna",
+  "ram-prasad-bismil",
+  "ashfaqulla-khan",
+  "chandrashekhar-azad",
+  "bhagat-singh",
+  "sukhdev-thapar",
+  "shivaram-rajguru",
+  "jatindra-nath-das",
+  "durgawati-devi",
+  "surya-sen",
+  "pritilata-waddedar",
+  "kalpana-datta",
+  "bina-das",
+  "benoy-badal-dinesh",
+  "udham-singh"
+ ],
+ "events": [
+  "partition-of-bengal-and-swadeshi",
+  "jallianwala-bagh"
+ ],
+ "chapters": [
+  "ch11"
+ ],
+ "related": [
+  "congress",
+  "ina",
+  "communists",
+  "british-raj"
+ ],
+ "sources": [
+  {
+   "title": "Revolutionary movement for Indian independence (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Revolutionary_movement_for_Indian_independence",
+   "unverified": true
+  },
+  {
+   "title": "Kama Maclean, A Revolutionary History of Interwar India: Violence, Image, Voice and Text (Hurst, 2015)",
+   "url": "https://openlibrary.org/search?q=A+Revolutionary+History+of+Interwar+India+Maclean",
+   "unverified": true
+  },
+  {
+   "title": "Durba Ghosh, Gentlemanly Terrorists: Political Violence and the Colonial State in India, 1919–1947 (Cambridge University Press, 2017)",
+   "url": "https://openlibrary.org/search?q=Gentlemanly+Terrorists+Durba+Ghosh",
+   "unverified": true
+  }
+ ]
+}

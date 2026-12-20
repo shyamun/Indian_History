@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the search index content/search/<lang>.json from the chapters, events, places,
+"""Builds the search index content/search/<lang>.json from the chapters, people, events, places,
 dynasties and regions. Run it after changing any of them; tools/check_content.py warns
 when an index is out of date.
 
@@ -18,7 +18,7 @@ def load(path):
 
 
 def plain(text):
-    return re.sub(r'\[\[event:[a-z0-9-]+\|([^\]]+)\]\]', r'\1', text or '')
+    return re.sub(r'\[\[(?:event|person|dynasty|fs):[a-z0-9-]+(?:#[a-z0-9-]+)?\|([^\]]+)\]\]', r'\1', text or '')
 
 
 def year(y, lang, ui):
@@ -52,8 +52,19 @@ def build(lang):
     if os.path.exists(os.path.join(ROOT, 'content/people/index.json')):
         for p in load('content/people/index.json')['people']:
             name = (p.get('names') or {}).get(lang) or p['name']
+            # The second line says who it was; the years help to tell two people of one name apart.
             when = (p.get('whenTr') or {}).get(lang) or p.get('when', '')
-            add('person', name, when, f"#/person/{p['id']}", p['name'])
+            role = plain((p.get('roleTr') or {}).get(lang) or p.get('role', ''))
+            add('person', name, role or when, f"#/person/{p['id']}", p['name'])
+
+    # The Dynasties & groups tab (content/dynasties/index.json, built by tools/build_dynasties.py).
+    pages = load('content/dynasties/index.json')['dynasties'] if os.path.exists(os.path.join(ROOT, 'content/dynasties/index.json')) else []
+    row_page = {n: d['id'] for d in pages for n in d.get('rows', [])}
+    page_entry = {}
+    for d in pages:
+        name = (d.get('names') or {}).get(lang) or d['name']
+        add('dynasty', name, plain((d.get('taglineTr') or {}).get(lang) or d['tagline']), f"#/dynasty/{d['id']}", d['name'])
+        page_entry[d['id']] = out[-1]
 
     for e in load('content/events/index.json')['events']:
         title = ((e.get('tr') or {}).get(lang) or {}).get('title') or plain(e['title'])
@@ -63,10 +74,8 @@ def build(lang):
     if os.path.exists(os.path.join(ROOT, 'content/freedom/index.json')):
         for e in load('content/freedom/index.json')['entries']:
             tr = (e.get('tr') or {}).get(lang) or {}
-            if e['kind'] == 'event':
+            if e['kind'] == 'event':  # the fighters are in the people list above
                 add('event', tr.get('title') or e['title'], tr.get('when') or e['when'], f"#/freedom/{e['id']}", e['title'])
-            else:
-                add('person', tr.get('name') or e['name'], tr.get('role') or e['role'], f"#/freedom/{e['id']}", e['name'])
 
     # A place opens the map in the first chapter that names it.
     first = {}
@@ -88,6 +97,17 @@ def build(lang):
         seen.add(d['n'])
         name = (d.get('names') or {}).get(lang) or d['n']
         mid = (max(d['f'], -322) + max(d['t'], -322)) // 2
+        if d['n'] in row_page:
+            # A power that is told on a page of the Dynasties & groups tab is found through that page:
+            # its names become other names of the page's entry, so search shows the page once.
+            e = page_entry[row_page[d['n']]]
+            alias = [x for x in (e.get('a') or '').split(' / ') if x]
+            for n in (name, d['n']):
+                if n != e['t'] and n not in alias:
+                    alias.append(n)
+            if alias:
+                e['a'] = ' / '.join(alias)
+            continue
         add('dynasty', name, f"{year(d['f'], lang, ui)} – {year(d['t'], lang, ui)}", f'#/map?year={mid}', d['n'])
 
     for st in load('data/states.json')['states']:

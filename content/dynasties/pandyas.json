@@ -1,0 +1,140 @@
+{
+ "id": "pandyas",
+ "kind": "dynasty",
+ "name": "The Pandyas",
+ "names": {
+  "hi": "पांड्य वंश",
+  "kn": "ಪಾಂಡ್ಯರು",
+  "ta": "பாண்டியர்கள்",
+  "te": "పాండ్యులు",
+  "ml": "പാണ്ഡ്യർ"
+ },
+ "from": 560,
+ "to": 1345,
+ "approx": true,
+ "tagline": "The fish kings of Madurai, oldest and most stubborn of the Tamil dynasties",
+ "taglineTr": {
+  "hi": "मदुरै के मत्स्य-चिह्न वाले राजा, तमिल वंशों में सबसे पुराने और अडिग",
+  "kn": "ಮೀನಿನ ಲಾಂಛನದ ಮಧುರೈ ಅರಸರು, ತಮಿಳು ವಂಶಗಳಲ್ಲಿ ಅತ್ಯಂತ ಹಳೆಯವರು",
+  "ta": "மீன் கொடி பறக்கவிட்ட மதுரை மன்னர்கள், தமிழ் வம்சங்களில் மிகப் பழையவர்கள்",
+  "te": "మీన చిహ్నంతో మదురైని ఏలిన రాజులు, తమిళ వంశాల్లో అతి పురాతనులు",
+  "ml": "മീൻ കൊടിയുള്ള മധുരയിലെ രാജാക്കന്മാർ, തമിഴ് വംശങ്ങളിൽ ഏറ്റവും പഴയവർ"
+ },
+ "regions": [
+  "south",
+  "lanka"
+ ],
+ "place": "madurai",
+ "emblem": "fish",
+ "rows": [
+  "Pandyas of Madurai",
+  "Later Pandyas"
+ ],
+ "focus": {
+  "year": 1280,
+  "zoom": 5.6
+ },
+ "summary": "Megasthenes knew of a Pandya queen in the south; Ashoka names the Pandyas; Marco Polo landed in their country. No Indian royal name was in use for so long. They were beaten by Pallavas, Cholas and sultans, and came back every time but the last.",
+ "story": [
+  {
+   "heading": "Three lives of one dynasty",
+   "text": [
+    "Their first life belongs to the poems of [[dynasty:tamil-kings|the early Tamil kings]]. The second began around 560, when Kadungon drove out the Kalabhras and ruled from Madurai, and ended when the [[dynasty:cholas|Cholas]] took the city in the tenth century. For two hundred years Pandya princes lived as rebels, as vassals or as guests in Lanka, guarding their crown jewels. The third began around 1190, as the Cholas grew weak."
+   ]
+  },
+  {
+   "heading": "Masters of the south",
+   "when": "1216–1310",
+   "text": [
+    "Between 1216 and 1279 they burned Thanjavur, finished off the Chola kingdom, held off the [[dynasty:hoysalas|Hoysalas]] and the [[dynasty:kakatiyas|Kakatiyas]] and took the Buddha's tooth from Lanka. Sundara Pandya covered the roof of the temple at Srirangam with gold and weighed himself in gold against elephants."
+   ]
+  },
+  {
+   "heading": "Pearls and horses",
+   "text": [
+    "The pearl banks between India and Lanka had belonged to them since Roman times. Marco Polo, who came around 1292, describes the divers, the Brahmins who charmed the sharks, and the five royal brothers who ruled together. Ten thousand horses a year came from Arabia and Iran, he says, and most died because nobody knew how to keep them. Arab and Chinese traders had quarters at the port of Kayal. Pandya envoys sailed to Kublai Khan."
+   ]
+  },
+  {
+   "heading": "Two sons",
+   "when": "1308–1345",
+   "text": [
+    "King Kulasekhara preferred Vira, a son by a lesser wife, to Sundara, the heir. Sundara killed his father, and the brothers went to war just as [[event:malik-kafur-in-the-south|Malik Kafur]] marched in. Kafur plundered both. From 1335 Madurai had a sultan. A branch lived on at Tenkasi in the far south as small kings for three centuries more."
+   ]
+  }
+ ],
+ "legacy": [
+  "Madurai's Meenakshi, goddess with fish-shaped eyes, is honoured as a Pandya princess. Legend says that all three Tamil Sangams met under Pandya kings."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates such as those of Velvikudi, temple inscriptions, the Sri Lankan chronicle, Marco Polo and the Persian writer Wassaf."
+  },
+  {
+   "label": "debated",
+   "text": "The overlapping reigns of the thirteenth century, when several Pandyas ruled at once."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Kadungon",
+   "when": "c. 560–590",
+   "note": "Ended the Kalabhra period in the south"
+  },
+  {
+   "name": "Maravarman Rajasimha I",
+   "when": "c. 735–765",
+   "note": "Took the Kongu country"
+  },
+  {
+   "name": "Varaguna II",
+   "when": "c. 862–885",
+   "note": "Beaten by a league of rivals near Kumbakonam"
+  },
+  {
+   "name": "Jatavarman Sundara Pandya I",
+   "when": "1251–1268",
+   "note": "Master of the south; gilded Srirangam"
+  },
+  {
+   "name": "Maravarman Kulasekhara",
+   "when": "1268–1308",
+   "note": "Rich from pearls and horses; murdered"
+  }
+ ],
+ "events": [
+  "malik-kafur-in-the-south",
+  "vijayalaya-takes-thanjavur"
+ ],
+ "chapters": [
+  "ch04",
+  "ch05",
+  "ch06",
+  "ch07"
+ ],
+ "related": [
+  "tamil-kings",
+  "cholas",
+  "pallavas",
+  "kings-of-lanka",
+  "vijayanagara"
+ ],
+ "sources": [
+  {
+   "title": "Pandya dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Pāṇḍyan Kingdom (Luzac, 1929)",
+   "url": "https://openlibrary.org/search?q=The+Pandyan+Kingdom+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Noboru Karashima (editor), A Concise History of South India (Oxford University Press, 2014)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+South+India+Karashima",
+   "unverified": true
+  }
+ ]
+}

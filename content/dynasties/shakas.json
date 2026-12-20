@@ -1,0 +1,154 @@
+{
+ "id": "shakas",
+ "kind": "dynasty",
+ "name": "The Shakas and the Western Satraps",
+ "names": {
+  "hi": "शक और पश्चिमी क्षत्रप",
+  "kn": "ಶಕರು ಮತ್ತು ಪಶ್ಚಿಮ ಕ್ಷತ್ರಪರು",
+  "ta": "சகர்களும் மேலைச் சத்ரபர்களும்",
+  "te": "శకులు, పశ్చిమ క్షత్రపులు",
+  "ml": "ശകരും പശ്ചിമ ക്ഷത്രപരും"
+ },
+ "from": -90,
+ "to": 405,
+ "approx": true,
+ "tagline": "Riders from the steppe who became the most Indian of kings",
+ "taglineTr": {
+  "hi": "मैदानी घुड़सवार, जो सबसे भारतीय राजाओं में गिने गए",
+  "kn": "ಹುಲ್ಲುಗಾವಲಿನ ಸವಾರರು, ಅಪ್ಪಟ ಭಾರತೀಯ ರಾಜರಾದವರು",
+  "ta": "புல்வெளிக் குதிரைவீரர்கள், முழு இந்திய அரசர்களாக மாறியவர்கள்",
+  "te": "గడ్డిమైదానాల రౌతులు, అచ్చమైన భారతీయ రాజులుగా మారినవారు",
+  "ml": "പുൽമേടുകളിലെ കുതിരസവാരിക്കാർ, തികച്ചും ഇന്ത്യൻ രാജാക്കന്മാരായവർ"
+ },
+ "regions": [
+  "northwest",
+  "west",
+  "central"
+ ],
+ "place": "ujjain",
+ "emblem": "bow",
+ "rows": [
+  "Indo-Scythians (Shakas)",
+  "Western Satraps",
+  "Western Satraps (Malwa)"
+ ],
+ "focus": {
+  "year": 150,
+  "zoom": 4.8
+ },
+ "summary": "Pushed out of Central Asia by other nomads, the Shakas came into the northwest around 100 BCE. One branch, the Western Satraps, held Gujarat and Malwa for more than three centuries. Within a few generations they bore Sanskrit names, repaired dams and wrote the first long royal poem in Sanskrit.",
+ "story": [
+  {
+   "heading": "Down the passes",
+   "when": "c. 120–50 BCE",
+   "text": [
+    "Greeks called them Scythians and Persians Saka: horse archers in pointed caps. They took over Gandhara and the Punjab from the [[dynasty:indo-greeks|Indo-Greek kings]] and copied their coins. Their governors had the Persian title satrap, in India kshatrapa. Another group moved down the Indus to Sindh and Gujarat.",
+    "Indian legend tells of a Jain monk, Kalaka, who brought them to Ujjain to punish a wicked king, and of Vikramaditya, who drove them out again and began an era in 57 BCE. See [[event:vikram-samvat|the Vikram Samvat]]."
+   ]
+  },
+  {
+   "heading": "Two families in the west",
+   "when": "c. 50–130 CE",
+   "text": [
+    "The first, the Kshaharatas, grew rich on the port of Bharuch and was destroyed by the [[dynasty:satavahanas|Satavahanas]]. The second, the Kardamakas of Ujjain, stayed. They had an unusual rule: the crown went from brother to brother, then to the eldest son of the eldest, and father and son could hold office together as great satrap and satrap."
+   ]
+  },
+  {
+   "heading": "More Indian than the Indians",
+   "when": "c. 130–300 CE",
+   "text": [
+    "Their silver coins name each king, his father and the year, so historians can date them better than any other dynasty of the time. They used the era of 78 CE for so long that it took their name: [[event:shaka-era|the Shaka era]]. In the rock inscription at Girnar around 150 CE, Rudradaman boasts of his grammar, music, logic and prose and of mending a great dam without any extra tax on his people. While Indian kings still wrote in Prakrit, a Shaka wrote in fine Sanskrit."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "c. 388–409",
+   "text": [
+    "Torn by family quarrels, they fell to Chandragupta II of the [[dynasty:guptas|Guptas]]. Read [[event:chandragupta-ii-and-the-satraps|how it happened]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "India's official national calendar counts years in the Shaka era. Some historians look for Shaka ancestors among later peoples of Rajasthan and Gujarat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Dated silver coins, the Girnar inscription, cave records and Chinese histories."
+  },
+  {
+   "label": "debated",
+   "text": "Who began the era of 78 CE, and how the northern and western Shakas were related."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "azes-i",
+   "name": "Azes I",
+   "when": "1st century BCE",
+   "note": "King in Gandhara"
+  },
+  {
+   "p": "nahapana",
+   "name": "Nahapana",
+   "when": "early 2nd century CE",
+   "note": "Ruled the western ports"
+  },
+  {
+   "p": "chashtana",
+   "name": "Chashtana",
+   "when": "early 2nd century CE",
+   "note": "Founder of the long line of Ujjain"
+  },
+  {
+   "p": "rudradaman-i",
+   "name": "Rudradaman I",
+   "when": "c. 130–150 CE",
+   "note": "Restored the lake at Girnar"
+  },
+  {
+   "p": "rudrasimha-iii",
+   "name": "Rudrasimha III",
+   "when": "late 300s",
+   "note": "The last, beaten by the Guptas"
+  }
+ ],
+ "members": [
+  "vikramaditya-of-ujjain",
+  "kalaka",
+  "suvishakha"
+ ],
+ "events": [
+  "vikram-samvat",
+  "shaka-era",
+  "rudradaman-girnar-inscription",
+  "chandragupta-ii-and-the-satraps"
+ ],
+ "chapters": [
+  "ch02",
+  "ch03"
+ ],
+ "related": [
+  "indo-greeks",
+  "satavahanas",
+  "kushans",
+  "guptas"
+ ],
+ "sources": [
+  {
+   "title": "Western Satraps (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Western_Satraps",
+   "unverified": true
+  },
+  {
+   "title": "Indo-Scythians (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indo-Scythians",
+   "unverified": true
+  },
+  {
+   "title": "Amiteshwar Jha and Dilip Rajgor, Studies in the Coinage of the Western Ksatrapas (Indian Institute of Research in Numismatic Studies, 1994)",
+   "url": "https://openlibrary.org/search?q=Studies+in+the+Coinage+of+the+Western+Ksatrapas",
+   "unverified": true
+  }
+ ]
+}

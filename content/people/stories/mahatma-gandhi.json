@@ -1,0 +1,99 @@
+{
+ "id": "mahatma-gandhi",
+ "name": "Mahatma Gandhi",
+ "tagline": "The lawyer who taught a people to say no without raising a hand",
+ "life": "1869–1948",
+ "summary": "Mohandas Gandhi failed as a lawyer in Bombay, found himself in South Africa and came home at forty-five with a new way to fight. He brought millions of farmers, women and poor people into the freedom struggle. He could not prevent Partition, and was murdered for trying to make peace after it.",
+ "story": [
+  {
+   "heading": "Porbandar, London, Durban",
+   "when": "1869–1893",
+   "text": [
+    "He was born at Porbandar in Gujarat, where his father was chief minister of a tiny state. At thirteen he was married to [[person:kasturba-gandhi|Kasturba]]. He studied law in London, came back too shy to speak in court, and took a job with an Indian merchant in South Africa. In June 1893 he was thrown off a train at Pietermaritzburg because he would not leave the first-class carriage. He sat in the cold waiting room and decided to stay and fight."
+   ]
+  },
+  {
+   "heading": "Satyagraha",
+   "when": "1894–1914",
+   "text": [
+    "For twenty years he organised Indians in South Africa against laws that taxed, fingerprinted and humiliated them. From 1906 he called the method satyagraha, holding on to truth: break an unjust law openly, take the punishment, do not hate. He was in prison several times. In those years he worked for Indians and said little of, and sometimes wrote with contempt about, black Africans; his views grew wider later. Read [[fs:gandhi-in-south-africa|about South Africa]]."
+   ]
+  },
+  {
+   "heading": "Champaran to Chauri Chaura",
+   "when": "1915–1922",
+   "text": [
+    "Home in 1915, he travelled for a year with his ears open, as Gokhale had advised. He helped the indigo farmers of [[fs:champaran-satyagraha|Champaran]], mill workers in Ahmedabad and peasants in Kheda. After the massacre of [[event:jallianwala-bagh|Jallianwala Bagh]] he launched [[fs:non-cooperation-launched|non-cooperation]] with the support of Muslims angry about the Caliphate. Students left colleges, foreign cloth burned. When a crowd at [[fs:chauri-chaura|Chauri Chaura]] burned twenty-two policemen alive in February 1922, he called the whole movement off. He was sentenced to six years and told the judge that he would do the same again."
+   ]
+  },
+  {
+   "heading": "Salt",
+   "when": "1930–1932",
+   "text": [
+    "On 12 March 1930 he set out from Sabarmati with seventy-eight companions and a stick, and walked 385 kilometres to the sea at Dandi to pick up a lump of salt. Within weeks more than sixty thousand people were in jail. Read [[event:salt-march|the Salt March]]. In London in 1931 he talked to the king in his loincloth and to mill workers in Lancashire, and came home with nothing.",
+    "In 1932 he fasted in prison against separate elections for the Depressed Classes. [[person:b-r-ambedkar|Ambedkar]], who had won them, felt forced to give way; the [[fs:poona-pact|Poona Pact]] gave reserved seats instead. Gandhi then toured India for the people he called Harijans, a word many Dalits came to reject."
+   ]
+  },
+  {
+   "heading": "Do or die",
+   "when": "1940–1944",
+   "text": [
+    "In August 1942 he asked the British to [[event:quit-india|quit India]] and was locked up with the whole Congress leadership. Kasturba died in prison in his arms."
+   ]
+  },
+  {
+   "heading": "One man against a riot",
+   "when": "1946–1948",
+   "text": [
+    "While others bargained over the end of the empire, he walked barefoot through the burned villages of Noakhali. On 15 August 1947 he was not in Delhi but in Calcutta, fasting and praying to keep Hindus and Muslims from killing each other, and for a time it worked. In Delhi in January 1948 he fasted again, for the safety of Muslims and for money owed to Pakistan. On 30 January, on his way to evening prayer, Nathuram Godse, who thought he had betrayed the Hindus, shot him three times. Read [[event:gandhi-assassination-and-hyderabad|about that year]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His method was used by Martin Luther King in America and Nelson Mandela's generation in South Africa. In India his face is on every banknote, while his ideas, on caste, villages, sex, medicine and machines, are still argued over by admirers and critics alike. Read on in [[dynasty:congress|the Congress]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A hundred volumes of his own letters and articles, his autobiography, newspapers and the memories of thousands."
+  },
+  {
+   "label": "debated",
+   "text": "His views on race and caste, the experiments of his old age, and how far his methods and how far the war ended British rule."
+  }
+ ],
+ "related": [
+  "kasturba-gandhi",
+  "gopal-krishna-gokhale",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "b-r-ambedkar",
+  "muhammad-ali-jinnah",
+  "rabindranath-tagore",
+  "vinoba-bhave",
+  "khan-abdul-ghaffar-khan",
+  "sarojini-naidu"
+ ],
+ "sources": [
+  {
+   "title": "Mahatma Gandhi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+   "unverified": true
+  },
+  {
+   "title": "Ramachandra Guha, Gandhi: The Years That Changed the World, 1914–1948 (Penguin, 2018)",
+   "url": "https://openlibrary.org/search?q=Gandhi+The+Years+That+Changed+the+World+Guha",
+   "unverified": true
+  },
+  {
+   "title": "M. K. Gandhi, An Autobiography, or The Story of My Experiments with Truth (Navajivan, 1927–29)",
+   "url": "https://openlibrary.org/search?q=An+Autobiography+The+Story+of+My+Experiments+with+Truth",
+   "unverified": true
+  },
+  {
+   "title": "The Collected Works of Mahatma Gandhi (Gandhi Heritage Portal)",
+   "url": "https://www.gandhiheritageportal.org/",
+   "unverified": true
+  }
+ ]
+}

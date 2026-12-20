@@ -1,0 +1,12 @@
+{
+ "_note": "Pictures of people for the People tab, added by the maintainer. Key: person id (content/people/index.json). A person without an entry gets the drawn symbol. Only use pictures whose licence allows it, and give the credit.",
+ "_example": {
+  "ashoka": {
+   "src": "assets/img/people/ashoka.jpg",
+   "credit": "Name of the photographer or collection",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:…"
+  }
+ },
+ "portraits": {}
+}

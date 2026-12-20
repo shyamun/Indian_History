@@ -1,9 +1,11 @@
 // Starts the app and routes between the map, chapters, timeline and about pages.
 // Routes: #/map?year=-250&place=dhauli&zoom=5.5, #/chapters, #/chapter/ch03, #/event/kalinga-war,
-// #/freedom, #/freedom/<id>, #/region/south, #/state/karnataka, #/people, #/person/ashoka, #/timeline, #/about
+// #/freedom, #/freedom/<id>, #/region/south, #/state/karnataka, #/people, #/person/ashoka,
+// #/dynasties, #/dynasty/mauryas, #/timeline, #/about
 import { renderAbout } from './about.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
+import { renderDynasty, renderDynastyList } from './dynasty.js';
 import { renderEvent } from './event.js';
 import { renderEventList } from './events.js';
 import { renderFreedomEntry, renderFreedomList } from './freedom.js';
@@ -13,7 +15,7 @@ import { renderRegion } from './region.js';
 import { renderState, renderStateList } from './state.js';
 import { chapterForYear, loadData } from './data.js';
 import { applyStatic, chapterField, fmtYear, getLang, loadLanguage, t } from './i18n.js';
-import { initLayout, layoutMode } from './layout.js';
+import { fitTopbar, initLayout, layoutMode } from './layout.js';
 import { closePopup, flyToPlace, initMap, relabelPlaces, resizeMap, setEventMarkers, setMapYear, setPlaces } from './map.js';
 import { initOffline } from './offline.js';
 import { renderBrief, resetBrief } from './panel.js';
@@ -72,7 +74,7 @@ function showView(name) {
   state.view = name;
   document.body.dataset.view = name;
   document.querySelectorAll('main > .view').forEach((v) => { v.hidden = v.dataset.view !== name; });
-  const navName = name === 'event' || name === 'freedom' ? 'events' : ['chapter', 'region', 'state', 'person'].includes(name) ? 'chapters' : name;
+  const navName = { event: 'events', freedom: 'events', chapter: 'chapters', region: 'chapters', state: 'chapters', person: 'people', dynasty: 'dynasties' }[name] || name;
   document.querySelectorAll('.topnav a, .bottomnav a').forEach((a) => {
     const on = a.dataset.view === navName;
     a.classList.toggle('active', on);
@@ -140,11 +142,23 @@ function route() {
     showView('person');
     if (view === 'person' && parts[1]) {
       renderPerson($('view-person'), parts[1]).then((name) => {
+        if (name) remember('person', parts[1]);
         if (state.view === 'person') document.title = `${name || t('ui.person.list')} · Itihāsa`;
       });
     } else {
-      renderPeopleList($('view-person'));
+      renderPeopleList($('view-person'), params);
       document.title = `${t('ui.person.list')} · Itihāsa`;
+    }
+  } else if (view === 'dynasties' || view === 'dynasty') {
+    showView('dynasty');
+    if (view === 'dynasty' && parts[1]) {
+      renderDynasty($('view-dynasty'), parts[1]).then((name) => {
+        if (name) remember('dynasty', parts[1]);
+        if (state.view === 'dynasty') document.title = `${name || t('ui.dynasty.list')} · Itihāsa`;
+      });
+    } else {
+      renderDynastyList($('view-dynasty'), params);
+      document.title = `${t('ui.dynasty.list')} · Itihāsa`;
     }
   } else if (view === 'timeline') {
     showView('timeline');
@@ -185,6 +199,10 @@ function currentContext() {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return id ? `Person page · ${id}` : 'People list';
   }
+  if (state.view === 'dynasty') {
+    const id = (location.hash.split('/')[2] || '').split('?')[0];
+    return id ? `Dynasty or group page · ${id}` : 'Dynasties and groups list';
+  }
   if (state.view === 'region' || state.view === 'state') {
     const id = (location.hash.split('/')[2] || '').split('?')[0];
     return `${state.view === 'region' ? 'Region' : 'State'} page · ${id}`;
@@ -218,6 +236,7 @@ function bindEvents() {
     relabelPlaces();
     resetSearch();
     applyStatic();
+    fitTopbar();
     buildBands();
     resetBrief();
     route();
@@ -266,6 +285,7 @@ async function boot() {
   }
   $('lang-select').value = getLang();
   applyStatic();
+  fitTopbar();
   initDisclaimer();
   try {
     await loadData();

@@ -1,0 +1,168 @@
+{
+ "id": "ahoms",
+ "kind": "dynasty",
+ "name": "The Ahoms",
+ "names": {
+  "hi": "आहोम वंश",
+  "kn": "ಅಹೋಮರು",
+  "ta": "அகோம்கள்",
+  "te": "అహోంలు",
+  "ml": "അഹോമുകൾ"
+ },
+ "from": 1228,
+ "to": 1826,
+ "tagline": "Six hundred years on the Brahmaputra, and never conquered by the Mughals",
+ "taglineTr": {
+  "hi": "ब्रह्मपुत्र पर छह सौ साल, और मुग़लों से कभी पराजित नहीं",
+  "kn": "ಬ್ರಹ್ಮಪುತ್ರದ ಮೇಲೆ ಆರುನೂರು ವರ್ಷ, ಮೊಘಲರಿಗೆ ಎಂದೂ ಸೋಲದವರು",
+  "ta": "பிரம்மபுத்திராவில் அறுநூறு ஆண்டுகள்; முகலாயர்களால் ஒருபோதும் வெல்லப்படாதவர்கள்",
+  "te": "బ్రహ్మపుత్రపై ఆరు వందల ఏళ్లు, మొఘలులకు ఎప్పుడూ లొంగనివారు",
+  "ml": "ബ്രഹ്മപുത്രയിൽ അറുനൂറു വർഷം; മുഗളർക്ക് ഒരിക്കലും കീഴടങ്ങാത്തവർ"
+ },
+ "regions": [
+  "northeast"
+ ],
+ "place": "sivasagar",
+ "emblem": "ship",
+ "rows": [
+  "Ahom kingdom"
+ ],
+ "focus": {
+  "year": 1680,
+  "zoom": 5.8
+ },
+ "summary": "A few thousand Tai people crossed the hills from Burma in 1228 with rice seed, horses and a habit of writing things down. They married into the peoples of the valley, learned their language and gave their name to Assam. Their state lasted as long as the Ottoman empire.",
+ "story": [
+  {
+   "heading": "Over the Patkai",
+   "when": "1228–1497",
+   "text": [
+    "[[event:ahom-kingdom-founded|Sukaphaa]] wandered for years along the Brahmaputra before he chose Charaideo. He made friends with the Morans and Borahis, whom he found there, and told his men to marry their daughters. The Ahoms knew how to grow rice in wet, banked fields, and turned swamps into food."
+   ]
+  },
+  {
+   "heading": "A state without taxes in money",
+   "text": [
+    "Every grown man was a paik, in a group of four. In turn one served the king, as soldier, boatbuilder, road worker, for three months or so, while the others worked his land. Thus the kings could raise an army, or the long straight roads and huge tanks around Sivasagar, almost without coins. Two, later three, great ministers could dismiss the king, and did so several times."
+   ]
+  },
+  {
+   "heading": "Buranjis",
+   "text": [
+    "From the start the Ahoms kept chronicles, buranjis, first in their Tai language on strips of bark, then in Assamese prose. Every noble family had its own. Few places in India are so well recorded from inside."
+   ]
+  },
+  {
+   "heading": "The Mughal wars",
+   "when": "1615–1682",
+   "text": [
+    "In about seventeen campaigns the [[dynasty:mughals|Mughals]] tried to take the valley. They got the capital in 1662 and lost most of their army to rain, fever and hunger. The Ahoms won back Guwahati, beat a fleet at [[event:battle-of-saraighat|Saraighat]] and in 1682 pushed the border west to the Manas, where it stayed."
+   ]
+  },
+  {
+   "heading": "Faith and revolt",
+   "when": "1650–1826",
+   "text": [
+    "The kings became Hindus and built brick palaces and high temples. They quarrelled with the Vaishnava monasteries, the satras, whose followers, the Moamarias, many of them poor paiks, rose in 1769 and fought for decades. The land lost perhaps half its people. A governor called in the Burmese, who came three times and massacred without pity. In 1826 the [[event:treaty-of-yandabo|Treaty of Yandabo]] gave Assam to the British."
+   ]
+  }
+ ],
+ "legacy": [
+  "The earth mounds in which the Ahoms buried their kings at Charaideo became a World Heritage site in 2024. People in Assam still wish each other the luck of Sukaphaa on 2 December, Assam Day."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The buranjis, coins, buildings and Mughal and British records."
+  },
+  {
+   "label": "debated",
+   "text": "How many came with Sukaphaa, and why the Moamaria revolt was so violent."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "sukaphaa",
+   "name": "Sukaphaa",
+   "when": "1228–1268",
+   "note": "Came over the Patkai hills and settled"
+  },
+  {
+   "p": "suteuphaa",
+   "name": "Suteuphaa",
+   "when": "from 1268",
+   "note": "Second ruler"
+  },
+  {
+   "p": "suhungmung",
+   "name": "Suhungmung",
+   "when": "1497–1539",
+   "note": "Doubled the kingdom; took a Hindu title"
+  },
+  {
+   "name": "Pratap Singha",
+   "when": "1603–1641",
+   "note": "Reformed army and labour; first Mughal wars"
+  },
+  {
+   "p": "chakradhwaj-singha",
+   "name": "Chakradhwaj Singha",
+   "when": "1663–1669",
+   "note": "Refused to stay a vassal"
+  },
+  {
+   "name": "Gadadhar Singha",
+   "when": "1681–1696",
+   "note": "Drove the Mughals out for good"
+  },
+  {
+   "name": "Rudra Singha",
+   "when": "1696–1714",
+   "note": "The kingdom at its height"
+  },
+  {
+   "p": "purandar-singha",
+   "name": "Purandar Singha",
+   "when": "1833–1838",
+   "note": "The last, under the British"
+  }
+ ],
+ "members": [
+  "lachit-borphukan",
+  "atan-burhagohain",
+  "mir-jumla",
+  "bagyidaw"
+ ],
+ "events": [
+  "ahom-kingdom-founded",
+  "battle-of-saraighat",
+  "treaty-of-yandabo"
+ ],
+ "chapters": [
+  "ch07",
+  "ch08",
+  "ch09",
+  "ch10"
+ ],
+ "related": [
+  "mughals",
+  "palas-and-senas"
+ ],
+ "sources": [
+  {
+   "title": "Ahom kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+   "unverified": true
+  },
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "Moidams, the Mound-Burial System of the Ahom Dynasty (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1711/",
+   "unverified": true
+  }
+ ]
+}

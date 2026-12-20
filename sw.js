@@ -7,7 +7,7 @@
 // Scripts and styles are fetched fresh when online (so updates show at once) and fall back to
 // the saved copy offline; content and data are served from the saved copy and refreshed in the
 // background. Change VERSION when the list below changes.
-const VERSION = 'v0.3-1';
+const VERSION = 'v0.4-1';
 const SHELL = `itihasa-shell-${VERSION}`;
 const CONTENT = 'itihasa-content';
 
@@ -16,20 +16,21 @@ const SHELL_FILES = [
   'assets/css/app.css',
   'assets/vendor/maplibre-gl/maplibre-gl.css', 'assets/vendor/maplibre-gl/maplibre-gl.js',
   'assets/img/favicon.svg', 'assets/img/icon-192.png', 'assets/img/icon-512.png',
-  ...['about', 'chapters', 'config', 'data', 'event', 'events', 'freedom', 'glossary', 'i18n', 'layout', 'main', 'map',
-    'offline', 'panel', 'person', 'reader', 'region', 'report', 'search', 'state', 'timebar',
+  ...['about', 'chapters', 'config', 'data', 'dynasty', 'emblem', 'event', 'events', 'freedom', 'glossary', 'i18n', 'layout',
+    'main', 'map', 'names', 'offline', 'panel', 'person', 'portrait', 'reader', 'region', 'report', 'search', 'state', 'timebar',
     'timeline', 'util'].map((m) => `assets/js/${m}.js`),
 ];
 
 const CONTENT_FILES = [
   'data/connections.json', 'data/dynasties.json', 'data/places.json', 'data/polity_names.json',
-  'data/regions.json', 'data/state_rulers.json', 'data/states.json',
+  'data/portraits.json', 'data/regions.json', 'data/state_rulers.json', 'data/states.json',
   'data/basemap/land.geojson', 'data/basemap/lakes.geojson', 'data/basemap/rivers.geojson',
   'data/territories/index.json', 'data/territories/modern.geojson',
   'content/chapters/index.json', 'content/events/index.json', 'content/people/index.json',
+  'content/people/links/en.json', 'content/dynasties/index.json',
   'content/i18n/glossary.json', 'content/search/en.json', 'content/freedom/index.json',
   ...['en', 'hi', 'kn', 'ta', 'te', 'ml'].map((l) => `content/i18n/${l}.json`),
-  ...Array.from({ length: 13 }, (_, i) => `content/chapters/ch${String(i).padStart(2, '0')}.json`),
+  ...Array.from({ length: 14 }, (_, i) => `content/chapters/ch${String(i).padStart(2, '0')}.json`),
 ];
 
 self.addEventListener('install', (event) => {

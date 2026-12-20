@@ -1,0 +1,73 @@
+{
+ "id": "mihira-bhoja",
+ "name": "Mihira Bhoja",
+ "tagline": "The Pratihara emperor who called himself the Great Boar and held the north for half a century",
+ "life": "r. c. 836–885",
+ "summary": "Bhoja of the Gurjara-Pratiharas found his family's power shrinking and made it the largest state in India. Arab visitors thought no king in India had finer cavalry, and none was a greater enemy of the Arabs of Sindh.",
+ "story": [
+  {
+   "heading": "Repairing a kingdom",
+   "when": "c. 836–845",
+   "text": [
+    "His grandfather [[person:nagabhata-ii|Nagabhata II]] had taken Kannauj; his father, Ramabhadra, had let much slip away. One of Bhoja's first acts was to renew old land grants in Bundelkhand and Rajasthan that had stopped being honoured, a quiet sign that the government was working again."
+   ]
+  },
+  {
+   "heading": "Defeats, then strength",
+   "when": "c. 845–885",
+   "text": [
+    "[[person:devapala|Devapala]] of Bengal stopped him in the east, the Rashtrakutas of Gujarat in the south, and the Kalachuris of Tripuri beat him as well. He waited. When Devapala was dead and the Rashtrakutas were quarrelling among themselves, he pushed east to the edge of Bengal and fought [[person:krishna-ii|Krishna II]] on the Narmada. In the end his inscriptions are found from the Punjab to Bihar. See [[event:mihira-bhoja|the page about his reign]]."
+   ]
+  },
+  {
+   "heading": "What a visitor saw",
+   "when": "851",
+   "text": [
+    "The Arab merchant Sulaiman wrote that the king of Jurz kept many soldiers, had camels and horses in great numbers, and that no country in India was safer from robbers."
+   ]
+  },
+  {
+   "heading": "The boar",
+   "when": "9th century",
+   "text": [
+    "He took the title Adivaraha, after Vishnu as the boar who lifts the earth out of the flood, and put the boar on his silver coins, which were used in markets for centuries. At Gwalior, [[person:alla|Alla]], his fort commander, cut a Vishnu temple out of the rock and recorded a flower garden given to it; the number in that record is one of the oldest written zeros in India."
+   ]
+  }
+ ],
+ "legacy": [
+  "The [[dynasty:pratiharas|Pratihara]] empire stood for a generation after him under his son Mahendrapala. Gurjar and Rajput communities today both claim him proudly as their own; the old texts do not settle the question."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions from Gwalior, Pehowa, Barah and Daulatpura, his coins and Arab travellers."
+  },
+  {
+   "label": "debated",
+   "text": "What the word Gurjara meant in his time: a people, a country or both."
+  }
+ ],
+ "related": [
+  "nagabhata-ii",
+  "devapala",
+  "krishna-ii",
+  "alla"
+ ],
+ "sources": [
+  {
+   "title": "Mihira Bhoja (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mihira_Bhoja",
+   "unverified": true
+  },
+  {
+   "title": "Rama Shankar Tripathi, History of Kanauj to the Moslem Conquest (Indian Book Shop, 1937)",
+   "url": "https://openlibrary.org/search?q=History+of+Kanauj+to+the+Moslem+Conquest+Tripathi",
+   "unverified": true
+  },
+  {
+   "title": "B. N. Puri, The History of the Gurjara-Pratihāras (Hind Kitabs, 1957)",
+   "url": "https://openlibrary.org/search?q=The+History+of+the+Gurjara-Pratiharas+Puri",
+   "unverified": true
+  }
+ ]
+}

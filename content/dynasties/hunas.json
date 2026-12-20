@@ -1,0 +1,132 @@
+{
+ "id": "hunas",
+ "kind": "group",
+ "name": "The Hunas",
+ "names": {
+  "hi": "हूण",
+  "kn": "ಹೂಣರು",
+  "ta": "ஹூணர்கள்",
+  "te": "హూణులు",
+  "ml": "ഹൂണർ"
+ },
+ "from": 360,
+ "to": 570,
+ "approx": true,
+ "tagline": "Horsemen from the steppe who shook the Gupta empire and then settled down",
+ "taglineTr": {
+  "hi": "मैदानी घुड़सवार, जिन्होंने गुप्त साम्राज्य को हिलाया और फिर यहीं बस गए",
+  "kn": "ಗುಪ್ತ ಸಾಮ್ರಾಜ್ಯವನ್ನು ನಡುಗಿಸಿ ನಂತರ ಇಲ್ಲೇ ನೆಲೆಸಿದ ಕುದುರೆ ಸವಾರರು",
+  "ta": "குப்தப் பேரரசை உலுக்கி, பின்னர் இங்கேயே தங்கிய குதிரைவீரர்கள்",
+  "te": "గుప్త సామ్రాజ్యాన్ని కుదిపి, తర్వాత ఇక్కడే స్థిరపడిన రౌతులు",
+  "ml": "ഗുപ്ത സാമ്രാജ്യത്തെ കുലുക്കി പിന്നെ ഇവിടെത്തന്നെ പാർപ്പുറപ്പിച്ച കുതിരപ്പടയാളികൾ"
+ },
+ "regions": [
+  "northwest",
+  "central",
+  "ganga",
+  "himalaya"
+ ],
+ "place": "sagala",
+ "emblem": "horse",
+ "rows": [
+  "Kidarites",
+  "Alchon Huns",
+  "Hephthalites"
+ ],
+ "focus": {
+  "year": 515,
+  "zoom": 4.6
+ },
+ "summary": "\"Huna\" was the Indian word for several waves of people from Central Asia between about 360 and 560: Kidarites, Alchon and Hephthalites. Their raids helped to finish the Guptas. Their memory is of fire and slaughter; their coins and inscriptions also show kings who became worshippers of Shiva and Vishnu.",
+ "story": [
+  {
+   "heading": "Waves from the north",
+   "when": "c. 360–470",
+   "text": [
+    "The first groups took Kandahar, Kabul and Gandhara from the last Kushans. They had short, strong bows and were at home in the saddle. Around 455 they came down on the Punjab and were thrown back by Skandagupta, whose pillar at Bhitari says that the earth shook when his arms met theirs. Read [[event:skandagupta-and-the-hunas|that story]]."
+   ]
+  },
+  {
+   "heading": "Kings in Malwa",
+   "when": "c. 495–530",
+   "text": [
+    "A generation later they were back, this time to stay. At Eran in central India a local chief dated a stone boar, an image of Vishnu, by the first year of Toramana, king of kings. On coins the Alchon kings have long skulls, shaped by binding in childhood. They used Brahmi letters, Indian titles and the lunar and solar signs of Indian kings."
+   ]
+  },
+  {
+   "heading": "Cruelty and its limits",
+   "when": "c. 515–540",
+   "text": [
+    "Chinese and Kashmiri writers paint Mihirakula as a monster who killed monks and rolled elephants over a cliff to hear them scream. An inscription at Gwalior, put up in his fifteenth year, quietly records the building of a sun temple. Around 530 Yashodharman of Malwa boasted on two great pillars that Mihirakula had laid flowers at his feet. Read [[event:toramana-and-mihirakula|about the two kings]]."
+   ]
+  },
+  {
+   "heading": "Gone, and still here",
+   "text": [
+    "They kept Kashmir and the Punjab hills for a while. Some three centuries later Hunas appear as one of many ruling clans in Rajasthan who marry into the best [[dynasty:rajputs|Rajput]] families."
+   ]
+  }
+ ],
+ "legacy": [
+  "Trade through Gandhara never fully recovered, and many monasteries there were already ruins when Xuanzang passed in 630. In Sanskrit drama and astronomy \"Huna\" became simply a word for people of the far north."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Coins, the inscriptions of Eran, Mandsaur and Gwalior, and Chinese pilgrims."
+  },
+  {
+   "label": "debated",
+   "text": "How the several groups were related to each other and to Attila's Huns, and how much of the ruin of Gandhara was their work."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "toramana",
+   "name": "Toramana",
+   "when": "c. 495–515",
+   "note": "Ruled as far as Eran in central India"
+  },
+  {
+   "p": "mihirakula",
+   "name": "Mihirakula",
+   "when": "c. 515–540",
+   "note": "Feared by Buddhists; beaten about 530"
+  }
+ ],
+ "members": [
+  "dhanyavishnu",
+  "yashodharman",
+  "skandagupta"
+ ],
+ "events": [
+  "skandagupta-and-the-hunas",
+  "toramana-and-mihirakula"
+ ],
+ "chapters": [
+  "ch03",
+  "ch04"
+ ],
+ "related": [
+  "guptas",
+  "rajputs",
+  "kings-of-kashmir"
+ ],
+ "sources": [
+  {
+   "title": "Alchon Huns (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alchon_Huns",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The Alkhan: A Hunnic People in South Asia (Barkhuis, 2020)",
+   "url": "https://openlibrary.org/search?q=The+Alkhan+A+Hunnic+People+in+South+Asia+Bakker",
+   "unverified": true
+  },
+  {
+   "title": "Upendra Thakur, The Hūṇas in India (Chowkhamba, 1967)",
+   "url": "https://openlibrary.org/search?q=The+Hunas+in+India+Thakur",
+   "unverified": true
+  }
+ ]
+}

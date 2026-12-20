@@ -1,0 +1,85 @@
+{
+ "id": "guru-nanak",
+ "name": "Guru Nanak",
+ "tagline": "The first Guru of the Sikhs, who walked across Asia and then settled down to farm",
+ "life": "1469–1539",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "nankana",
+  "lahore"
+ ],
+ "summary": "Nanak kept accounts for a governor until one morning he walked into a river and came out with a message: there is no Hindu, there is no Muslim. He sang it on long journeys with his Muslim friend Mardana, and then built a community that worked, prayed and ate together.",
+ "story": [
+  {
+   "heading": "Talwandi",
+   "when": "1469–c. 1485",
+   "text": [
+    "He was born in 1469 at Talwandi, now Nankana Sahib in Pakistan, son of a village accountant. The stories show a dreamy boy. Sent with twenty rupees to make a good bargain, he spent them on food for hungry holy men and told his father that no bargain could be better. He refused the sacred thread: give me one, he said, that does not break or get dirty, made of mercy, contentment and truth."
+   ]
+  },
+  {
+   "heading": "The river at Sultanpur",
+   "when": "c. 1499",
+   "text": [
+    "His sister Nanaki found him work in the storehouse of the governor Daulat Khan Lodi at Sultanpur. He married, had two sons, and sang at dawn with the musician Mardana. About the age of thirty he went to bathe in the Bein and did not come back for three days. When he did, he gave away what he had and set out."
+   ]
+  },
+  {
+   "heading": "The journeys",
+   "when": "c. 1500–1520",
+   "text": [
+    "In four long tours he went, tradition says, east to Assam, south to Lanka, north to the Himalaya and west to Mecca and Baghdad. At Hardwar, seeing people throw water to the sun for their ancestors, he threw water to the west, for his fields in the Punjab: if theirs could reach the other world, surely his could reach his village. He was at Saidpur when [[person:babur|Babur]] sacked it in 1520 or 1521, and his verses on the weeping women and the burnt houses are among the few poems of protest against that conquest."
+   ]
+  },
+  {
+   "heading": "Kartarpur",
+   "when": "c. 1520–1539",
+   "text": [
+    "He settled at Kartarpur on the Ravi, put on a farmer's clothes and worked in the fields. People of every caste came, sat in rows on the ground and ate together from one kitchen, the langar. His teaching came down to three things: work honestly, share what you have, remember the Name. There is one God, without fear and without hate, he says in the opening words of the Japji.",
+    "Before he died he passed over his own sons and chose his follower Lehna, whom he renamed Angad, part of my own body."
+   ]
+  }
+ ],
+ "legacy": [
+  "Nine Gurus followed him, and his 974 hymns are in the Guru Granth Sahib. Since 2019 a corridor lets Indian pilgrims cross the border to Kartarpur without a visa. Read on in [[dynasty:sikhs|the story of the Sikhs]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His hymns, collected in the sixteenth and early seventeenth centuries."
+  },
+  {
+   "label": "tradition",
+   "text": "The Janam Sakhis, life stories full of wonders, written from about 1600."
+  },
+  {
+   "label": "debated",
+   "text": "The routes of the journeys and the date of his birthday, which most Sikhs celebrate in November though older texts give April."
+  }
+ ],
+ "related": [
+  "kabir",
+  "babur",
+  "guru-tegh-bahadur",
+  "guru-gobind-singh"
+ ],
+ "sources": [
+  {
+   "title": "Guru Nanak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guru_Nanak",
+   "unverified": true
+  },
+  {
+   "title": "W. H. McLeod, Gurū Nānak and the Sikh Religion (Clarendon Press, 1968)",
+   "url": "https://openlibrary.org/search?q=Guru+Nanak+and+the+Sikh+Religion+McLeod",
+   "unverified": true
+  },
+  {
+   "title": "J. S. Grewal, The Sikhs of the Punjab (The New Cambridge History of India, Cambridge University Press, 1990)",
+   "url": "https://openlibrary.org/search?q=The+Sikhs+of+the+Punjab+Grewal",
+   "unverified": true
+  }
+ ]
+}

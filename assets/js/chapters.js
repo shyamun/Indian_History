@@ -1,10 +1,12 @@
 // The chapter list and the chapter pages, with sources beside every chapter.
 import { CONFIG } from './config.js';
-import { chapterById, chapters, eventById, eventsOfChapter, neighbourChapter, personFor, place } from './data.js';
+import { chapterById, chapters, dynastyPages, eventById, eventsOfChapter, neighbourChapter, personById, personFor, place } from './data.js';
+import { dynastyStrip } from './dynasty.js';
 import { chapterField, chapterTr, eventTitle, fmtSpan, fmtYear, getLang, placeLabel, plainText, regionName, t, localText, trHtml, trText } from './i18n.js';
 import { applyGlossary } from './glossary.js';
+import { linkNames } from './names.js';
 import { pageTools, readerHome } from './reader.js';
-import { personLink } from './person.js';
+import { peopleStrip, personLink } from './person.js';
 import { regionLinks } from './region.js';
 import { esc } from './util.js';
 
@@ -54,7 +56,7 @@ export function renderChapterList(el) {
         <h2>${esc(t('ui.region.byRegion'))}</h2>
         <p class="hint">${esc(t('ui.region.byRegionNote'))}</p>
         <p class="region-links">${regionLinks()}</p>
-        <p><a class="ghost-btn" href="#/state">${esc(t('ui.state.open'))}</a> <a class="ghost-btn" href="#/glossary">${esc(t('ui.gloss.list'))}</a> <a class="ghost-btn" href="#/people">${esc(t('ui.person.list'))}</a></p>
+        <p><a class="ghost-btn" href="#/state">${esc(t('ui.state.open'))}</a> <a class="ghost-btn" href="#/glossary">${esc(t('ui.gloss.list'))}</a> <a class="ghost-btn" href="#/people">${esc(t('ui.person.list'))}</a> <a class="ghost-btn" href="#/dynasties">${esc(t('ui.dynasty.list'))}</a></p>
       </section>
     </div>`;
 }
@@ -70,6 +72,15 @@ function linkedEvents(texts) {
     for (const m of String(text || '').matchAll(/\[\[event:([a-z0-9-]+)/g)) if (!ids.includes(m[1])) ids.push(m[1]);
   }
   return ids;
+}
+
+// Everyone the chapter lists or links, in order of time (for the portraits on its first page).
+function peopleOfChapter(ch) {
+  const ids = ch.people.map((p, i) => personFor(ch.id, i));
+  for (const pg of ch.pages || []) {
+    for (const text of pg.body || []) for (const m of text.matchAll(/\[\[person:([a-z0-9-]+)/g)) ids.push(m[1]);
+  }
+  return [...new Set(ids)].map((id) => id && personById(id)).filter(Boolean).sort((a, b) => a.y - b.y);
 }
 
 function eventItem(e) {
@@ -145,6 +156,8 @@ export function renderChapter(el, id, pageArg) {
 
   // ----- The pages -----
   const chEvents = eventsOfChapter(ch.id).slice().sort((a, b) => a.y - b.y);
+  const chPeople = peopleOfChapter(ch);
+  const chDynasties = dynastyPages().filter((d) => (d.chapters || []).includes(ch.id));
   const trPages = tr.pages || [];
   const story = (ch.pages || []).map((p, i) => {
     const x = trPages[i] || {};
@@ -174,6 +187,8 @@ export function renderChapter(el, id, pageArg) {
     <ol class="page-toc">${toc}</ol>
     ${story.length ? '' : `<p class="notice">${esc(t('ui.chapter.morePagesSoon'))}</p>`}
     ${chEvents.length ? `<h2>${esc(t('ui.chapter.eventsInChapter'))}</h2><ul class="item-list">${chEvents.map(eventItem).join('')}</ul>` : ''}
+    ${chPeople.length ? `<h2>${esc(t('ui.person.chapterPeople'))}</h2>${peopleStrip(chPeople)}` : ''}
+    ${chDynasties.length ? `<h2>${esc(t('ui.dynasty.inChapter'))}</h2>${dynastyStrip(chDynasties)}` : ''}
     ${ch.id === 'ch10' || ch.id === 'ch11' ? `<p class="freedom-link"><a class="ghost-btn" href="#/freedom">${esc(t('ui.freedom.more'))} →</a></p>` : ''}`;
   pages[total - 2].html = `
     ${section(t('ui.chapter.regions'), regionsHtml, at(t('ui.chapter.regions')))}
@@ -231,5 +246,6 @@ export function renderChapter(el, id, pageArg) {
       </div>
     </div>`;
   applyGlossary(el, JSON.stringify(ch));
+  linkNames(el, { year: Math.round((ch.from + ch.to) / 2) });
   return ch;
 }

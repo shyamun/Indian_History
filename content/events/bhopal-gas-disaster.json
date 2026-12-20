@@ -1,0 +1,204 @@
+{
+ "id": "bhopal-gas-disaster",
+ "chapter": "ch12",
+ "y": 1984,
+ "when": "2–3 December 1984",
+ "title": "The Bhopal gas disaster",
+ "places": [
+  "bhopal",
+  "delhi"
+ ],
+ "regions": [
+  "central"
+ ],
+ "focus": {
+  "year": 1984,
+  "place": "bhopal",
+  "zoom": 6.0
+ },
+ "summary": "Shortly after midnight on 3 December 1984, about forty tonnes of a poisonous gas leaked from a pesticide factory in Bhopal and spread over the sleeping city. Several thousand people died within days, and half a million breathed the gas. The factory belonged to an Indian company controlled by the American firm Union Carbide. It was the worst industrial accident in history. The fight over guilt, money and poisoned ground has gone on for more than forty years.",
+ "background": [
+  "Union Carbide India made Sevin, a pesticide for the farms of the Green Revolution. From 1980 it produced one of the ingredients itself in Bhopal, methyl isocyanate, or MIC, a liquid that boils near body temperature and burns eyes and lungs.",
+  "The plant stood at the northern edge of the old city, beside the railway line and the crowded quarters of Chola and Jayaprakash Nagar. It had opened in 1969 to mix pesticides from ingredients shipped in. Producing MIC on the spot was meant to save foreign currency, and the government welcomed it. The American parent owned just over half of the Indian company; Indian government banks and insurers held a large share of the rest. Bhopal itself was a city of lakes and mosques, the capital of Madhya Pradesh since 1956, and many of the poor who lived near the factory had come from the countryside looking for work.",
+  "Sales were poor. To save money the company cut staff, training and repairs. A worker died from a leak in December 1981. A local journalist, Rajkumar Keswani, warned in article after article that the city was sitting on a volcano. Nobody acted. Poor families had meanwhile built their huts right up to the factory wall.",
+  "The state had no plan for such an accident, and the company had told neither doctors nor neighbours what the tanks contained.",
+  "In May 1982 a safety team from the American parent inspected the plant and listed dozens of hazards, among them leaking valves, weak spots in the MIC storage and badly trained staff. Some were fixed. Others were not, and as the plant lost money, maintenance jobs were left undone and experienced operators were moved or let go. By late 1984 the company was looking for a buyer for the whole factory. Experts later pointed out that the tanks held far more MIC than was safe; the rule of the parent company was to keep a tank no more than half full, and tank 610 was almost nine-tenths full."
+ ],
+ "story": [
+  {
+   "heading": "The tank",
+   "when": "night of 2 December",
+   "text": [
+    "Water got into tank 610, which held some forty tonnes of MIC. The mixture heated up and the pressure rose. Each of the safety systems failed: the cooling had been switched off months before to save electricity, the scrubber that should have washed the gas was under repair or too weak, the flare tower that should have burnt it was disconnected. Towards one o'clock the gas roared out of a chimney.",
+    "Around eleven at night workers on the shift felt their eyes sting and noticed a leak, but such small leaks were common and they decided to deal with it after the tea break. When they came back the gauge on tank 610 showed the pressure climbing fast, and the concrete above the tank was cracking with heat. Water sprayed on the escaping gas from fire hoses did not reach high enough. The factory's loud public siren was sounded and then, by the plant's routine, switched off after a few minutes and replaced by a quieter one meant for the workers inside. Most of the people in the huts outside heard nothing that told them to run, or which way.",
+    "How the water got into the tank is still argued over. Investigators for the Indian government thought it came during the routine washing of nearby pipes, through valves that leaked and a safety disc that had not been put in place. Union Carbide's own investigators said that a disgruntled worker had deliberately connected a water hose to the tank, and offered statements to support this, though they never named the man in court. Either way, nearly every expert agreed on one point: a plant that was properly kept would have caught and stopped the reaction long before it ran out of control."
+   ]
+  },
+  {
+   "heading": "The city",
+   "when": "3 December",
+   "text": [
+    "The cloud was heavy and crept along the ground with the wind, over the railway station and the lanes of the old town. People woke coughing, with eyes on fire, and ran. Those who ran with the wind died. The deputy station master, Ghulam Dastagir, sent a waiting train away before time and with it hundreds of lives; he himself never recovered. The hospitals filled with blinded people, and the doctors did not know which gas it was or how to treat it.",
+    "By morning the streets lay full of people and cattle. Bodies were burnt and buried in mass graves.",
+    "Doctors at Hamidia Hospital worked for days without rest. A company doctor told them on the first night that the gas was only an irritant, like tear gas, and that washing the eyes would be enough. The forensic doctor who carried out hundreds of post-mortems found the blood and organs of the dead unusually red and suspected a cyanide-like poison; he urged injections of sodium thiosulphate. Officials argued for months over whether to use them, and the question has never been fully settled. Two weeks after the leak, the remaining MIC in the other tanks was turned into pesticide under what was called Operation Faith. Fearing another leak, tens of thousands left the city by train and bus until it was over."
+   ]
+  },
+  {
+   "heading": "Whom to blame?",
+   "when": "December 1984–1989",
+   "text": [
+    "The chairman of Union Carbide, Warren Anderson, flew to Bhopal, was arrested, released the same day and left the country. He never returned for trial. The company blamed an unknown saboteur; Indian investigators and most experts blamed bad design, bad upkeep and cost cutting.",
+    "The Indian government took over the right to sue for all the victims and asked for more than three billion dollars. In February 1989, without asking them, it settled for 470 million. Most families got about 25,000 rupees for an injury and around a hundred thousand for a death.",
+    "In March 1985 Parliament passed a law that made the government the only representative of the victims, so that no one else could sue or settle for them. The government first went to court in New York, hoping for American-sized damages. In 1986 a federal judge sent the case back, saying that Indian courts were the proper place for it, on condition that Union Carbide accepted their authority. Criminal charges of culpable homicide were filed against Anderson and the Indian managers, but in 1996 the Supreme Court reduced the charges against the managers to causing death by negligence, a much lighter offence. That is why the sentences of 2010 were so short."
+   ]
+  },
+  {
+   "heading": "The survivors",
+   "when": "since 1985",
+   "text": [
+    "Women who had lost husbands and children led the struggle: Rashida Bi and Champa Devi Shukla, workers in a stationery factory, walked to Delhi, fasted, and won a world environmental prize in 2004. They ran clinics for children born with damage and kept asking for the poisoned ground to be cleaned.",
+    "Survivors also had to fight for doctors who would believe them. Government research on their health was cut back in the 1990s, and in 1996 a group of activists and doctors opened a free clinic, the Sambhavna Trust, near the old factory, combining modern medicine, ayurveda and yoga. Tests from the late 1990s onward found pesticides and heavy metals in the wells of colonies near the factory, from waste that had been dumped in open ponds for years before the disaster. Many families who had never breathed the gas of 1984 were now drinking its leftovers. The novelist Indra Sinha told their world in Animal's People, about a boy bent double by the poison."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Rajkumar Keswani",
+   "role": "Journalist, 1950–2021",
+   "text": "Warned of the danger from 1982 in a small weekly paper, after a friend died in the factory."
+  },
+  {
+   "name": "Warren Anderson",
+   "role": "Chairman of Union Carbide",
+   "text": "Accepted moral responsibility in the first days. An Indian court declared him a fugitive; the United States did not hand him over. He died in 2014."
+  },
+  {
+   "name": "Rashida Bi and Champa Devi Shukla",
+   "role": "Survivors and campaigners",
+   "text": "A Muslim and a Hindu who between them lost many relatives and became the voice of the victims around the world."
+  }
+ ],
+ "aftermath": [
+  "The government first counted 2,259 deaths and later accepted compensation for about 5,300. Doctors and activists estimate that between 15,000 and 25,000 people have died over the years. Tens of thousands live with damaged lungs and eyes.",
+  "In June 2010, after twenty-five years, a court found seven Indian managers guilty of negligence and sentenced them to two years. They were released on bail. In 2023 the Supreme Court refused to reopen the settlement. Dow Chemical, which bought Union Carbide in 2001, says that it is not responsible.",
+  "In January 2025 some 337 tonnes of toxic waste were at last taken from the ruin to an incinerator at Pithampur, amid protests there. The soil and groundwater around the site are still contaminated.",
+  "The disaster also changed Indian law in another way. A year after Bhopal, oleum gas leaked from a factory in Delhi. Hearing that case, the Supreme Court ruled in 1986 that a company running a hazardous business is absolutely liable for any harm it causes, with no excuses allowed, and must pay in proportion to its size and wealth. Parliament then made factories that handle dangerous chemicals carry insurance for the public in 1991, and in 2010 created the National Green Tribunal to hear environmental cases quickly. Judges and lawyers still cite Bhopal when they explain why these rules exist.",
+  "India passed its main environmental law in 1986 because of Bhopal, and rules for chemical factories around the world changed.",
+  "The ruined factory still stands behind its walls, with rusting pipes and the empty tank 610 lying on the ground. Survivors' groups want it kept as a memorial and the poisoned soil around it cleaned; state governments have spoken for years of a museum, and of a park, without agreeing on either. Every 3 December survivors march through the old city and burn an effigy of Union Carbide. When Dow Chemical sponsored the London Olympics in 2012, Indian athletes and politicians protested. For many people in Bhopal, the question is not only what happened that night but why so little was done in the forty years after it.",
+  "One photograph came to stand for the night: the face of a small child, eyes still open, being buried in the earth, taken by the photographers Raghu Rai and Pablo Bartholomew on the day after the leak. It was printed around the world, and the child's name was never known."
+ ],
+ "acrossRegions": [
+  {
+   "r": "central",
+   "text": "Madhya Pradesh's capital became a name for danger. Old Bhopal, where the poor lived, suffered most; the new town on the hills was hardly touched."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The factory's own records, the report of the Indian scientific council of 1985, court papers in India and the United States, and long medical studies."
+  },
+  {
+   "label": "debated",
+   "text": "How the water got into the tank, and the number of dead. No one counted the homeless and the travellers at the station."
+  }
+ ],
+ "debates": [
+  "Would the company have built and run the same plant in the same way in the United States? Its sister plant in West Virginia had better safety equipment.",
+  "Was the settlement of 1989 a quick help for people in need, or a betrayal?"
+ ],
+ "timeline": [
+  {
+   "y": 1969,
+   "when": "1969",
+   "text": "Union Carbide's pesticide factory opens in Bhopal."
+  },
+  {
+   "y": 1981,
+   "when": "December 1981",
+   "text": "A worker dies after a leak of phosgene."
+  },
+  {
+   "y": 1984,
+   "when": "3 December 1984",
+   "text": "MIC escapes from tank 610."
+  },
+  {
+   "y": 1986,
+   "when": "1986",
+   "text": "India passes the Environment (Protection) Act."
+  },
+  {
+   "y": 1989,
+   "when": "February 1989",
+   "text": "The government settles for 470 million dollars."
+  },
+  {
+   "y": 2010,
+   "when": "7 June 2010",
+   "text": "Seven Indian managers are convicted."
+  },
+  {
+   "y": 2023,
+   "when": "March 2023",
+   "text": "The Supreme Court rejects a plea for more compensation."
+  },
+  {
+   "y": 2025,
+   "when": "January 2025",
+   "text": "Toxic waste is moved out of the factory."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Remember Bhopal Museum",
+   "place": "bhopal",
+   "text": "Made by survivors: shoes, school books, recorded voices."
+  },
+  {
+   "name": "Statue of the mother, opposite the factory gate",
+   "place": "bhopal",
+   "text": "The first memorial, made in 1985 by the sculptor Ruth Waterman, whose parents survived the Holocaust."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Dominique Lapierre and Javier Moro, Five Past Midnight in Bhopal (2001)"
+  },
+  {
+   "level": "deeper",
+   "text": "Sanjoy Hazarika, Bhopal: The Lessons of a Tragedy (1987)"
+  },
+  {
+   "level": "deeper",
+   "text": "Suroopa Mukherjee, Surviving Bhopal (2010)"
+  },
+  {
+   "level": "primary",
+   "text": "Edward Broughton, The Bhopal disaster and its aftermath: a review, in Environmental Health (2005)"
+  }
+ ],
+ "related": [
+  "violence-of-1984",
+  "economic-reforms-1991",
+  "rights-laws-2005"
+ ],
+ "sources": [
+  {
+   "title": "Bhopal disaster (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhopal_disaster",
+   "unverified": true
+  },
+  {
+   "title": "Edward Broughton, \"The Bhopal disaster and its aftermath: a review\", Environmental Health 4:6 (2005)",
+   "url": "https://doi.org/10.1186/1476-069X-4-6",
+   "unverified": true
+  },
+  {
+   "title": "Sanjoy Hazarika, Bhopal: The Lessons of a Tragedy (Penguin, 1987)",
+   "url": "https://openlibrary.org/search?q=Bhopal+The+Lessons+of+a+Tragedy+Hazarika",
+   "unverified": true
+  }
+ ]
+}

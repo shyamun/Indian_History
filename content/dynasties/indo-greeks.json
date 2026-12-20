@@ -1,0 +1,144 @@
+{
+ "id": "indo-greeks",
+ "kind": "dynasty",
+ "name": "The Indo-Greek kings",
+ "names": {
+  "hi": "हिंद-यवन राजा",
+  "kn": "ಇಂಡೋ-ಗ್ರೀಕ್ ರಾಜರು",
+  "ta": "இந்தோ-கிரேக்க அரசர்கள்",
+  "te": "ఇండో-గ్రీకు రాజులు",
+  "ml": "ഇൻഡോ-ഗ്രീക്ക് രാജാക്കന്മാർ"
+ },
+ "from": -180,
+ "to": 10,
+ "approx": true,
+ "tagline": "Greeks of the Punjab, whose coins spoke two languages",
+ "taglineTr": {
+  "hi": "पंजाब के यूनानी, जिनके सिक्के दो भाषाएँ बोलते थे",
+  "kn": "ಎರಡು ಭಾಷೆಗಳ ನಾಣ್ಯ ಹೊರಡಿಸಿದ ಪಂಜಾಬಿನ ಗ್ರೀಕರು",
+  "ta": "இரு மொழிகளில் நாணயம் வெளியிட்ட பஞ்சாபின் கிரேக்கர்கள்",
+  "te": "రెండు భాషల్లో నాణేలు వేసిన పంజాబ్ గ్రీకులు",
+  "ml": "രണ്ടു ഭാഷകളിൽ നാണയമടിച്ച പഞ്ചാബിലെ ഗ്രീക്കുകാർ"
+ },
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "place": "sagala",
+ "emblem": "horse",
+ "rows": [
+  "Indo-Greek kings",
+  "Greco-Bactrian kingdom"
+ ],
+ "focus": {
+  "year": -150,
+  "zoom": 4.8
+ },
+ "summary": "When the Maurya empire weakened, Greeks who had settled in Bactria, today's northern Afghanistan, crossed the mountains. For almost two centuries some thirty kings and at least one queen, often at war with each other, ruled parts of Afghanistan and the Punjab. Greek and Indian ways of life mixed as never before.",
+ "story": [
+  {
+   "heading": "From Bactria to the Punjab",
+   "when": "c. 250–150 BCE",
+   "text": [
+    "The Greeks of Bactria had broken away from the empire of Seleucus. Around 180 BCE they moved into Gandhara and then beyond. Indian texts complain that Yavanas besieged Saketa and Pataliputra, but were soon called home by a civil war."
+   ]
+  },
+  {
+   "heading": "Two names on every coin",
+   "text": [
+    "To be understood by everyone they struck square and round coins with Greek on one side and Prakrit, in Kharoshthi letters, on the other. Portraits of kings in helmets, the finest in the ancient world, sit beside elephants, bulls, Athena and, on coins of Agathocles, Krishna and Balarama. These coins are our main source: most of the kings are known from nothing else."
+   ]
+  },
+  {
+   "heading": "Crossing over",
+   "when": "c. 150–100 BCE",
+   "text": [
+    "In the Questions of Milinda, king Menander of Sagala asks the monk Nagasena sharp questions about the self and, in the Pali version, becomes a Buddhist. At Vidisha the Greek envoy Heliodorus set up a pillar to Vasudeva and called himself a devotee. Read [[event:menander-of-sagala|about Menander]]."
+   ]
+  },
+  {
+   "heading": "Squeezed out",
+   "when": "c. 100 BCE–10 CE",
+   "text": [
+    "[[dynasty:shakas|Shakas]] from Central Asia took one city after another, and the last small Greek kingdom in the eastern Punjab ended around 10 CE."
+   ]
+  }
+ ],
+ "legacy": [
+  "Indian astronomers kept Greek words such as hora, hour, and kendra, centre. Gandhara's later Buddhas wear folds of cloth that a Greek sculptor would have known. In Sanskrit, yavana went on to mean anyone from the west."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Tens of thousands of coins, the pillar of Heliodorus and excavations at Taxila and Ai Khanoum."
+  },
+  {
+   "label": "debated",
+   "text": "The order and territories of most kings."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "demetrius-i",
+   "name": "Demetrius I",
+   "when": "early 2nd century BCE",
+   "note": "Crossed the Hindu Kush into India"
+  },
+  {
+   "p": "menander-i",
+   "name": "Menander I (Milinda)",
+   "when": "c. 165–130 BCE",
+   "note": "The most famous; remembered by Buddhists"
+  },
+  {
+   "p": "agathokleia",
+   "name": "Agathokleia",
+   "when": "after c. 130 BCE",
+   "note": "Queen who ruled for her son Strato"
+  },
+  {
+   "name": "Antialkidas",
+   "when": "c. 115–95 BCE",
+   "note": "Sent his envoy Heliodorus to Vidisha"
+  },
+  {
+   "name": "Strato II",
+   "when": "to c. 10 CE",
+   "note": "The last, in the eastern Punjab"
+  }
+ ],
+ "members": [
+  "heliodorus",
+  "nagasena",
+  "apollodorus-of-artemita"
+ ],
+ "events": [
+  "menander-of-sagala",
+  "treaty-with-seleucus"
+ ],
+ "chapters": [
+  "ch02"
+ ],
+ "related": [
+  "mauryas",
+  "shakas",
+  "kushans"
+ ],
+ "sources": [
+  {
+   "title": "Indo-Greek Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Narain, The Indo-Greeks (Clarendon Press, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Indo-Greeks+Narain",
+   "unverified": true
+  },
+  {
+   "title": "W. W. Tarn, The Greeks in Bactria and India (Cambridge University Press, 1938; second edition 1951)",
+   "url": "https://openlibrary.org/search?q=The+Greeks+in+Bactria+and+India+Tarn",
+   "unverified": true
+  }
+ ]
+}

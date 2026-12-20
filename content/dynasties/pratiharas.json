@@ -1,0 +1,156 @@
+{
+ "id": "pratiharas",
+ "kind": "dynasty",
+ "name": "The Gurjara-Pratiharas",
+ "names": {
+  "hi": "गुर्जर-प्रतिहार वंश",
+  "kn": "ಗುರ್ಜರ-ಪ್ರತಿಹಾರರು",
+  "ta": "கூர்ஜர-பிரதிகாரர்கள்",
+  "te": "గుర్జర-ప్రతీహారులు",
+  "ml": "ഗുർജര-പ്രതിഹാരർ"
+ },
+ "from": 730,
+ "to": 1036,
+ "approx": true,
+ "tagline": "The doorkeepers who held the northwest for three hundred years",
+ "taglineTr": {
+  "hi": "वे द्वारपाल जिन्होंने तीन सौ साल उत्तर-पश्चिम को थामे रखा",
+  "kn": "ಮುನ್ನೂರು ವರ್ಷ ವಾಯುವ್ಯವನ್ನು ಕಾಯ್ದ ದ್ವಾರಪಾಲಕರು",
+  "ta": "முந்நூறு ஆண்டுகள் வடமேற்கைக் காத்த வாயிற்காவலர்கள்",
+  "te": "మూడు వందల ఏళ్లు వాయవ్యాన్ని కాచిన ద్వారపాలకులు",
+  "ml": "മുന്നൂറു വർഷം വടക്കുപടിഞ്ഞാറു കാത്ത വാതിൽകാവൽക്കാർ"
+ },
+ "regions": [
+  "ganga",
+  "west",
+  "central"
+ ],
+ "place": "kannauj",
+ "emblem": "sun",
+ "rows": [
+  "Gurjara-Pratiharas"
+ ],
+ "focus": {
+  "year": 860,
+  "zoom": 4.6
+ },
+ "summary": "The Pratiharas came out of Rajasthan and Malwa, stopped the Arabs of Sindh from going further east and for a century made Kannauj the capital of north India. Pratihara means doorkeeper. Their vassals later became the great Rajput kingdoms.",
+ "story": [
+  {
+   "heading": "At the gate",
+   "when": "c. 725–760",
+   "text": [
+    "[[event:arab-conquest-of-sindh|After taking Sindh in 712]] the Arabs raided Rajasthan, Gujarat and Malwa. Around 738 several Indian kings, among them Nagabhata I, beat them in separate battles. The family explained its name by Lakshmana, who stood guard at Rama's door. For the next two centuries Arab writers complained that this king of Jurz was the worst enemy of Islam in India."
+   ]
+  },
+  {
+   "heading": "The triangle",
+   "when": "c. 780–910",
+   "text": [
+    "Kannauj stood for the old empire of Harsha. [[dynasty:palas-and-senas|Palas]], [[dynasty:rashtrakutas|Rashtrakutas]] and Pratiharas fought over it for about a hundred years. The Deccan armies won most battles and went home each time. In the end the Pratiharas held the city, because they were closest and most patient."
+   ]
+  },
+  {
+   "heading": "An empire of clans",
+   "text": [
+    "Their strength was horsemen led by clan chiefs, who were given land and ruled it as hereditary lords: Chauhans, Tomars, Paramaras, Chandelas, Guhilas. Copper plates show officers for frontiers, forts and tolls. While the centre was strong, the system gave it cavalry at no cost; when it weakened, every lord had a kingdom ready."
+   ]
+  },
+  {
+   "heading": "Temples of a new kind",
+   "text": [
+    "At Osian near Jodhpur, at Gwalior and in the valleys around Chambal, builders worked out the curved tower, the porch and the crowded doorway that later reached perfection at Khajuraho. The poet Rajashekhara wrote plays for the court, one of them entirely in Prakrit."
+   ]
+  },
+  {
+   "heading": "Broken from both sides",
+   "when": "916–1036",
+   "text": [
+    "In 916 the Rashtrakutas took Kannauj for a season. Then the vassals went their own way. When [[person:mahmud-of-ghazni|Mahmud]] came in 1018, king [[person:rajyapala|Rajyapala]] fled; the Chandelas killed him for it. The name disappears about 1036."
+   ]
+  }
+ ],
+ "legacy": [
+  "North India had no empire of its own again until the sultans. What the word Gurjara means in their name, people, place or both, is a question on which communities hold strong feelings today."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, above all the Gwalior praise poem of Bhoja, coins and Arab travellers."
+  },
+  {
+   "label": "debated",
+   "text": "Their origin and their relation to the Gurjars of today."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Nagabhata I",
+   "when": "c. 730–760",
+   "note": "Beat back the Arabs of Sindh"
+  },
+  {
+   "name": "Vatsaraja",
+   "when": "c. 780–800",
+   "note": "First to fight for Kannauj"
+  },
+  {
+   "p": "nagabhata-ii",
+   "name": "Nagabhata II",
+   "when": "c. 800–833",
+   "note": "Took Kannauj"
+  },
+  {
+   "p": "mihira-bhoja",
+   "name": "Mihira Bhoja",
+   "when": "c. 836–885",
+   "note": "The height of the empire"
+  },
+  {
+   "name": "Mahendrapala I",
+   "when": "c. 885–910",
+   "note": "Held Bihar and Bengal's edge"
+  },
+  {
+   "p": "rajyapala",
+   "name": "Rajyapala",
+   "when": "to c. 1019",
+   "note": "Fled from Mahmud of Ghazni"
+  }
+ ],
+ "members": [
+  "alla"
+ ],
+ "events": [
+  "mihira-bhoja",
+  "arab-conquest-of-sindh",
+  "mahmud-of-ghazni-raids"
+ ],
+ "chapters": [
+  "ch04",
+  "ch05",
+  "ch06"
+ ],
+ "related": [
+  "rashtrakutas",
+  "palas-and-senas",
+  "rajputs"
+ ],
+ "sources": [
+  {
+   "title": "Gurjara-Pratihara dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "B. N. Puri, The History of the Gurjara-Pratihāras (Hind Kitabs, 1957)",
+   "url": "https://openlibrary.org/search?q=The+History+of+the+Gurjara-Pratiharas+Puri",
+   "unverified": true
+  },
+  {
+   "title": "B. D. Chattopadhyaya, The Making of Early Medieval India (Oxford University Press, 1994)",
+   "url": "https://openlibrary.org/search?q=The+Making+of+Early+Medieval+India+Chattopadhyaya",
+   "unverified": true
+  }
+ ]
+}

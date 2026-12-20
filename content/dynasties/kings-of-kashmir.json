@@ -1,0 +1,155 @@
+{
+ "id": "kings-of-kashmir",
+ "kind": "dynasty",
+ "name": "The kings and sultans of Kashmir",
+ "names": {
+  "hi": "कश्मीर के राजा और सुल्तान",
+  "kn": "ಕಾಶ್ಮೀರದ ರಾಜರು ಮತ್ತು ಸುಲ್ತಾನರು",
+  "ta": "காஷ்மீரின் அரசர்களும் சுல்தான்களும்",
+  "te": "కశ్మీర్ రాజులు, సుల్తానులు",
+  "ml": "കശ്മീരിലെ രാജാക്കന്മാരും സുൽത്താന്മാരും"
+ },
+ "from": 625,
+ "to": 1586,
+ "approx": true,
+ "tagline": "Karkotas, Utpalas, Loharas and Shah Mirs: a valley with a history of its own",
+ "taglineTr": {
+  "hi": "कार्कोट, उत्पल, लोहर और शाह मीर: अपने ही इतिहास वाली घाटी",
+  "kn": "ಕಾರ್ಕೋಟರು, ಉತ್ಪಲರು, ಲೋಹರರು, ಶಾಹ್ ಮೀರರು: ತನ್ನದೇ ಇತಿಹಾಸವುಳ್ಳ ಕಣಿವೆ",
+  "ta": "கார்க்கோடர், உத்பலர், லோகரர், ஷா மீர்: தனக்கெனத் தனி வரலாறு கொண்ட பள்ளத்தாக்கு",
+  "te": "కార్కోటులు, ఉత్పలులు, లోహరులు, షా మీరులు: తనదైన చరిత్ర గల లోయ",
+  "ml": "കാർക്കോടർ, ഉത്പലർ, ലോഹരർ, ഷാ മീർ: സ്വന്തം ചരിത്രമുള്ള താഴ്‌വര"
+ },
+ "regions": [
+  "himalaya"
+ ],
+ "place": "srinagar",
+ "emblem": "sun",
+ "rows": [
+  "Karkota dynasty (Kashmir)",
+  "Utpala dynasty (Kashmir)",
+  "Lohara dynasty (Kashmir)",
+  "Kashmir Sultanate (Shah Mir)",
+  "Chak sultans (Kashmir)"
+ ],
+ "focus": {
+  "year": 750,
+  "zoom": 5.6
+ },
+ "summary": "High walls of snow kept Kashmir apart, and its rulers changed without changing its character as a home of learning. Because of the poet Kalhana and those who followed him, we know its kings year by year when the rest of India has only inscriptions. Hindus, Buddhists and Muslims all ruled here, and the valley remembers the same few of them as good.",
+ "story": [
+  {
+   "heading": "Karkotas and Utpalas",
+   "when": "c. 625–939",
+   "text": [
+    "The Karkotas made Kashmir a power that sent envoys to China. Their overspending ended the line. Avantivarman of the next house gave up conquest. His engineer Suyya, born poor, cleared the river below Baramulla, so people said, by throwing coins into the silt and letting hungry villagers dig for them. Floods stopped and the price of rice fell to a sixth. The ruins of Avantipura are from his reign. At his court Anandavardhana wrote the book on dhvani, suggestion, that Indian critics used ever after."
+   ]
+  },
+  {
+   "heading": "Didda",
+   "when": "c. 958–1003",
+   "text": [
+    "Didda came from the Lohara hills, was lame and was carried by a porter woman. She ruled for a weak husband, a son and grandsons, whom she is accused of having killed, and then in her own name. She crushed rebel lords by bribes and executions and left the throne to her nephew, so peacefully that a new dynasty began without a fight."
+   ]
+  },
+  {
+   "heading": "Landlords at war",
+   "when": "1003–1339",
+   "text": [
+    "Later kings were at the mercy of the damaras, rural lords with private forts. Harsha of Kashmir, poet and musician, melted down images of the gods to pay for his court. Invaders from Central Asia burned the valley in 1320. Rinchana, a prince from Ladakh, took the throne and became a Muslim, and after him a soldier named Shah Mir."
+   ]
+  },
+  {
+   "heading": "Sultans and saints",
+   "when": "1339–1586",
+   "text": [
+    "Islam came less by the sword than with Sufis and craftsmen, above all Mir Sayyid Ali Hamadani from Iran and the Kashmiri Nund Rishi, whom Hindus also honour. One sultan, Sikandar, destroyed temples; his son Zain-ul-Abidin healed much of it. The last kings, the Chaks, held off two Mughal armies before Akbar's general marched in in 1586."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under Mughals, Afghans, Sikhs and Dogras Kashmir was ruled from outside or by outsiders. Many Kashmiris date the loss of their own kings to 1586."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Kalhana's Rajatarangini and its sequels, coins and monuments."
+  },
+  {
+   "label": "debated",
+   "text": "How Islam spread, and how much force was used under Sikandar."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "lalitaditya-muktapida",
+   "name": "Lalitaditya",
+   "when": "c. 724–760",
+   "note": "The great conqueror and builder"
+  },
+  {
+   "name": "Avantivarman",
+   "when": "c. 855–883",
+   "note": "Peace, canals and poets"
+  },
+  {
+   "name": "Didda",
+   "when": "c. 958–1003",
+   "note": "Queen, regent and then ruler for half a century"
+  },
+  {
+   "name": "Harsha of Kashmir",
+   "when": "1089–1101",
+   "note": "Gifted, and a robber of temples"
+  },
+  {
+   "name": "Shah Mir",
+   "when": "1339–1342",
+   "note": "First sultan"
+  },
+  {
+   "p": "zain-ul-abidin",
+   "name": "Zain-ul-Abidin",
+   "when": "1418–1470",
+   "note": "Budshah, the great king"
+  },
+  {
+   "name": "Yusuf Shah Chak",
+   "when": "1579–1586",
+   "note": "Last independent ruler; died in exile in Bihar"
+  }
+ ],
+ "members": [
+  "kalhana",
+  "suyya"
+ ],
+ "chapters": [
+  "ch04",
+  "ch05",
+  "ch06",
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "sikhs",
+  "mughals",
+  "hunas"
+ ],
+ "sources": [
+  {
+   "title": "History of Kashmir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/History_of_Kashmir",
+   "unverified": true
+  },
+  {
+   "title": "M. A. Stein (translator), Kalhaṇa's Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr (Constable, 1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana%27s+Rajatarangini+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Mohibbul Hasan, Kashmir under the Sultans (Iran Society, 1959)",
+   "url": "https://openlibrary.org/search?q=Kashmir+under+the+Sultans+Mohibbul+Hasan",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "sultans-of-the-regions",
+ "kind": "dynasty",
+ "name": "The sultans of Bengal, Gujarat, Malwa and Jaunpur",
+ "names": {
+  "hi": "बंगाल, गुजरात, मालवा और जौनपुर के सुल्तान",
+  "kn": "ಬಂಗಾಳ, ಗುಜರಾತ್, ಮಾಳವ, ಜೌನ್‌ಪುರದ ಸುಲ್ತಾನರು",
+  "ta": "வங்காளம், குஜராத், மால்வா, ஜௌன்பூர் சுல்தான்கள்",
+  "te": "బెంగాల్, గుజరాత్, మాళ్వా, జౌన్‌పూర్ సుల్తానులు",
+  "ml": "ബംഗാൾ, ഗുജറാത്ത്, മാൾവ, ജൗൻപൂർ സുൽത്താന്മാർ"
+ },
+ "from": 1338,
+ "to": 1576,
+ "tagline": "When Delhi was weak, the provinces built the finest cities",
+ "taglineTr": {
+  "hi": "जब दिल्ली कमज़ोर थी, तब सूबों ने सबसे सुंदर शहर बसाए",
+  "kn": "ದೆಹಲಿ ಕುಗ್ಗಿದಾಗ ಪ್ರಾಂತ್ಯಗಳು ಅತಿ ಸುಂದರ ನಗರಗಳನ್ನು ಕಟ್ಟಿದವು",
+  "ta": "தில்லி தளர்ந்தபோது மாகாணங்கள் அழகிய நகரங்களைக் கட்டின",
+  "te": "ఢిల్లీ బలహీనపడినప్పుడు రాష్ట్రాలు అందమైన నగరాలను కట్టాయి",
+  "ml": "ഡൽഹി ദുർബലമായപ്പോൾ പ്രവിശ്യകൾ അതിമനോഹര നഗരങ്ങൾ പണിതു"
+ },
+ "regions": [
+  "east",
+  "west",
+  "central",
+  "ganga"
+ ],
+ "place": "ahmedabad",
+ "emblem": "tower",
+ "rows": [
+  "Bengal Sultanate",
+  "Gujarat Sultanate",
+  "Malwa Sultanate",
+  "Jaunpur Sultanate"
+ ],
+ "focus": {
+  "year": 1450,
+  "zoom": 4.6
+ },
+ "summary": "Around 1400 governors of the sultan of Delhi became sultans themselves. Textbooks used to call this a time of decline. For the regions it was the opposite: courts close to the people, mosques built in local styles, and the first great books in Bengali, Awadhi and Gujarati.",
+ "story": [
+  {
+   "heading": "Bengal",
+   "when": "1338–1576",
+   "text": [
+    "Ilyas Shah joined the parts of the delta and called himself king of the Bengalis. The Adina mosque of 1373 was then the biggest in South Asia. The sultans sent a giraffe to the emperor of China, sold fine muslin to the world and gave forest to settlers. They paid for Bengali versions of the Ramayana and Mahabharata. In the time of Husain Shah [[dynasty:bhakti-saints|Chaitanya]] danced through the streets, and two of the sultan's Hindu ministers became his disciples."
+   ]
+  },
+  {
+   "heading": "Gujarat",
+   "when": "1407–1573",
+   "text": [
+    "Ahmad Shah laid out Ahmedabad on the Sabarmati in 1411, with the trades each in their own quarter. From Cambay and Surat Gujarati merchants, Jain, Hindu and Muslim, sailed to Malacca and East Africa. A Portuguese wrote that Cambay stretched out two arms, one to Aden, the other to Malacca. Builders turned temple carving into mosque windows like lace and dug stepwells five storeys deep. In 1508 the fleet, with ships from Egypt, beat the Portuguese at Chaul, and the next year lost to them at Diu."
+   ]
+  },
+  {
+   "heading": "Malwa",
+   "when": "1392–1562",
+   "text": [
+    "Mandu lies on a plateau above a ravine: ship-shaped palaces between lakes, marble tombs. Its sultans fought Mewar and Gujarat. The last, Baz Bahadur, cared for music and the singer Rupmati; their story, with Akbar's general at the gate, is still sung."
+   ]
+  },
+  {
+   "heading": "Jaunpur",
+   "when": "1394–1479",
+   "text": [
+    "While Timur ruined Delhi, scholars and artists moved to Jaunpur on the Gomti. Its mosques have huge gateways like temple pylons. Its last sultan, a great musician, was driven out by the Lodis."
+   ]
+  }
+ ],
+ "legacy": [
+  "Between 1562 and 1576 Akbar took Malwa, Gujarat and Bengal, and learned from them how many faiths and tongues can serve one court. Ahmedabad and Champaner are World Heritage sites."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Buildings, coins, inscriptions, local chronicles, Chinese and Portuguese reports."
+  },
+  {
+   "label": "debated",
+   "text": "How Bengal's east became Muslim; the settling of new rice land around mosques may be the key."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Shamsuddin Ilyas Shah",
+   "when": "Bengal, 1352–1358",
+   "note": "United Bengal"
+  },
+  {
+   "name": "Raja Ganesha",
+   "when": "Bengal, c. 1415",
+   "note": "Hindu noble whose son became Sultan Jalaluddin"
+  },
+  {
+   "name": "Alauddin Husain Shah",
+   "when": "Bengal, 1494–1519",
+   "note": "Golden age of Bengali letters"
+  },
+  {
+   "name": "Ahmad Shah I",
+   "when": "Gujarat, 1411–1442",
+   "note": "Founded Ahmedabad"
+  },
+  {
+   "name": "Mahmud Begada",
+   "when": "Gujarat, 1458–1511",
+   "note": "Took Junagadh and Champaner"
+  },
+  {
+   "name": "Bahadur Shah of Gujarat",
+   "when": "Gujarat, 1526–1537",
+   "note": "Took Chittor; killed at sea by the Portuguese"
+  },
+  {
+   "name": "Hoshang Shah",
+   "when": "Malwa, 1406–1435",
+   "note": "Made Mandu a city of joy"
+  },
+  {
+   "name": "Baz Bahadur",
+   "when": "Malwa, 1555–1562",
+   "note": "Musician, lover of Rupmati"
+  },
+  {
+   "name": "Ibrahim Shah Sharqi",
+   "when": "Jaunpur, 1402–1440",
+   "note": "The \"Shiraz of India\""
+  }
+ ],
+ "members": [
+  "rana-kumbha",
+  "malik-muhammad-jayasi",
+  "humayun",
+  "akbar"
+ ],
+ "events": [
+  "timur-sacks-delhi",
+  "vasco-da-gama-at-calicut"
+ ],
+ "chapters": [
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "delhi-sultans",
+  "mughals",
+  "deccan-sultans",
+  "rajputs",
+  "bhakti-saints"
+ ],
+ "sources": [
+  {
+   "title": "Bengal Sultanate (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bengal_Sultanate",
+   "unverified": true
+  },
+  {
+   "title": "Gujarat Sultanate (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
+   "unverified": true
+  },
+  {
+   "title": "Samira Sheikh, Forging a Region: Sultans, Traders, and Pilgrims in Gujarat, 1200–1500 (Oxford University Press, 2010)",
+   "url": "https://openlibrary.org/search?q=Forging+a+Region+Samira+Sheikh",
+   "unverified": true
+  },
+  {
+   "title": "Champaner-Pavagadh Archaeological Park (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1101/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": "covid-19-in-india",
+ "chapter": "ch13",
+ "y": 2020,
+ "when": "2020–2022",
+ "title": "The pandemic",
+ "places": [
+  "delhi",
+  "bombay",
+  "pune",
+  "hyderabad"
+ ],
+ "regions": [
+  "ganga",
+  "deccan",
+  "west",
+  "south",
+  "east"
+ ],
+ "focus": {
+  "year": 2021,
+  "place": "delhi",
+  "zoom": 4.2
+ },
+ "summary": "On 24 March 2020 India's 1.3 billion people were told to stay at home from midnight. Millions of workers in the cities lost their pay and their beds and began to walk home. The virus came in two great waves. In the second, in April and May 2021, hospitals ran out of oxygen, and funeral fires burned day and night. India then carried out one of the largest vaccinations in history, with medicines it had made itself. Officially 533,000 people died; most experts believe it was several million.",
+ "background": [
+  "India spends little on public health, about one to two per cent of its income, and most people pay doctors themselves. There were some eight doctors and five hospital beds for 10,000 people. A hundred years earlier the influenza of 1918 had killed twelve million or more Indians.",
+  "The country was also the pharmacy of the world, with the Serum Institute in Pune making more vaccine doses than any other firm.",
+  "More than a hundred million people from Bihar, Uttar Pradesh, Odisha and Rajasthan worked far from home, on building sites, in mills and kitchens. They belonged to no list, and nobody had thought about them."
+ ],
+ "story": [
+  {
+   "heading": "Four hours",
+   "when": "24–25 March 2020",
+   "text": [
+    "The first patient was a student who had come home to Kerala from Wuhan at the end of January. Two months later there were some 500 known cases. At eight in the evening the prime minister announced the strictest lockdown of any big country, beginning at midnight: no trains, no buses, no work.",
+    "The lockdown had a rehearsal. On Sunday 22 March the prime minister asked people to keep a \"people's curfew\" for fourteen hours and, at five in the evening, to stand at their doors and clap for health workers; in many streets crowds gathered to bang plates together, which defeated the purpose. Two days later came the real thing, announced with four hours' notice. Officials later said that warning people earlier would have caused a rush to leave the cities; critics answered that the rush came anyway, without trains.",
+    "Kerala, with its strong public clinics and many nurses, met the first cases early. Its health minister, K. K. Shailaja, set up tracing and quarantine teams before the national lockdown, and village councils delivered food to people in isolation. The state was praised around the world in 2020, though it later had long waves of its own, partly because it counted and reported its cases and deaths more fully than most."
+   ]
+  },
+  {
+   "heading": "The long walk",
+   "when": "March–June 2020",
+   "text": [
+    "Within two days the roads out of Delhi were full of people with bundles and babies, going to villages hundreds of kilometres away. Sikh temples, unions and strangers cooked for them. Some died on the way; sixteen, asleep on a railway line they had thought was out of use, were run over in May. Only on 1 May did special trains begin to run, and some ten million people went home.",
+    "Doctors and nurses were applauded with pots and pans from the balconies, and some were thrown out by frightened landlords. Muslims were blamed for the illness after a religious meeting in Delhi and were refused in shops and hospitals. In Dharavi in Mumbai, where a million people share narrow lanes, local officers and volunteers held the disease down by going from door to door.",
+    "The lockdown was extended three times, until the end of May, and then lifted step by step. A phone app for tracing contacts was made compulsory for many workers. The government announced a relief package that it valued at twenty lakh crore rupees, about a tenth of the economy, though most of it was loans and credit guarantees rather than money in people's hands. The members of the Delhi religious gathering who had been charged were later cleared by several courts, one of which said they had been made scapegoats.",
+    "The first wave rose slowly through the summer and peaked in September 2020, at nearly a hundred thousand new cases found a day. Blood surveys suggested that the real number of infections was many times higher: by the end of the year more than half the people in some city slums had antibodies. Because most infected people were young and few were tested, the death toll in this wave stayed lower than many had feared, and the country relaxed too soon."
+   ]
+  },
+  {
+   "heading": "Without breath",
+   "when": "April–May 2021",
+   "text": [
+    "By January 2021 life seemed normal. The prime minister told the world that India had saved humanity from a disaster. There were elections, cricket, and the great bathing festival at Haridwar. Then a new form of the virus, later called Delta, struck. In early May more than 400,000 people a day were found ill. Families drove from hospital to hospital with a dying father on the back seat. Volunteers on Twitter found oxygen cylinders faster than officials. Parks became cremation grounds, and bodies drifted in the Ganga.",
+    "The oxygen ran out first in Delhi. Within days in late April, more than twenty patients died at Sir Ganga Ram Hospital and again at Jaipur Golden Hospital when the pressure in their supply fell during the night. The Supreme Court set up a national task force to share out oxygen between the states; railways ran special trains carrying liquid oxygen from steel plants in the east, and the air force flew empty tankers to fill them. Aid came from dozens of countries, including some that India had helped with medicines a year earlier.",
+    "Two more troubles followed the wave. Thousands of recovering patients, many of them diabetics treated with steroids, fell ill with mucormycosis, a rare fungal infection that attacks the face and eyes and is often called black fungus; doctors had to remove eyes and jaws to save lives, and the drug to treat it ran short. In Haridwar, investigators later found that private laboratories hired to test pilgrims at the bathing festival had reported tens of thousands of tests that were never carried out.",
+    "In Uttar Pradesh and Bihar, villagers who could not afford wood for cremation, or who feared the infection, buried their dead in the sand along the Ganga or let them float in the river. Photographs of shallow graves at Unnao and of bodies washed up near Buxar went round the world. The state government at first denied that the deaths were from Covid, and officials removed the saffron cloths that marked the graves.",
+    "While the wave was at its height, the government asked Twitter and other platforms to remove posts that criticised its handling of the crisis, saying they could cause panic. Courts were busier: high courts in Delhi, Allahabad and elsewhere held hearings late into the night on oxygen and beds, and one judge said that sending oxygen to some hospitals and not to others was close to a crime."
+   ]
+  },
+  {
+   "heading": "Two billion injections",
+   "when": "2021–2022",
+   "text": [
+    "Vaccination began on 16 January 2021 with two products: Covishield, the Oxford vaccine made in Pune, and Covaxin, developed in Hyderabad. It went slowly at first, and with prices that differed from state to state. From June it was free for all adults. Nurses carried cold boxes over mountain passes and by boat. By July 2022 India had given two billion doses.",
+    "Covaxin was approved for emergency use in January 2021 before the results of its final trial had been published, which made many doctors uneasy, though the vaccine later proved effective. In early 2021 India had sent tens of millions of doses abroad as gifts and sales under a programme it called Vaccine Friendship, and supplied the global scheme for poor countries. When the second wave struck, exports were stopped, leaving that scheme short and several African and Asian countries waiting for months.",
+    "People booked their shots on a government website and app, which also issued a certificate that carried the prime minister's photograph, a choice that opposition parties criticised. The billionth dose was given in October 2021. When the Omicron form of the virus spread in January 2022, cases rose faster than ever before, but far fewer people needed oxygen, and hospitals coped.",
+    "In the villages the work fell to about a million community health workers, almost all of them women, who are paid small fees for each task. They went from house to house with lists, answered rumours that the vaccine caused infertility or death, and coaxed elderly people to the camps. Hesitancy was strongest at first in some tribal districts and among people who distrusted the government, and it faded as neighbours were seen to be vaccinated without harm."
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "K. K. Shailaja",
+   "role": "Kerala's health minister",
+   "text": "A former teacher who had prepared her state in January 2020, when others were not yet worried."
+  },
+  {
+   "name": "Adar Poonawalla",
+   "role": "Head of the Serum Institute",
+   "text": "Began making the vaccine in 2020 before anyone knew whether it worked."
+  },
+  {
+   "name": "A girl of fifteen",
+   "role": "Daughter of a rickshaw driver",
+   "text": "Cycled 1,200 kilometres from near Delhi to Bihar with her injured father behind her. The world admired her; many at home were ashamed that she had had to."
+  }
+ ],
+ "aftermath": [
+  "In 2021 the Supreme Court ordered that the families of all who had died of Covid be paid compensation, and the amount was fixed at fifty thousand rupees. In several states the claims that officials accepted far outnumbered the deaths those same states had reported, sometimes by ten times, which supported the view that the official count had missed most of the dead.",
+  "The World Health Organization estimated 4.7 million extra deaths in India in 2020 and 2021, almost ten times the official number and more than in any other country. The government rejected the method. Its own registers, published in 2025, show about two million more deaths in 2021 than in the year before.",
+  "The economy shrank by about a quarter in the spring of 2020, the steepest fall of any big country, and then recovered quickly. The state gave free grain to 800 million people, a scheme that still goes on.",
+  "Schools were closed for up to two years. Those with a telephone learned a little; many poor children, above all girls, did not come back. The census due in 2021 was put off until 2027.",
+  "The migrants' walk left a few lasting changes. Ration cards were made usable anywhere in the country, so that a worker from Bihar could draw free grain in Mumbai, and a national register of informal workers was opened, which signed up hundreds of millions of people. A fund set up for the emergency under the prime minister's name raised large sums from companies and public servants, but it was declared a private trust, outside the right-to-information law, and critics said that no one could see how its money was spent.",
+  "For many families the years of the virus are remembered less by numbers than by absences: a parent who never came back from hospital, a wedding held with ten guests, a school year spent on a borrowed telephone."
+ ],
+ "acrossRegions": [
+  {
+   "r": "south",
+   "text": "Kerala tested and traced early and fed everyone; later it had many cases but few deaths for each case."
+  },
+  {
+   "r": "deccan",
+   "text": "Mumbai was hit hard in 2020 and, with a central office for hospital beds, coped best in 2021."
+  },
+  {
+   "r": "ganga",
+   "text": "In the villages of Uttar Pradesh and Bihar few were tested, and the dead were seldom counted."
+  },
+  {
+   "r": "lanka",
+   "text": "India gave its neighbours millions of doses early in 2021, then stopped exports for its own need; Nepal, Bangladesh and Sri Lanka turned to China."
+  }
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Case and death registers, hospital records, surveys of blood samples, and satellite pictures of cremation grounds."
+  },
+  {
+   "label": "debated",
+   "text": "The number of deaths. Independent studies range from about three to five million."
+  }
+ ],
+ "debates": [
+  "Did the lockdown save lives by winning time, or cost them by coming without warning?"
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "when": "30 January 2020",
+   "text": "First case, in Kerala."
+  },
+  {
+   "y": 2020,
+   "when": "25 March 2020",
+   "text": "Lockdown begins, with four hours' notice."
+  },
+  {
+   "y": 2020,
+   "when": "1 May 2020",
+   "text": "Special trains for workers start."
+  },
+  {
+   "y": 2021,
+   "when": "16 January 2021",
+   "text": "Vaccination begins."
+  },
+  {
+   "y": 2021,
+   "when": "April–May 2021",
+   "text": "The second wave."
+  },
+  {
+   "y": 2021,
+   "when": "21 October 2021",
+   "text": "One billion doses."
+  },
+  {
+   "y": 2022,
+   "when": "May 2022",
+   "text": "The WHO publishes its estimate of deaths."
+  }
+ ],
+ "goSee": [
+  {
+   "name": "Dharavi, Mumbai",
+   "place": "bombay",
+   "text": "Residents lead visitors through the workshops and lanes where the first wave was held down."
+  }
+ ],
+ "readNext": [
+  {
+   "level": "start",
+   "text": "Barkha Dutt, To Hell and Back: Humans of Covid (2022)"
+  },
+  {
+   "level": "deeper",
+   "text": "Harsh Mander, Locking Down the Poor: The Pandemic and India's Moral Centre (2020)"
+  },
+  {
+   "level": "primary",
+   "text": "World Health Organization, Global excess deaths associated with COVID-19 (2022)"
+  }
+ ],
+ "related": [
+  "rights-laws-2005",
+  "farmers-protest",
+  "demonetisation-and-gst",
+  "bengal-famine"
+ ],
+ "sources": [
+  {
+   "title": "COVID-19 pandemic in India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India",
+   "unverified": true
+  },
+  {
+   "title": "Global excess deaths associated with COVID-19, January 2020 – December 2021 (World Health Organization)",
+   "url": "https://www.who.int/data/stories/global-excess-deaths-associated-with-covid-19-january-2020-december-2021",
+   "unverified": true
+  },
+  {
+   "title": "Harsh Mander, Locking Down the Poor: The Pandemic and India's Moral Centre (Speaking Tiger, 2020)",
+   "url": "https://openlibrary.org/search?q=Locking+Down+the+Poor+Harsh+Mander",
+   "unverified": true
+  },
+  {
+   "title": "Ministry of Health and Family Welfare (Government of India)",
+   "url": "https://www.mohfw.gov.in/",
+   "unverified": true
+  }
+ ]
+}

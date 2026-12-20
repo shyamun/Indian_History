@@ -1,8 +1,8 @@
 // Reading tools, all saved on this device only: text size and dark mode (in the View menu),
 // bookmarks and "continue reading", share (the phone's share sheet, copy link, WhatsApp),
 // read aloud with the browser's own voices, and print or save as PDF.
-import { chapterById, eventById } from './data.js';
-import { chapterField, eventTitle, getLang, t } from './i18n.js';
+import { chapterById, dynastyPage, eventById, personById } from './data.js';
+import { chapterField, dynastyPageName, eventTitle, getLang, personName, t } from './i18n.js';
 import { esc } from './util.js';
 
 const KEYS = { size: 'itihasa.textSize', dark: 'itihasa.dark', saved: 'itihasa.saved', last: 'itihasa.last' };
@@ -43,6 +43,8 @@ function titleOf(key) {
   const [kind, id] = key.split(':');
   if (kind === 'chapter') { const ch = chapterById(id); return ch ? chapterField(ch, 'title').text : null; }
   if (kind === 'event') { const e = eventById(id); return e ? eventTitle(e) : null; }
+  if (kind === 'person') { const p = personById(id); return p ? personName(p) : null; }
+  if (kind === 'dynasty') { const d = dynastyPage(id); return d ? dynastyPageName(d) : null; }
   return null;
 }
 

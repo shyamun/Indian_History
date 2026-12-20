@@ -2,10 +2,20 @@
 
 ## check_content.py
 
-Checks chapters, places, regions, the ruler list and the translation files for mistakes that would break the app (unknown place ids, missing fields, bad labels, missing translations).
+Checks chapters, events, freedom pages, people, life stories, dynasty pages, places, regions, the ruler list and the translation files for mistakes that would break the app (unknown place ids, missing fields, bad labels, missing translations).
 
 ```sh
 python3 tools/check_content.py
+```
+
+## check_links.py
+
+Lists and checks every source in the content (event pages, chapters, life stories, dynasty pages, freedom entries). The plain run reports malformed or doubled addresses and how many sources are still marked `unverified`; `--online` also opens every address and reports its HTTP status; `--list` prints all sources as tab-separated lines. A status of 200 only shows that the page exists: remove `unverified` by hand after reading the page.
+
+```sh
+python3 tools/check_links.py
+python3 tools/check_links.py --online            # needs ordinary internet access
+python3 tools/check_links.py --online --host openlibrary.org
 ```
 
 ## build_search.py
@@ -16,13 +26,34 @@ Builds the search lists in `content/search/<lang>.json` (chapters, events, peopl
 python3 tools/build_search.py
 ```
 
-## build_people.py
-
-Builds the people list `content/people/index.json` for the people pages (`#/people`, `#/person/<id>`) from the "people" lists of the chapters and event pages, with their translated names. The same person named in several places is joined under one page (see `SAME` in the script for spellings that mean one person). Run it after changing a chapter's or an event's people, then run `build_search.py`; `check_content.py` reports a list that is out of date.
+## Build order after changing content
 
 ```sh
-python3 tools/build_people.py
+cd tools
+python3 build_freedom.py        # only if the freedom struggle collection changed
+python3 build_people.py
+python3 build_dynasties.py
+python3 build_people.py         # again: it reads who belongs to which dynasty
+python3 build_event_teasers.py
+python3 build_search.py
+python3 check_content.py        # 0 errors before every commit
 ```
+
+## build_people.py
+
+Builds the People tab's lists: `content/people/index.json` (one row per person) and `content/people/links/<lang>.json` (the names that become links in texts). People come from the chapters' and events' `people` lists, the freedom fighters, the life stories in `content/people/stories/` and the `rulers` lists of the dynasty pages. The same person named in several places gets one page (`SAME` in the script lists spellings that mean one person; `SPLIT` separates two people with one name). Hand corrections for single people (kind, woman, other names, no page) are in `content/people/extra.json`. The life story format is explained at the top of the script.
+
+## build_dynasties.py
+
+Builds `content/dynasties/index.json`, the list behind the Dynasties & groups tab, from the story files `content/dynasties/<id>.json`, and checks their people, events, places, regions, chapters and signs. The file format is explained at the top of the script.
+
+## build_event_teasers.py
+
+Builds `content/events/teasers.json`, the short lines in the Specific events tab. Run it after adding or translating events.
+
+## build_freedom.py
+
+Builds `content/freedom/index.json` for the freedom struggle collection (`#/freedom`) from `content/freedom/batches/`. Run it first, before `build_people.py`, when freedom pages change.
 
 ## build_states.py
 

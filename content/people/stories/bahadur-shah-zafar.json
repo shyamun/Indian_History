@@ -1,0 +1,73 @@
+{
+ "id": "bahadur-shah-zafar",
+ "name": "Bahadur Shah Zafar",
+ "tagline": "The last Mughal emperor, poet and reluctant rebel",
+ "life": "1775–1862",
+ "summary": "Bahadur Shah Zafar ruled little more than the Red Fort and wrote some of the best Urdu verse of his time. At eighty-two he was pushed to the head of the greatest revolt of the century. The British shot his sons and sent him to die in Rangoon.",
+ "story": [
+  {
+   "heading": "King of a palace",
+   "when": "1775–1857",
+   "text": [
+    "He was over sixty when he became emperor in 1837, on a British pension. His Delhi had no power but a great deal of culture: the poets Ghalib and Zauq competed at his gatherings. Zafar himself wrote, painted, grew mangoes, followed a Sufi path, kept Hindu festivals at court and stopped the killing of cows at Eid. The company had already told him that after his death his family would lose the title and the fort."
+   ]
+  },
+  {
+   "heading": "Eleven at night",
+   "when": "May–September 1857",
+   "text": [
+    "On 11 May 1857 sepoys from Meerut rode into the fort and asked for his blessing. He hesitated, and gave it. Suddenly he was emperor of Hindustan again, with soldiers camping in his gardens, no money, quarrelling princes and shops being looted. He tried to keep the peace between Hindus and Muslims and to feed the troops. The general [[person:bakht-khan|Bakht Khan]] brought some order in July. Read [[fs:siege-of-delhi-1857|the siege of Delhi]]."
+   ]
+  },
+  {
+   "heading": "Humayun's tomb",
+   "when": "September 1857",
+   "text": [
+    "When the British stormed the city, he fled to the tomb of Humayun and surrendered to Captain William Hodson on a promise of his life. The next day Hodson shot two of his sons and a grandson with his own hand. Delhi was emptied of its people and largely destroyed."
+   ]
+  },
+  {
+   "heading": "Rangoon",
+   "when": "1858–1862",
+   "text": [
+    "He was tried in his own hall of audience for treason against a company that was legally his servant, found guilty and sent by bullock cart and ship to Rangoon. He was not allowed pen or paper. He died there on 7 November 1862 and was buried behind his prison; the grass was laid flat so that nobody should find the place. Read [[fs:trial-of-bahadur-shah|the trial]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "With him ended [[dynasty:mughals|the Mughals]], 331 years after Panipat. His grave was found again in 1991 and is honoured as that of a saint. Leaders of India, Pakistan and Bangladesh have stood there."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Thousands of documents from the palace in 1857, trial records and his poems."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the famous last poem, on not even getting two yards of earth in the street of the beloved, is really his."
+  }
+ ],
+ "related": [
+  "bakht-khan",
+  "akbar",
+  "shah-jahan",
+  "begum-hazrat-mahal"
+ ],
+ "sources": [
+  {
+   "title": "Bahadur Shah Zafar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar",
+   "unverified": true
+  },
+  {
+   "title": "William Dalrymple, The Last Mughal: The Fall of a Dynasty, Delhi, 1857 (Bloomsbury, 2006)",
+   "url": "https://openlibrary.org/search?q=The+Last+Mughal+Dalrymple",
+   "unverified": true
+  },
+  {
+   "title": "Percival Spear, Twilight of the Mughuls (Cambridge University Press, 1951)",
+   "url": "https://openlibrary.org/search?q=Twilight+of+the+Mughuls+Spear",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "arvind-kejriwal",
+ "name": "Arvind Kejriwal",
+ "tagline": "Tax officer who led the anti-corruption movement of 2011 and governed Delhi for ten years",
+ "life": "born 1968",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Arvind Kejriwal left the tax service to campaign for the right to information, organised the great anti-corruption protests of 2011, and founded the Aam Aadmi Party, which governed Delhi from 2015 to 2025 and won Punjab in 2022. In 2024 he became the first serving chief minister to be arrested; in 2025 he lost Delhi and his own seat.",
+ "story": [
+  {
+   "heading": "Engineer and activist",
+   "when": "1968–2012",
+   "text": [
+    "He was born on 16 August 1968 at Siwani in Haryana, studied mechanical engineering at IIT Kharagpur and worked for Tata Steel before joining the Indian Revenue Service. In Delhi he ran a group, Parivartan, that helped poor people use the new [[event:rights-laws-2005|right to information]], and in 2006 he won the Ramon Magsaysay Award. In 2011 he organised [[person:anna-hazare|Anna Hazare]]'s fasts for an anti-corruption ombudsman; read [[event:protests-2011-2012|about 2011]]. Hazare wanted no party, but Kejriwal founded the Aam Aadmi ('common man') Party in November 2012."
+   ]
+  },
+  {
+   "heading": "Delhi",
+   "when": "2013–2022",
+   "text": [
+    "In December 2013 the party won 28 of Delhi's 70 seats at its first try; he governed for 49 days and resigned. In 2015 it won 67 seats and in 2020 62. His government rebuilt state schools, opened neighbourhood clinics and gave free electricity and water up to a limit, and fought constantly with the Lieutenant Governor appointed by the centre over who ruled Delhi. In 2022 the party won Punjab."
+   ]
+  },
+  {
+   "heading": "Arrest and defeat",
+   "when": "2024–2026",
+   "text": [
+    "In March 2024 the Enforcement Directorate arrested him over Delhi's liquor licensing policy of 2021–22; he called the case political. He remained chief minister in jail until the Supreme Court gave him bail in September, then resigned in favour of his minister Atishi. In February 2025 the BJP won 48 of Delhi's 70 seats, and he lost the New Delhi seat."
+   ]
+  }
+ ],
+ "legacy": [
+  "A party born in a street protest won power in two states, and its schools and clinics were copied elsewhere."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results, court orders, government budgets and reports, his speeches."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the liquor-policy case shows corruption, as investigators say, or the misuse of investigating agencies, as he says."
+  }
+ ],
+ "related": [
+  "anna-hazare",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "Arvind Kejriwal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Arvind_Kejriwal",
+   "unverified": true
+  },
+  {
+   "title": "Aam Aadmi Party (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aam_Aadmi_Party",
+   "unverified": true
+  },
+  {
+   "title": "2025 Delhi Legislative Assembly election (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2025_Delhi_Legislative_Assembly_election",
+   "unverified": true
+  },
+  {
+   "title": "BJP's Parvesh Verma emerges giant winner by defeating AAP supremo Kejriwal (The Tribune, 8 February 2025)",
+   "url": "https://www.tribuneindia.com/news/delhi/bjps-parvesh-verma-emerges-giant-winner-by-defeating-aap-supremo-kejriwal",
+   "unverified": true
+  }
+ ]
+}

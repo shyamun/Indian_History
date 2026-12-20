@@ -1,0 +1,86 @@
+{
+ "id": "firuz-shah-tughlaq",
+ "name": "Firuz Shah Tughlaq",
+ "names": {
+  "hi": "फ़िरोज़ शाह तुग़लक़",
+  "kn": "ಫಿರೋಜ್ ಶಾ ತುಘಲಕ್",
+  "ta": "ஃபிரோஸ் ஷா துக்ளக்",
+  "te": "ఫిరోజ్ షా తుగ్లక్",
+  "ml": "ഫിറൂസ് ഷാ തുഗ്ലക്"
+ },
+ "tagline": "Sultan of Delhi from 1351 to 1388 who dug canals, built towns and carried Ashoka's pillars to Delhi",
+ "life": "1309–1388",
+ "regions": [
+  "ganga",
+  "northwest",
+  "east"
+ ],
+ "places": [
+  "delhi",
+  "jaunpur",
+  "meerut"
+ ],
+ "summary": "Firuz Shah Tughlaq came to the throne in a desert camp in Sindh after the death of his cousin Muhammad bin Tughlaq, and ruled the Delhi Sultanate for thirty-seven years. He gave up the attempt to hold the whole subcontinent, dug canals, founded towns and hospitals, and moved two of Ashoka's pillars to Delhi. He was also a strict Sunni ruler who taxed Brahmans and boasted of punishing those he saw as heretics. His mild rule kept the peace; his gifts of land and offices to nobles weakened the state, which broke apart soon after his death.",
+ "story": [
+  {
+   "heading": "A throne in Sindh",
+   "when": "1309–1351",
+   "text": [
+    "He was born in 1309, the son of Rajab, a younger brother of Ghiyas-ud-din Tughlaq, the founder of the dynasty. His chronicler Shams Siraj Afif says that his mother was the daughter of a Bhatti Rajput chief of Dipalpur in Punjab, given in marriage to settle a dispute. He grew up at the court of his uncle and of his cousin [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]], who trusted him with offices.",
+    "In March 1351 Muhammad bin Tughlaq died near Thatta in Sindh while chasing a rebel. The army, far from home and attacked by Mongol mercenaries, was in confusion, and the nobles and religious leaders chose Firuz as sultan there. Afif writes that he was reluctant. At Delhi a minister had meanwhile raised a boy to the throne, but he soon gave way."
+   ]
+  },
+  {
+   "heading": "Campaigns and their limits",
+   "when": "1351–1367",
+   "text": [
+    "Firuz did not try to win back the Deccan, where the [[event:bahmani-sultanate-founded|Bahmani sultanate]] had become independent, or the far south. Twice he marched against Bengal, in 1353–1354 and 1359–1360, and twice he returned without conquering it. In 1360 he raided Jajnagar in Odisha; the chronicles say that he desecrated the temple of Jagannath at Puri. In 1361 he took Nagarkot (Kangra) in the hills, and had Sanskrit books from its temple library translated into Persian. His campaign against Thatta in Sindh in 1365–1367 almost ended in disaster when his army was lost for months in the Rann of Kutch."
+   ]
+  },
+  {
+   "heading": "Builder and believer",
+   "when": "1351–1388",
+   "text": [
+    "At home he was a builder. He dug or restored canals from the Yamuna and the Sutlej to water the dry lands west of Delhi, founded the towns of Hisar-Firuza, Fatehabad and Firozabad, a new city at Delhi whose ruins are the Firoz Shah Kotla, and Jaunpur in the east is said to have been named by him after his cousin, whose name as a prince was Jauna Khan. He repaired the Qutb Minar after lightning struck it in 1368, adding its top storeys, and set up hospitals, gardens and an office to help the poor marry. Amazed by two stone pillars of [[person:ashoka|Ashoka]] at Topra and Meerut, which nobody could then read, he had them carried to Delhi on great carts and boats and raised one on top of his palace, where it still stands.",
+    "In a short account of his own reign, the Futuhat-i Firuz Shahi, he says that he abolished torture and cruel punishments, but also that he had new temples destroyed, punished Muslim sects he thought heretical, and made Brahmans, who had been spared before, pay the jizya, the tax on non-Muslims. Historians read the book as a picture of how he wished to be remembered by the religious scholars, whose goodwill he courted.",
+    "He let nobles and soldiers pass their land grants and offices to their sons and kept, Afif says, 180,000 slaves in his service. This bought peace for a generation. After his death in September 1388 his sons and grandsons fought each other, and ten years later [[event:timur-sacks-delhi|Timur sacked Delhi]]. Firuz lies in a tomb beside the great tank of Hauz Khas."
+   ]
+  }
+ ],
+ "legacy": [
+  "His canals were repaired by the Mughals and the British and still water Haryana, and his pillar at Firoz Shah Kotla is how many people in Delhi first meet Ashoka.",
+  "His reign is remembered both for welfare and building and for the weakening of the sultanate and harsh treatment of those outside his faith."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Futuhat-i Firuz Shahi, the chronicles of Shams Siraj Afif and Ziya-ud-din Barani, inscriptions, and his buildings and canals."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his gentleness and gifts to nobles caused the sultanate's collapse, or whether it was already too large to hold."
+  }
+ ],
+ "related": [
+  "muhammad-bin-tughlaq",
+  "ashoka",
+  "timur"
+ ],
+ "sources": [
+  {
+   "title": "Firuz Shah Tughlaq (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "H. M. Elliot and J. Dowson, The History of India as Told by Its Own Historians, volume 3 (1871): Afif and the Futuhat-i Firuz Shahi, Open Library",
+   "url": "https://openlibrary.org/search?q=History+of+India+as+Told+by+Its+Own+Historians+Elliot+Dowson",
+   "unverified": true
+  }
+ ]
+}

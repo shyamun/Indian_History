@@ -1,8 +1,9 @@
 // Install as an app and read offline: registers the service worker (sw.js), shows "Install as
 // an app" in the layout menu when the browser offers it (Android Chrome, desktop Chrome and
 // Edge), a note when the device goes offline, and "Keep every chapter offline", which saves
-// every event page (English and the chosen language), every map year and the fonts at once.
-import { events, territoryFiles } from './data.js';
+// every event page, life story, dynasty page and freedom struggle entry (English and the chosen
+// language), every map year and the fonts at once.
+import { dynastyPages, events, people, territoryFiles } from './data.js';
 import { getLang, t } from './i18n.js';
 
 const FONTS = { hi: 'devanagari', kn: 'kannada', ta: 'tamil', te: 'telugu', ml: 'malayalam' };
@@ -34,6 +35,16 @@ function offlineFiles(lang) {
     files.push(`content/events/${e.id}.json`);
     if (lang !== 'en' && (e.translated || []).includes(lang)) files.push(`content/i18n/${lang}/events/${e.id}.json`);
   }
+  for (const p of people()) {
+    if (!p.story) continue;
+    files.push(`content/people/stories/${p.id}.json`);
+    if (lang !== 'en' && (p.storyTr || []).includes(lang)) files.push(`content/i18n/${lang}/people/${p.id}.json`);
+  }
+  for (const d of dynastyPages()) {
+    files.push(`content/dynasties/${d.id}.json`);
+    if (lang !== 'en' && (d.tr || []).includes(lang)) files.push(`content/i18n/${lang}/dynasties/${d.id}.json`);
+  }
+  if (lang !== 'en') files.push(`content/people/links/${lang}.json`);
   for (const f of territoryFiles()) files.push(`data/territories/${f}`);
   files.push('data/basemap/states.geojson');
   if (FONTS[lang]) {
@@ -42,9 +53,23 @@ function offlineFiles(lang) {
   return files;
 }
 
+// The batches of the freedom struggle collection (content/freedom/batches/<b>.json), read from its index.
+async function freedomFiles(lang) {
+  try {
+    const res = await fetch('content/freedom/index.json');
+    const index = await res.json();
+    const batches = [...new Set((index.entries || []).map((e) => e.b).filter(Boolean))];
+    return batches.flatMap((b) => (lang === 'en'
+      ? [`content/freedom/batches/${b}.json`]
+      : [`content/freedom/batches/${b}.json`, `content/i18n/${lang}/freedom/${b}.json`]));
+  } catch (err) {
+    return [];
+  }
+}
+
 async function saveAll(btn) {
   const lang = getLang();
-  const files = offlineFiles(lang);
+  const files = offlineFiles(lang).concat(await freedomFiles(lang));
   const cache = await caches.open(CONTENT);
   btn.disabled = true;
   let done = 0;

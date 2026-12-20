@@ -1,0 +1,73 @@
+{
+ "id": "robert-clive",
+ "name": "Robert Clive",
+ "tagline": "The company clerk who won Bengal and came home one of the richest men in Britain",
+ "life": "1725–1774",
+ "summary": "Clive came to Madras at eighteen to count bales of cloth. By forty he had put one Nawab of Bengal in place of another and taken the right to collect the taxes of eastern India. The famine that followed, and his fortune, made him hated even at home.",
+ "story": [
+  {
+   "heading": "Madras",
+   "when": "1744–1753",
+   "text": [
+    "He was a wild boy from Shropshire, sent to India to be rid of him. Lonely and poor, he twice put a pistol to his head, and twice it failed to fire, the story goes. When the English and French companies went to war, he changed from clerk to soldier. In 1751, with about 200 Europeans and 300 sepoys, he took Arcot and held it for fifty days against a much larger force."
+   ]
+  },
+  {
+   "heading": "Plassey",
+   "when": "1757",
+   "text": [
+    "Sent to Bengal to win back Calcutta, he joined the plot against [[person:siraj-ud-daulah|Siraj-ud-Daulah]], even having a false treaty made to cheat one of the plotters, the merchant Amir Chand. [[event:battle-of-plassey|Plassey]] was won mainly by that bargain. [[person:mir-jafar|Mir Jafar]] became Nawab and opened the treasury. Clive took £234,000 and an estate worth £27,000 a year. Asked about it later in Parliament, he said he stood astonished at his own moderation."
+   ]
+  },
+  {
+   "heading": "The diwani",
+   "when": "1765",
+   "text": [
+    "After [[event:battle-of-buxar|Buxar]] he came back as governor. In August 1765, at Allahabad, the emperor [[person:shah-alam-ii|Shah Alam]] gave the company the right to collect the revenue of Bengal, Bihar and Odisha. A trading firm now taxed perhaps twenty million people while the Nawab kept the blame. In 1769–70 the rains failed, the company went on collecting, and between one and ten million people died in the great Bengal famine."
+   ]
+  },
+  {
+   "heading": "Home",
+   "when": "1767–1774",
+   "text": [
+    "In London he was attacked as the worst of the \"nabobs\", and a committee of Parliament examined him. In the end it declared that he had taken the money, and also that he had done great services to his country. Ill, and dependent on opium, he died in November 1774, almost certainly by his own hand."
+   ]
+  }
+ ],
+ "legacy": [
+  "His victory put [[dynasty:east-india-company|the East India Company]] on the road to ruling India. His statue still stands near the Foreign Office in London, and people still ask why."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His letters, the records of the company and of Parliament, and Persian histories."
+  },
+  {
+   "label": "debated",
+   "text": "The number of famine deaths and how far company policy caused them."
+  }
+ ],
+ "related": [
+  "siraj-ud-daulah",
+  "mir-jafar",
+  "shah-alam-ii",
+  "jagat-seth-mahtab-rai"
+ ],
+ "sources": [
+  {
+   "title": "Robert Clive (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Robert_Clive",
+   "unverified": true
+  },
+  {
+   "title": "P. J. Marshall, East Indian Fortunes: The British in Bengal in the Eighteenth Century (Clarendon Press, 1976)",
+   "url": "https://openlibrary.org/search?q=East+Indian+Fortunes+Marshall",
+   "unverified": true
+  },
+  {
+   "title": "William Dalrymple, The Anarchy: The Relentless Rise of the East India Company (Bloomsbury, 2019)",
+   "url": "https://openlibrary.org/search?q=The+Anarchy+Dalrymple",
+   "unverified": true
+  }
+ ]
+}

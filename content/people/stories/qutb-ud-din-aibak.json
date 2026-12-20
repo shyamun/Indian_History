@@ -1,0 +1,90 @@
+{
+ "id": "qutb-ud-din-aibak",
+ "name": "Qutb-ud-din Aibak",
+ "names": {
+  "hi": "क़ुतुबुद्दीन ऐबक",
+  "kn": "ಕುತುಬುದ್ದೀನ್ ಐಬಕ್",
+  "ta": "குத்புதீன் ஐபக்",
+  "te": "కుతుబుద్దీన్ ఐబక్",
+  "ml": "കുത്ബുദ്ദീൻ ഐബക്"
+ },
+ "tagline": "Turkish slave-general of Muhammad of Ghor who held his master's Indian conquests and became the first sultan of Delhi",
+ "life": "died 1210",
+ "regions": [
+  "ganga",
+  "northwest",
+  "west"
+ ],
+ "places": [
+  "delhi",
+  "lahore",
+  "ajmer"
+ ],
+ "summary": "Aibak was sold as a boy in Central Asia, rose in the service of Muhammad of Ghor, and after the victory at Tarain in 1192 was left to rule and extend the conquests in north India. When his master was murdered in 1206, Aibak made himself the independent ruler of these lands from Lahore. He reigned only four years, but he began the Qutb Minar and the mosque beside it, and the state he founded at Delhi lasted, under different houses, for more than three hundred years.",
+ "story": [
+  {
+   "heading": "Slave and soldier",
+   "when": "c. 1150–1192",
+   "text": [
+    "Our main sources are two chroniclers of the Delhi court: Hasan Nizami, who wrote in Aibak's own lifetime, and [[person:minhaj-us-siraj|Minhaj-us-Siraj]], who wrote about fifty years later. They tell that Aibak was a Turk from Turkestan, sold as a child and bought at Nishapur in Iran by a judge who had him taught the Quran, riding and archery. Sold again, he came to the court of [[person:muhammad-of-ghor|Muhammad of Ghor]] at Ghazni, where his loyalty and his generosity won notice. Minhaj says a broken little finger gave him the nickname Aibak, though the word may simply be a Turkish name.",
+    "He became master of the sultan's stables and fought in his campaigns in India. After Muhammad of Ghor defeated [[person:prithviraj-chauhan|Prithviraj Chauhan]] in the [[event:battles-of-tarain|second battle of Tarain]] in 1192, he returned to Ghazni and left Aibak in command of his armies in India."
+   ]
+  },
+  {
+   "heading": "The conquests",
+   "when": "1192–1206",
+   "text": [
+    "In the following years Aibak took Delhi, the old Chauhan fort, and made it his base, and held Ajmer, Meerut and Kol (Aligarh). In 1194 he and his master defeated Jaichand of Kanauj at Chandawar, and Aibak's armies went on to Benares, Gwalior, Anhilwara in Gujarat and, in 1202, the Chandela fortress of Kalinjar. Another general of Muhammad's, [[person:muhammad-bin-bakhtiyar-khalji|Bakhtiyar Khalji]], meanwhile raided Bihar and Bengal. The chronicles boast of temples destroyed and riches and captives taken; Indian rulers fought back, and several forts had to be taken more than once.",
+    "At Delhi Aibak began a congregational mosque, later called Quwwat-ul-Islam, built with columns and stones taken, an inscription says, from twenty-seven temples, and beside it a tower of victory that later sultans finished as the Qutb Minar. Whether the tower is named after him or after the Sufi saint Qutb-ud-din Bakhtiyar Kaki is not certain. At Ajmer he built a mosque from a temple and college, known as the Adhai Din ka Jhonpra."
+   ]
+  },
+  {
+   "heading": "Sultan at Lahore",
+   "when": "1206–1210",
+   "text": [
+    "Muhammad of Ghor was killed in March 1206, and his empire broke up among his commanders. Aibak was crowned at Lahore in June 1206 and, a few years later, received a letter of freedom from his master's heir. His rival was Taj-ud-din Yildiz, who held Ghazni and claimed Lahore; Aibak drove him back and briefly occupied Ghazni himself. He tied the other leading slave-commanders to himself by marriage: he married a daughter of Yildiz, and gave his own daughters to Nasir-ud-din Qubacha of Multan and to his favourite slave, [[person:iltutmish|Iltutmish]].",
+    "Minhaj praises him as 'lakh-bakhsh', the giver of lakhs, for his gifts. In 1210 he fell from his horse while playing polo at Lahore and died. His son was soon pushed aside by Iltutmish, who made Delhi the capital of the sultanate. Aibak's tomb stands in the Anarkali bazaar of Lahore."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded the [[event:delhi-sultanate-begins|Delhi Sultanate]], and his line of slave-commanders, often called the Mamluk or slave dynasty, ruled until 1290.",
+  "The Qutb Minar, which he began, is today one of the best-known buildings in India and a UNESCO World Heritage Site."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The inscriptions of the Quwwat-ul-Islam mosque and the Qutb Minar, coins, and the chronicles of Hasan Nizami (Taj-ul-Maasir) and Minhaj-us-Siraj (Tabaqat-i Nasiri)."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his generosity and of the nickname from his broken finger come from Minhaj and later writers."
+  },
+  {
+   "label": "debated",
+   "text": "How far the court chroniclers exaggerated his conquests and the destruction of temples, and after whom the Qutb Minar is named."
+  }
+ ],
+ "related": [
+  "muhammad-of-ghor",
+  "iltutmish",
+  "prithviraj-chauhan"
+ ],
+ "sources": [
+  {
+   "title": "Qutb ud-Din Aibak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Qutb Minar and its Monuments, Delhi (UNESCO World Heritage)",
+   "url": "https://whc.unesco.org/en/list/233/",
+   "unverified": true
+  }
+ ]
+}

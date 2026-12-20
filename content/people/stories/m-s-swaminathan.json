@@ -1,0 +1,97 @@
+{
+ "id": "m-s-swaminathan",
+ "name": "M. S. Swaminathan",
+ "names": {
+  "hi": "एम. एस. स्वामीनाथन",
+  "kn": "ಎಂ. ಎಸ್. ಸ್ವಾಮಿನಾಥನ್",
+  "ta": "எம். எஸ். சுவாமிநாதன்",
+  "te": "ఎం. ఎస్. స్వామినాథన్",
+  "ml": "എം. എസ്. സ്വാമിനാഥൻ"
+ },
+ "tagline": "The plant scientist behind India's Green Revolution",
+ "taglineTr": {
+  "hi": "भारत की हरित क्रांति के पीछे के पौध वैज्ञानिक",
+  "kn": "ಭಾರತದ ಹಸಿರು ಕ್ರಾಂತಿಯ ಹಿಂದಿನ ಸಸ್ಯವಿಜ್ಞಾನಿ",
+  "ta": "இந்தியப் பசுமைப் புரட்சியின் பின்னிருந்த தாவர அறிவியலாளர்",
+  "te": "భారత హరిత విప్లవం వెనుక ఉన్న వృక్ష శాస్త్రవేత్త",
+  "ml": "ഇന്ത്യയുടെ ഹരിതവിപ്ലവത്തിനു പിന്നിലെ സസ്യശാസ്ത്രജ്ഞൻ"
+ },
+ "life": "1925–2023",
+ "regions": [
+  "south",
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "delhi",
+  "madras"
+ ],
+ "summary": "The Bengal famine of 1943 made M. S. Swaminathan give up medicine for farming. Twenty-five years later his wheat fields helped India stop begging for grain. He was also among the first to say what the new farming would do to soil and water.",
+ "story": [
+  {
+   "heading": "Kumbakonam",
+   "when": "1925–1954",
+   "text": [
+    "He was born in the Kaveri delta, son of a surgeon who followed Gandhi and led a campaign against mosquitoes. News of the [[event:bengal-famine|famine in Bengal]], where some three million people died, decided him: he would grow food. He studied plant genetics in Delhi, the Netherlands, Cambridge and Wisconsin, turned down a post in America and came home in 1954."
+   ]
+  },
+  {
+   "heading": "Short wheat",
+   "when": "1963–1968",
+   "text": [
+    "Tall Indian wheat fell over when it was given fertiliser. In Mexico Norman Borlaug had bred short, strong plants. Swaminathan asked for the seeds, and Borlaug came in 1963. His team at the Indian Agricultural Research Institute crossed them with Indian kinds to give golden grain for chapatis, and laid out demonstration plots on the land of ordinary small farmers so that their neighbours could see. C. Subramaniam, the food minister, backed him and in 1966 imported 18,000 tonnes of seed.",
+    "India had lived on American wheat, from ship to mouth, people said. The harvest of 1968 was about 17 million tonnes, five million more than the old record, and schools were closed to store it."
+   ]
+  },
+  {
+   "heading": "The warning",
+   "when": "1968",
+   "text": [
+    "In January 1968, at the height of the success, he told the Indian Science Congress that farming without care for soil, with too much pumping and poison and with one kind of seed everywhere, could end in disaster. Today the falling water table of the Punjab proves him right. He called for an \"evergreen revolution\"."
+   ]
+  },
+  {
+   "heading": "Later work",
+   "when": "1972–2023",
+   "text": [
+    "He led the country's farm research council and the International Rice Research Institute in the Philippines, and in 1988 used the first World Food Prize to found a research centre in Chennai that works with women, fishers and tribal farmers. From 2004 he led a commission on farmers, which asked that support prices should be at least half as much again as the cost of growing. Farmers on [[event:farmers-protest|the march in 2020]] still carried that demand."
+   ]
+  }
+ ],
+ "legacy": [
+  "He died in Chennai in September 2023, at ninety-eight, and was given the Bharat Ratna the next year. Millions ate because of the Green Revolution; small farmers without water gained less, and the ground paid a price."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His papers and reports, and the production figures of the agriculture ministry."
+  },
+  {
+   "label": "debated",
+   "text": "How far the new seeds reduced hunger for the poorest, and their cost to soil and water."
+  }
+ ],
+ "related": [
+  "lal-bahadur-shastri",
+  "indira-gandhi",
+  "homi-j-bhabha",
+  "vikram-sarabhai"
+ ],
+ "sources": [
+  {
+   "title": "M. S. Swaminathan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+   "unverified": true
+  },
+  {
+   "title": "Priyambada Jayakumar, M. S. Swaminathan: The Man Who Fed India (HarperCollins India, 2025)",
+   "url": "https://openlibrary.org/search?q=M.+S.+Swaminathan+The+Man+Who+Fed+India",
+   "unverified": true
+  },
+  {
+   "title": "M. S. Swaminathan: laureate 1987 (World Food Prize Foundation)",
+   "url": "https://www.worldfoodprize.org/en/laureates/19871999_laureates/1987__swaminathan/",
+   "unverified": true
+  }
+ ]
+}

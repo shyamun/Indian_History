@@ -1,0 +1,172 @@
+{
+ "id": "rashtrakutas",
+ "kind": "dynasty",
+ "name": "The Rashtrakutas",
+ "names": {
+  "hi": "राष्ट्रकूट वंश",
+  "kn": "ರಾಷ್ಟ್ರಕೂಟರು",
+  "ta": "ராஷ்டிரகூடர்கள்",
+  "te": "రాష్ట్రకూటులు",
+  "ml": "രാഷ്ട്രകൂടർ"
+ },
+ "from": 753,
+ "to": 982,
+ "approx": true,
+ "tagline": "The Deccan power that marched to the Ganga and carved a temple out of a mountain",
+ "taglineTr": {
+  "hi": "दक्कन की वह शक्ति जो गंगा तक पहुँची और जिसने पहाड़ काटकर मंदिर बनाया",
+  "kn": "ಗಂಗೆಯವರೆಗೆ ಸಾಗಿ, ಬೆಟ್ಟವನ್ನೇ ಕೊರೆದು ದೇವಾಲಯ ಮಾಡಿದ ದಖ್ಖನ್ನಿನ ಶಕ್ತಿ",
+  "ta": "கங்கை வரை படையெடுத்து, மலையைக் குடைந்து கோயில் செதுக்கிய தக்காணச் சக்தி",
+  "te": "గంగ వరకు దండెత్తి, కొండను తొలిచి గుడి మలిచిన దక్కన్ శక్తి",
+  "ml": "ഗംഗവരെ പടനയിച്ച്, മല തുരന്ന് ക്ഷേത്രം കൊത്തിയ ഡെക്കാൻ ശക്തി"
+ },
+ "regions": [
+  "deccan",
+  "west",
+  "central",
+  "ganga"
+ ],
+ "place": "manyakheta",
+ "emblem": "eagle",
+ "rows": [
+  "Rashtrakutas"
+ ],
+ "focus": {
+  "year": 800,
+  "zoom": 4.6
+ },
+ "summary": "For more than two hundred years the Rashtrakutas were the strongest kings in India. Based in the middle of the Deccan, they could strike both at the Ganga plain and at Kanchi, and did. Arab writers counted their king among the four great rulers of the world.",
+ "story": [
+  {
+   "heading": "From vassals to emperors",
+   "when": "c. 735–780",
+   "text": [
+    "They served the [[dynasty:chalukyas|Chalukyas]] as local governors; the name means head of a province. Dantidurga, whose mother was a Chalukya princess, beat his overlord around 753 and performed a ceremony called the golden womb to be reborn as a Kshatriya. Read [[event:rise-of-the-rashtrakutas|how they rose]]."
+   ]
+  },
+  {
+   "heading": "The raids to the north",
+   "when": "c. 786–916",
+   "text": [
+    "Three times or more their armies crossed the Vindhyas, beat the [[dynasty:pratiharas|Pratiharas]] and the [[dynasty:palas-and-senas|Palas]], watered their horses in the Ganga and went home. They did not try to stay. The point was treasure, fame and the symbols of the two rivers, which they put on their banners. In 916 Indra III even occupied Kannauj."
+   ]
+  },
+  {
+   "heading": "A land open to trade",
+   "text": [
+    "From ports on the Konkan and in Gujarat they sold cloth, teak and leather and bought horses. Arab merchants had mosques, their own judge and at one time a Muslim governor at Sanjan. Unlike the Pratiharas, the Rashtrakutas were friends of the Arabs of Sindh, if only because they had the same enemy."
+   ]
+  },
+  {
+   "heading": "Kannada, Sanskrit and stone",
+   "text": [
+    "Kings and nobles wrote in both languages. Kavirajamarga, from Amoghavarsha's court, is the first Kannada book we have; Pampa and Ponna, two of the three jewels of early Kannada, belong to the last decades. Jains were everywhere in the administration, while the kings built for Shiva and Vishnu. At Ellora masons cut [[event:kailasa-temple-ellora|the Kailasa temple]] downward out of one mountain. The caves on Elephanta island near Mumbai may be a little older."
+   ]
+  },
+  {
+   "heading": "Collapse",
+   "when": "967–982",
+   "text": [
+    "Krishna III pushed as far as Rameswaram but gave away too much land to his allies. Five years after his death a Paramara king from Malwa plundered Manyakheta, and in 973 Tailapa, a Chalukya, took the empire. The last Rashtrakuta fasted to death at Shravanabelagola in 982."
+   ]
+  }
+ ],
+ "legacy": [
+  "Branches of the family lived on for centuries in Maharashtra, Gujarat and Kannauj, and several Rajput houses, such as the Rathors, claim descent from them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates, Ellora, Kannada literature and Arab travellers."
+  },
+  {
+   "label": "debated",
+   "text": "Their first home and language, and their link with the Rathors."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "dantidurga",
+   "name": "Dantidurga",
+   "when": "c. 735–756",
+   "note": "Broke the Chalukyas"
+  },
+  {
+   "p": "krishna-i",
+   "name": "Krishna I",
+   "when": "c. 756–774",
+   "note": "Kailasa temple at Ellora"
+  },
+  {
+   "name": "Dhruva Rashtrakuta",
+   "when": "c. 780–793",
+   "note": "First to march to the Ganga"
+  },
+  {
+   "p": "govinda-iii",
+   "name": "Govinda III",
+   "when": "c. 793–814",
+   "note": "Greatest reach, north and south"
+  },
+  {
+   "p": "amoghavarsha-i",
+   "name": "Amoghavarsha I",
+   "when": "c. 814–878",
+   "note": "Scholar king of Manyakheta"
+  },
+  {
+   "p": "krishna-ii",
+   "name": "Krishna II",
+   "when": "c. 878–914",
+   "note": "Long wars with the neighbours"
+  },
+  {
+   "name": "Indra III",
+   "when": "c. 914–929",
+   "note": "Took Kannauj"
+  },
+  {
+   "p": "krishna-iii",
+   "name": "Krishna III",
+   "when": "c. 939–967",
+   "note": "Beat the Cholas at Takkolam"
+  }
+ ],
+ "members": [
+  "karkaraja",
+  "butuga-ii",
+  "manalera"
+ ],
+ "events": [
+  "rise-of-the-rashtrakutas",
+  "kailasa-temple-ellora",
+  "battle-of-takkolam",
+  "mihira-bhoja"
+ ],
+ "chapters": [
+  "ch05"
+ ],
+ "related": [
+  "chalukyas",
+  "pratiharas",
+  "palas-and-senas",
+  "cholas"
+ ],
+ "sources": [
+  {
+   "title": "Rashtrakutas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire",
+   "unverified": true
+  },
+  {
+   "title": "Ellora Caves (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/243/",
+   "unverified": true
+  },
+  {
+   "title": "A. S. Altekar, The Rāshṭrakūṭas and Their Times (Oriental Book Agency, 1934)",
+   "url": "https://openlibrary.org/search?q=The+Rashtrakutas+and+Their+Times+Altekar",
+   "unverified": true
+  }
+ ]
+}

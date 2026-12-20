@@ -1,0 +1,158 @@
+{
+ "id": "dalit-movement",
+ "kind": "group",
+ "name": "The Dalit movement",
+ "names": {
+  "hi": "दलित आंदोलन",
+  "kn": "ದಲಿತ ಚಳವಳಿ",
+  "ta": "தலித் இயக்கம்",
+  "te": "దళిత ఉద్యమం",
+  "ml": "ദളിത് പ്രസ്ഥാനം"
+ },
+ "from": 1873,
+ "to": 2026,
+ "tagline": "From a pond one could not drink from to the writing of the constitution",
+ "taglineTr": {
+  "hi": "उस तालाब से, जिसका पानी पीना मना था, संविधान लिखने तक",
+  "kn": "ನೀರು ಮುಟ್ಟಲೂ ಬಿಡದ ಕೆರೆಯಿಂದ ಸಂವಿಧಾನ ಬರೆಯುವವರೆಗೆ",
+  "ta": "நீர் அருந்த மறுக்கப்பட்ட குளத்திலிருந்து அரசியலமைப்பை எழுதும் வரை",
+  "te": "నీళ్లు తాగనివ్వని చెరువు నుంచి రాజ్యాంగం రాసే వరకు",
+  "ml": "വെള്ളം കുടിക്കാൻ അനുവദിക്കാത്ത കുളത്തിൽനിന്ന് ഭരണഘടന എഴുതുന്നതുവരെ"
+ },
+ "regions": [
+  "deccan",
+  "south",
+  "ganga",
+  "northwest",
+  "east"
+ ],
+ "place": "nagpur",
+ "emblem": "wheel",
+ "focus": {
+  "year": 1932,
+  "zoom": 4.2
+ },
+ "summary": "Dalit means broken, ground down. It is the name chosen by people whom others called untouchable, about one Indian in six, who for centuries were kept from wells, temples, schools and land. Their struggle is older than the national movement and did not end with it.",
+ "story": [
+  {
+   "heading": "Before Ambedkar",
+   "when": "1873–1920",
+   "text": [
+    "Poets such as Chokhamela and Ravidas had asked the question long ago. In the nineteenth century the army, railways, mission schools and cities opened a few doors. [[person:jyotirao-phule|Phule]] gave an argument: that caste was a conquest, not God's order. In Travancore Ayyankali drove a bullock cart down a road closed to his people in 1893 and led farm workers to strike until their children were let into school. In Punjab, Bengal and the United Provinces others said: we are not low Hindus, we are the first people of this land."
+   ]
+  },
+  {
+   "heading": "Water and gods",
+   "when": "1924–1932",
+   "text": [
+    "Crowds sat before barriers at [[fs:vaikom-satyagraha|Vaikom]] and before a temple door [[fs:kalaram-temple-satyagraha|at Nashik]]. In March 1927 [[person:b-r-ambedkar|Dr Ambedkar]] led thousands [[fs:mahad-satyagraha|to the tank at Mahad]], drank, and was followed by the rest. Upper-caste people beat them and then \"purified\" the tank with cow dung.",
+    "He asked London for separate voters' lists, so that the untouchables could choose their own men. Gandhi fasted against it in prison. The [[fs:poona-pact|Poona Pact]] of 1932 gave reserved seats instead. Many Dalits have called it a defeat, others a bargain that still works."
+   ]
+  },
+  {
+   "heading": "A law of their own",
+   "when": "1947–1956",
+   "text": [
+    "The man whom a barber would not shave now wrote the constitution. It abolished untouchability and reserved seats, study places and jobs. Read [[event:constitution-of-india|about it]]. In October 1956 Ambedkar and several hundred thousand people became Buddhists at Nagpur."
+   ]
+  },
+  {
+   "heading": "Panthers, votes and courts",
+   "when": "since 1972",
+   "text": [
+    "Young writers in Bombay called themselves Dalit Panthers and wrote about hunger and filth in words that Marathi literature had never heard. Kanshi Ram built a party on numbers, the many against the few; in 1995 Mayawati became chief minister of the biggest state. K. R. Narayanan was President of India from 1997 to 2002. A strong law against atrocities came in 1989, yet every year brings tens of thousands of cases, for riding a horse at a wedding, for love, for land."
+   ]
+  }
+ ],
+ "legacy": [
+  "Every town has its statue of a man in a blue suit, holding a book. It points to a promise that has been half kept."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Petitions, newspapers, autobiographies, court and census data."
+  },
+  {
+   "label": "debated",
+   "text": "Whether caste can be reformed or must be abolished, and who should have reservation and for how long."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "jyotirao-phule",
+   "name": "Jyotirao Phule",
+   "when": "1873–1890",
+   "note": "Gave the movement its argument"
+  },
+  {
+   "name": "Ayyankali",
+   "when": "1863–1941",
+   "note": "Drove his cart down the forbidden road"
+  },
+  {
+   "p": "b-r-ambedkar",
+   "name": "B. R. Ambedkar",
+   "when": "1920–1956",
+   "note": "Leader, lawmaker, Buddhist"
+  },
+  {
+   "p": "dakshayani-velayudhan",
+   "name": "Dakshayani Velayudhan",
+   "when": "1946–1952",
+   "note": "Only Dalit woman in the Constituent Assembly"
+  },
+  {
+   "name": "K. R. Narayanan",
+   "when": "1920–2005",
+   "note": "President of India, 1997–2002"
+  },
+  {
+   "name": "Kanshi Ram",
+   "when": "1934–2006",
+   "note": "Built a party on numbers"
+  },
+  {
+   "name": "Mayawati",
+   "when": "born 1956",
+   "note": "Four times chief minister of Uttar Pradesh"
+  }
+ ],
+ "members": [
+  "savitribai-phule",
+  "sree-narayana-guru",
+  "t-k-madhavan"
+ ],
+ "events": [
+  "phules-girls-school",
+  "constitution-of-india"
+ ],
+ "chapters": [
+  "ch10",
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "reformers",
+  "dravidian-movement",
+  "bhakti-saints",
+  "congress",
+  "adivasi-risings"
+ ],
+ "sources": [
+  {
+   "title": "Dalit (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dalit",
+   "unverified": true
+  },
+  {
+   "title": "Gail Omvedt, Dalits and the Democratic Revolution (Sage, 1994)",
+   "url": "https://openlibrary.org/search?q=Dalits+and+the+Democratic+Revolution+Omvedt",
+   "unverified": true
+  },
+  {
+   "title": "Eleanor Zelliot, From Untouchable to Dalit (Manohar, 1992)",
+   "url": "https://openlibrary.org/search?q=From+Untouchable+to+Dalit+Zelliot",
+   "unverified": true
+  }
+ ]
+}

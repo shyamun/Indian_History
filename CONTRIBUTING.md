@@ -10,7 +10,7 @@ With a GitHub account you can also [open an issue](https://github.com/shyamun/In
 
 ## Fix a chapter
 
-Chapters live in `content/chapters/ch00.json` … `ch12.json`. Each file has:
+Chapters live in `content/chapters/ch00.json` … `ch13.json`. Each file has:
 
 | Field | What it holds |
 |---|---|
@@ -34,9 +34,18 @@ Rules of thumb (the full version is in [docs/EDITORIAL_POLICY.md](docs/EDITORIAL
 - Plain, calm language. No praise or blame of communities; describe what people did.
 - Years: negative numbers are BCE (`-322` is 322 BCE). There is no year 0.
 
+## Write a life story or a dynasty page
+
+- **Life story** (People tab): `content/people/stories/<id>.json`, where the id is the person's id in `content/people/index.json`. Copy `content/people/stories/ashoka.json` as a model: `name`, `tagline`, `life`, `summary`, `story` (sections with `heading`, `when` and paragraphs), `legacy`, `howWeKnow`, `related` and `sources`. The format is explained at the top of `tools/build_people.py`.
+- **Dynasty or group page**: `content/dynasties/<id>.json`. Copy `content/dynasties/mauryas.json`; the format is at the top of `tools/build_dynasties.py`. Tell the story from the side of the house or group. What is personal about one ruler or leader belongs in that person's life story.
+- **Pictures of people**: add them to `data/portraits.json` with `src`, `credit`, `license` and `url`. Only pictures whose licence allows it.
+- **Links inside text**: `[[person:id|label]]`, `[[event:id|label]]`, `[[dynasty:id|label]]`, `[[fs:id|label]]` (freedom struggle collection).
+- Small corrections for one person (kind, woman, other names, no page) go in `content/people/extra.json`.
+- After a change, run in `tools/`: `build_people.py`, `build_dynasties.py`, `build_people.py` again, `build_event_teasers.py`, `build_search.py`, then `check_content.py` (see [tools/README.md](tools/README.md)).
+
 ## Translate
 
-Each language has one file in `content/i18n/` (`hi`, `kn`, `ta`, `te`, `ml`) with the same keys as `en.json`, plus `chapters` with each chapter's `title`, `oneLine` and `summary`. The current translations are drafts; native speakers are very welcome to correct them. Anything missing falls back to English.
+Each language has one file in `content/i18n/` (`hi`, `kn`, `ta`, `te`, `ml`) with the same keys as `en.json`, plus `chapters` with each chapter's `title`, `oneLine` and `summary`. The current translations are drafts; native speakers are very welcome to correct them. Full texts are translated in `content/i18n/<lang>/chapters/`, `events/`, `freedom/`, `people/` and `dynasties/`, with the same sections and paragraphs as the English and every link kept (translate only the words after `|`). Anything missing falls back to English with a small "English" chip.
 
 ## Fix the map
 

@@ -1,0 +1,99 @@
+{
+ "id": "ramanuja",
+ "name": "Ramanuja",
+ "names": {
+  "hi": "रामानुज",
+  "kn": "ರಾಮಾನುಜ",
+  "ta": "இராமானுசர்",
+  "te": "రామానుజుడు",
+  "ml": "രാമാനുജൻ"
+ },
+ "tagline": "The philosopher of Srirangam who said that the world is real and God is reached by love",
+ "taglineTr": {
+  "hi": "श्रीरंगम के दार्शनिक, जिन्होंने कहा कि संसार सच है और ईश्वर प्रेम से मिलता है",
+  "kn": "ಜಗತ್ತು ನಿಜ, ದೇವರನ್ನು ಪ್ರೀತಿಯಿಂದ ಪಡೆಯಬಹುದು ಎಂದ ಶ್ರೀರಂಗದ ತತ್ವಜ್ಞಾನಿ",
+  "ta": "உலகம் உண்மை, அன்பால் இறைவனை அடையலாம் என்று சொன்ன திருவரங்கத் தத்துவ ஞானி",
+  "te": "జగత్తు నిజం, ప్రేమతో దేవుణ్ణి పొందవచ్చని చెప్పిన శ్రీరంగ తత్వవేత్త",
+  "ml": "ലോകം സത്യമാണ്, സ്നേഹംകൊണ്ട് ദൈവത്തെ പ്രാപിക്കാം എന്നു പറഞ്ഞ ശ്രീരംഗത്തെ തത്വചിന്തകൻ"
+ },
+ "life": "traditional dates 1017–1137",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "kanchipuram",
+  "srirangapatna"
+ ],
+ "summary": "Ramanuja gave the love poems of the Tamil saints a place in Sanskrit philosophy. Where Shankara saw one reality behind an illusory world, Ramanuja saw a real world that belongs to God as the body belongs to the soul.",
+ "story": [
+  {
+   "heading": "A pupil who argued",
+   "when": "11th century",
+   "text": [
+    "He was born at Sriperumbudur near Kanchipuram. His teacher Yadava Prakasha followed the school of Shankara, and the boy kept disagreeing with him, so sharply, the story says, that the teacher planned to drown him on a pilgrimage. A non-Brahmin devotee, Kanchipurna, became his friend and guide."
+   ]
+  },
+  {
+   "heading": "Head of Srirangam",
+   "when": "late 11th century",
+   "text": [
+    "The old master Yamuna at Srirangam wanted to make him his heir but died before they could meet. Three of his fingers were bent, for three wishes he left open, and they straightened when Ramanuja promised to fulfil them. Ramanuja left his wife, became a monk, and took charge of the great temple on its island in the Kaveri. He organised its services, kitchens and accounts so well that his rules still hold there.",
+    "When a teacher at Tirukkoshtiyur gave him a secret mantra and warned that telling it would send him to hell, he climbed the temple tower and shouted it to the crowd. If one man goes to hell and so many are saved, he said, it is well worth it."
+   ]
+  },
+  {
+   "heading": "The books",
+   "when": "c. 1100",
+   "text": [
+    "In Shri Bhashya, his commentary on the Brahma Sutras, and in his commentary on the Gita he argued that knowledge alone does not free anyone. What counts is loving devotion and surrender to Vishnu, whose grace is open to all."
+   ]
+  },
+  {
+   "heading": "Karnataka",
+   "when": "c. 1100–1120",
+   "text": [
+    "A Chola king, the story goes, demanded that all sign a paper declaring Shiva supreme. A pupil went in his place and lost his eyes. Ramanuja escaped to the [[dynasty:hoysalas|Hoysala]] country, where king Vishnuvardhana became his follower, and lived for about twelve years at Melukote. There he opened the temple on certain days to people called untouchable, whom he named Tirukkulattar, people of the holy family."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Sri Vaishnava community of south India follows him. Through Ramananda and others, his idea that God can be reached by love alone fed the bhakti movement of the north. In 2022 a statue of him 66 metres high was opened near Hyderabad. See [[dynasty:bhakti-saints|the bhakti saints]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His Sanskrit works and records of the Srirangam temple."
+  },
+  {
+   "label": "tradition",
+   "text": "The life stories, which give him 120 years."
+  },
+  {
+   "label": "debated",
+   "text": "His dates; some scholars prefer about 1077 to 1157. Who the angry Chola king was is also unclear."
+  }
+ ],
+ "related": [
+  "adi-shankara",
+  "kabir",
+  "tulsidas"
+ ],
+ "sources": [
+  {
+   "title": "Ramanuja (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ramanuja",
+   "unverified": true
+  },
+  {
+   "title": "John B. Carman, The Theology of Rāmānuja (Yale University Press, 1974)",
+   "url": "https://openlibrary.org/search?q=The+Theology+of+Ramanuja+Carman",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press, 1955; fourth edition 1975)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

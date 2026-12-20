@@ -1,0 +1,73 @@
+{
+ "id": "kharavela",
+ "name": "Kharavela",
+ "tagline": "King of Kalinga who carved his own diary on a cave",
+ "life": "c. 1st century BCE",
+ "summary": "Two centuries after Ashoka's war, Kalinga had a king strong enough to march on Magadha. All we know of him stands in seventeen worn lines in the Hathigumpha cave near Bhubaneswar, which tell his reign year by year: the wars, the canals, the music festivals and the tax cuts.",
+ "story": [
+  {
+   "heading": "Fifteen years of play, nine of study",
+   "when": "c. 1st century BCE",
+   "text": [
+    "The inscription says that Kharavela, third of the Mahameghavahana line of the Cheti family, spent his first fifteen years in the games of princes, then nine years as heir, learning writing, coinage, accounts, administration and law. He was crowned at twenty-four."
+   ]
+  },
+  {
+   "heading": "A reign told year by year",
+   "when": "years 1 to 13",
+   "text": [
+    "In his first year he repaired the walls and gates of his capital, which a storm had broken, and laid out gardens, at a cost of thirty-five hundred thousand coins, to please the people. In the second he sent an army west without caring about the Satavahana king [[person:satakarni|Satakarni]]. In the third, being himself trained in music, he gave the city dance, song and instruments.",
+    "In the fifth year he extended into his capital a canal that a Nanda king had first dug. In the sixth he excused taxes. Later he attacked the hill fort of Gorathagiri near Rajagriha, and the noise of it, he says, made a Yavana, a Greek king, run back to Mathura. In his twelfth year he watered his elephants in the Ganga, made the king of Magadha bow at his feet and brought home a Jina image that a Nanda king had carried away from Kalinga."
+   ]
+  },
+  {
+   "heading": "Pearls from the Pandyas",
+   "when": "year 12",
+   "text": [
+    "He also claims to have broken a league of Tamil states that had stood for a very long time, and to have received pearls, jewels and gems from the [[dynasty:tamil-kings|Pandya king]]."
+   ]
+  },
+  {
+   "heading": "Caves for the Jains",
+   "when": "year 13",
+   "text": [
+    "Kharavela was a Jain, but the inscription calls him a worshipper of every sect and repairer of every temple. With his queen, whose own record survives upstairs in the Manchapuri cave, he had cells cut for Jain monks in the Kumari hill, today's Udayagiri and Khandagiri. The stone record stops in his thirteenth year. What happened to him after that is unknown."
+   ]
+  }
+ ],
+ "legacy": [
+  "For Odisha he is the proof that Kalinga rose again. For historians the [[event:kharavela-hathigumpha|Hathigumpha inscription]] is a treasure and a headache: much of it is eaten away, and several lines have been read in different ways for two hundred years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Hathigumpha inscription and the cave records of his queen and successors."
+  },
+  {
+   "label": "debated",
+   "text": "His date. The king of Magadha and the Greek he names could place him in the second or the first century BCE; most now prefer the first."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "satakarni",
+  "kharavela-s-chief-queen"
+ ],
+ "sources": [
+  {
+   "title": "Kharavela (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kharavela",
+   "unverified": true
+  },
+  {
+   "title": "Hathigumpha inscription (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hathigumpha_inscription",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

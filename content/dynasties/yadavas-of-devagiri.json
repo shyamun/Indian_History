@@ -1,0 +1,135 @@
+{
+ "id": "yadavas-of-devagiri",
+ "kind": "dynasty",
+ "name": "The Yadavas of Devagiri",
+ "names": {
+  "hi": "देवगिरि के यादव",
+  "kn": "ದೇವಗಿರಿಯ ಯಾದವರು",
+  "ta": "தேவகிரி யாதவர்கள்",
+  "te": "దేవగిరి యాదవులు",
+  "ml": "ദേവഗിരിയിലെ യാദവർ"
+ },
+ "from": 1187,
+ "to": 1317,
+ "tagline": "The court where Marathi became a language of books",
+ "taglineTr": {
+  "hi": "वह दरबार जहाँ मराठी किताबों की भाषा बनी",
+  "kn": "ಮರಾಠಿ ಗ್ರಂಥಭಾಷೆಯಾದ ಆಸ್ಥಾನ",
+  "ta": "மராத்தி நூல்மொழியான அவை",
+  "te": "మరాఠీ గ్రంథ భాషగా మారిన ఆస్థానం",
+  "ml": "മറാഠി ഗ്രന്ഥഭാഷയായ കൊട്ടാരം"
+ },
+ "regions": [
+  "deccan"
+ ],
+ "place": "devagiri",
+ "emblem": "moon",
+ "rows": [
+  "Seuna Yadavas"
+ ],
+ "focus": {
+  "year": 1230,
+  "zoom": 5.4
+ },
+ "summary": "The Yadavas, or Seunas, held the western Deccan between the Narmada and the Krishna for about 130 years, from a rock that seemed impossible to take. Music, mathematics and law were studied at their court, and Marathi poetry began in their towns.",
+ "story": [
+  {
+   "heading": "A rock called hill of the gods",
+   "when": "c. 1187",
+   "text": [
+    "They had been governors near Nashik for three hundred years. When the [[dynasty:chalukyas|Chalukyas]] fell, Bhillama seized the north of their land and built on a cone of basalt near Ellora whose sides were later cut sheer for fifty metres. They fought the [[dynasty:hoysalas|Hoysalas]] in the south and the [[dynasty:kakatiyas|Kakatiyas]] in the east every few years."
+   ]
+  },
+  {
+   "heading": "Scholars' court",
+   "when": "c. 1210–1290",
+   "text": [
+    "Under Simhana the accountant Sharngadeva wrote the Sangitaratnakara, an ocean of music, on which both the northern and the southern tradition of Indian music build. An astrologer founded a school to study the works of his grandfather, the mathematician Bhaskara. The minister Hemadri compiled a huge book on gifts, fasts and duties; temples of black stone laid without mortar are still called Hemadpanti after him."
+   ]
+  },
+  {
+   "heading": "Voices in Marathi",
+   "when": "c. 1278–1296",
+   "text": [
+    "At the same time others spoke to people who knew no Sanskrit. Chakradhar's followers, the Mahanubhavs, who took in women and low castes, wrote down his life: the oldest prose book in Marathi. In 1290, in the reign of Ramachandra, as he himself says, Jnaneshwar, a youth whose parents had been thrown out of caste, explained the Gita in nine thousand Marathi verses. Read [[dynasty:bhakti-saints|about the saints]]."
+   ]
+  },
+  {
+   "heading": "The rider from the north",
+   "when": "1296–1317",
+   "text": [
+    "In 1296 [[person:alauddin-khalji|Alauddin]], then a prince, rode eight hundred kilometres through forest with some thousands of horse. The army was away. The town paid a fabulous ransom, with which he bought the throne of Delhi. In 1307 [[person:malik-kafur|Malik Kafur]] came for arrears and took the king to Delhi, who was treated with honour, sent home and served loyally as guide to the south. His son-in-law rebelled and was flayed. Devagiri became a Delhi province and, for a few years after 1327, Delhi's second capital, Daulatabad."
+   ]
+  }
+ ],
+ "legacy": [
+  "The fort, with its dark winding tunnel, is one of the strongest in India. Maharashtra dates its literature from the Yadavas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions in Sanskrit, Kannada and Marathi, books of the court and Persian histories."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the family first spoke Kannada or Marathi; its records use both."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Bhillama V",
+   "when": "c. 1175–1191",
+   "note": "Made Devagiri the capital"
+  },
+  {
+   "name": "Simhana",
+   "when": "c. 1210–1247",
+   "note": "Widest kingdom"
+  },
+  {
+   "name": "Ramachandra Yadava",
+   "when": "1271–1311",
+   "note": "Paid tribute to Delhi; kept his throne"
+  },
+  {
+   "name": "Harapala",
+   "when": "1313–1317",
+   "note": "Rebelled and was killed"
+  }
+ ],
+ "members": [
+  "alauddin-khalji",
+  "malik-kafur"
+ ],
+ "events": [
+  "malik-kafur-in-the-south"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07"
+ ],
+ "related": [
+  "chalukyas",
+  "hoysalas",
+  "kakatiyas",
+  "delhi-sultans",
+  "bhakti-saints"
+ ],
+ "sources": [
+  {
+   "title": "Seuna (Yadava) dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yadavas_of_Devagiri",
+   "unverified": true
+  },
+  {
+   "title": "G. Yazdani (editor), The Early History of the Deccan (Oxford University Press, 1960)",
+   "url": "https://openlibrary.org/search?q=The+Early+History+of+the+Deccan+Yazdani",
+   "unverified": true
+  },
+  {
+   "title": "Christian Lee Novetzke, The Quotidian Revolution: Vernacularization, Religion, and the Premodern Public Sphere in India (Columbia University Press, 2016)",
+   "url": "https://openlibrary.org/search?q=The+Quotidian+Revolution+Novetzke",
+   "unverified": true
+  }
+ ]
+}

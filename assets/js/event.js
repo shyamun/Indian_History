@@ -5,6 +5,7 @@
 import { chapterById, eventById, eventsOfChapter, loadEvent, personFor, place } from './data.js';
 import { chapterField, eventTitle, getLang, localText, placeLabel, placeToday, plainText, regionName, t } from './i18n.js';
 import { applyGlossary } from './glossary.js';
+import { linkNames } from './names.js';
 import { personLink } from './person.js';
 import { pageTools } from './reader.js';
 import { esc } from './util.js';
@@ -174,6 +175,7 @@ function renderFull(el, entry, ch, ev, tr) {
       </div>
     </div>`;
   applyGlossary(el, JSON.stringify(ev));
+  linkNames(el, { year: entry.y });
   return titleText;
 }
 

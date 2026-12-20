@@ -1,0 +1,85 @@
+{
+ "id": "meghnad-saha",
+ "name": "Meghnad Saha",
+ "names": {
+  "hi": "मेघनाद साहा",
+  "kn": "ಮೇಘನಾದ ಸಹಾ",
+  "ta": "மேக்நாத் சாகா",
+  "te": "మేఘనాద్ సాహా",
+  "ml": "മേഘനാദ് സാഹ"
+ },
+ "tagline": "Shopkeeper's son from Dhaka who explained the light of the stars, founded institutes and fought for planning",
+ "life": "1893–1956",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "dhaka",
+  "calcutta",
+  "prayagraj"
+ ],
+ "summary": "Meghnad Saha grew up poor in a village near Dhaka and became one of the great physicists of his century. In 1920 his equation for the ionisation of gases explained why stars of different temperatures show different spectra, and astronomers still use it. He built science in India, founding an academy, a journal and the institute of nuclear physics in Calcutta, argued for dams to tame floods, reformed the national calendar and, as a member of Parliament, quarrelled with Nehru's government about how science should be run.",
+ "story": [
+  {
+   "heading": "From Shaoratali to Calcutta",
+   "when": "1893–1919",
+   "text": [
+    "He was born on 6 October 1893 in Shaoratali, a village in Dhaka district, now in Bangladesh, the fifth child of a small shopkeeper. A local doctor paid for him to go to school, and he won scholarships. At the Dhaka Collegiate School he was expelled in 1905 for joining a boycott of the governor's visit during the protests against the partition of Bengal. He went on to Dhaka College and, in 1911, to Presidency College in Calcutta, where his classmates included [[person:satyendra-nath-bose|Satyendra Nath Bose]] and Prasanta Chandra Mahalanobis and his teachers [[person:jagadish-chandra-bose|Jagadish Chandra Bose]] and Prafulla Chandra Ray.",
+    "He met with prejudice: as a boy from a caste thought low, he was made to eat apart in his hostel. Barred as a nationalist suspect from the finance service, he became a lecturer at the new University College of Science in Calcutta in 1916. With Bose he translated Einstein's papers on relativity into English, the first translation published, in 1919."
+   ]
+  },
+  {
+   "heading": "The equation",
+   "when": "1920–1938",
+   "text": [
+    "In 1920 Saha published a formula, now called the Saha ionisation equation, that tells how many atoms of a hot gas lose electrons at a given temperature and pressure. It explained for the first time why the dark lines in the light of stars change with their temperature, and it let astronomers read the temperatures of the stars from their spectra. He took his work to London and Berlin, and it made him famous at twenty-seven. He was elected a Fellow of the Royal Society in 1927 and was put forward several times for the Nobel Prize.",
+    "From 1923 he taught at Allahabad, where he built a physics department, wrote a textbook on heat used for decades, and founded what became the National Academy of Sciences in 1930. In 1935 he started the journal Science and Culture."
+   ]
+  },
+  {
+   "heading": "Planner and member of Parliament",
+   "when": "1938–1956",
+   "text": [
+    "In 1938 he returned to Calcutta as professor. He believed that India would escape poverty only through science and industry, and he joined the National Planning Committee that the Congress set up under [[person:jawaharlal-nehru|Jawaharlal Nehru]]. After floods on the Damodar he argued for a valley authority like America's Tennessee Valley Authority; the Damodar Valley Corporation followed in 1948. In 1949 he founded the Institute of Nuclear Physics in Calcutta, with India's first cyclotron, later named the Saha Institute.",
+    "In 1951 he was elected to the first Lok Sabha as an independent from Calcutta, with the support of the Left. There he criticised the government for running atomic energy in secret under [[person:homi-j-bhabha|Homi Bhabha]] and for neglecting floods and the universities. He also chaired the committee that reformed the Indian calendar; its national calendar, based on the Saka era, was adopted in 1957. He died of a heart attack in Delhi on 16 February 1956, on his way to the Planning Commission."
+   ]
+  }
+ ],
+ "legacy": [
+  "His equation is a foundation of astrophysics, and the academy, journal and institute he founded still work.",
+  "He was among the first Indian scientists to argue in public that science should shape the country's planning."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His scientific papers and books, the records of the institutions he founded, parliamentary debates, and memoirs by his students and family."
+  },
+  {
+   "label": "debated",
+   "text": "Why he never received a Nobel Prize, and who was right in his disputes with Bhabha and the government about science policy."
+  }
+ ],
+ "related": [
+  "satyendra-nath-bose",
+  "c-v-raman",
+  "homi-j-bhabha"
+ ],
+ "sources": [
+  {
+   "title": "Meghnad Saha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+   "unverified": true
+  },
+  {
+   "title": "Biographical Memoirs of Fellows of the Royal Society: Meghnad Saha (1956)",
+   "url": "https://royalsocietypublishing.org/journal/rsbm",
+   "unverified": true
+  },
+  {
+   "title": "Saha Institute of Nuclear Physics, history",
+   "url": "https://www.saha.ac.in/",
+   "unverified": true
+  }
+ ]
+}

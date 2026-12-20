@@ -1,7 +1,7 @@
 // The great timeline: one lane per region, one bar per ruling power.
 // Reading down a column shows who ruled where at the same moment.
 import { CONFIG } from './config.js';
-import { dynastiesIn, mainChapters, regions } from './data.js';
+import { dynastiesIn, dynastyPageOf, mainChapters, regions } from './data.js';
 import { chapterField, dynastyName, fmtYear, localText, pick, regionName, t } from './i18n.js';
 import { PALETTE, clamp, colorIndex, esc, wikiUrl } from './util.js';
 
@@ -137,6 +137,7 @@ export function renderTimeline(el, { year, phone }) {
 function showPopup({ d, region }, x, y) {
   closeTimelinePopup();
   const mid = clamp(Math.round((Math.max(d.f, CONFIG.minYear) + Math.min(d.t, CONFIG.maxYear)) / 2), CONFIG.minYear, CONFIG.maxYear);
+  const page = dynastyPageOf(d);
   const years = `${fmtYear(d.f)} – ${fmtYear(d.t)}`;
   const where = `${t('ui.nav.timeline')} · ${region.name} · ${d.n} (${years})`;
   popupEl = document.createElement('div');
@@ -148,6 +149,7 @@ function showPopup({ d, region }, x, y) {
     ${d.link ? `<p class="connection"><b>${esc(t('ui.map.connection'))}</b> ${localText(pick(d.link).text, pick(d.link).translated)}</p>` : ''}
     <p class="hint">${esc(t('ui.timeline.approx'))}</p>
     <div class="actions">
+      ${page ? `<a class="chip-btn strong" href="#/dynasty/${page.id}">${esc(t('ui.dynasty.read'))}</a>` : ''}
       <a class="chip-btn" href="#/map?year=${mid}">${esc(t('ui.timeline.showOnMap'))}</a>
       ${d.w ? `<a class="chip-btn" href="${wikiUrl(d.w)}" target="_blank" rel="noopener">${esc(t('ui.map.wikipedia'))}</a>` : ''}
       <button type="button" class="chip-btn" data-report="date" data-where="${esc(where)}">${esc(t('ui.report.short'))}</button>

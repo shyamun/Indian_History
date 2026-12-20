@@ -1,0 +1,168 @@
+{
+ "id": "pallavas",
+ "kind": "dynasty",
+ "name": "The Pallavas",
+ "names": {
+  "hi": "पल्लव वंश",
+  "kn": "ಪಲ್ಲವರು",
+  "ta": "பல்லவர்கள்",
+  "te": "పల్లవులు",
+  "ml": "പല്ലവർ"
+ },
+ "from": 275,
+ "to": 897,
+ "approx": true,
+ "tagline": "The kings of Kanchi who taught the south to build in stone",
+ "taglineTr": {
+  "hi": "कांची के राजा, जिन्होंने दक्षिण को पत्थर में निर्माण सिखाया",
+  "kn": "ದಕ್ಷಿಣಕ್ಕೆ ಕಲ್ಲಿನಲ್ಲಿ ಕಟ್ಟುವುದನ್ನು ಕಲಿಸಿದ ಕಂಚಿಯ ಅರಸರು",
+  "ta": "தெற்குக்குக் கல்லில் கட்டக் கற்றுத்தந்த காஞ்சி மன்னர்கள்",
+  "te": "దక్షిణానికి రాతిలో కట్టడం నేర్పిన కంచి రాజులు",
+  "ml": "തെക്കിനെ കല്ലിൽ പണിയാൻ പഠിപ്പിച്ച കാഞ്ചിയിലെ രാജാക്കന്മാർ"
+ },
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "place": "kanchipuram",
+ "emblem": "bull",
+ "rows": [
+  "Pallavas"
+ ],
+ "focus": {
+  "year": 660,
+  "zoom": 5.6
+ },
+ "summary": "For six hundred years Kanchipuram was the first city of the Tamil country, and for most of that time the Pallavas were its kings. They fought the Chalukyas for five generations, welcomed scholars of every faith, and turned granite into temples whose form spread from Tamil Nadu to Cambodia.",
+ "story": [
+  {
+   "heading": "Where from?",
+   "when": "c. 275–575",
+   "text": [
+    "They began north of the Tamil country, in southern Andhra, as officers of the [[dynasty:satavahanas|Satavahanas]] perhaps, and wrote their first orders in Prakrit, then Sanskrit, and only from the sixth century in Tamil as well. They claimed descent from the warrior Ashvatthaman and a snake princess. Kanchi was already known all over India for its ghatika, a school of Sanskrit learning; a lost tradition makes the monk Bodhidharma, father of Zen, a man of Kanchi."
+   ]
+  },
+  {
+   "heading": "Bull against boar",
+   "when": "c. 610–745",
+   "text": [
+    "The Pallava bull and the [[dynasty:chalukyas|Chalukya]] boar fought for the rich land between the Krishna and the Tungabhadra. The Chalukyas reached the walls of Kanchi, the Pallavas burned Badami, the Chalukyas took Kanchi and spared it. Each side copied the other's art: the Virupaksha temple at Pattadakal was modelled on one at Kanchi. Read [[event:pallavas-take-badami|the fall of Badami]] and [[event:chalukyas-take-kanchipuram|the taking of Kanchi]]."
+   ]
+  },
+  {
+   "heading": "From cave to tower",
+   "when": "c. 600–730",
+   "text": [
+    "In three generations builders went from caves to single rocks carved as temples to the first great buildings of cut stone, the Shore Temple and Kailasanatha. The pyramid tower, the courtyard wall, the lion pillars: later south Indian temples start here. Read of Mamallapuram in [[person:narasimhavarman-i|Narasimhavarman's story]]."
+   ]
+  },
+  {
+   "heading": "Land, water, songs",
+   "text": [
+    "Brahmin villages governed themselves through assemblies, whose rules about tanks, gardens and gold are cut in temple walls. In the same centuries the wandering Nayanars and Alvars, saints of Shiva and Vishnu, sang in Tamil and turned hearts away from Jains and Buddhists. King Mahendra himself is said to have been won over by the saint Appar. See [[dynasty:bhakti-saints|the bhakti saints]].",
+    "When the main line died out about 731, a delegation crossed \"rivers, mountains and forests\" to fetch a twelve-year-old cousin as king; the story is carved, like a comic strip, in the Vaikuntha Perumal temple."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "897",
+   "text": [
+    "Worn out by wars with the [[dynasty:pandyas|Pandyas]], the last Pallava was killed by his own former vassals, the [[dynasty:cholas|Cholas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Grantha letters of the Pallavas are the ancestor of the Thai, Khmer and Javanese scripts."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates, temple inscriptions, the monuments and Xuanzang's account."
+  },
+  {
+   "label": "debated",
+   "text": "Their origin and the order of the early kings."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "vishnugopa-of-kanchi",
+   "name": "Vishnugopa",
+   "when": "c. 360",
+   "note": "Captured and released by Samudragupta"
+  },
+  {
+   "name": "Simhavishnu",
+   "when": "c. 575–600",
+   "note": "Made the kingdom great again"
+  },
+  {
+   "p": "mahendravarman-i",
+   "name": "Mahendravarman I",
+   "when": "c. 600–630",
+   "note": "Playwright; first rock-cut temples"
+  },
+  {
+   "p": "narasimhavarman-i",
+   "name": "Narasimhavarman I",
+   "when": "c. 630–668",
+   "note": "Took Badami; Mamallapuram"
+  },
+  {
+   "p": "narasimhavarman-ii",
+   "name": "Narasimhavarman II",
+   "when": "c. 700–728",
+   "note": "Shore Temple and Kailasanatha temple"
+  },
+  {
+   "p": "nandivarman-ii-pallavamalla",
+   "name": "Nandivarman II",
+   "when": "c. 731–796",
+   "note": "Chosen as a boy from a distant branch"
+  },
+  {
+   "p": "nandivarman-iii",
+   "name": "Nandivarman III",
+   "when": "mid-9th century",
+   "note": "Hero of a Tamil poem"
+  }
+ ],
+ "members": [
+  "paranjoti",
+  "appar"
+ ],
+ "events": [
+  "samudragupta-campaigns",
+  "pallavas-take-badami",
+  "chalukyas-take-kanchipuram",
+  "vijayalaya-takes-thanjavur"
+ ],
+ "chapters": [
+  "ch03",
+  "ch04",
+  "ch05"
+ ],
+ "related": [
+  "chalukyas",
+  "cholas",
+  "pandyas",
+  "kadambas-and-gangas"
+ ],
+ "sources": [
+  {
+   "title": "Pallava dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pallava_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Group of Monuments at Mahabalipuram (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/249/",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press, 1955; fourth edition 1975)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

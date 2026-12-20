@@ -1,0 +1,83 @@
+{
+ "id": "harihara-and-bukka",
+ "name": "Harihara and Bukka",
+ "tagline": "The two brothers who founded Vijayanagara",
+ "life": "14th century",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi",
+  "dwarasamudra",
+  "warangal"
+ ],
+ "summary": "Harihara and Bukka, sons of Sangama, built a kingdom on the Tungabhadra out of the wreck left by Delhi's wars in the Deccan. Their city would become one of the largest in the world. Where they came from is still argued about in Karnataka and in Telugu country.",
+ "story": [
+  {
+   "heading": "Five sons of Sangama",
+   "when": "before 1336",
+   "text": [
+    "They were the best known of five brothers. One group of stories makes them treasury officers of the Kakatiya king at Warangal who were captured when Delhi took the city in 1323, became Muslims, were sent back south as governors and then returned to their old faith. Many historians find it more likely that they were commanders of the Hoysala king [[person:ballala-iii|Ballala III]] in Karnataka."
+   ]
+  },
+  {
+   "heading": "A city on the river",
+   "when": "1336",
+   "text": [
+    "In 1336, by tradition, they founded Vijayanagara, city of victory, on the south bank of the Tungabhadra, guarded by granite hills and by the shrine of Virupaksha. A legend tells of a hare that turned on the hunting dogs at that spot, and the sage [[person:vidyaranya|Vidyaranya]] who read it as a sign. Read [[event:founding-of-vijayanagara|the founding of Vijayanagara]]."
+   ]
+  },
+  {
+   "heading": "Harihara, the first king",
+   "when": "c. 1336–1356",
+   "text": [
+    "He spread his rule from coast to coast across northern Karnataka, calling himself lord of the eastern and western oceans. He did not take the full titles of an emperor. In 1346 all five brothers met at Sringeri to celebrate with gifts to the monks there."
+   ]
+  },
+  {
+   "heading": "Bukka, the builder of an empire",
+   "when": "c. 1356–1377",
+   "text": [
+    "[[person:bukka-i|Bukka]] fought the new [[dynasty:deccan-sultans|Bahmani Sultanate]] for the rich land between the Krishna and Tungabhadra, in wars so cruel that both sides at last agreed to spare civilians. His son [[person:kumara-kampana|Kumara Kampana]] marched to Madurai and ended the sultanate there about 1370; Kampana's wife [[person:gangadevi|Gangadevi]] wrote a poem about it. Bukka sent an embassy to China in 1374. When Jains and Vaishnavas quarrelled in 1368, he put the two sides' hands together, declared there was no difference between their faiths and had the ruling cut in stone. Scholars at his court, led by [[person:sayana|Sayana]], wrote the great commentary on the Vedas."
+   ]
+  }
+ ],
+ "legacy": [
+  "The line of Sangama ruled until 1485, and [[dynasty:vijayanagara|Vijayanagara]] itself until the seventeenth century."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions at Sringeri, Shravanabelagola and elsewhere, and Gangadevi's poem."
+  },
+  {
+   "label": "debated",
+   "text": "Their origin, Kannada or Telugu, the story of their conversion, and Vidyaranya's part in the founding."
+  }
+ ],
+ "related": [
+  "vidyaranya",
+  "kumara-kampana",
+  "gangadevi",
+  "ballala-iii",
+  "krishnadevaraya"
+ ],
+ "sources": [
+  {
+   "title": "Harihara I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harihara_I",
+   "unverified": true
+  },
+  {
+   "title": "Bukka Raya I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bukka_Raya_I",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  }
+ ]
+}

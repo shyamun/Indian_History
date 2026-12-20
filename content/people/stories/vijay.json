@@ -1,0 +1,83 @@
+{
+ "id": "vijay",
+ "name": "Vijay",
+ "names": {
+  "hi": "विजय",
+  "kn": "ವಿಜಯ್",
+  "ta": "விஜய்",
+  "te": "విజయ్",
+  "ml": "വിജയ്"
+ },
+ "tagline": "Film star who founded his own party in 2024 and became chief minister of Tamil Nadu in 2026",
+ "life": "born 1974",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madras"
+ ],
+ "summary": "C. Joseph Vijay, known by his first name, was for thirty years one of the biggest stars of Tamil cinema. In 2024 he founded a party, Tamilaga Vettri Kazhagam, left films, and two years later broke the hold of the two Dravidian parties that had ruled Tamil Nadu since 1967.",
+ "story": [
+  {
+   "heading": "Thalapathy",
+   "when": "1974–2023",
+   "text": [
+    "He was born in Madras on 22 June 1974, the son of the film director S. A. Chandrasekhar and the singer Shoba. He acted as a child in his father's films and took his first lead role at eighteen. Through the 2000s and 2010s his action films, with songs, dances and punch lines, made him 'Thalapathy', the commander, to millions of fans, whose clubs ran blood drives and free tuition. Some films carried politics: in 2017 lines against the new goods and services tax in Mersal angered BJP leaders, and the quarrel helped the film."
+   ]
+  },
+  {
+   "heading": "A party",
+   "when": "2024–2025",
+   "text": [
+    "On 2 February 2024 he announced Tamilaga Vettri Kazhagam, the 'Tamil Nadu Victory Party', and said he would leave films after one more. At its first conference, at Vikravandi in October 2024, he named [[person:e-v-ramasamy|Periyar]], [[person:b-r-ambedkar|Ambedkar]], [[person:k-kamaraj|Kamaraj]], the queen [[person:velu-nachiyar|Velu Nachiyar]] and the freedom fighter Anjalai Ammal as the party's guides, and called the DMK his political enemy and the BJP his ideological one. On 27 September 2025, 41 people died in a crush at his rally in Karur; he was blamed for arriving hours late, and the Supreme Court handed the inquiry to the Central Bureau of Investigation."
+   ]
+  },
+  {
+   "heading": "Chief minister",
+   "when": "2026",
+   "text": [
+    "In the election of 2026 his party won 108 of 234 seats at its first attempt, and Chief Minister [[person:m-k-stalin|M. K. Stalin]] lost his own seat. With the support of the Congress, the Left and smaller parties he was sworn in on 10 May in a stadium in Chennai. His party dedicated the victory to the dead of Karur. Read [[event:state-elections-2026|about 2026]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The first chief minister of Tamil Nadu since 1967 from outside the two Dravidian parties, in an office that film stars, [[person:m-g-ramachandran|M. G. Ramachandran]] and [[person:j-jayalalithaa|Jayalalithaa]] among them, had held before."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results, his speeches and the party's declarations, court records on Karur, newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "Who was responsible for the deaths at Karur, and whether a party built on fan clubs can govern."
+  }
+ ],
+ "related": [
+  "m-k-stalin",
+  "m-g-ramachandran",
+  "j-jayalalithaa"
+ ],
+ "sources": [
+  {
+   "title": "Vijay (actor) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vijay_(actor)",
+   "unverified": true
+  },
+  {
+   "title": "Tamilaga Vettri Kazhagam (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tamilaga_Vettri_Kazhagam",
+   "unverified": true
+  },
+  {
+   "title": "2025 Karur crowd crush (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2025_Karur_crowd_crush",
+   "unverified": true
+  },
+  {
+   "title": "DMK accepts defeat as TVK surges in TN; Stalin loses Kolathur seat (Asianet Newsable, May 2026)",
+   "url": "https://newsable.asianetnews.com/amp/india/dmk-accepts-defeat-as-tvk-surges-in-tn-stalin-loses-kolathur-seat-articleshow-ku4dym9",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "narasimhavarman-i",
+ "name": "Narasimhavarman I",
+ "tagline": "The Pallava wrestler king who took Badami and gave Mamallapuram its name",
+ "life": "r. c. 630–668",
+ "summary": "Narasimhavarman, called Mamalla, the great wrestler, repaid his father's defeat by marching to the Chalukya capital and burning it. Then he turned the beach at Mamallapuram into a workshop where whole granite boulders became temples.",
+ "story": [
+  {
+   "heading": "Son of a playwright",
+   "when": "before 630",
+   "text": [
+    "His father, [[person:mahendravarman-i|Mahendravarman I]], wrote comedies, painted, loved music and cut the first rock temples of the Tamil country. He had also lost the north of the kingdom to [[person:pulakeshin-ii|Pulakeshin II]]. The son grew up with that memory."
+   ]
+  },
+  {
+   "heading": "The road to Vatapi",
+   "when": "c. 630–642",
+   "text": [
+    "When Pulakeshin came south a second time, Narasimhavarman beat him at Manimangala near Kanchi and at other places. A copper plate says he wrote the word victory on Pulakeshin's back as if on a plate. In 642 the Pallava army stood before Vatapi, today's Badami, and took it. The general, Tamil tradition says, was [[person:paranjoti|Paranjoti]], who later gave up the sword and became the Shaiva saint Siruttondar. Read [[event:pallavas-take-badami|how the Pallavas took Badami]]."
+   ]
+  },
+  {
+   "heading": "A friend in Lanka",
+   "when": "c. 640–660",
+   "text": [
+    "Manavamma, a prince of Lanka who had lost his throne, lived at his court and fought at his side. Narasimhavarman twice gave him ships and soldiers to win his island back."
+   ]
+  },
+  {
+   "heading": "Stone by the sea",
+   "when": "c. 640–668",
+   "text": [
+    "At Mamallapuram, his port, sculptors cut caves, huge open-air reliefs and the five monolithic temples now called rathas, each a different kind of building copied in stone, down to the beam ends of wood. The place is named after his title. How much was done in his time and how much under his grandson Rajasimha is still discussed.",
+    "[[person:xuanzang|Xuanzang]] came to Kanchi around 640 and found a city about ten kilometres around, with some hundred monasteries, and people who were brave, trustworthy and fond of learning."
+   ]
+  }
+ ],
+ "legacy": [
+  "The [[dynasty:pallavas|Pallavas]] lost Vatapi again, but the style of Mamallapuram travelled with traders and priests across the sea to Java and Cambodia. The site is a UNESCO World Heritage monument."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His inscription at Badami, copper plates, the monuments and the Sri Lankan chronicle."
+  },
+  {
+   "label": "tradition",
+   "text": "The link between Paranjoti and the saint Siruttondar, from the Periya Puranam of the twelfth century."
+  },
+  {
+   "label": "debated",
+   "text": "Which monuments are his."
+  }
+ ],
+ "related": [
+  "mahendravarman-i",
+  "pulakeshin-ii",
+  "paranjoti",
+  "vikramaditya-i",
+  "xuanzang"
+ ],
+ "sources": [
+  {
+   "title": "Narasimhavarman I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Narasimhavarman_I",
+   "unverified": true
+  },
+  {
+   "title": "Group of Monuments at Mahabalipuram (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/249/",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press, 1955; fourth edition 1975)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "aurangzeb",
+ "name": "Aurangzeb",
+ "tagline": "The last powerful Mughal, who ruled more of India than any before him and wore the empire out",
+ "life": "1618–1707",
+ "summary": "Aurangzeb ruled for forty-nine years, lived simply, worked until he was nearly ninety and spent the last twenty-six years of his life in a war in the Deccan that he could not finish. To some he is a pious king, to others a tyrant. Few rulers are so hard to talk about calmly in India today.",
+ "story": [
+  {
+   "heading": "The boy and the elephant",
+   "when": "1618–1657",
+   "text": [
+    "He was the third son of [[person:shah-jahan|Shah Jahan]]. At fourteen a maddened elephant charged him, and he stood and threw his spear. He served as governor of the Deccan, quarrelled with his father over money and watched his eldest brother Dara, the favourite, with open dislike."
+   ]
+  },
+  {
+   "heading": "The war of the brothers",
+   "when": "1657–1659",
+   "text": [
+    "When Shah Jahan fell ill, Aurangzeb joined his brother Murad, beat Dara at Samugarh, then had Murad arrested at dinner. Dara was paraded through Delhi on a dirty elephant and executed. A third brother died in the jungles of Burma. Their father lived on as a prisoner."
+   ]
+  },
+  {
+   "heading": "The first half",
+   "when": "1658–1679",
+   "text": [
+    "He kept the machinery of Akbar running, and in his later years the share of Hindus among his high officers was larger than under any Mughal before him. He also turned the state toward Islamic law. Music left the court, though he had played the veena well himself. Temples were destroyed on his order, among them those at Varanasi and Mathura, usually, though not always, after political trouble; other temples got grants of land. In 1675 the ninth Sikh Guru, [[person:guru-tegh-bahadur|Tegh Bahadur]], was beheaded in Delhi. In 1679 he brought back the jizya, the tax on non-Muslims that Akbar had ended. War with the Rathors and Mewar broke the old friendship with many [[dynasty:rajputs|Rajputs]]."
+   ]
+  },
+  {
+   "heading": "The Deccan",
+   "when": "1681–1707",
+   "text": [
+    "[[person:shivaji|Shivaji]] had escaped from his court in 1666 and made himself king. In 1681 Aurangzeb moved south with the whole court and never saw the north again. He took Bijapur in 1686 and Golconda in 1687, captured Shivaji's son Sambhaji in 1689 and had him tortured and killed. He thought the war was won. But the [[dynasty:marathas|Marathas]], led by Rajaram and then by [[person:tarabai|Tarabai]], fought on from the hills, while the huge imperial camp, a moving city of half a million people, ate the land bare."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "1707",
+   "text": [
+    "\"I came alone and I go as a stranger\", he wrote to his son in his last weeks. \"I do not know who I am, nor what I have been doing.\" He died at Ahmednagar in 1707 and was buried, as he wished, in a simple open grave at Khuldabad, paid for with money he had earned by sewing caps. Read [[event:death-of-aurangzeb|what his death set off]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The empire was never larger than in his time and began to break apart within a few years. In 2025 there were riots in Nagpur over demands to remove his grave. Historians ask for two things at once: not to make him better than he was, and not to blame living people for a man dead three centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His letters, court newsletters, orders for and against temples, and the histories of Khafi Khan, Bhimsen and others."
+  },
+  {
+   "label": "debated",
+   "text": "How much his religious policy, the endless war or the shortage of land for nobles weakened the empire; how many temples were destroyed."
+  }
+ ],
+ "related": [
+  "shah-jahan",
+  "shivaji",
+  "guru-tegh-bahadur",
+  "mir-jumla",
+  "azam-shah",
+  "tarabai",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Aurangzeb (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aurangzeb",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, History of Aurangzib, 5 volumes (1912–1924)",
+   "url": "https://openlibrary.org/search?q=History+of+Aurangzib+Jadunath+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Audrey Truschke, Aurangzeb: The Life and Legacy of India's Most Controversial King (Stanford University Press, 2017)",
+   "url": "https://openlibrary.org/search?q=Aurangzeb+The+Life+and+Legacy+Truschke",
+   "unverified": true
+  },
+  {
+   "title": "M. Athar Ali, The Mughal Nobility under Aurangzeb (Asia Publishing House, 1966)",
+   "url": "https://openlibrary.org/search?q=The+Mughal+Nobility+under+Aurangzeb+Athar+Ali",
+   "unverified": true
+  }
+ ]
+}

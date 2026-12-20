@@ -1,0 +1,130 @@
+{
+ "id": "somavamshis-of-odisha",
+ "kind": "dynasty",
+ "name": "The Somavamshis of Odisha",
+ "names": {
+  "hi": "सोमवंशी (ओडिशा)",
+  "kn": "ಸೋಮವಂಶಿಗಳು (ಒಡಿಶಾ)",
+  "ta": "சோமவம்சிகள் (ஒடிசா)",
+  "te": "సోమవంశీయులు (ఒడిశా)",
+  "ml": "സോമവംശികൾ (ഒഡിഷ)"
+ },
+ "from": 882,
+ "to": 1110,
+ "approx": true,
+ "tagline": "Kings of the moon line under whom Bhubaneswar became a city of temples",
+ "taglineTr": {
+  "hi": "चंद्रवंश के राजा, जिनके समय भुवनेश्वर मंदिरों का नगर बना",
+  "kn": "ಚಂದ್ರವಂಶದ ರಾಜರು; ಅವರ ಕಾಲದಲ್ಲಿ ಭುವನೇಶ್ವರ ದೇವಾಲಯಗಳ ನಗರವಾಯಿತು",
+  "ta": "தங்கள் ஆட்சியில் புவனேசுவரத்தைக் கோயில் நகரமாக்கிய சந்திர வம்ச அரசர்கள்",
+  "te": "ఎవరి పాలనలో భువనేశ్వర్ ఆలయాల నగరంగా మారిందో ఆ చంద్రవంశ రాజులు",
+  "ml": "ഭുവനേശ്വറിനെ ക്ഷേത്രനഗരമാക്കിയ ചന്ദ്രവംശ രാജാക്കന്മാർ"
+ },
+ "regions": [
+  "east"
+ ],
+ "emblem": "moon",
+ "rows": [
+  "Somavamshis (Odisha)"
+ ],
+ "focus": {
+  "year": 1000,
+  "zoom": 6
+ },
+ "summary": "The Somavamshis, the 'moon line', came from South Kosala, today's Chhattisgarh and western Odisha, and in the 10th and 11th centuries joined it with the coastal land of Utkala. Under them the temple style of Odisha reached its full height: the Mukteshvara, the Brahmeshvara and, most likely, the great Lingaraja temple of Bhubaneswar were built in their time.",
+ "story": [
+  {
+   "heading": "From Kosala to the coast",
+   "when": "c. 882–1025",
+   "text": [
+    "Janamejaya I, in the late 9th century, made himself master of South Kosala on the upper Mahanadi. His son Yayati I extended the kingdom downstream; his grants are issued from Yayatinagara, a town on the river. The kings worshipped Shiva and gave villages to Brahmins by copper-plate grants, which are the main source for their history."
+   ]
+  },
+  {
+   "heading": "Two lands joined",
+   "when": "c. 1025–1110",
+   "text": [
+    "When the Bhauma-Kara kings of the coast faded, the Somavamshis took their land. Yayati II, also called Chandihara, ruled Kosala and Utkala together in the first half of the 11th century. The temple chronicle of Puri, the Madala Panji, written down much later, remembers a king Yayati Keshari who brought Brahmins from the north and built temples; historians link him, with caution, to Yayati II.",
+    "In the late 11th century the Kalachuris of Ratanpur took Kosala, and early in the 12th century the [[dynasty:eastern-gangas|Eastern Ganga]] king [[person:anantavarman-chodaganga|Anantavarman Chodaganga]] took the coast."
+   ]
+  },
+  {
+   "heading": "Temples",
+   "text": [
+    "The Mukteshvara temple at Bhubaneswar, from the 10th century, with its carved gateway arch, is one of the jewels of the Odisha style. Kolavati, mother of King Udyotakeshari, built the Brahmeshvara temple, as its inscription says. The Lingaraja temple, whose tower rises about 55 metres, is usually dated to the 11th century and credited to the Somavamshis, though later kings added to it."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Odisha temple, a curved tower with a hall in front, took its classic form under them; Puri and Konark followed the model."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper-plate grants, the Brahmeshvara inscription and the temples themselves."
+  },
+  {
+   "label": "tradition",
+   "text": "The Madala Panji of Puri on Yayati Keshari."
+  },
+  {
+   "label": "debated",
+   "text": "Which king built the Lingaraja temple."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Janamejaya I",
+   "when": "c. 882–922",
+   "note": "Founded the house's power in Kosala"
+  },
+  {
+   "name": "Yayati I",
+   "when": "c. 922–955",
+   "note": "Grants from Yayatinagara"
+  },
+  {
+   "name": "Yayati II",
+   "when": "c. 1025–1040",
+   "note": "Ruled Kosala and Utkala together"
+  },
+  {
+   "name": "Udyotakeshari",
+   "when": "c. 1040–1065",
+   "note": "His mother built the Brahmeshvara temple"
+  },
+  {
+   "name": "Karnadeva",
+   "when": "c. 1100–1110",
+   "note": "Last king; lost the coast to the Gangas"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch05",
+  "ch06"
+ ],
+ "related": [
+  "eastern-gangas",
+  "palas-and-senas",
+  "kalachuris-of-tripuri"
+ ],
+ "sources": [
+  {
+   "title": "Somavamshi dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Somavamshi_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Lingaraja Temple (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+   "unverified": true
+  },
+  {
+   "title": "K. C. Panigrahi, History of Orissa: Hindu Period (1981)",
+   "url": "https://openlibrary.org/search?q=History+of+Orissa+Hindu+Period+Panigrahi",
+   "unverified": true
+  }
+ ]
+}

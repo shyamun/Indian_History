@@ -1,0 +1,206 @@
+{
+ "id": "sikhs",
+ "kind": "group",
+ "name": "The Sikhs",
+ "names": {
+  "hi": "सिख",
+  "kn": "ಸಿಖ್ಖರು",
+  "ta": "சீக்கியர்கள்",
+  "te": "సిక్కులు",
+  "ml": "സിഖുകാർ"
+ },
+ "from": 1499,
+ "to": 2026,
+ "tagline": "Ten Gurus, one Book, the Khalsa and an empire in the Punjab",
+ "taglineTr": {
+  "hi": "दस गुरु, एक ग्रंथ, ख़ालसा और पंजाब का एक साम्राज्य",
+  "kn": "ಹತ್ತು ಗುರುಗಳು, ಒಂದು ಗ್ರಂಥ, ಖಾಲ್ಸಾ ಮತ್ತು ಪಂಜಾಬಿನ ಒಂದು ಸಾಮ್ರಾಜ್ಯ",
+  "ta": "பத்து குருக்கள், ஒரு நூல், கால்சா, பஞ்சாபில் ஒரு பேரரசு",
+  "te": "పది మంది గురువులు, ఒక గ్రంథం, ఖాల్సా, పంజాబ్‌లో ఒక సామ్రాజ్యం",
+  "ml": "പത്തു ഗുരുക്കന്മാർ, ഒരു ഗ്രന്ഥം, ഖൽസ, പഞ്ചാബിൽ ഒരു സാമ്രാജ്യം"
+ },
+ "regions": [
+  "northwest",
+  "himalaya"
+ ],
+ "place": "amritsar",
+ "emblem": "swords",
+ "rows": [
+  "Sikh misls",
+  "Sikh empire",
+  "Sikh rule (Kashmir)"
+ ],
+ "focus": {
+  "year": 1830,
+  "zoom": 5.2
+ },
+ "summary": "What began as a circle singing hymns around a farmer-teacher on the Ravi became, within two hundred years, an armed community with its own letters, scripture and city, and then a kingdom. Persecution did not break it; each blow gave it a new form.",
+ "story": [
+  {
+   "heading": "Building a community",
+   "when": "1499–1606",
+   "text": [
+    "[[person:guru-nanak|Nanak]]'s followers, sikhs, learners, came from farmers, traders and craftsmen. The next Gurus gave them the Gurmukhi script, a common kitchen where an emperor had to sit on the floor beside a sweeper, centres with their own organisers, and the city of Amritsar. Guru Arjan built the Harmandir, the Golden Temple, with doors on all four sides, and in 1604 put together the Adi Granth, with hymns of Hindu and Muslim saints beside those of the Gurus. In 1606 he died under torture in Lahore."
+   ]
+  },
+  {
+   "heading": "Saint and soldier",
+   "when": "1606–1708",
+   "text": [
+    "His son wore two swords. The ninth Guru was beheaded in 1675, and the tenth created the Khalsa in 1699. Read [[event:founding-of-the-khalsa|that story]]. From then on authority lay in the Granth and in the gathered community."
+   ]
+  },
+  {
+   "heading": "Horses, hunger and misls",
+   "when": "1708–1799",
+   "text": [
+    "Banda shook the [[dynasty:mughals|Mughal]] Punjab and was executed with hundreds of followers in 1716, after which a price was set on every Sikh head. They lived on horseback in the forests and the desert. In two massacres, in 1746 and 1762, perhaps a third of them died. Ahmad Shah Durrani blew up the Golden Temple; they rebuilt it. Twice a year the bands, the misls, met at Amritsar as one body and decided together. By 1770 they shared out the land between the Indus and the Yamuna."
+   ]
+  },
+  {
+   "heading": "The kingdom",
+   "when": "1799–1849",
+   "text": [
+    "Ranjit Singh of one small misl swallowed the rest. Read [[person:ranjit-singh|his life]]. Sikhs were perhaps a tenth of the people in his state; most were Muslims. After his death the army's committees, the palace and the British pulled it apart in ten years and two wars. Read [[event:annexation-of-punjab|the annexation]]."
+   ]
+  },
+  {
+   "heading": "Under the Raj and after",
+   "when": "1849–today",
+   "text": [
+    "The British filled their army with Sikhs, many of whom settled the new canal lands and, later, Canada and California. In the 1920s thousands went to jail unarmed to free their temples from corrupt managers. Partition cut their homeland in two. In the 1980s a violent movement for a separate state, the storming of the Golden Temple and the killings of November 1984 tore at the community. Read [[event:violence-of-1984|about 1984]]."
+   ]
+  },
+  {
+   "heading": "After 1984",
+   "when": "1984–2026",
+   "text": [
+    "The armed movement for Khalistan went on for almost ten years after 1984. Militants, police and civilians died in their thousands; human-rights workers later documented killings by the police and secret cremations, and one of them, Jaswant Singh Khalra, was abducted and murdered in 1995. Elections returned in 1992, and by 1993 the armed groups were broken.",
+    "In 2004 [[person:manmohan-singh|Manmohan Singh]] became India's first Sikh prime minister, and in 2005 he apologised in Parliament for the killings of 1984; a Congress leader, Sajjan Kumar, was convicted for them only in 2018. In 2019 a corridor opened to Kartarpur in Pakistan, where [[person:guru-nanak|Guru Nanak]] spent his last years, so that pilgrims could cross without a visa. In 2020 and 2021 farmers, many of them Sikhs from Punjab, camped for a year on the borders of Delhi until the government withdrew three [[event:farmers-protest|farm laws]]. Abroad, a small movement for Khalistan lives on among emigrants; in 2023 Canada's prime minister said that Indian agents might be linked to the killing of a Sikh separatist near Vancouver, which India rejected."
+   ]
+  }
+ ],
+ "legacy": [
+  "There are some 25 million Sikhs today. Their free kitchens turn up at floods, wars and farmers' protests all over the world."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Guru Granth Sahib, letters of the Gurus, Persian chronicles, coins and British records."
+  },
+  {
+   "label": "debated",
+   "text": "How early the Khalsa rules became general, and the sources on Guru Tegh Bahadur's execution."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "guru-nanak",
+   "name": "Guru Nanak",
+   "when": "1469–1539",
+   "note": "First Guru"
+  },
+  {
+   "name": "Guru Arjan",
+   "when": "1563–1606",
+   "note": "Built the Golden Temple, made the Book; killed under Jahangir"
+  },
+  {
+   "name": "Guru Hargobind",
+   "when": "1595–1644",
+   "note": "Took up two swords, of spirit and of power"
+  },
+  {
+   "p": "guru-tegh-bahadur",
+   "name": "Guru Tegh Bahadur",
+   "when": "1621–1675",
+   "note": "Beheaded in Delhi"
+  },
+  {
+   "p": "guru-gobind-singh",
+   "name": "Guru Gobind Singh",
+   "when": "1666–1708",
+   "note": "Founded the Khalsa; ended the line"
+  },
+  {
+   "p": "banda-singh-bahadur",
+   "name": "Banda Singh Bahadur",
+   "when": "d. 1716",
+   "note": "First Sikh rule; gave land to the tillers"
+  },
+  {
+   "p": "ranjit-singh",
+   "name": "Ranjit Singh",
+   "when": "1801–1839",
+   "note": "Maharaja of the Punjab"
+  },
+  {
+   "p": "maharaja-duleep-singh",
+   "name": "Duleep Singh",
+   "when": "1843–1849",
+   "note": "Child king; exiled"
+  }
+ ],
+ "members": [
+  "mata-sahib-kaur",
+  "sainapati",
+  "sada-kaur",
+  "maharani-jind-kaur",
+  "lal-singh",
+  "zorawar-singh",
+  "diwan-mulraj"
+ ],
+ "events": [
+  "founding-of-the-khalsa",
+  "annexation-of-punjab",
+  "treaty-of-amritsar",
+  "jallianwala-bagh",
+  "violence-of-1984",
+  "farmers-protest"
+ ],
+ "chapters": [
+  "ch07",
+  "ch08",
+  "ch09",
+  "ch10",
+  "ch12",
+  "ch13"
+ ],
+ "related": [
+  "bhakti-saints",
+  "mughals",
+  "marathas"
+ ],
+ "sources": [
+  {
+   "title": "Sikhism (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sikhism",
+   "unverified": true
+  },
+  {
+   "title": "J. S. Grewal, The Sikhs of the Punjab (The New Cambridge History of India, Cambridge University Press, 1990)",
+   "url": "https://openlibrary.org/search?q=The+Sikhs+of+the+Punjab+Grewal",
+   "unverified": true
+  },
+  {
+   "title": "Khushwant Singh, A History of the Sikhs, 2 volumes (Princeton University Press, 1963 and 1966)",
+   "url": "https://openlibrary.org/search?q=A+History+of+the+Sikhs+Khushwant+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Insurgency in Punjab, India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Insurgency_in_Punjab,_India",
+   "unverified": true
+  },
+  {
+   "title": "Kartarpur Corridor (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kartarpur_Corridor",
+   "unverified": true
+  },
+  {
+   "title": "Killing of Hardeep Singh Nijjar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Hardeep_Singh_Nijjar",
+   "unverified": true
+  }
+ ]
+}

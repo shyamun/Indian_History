@@ -1,0 +1,73 @@
+{
+ "id": "aryabhata",
+ "name": "Aryabhata",
+ "tagline": "The astronomer who said the earth turns",
+ "life": "476–c. 550",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "At twenty-three Aryabhata wrote a book of 121 verses that Indian astronomers argued with for a thousand years. In it he explained eclipses by shadows instead of demons, gave a very good value for pi, and said that the earth spins.",
+ "story": [
+  {
+   "heading": "Kusumapura",
+   "when": "476–499",
+   "text": [
+    "He tells us himself that he was twenty-three when 3,600 years of the Kali age had passed, which gives 476 CE for his birth and 499 for his book. He worked at Kusumapura, usually taken to be Pataliputra. A later writer says he came from Ashmaka, a country perhaps in the Deccan; others have looked for his home in Kerala, where his work was studied longest."
+   ]
+  },
+  {
+   "heading": "The Aryabhatiya",
+   "when": "499",
+   "text": [
+    "The book is so short because it was meant to be learned by heart. Numbers are packed into syllables by a system he invented. One part is on mathematics: square and cube roots, areas, a table of sines, equations, and pi as 62,832 divided by 20,000, or 3.1416, which he called approximate.",
+    "In the part on the sky he says that as a man in a moving boat sees the trees on the bank go backwards, so people on the turning earth see the fixed stars move west. The moon and planets shine by the light of the sun. An eclipse of the moon happens when the moon enters the earth's shadow. Read [[event:aryabhatiya|the page on the Aryabhatiya]]."
+   ]
+  },
+  {
+   "heading": "Friends and critics",
+   "when": "6th–7th century",
+   "text": [
+    "[[person:varahamihira|Varahamihira]] knew his work. A century later [[person:brahmagupta|Brahmagupta]] attacked him, asking why, if the earth turns, tall things do not fall over. Even his own admirer [[person:bhaskara-i|Bhaskara I]] tried to explain the spinning earth away. But calendar makers used his numbers, and Arab scholars translated him as Arjabhar."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Kerala, astronomers such as [[person:nilakantha-somayaji|Nilakantha Somayaji]] were still writing commentaries on him around 1500 and improving his models. India's first satellite, launched in 1975, was called Aryabhata."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Aryabhatiya itself and a long chain of commentaries."
+  },
+  {
+   "label": "debated",
+   "text": "His birthplace, and how exactly he meant the turning of the earth."
+  }
+ ],
+ "related": [
+  "varahamihira",
+  "brahmagupta",
+  "bhaskara-i",
+  "nilakantha-somayaji"
+ ],
+ "sources": [
+  {
+   "title": "Aryabhata (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aryabhata",
+   "unverified": true
+  },
+  {
+   "title": "K. S. Shukla and K. V. Sarma (editors), Āryabhaṭīya of Āryabhaṭa (Indian National Science Academy, 1976)",
+   "url": "https://openlibrary.org/search?q=Aryabhatiya+of+Aryabhata+Shukla+Sarma",
+   "unverified": true
+  },
+  {
+   "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker",
+   "unverified": true
+  }
+ ]
+}

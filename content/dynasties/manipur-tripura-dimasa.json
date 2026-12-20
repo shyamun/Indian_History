@@ -1,0 +1,157 @@
+{
+ "id": "manipur-tripura-dimasa",
+ "kind": "dynasty",
+ "name": "The kings of Manipur, Tripura and the Dimasa",
+ "names": {
+  "hi": "मणिपुर, त्रिपुरा और डिमासा के राजा",
+  "kn": "ಮಣಿಪುರ, ತ್ರಿಪುರಾ ಮತ್ತು ದಿಮಾಸಾ ಅರಸರು",
+  "ta": "மணிப்பூர், திரிபுரா, திமாசா மன்னர்கள்",
+  "te": "మణిపూర్, త్రిపుర, దిమాసా రాజులు",
+  "ml": "മണിപ്പൂർ, ത്രിപുര, ദിമാസ രാജാക്കന്മാർ"
+ },
+ "from": 1100,
+ "to": 1949,
+ "approx": true,
+ "tagline": "Small thrones between Bengal and Burma, with polo, dance and long chronicles",
+ "taglineTr": {
+  "hi": "बंगाल और बर्मा के बीच छोटे सिंहासन: पोलो, नृत्य और लंबे इतिवृत्त",
+  "kn": "ಬಂಗಾಳ, ಬರ್ಮಾ ನಡುವಿನ ಪುಟ್ಟ ಸಿಂಹಾಸನಗಳು: ಪೋಲೊ, ನೃತ್ಯ, ದೀರ್ಘ ವೃತ್ತಾಂತಗಳು",
+  "ta": "வங்கத்துக்கும் பர்மாவுக்கும் இடையே சிறு அரியணைகள்: போலோ, நடனம், நீண்ட வரலாற்றேடுகள்",
+  "te": "బెంగాల్, బర్మా మధ్య చిన్న సింహాసనాలు: పోలో, నృత్యం, సుదీర్ఘ చరిత్రలు",
+  "ml": "ബംഗാളിനും ബർമ്മയ്ക്കും ഇടയിലെ ചെറു സിംഹാസനങ്ങൾ: പോളോ, നൃത്തം, നീണ്ട നാൾവഴികൾ"
+ },
+ "regions": [
+  "northeast",
+  "east"
+ ],
+ "place": "imphal",
+ "emblem": "horse",
+ "rows": [
+  "Kingdom of Manipur",
+  "Twipra (Tripura) kingdom",
+  "Dimasa (Kachari) kingdom"
+ ],
+ "focus": {
+  "year": 1750,
+  "zoom": 6.0
+ },
+ "summary": "Three peoples of the northeast, the Meiteis, the Tripuris and the Dimasas, kept kings of their own into the nineteenth and twentieth centuries. Each wrote its history as an unbroken line of more than a hundred rulers. Each lived between bigger neighbours and outlasted most of them.",
+ "story": [
+  {
+   "heading": "Manipur: the valley and the horse",
+   "text": [
+    "The Cheitharol Kumbaba, the court chronicle, gives the years and deeds of Meitei kings from 33 CE, legendary at first, reliable from about the fifteenth century. They governed an oval valley among hills of Naga and Kuki villages, through a system of labour service. They bred small fast ponies and played sagol kangjei, from which British officers learned polo.",
+    "Pamheiba, known as Garib Niwaz, raided Burma again and again in the eighteenth century, made Vaishnavism the faith of the state and, it is said, had the old sacred books burned. His grandson Bhagyachandra had a dream of Krishna and shaped the Ras Lila dance, one of India's classical dances today."
+   ]
+  },
+  {
+   "heading": "Seven years' devastation",
+   "when": "1819–1826",
+   "text": [
+    "The Burmese came back with interest. For seven years they emptied the valley; perhaps only a few thousand grown men were left. Gambhir Singh, with British money, took it back. Read [[event:treaty-of-yandabo|about the war]]. In 1891, after a quarrel about the succession in which the British tried to arrest [[person:tikendrajit-singh|prince Tikendrajit]], officers were killed and [[fs:anglo-manipur-war|Manipur lost a last war]]. The women of the market rose twice, in 1904 against forced labour and in 1939 [[fs:nupi-lan-1939|against the export of rice]]."
+   ]
+  },
+  {
+   "heading": "Tripura: the Manikyas",
+   "text": [
+    "From the fifteenth century the Manikya kings fought the sultans of Bengal and later paid the Mughals in elephants. Their plains land lay in Bengal, so Bengali became the language of the court. Birchandra took some of India's first photographs, and his family supported [[person:rabindranath-tagore|Tagore]] before the world knew him."
+   ]
+  },
+  {
+   "heading": "Dimasa: carved pillars in the forest",
+   "text": [
+    "At Dimapur, city of the river people, stand rows of mushroom-shaped pillars. Driven out by the [[dynasty:ahoms|Ahoms]] in 1536, the kings moved to Maibang and then to the plains of Cachar. The last had no heir and was murdered in 1830; the British took the land in 1832."
+   ]
+  }
+ ],
+ "legacy": [
+  "Manipur had an elected assembly in 1948, before India's first election. The rulers of Manipur and Tripura signed their states over to India in 1949, in Manipur under pressure, as many there still say. Today's [[event:manipur-violence-2023|conflict]] is about the valley and the hills that this kingdom once held together."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court chronicles, coins, inscriptions, Burmese, Ahom and British records."
+  },
+  {
+   "label": "debated",
+   "text": "The oldest parts of the king lists, and the merger of 1949."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Loyumba",
+   "when": "Manipur, c. 1074–1112",
+   "note": "Written law of 1110"
+  },
+  {
+   "name": "Dhanya Manikya",
+   "when": "Tripura, c. 1490–1515",
+   "note": "Temple of Tripura Sundari"
+  },
+  {
+   "name": "Pamheiba (Garib Niwaz)",
+   "when": "Manipur, 1709–1748",
+   "note": "Conqueror; brought Vaishnavism"
+  },
+  {
+   "name": "Bhagyachandra",
+   "when": "Manipur, 1763–1798",
+   "note": "Made the Ras Lila"
+  },
+  {
+   "name": "Govinda Chandra",
+   "when": "Dimasa, 1813–1830",
+   "note": "Last king; murdered"
+  },
+  {
+   "p": "gambhir-singh",
+   "name": "Gambhir Singh",
+   "when": "Manipur, 1825–1834",
+   "note": "Drove out the Burmese"
+  },
+  {
+   "name": "Birchandra Manikya",
+   "when": "Tripura, 1862–1896",
+   "note": "Photographer king; friend of Tagore"
+  }
+ ],
+ "members": [
+  "tikendrajit-singh",
+  "paona-brajabashi",
+  "hijam-irabot",
+  "maha-bandula"
+ ],
+ "events": [
+  "treaty-of-yandabo"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07",
+  "ch08",
+  "ch09",
+  "ch10",
+  "ch11"
+ ],
+ "related": [
+  "ahoms",
+  "kings-of-kamarupa",
+  "adivasi-risings"
+ ],
+ "sources": [
+  {
+   "title": "Manipur Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Manipur_(princely_state)",
+   "unverified": true
+  },
+  {
+   "title": "Saroj Nalini Arambam Parratt, The Court Chronicle of the Kings of Manipur: The Cheitharon Kumpapa (Routledge, 2005)",
+   "url": "https://openlibrary.org/search?q=The+Court+Chronicle+of+the+Kings+of+Manipur+Parratt",
+   "unverified": true
+  },
+  {
+   "title": "Gangmumei Kabui, History of Manipur (National Publishing House, 1991)",
+   "url": "https://openlibrary.org/search?q=History+of+Manipur+Gangmumei+Kabui",
+   "unverified": true
+  }
+ ]
+}

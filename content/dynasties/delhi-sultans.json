@@ -1,0 +1,207 @@
+{
+ "id": "delhi-sultans",
+ "kind": "dynasty",
+ "name": "The sultans of Delhi",
+ "names": {
+  "hi": "दिल्ली के सुल्तान",
+  "kn": "ದೆಹಲಿಯ ಸುಲ್ತಾನರು",
+  "ta": "தில்லி சுல்தான்கள்",
+  "te": "ఢిల్లీ సుల్తానులు",
+  "ml": "ഡൽഹിയിലെ സുൽത്താന്മാർ"
+ },
+ "from": 1206,
+ "to": 1526,
+ "tagline": "Five families, thirty-odd rulers and one throne nobody could be sure of",
+ "taglineTr": {
+  "hi": "पाँच घराने, तीस से अधिक शासक और एक गद्दी जिस पर किसी का भरोसा नहीं था",
+  "kn": "ಐದು ಮನೆತನಗಳು, ಮೂವತ್ತಕ್ಕೂ ಹೆಚ್ಚು ಅರಸರು, ಯಾರಿಗೂ ಖಚಿತವಿಲ್ಲದ ಒಂದು ಸಿಂಹಾಸನ",
+  "ta": "ஐந்து குடும்பங்கள், முப்பதுக்கும் மேற்பட்ட ஆட்சியாளர்கள், யாருக்கும் உறுதியில்லாத ஓர் அரியணை",
+  "te": "ఐదు వంశాలు, ముప్పైకి పైగా పాలకులు, ఎవరికీ భరోసా లేని ఒక సింహాసనం",
+  "ml": "അഞ്ചു കുടുംബങ്ങൾ, മുപ്പതിലേറെ ഭരണാധികാരികൾ, ആർക്കും ഉറപ്പില്ലാത്ത ഒരു സിംഹാസനം"
+ },
+ "regions": [
+  "ganga",
+  "northwest",
+  "west",
+  "central",
+  "deccan"
+ ],
+ "place": "delhi",
+ "emblem": "tower",
+ "rows": [
+  "Delhi Sultanate (Punjab)",
+  "Mamluk sultans of Delhi",
+  "Khaljis",
+  "Tughlaqs",
+  "Sayyids",
+  "Lodis",
+  "Delhi Sultanate (Gujarat)",
+  "Delhi's governors in Bengal"
+ ],
+ "focus": {
+  "year": 1320,
+  "zoom": 4.4
+ },
+ "summary": "For 320 years Delhi was ruled by Turkish and Afghan families. They kept the Mongols out, joined the north to the Deccan for a while, brought Persian, paper and the pointed arch, and lived in constant fear of their own nobles. Of some thirty-three sultans about half were killed or driven from the throne.",
+ "story": [
+  {
+   "heading": "Slaves on the throne",
+   "when": "1206–1290",
+   "text": [
+    "The first sultans were mamluks, boys bought in Central Asia and trained as soldiers; talent counted more than birth. When Chinggis Khan destroyed the Muslim cities of Asia, scholars, artists and princes fled to Delhi. [[event:delhi-sultanate-begins|The beginning]] was harsh: temples were broken, and at the first mosque near the Qutb Minar the inscription says so. Later practice was more varied."
+   ]
+  },
+  {
+   "heading": "How a small class ruled a large country",
+   "text": [
+    "The land was divided into iqtas, whose holders collected the tax, kept troops and were moved every few years so that they would not take root. In the villages Hindu headmen, accountants and moneylenders carried on. Non-Muslims paid the jizya, from which Brahmins were long excused. Most judges and officials were Muslims; most traders, bankers, clerks and peasants were not.",
+    "The sultan's name was read out on Fridays and struck on coins. Beyond the towns his power was as strong as his nearest army."
+   ]
+  },
+  {
+   "heading": "The widest reach",
+   "when": "1296–1335",
+   "text": [
+    "Under the Khaljis and the first Tughlaqs armies went to Madurai. [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]] then tried to rule it all. He moved much of the Delhi elite to Daulatabad in the Deccan and back, issued token coins of copper that everybody forged, and raised taxes in the Doab just as a famine came. The traveller Ibn Battuta, whom he made a judge, describes gifts and executions at the same gate. By 1350 [[dynasty:vijayanagara|Vijayanagara]], [[dynasty:deccan-sultans|the Bahmanis]] and Bengal had broken away."
+   ]
+  },
+  {
+   "heading": "Timur and after",
+   "when": "1398–1526",
+   "text": [
+    "[[event:timur-sacks-delhi|Timur]] left Delhi empty in 1398. Gujarat, Malwa and Jaunpur became sultanates of their own, with fine mosques and a liking for local languages. The Lodis, Afghans who sat with their chiefs on one carpet, put part of it together again, until Babur came."
+   ]
+  }
+ ],
+ "legacy": [
+  "A new culture came out of the meeting: Hindavi speech, khayal and qawwali, the dome on Indian brackets, spinning wheels and paper, biryani's ancestors. So did wounds that politics still opens."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Persian histories of Minhaj, Barani and Afif, Ibn Battuta, inscriptions, coins and buildings."
+  },
+  {
+   "label": "debated",
+   "text": "The number of temples destroyed and why, and how people became Muslims: by force, for advantage, or slowly through Sufis and settling on new land."
+  }
+ ],
+ "rulers": [
+  {
+   "p": "qutb-ud-din-aibak",
+   "name": "Qutb-ud-din Aibak",
+   "when": "1206–1210",
+   "note": "Slave of the Ghurids; first to rule from India"
+  },
+  {
+   "p": "iltutmish",
+   "name": "Iltutmish",
+   "when": "1211–1236",
+   "note": "Real founder; silver tanka"
+  },
+  {
+   "p": "razia-sultan",
+   "name": "Razia",
+   "when": "1236–1240",
+   "note": "The only woman"
+  },
+  {
+   "name": "Ghiyas-ud-din Balban",
+   "when": "1266–1287",
+   "note": "Blood, iron and court ceremony"
+  },
+  {
+   "p": "alauddin-khalji",
+   "name": "Alauddin Khalji",
+   "when": "1296–1316",
+   "note": "Mongols, markets and the south"
+  },
+  {
+   "p": "muhammad-bin-tughlaq",
+   "name": "Muhammad bin Tughlaq",
+   "when": "1325–1351",
+   "note": "Brilliant plans that went wrong"
+  },
+  {
+   "name": "Firuz Shah Tughlaq",
+   "when": "1351–1388",
+   "note": "Canals, hospitals and 180,000 slaves"
+  },
+  {
+   "p": "nasir-ud-din-mahmud-shah-tughlaq",
+   "name": "Mahmud Shah Tughlaq",
+   "when": "1394–1413",
+   "note": "King when Timur came"
+  },
+  {
+   "p": "khizr-khan-sayyid",
+   "name": "Khizr Khan Sayyid",
+   "when": "1414–1421",
+   "note": "Ruled in the name of Timur's family"
+  },
+  {
+   "name": "Sikandar Lodi",
+   "when": "1489–1517",
+   "note": "Founded Agra"
+  },
+  {
+   "p": "ibrahim-lodi",
+   "name": "Ibrahim Lodi",
+   "when": "1517–1526",
+   "note": "Fell at Panipat"
+  }
+ ],
+ "members": [
+  "muhammad-of-ghor",
+  "malik-kafur",
+  "jamal-ud-din-yaqut",
+  "malik-altunia",
+  "minhaj-us-siraj",
+  "amir-khusrau",
+  "khizr-khan",
+  "mallu-iqbal-khan",
+  "daulat-khan-lodi"
+ ],
+ "events": [
+  "battles-of-tarain",
+  "delhi-sultanate-begins",
+  "razia-sultan",
+  "siege-of-chittor-1303",
+  "malik-kafur-in-the-south",
+  "timur-sacks-delhi",
+  "first-battle-of-panipat"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07"
+ ],
+ "related": [
+  "rajputs",
+  "deccan-sultans",
+  "sufis",
+  "mughals",
+  "vijayanagara"
+ ],
+ "sources": [
+  {
+   "title": "Delhi Sultanate (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+A+Political+and+Military+History+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Sunil Kumar, The Emergence of the Delhi Sultanate (Permanent Black, 2007)",
+   "url": "https://openlibrary.org/search?q=The+Emergence+of+the+Delhi+Sultanate+Sunil+Kumar",
+   "unverified": true
+  },
+  {
+   "title": "Qutb Minar and its Monuments, Delhi (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/233/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "dadabhai-naoroji",
+ "name": "Dadabhai Naoroji",
+ "tagline": "The Grand Old Man who counted what Britain took from India",
+ "life": "1825–1917",
+ "summary": "Dadabhai Naoroji was a mathematics professor, a cotton trader, a member of the British Parliament and three times president of the Congress. He proved with the government's own figures that British rule was making India poorer.",
+ "story": [
+  {
+   "heading": "A free school and what it asked for",
+   "when": "1825–1855",
+   "text": [
+    "He was born into a poor Parsi priest's family in Bombay. His school took no fees. He felt, he later wrote, that since the public had paid for him he owed the public his life. At twenty-seven he became the first Indian professor at Elphinstone College, for mathematics. He opened schools for girls and taught in them, against the wishes of many fathers."
+   ]
+  },
+  {
+   "heading": "London",
+   "when": "1855–1892",
+   "text": [
+    "He went to London in 1855 as partner in the first Indian firm there, and left it because he would not trade in opium and alcohol. For half a century he explained India to the British in letters, talks and committees. In 1867 he began to add up the numbers: what India exported, what it got back, what went out for pensions, salaries and wars. The difference he called the [[fs:naoroji-drain-of-wealth|drain]]."
+   ]
+  },
+  {
+   "heading": "The member for Central Finsbury",
+   "when": "1892–1895",
+   "text": [
+    "In 1892 he was elected to the House of Commons with a majority of five votes, the first Indian there by popular vote. The prime minister, Lord Salisbury, had said the British were not ready to elect \"a black man\". He took his oath on the Avesta, spoke for India and for Irish home rule and women's votes; a young Jinnah helped in his office."
+   ]
+  },
+  {
+   "heading": "Swaraj",
+   "when": "1901–1906",
+   "text": [
+    "His great book, Poverty and Un-British Rule in India, came out in 1901. He had believed all his life in British fairness, and he grew more bitter with age. At eighty-one he presided over the [[fs:calcutta-congress-1906|Calcutta Congress of 1906]] and gave it one word as its aim: swaraj, self-rule."
+   ]
+  }
+ ],
+ "legacy": [
+  "[[person:mahatma-gandhi|Gandhi]] called him the father of the nation long before others used the words for Gandhi. Economists still argue about the size of the drain, but nobody since him has been able to speak of British rule without speaking of money. Read on in [[dynasty:congress|the Indian National Congress]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His books, letters and speeches in Parliament."
+  },
+  {
+   "label": "debated",
+   "text": "How large the drain was and how much it explains India's poverty."
+  }
+ ],
+ "related": [
+  "bal-gangadhar-tilak",
+  "gopal-krishna-gokhale",
+  "w-c-bonnerjee",
+  "mahatma-gandhi",
+  "muhammad-ali-jinnah"
+ ],
+ "sources": [
+  {
+   "title": "Dadabhai Naoroji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+   "unverified": true
+  },
+  {
+   "title": "Dinyar Patel, Naoroji: Pioneer of Indian Nationalism (Harvard University Press, 2020)",
+   "url": "https://openlibrary.org/search?q=Naoroji+Pioneer+of+Indian+Nationalism+Patel",
+   "unverified": true
+  },
+  {
+   "title": "Dadabhai Naoroji, Poverty and Un-British Rule in India (Swan Sonnenschein, 1901)",
+   "url": "https://openlibrary.org/search?q=Poverty+and+Un-British+Rule+in+India+Naoroji",
+   "unverified": true
+  }
+ ]
+}

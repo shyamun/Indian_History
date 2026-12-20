@@ -1,0 +1,77 @@
+{
+ "id": "pulakeshin-ii",
+ "name": "Pulakeshin II",
+ "tagline": "The Chalukya king of Badami who made the Narmada the border of the north",
+ "life": "r. c. 610–642",
+ "summary": "Pulakeshin won his throne from his own uncle, then most of the Deccan, then a victory over Harsha himself. His poet carved it all on a Jain temple at Aihole. A few years later he died defending his capital against the Pallavas.",
+ "story": [
+  {
+   "heading": "An uncle in the way",
+   "when": "c. 597–610",
+   "text": [
+    "His father, Kirtivarman I, died when Pulakeshin was a child, and his uncle [[person:mangalesha|Mangalesha]] ruled for him, then tried to keep the crown for his own son. The young prince left the court, gathered friends and defeated and killed his uncle. Half the kingdom rebelled in the confusion; the Aihole poem says the whole world was wrapped in the darkness of enemies."
+   ]
+  },
+  {
+   "heading": "Lord of three Maharashtras",
+   "when": "c. 610–630",
+   "text": [
+    "He beat back two attackers on the Bhima river, took Banavasi, made the Gangas and Alupas of Karnataka his allies and sent a hundred ships against Puri, the port of the Konkan. In the north he met [[person:harsha|Harsha]] near the Narmada. Harsha's joy, says the poet [[person:ravikirti|Ravikirti]] with a pun, melted away in fear as his elephants fell. The date is argued over, around 618 or later. See [[event:pulakeshin-stops-harsha|how he stopped Harsha]].",
+    "In the east he took Vengi between the Krishna and Godavari and gave it to his brother [[person:vishnuvardhana|Vishnuvardhana]], whose family became the Eastern Chalukyas and ruled there for over four centuries. In the south he shut [[person:mahendravarman-i|Mahendravarman]] of the Pallavas inside the walls of Kanchi."
+   ]
+  },
+  {
+   "heading": "Fame abroad",
+   "when": "c. 634–640",
+   "text": [
+    "The [[event:aihole-inscription|Aihole inscription]] of 634 marks the top of his fortune. [[person:xuanzang|Xuanzang]], who visited around 640, called the people of his land proud, honest, grateful for kindness and quick to take revenge, and said that even Harsha could not conquer them. An Arab history tells of letters and gifts between him and the Persian king Khusrau II."
+   ]
+  },
+  {
+   "heading": "The fall of Badami",
+   "when": "642",
+   "text": [
+    "A second war against the Pallavas went wrong. [[person:narasimhavarman-i|Narasimhavarman]] beat him in several battles, followed him home and took his capital. Pulakeshin was probably killed in the fighting. The Pallava king had his own inscription cut on a rock there and called himself Vatapikonda, taker of Vatapi. The story is on [[event:pallavas-take-badami|the fall of Badami]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "It took his son [[person:vikramaditya-i|Vikramaditya I]] thirteen years to win the kingdom back. The [[dynasty:chalukyas|Chalukyas]] then held the Deccan for another century, and the cave temples and lake of Badami still show why they loved the place. In Karnataka he is one of the most admired kings of all."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Aihole inscription, copper plates, the Pallava inscription at Badami and Xuanzang's travels."
+  },
+  {
+   "label": "debated",
+   "text": "The year of the battle with Harsha, and the old idea that a painting at Ajanta shows his Persian envoys."
+  }
+ ],
+ "related": [
+  "mangalesha",
+  "ravikirti",
+  "harsha",
+  "mahendravarman-i",
+  "narasimhavarman-i",
+  "vishnuvardhana",
+  "vikramaditya-i"
+ ],
+ "sources": [
+  {
+   "title": "Pulakeshin II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pulakeshin_II",
+   "unverified": true
+  },
+  {
+   "title": "Aihole inscription of Pulakesin II (Epigraphia Indica VI, 1900–01)",
+   "url": "https://openlibrary.org/search?q=Epigraphia+Indica+volume+VI+Aihole+inscription",
+   "unverified": true
+  },
+  {
+   "title": "Durga Prasad Dikshit, Political History of the Chālukyas of Badami (Abhinav, 1980)",
+   "url": "https://openlibrary.org/search?q=Political+History+of+the+Chalukyas+of+Badami+Dikshit",
+   "unverified": true
+  }
+ ]
+}

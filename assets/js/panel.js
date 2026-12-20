@@ -1,17 +1,24 @@
 // The brief panel beside (desktop) or under (phone) the map.
 // The chapter part is rebuilt only when the chapter or language changes;
 // the year, the regions list and the turning-point highlight update on every year.
-import { chapterForYear, connectedAt, dynastiesAt, regions } from './data.js';
+import { chapterForYear, connectedAt, dynastiesAt, dynastyPageOf, regions } from './data.js';
 import { chapterField, chapterTr, fmtSpan, fmtYear, dynastyName, getLang, localText, pick, regionName, t, trHtml } from './i18n.js';
+import { linkNames } from './names.js';
 import { esc } from './util.js';
 
 let built = { chapter: null, lang: null };
+
+// A power's name, linked to its story in the Dynasties & groups tab when it has one.
+function powerName(d) {
+  const page = dynastyPageOf(d);
+  return page ? `<a class="person-link" href="#/dynasty/${page.id}">${esc(dynastyName(d))}</a>` : esc(dynastyName(d));
+}
 
 function regionRows(list, y) {
   return list.map((r) => {
     const ds = dynastiesAt(r.id, y);
     const powers = ds.length
-      ? ds.map((d) => `<span class="region-swatch"></span>${esc(dynastyName(d))}`).join('<br>')
+      ? ds.map((d) => `<span class="region-swatch"></span>${powerName(d)}`).join('<br>')
       : `<span class="none">${esc(t('ui.panel.noPower'))}</span>`;
     return `<li><a class="region-name" href="#/region/${r.id}">${esc(regionName(r.id, r.name))}</a><span class="powers">${powers}</span></li>`;
   }).join('');
@@ -53,7 +60,7 @@ function buildChapterPart(el, ch) {
     <p class="panel-chapter-meta">${esc(t('ui.panel.chapter', { n: ch.num }))} · ${esc(fmtSpan(ch))} <span class="status-chip">${esc(t('ui.draft'))}</span></p>
     <h2 class="panel-chapter-title">${localText(title.text, title.translated)}</h2>
     <p class="one-line">${localText(oneLine.text, oneLine.translated)}</p>
-    <p class="summary">${localText(summary.text, summary.translated)}</p>
+    <p class="summary" id="panel-summary">${localText(summary.text, summary.translated)}</p>
     <div class="btn-row">
       <a class="primary-btn" href="#/chapter/${ch.id}">${esc(t('ui.panel.readChapter'))}</a>
       <button type="button" class="ghost-btn" data-report="chapter" data-where="${esc(where)}">${esc(t('ui.report.button'))}</button>
@@ -81,6 +88,7 @@ function buildChapterPart(el, ch) {
     </div>
     <p class="panel-foot">${esc(t('ui.panel.mapNote'))}</p>`;
   built = { chapter: ch.id, lang: getLang() };
+  linkNames(el, { year: Math.round((ch.from + ch.to) / 2), root: el.querySelector('#panel-summary') });
 }
 
 // Returns the id of the place linked to the turning point nearest the year (for the map).

@@ -1,0 +1,77 @@
+{
+ "id": "rajaraja-i",
+ "name": "Rajaraja I",
+ "tagline": "The Chola king who measured every field and built the great temple of Thanjavur",
+ "life": "r. 985–1014",
+ "summary": "Rajaraja waited fifteen years for his turn to be king. Then he made the Chola kingdom, shattered a generation before, into the first power of the south, with a navy, a land survey and a temple whose tower was the tallest building in India.",
+ "story": [
+  {
+   "heading": "The patient prince",
+   "when": "c. 969–985",
+   "text": [
+    "He was born Arulmozhi Varman, younger son of Sundara Chola. His elder brother Aditya Karikalan, a brilliant soldier, was murdered around 969. The people, says an inscription, wanted Arulmozhi as king, but he let his uncle [[person:uttama-chola|Uttama Chola]] rule first. His elder sister [[person:kundavai|Kundavai]] stayed his closest adviser all his life. Read [[event:rajaraja-becomes-king|how Rajaraja became king]]."
+   ]
+  },
+  {
+   "heading": "War by land and sea",
+   "when": "988–1010",
+   "text": [
+    "He destroyed the Chera fleet at Kandalur Salai on the Kerala coast, took Madurai from the Pandyas, then the Ganga country in southern Karnataka. He crossed to Lanka, where king [[person:mahinda-v|Mahinda V]]'s unpaid soldiers had mutinied, burned Anuradhapura and made Polonnaruwa a Chola town. Late in the reign his ships took the Maldives, the old islands of the sea numbering twelve thousand.",
+    "In Vengi on the east coast he ended a civil war by putting his own candidate on the throne and marrying a daughter into the family, a tie that would one day join the two crowns."
+   ]
+  },
+  {
+   "heading": "Counting the land",
+   "when": "from c. 1000",
+   "text": [
+    "He had the fields of the kingdom surveyed, so finely that plots of tiny fractions were entered, and fixed taxes by the crop. Village assemblies kept running local affairs, tanks and courts, and their accounts were checked by royal officers. He began the habit of opening each stone inscription with a poem of the king's victories, which now helps us to date them."
+   ]
+  },
+  {
+   "heading": "The big temple",
+   "when": "c. 1003–1010",
+   "text": [
+    "At Thanjavur he built a temple for Shiva and named it after himself: Rajarajeshvaram. The granite tower rises about sixty metres. On its walls are cut the names of the people who worked there: 400 dancing women with the number of their houses, musicians, tailors, potters, accountants, and the gifts of the king, his sister and his queens. Read [[event:brihadishvara-temple|the story of the temple]].",
+    "Though devoted to Shiva, he gave the taxes of a village to a Buddhist monastery that the king of Srivijaya had built at Nagapattinam."
+   ]
+  }
+ ],
+ "legacy": [
+  "His son [[person:rajendra-i|Rajendra]], who had ruled beside him for two years, took the empire to the Ganga and over the sea. In Tamil memory, and in Kalki's novel Ponniyin Selvan, the patient prince is loved even more than the emperor. More on [[dynasty:cholas|the Cholas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Hundreds of inscriptions, above all those of the Thanjavur temple, and the large Leiden copper plates."
+  },
+  {
+   "label": "debated",
+   "text": "Who murdered Aditya Karikalan, and why it took until Rajaraja's reign to punish anyone."
+  }
+ ],
+ "related": [
+  "kundavai",
+  "uttama-chola",
+  "rajendra-i",
+  "vijayalaya-chola",
+  "mahinda-v",
+  "kunjara-mallan-raja-raja-perunthachan"
+ ],
+ "sources": [
+  {
+   "title": "Rajaraja I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rajaraja_I",
+   "unverified": true
+  },
+  {
+   "title": "Great Living Chola Temples (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/250/",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras, 1935; second edition 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

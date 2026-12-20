@@ -523,6 +523,9 @@ html.layout-mobile .lang-picker select { font-size: 13px; padding: 5px 24px 5px 
 html.layout-mobile .layout-menu { right: 8px; }
 html.layout-mobile .disclaimer { font-size: 12.5px; padding: 6px 10px; gap: 8px; line-height: 1.35; }
 html.layout-mobile .disclaimer [data-i18n="ui.disclaimer.text"] { display: none; }
+/* Long labels (Tamil, Malayalam) must not push the phone page wider than the screen. */
+html.layout-mobile .disclaimer p { overflow-wrap: break-word; }
+html.layout-mobile .disclaimer .link-btn { white-space: normal; text-align: right; min-width: 0; max-width: 36%; flex: 0 1 auto; }
 html.layout-mobile main { padding-bottom: var(--bottomnav-h); }
 html.layout-mobile .bottomnav {
   display: flex; position: fixed; left: 0; right: 0; bottom: 0; height: var(--bottomnav-h); z-index: 30;
@@ -691,7 +694,6 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .layout-menu .size-row { display: flex; gap: 6px; margin: 0 4px 6px; }
 .layout-menu .size-row button { flex: 1; text-align: center; border: 1px solid var(--line); font-weight: 600; }
 .layout-menu .size-row button:disabled { opacity: 0.4; cursor: default; }
-.layout-menu #dark-toggle[aria-checked="true"]::after { content: " ✓"; }
 .page-tools { display: contents; }
 .page-tools [aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }
 .share-menu {
@@ -706,7 +708,7 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .reader-home p { margin: 6px 0; }
 
 /* ---------- People pages ---------- */
-.person-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.person-link { color: var(--accent-ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-underline-offset: 3px; }
 .person-link:hover { color: var(--accent-ink); text-decoration-color: var(--accent); }
 .people-filter { width: 100%; max-width: 420px; font: inherit; font-size: 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); margin: 6px 0 14px; }
 .people-list li { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
@@ -743,6 +745,8 @@ html.layout-mobile .state-rows > li { grid-template-columns: 1fr; gap: 6px; }
 .app-note[hidden] { display: none; }
 html.layout-mobile .app-note { bottom: 76px; }
 
+/* ---------- Dark mode ---------- */
+html.dark {
   --paper: #1b1814;
   --paper-2: #26221c;
   --card: #221e19;
@@ -805,7 +809,7 @@ html.layout-mobile .pager .pager-next { margin-left: auto; }
 /* ---------- Specific events tab ---------- */
 .ev-filters { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0 6px; align-items: flex-end; }
 .ev-filters label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
-.ev-filters select, .ev-filters input { font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); max-width: 100%; }
+.ev-filters select, .ev-filters input { font: inherit; font-size: 15px; box-sizing: border-box; height: 40px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); max-width: 100%; }
 .ev-filters .ev-q { flex: 1; min-width: 180px; }
 .ev-group h2 { font-size: 20px; margin: 26px 0 8px; }
 .ev-group h2 a { color: inherit; text-decoration: none; }
@@ -826,3 +830,102 @@ html.layout-mobile .ev-teaser, html.layout-mobile .ev-meta { margin-left: 0; }
 .freedom-link { margin: 12px 0; }
 .fs-links { padding-left: 1.2em; }
 .fs-links li { margin: 4px 0; }
+
+/* ---------- People tab, Dynasties & groups tab ---------- */
+.portrait { display: inline-block; width: 84px; height: 84px; flex: none; border-radius: 50%; overflow: hidden; vertical-align: middle; }
+.portrait.small { width: 46px; height: 46px; }
+.portrait.large { width: 136px; height: 136px; }
+.portrait.has-picture { border: 4px solid var(--c2, var(--line)); box-sizing: border-box; background: var(--c1, var(--paper-2)); }
+.portrait.has-picture img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+.people-era h2 { font-size: 20px; margin: 28px 0 10px; font-family: var(--font-serif); }
+.people-era h2 a { color: inherit; text-decoration: none; }
+.people-era h2 a:hover { text-decoration: underline; }
+.people-era h2 .hint { font-family: var(--font); font-size: 13px; font-weight: 400; margin-left: 6px; }
+.people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 12px; }
+.person-card {
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; padding: 14px 10px 12px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); text-decoration: none;
+  content-visibility: auto; contain-intrinsic-size: 158px 210px;
+}
+.person-card:hover, .dynasty-card:hover { border-color: var(--accent); color: var(--ink); box-shadow: var(--shadow); }
+.person-card .portrait { margin-bottom: 6px; }
+.pc-name { font-weight: 700; font-size: 15.5px; line-height: 1.25; overflow-wrap: anywhere; }
+.person-card:hover .pc-name, .dynasty-card:hover .dc-name { text-decoration: underline; }
+.pc-when { font-size: 12.5px; color: var(--muted); }
+.pc-role { font-size: 13px; line-height: 1.35; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.pc-full { margin-top: auto; padding-top: 6px; font-size: 11.5px; font-weight: 700; color: var(--teal); }
+html.dark .pc-full { color: #7cc2b8; }
+.ev-filters .ev-check { flex-direction: row; align-items: center; gap: 6px; color: var(--ink); font-size: 14px; padding-bottom: 9px; }
+.ev-filters .ev-check input { width: 18px; height: 18px; margin: 0; }
+.person-head { display: flex; gap: 22px; align-items: center; margin: 10px 0 8px; }
+.person-head figure { margin: 0; flex: none; width: 136px; text-align: center; }
+.person-head figcaption { font-size: 11px; line-height: 1.3; color: var(--muted); margin-top: 4px; }
+.person-head .kicker { margin: 0; }
+.person-head .span { margin-bottom: 4px; }
+.person-head .one-line { margin-bottom: 0; }
+.dyn-chip { font-weight: 700; color: var(--accent-ink); background: var(--accent-soft); border-color: transparent; }
+.chip-btn.strong { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+html.dark .chip-btn.strong, html.dark .primary-btn, html.dark .small-btn, html.dark .pager-num.current { color: #1b1814; }
+html.dark .chip { background: var(--card); }
+html.dark .date-chip, html.dark .dyn-chip { background: var(--accent-soft); }
+.people-strip { list-style: none; padding: 0; margin: 4px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
+.people-strip a { box-sizing: border-box; display: flex; align-items: center; gap: 10px; padding: 6px 10px 6px 6px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1.25; height: 100%; }
+.people-strip a:hover { border-color: var(--accent); color: var(--accent-ink); }
+.dynasty-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+.dynasty-card { display: flex; gap: 14px; align-items: center; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); text-decoration: none; }
+.dc-text { display: flex; flex-direction: column; min-width: 0; }
+.dc-kind { font-size: 11.5px; font-weight: 700; color: var(--accent-ink); }
+.dc-name { font-family: var(--font-serif); font-size: 18px; font-weight: 700; line-height: 1.2; }
+.dc-when { font-size: 13px; color: var(--muted); }
+.dc-tag { font-size: 14px; line-height: 1.4; color: var(--ink-2); margin-top: 2px; }
+.ruler-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; }
+.ruler-list li > a, .ruler-list .rl-plain { display: flex; gap: 10px; align-items: center; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); text-decoration: none; height: 100%; }
+.ruler-list li > a:hover { border-color: var(--accent); }
+.ruler-list .rl-plain { background: none; border-style: dashed; }
+.no-portrait { width: 46px; height: 46px; flex: none; border-radius: 50%; border: 1px dashed var(--line); }
+.rl-text { display: flex; flex-direction: column; line-height: 1.3; min-width: 0; }
+.rl-name { font-weight: 700; font-size: 15px; }
+.ruler-list a .rl-name { color: var(--accent-ink); }
+.rl-when { font-size: 12.5px; color: var(--muted); }
+.rl-note { font-size: 13.5px; color: var(--ink-2); }
+html.layout-mobile .people-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+html.layout-mobile .person-card { padding: 12px 6px 10px; }
+html.layout-mobile .portrait:not(.small):not(.large) { width: 74px; height: 74px; }
+html.layout-mobile .dynasty-grid, html.layout-mobile .ruler-list, html.layout-mobile .people-strip { grid-template-columns: 1fr; }
+html.layout-mobile .person-head { gap: 14px; align-items: flex-start; }
+html.layout-mobile .person-head figure { width: 92px; }
+html.layout-mobile .portrait.large { width: 92px; height: 92px; }
+html.layout-mobile .ev-filters label { max-width: 100%; flex: 1 1 100%; }
+html.layout-mobile .ev-filters label.ev-check { flex: 1 1 auto; }
+html.layout-mobile .ev-filters select { max-width: 100%; width: 100%; }
+html.layout-desktop .people-page .ev-filters select, html.layout-desktop .dynasty-page .ev-filters select { max-width: 270px; }
+
+/* Seven tabs: smaller labels on phones, tighter menu on narrow desktop windows. */
+html.layout-mobile .bottomnav a { min-width: 0; padding: 0 1px; font-size: 10.5px; }
+html.layout-mobile .bottomnav span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.3; }
+html.layout-mobile:not([lang="en"]) .bottomnav a { font-size: 9.5px; }
+.topnav a { white-space: nowrap; }
+@media (max-width: 1500px) {
+  html.layout-desktop:not(.force-wide) .topnav a { padding: 8px 9px; font-size: 15px; }
+  html.layout-desktop:not(.force-wide) .topbar { gap: 12px; }
+  html.layout-desktop:not(.force-wide) .draft-badge { display: none; }
+}
+@media (max-width: 1320px) {
+  html.layout-desktop:not(.force-wide) .topbar .tool-label { display: none; }
+}
+@media (max-width: 1180px) {
+  html.layout-desktop:not(.force-wide) .topnav a { padding: 8px 7px; font-size: 14px; }
+}
+/* Longer words in some languages: layout.js adds these classes step by step until the bar fits. */
+html.layout-desktop .brand, html.layout-desktop .topnav, html.layout-desktop .topbar-tools { flex: none; }
+.topbar.fit-sub .brand-sub, .topbar.fit-tools .tool-label, .topbar.fit-brand .brand-text { display: none; }
+html.layout-desktop .topbar.fit-menu { gap: 10px; }
+html.layout-desktop .topbar.fit-menu .topnav { gap: 2px; }
+html.layout-desktop .topbar.fit-menu .topnav a { padding: 8px 6px; font-size: 14px; }
+.topnav .nav-short, .topbar.fit-short .nav-long { display: none; }
+.topbar.fit-short .topnav .nav-short { display: inline; }
+html.layout-desktop .topbar.fit-small .topnav { gap: 0; }
+html.layout-desktop .topbar.fit-small .topnav a { padding: 8px 4px; font-size: 12.5px; }
+
+/* Long words in Tamil and Malayalam must not push cards past the edge of a phone screen. */
+.person-card, .dynasty-card { min-width: 0; overflow-wrap: anywhere; }

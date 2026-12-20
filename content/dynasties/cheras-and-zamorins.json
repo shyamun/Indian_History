@@ -1,0 +1,150 @@
+{
+ "id": "cheras-and-zamorins",
+ "kind": "dynasty",
+ "name": "The Perumals and Zamorins of Kerala",
+ "names": {
+  "hi": "केरल के पेरुमाल और सामूतिरि",
+  "kn": "ಕೇರಳದ ಪೆರುಮಾಳರು ಮತ್ತು ಸಾಮೂತಿರಿಗಳು",
+  "ta": "கேரளத்தின் பெருமாள்களும் சாமூத்திரிகளும்",
+  "te": "కేరళ పెరుమాళ్లు, జామోరిన్లు",
+  "ml": "കേരളത്തിലെ പെരുമാക്കന്മാരും സാമൂതിരിമാരും"
+ },
+ "from": 800,
+ "to": 1766,
+ "approx": true,
+ "tagline": "Pepper, monsoon and an open port: kings of the Malabar coast",
+ "taglineTr": {
+  "hi": "काली मिर्च, मानसून और खुला बंदरगाह: मालाबार तट के राजा",
+  "kn": "ಮೆಣಸು, ಮುಂಗಾರು, ತೆರೆದ ಬಂದರು: ಮಲಬಾರ್ ಕರಾವಳಿಯ ಅರಸರು",
+  "ta": "மிளகு, பருவக்காற்று, திறந்த துறைமுகம்: மலபார் கரையின் மன்னர்கள்",
+  "te": "మిరియాలు, రుతుపవనాలు, తెరిచిన ఓడరేవు: మలబార్ తీర రాజులు",
+  "ml": "കുരുമുളകും കാലവർഷവും തുറന്ന തുറമുഖവും: മലബാർ തീരത്തെ രാജാക്കന്മാർ"
+ },
+ "regions": [
+  "south"
+ ],
+ "place": "calicut",
+ "emblem": "conch",
+ "rows": [
+  "Cheras of Mahodayapuram",
+  "Zamorins of Calicut"
+ ],
+ "focus": {
+  "year": 1480,
+  "zoom": 6.0
+ },
+ "summary": "Behind a wall of mountains Kerala lived with its face to the sea. Its kings were weak on land: temples, Brahmin settlements and local lords held the soil. They grew rich by giving every merchant safety, whether Christian, Jew, Muslim, Hindu or Chinese.",
+ "story": [
+  {
+   "heading": "The Perumals",
+   "when": "c. 800–1124",
+   "text": [
+    "From Mahodayapuram, near today's Kodungallur, kings of the [[dynasty:tamil-kings|Chera]] line ruled Kerala together with a council of Brahmin settlements. Copper plates of 849 give a Christian leader at Kollam the right to weigh and to use lamps and elephants; others, of about 1000, give a Jewish leader seventy-two privileges for as long as the world and the moon exist. Both families of plates are still kept. In these centuries Tamil spoken west of the hills slowly became Malayalam, and Kerala began to count its own era, from 825.",
+    "A hundred years' war with the [[dynasty:cholas|Cholas]] ended the kingdom. Legend says the last Perumal gave his land away piece by piece to his nobles, became a Muslim and sailed to Mecca."
+   ]
+  },
+  {
+   "heading": "The lord of the sea",
+   "when": "c. 1200–1498",
+   "text": [
+    "A small chief from inland, who got nothing, says the story, but a sword and \"a place where a cock crows\", took the coast at Calicut. He became the Samoothiri, the Zamorin. Ibn Battuta counted thirteen Chinese junks in the harbour in 1342. If a ship was wrecked elsewhere, the king took the goods; at Calicut they stayed the owner's. Pepper, ginger and cardamom went to Cairo and Venice.",
+    "Every twelve years, at the Mamankam fair on the sandbanks of Tirunavaya, the Zamorin stood on a platform while young men of a rival house, sworn to avenge their lord, tried to cut through thousands of guards to reach him."
+   ]
+  },
+  {
+   "heading": "Cannon",
+   "when": "1498–1766",
+   "text": [
+    "[[event:vasco-da-gama-at-calicut|Vasco da Gama]] wanted the Muslims sent away. The Zamorin refused, and Calicut was shelled. For a century his admirals, the Kunjali Marakkars, fought the Portuguese with small fast boats. The last of them became too proud, the Zamorin joined the enemy against him, and he was beheaded at Goa in 1600. When [[person:hyder-ali|Hyder Ali]] came in 1766 the Zamorin set fire to his palace and died in it."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kerala's mix of old churches, synagogues, mosques and temples in one street is the harvest of this open coast. A circle of mathematicians on the Nila river, from Madhava to [[person:nilakantha-somayaji|Nilakantha]], found series for pi two centuries before Europe."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates, temple inscriptions, Ibn Battuta, Chinese and Portuguese reports."
+  },
+  {
+   "label": "tradition",
+   "text": "The last Perumal's journey to Mecca."
+  },
+  {
+   "label": "debated",
+   "text": "How much power the Perumals really had."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Kulasekhara Varman",
+   "when": "early 9th century",
+   "note": "King and, by tradition, the saint and poet Kulasekhara Alvar"
+  },
+  {
+   "name": "Sthanu Ravi",
+   "when": "c. 844–870",
+   "note": "Rights for Christian merchants at Kollam"
+  },
+  {
+   "name": "Bhaskara Ravi",
+   "when": "c. 962–1021",
+   "note": "Rights for the Jewish merchant Joseph Rabban"
+  },
+  {
+   "name": "Rama Kulasekhara",
+   "when": "to c. 1124",
+   "note": "Last of the Perumals"
+  },
+  {
+   "name": "Manavikrama",
+   "when": "1498",
+   "note": "The Zamorin who received Vasco da Gama"
+  },
+  {
+   "name": "Manaveda",
+   "when": "17th century",
+   "note": "Poet of Krishnattam"
+  }
+ ],
+ "members": [
+  "vasco-da-gama",
+  "nilakantha-somayaji",
+  "hyder-ali"
+ ],
+ "events": [
+  "vasco-da-gama-at-calicut"
+ ],
+ "chapters": [
+  "ch05",
+  "ch06",
+  "ch07",
+  "ch08",
+  "ch09"
+ ],
+ "related": [
+  "tamil-kings",
+  "cholas",
+  "european-companies",
+  "travancore",
+  "mysore"
+ ],
+ "sources": [
+  {
+   "title": "Zamorin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zamorin",
+   "unverified": true
+  },
+  {
+   "title": "M. G. S. Narayanan, Perumals of Kerala (privately published, 1996; CosmoBooks, 2013)",
+   "url": "https://openlibrary.org/search?q=Perumals+of+Kerala+Narayanan",
+   "unverified": true
+  },
+  {
+   "title": "A. Sreedhara Menon, A Survey of Kerala History (Sahitya Pravarthaka, 1967)",
+   "url": "https://openlibrary.org/search?q=A+Survey+of+Kerala+History+Sreedhara+Menon",
+   "unverified": true
+  }
+ ]
+}
