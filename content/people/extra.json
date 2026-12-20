@@ -1,1751 +1,369 @@
 {
  "_note": "Hand-written additions for single people, used by tools/build_people.py. Keys are person ids. kind: ruler, queen, warrior, saint, monk, poet, scholar, traveller, leader, fighter, reformer, official, merchant, artist or person (decides the drawn portrait and the filter). f: 1 for a woman (portrait). y: a year in which the person was active. also / alsoTr: other names to turn into links, either a name or [name, first year, last year] when the short name is only clear in a certain period. nolink: 1 to never link the name by itself. nopage: 1 for a private person who should have no page.",
  "people": {
-  "a-p-j-abdul-kalam": {
-   "also": [
-    "Abdul Kalam"
-   ]
-  },
-  "abdur-razzaq": {
-   "kind": "traveller"
-  },
-  "abul-kalam-azad": {
-   "also": [
-    "Abul Kalam Azad"
-   ]
-  },
-  "adar-poonawalla": {
-   "kind": "merchant",
-   "y": 2020
-  },
-  "afonso-de-albuquerque": {
-   "kind": "warrior"
-  },
-  "agathokleia": {
-   "f": 1
-  },
-  "agnimitra": {
-   "kind": "ruler"
-  },
-  "ahilyabai-holkar": {
-   "kind": "queen",
-   "f": 1,
-   "also": [
-    "Ahilyabai"
-   ]
-  },
-  "ajit-singh": {
-   "kind": "fighter"
-  },
-  "akka-mahadevi": {
-   "kind": "saint",
-   "y": 1160,
-   "f": 1
-  },
-  "akkamma-cheriyan": {
-   "f": 1
-  },
-  "alauddin-khalji": {
-   "also": [
-    [
-     "Alauddin",
-     1290,
-     1320
-    ]
-   ]
-  },
-  "alla": {
-   "nolink": 1
-  },
-  "alluri-sitarama-raju": {
-   "kind": "fighter"
-  },
-  "amartya-sen": {
-   "y": 1981
-  },
-  "amit-shah": {
-   "kind": "leader",
-   "y": 2014
-  },
-  "ananda": {
-   "kind": "monk"
-  },
-  "anasuya-sarabhai": {
-   "f": 1
-  },
-  "andal": {
-   "kind": "saint",
-   "f": 1
-  },
-  "anna-hazare": {
-   "kind": "reformer",
-   "y": 2011
-  },
-  "annie-besant": {
-   "f": 1,
-   "y": 1916
-  },
-  "anura-kumara-dissanayake": {
-   "kind": "leader",
-   "y": 2024
-  },
-  "appar": {
-   "kind": "saint"
-  },
-  "arun-jaitley": {
-   "kind": "leader",
-   "y": 2016
-  },
-  "aruna-asaf-ali": {
-   "f": 1
-  },
-  "aruna-roy": {
-   "kind": "reformer",
-   "y": 2005,
-   "f": 1
-  },
-  "asha-devi": {
-   "nopage": 1
-  },
-  "ashfaqulla-khan": {
-   "kind": "fighter"
-  },
-  "ashvaghosha": {
-   "y": 130
-  },
-  "atal-bihari-vajpayee": {
-   "also": [
-    "Vajpayee"
-   ]
-  },
-  "atan-burhagohain": {
-   "kind": "official"
-  },
-  "atisha-dipankara-shrijnana": {
-   "kind": "monk"
-  },
-  "aurangzeb": {
-   "kind": "ruler"
-  },
-  "aurobindo-ghose": {
-   "kind": "saint",
-   "also": [
-    "Sri Aurobindo",
-    [
-     "Aurobindo",
-     1893,
-     1950
-    ]
-   ]
-  },
-  "ayyankali": {
-   "kind": "reformer",
-   "y": 1893
-  },
-  "b-n-rau": {
-   "kind": "official"
-  },
-  "b-n-srikrishna": {
-   "kind": "official",
-   "y": 1992
-  },
-  "b-p-mandal": {
-   "kind": "leader",
-   "y": 1980
-  },
-  "b-r-ambedkar": {
-   "also": [
-    "Ambedkar",
-    "B. R. Ambedkar",
-    "Bhimrao Ambedkar"
-   ],
-   "alsoTr": {
-    "hi": [
-     "अंबेडकर",
-     "आंबेडकर",
-     "अम्बेडकर",
-     "आम्बेडकर"
-    ],
-    "kn": [
-     "ಅಂಬೇಡ್ಕರ್"
-    ],
-    "ta": [
-     "அம்பேத்கர்"
-    ],
-    "te": [
-     "అంబేద్కర్"
-    ],
-    "ml": [
-     "അംബേദ്കർ",
-     "അംബേദ്‌കർ"
-    ]
-   }
-  },
-  "b-santosh-babu": {
-   "kind": "warrior",
-   "y": 2020
-  },
-  "baba-farid": {
-   "kind": "saint"
-  },
-  "baba-ram-singh": {
-   "kind": "saint"
-  },
-  "baba-ramchandra": {
-   "kind": "fighter"
-  },
-  "babur": {
-   "kind": "ruler"
-  },
-  "bagha-jatin": {
-   "kind": "fighter"
-  },
-  "bahadur-shah-zafar": {
-   "kind": "ruler",
-   "also": [
-    "Bahadur Shah II"
-   ]
-  },
-  "bairam-khan": {
-   "kind": "warrior"
-  },
-  "bal-gangadhar-tilak": {
-   "also": [
-    "Lokmanya Tilak",
-    [
-     "Tilak",
-     1885,
-     1930
-    ]
-   ],
-   "alsoTr": {
-    "hi": [
-     [
-      "तिलक",
-      1885,
-      1925
-     ]
-    ],
-    "kn": [
-     [
-      "ತಿಲಕ್",
-      1885,
-      1925
-     ],
-     [
-      "ತಿಲಕರು",
-      1885,
-      1925
-     ]
-    ],
-    "ta": [
-     [
-      "திலகர்",
-      1885,
-      1925
-     ]
-    ],
-    "te": [
-     [
-      "తిలక్",
-      1885,
-      1925
-     ]
-    ],
-    "ml": [
-     [
-      "തിലകൻ",
-      1885,
-      1925
-     ],
-     [
-      "തിലക്",
-      1885,
-      1925
-     ]
-    ]
-   }
-  },
-  "bala": {
-   "nolink": 1
-  },
-  "balendra-shah": {
-   "kind": "leader",
-   "y": 2026
-  },
-  "banda-singh-bahadur": {
-   "kind": "warrior"
-  },
-  "barindra-kumar-ghose": {
-   "kind": "fighter"
-  },
-  "barkatullah": {
-   "kind": "fighter"
-  },
-  "basavanna": {
-   "kind": "saint"
-  },
-  "begum-hazrat-mahal": {
-   "kind": "queen",
-   "f": 1,
-   "also": [
-    "Hazrat Mahal"
-   ]
-  },
-  "bhagwati-charan-vohra": {
-   "kind": "fighter"
-  },
-  "bhaskara-ii": {
-   "kind": "scholar"
-  },
-  "bhava-brihaspati": {
-   "kind": "saint"
-  },
-  "bhikaiji-cama": {
-   "f": 1
-  },
-  "bhogeswari-phukanani": {
-   "f": 1
-  },
-  "bhoja": {
-   "kind": "ruler"
-  },
-  "bidya-devi-bhandari": {
-   "kind": "leader",
-   "y": 2015,
-   "f": 1
-  },
-  "bilkis-bano": {
-   "nopage": 1
-  },
-  "bilkis-dadi": {
-   "kind": "person",
-   "y": 2019,
-   "f": 1
-  },
-  "bina-das": {
-   "f": 1
-  },
-  "birsa-munda": {
-   "kind": "fighter"
-  },
-  "c-n-annadurai": {
-   "kind": "leader",
-   "y": 1967
-  },
-  "c-rajagopalachari": {
-   "also": [
-    "Rajagopalachari",
-    "Rajaji"
-   ]
-  },
-  "c-v-raman": {
-   "kind": "scholar"
-  },
-  "chaitanya": {
-   "kind": "saint"
-  },
-  "chakali-ilamma": {
-   "f": 1
-  },
-  "chanakya": {
-   "kind": "scholar"
-  },
-  "chand-bibi": {
-   "f": 1
-  },
-  "chandragupta-maurya": {
-   "kind": "ruler",
-   "also": [
-    [
-     "Chandragupta",
-     -340,
-     -250
-    ]
-   ]
-  },
-  "chandrashekhar-azad": {
-   "kind": "fighter"
-  },
-  "charu-majumdar": {
-   "kind": "leader",
-   "y": 1967
-  },
-  "chavundaraya": {
-   "kind": "official"
-  },
-  "chittaranjan-das": {
-   "also": [
-    "C. R. Das"
-   ]
-  },
-  "chittu-pandey": {
-   "kind": "fighter"
-  },
-  "chokhamela": {
-   "kind": "saint"
-  },
-  "cynthia-farrar": {
-   "kind": "reformer",
-   "f": 1
-  },
-  "cyrus-ii": {
-   "kind": "ruler"
-  },
-  "dadabhai-naoroji": {
-   "kind": "leader"
-  },
-  "dakshayani-velayudhan": {
-   "kind": "leader",
-   "f": 1,
-   "y": 1946
-  },
-  "daozheng": {
-   "kind": "monk"
-  },
-  "dara-shikoh": {
-   "kind": "scholar",
-   "y": 1657
-  },
-  "dayananda-saraswati": {
-   "kind": "saint",
-   "y": 1875
-  },
-  "deendayal-upadhyaya": {
-   "kind": "leader"
-  },
-  "devi-of-vidisha": {
-   "kind": "queen",
-   "f": 1
-  },
-  "didda": {
-   "kind": "queen",
-   "f": 1
-  },
-  "domingo-paes": {
-   "kind": "traveller"
-  },
-  "droupadi-murmu": {
-   "kind": "leader",
-   "y": 2022,
-   "f": 1
-  },
-  "durgabai-deshmukh": {
-   "f": 1
-  },
-  "durgawati-devi": {
-   "f": 1
-  },
-  "e-m-s-namboodiripad": {
-   "kind": "leader"
-  },
-  "e-v-ramasamy": {
-   "also": [
-    [
-     "Periyar",
-     1915,
-     1980
-    ],
-    "E. V. Ramasamy"
-   ]
-  },
-  "elizabeth-i": {
-   "f": 1
-  },
-  "father-giuseppe-of-rovato": {
-   "kind": "traveller"
-  },
-  "fatima-sheikh": {
-   "kind": "reformer",
-   "f": 1
-  },
-  "gaddar": {
-   "kind": "artist",
-   "y": 2014
-  },
-  "gangadevi": {
-   "kind": "poet",
-   "f": 1
-  },
-  "gautami-balashri": {
-   "f": 1
-  },
-  "geeta-mukherjee": {
-   "kind": "leader",
-   "y": 1996,
-   "f": 1
-  },
-  "godavari-parulekar": {
-   "f": 1
-  },
-  "gopal-krishna-gokhale": {
-   "also": [
-    [
-     "Gokhale",
-     1885,
-     1925
-    ]
-   ]
-  },
-  "govindaraja": {
-   "kind": "warrior"
-  },
-  "gowri-lakshmi-bayi": {
-   "kind": "queen",
-   "f": 1
-  },
-  "gowri-parvati-bayi": {
-   "kind": "queen",
-   "f": 1
-  },
-  "gulbadan-begum": {
-   "kind": "queen",
-   "f": 1
-  },
-  "gundadhur": {
-   "kind": "fighter"
-  },
-  "guru-arjan": {
-   "kind": "saint"
-  },
-  "guru-hargobind": {
-   "kind": "saint"
-  },
-  "guru-nanak": {
-   "kind": "saint"
-  },
-  "h-s-phoolka": {
-   "kind": "official",
-   "y": 1984
-  },
-  "haipou-jadonang": {
-   "kind": "fighter"
-  },
-  "harihara-and-bukka": {
-   "kind": "ruler"
-  },
-  "hemant-karkare": {
-   "kind": "official",
-   "y": 2008
-  },
-  "henry-lawrence": {
-   "kind": "official"
-  },
-  "huijing": {
-   "kind": "monk"
-  },
-  "huili": {
-   "kind": "monk"
-  },
-  "humayun": {
-   "kind": "ruler"
-  },
-  "hyder-ali": {
-   "also": [
-    "Haidar Ali",
-    [
-     "Hyder",
-     1755,
-     1785
-    ]
-   ]
-  },
-  "ibn-battuta": {
-   "kind": "traveller"
-  },
-  "indira-gandhi": {
-   "f": 1,
-   "also": [
-    [
-     "Indira",
-     1955,
-     1995
-    ]
-   ]
-  },
-  "ishwar-chandra-vidyasagar": {
-   "kind": "reformer",
-   "y": 1856
-  },
-  "j-jayalalithaa": {
-   "kind": "leader",
-   "f": 1
-  },
-  "j-radhakrishnan": {
-   "kind": "official",
-   "y": 2004
-  },
-  "jagadish-chandra-bose": {
-   "kind": "scholar"
-  },
-  "jahangir": {
-   "y": 1605
-  },
-  "jai-singh-ii": {
-   "kind": "ruler"
-  },
-  "jaipal-singh-munda": {
-   "kind": "leader",
-   "y": 1946
-  },
-  "jaisiah": {
-   "kind": "ruler"
-  },
-  "jamal-ud-din-yaqut": {
-   "kind": "official"
-  },
-  "jarnail-singh-bhindranwale": {
-   "kind": "leader",
-   "y": 1984
-  },
-  "jawaharlal-nehru": {
-   "also": [
-    "Jawaharlal Nehru",
-    [
-     "Nehru",
-     1915,
-     1975
-    ]
-   ],
-   "alsoTr": {
-    "hi": [
-     [
-      "नेहरू",
-      1915,
-      1975
-     ]
-    ],
-    "kn": [
-     [
-      "ನೆಹರೂ",
-      1915,
-      1975
-     ],
-     [
-      "ನೆಹರು",
-      1915,
-      1975
-     ]
-    ],
-    "ta": [
-     [
-      "நேரு",
-      1915,
-      1975
-     ]
-    ],
-    "te": [
-     [
-      "నెహ్రూ",
-      1915,
-      1975
-     ]
-    ],
-    "ml": [
-     [
-      "നെഹ്റു",
-      1915,
-      1975
-     ],
-     [
-      "നെഹ്‌റു",
-      1915,
-      1975
-     ]
-    ]
-   }
-  },
-  "jayaprakash-narayan": {
-   "also": [
-    "Jayaprakash"
-   ]
-  },
-  "jhala-man": {
-   "kind": "warrior"
-  },
-  "jhalkari-bai": {
-   "kind": "fighter",
-   "f": 1
-  },
-  "jijabai": {
-   "kind": "queen",
-   "f": 1
-  },
-  "jnaneshwar": {
-   "kind": "saint"
-  },
-  "john-marshall": {
-   "kind": "scholar"
-  },
-  "joseph-francois-dupleix": {
-   "kind": "official"
-  },
-  "jyoti-basu": {
-   "kind": "leader"
-  },
-  "jyotirao-phule": {
-   "also": [
-    "Jotirao Phule",
-    "Jyotiba Phule",
-    [
-     "Phule",
-     1845,
-     1895
-    ]
-   ]
-  },
-  "k-b-hedgewar": {
-   "kind": "leader"
-  },
-  "k-jayashankar": {
-   "kind": "scholar",
-   "y": 1969
-  },
-  "k-k-shailaja": {
-   "kind": "leader",
-   "y": 2020,
-   "f": 1
-  },
-  "k-r-narayanan": {
-   "kind": "leader",
-   "y": 1997
-  },
-  "kabir": {
-   "kind": "saint"
-  },
-  "kalhana": {
-   "kind": "scholar",
-   "y": 1148
-  },
-  "kalidasa": {
-   "y": 400
-  },
-  "kalpana-datta": {
-   "f": 1
-  },
-  "kalpana-kalahasti": {
-   "kind": "scholar",
-   "y": 2023,
-   "f": 1
-  },
-  "kamala-nehru": {
-   "f": 1
-  },
-  "kamaladevi-chattopadhyay": {
-   "f": 1
-  },
-  "kamran-mirza": {
-   "kind": "ruler"
-  },
-  "kanaklata-barua": {
-   "f": 1
-  },
-  "kandukuri-veeresalingam": {
-   "kind": "reformer",
-   "y": 1881
-  },
-  "kanshi-ram": {
-   "kind": "leader",
-   "y": 1984
-  },
-  "karaikkal-ammaiyar": {
-   "kind": "saint",
-   "f": 1
-  },
-  "karikala-chola": {
-   "y": 150
-  },
-  "karkaraja": {
-   "kind": "ruler"
-  },
-  "karuvaki": {
-   "f": 1
-  },
-  "kasturba-gandhi": {
-   "f": 1
-  },
-  "khan-abdul-ghaffar-khan": {
-   "also": [
-    "Abdul Ghaffar Khan",
-    "Badshah Khan"
-   ]
-  },
-  "kharavela-s-chief-queen": {
-   "kind": "queen",
-   "f": 1
-  },
-  "khizr-khan": {
-   "kind": "ruler"
-  },
-  "khizr-khan-sayyid": {
-   "kind": "ruler"
-  },
-  "komaram-bheem": {
-   "kind": "fighter"
-  },
-  "kondapalli-seetharamaiah": {
-   "kind": "leader",
-   "y": 1980
-  },
-  "krishnadevaraya": {
-   "kind": "ruler",
-   "y": 1509,
-   "also": [
-    "Krishnadeva Raya"
-   ]
-  },
-  "kumaradevi": {
-   "f": 1
-  },
-  "kumaraghosha": {
-   "kind": "monk"
-  },
-  "kunala": {
-   "kind": "ruler"
-  },
-  "kundavai": {
-   "f": 1
-  },
-  "lakshmi-sahgal": {
-   "kind": "fighter",
-   "f": 1
-  },
-  "lal-bahadur-shastri": {
-   "kind": "leader",
-   "y": 1964
-  },
-  "lal-singh": {
-   "kind": "official"
-  },
-  "lala-lajpat-rai": {
-   "also": [
-    "Lajpat Rai"
-   ]
-  },
-  "laxman-naik": {
-   "kind": "fighter"
-  },
-  "liaquat-ali-khan": {
-   "kind": "leader"
-  },
-  "lokamahadevi": {
-   "f": 1
-  },
-  "lord-chelmsford": {
-   "kind": "official"
-  },
-  "lord-cornwallis": {
-   "kind": "official"
-  },
-  "lord-dalhousie": {
-   "kind": "official",
-   "also": [
-    [
-     "Dalhousie",
-     1845,
-     1862
-    ]
-   ]
-  },
-  "lord-ellenborough": {
-   "kind": "official"
-  },
-  "lord-hastings": {
-   "kind": "official"
-  },
-  "lord-lytton": {
-   "kind": "official"
-  },
-  "lord-ripon": {
-   "kind": "official"
-  },
-  "lord-william-bentinck": {
-   "kind": "official"
-  },
-  "m-k-stalin": {
-   "kind": "leader"
-  },
-  "m-karunanidhi": {
-   "kind": "leader",
-   "y": 1971
-  },
-  "m-s-golwalkar": {
-   "kind": "leader"
-  },
-  "m-s-swaminathan": {
-   "kind": "scholar",
-   "y": 1966
-  },
-  "madari-pasi": {
-   "kind": "fighter"
-  },
-  "madhava-of-sangamagrama": {
-   "kind": "scholar"
-  },
-  "mahapajapati-gotami": {
-   "f": 1
-  },
-  "maharani-jind-kaur": {
-   "kind": "queen",
-   "f": 1
-  },
-  "mahatma-gandhi": {
-   "y": 1915,
-   "also": [
-    "Mahatma Gandhi",
-    "Mohandas Karamchand Gandhi",
-    "Mohandas Gandhi",
-    "M. K. Gandhi",
-    [
-     "Gandhi",
-     1890,
-     1950
-    ]
-   ],
-   "alsoTr": {
-    "hi": [
-     [
-      "गांधीजी",
-      1890,
-      1950
-     ],
-     [
-      "गाँधीजी",
-      1890,
-      1950
-     ],
-     [
-      "गांधी",
-      1890,
-      1946
-     ],
-     [
-      "गाँधी",
-      1890,
-      1946
-     ]
-    ],
-    "kn": [
-     [
-      "ಗಾಂಧೀಜಿ",
-      1890,
-      1950
-     ],
-     [
-      "ಗಾಂಧಿ",
-      1890,
-      1946
-     ]
-    ],
-    "ta": [
-     [
-      "காந்தி",
-      1890,
-      1946
-     ]
-    ],
-    "te": [
-     [
-      "గాంధీ",
-      1890,
-      1946
-     ]
-    ],
-    "ml": [
-     [
-      "ഗാന്ധി",
-      1890,
-      1946
-     ]
-    ]
-   }
-  },
-  "mahavira": {
-   "kind": "saint"
-  },
-  "mahbouba-seraj": {
-   "kind": "reformer",
-   "y": 2021,
-   "f": 1
-  },
-  "mahendra-pratap": {
-   "kind": "fighter"
-  },
-  "mahinda": {
-   "also": [
-    [
-     "Mahinda",
-     -260,
-     -180
-    ]
-   ]
-  },
-  "mahmud-gawan": {
-   "kind": "official"
-  },
-  "mahmud-of-ghazni": {
-   "also": [
-    [
-     "Mahmud",
-     990,
-     1035
-    ]
-   ]
-  },
-  "makkhali-gosala": {
-   "kind": "saint"
-  },
-  "malik-ambar": {
-   "kind": "warrior"
-  },
-  "manmohan-singh": {
-   "kind": "leader"
-  },
-  "marco-polo": {
-   "kind": "traveller"
-  },
-  "mata-sahib-kaur": {
-   "f": 1
-  },
-  "matangini-hazra": {
-   "f": 1
-  },
-  "mayawati": {
-   "kind": "leader",
-   "f": 1,
-   "y": 1995
-  },
-  "minhaj-us-siraj": {
-   "also": [
-    "Minhaj-i Siraj Juzjani"
-   ]
-  },
-  "mir-jafar": {
-   "kind": "ruler"
-  },
-  "mirabai": {
-   "kind": "saint",
-   "y": 1530,
-   "f": 1
-  },
-  "mirwaiz-maulvi-farooq": {
-   "kind": "saint",
-   "y": 1990
-  },
-  "mridula-sarabhai": {
-   "f": 1
-  },
-  "muhammad-adil-shah-sur": {
-   "kind": "ruler"
-  },
-  "muhammad-ali-jinnah": {
-   "also": [
-    "Jinnah"
-   ],
-   "alsoTr": {
-    "hi": [
-     "जिन्ना"
-    ],
-    "kn": [
-     "ಜಿನ್ನಾ"
-    ],
-    "ta": [
-     "ஜின்னா"
-    ],
-    "te": [
-     "జిన్నా"
-    ],
-    "ml": [
-     "ജിന്ന"
-    ]
-   }
-  },
-  "muhammad-bin-tughlaq": {
-   "y": 1325
-  },
-  "muhammad-of-ghor": {
-   "also": [
-    "Muhammad Ghori"
-   ]
-  },
-  "muhammad-yunus": {
-   "kind": "leader",
-   "y": 2024
-  },
-  "muin-ud-din-chishti": {
-   "kind": "saint"
-  },
-  "mumtaz-mahal": {
-   "f": 1
-  },
-  "nagarjuna": {
-   "kind": "monk"
-  },
-  "naikidevi": {
-   "f": 1
-  },
-  "namdev": {
-   "kind": "saint"
-  },
-  "nana-patil": {
-   "kind": "fighter"
-  },
-  "narasimhavarman-i": {
-   "also": [
-    "Mamalla",
-    [
-     "Narasimhavarman",
-     625,
-     670
-    ]
-   ]
-  },
-  "narendra-modi": {
-   "kind": "leader",
-   "y": 2014,
-   "also": [
-    [
-     "Modi",
-     2001,
-     2030
-    ]
-   ]
-  },
-  "nathuram-godse": {
-   "kind": "person"
-  },
-  "navdeep-singh": {
-   "nopage": 1
-  },
-  "nawab-khwaja-salimullah": {
-   "kind": "leader"
-  },
-  "nawab-mohsin-ul-mulk": {
-   "kind": "leader"
-  },
-  "nizam-ul-mulk-asaf-jah-i": {
-   "also": [
-    "Nizam-ul-Mulk",
-    "Asaf Jah I"
-   ]
-  },
-  "nizamuddin-auliya": {
-   "kind": "saint"
-  },
-  "nund-rishi": {
-   "kind": "saint"
-  },
-  "nur-jahan": {
-   "kind": "queen",
-   "f": 1
-  },
-  "omar-abdullah": {
-   "kind": "leader",
-   "y": 2019
-  },
-  "p-chidambaram": {
-   "kind": "leader"
-  },
-  "p-theagaraya-chetty": {
-   "kind": "leader"
-  },
-  "p-v-narasimha-rao": {
-   "y": 1991
-  },
-  "p-veeramuthuvel": {
-   "kind": "scholar",
-   "y": 2023
-  },
-  "pandita-ramabai": {
-   "kind": "reformer",
-   "f": 1,
-   "y": 1889
-  },
-  "parakramabahu-i": {
-   "also": [
-    [
-     "Parakramabahu",
-     1140,
-     1190
-    ]
-   ]
-  },
-  "pervez-musharraf": {
-   "kind": "leader"
-  },
-  "pir-pagaro": {
-   "kind": "fighter"
-  },
-  "prabhavatigupta": {
-   "f": 1
-  },
-  "prithviraj-chauhan": {
-   "also": [
-    "Prithviraj III",
-    [
-     "Prithviraj",
-     1165,
-     1200
-    ]
-   ]
-  },
-  "pritilata-waddedar": {
-   "f": 1
-  },
-  "pulakeshin-ii": {
-   "also": [
-    [
-     "Pulakeshin",
-     600,
-     645
-    ]
-   ]
-  },
-  "pushpa-kamal-dahal": {
-   "also": [
-    "Prachanda"
-   ]
-  },
-  "pushyamitra-shunga": {
-   "kind": "ruler"
-  },
-  "queen-victoria": {
-   "kind": "queen",
-   "f": 1
-  },
-  "qutb-ud-din-aibak": {
-   "kind": "ruler"
-  },
-  "r-chidambaram": {
-   "kind": "scholar"
-  },
-  "r-s-bisht": {
-   "y": 1990
-  },
-  "rabindranath-tagore": {
-   "also": [
-    [
-     "Tagore",
-     1880,
-     1945
-    ]
-   ]
-  },
-  "rajaraja-i": {
-   "also": [
-    "Rajaraja Chola",
-    [
-     "Rajaraja",
-     980,
-     1020
-    ]
-   ]
-  },
-  "rajendra-i": {
-   "also": [
-    "Rajendra Chola",
-    [
-     "Rajendra",
-     1010,
-     1050
-    ]
-   ]
-  },
-  "rajkumar-keswani": {
-   "kind": "scholar",
-   "y": 1984
-  },
-  "rajkumar-shukla": {
-   "kind": "fighter"
-  },
-  "rajkumari-amrit-kaur": {
-   "f": 1
-  },
-  "rajyashri": {
-   "f": 1
-  },
-  "ram-mohan-roy": {
-   "y": 1815,
-   "also": [
-    "Rammohan Roy",
-    "Rammohun Roy",
-    "Raja Ram Mohan Roy"
-   ]
-  },
-  "ram-prasad-bismil": {
-   "kind": "fighter"
-  },
-  "rama-devi": {
-   "f": 1
-  },
-  "ramanuja": {
-   "kind": "saint",
-   "y": 1100
-  },
-  "rani-avantibai": {
-   "f": 1
-  },
-  "rani-gaidinliu": {
-   "kind": "fighter",
-   "f": 1
-  },
-  "rani-lakshmibai": {
-   "f": 1,
-   "also": [
-    "Lakshmibai"
-   ]
-  },
-  "rani-mangammal": {
-   "kind": "queen",
-   "f": 1
-  },
-  "rani-meenakshi": {
-   "kind": "queen",
-   "f": 1
-  },
-  "ranjit-singh": {
-   "also": [
-    "Maharaja Ranjit Singh"
-   ]
-  },
-  "ravidas": {
-   "kind": "saint"
-  },
-  "razia-sultan": {
-   "kind": "queen",
-   "f": 1,
-   "also": [
-    "Razia"
-   ]
-  },
-  "richard-wellesley": {
-   "kind": "official"
-  },
-  "robert-clive": {
-   "kind": "official",
-   "also": [
-    [
-     "Clive",
-     1745,
-     1780
-    ]
-   ]
-  },
-  "rudrama-devi": {
-   "kind": "queen",
-   "f": 1
-  },
-  "s-a-dange": {
-   "kind": "leader",
-   "y": 1928
-  },
-  "s-jaishankar": {
-   "kind": "official",
-   "y": 2020
-  },
-  "s-somanath": {
-   "kind": "scholar",
-   "y": 2023
-  },
-  "saadat-khan": {
-   "kind": "ruler"
-  },
-  "sada-kaur": {
-   "kind": "warrior",
-   "f": 1
-  },
-  "sanghamitta": {
-   "f": 1
-  },
-  "sarojini-naidu": {
-   "f": 1
-  },
-  "satyendra-nath-bose": {
-   "kind": "scholar"
-  },
-  "satyendranath-tagore": {
-   "y": 1863
-  },
-  "savitribai-phule": {
-   "f": 1
-  },
-  "scylax-of-caryanda": {
-   "kind": "traveller"
-  },
-  "sethu-lakshmi-bayi": {
-   "kind": "queen",
-   "f": 1
-  },
-  "shah-jahan": {
-   "y": 1628,
-   "kind": "ruler"
-  },
-  "shankardev": {
-   "kind": "saint",
-   "y": 1500
-  },
-  "shanti-and-suniti": {
-   "f": 1
-  },
-  "shayara-bano": {
-   "nopage": 1
-  },
-  "sheikh-hasina": {
-   "kind": "leader",
-   "y": 1996,
-   "f": 1
-  },
-  "sheikh-mujibur-rahman": {
-   "also": [
-    "Mujibur Rahman",
-    [
-     "Mujib",
-     1945,
-     1985
-    ]
-   ]
-  },
-  "sher-shah-suri": {
-   "also": [
-    "Sher Shah"
-   ]
-  },
-  "shilabhadra": {
-   "kind": "monk"
-  },
-  "shivaji": {
-   "kind": "ruler"
-  },
-  "shri-gupta": {
-   "kind": "ruler"
-  },
-  "sir-henry-hardinge": {
-   "kind": "official"
-  },
-  "sir-thomas-smythe": {
-   "kind": "merchant"
-  },
-  "siraj-ud-daulah": {
-   "also": [
-    "Siraj-ud-Daulah",
-    [
-     "Siraj",
-     1750,
-     1765
-    ]
-   ]
-  },
-  "sirimavo-bandaranaike": {
-   "kind": "leader",
-   "f": 1,
-   "y": 1960
-  },
-  "sohan-singh-bhakna": {
-   "kind": "fighter"
-  },
-  "sonam-wangchuk": {
-   "kind": "reformer",
-   "y": 2019
-  },
-  "sonia-gandhi": {
-   "kind": "leader",
-   "y": 2005,
-   "f": 1
-  },
-  "sree-narayana-guru": {
-   "kind": "saint"
-  },
-  "srinivasa-ramanujan": {
-   "kind": "scholar",
-   "y": 1913
-  },
-  "subhas-chandra-bose": {
-   "also": [
-    "Subhas Bose",
-    "Netaji",
-    [
-     "Bose",
-     1928,
-     1950
-    ]
-   ]
-  },
-  "subramania-siva": {
-   "kind": "fighter"
-  },
-  "sucheta-kripalani": {
-   "kind": "leader",
-   "f": 1
-  },
-  "sudan-gurung": {
-   "kind": "leader",
-   "y": 2025
-  },
-  "sukaphaa": {
-   "kind": "ruler"
-  },
-  "surdas": {
-   "kind": "poet"
-  },
-  "surya-sen": {
-   "kind": "fighter"
-  },
-  "sushila-karki": {
-   "kind": "leader",
-   "y": 2025,
-   "f": 1
-  },
-  "swami-shraddhanand": {
-   "kind": "reformer"
-  },
-  "syama-prasad-mookerjee": {
-   "kind": "leader"
-  },
-  "t-m-nair": {
-   "kind": "leader"
-  },
-  "tara-rani-srivastava": {
-   "f": 1
-  },
-  "tarabai": {
-   "kind": "queen",
-   "f": 1
-  },
-  "tatya-tope": {
-   "also": [
-    "Tantia Tope"
-   ]
-  },
-  "the-buddha": {
-   "kind": "saint",
-   "also": [
-    "the Buddha",
-    "Gautama Buddha",
-    "Siddhartha Gautama"
-   ],
-   "alsoTr": {
-    "hi": [
-     "गौतम बुद्ध",
-     "बुद्ध"
-    ],
-    "kn": [
-     "ಗೌತಮ ಬುದ್ಧ",
-     "ಬುದ್ಧ"
-    ],
-    "ta": [
-     "புத்தர்"
-    ],
-    "te": [
-     "గౌతమ బుద్ధుడు",
-     "బుద్ధుడు"
-    ],
-    "ml": [
-     "ബുദ്ധൻ"
-    ]
-   }
-  },
-  "tileswari-barua": {
-   "f": 1
-  },
-  "tilka-manjhi": {
-   "kind": "fighter"
-  },
-  "tilokasundari": {
-   "f": 1
-  },
-  "tipu-sultan": {
-   "y": 1782,
-   "also": [
-    [
-     "Tipu",
-     1765,
-     1830
-    ]
-   ],
-   "alsoTr": {
-    "hi": [
-     [
-      "टीपू",
-      1765,
-      1830
-     ]
-    ],
-    "kn": [
-     [
-      "ಟಿಪ್ಪು",
-      1765,
-      1830
-     ],
-     [
-      "ಟಿಪ್ಪೂ",
-      1765,
-      1830
-     ]
-    ],
-    "ta": [
-     [
-      "திப்பு",
-      1765,
-      1830
-     ]
-    ],
-    "te": [
-     [
-      "టిప్పు",
-      1765,
-      1830
-     ]
-    ],
-    "ml": [
-     [
-      "ടിപ്പു",
-      1765,
-      1830
-     ]
-    ]
-   }
-  },
-  "trailokyamahadevi": {
-   "f": 1
-  },
-  "tukaram": {
-   "kind": "saint"
-  },
-  "tukaram-omble": {
-   "kind": "official",
-   "y": 2008
-  },
-  "tulsidas": {
-   "kind": "poet",
-   "y": 1574
-  },
-  "u-kiang-nangbah": {
-   "kind": "fighter"
-  },
-  "uda-devi": {
-   "f": 1
-  },
-  "usha-mehta": {
-   "kind": "fighter",
-   "f": 1
-  },
-  "v-k-krishna-menon": {
-   "kind": "leader"
-  },
-  "v-o-chidambaram-pillai": {
-   "also": [
-    "V. O. Chidambaram"
-   ]
-  },
-  "v-v-s-aiyar": {
-   "kind": "fighter"
-  },
-  "vallabhbhai-patel": {
-   "kind": "leader",
-   "also": [
-    "Sardar Patel",
-    "Vallabhbhai Patel",
-    [
-     "Patel",
-     1917,
-     1951
-    ]
-   ]
-  },
-  "variyamkunnath-kunjahammed-haji": {
-   "kind": "fighter"
-  },
-  "vasco-da-gama": {
-   "kind": "traveller"
-  },
-  "vasudev-balwant-phadke": {
-   "kind": "fighter"
-  },
-  "velu-nachiyar": {
-   "f": 1,
-   "y": 1780
-  },
-  "velupillai-prabhakaran": {
-   "kind": "warrior"
-  },
-  "vijay": {
-   "also": [
-    [
-     "C. Joseph Vijay",
-     2020,
-     2030
-    ]
-   ]
-  },
-  "vijay-singh-pathik": {
-   "kind": "fighter"
-  },
-  "vijayakumar-gunasekaran": {
-   "nopage": 1
-  },
-  "vikram-sarabhai": {
-   "kind": "scholar",
-   "y": 1962
-  },
-  "vinayak-damodar-savarkar": {
-   "also": [
-    "V. D. Savarkar",
-    [
-     "Savarkar",
-     1900,
-     1970
-    ]
-   ]
-  },
-  "vinoba-bhave": {
-   "kind": "reformer"
-  },
-  "vishwasrao": {
-   "kind": "warrior"
-  },
-  "vivekananda": {
-   "kind": "saint",
-   "y": 1893
-  },
-  "warren-anderson": {
-   "kind": "merchant",
-   "y": 1984
-  },
-  "warren-hastings": {
-   "kind": "official",
-   "y": 1772
-  },
-  "william-hawkins": {
-   "kind": "traveller"
-  },
-  "yasin-malik": {
-   "kind": "fighter",
-   "y": 1990
-  },
-  "zakia-jafri": {
-   "kind": "person",
-   "y": 2002,
-   "f": 1
-  },
-  "rani-durgavati": {
-   "kind": "queen",
-   "f": 1
-  },
-  "khadija-of-the-maldives": {
-   "kind": "queen",
-   "f": 1
-  },
-  "madhav-gadgil": {
-   "kind": "scholar"
-  },
-  "ravi-chopra": {
-   "kind": "scholar"
-  },
-  "saji-cherian": {
-   "kind": "leader"
-  },
-  "amitabh-kant": {
-   "kind": "official"
-  }
+  "a-p-j-abdul-kalam": {"also": ["Abdul Kalam"]},
+  "abdur-razzaq": {"kind": "traveller"},
+  "abul-kalam-azad": {"also": ["Abul Kalam Azad"]},
+  "adar-poonawalla": {"kind": "merchant", "y": 2020},
+  "afonso-de-albuquerque": {"kind": "warrior"},
+  "agathokleia": {"f": 1},
+  "agnimitra": {"kind": "ruler"},
+  "ahilyabai-holkar": {"kind": "queen", "f": 1, "also": ["Ahilyabai"]},
+  "ajit-singh": {"kind": "fighter"},
+  "akka-mahadevi": {"kind": "saint", "y": 1160, "f": 1},
+  "akkamma-cheriyan": {"f": 1},
+  "alauddin-khalji": {"also": [["Alauddin", 1290, 1320]]},
+  "alla": {"nolink": 1},
+  "alluri-sitarama-raju": {"kind": "fighter"},
+  "amartya-sen": {"y": 1981},
+  "amit-shah": {"kind": "leader", "y": 2014},
+  "ananda": {"kind": "monk"},
+  "anasuya-sarabhai": {"f": 1},
+  "andal": {"kind": "saint", "f": 1},
+  "anna-hazare": {"kind": "reformer", "y": 2011},
+  "annie-besant": {"f": 1, "y": 1916},
+  "anura-kumara-dissanayake": {"kind": "leader", "y": 2024},
+  "appar": {"kind": "saint"},
+  "arun-jaitley": {"kind": "leader", "y": 2016},
+  "aruna-asaf-ali": {"f": 1},
+  "aruna-roy": {"kind": "reformer", "y": 2005, "f": 1},
+  "asha-devi": {"nopage": 1},
+  "ashfaqulla-khan": {"kind": "fighter"},
+  "ashvaghosha": {"y": 130},
+  "atal-bihari-vajpayee": {"also": ["Vajpayee"]},
+  "atan-burhagohain": {"kind": "official"},
+  "atisha-dipankara-shrijnana": {"kind": "monk"},
+  "aurangzeb": {"kind": "ruler"},
+  "aurobindo-ghose": {"kind": "saint", "also": ["Sri Aurobindo", ["Aurobindo", 1893, 1950]]},
+  "ayyankali": {"kind": "reformer", "y": 1893},
+  "b-n-rau": {"kind": "official"},
+  "b-n-srikrishna": {"kind": "official", "y": 1992},
+  "b-p-mandal": {"kind": "leader", "y": 1980},
+  "b-r-ambedkar": {"also": ["Ambedkar", "B. R. Ambedkar", "Bhimrao Ambedkar"], "alsoTr": {"hi": ["अंबेडकर", "आंबेडकर", "अम्बेडकर", "आम्बेडकर"], "kn": ["ಅಂಬೇಡ್ಕರ್"], "ta": ["அம்பேத்கர்"], "te": ["అంబేద్కర్"], "ml": ["അംബേദ്കർ", "അംബേദ്‌കർ"]}},
+  "b-santosh-babu": {"kind": "warrior", "y": 2020},
+  "baba-farid": {"kind": "saint"},
+  "baba-ram-singh": {"kind": "saint"},
+  "baba-ramchandra": {"kind": "fighter"},
+  "babur": {"kind": "ruler"},
+  "bagha-jatin": {"kind": "fighter"},
+  "bahadur-shah-zafar": {"kind": "ruler", "also": ["Bahadur Shah II"]},
+  "bairam-khan": {"kind": "warrior"},
+  "bal-gangadhar-tilak": {"also": ["Lokmanya Tilak", ["Tilak", 1885, 1930]], "alsoTr": {"hi": [["तिलक", 1885, 1925]], "kn": [["ತಿಲಕ್", 1885, 1925], ["ತಿಲಕರು", 1885, 1925]], "ta": [["திலகர்", 1885, 1925]], "te": [["తిలక్", 1885, 1925]], "ml": [["തിലകൻ", 1885, 1925], ["തിലക്", 1885, 1925]]}},
+  "bala": {"nolink": 1},
+  "balendra-shah": {"kind": "leader", "y": 2026},
+  "banda-singh-bahadur": {"kind": "warrior"},
+  "barindra-kumar-ghose": {"kind": "fighter"},
+  "barkatullah": {"kind": "fighter"},
+  "basavanna": {"kind": "saint"},
+  "begum-hazrat-mahal": {"kind": "queen", "f": 1, "also": ["Hazrat Mahal"]},
+  "bhagwati-charan-vohra": {"kind": "fighter"},
+  "bhaskara-ii": {"kind": "scholar"},
+  "bhava-brihaspati": {"kind": "saint"},
+  "bhikaiji-cama": {"f": 1},
+  "bhogeswari-phukanani": {"f": 1},
+  "bhoja": {"kind": "ruler"},
+  "bidya-devi-bhandari": {"kind": "leader", "y": 2015, "f": 1},
+  "bilkis-bano": {"nopage": 1},
+  "bilkis-dadi": {"kind": "person", "y": 2019, "f": 1},
+  "bina-das": {"f": 1},
+  "birsa-munda": {"kind": "fighter"},
+  "c-n-annadurai": {"kind": "leader", "y": 1967},
+  "c-rajagopalachari": {"also": ["Rajagopalachari", "Rajaji"]},
+  "c-v-raman": {"kind": "scholar"},
+  "chaitanya": {"kind": "saint"},
+  "chakali-ilamma": {"f": 1},
+  "chanakya": {"kind": "scholar"},
+  "chand-bibi": {"f": 1},
+  "chandragupta-maurya": {"kind": "ruler", "also": [["Chandragupta", -340, -250]]},
+  "chandrashekhar-azad": {"kind": "fighter"},
+  "charu-majumdar": {"kind": "leader", "y": 1967},
+  "chavundaraya": {"kind": "official"},
+  "chittaranjan-das": {"also": ["C. R. Das"]},
+  "chittu-pandey": {"kind": "fighter"},
+  "chokhamela": {"kind": "saint"},
+  "cynthia-farrar": {"kind": "reformer", "f": 1},
+  "cyrus-ii": {"kind": "ruler"},
+  "dadabhai-naoroji": {"kind": "leader"},
+  "dakshayani-velayudhan": {"kind": "leader", "f": 1, "y": 1946},
+  "daozheng": {"kind": "monk"},
+  "dara-shikoh": {"kind": "scholar", "y": 1657},
+  "dayananda-saraswati": {"kind": "saint", "y": 1875},
+  "deendayal-upadhyaya": {"kind": "leader"},
+  "devi-of-vidisha": {"kind": "queen", "f": 1},
+  "didda": {"kind": "queen", "f": 1},
+  "domingo-paes": {"kind": "traveller"},
+  "droupadi-murmu": {"kind": "leader", "y": 2022, "f": 1},
+  "durgabai-deshmukh": {"f": 1},
+  "durgawati-devi": {"f": 1},
+  "e-m-s-namboodiripad": {"kind": "leader"},
+  "e-v-ramasamy": {"also": [["Periyar", 1915, 1980], "E. V. Ramasamy"]},
+  "elizabeth-i": {"f": 1},
+  "father-giuseppe-of-rovato": {"kind": "traveller"},
+  "fatima-sheikh": {"kind": "reformer", "f": 1},
+  "gaddar": {"kind": "artist", "y": 2014},
+  "gangadevi": {"kind": "poet", "f": 1},
+  "gautami-balashri": {"f": 1},
+  "geeta-mukherjee": {"kind": "leader", "y": 1996, "f": 1},
+  "godavari-parulekar": {"f": 1},
+  "gopal-krishna-gokhale": {"also": [["Gokhale", 1885, 1925]]},
+  "govindaraja": {"kind": "warrior"},
+  "gowri-lakshmi-bayi": {"kind": "queen", "f": 1},
+  "gowri-parvati-bayi": {"kind": "queen", "f": 1},
+  "gulbadan-begum": {"kind": "queen", "f": 1},
+  "gundadhur": {"kind": "fighter"},
+  "guru-arjan": {"kind": "saint"},
+  "guru-hargobind": {"kind": "saint"},
+  "guru-nanak": {"kind": "saint"},
+  "h-s-phoolka": {"kind": "official", "y": 1984},
+  "haipou-jadonang": {"kind": "fighter"},
+  "harihara-and-bukka": {"kind": "ruler"},
+  "hemant-karkare": {"kind": "official", "y": 2008},
+  "henry-lawrence": {"kind": "official"},
+  "huijing": {"kind": "monk"},
+  "huili": {"kind": "monk"},
+  "humayun": {"kind": "ruler"},
+  "hyder-ali": {"also": ["Haidar Ali", ["Hyder", 1755, 1785]]},
+  "ibn-battuta": {"kind": "traveller"},
+  "indira-gandhi": {"f": 1, "also": [["Indira", 1955, 1995]]},
+  "ishwar-chandra-vidyasagar": {"kind": "reformer", "y": 1856},
+  "j-jayalalithaa": {"kind": "leader", "f": 1},
+  "j-radhakrishnan": {"kind": "official", "y": 2004},
+  "jagadish-chandra-bose": {"kind": "scholar"},
+  "jahangir": {"y": 1605},
+  "jai-singh-ii": {"kind": "ruler"},
+  "jaipal-singh-munda": {"kind": "leader", "y": 1946},
+  "jaisiah": {"kind": "ruler"},
+  "jamal-ud-din-yaqut": {"kind": "official"},
+  "jarnail-singh-bhindranwale": {"kind": "leader", "y": 1984},
+  "jawaharlal-nehru": {"also": ["Jawaharlal Nehru", ["Nehru", 1915, 1975]], "alsoTr": {"hi": [["नेहरू", 1915, 1975]], "kn": [["ನೆಹರೂ", 1915, 1975], ["ನೆಹರು", 1915, 1975]], "ta": [["நேரு", 1915, 1975]], "te": [["నెహ్రూ", 1915, 1975]], "ml": [["നെഹ്റു", 1915, 1975], ["നെഹ്‌റു", 1915, 1975]]}},
+  "jayaprakash-narayan": {"also": ["Jayaprakash"]},
+  "jhala-man": {"kind": "warrior"},
+  "jhalkari-bai": {"kind": "fighter", "f": 1},
+  "jijabai": {"kind": "queen", "f": 1},
+  "jnaneshwar": {"kind": "saint"},
+  "john-marshall": {"kind": "scholar"},
+  "joseph-francois-dupleix": {"kind": "official"},
+  "jyoti-basu": {"kind": "leader"},
+  "jyotirao-phule": {"also": ["Jotirao Phule", "Jyotiba Phule", ["Phule", 1845, 1895]]},
+  "k-b-hedgewar": {"kind": "leader"},
+  "k-jayashankar": {"kind": "scholar", "y": 1969},
+  "k-k-shailaja": {"kind": "leader", "y": 2020, "f": 1},
+  "k-r-narayanan": {"kind": "leader", "y": 1997},
+  "kabir": {"kind": "saint"},
+  "kalhana": {"kind": "scholar", "y": 1148},
+  "kalidasa": {"y": 400},
+  "kalpana-datta": {"f": 1},
+  "kalpana-kalahasti": {"kind": "scholar", "y": 2023, "f": 1},
+  "kamala-nehru": {"f": 1},
+  "kamaladevi-chattopadhyay": {"f": 1},
+  "kamran-mirza": {"kind": "ruler"},
+  "kanaklata-barua": {"f": 1},
+  "kandukuri-veeresalingam": {"kind": "reformer", "y": 1881},
+  "kanshi-ram": {"kind": "leader", "y": 1984},
+  "karaikkal-ammaiyar": {"kind": "saint", "f": 1},
+  "karikala-chola": {"y": 150},
+  "karkaraja": {"kind": "ruler"},
+  "karuvaki": {"f": 1},
+  "kasturba-gandhi": {"f": 1},
+  "khan-abdul-ghaffar-khan": {"also": ["Abdul Ghaffar Khan", "Badshah Khan"]},
+  "kharavela-s-chief-queen": {"kind": "queen", "f": 1},
+  "khizr-khan": {"kind": "ruler"},
+  "khizr-khan-sayyid": {"kind": "ruler"},
+  "komaram-bheem": {"kind": "fighter"},
+  "kondapalli-seetharamaiah": {"kind": "leader", "y": 1980},
+  "krishnadevaraya": {"kind": "ruler", "y": 1509, "also": ["Krishnadeva Raya"]},
+  "kumaradevi": {"f": 1},
+  "kumaraghosha": {"kind": "monk"},
+  "kunala": {"kind": "ruler"},
+  "kundavai": {"f": 1},
+  "lakshmi-sahgal": {"kind": "fighter", "f": 1},
+  "lal-bahadur-shastri": {"kind": "leader", "y": 1964},
+  "lal-singh": {"kind": "official"},
+  "lala-lajpat-rai": {"also": ["Lajpat Rai"]},
+  "laxman-naik": {"kind": "fighter"},
+  "liaquat-ali-khan": {"kind": "leader"},
+  "lokamahadevi": {"f": 1},
+  "lord-chelmsford": {"kind": "official"},
+  "lord-cornwallis": {"kind": "official"},
+  "lord-dalhousie": {"kind": "official", "also": [["Dalhousie", 1845, 1862]]},
+  "lord-ellenborough": {"kind": "official"},
+  "lord-hastings": {"kind": "official"},
+  "lord-lytton": {"kind": "official"},
+  "lord-ripon": {"kind": "official"},
+  "lord-william-bentinck": {"kind": "official"},
+  "m-k-stalin": {"kind": "leader"},
+  "m-karunanidhi": {"kind": "leader", "y": 1971},
+  "m-s-golwalkar": {"kind": "leader"},
+  "m-s-swaminathan": {"kind": "scholar", "y": 1966},
+  "madari-pasi": {"kind": "fighter"},
+  "madhava-of-sangamagrama": {"kind": "scholar"},
+  "mahapajapati-gotami": {"f": 1},
+  "maharani-jind-kaur": {"kind": "queen", "f": 1},
+  "mahatma-gandhi": {"y": 1915, "also": ["Mahatma Gandhi", "Mohandas Karamchand Gandhi", "Mohandas Gandhi", "M. K. Gandhi", ["Gandhi", 1890, 1950]], "alsoTr": {"hi": [["गांधीजी", 1890, 1950], ["गाँधीजी", 1890, 1950], ["गांधी", 1890, 1946], ["गाँधी", 1890, 1946]], "kn": [["ಗಾಂಧೀಜಿ", 1890, 1950], ["ಗಾಂಧಿ", 1890, 1946]], "ta": [["காந்தி", 1890, 1946]], "te": [["గాంధీ", 1890, 1946]], "ml": [["ഗാന്ധി", 1890, 1946]]}},
+  "mahavira": {"kind": "saint"},
+  "mahbouba-seraj": {"kind": "reformer", "y": 2021, "f": 1},
+  "mahendra-pratap": {"kind": "fighter"},
+  "mahinda": {"also": [["Mahinda", -260, -180]]},
+  "mahmud-gawan": {"kind": "official"},
+  "mahmud-of-ghazni": {"also": [["Mahmud", 990, 1035]]},
+  "makkhali-gosala": {"kind": "saint"},
+  "malik-ambar": {"kind": "warrior"},
+  "manmohan-singh": {"kind": "leader"},
+  "marco-polo": {"kind": "traveller"},
+  "mata-sahib-kaur": {"f": 1},
+  "matangini-hazra": {"f": 1},
+  "mayawati": {"kind": "leader", "f": 1, "y": 1995},
+  "minhaj-us-siraj": {"also": ["Minhaj-i Siraj Juzjani"]},
+  "mir-jafar": {"kind": "ruler"},
+  "mirabai": {"kind": "saint", "y": 1530, "f": 1},
+  "mirwaiz-maulvi-farooq": {"kind": "saint", "y": 1990},
+  "mridula-sarabhai": {"f": 1},
+  "muhammad-adil-shah-sur": {"kind": "ruler"},
+  "muhammad-ali-jinnah": {"also": ["Jinnah"], "alsoTr": {"hi": ["जिन्ना"], "kn": ["ಜಿನ್ನಾ"], "ta": ["ஜின்னா"], "te": ["జిన్నా"], "ml": ["ജിന്ന"]}},
+  "muhammad-bin-tughlaq": {"y": 1325},
+  "muhammad-of-ghor": {"also": ["Muhammad Ghori"]},
+  "muhammad-yunus": {"kind": "leader", "y": 2024},
+  "muin-ud-din-chishti": {"kind": "saint"},
+  "mumtaz-mahal": {"f": 1},
+  "nagarjuna": {"kind": "monk"},
+  "naikidevi": {"f": 1},
+  "namdev": {"kind": "saint"},
+  "nana-patil": {"kind": "fighter"},
+  "narasimhavarman-i": {"also": ["Mamalla", ["Narasimhavarman", 625, 670]]},
+  "narendra-modi": {"kind": "leader", "y": 2014, "also": [["Modi", 2001, 2030]]},
+  "nathuram-godse": {"kind": "person"},
+  "navdeep-singh": {"nopage": 1},
+  "nawab-khwaja-salimullah": {"kind": "leader"},
+  "nawab-mohsin-ul-mulk": {"kind": "leader"},
+  "nizam-ul-mulk-asaf-jah-i": {"also": ["Nizam-ul-Mulk", "Asaf Jah I"]},
+  "nizamuddin-auliya": {"kind": "saint"},
+  "nund-rishi": {"kind": "saint"},
+  "nur-jahan": {"kind": "queen", "f": 1},
+  "omar-abdullah": {"kind": "leader", "y": 2019},
+  "p-chidambaram": {"kind": "leader"},
+  "p-theagaraya-chetty": {"kind": "leader"},
+  "p-v-narasimha-rao": {"y": 1991},
+  "p-veeramuthuvel": {"kind": "scholar", "y": 2023},
+  "pandita-ramabai": {"kind": "reformer", "f": 1, "y": 1889},
+  "parakramabahu-i": {"also": [["Parakramabahu", 1140, 1190]]},
+  "pervez-musharraf": {"kind": "leader"},
+  "pir-pagaro": {"kind": "fighter"},
+  "prabhavatigupta": {"f": 1},
+  "prithviraj-chauhan": {"also": ["Prithviraj III", ["Prithviraj", 1165, 1200]]},
+  "pritilata-waddedar": {"f": 1},
+  "pulakeshin-ii": {"also": [["Pulakeshin", 600, 645]]},
+  "pushpa-kamal-dahal": {"also": ["Prachanda"]},
+  "pushyamitra-shunga": {"kind": "ruler"},
+  "queen-victoria": {"kind": "queen", "f": 1},
+  "qutb-ud-din-aibak": {"kind": "ruler"},
+  "r-chidambaram": {"kind": "scholar"},
+  "r-s-bisht": {"y": 1990},
+  "rabindranath-tagore": {"also": [["Tagore", 1880, 1945]]},
+  "rajaraja-i": {"also": ["Rajaraja Chola", ["Rajaraja", 980, 1020]]},
+  "rajendra-i": {"also": ["Rajendra Chola", ["Rajendra", 1010, 1050]]},
+  "rajkumar-keswani": {"kind": "scholar", "y": 1984},
+  "rajkumar-shukla": {"kind": "fighter"},
+  "rajkumari-amrit-kaur": {"f": 1},
+  "rajyashri": {"f": 1},
+  "ram-mohan-roy": {"y": 1815, "also": ["Rammohan Roy", "Rammohun Roy", "Raja Ram Mohan Roy"]},
+  "ram-prasad-bismil": {"kind": "fighter"},
+  "rama-devi": {"f": 1},
+  "ramanuja": {"kind": "saint", "y": 1100},
+  "rani-avantibai": {"f": 1},
+  "rani-gaidinliu": {"kind": "fighter", "f": 1},
+  "rani-lakshmibai": {"f": 1, "also": ["Lakshmibai"]},
+  "rani-mangammal": {"kind": "queen", "f": 1},
+  "rani-meenakshi": {"kind": "queen", "f": 1},
+  "ranjit-singh": {"also": ["Maharaja Ranjit Singh"]},
+  "ravidas": {"kind": "saint"},
+  "razia-sultan": {"kind": "queen", "f": 1, "also": ["Razia"]},
+  "richard-wellesley": {"kind": "official"},
+  "robert-clive": {"kind": "official", "also": [["Clive", 1745, 1780]]},
+  "rudrama-devi": {"kind": "queen", "f": 1},
+  "s-a-dange": {"kind": "leader", "y": 1928},
+  "s-jaishankar": {"kind": "official", "y": 2020},
+  "s-somanath": {"kind": "scholar", "y": 2023},
+  "saadat-khan": {"kind": "ruler"},
+  "sada-kaur": {"kind": "warrior", "f": 1},
+  "sanghamitta": {"f": 1},
+  "sarojini-naidu": {"f": 1},
+  "satyendra-nath-bose": {"kind": "scholar"},
+  "satyendranath-tagore": {"y": 1863},
+  "savitribai-phule": {"f": 1},
+  "scylax-of-caryanda": {"kind": "traveller"},
+  "sethu-lakshmi-bayi": {"kind": "queen", "f": 1},
+  "shah-jahan": {"y": 1628, "kind": "ruler"},
+  "shankardev": {"kind": "saint", "y": 1500},
+  "shanti-and-suniti": {"f": 1},
+  "shayara-bano": {"nopage": 1},
+  "sheikh-hasina": {"kind": "leader", "y": 1996, "f": 1},
+  "sheikh-mujibur-rahman": {"also": ["Mujibur Rahman", ["Mujib", 1945, 1985]]},
+  "sher-shah-suri": {"also": ["Sher Shah"]},
+  "shilabhadra": {"kind": "monk"},
+  "shivaji": {"kind": "ruler"},
+  "shri-gupta": {"kind": "ruler"},
+  "sir-henry-hardinge": {"kind": "official"},
+  "sir-thomas-smythe": {"kind": "merchant"},
+  "siraj-ud-daulah": {"also": ["Siraj-ud-Daulah", ["Siraj", 1750, 1765]]},
+  "sirimavo-bandaranaike": {"kind": "leader", "f": 1, "y": 1960},
+  "sohan-singh-bhakna": {"kind": "fighter"},
+  "sonam-wangchuk": {"kind": "reformer", "y": 2019},
+  "sonia-gandhi": {"kind": "leader", "y": 2005, "f": 1},
+  "sree-narayana-guru": {"kind": "saint"},
+  "srinivasa-ramanujan": {"kind": "scholar", "y": 1913},
+  "subhas-chandra-bose": {"also": ["Subhas Bose", "Netaji", ["Bose", 1928, 1950]]},
+  "subramania-siva": {"kind": "fighter"},
+  "sucheta-kripalani": {"kind": "leader", "f": 1},
+  "sudan-gurung": {"kind": "leader", "y": 2025},
+  "sukaphaa": {"kind": "ruler"},
+  "surdas": {"kind": "poet"},
+  "surya-sen": {"kind": "fighter"},
+  "sushila-karki": {"kind": "leader", "y": 2025, "f": 1},
+  "swami-shraddhanand": {"kind": "reformer"},
+  "syama-prasad-mookerjee": {"kind": "leader"},
+  "t-m-nair": {"kind": "leader"},
+  "tara-rani-srivastava": {"f": 1},
+  "tarabai": {"kind": "queen", "f": 1},
+  "tatya-tope": {"also": ["Tantia Tope"]},
+  "the-buddha": {"kind": "saint", "also": ["the Buddha", "Gautama Buddha", "Siddhartha Gautama"], "alsoTr": {"hi": ["गौतम बुद्ध", "बुद्ध"], "kn": ["ಗೌತಮ ಬುದ್ಧ", "ಬುದ್ಧ"], "ta": ["புத்தர்"], "te": ["గౌతమ బుద్ధుడు", "బుద్ధుడు"], "ml": ["ബുദ്ധൻ"]}},
+  "tileswari-barua": {"f": 1},
+  "tilka-manjhi": {"kind": "fighter"},
+  "tilokasundari": {"f": 1},
+  "tipu-sultan": {"y": 1782, "also": [["Tipu", 1765, 1830]], "alsoTr": {"hi": [["टीपू", 1765, 1830]], "kn": [["ಟಿಪ್ಪು", 1765, 1830], ["ಟಿಪ್ಪೂ", 1765, 1830]], "ta": [["திப்பு", 1765, 1830]], "te": [["టిప్పు", 1765, 1830]], "ml": [["ടിപ്പു", 1765, 1830]]}},
+  "trailokyamahadevi": {"f": 1},
+  "tukaram": {"kind": "saint"},
+  "tukaram-omble": {"kind": "official", "y": 2008},
+  "tulsidas": {"kind": "poet", "y": 1574},
+  "u-kiang-nangbah": {"kind": "fighter"},
+  "uda-devi": {"f": 1},
+  "usha-mehta": {"kind": "fighter", "f": 1},
+  "v-k-krishna-menon": {"kind": "leader"},
+  "v-o-chidambaram-pillai": {"also": ["V. O. Chidambaram"]},
+  "v-v-s-aiyar": {"kind": "fighter"},
+  "vallabhbhai-patel": {"kind": "leader", "also": ["Sardar Patel", "Vallabhbhai Patel", ["Patel", 1917, 1951]]},
+  "variyamkunnath-kunjahammed-haji": {"kind": "fighter"},
+  "vasco-da-gama": {"kind": "traveller"},
+  "vasudev-balwant-phadke": {"kind": "fighter"},
+  "velu-nachiyar": {"f": 1, "y": 1780},
+  "velupillai-prabhakaran": {"kind": "warrior"},
+  "vijay": {"also": [["C. Joseph Vijay", 2020, 2030]]},
+  "vijay-singh-pathik": {"kind": "fighter"},
+  "vijayakumar-gunasekaran": {"nopage": 1},
+  "vikram-sarabhai": {"kind": "scholar", "y": 1962},
+  "vinayak-damodar-savarkar": {"also": ["V. D. Savarkar", ["Savarkar", 1900, 1970]]},
+  "vinoba-bhave": {"kind": "reformer"},
+  "vishwasrao": {"kind": "warrior"},
+  "vivekananda": {"kind": "saint", "y": 1893},
+  "warren-anderson": {"kind": "merchant", "y": 1984},
+  "warren-hastings": {"kind": "official", "y": 1772},
+  "william-hawkins": {"kind": "traveller"},
+  "yasin-malik": {"kind": "fighter", "y": 1990},
+  "zakia-jafri": {"kind": "person", "y": 2002, "f": 1},
+  "rani-durgavati": {"kind": "queen", "f": 1},
+  "khadija-of-the-maldives": {"kind": "queen", "f": 1},
+  "madhav-gadgil": {"kind": "scholar"},
+  "ravi-chopra": {"kind": "scholar"},
+  "saji-cherian": {"kind": "leader"},
+  "amitabh-kant": {"kind": "official"}
  }
 }
