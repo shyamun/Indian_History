@@ -1,7 +1,7 @@
 # Pending work: read this first
 
 Hand-off for the next person or Claude session continuing Itihāsa.
-Last updated: 20 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`; pull request into `main` open, not merged).
+Last updated: 20 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`; [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main` open, not merged).
 Finished work is not listed as a to-do here; its history is in [Changes.md](Changes.md). When something below is done, delete it from section 4 and say so in Changes.md. Write new pending work into section 4.
 
 ## 1. What the owner wants (19 December 2026)
@@ -18,9 +18,9 @@ Still true from before: India-centric everywhere; "Draft, not verified" banner; 
 | Branch | What it holds | State |
 |---|---|---|
 | `main` | Everything up to the freedom struggle collection (pull request #7); live on GitHub Pages | merged |
-| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 31 new events (1967–2026) | **open: pull request into `main`, not merged** |
+| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 33 new events (1967–2026) | **open: [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main`, not merged** |
 
-Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. The pull request of `v0.4-people-and-dynasties` is the only one open.
+Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. Pull request #8 (`v0.4-people-and-dynasties`) is the only one open.
 
 Done on `v0.4-people-and-dynasties`:
 
