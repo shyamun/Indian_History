@@ -1,0 +1,86 @@
+{
+ "id": "lord-dalhousie",
+ "name": "Lord Dalhousie",
+ "names": {
+  "hi": "लॉर्ड डलहौज़ी",
+  "kn": "ಲಾರ್ಡ್ ಡಾಲ್‌ಹೌಸಿ",
+  "ta": "டல்ஹௌசி பிரபு",
+  "te": "లార్డ్ డల్హౌసీ",
+  "ml": "ഡൽഹൗസി പ്രഭു"
+ },
+ "tagline": "Governor-General of the East India Company, 1848–1856, who annexed Punjab, Awadh and other states and brought railways and the telegraph",
+ "life": "1812–1860",
+ "regions": [
+  "ganga",
+  "northwest",
+  "central",
+  "seasia"
+ ],
+ "places": [
+  "calcutta",
+  "lahore",
+  "jhansi"
+ ],
+ "summary": "James Broun-Ramsay, Marquess of Dalhousie, came to India at thirty-five as Governor-General and in eight years added more land to the Company's empire than any ruler before him, by war, by taking states whose rulers died without a son, and by deposing the Nawab of Awadh. He also started India's railways, telegraph and cheap post. Many historians count his annexations among the causes of the revolt of 1857, which broke out a year after he left.",
+ "story": [
+  {
+   "heading": "The young governor",
+   "when": "1812–1848",
+   "text": [
+    "He was born on 22 April 1812 at Dalhousie Castle in Scotland, the son of a soldier who had been commander-in-chief in India. After Oxford he went into politics and was President of the Board of Trade in London during the railway boom of the 1840s. In January 1848 he arrived in Calcutta as Governor-General, the youngest yet."
+   ]
+  },
+  {
+   "heading": "Annexations",
+   "when": "1848–1856",
+   "text": [
+    "Within months the second war with the Sikhs began. After the British victory at Gujrat in February 1849 he [[event:annexation-of-punjab|annexed Punjab]], without waiting for London's approval; the boy Maharaja Duleep Singh was sent away and his mother, [[person:maharani-jind-kaur|Jind Kaur]], kept from him. In 1852 a war with Burma gave the Company Pegu and the port of Rangoon.",
+    "He also applied what came to be called the doctrine of lapse: when a dependent ruler died without a natural son, the Company would not recognise an adopted heir and would take the state. Satara went in 1848, Jaitpur and Sambalpur in 1849, Jhansi in 1853, where the widow [[person:rani-lakshmibai|Lakshmibai]] protested in vain, and Nagpur in 1854. He stopped the pension of [[person:nana-sahib|Nana Sahib]], adopted heir of the last Peshwa, and in 1853 took Berar from the Nizam for debts.",
+    "His last act was the largest. Saying that the Nawab of Awadh, [[person:wajid-ali-shah|Wajid Ali Shah]], misgoverned his people, he [[event:annexation-of-awadh|annexed Awadh]] in February 1856. Many of the Company's sepoys came from Awadh, and its nobles and landholders lost lands and position."
+   ]
+  },
+  {
+   "heading": "Railways and wires",
+   "when": "1848–1860",
+   "text": [
+    "He wrote long minutes urging railways for trade and for moving troops, and on 16 April 1853 the first passenger train ran from Bombay to Thane. Telegraph lines soon joined Calcutta, Bombay, Madras and Peshawar, and a stamp of half an anna carried a letter anywhere in British India. He set up a department of public works and pushed on the Ganges Canal and the road from Calcutta to Peshawar.",
+    "He left India in March 1856, worn out by illness. Fourteen months later [[event:revolt-of-1857|the revolt]] broke out, led in many places by rulers and landholders whom his annexations had hurt. Critics in Britain blamed him; he defended his record until his death in Scotland on 19 December 1860. The hill station of Dalhousie in Himachal Pradesh is named after him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He drew much of the map of British India and began the railways and telegraph that bound it together; his annexations left a bitterness that helped bring on 1857."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His official minutes and letters, the papers of the East India Company and the Indian states he annexed."
+  },
+  {
+   "label": "debated",
+   "text": "How much his annexations caused the revolt, and whether he was a reformer or simply an empire-builder."
+  }
+ ],
+ "related": [
+  "rani-lakshmibai",
+  "wajid-ali-shah",
+  "lord-canning"
+ ],
+ "sources": [
+  {
+   "title": "James Broun-Ramsay, 1st Marquess of Dalhousie (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/James_Broun-Ramsay,_1st_Marquess_of_Dalhousie",
+   "unverified": true
+  },
+  {
+   "title": "Doctrine of lapse (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/doctrine-of-lapse",
+   "unverified": true
+  },
+  {
+   "title": "Suresh Chandra Ghosh, Dalhousie in India, 1848–56 (1975), Open Library",
+   "url": "https://openlibrary.org/search?q=Dalhousie+in+India",
+   "unverified": true
+  }
+ ]
+}

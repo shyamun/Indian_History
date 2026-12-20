@@ -1,0 +1,85 @@
+{
+ "id": "homi-j-bhabha",
+ "name": "Homi J. Bhabha",
+ "names": {
+  "hi": "होमी जे. भाभा",
+  "kn": "ಹೋಮಿ ಜೆ. ಭಾಭಾ",
+  "ta": "ஹோமி ஜெ. பாபா",
+  "te": "హోమీ జె. భాభా",
+  "ml": "ഹോമി ജെ. ഭാഭ"
+ },
+ "tagline": "Physicist from Bombay who founded the Tata Institute of Fundamental Research and India's atomic energy programme",
+ "life": "1909–1966",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "bombay",
+  "bengaluru"
+ ],
+ "summary": "Homi Jehangir Bhabha did important work on cosmic rays in Cambridge, was caught in India by the Second World War and stayed to build science at home. With the Tatas' money he founded the Tata Institute of Fundamental Research in 1945, and with Nehru's trust he led India's atomic energy programme, building Asia's first research reactor and planning a long road to power from India's thorium. He died in an air crash in 1966.",
+ "story": [
+  {
+   "heading": "Cambridge and cosmic rays",
+   "when": "1909–1939",
+   "text": [
+    "He was born in Bombay on 30 October 1909 into a wealthy Parsi family related to the Tatas. His father wanted him to be an engineer, and he went to Cambridge in 1927 to study mechanical engineering, but he wrote home that physics was his passion, and after his engineering examinations he turned to theoretical physics.",
+    "In the 1930s he worked in Cambridge, Copenhagen and Zurich among the founders of modern physics. In 1935 he worked out how electrons scatter positrons, a process still called Bhabha scattering, and in 1937, with Walter Heitler, he explained how cosmic rays from space make showers of particles in the air. He also predicted that particles moving fast would seem to live longer, as relativity says, which experiments on cosmic rays later confirmed."
+   ]
+  },
+  {
+   "heading": "Building at home",
+   "when": "1939–1954",
+   "text": [
+    "He came home on holiday in 1939 and could not go back when war broke out. At the Indian Institute of Science in Bangalore, where [[person:c-v-raman|C. V. Raman]] led physics, he set up a unit to study cosmic rays, and in 1941 he was elected a Fellow of the Royal Society. In 1944 he wrote to the Sir Dorabji Tata Trust asking for money for an institute of fundamental research; the Tata Institute of Fundamental Research opened in Bombay in 1945.",
+    "He was close to [[person:jawaharlal-nehru|Jawaharlal Nehru]], who shared his belief that science would lift India out of poverty. In 1948 Nehru made him chairman of the new Atomic Energy Commission, answerable only to the prime minister. He planned a programme in three stages that would one day use India's large reserves of thorium, since it had little uranium."
+   ]
+  },
+  {
+   "heading": "Trombay",
+   "when": "1954–1966",
+   "text": [
+    "In 1954 he became secretary of the new Department of Atomic Energy and began a great research centre at Trombay, outside Bombay. In August 1956 its reactor Apsara, built by Indian scientists, became the first research reactor in Asia to go critical. He chaired the first United Nations conference on the peaceful uses of atomic energy at Geneva in 1955. He also loved painting, music and architecture, and filled his institutes with modern Indian art.",
+    "After China's first nuclear test in October 1964, Bhabha said on the radio that India could make a bomb within eighteen months if it decided to; whether he was pressing the government or warning the world is still argued. His critics, among them [[person:meghnad-saha|Meghnad Saha]], had complained that atomic energy was run in secret and without accounts to Parliament.",
+    "On 24 January 1966 the Air India aircraft carrying him to Vienna crashed into Mont Blanc in the Alps, and all on board died. Trombay was renamed the Bhabha Atomic Research Centre in 1967, and [[person:vikram-sarabhai|Vikram Sarabhai]] took over the programme."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave India two of its leading scientific institutions and an atomic programme that made it one of the few countries to build reactors on its own.",
+  "The programme he began also led, after his death, to India's nuclear weapons."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His papers and letters, the records of the Tata Institute and the Department of Atomic Energy, and the memoirs of colleagues."
+  },
+  {
+   "label": "debated",
+   "text": "How far he wanted India to build a bomb, and whether the secrecy of the programme was necessary."
+  }
+ ],
+ "related": [
+  "c-v-raman",
+  "vikram-sarabhai",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Homi J. Bhabha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+   "unverified": true
+  },
+  {
+   "title": "Indira Chowdhury and Ananya Dasgupta, A Masterful Spirit: Homi J. Bhabha (Penguin, 2010)",
+   "url": "https://openlibrary.org/search?q=A+Masterful+Spirit+Homi+Bhabha",
+   "unverified": true
+  },
+  {
+   "title": "Tata Institute of Fundamental Research, history",
+   "url": "https://www.tifr.res.in/",
+   "unverified": true
+  }
+ ]
+}
