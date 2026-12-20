@@ -1,0 +1,73 @@
+{
+ "id": "banda-singh-bahadur",
+ "name": "Banda Singh Bahadur",
+ "tagline": "Ascetic turned commander who carried Guru Gobind Singh's cause into Punjab and was executed in Delhi in 1716",
+ "life": "1670–1716",
+ "regions": [
+  "northwest",
+  "deccan"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Lachhman Dev, a Rajput from the hills of Jammu, became a Hindu ascetic on the Godavari, then a follower of Guru Gobind Singh, who sent him to Punjab. Within two years he had taken Sirhind, struck coins in the name of the Gurus and given land to peasants. The Mughals hunted him for six years; in 1716 he was executed in Delhi with hundreds of his men.",
+ "story": [
+  {
+   "heading": "The ascetic",
+   "when": "1670–1708",
+   "text": [
+    "He was born in 1670 at Rajouri in the hills of Jammu and named Lachhman Dev. Tradition says that as a young hunter he killed a pregnant doe, watched her young die and gave up the world. As the ascetic Madho Das he wandered south and set up a hermitage at Nanded on the Godavari. There, in September 1708, [[person:guru-gobind-singh|Guru Gobind Singh]] visited him. Madho Das declared himself the Guru's banda, his servant, and was given a new name."
+   ]
+  },
+  {
+   "heading": "Sirhind",
+   "when": "1708–1710",
+   "text": [
+    "The Guru, who died at Nanded weeks later, sent him north with five companions and letters to the Sikhs. In Punjab thousands of peasants joined him. In May 1710 he defeated Wazir Khan, the governor of Sirhind, who had walled up the Guru's two youngest sons, and sacked the town. From a fort at Lohgarh in the foothills he ruled a stretch of land between the Yamuna and the Sutlej, struck coins in the name of Guru Nanak and Guru Gobind Singh, and, by Sikh tradition, gave the land to those who tilled it."
+   ]
+  },
+  {
+   "heading": "Gurdas Nangal and Delhi",
+   "when": "1710–1716",
+   "text": [
+    "The emperor [[person:bahadur-shah-i|Bahadur Shah]] himself came north and took Lohgarh in December 1710, but Banda escaped into the hills. In 1715 a Mughal army trapped him in a walled garden at Gurdas Nangal near Gurdaspur. After eight months, starving, the defenders surrendered. In 1716 Banda was paraded through Delhi in an iron cage on an elephant, followed by hundreds of prisoners; they were beheaded in batches, none, it was said, giving up his faith. On 9 June he was made to watch his little son killed and was then tortured to death."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sikhs remember him as the first to set up Sikh rule, which the [[dynasty:sikhs|misls and Ranjit Singh]] later built on. Lohgarh and Sirhind keep his memory."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian chronicles and the newsletters of the Mughal court, a report by English merchants who saw the executions in Delhi, and Sikh accounts of the 18th and 19th centuries."
+  },
+  {
+   "label": "debated",
+   "text": "How far he gave land to the peasants; whether he broke with the Khalsa's rules, as a group of Sikhs who left him claimed; and how many died in Delhi."
+  }
+ ],
+ "related": [
+  "guru-gobind-singh",
+  "bahadur-shah-i",
+  "aurangzeb",
+  "guru-tegh-bahadur"
+ ],
+ "sources": [
+  {
+   "title": "Banda Singh Bahadur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Banda_Singh_Bahadur",
+   "unverified": true
+  },
+  {
+   "title": "Ganda Singh, Life of Banda Singh Bahadur (Khalsa College, Amritsar, 1935)",
+   "url": "https://openlibrary.org/search?q=Ganda+Singh+Life+of+Banda+Singh+Bahadur",
+   "unverified": true
+  },
+  {
+   "title": "J. S. Grewal, The Sikhs of the Punjab (Cambridge University Press, 1990)",
+   "url": "https://openlibrary.org/search?q=Grewal+The+Sikhs+of+the+Punjab",
+   "unverified": true
+  }
+ ]
+}

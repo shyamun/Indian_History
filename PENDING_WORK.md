@@ -75,8 +75,8 @@ Checked 20 December 2026. Chapter 13 runs to December 2026, and the 31 new event
 - [ ] **Present-day people with a page but no life story:** 164 people active since 1940 had only a short page. Written on 20 December 2026, in English: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus and Vijay. The rest (about 155) still have only a short page; next: Mayawati, Lalu Prasad Yadav, S. Jaishankar, Suvendu Adhikari, Anna Hazare.
 - [ ] **Events of the 2010s with no page of their own.** Written on 20 December 2026 (English only so far): the Doklam stand-off of 2017 and Pulwama and Balakot in 2019, both a little under the 2,000-word guide. Still without a page: the Uttarakhand floods of 2013, the Kerala floods of 2018, the G20 summit in Delhi in 2023.
 
-### 3. More complete life stories (111 of 947)
-The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Sher Shah Suri's rival Hemu, Bairam Khan, Nur Jahan, Shahu, Guru Tegh Bahadur, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
+### 3. More complete life stories (128 of 994)
+Written on 20 December 2026, in English: Guru Tegh Bahadur, Nur Jahan, Hemu, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose. The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Bairam Khan, Shahu, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 4. Pictures of people
 Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 111 life stories. Never use a picture without a clear licence.
