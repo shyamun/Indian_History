@@ -1,0 +1,85 @@
+{
+ "id": "bairam-khan",
+ "name": "Bairam Khan",
+ "names": {
+  "hi": "बैरम ख़ाँ",
+  "kn": "ಬೈರಾಮ್ ಖಾನ್",
+  "ta": "பைராம் கான்",
+  "te": "బైరమ్ ఖాన్",
+  "ml": "ബൈറാം ഖാൻ"
+ },
+ "tagline": "Humayun's general and companion in exile, guardian and regent of the young Akbar",
+ "life": "c. 1501–1561",
+ "regions": [
+  "ganga",
+  "northwest",
+  "iran"
+ ],
+ "places": [
+  "agra",
+  "delhi",
+  "panipat"
+ ],
+ "summary": "Bairam Khan, a Turkman from Badakhshan, served the first Mughals from his youth, followed Humayun into exile in Iran and helped him win back Delhi. When Humayun died in 1556 he crowned the thirteen-year-old Akbar and ruled for him, defeating Hemu at Panipat. Four years later Akbar dismissed him, and on his way to Mecca he was killed in Gujarat. Akbar brought up his son, the poet Abdul Rahim.",
+ "story": [
+  {
+   "heading": "With Humayun",
+   "when": "c. 1501–1555",
+   "text": [
+    "He was born around 1501 in Badakhshan, in what is now Afghanistan, into a family of the Baharlu Turkmans; his forefathers had served the Qara Qoyunlu rulers of western Iran. He entered the service of [[person:babur|Babur]] as a boy and grew up with [[person:humayun|Humayun]]. He fought in Humayun's wars and was with him when [[person:sher-shah-suri|Sher Shah]] defeated the Mughals at Kanauj in 1540; he escaped and found his way back to his master after many dangers.",
+    "He went with Humayun into exile in Iran in 1544. As a Shia he was a welcome go-between at the court of Shah Tahmasp, and he helped persuade the shah to lend Humayun an army. He held Kandahar for Humayun for nine years and led the army that defeated the Afghans at Machhiwara and Sirhind in 1555, which opened the road back to Delhi. Humayun gave him the title of Khan-i-Khanan, lord of lords."
+   ]
+  },
+  {
+   "heading": "Regent",
+   "when": "1556–1560",
+   "text": [
+    "In January 1556 Humayun died after a fall on the stairs of his library. [[person:akbar|Akbar]], aged thirteen, was in Punjab with Bairam Khan, his guardian, who had him crowned on a brick platform in a garden at Kalanaur on 14 February. Within months [[person:hemu|Hemu]], the minister of the Sur sultans, took Agra and Delhi. Bairam Khan had the Mughal governor of Delhi, Tardi Beg, who had fled, put to death, which hardened the other commanders. On 5 November 1556, at the [[event:second-battle-of-panipat|second battle of Panipat]], an arrow struck Hemu in the eye and his army broke. The captured Hemu was beheaded; later accounts disagree whether Bairam Khan struck the blow or the boy Akbar was urged to do it and refused.",
+    "For four years Bairam Khan governed the empire as vakil, chief minister. He won Ajmer, Gwalior and Jaunpur, and kept Akbar's armies paid and the old nobles in order. But he was proud and put his own followers in the best posts, and as a Shia among mostly Sunni nobles he had many enemies. Akbar's nurse, Maham Anaga, and her circle turned the young emperor against him."
+   ]
+  },
+  {
+   "heading": "Dismissal and death",
+   "when": "1560–1561",
+   "text": [
+    "In March 1560, while out hunting, Akbar went to Delhi and sent word to Bairam Khan that he would now rule himself and that Bairam should go on pilgrimage to Mecca. Bairam Khan at first obeyed, then took up arms, was defeated in Punjab, and came to Akbar's camp asking for pardon. Akbar received him with honour and sent him on his way. In January 1561, at Patan in Gujarat, an Afghan named Mubarak Khan Lohani, whose father had been killed fighting the Mughals, stabbed him to death.",
+    "Akbar took his four-year-old son, Abdul Rahim, into his household and married his widow, Salima Sultan Begum. Abdul Rahim became a great general, the Khan-i-Khanan like his father, and is remembered as Rahim, a poet whose verses in Hindi are still learned in Indian schools. Bairam Khan himself wrote poetry in Persian and Turkish."
+   ]
+  }
+ ],
+ "legacy": [
+  "Without him the Mughals might not have returned to India in 1555 or survived the year 1556. His fall marked the start of Akbar's own rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Abul Fazl's Akbarnama, Badauni's history, the memoirs of Gulbadan Begum and Jauhar, and Mughal documents."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Bairam Khan was a loyal servant brought down by court intrigue, or a regent who wanted to keep the emperor under his control."
+  }
+ ],
+ "related": [
+  "humayun",
+  "akbar",
+  "hemu"
+ ],
+ "sources": [
+  {
+   "title": "Bairam Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bairam_Khan",
+   "unverified": true
+  },
+  {
+   "title": "Abul Fazl, Akbarnama, translated by H. Beveridge (1897–1921), Open Library",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Bairam Khan (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/bayram-khan-khan-e-khanan",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "shahu",
+ "name": "Shahu",
+ "names": {
+  "hi": "शाहू",
+  "kn": "ಶಾಹು",
+  "ta": "ஷாஹு",
+  "te": "షాహూ",
+  "ml": "ഷാഹു"
+ },
+ "tagline": "Grandson of Shivaji, a prisoner of the Mughals for eighteen years, who became Chhatrapati and let the Peshwas build a Maratha empire",
+ "life": "1682–1749",
+ "regions": [
+  "deccan",
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "satara",
+  "pune",
+  "raigad"
+ ],
+ "summary": "Shahu was seven when the Mughals captured him and his mother after his father Sambhaji was executed. He grew up in Aurangzeb's camp and was released in 1707 to divide the Marathas. He won the throne from his aunt Tarabai, ruled from Satara for forty-one years, and gave the running of the state to Brahmin ministers, the Peshwas, under whom Maratha armies reached Delhi. He was the last Chhatrapati to rule in more than name.",
+ "story": [
+  {
+   "heading": "Prisoner",
+   "when": "1682–1707",
+   "text": [
+    "He was born on 18 May 1682, the son of [[person:sambhaji|Sambhaji]], the second Chhatrapati, and his wife Yesubai. In 1689 Sambhaji was captured and put to death by [[person:aurangzeb|Aurangzeb]], and when the fort of Raigad fell that year, the boy and his mother were taken to the Mughal camp. His uncle Rajaram and later Rajaram's widow, [[person:tarabai|Tarabai]], led the Maratha war against the Mughals.",
+    "Shahu grew up for eighteen years in the emperor's moving camp in the Deccan. He was kept with honour and married there, and Aurangzeb's daughter Zinat-un-Nisa is said to have looked after him. Maratha tradition says that the emperor himself gave him the name Shahu."
+   ]
+  },
+  {
+   "heading": "The civil war",
+   "when": "1707–1719",
+   "text": [
+    "Aurangzeb died in March 1707. His son Azam Shah released Shahu, hoping that he would set the Marathas fighting among themselves. He did. Tarabai, who ruled in the name of her son Shivaji II, declared that Shahu was an impostor and that the kingdom was her husband's. Shahu won over many commanders, among them Dhanaji Jadhav, defeated Tarabai's army at Khed on the Bhima in October 1707, and was crowned at Satara in January 1708.",
+    "The war between the two branches went on for years. Shahu found his ablest helper in Balaji Vishwanath, a Brahmin official from the Konkan, whom he made Peshwa, chief minister, in 1713. Balaji won the powerful admiral Kanhoji Angre to Shahu's side, and in 1719 marched to Delhi with a Mughal faction and came back with imperial grants: Shahu's right to Shivaji's old kingdom and to collect chauth and sardeshmukhi, a quarter and a tenth of the revenue, from the six Mughal provinces of the Deccan. His mother Yesubai was released from Delhi with him."
+   ]
+  },
+  {
+   "heading": "King at Satara",
+   "when": "1720–1749",
+   "text": [
+    "When Balaji died in 1720 Shahu made his son [[person:baji-rao-i|Baji Rao]], aged twenty, Peshwa, against the advice of older nobles. Baji Rao defeated the Nizam at Palkhed in 1728, took Malwa and Bundelkhand, and in 1737 rode to the outskirts of Delhi. Maratha chiefs, the Shindes, Holkars, Gaikwads and Bhonsles, carved out lands from Gujarat to Odisha in Shahu's name. In 1731 Shahu made peace with Tarabai's line, which kept its own kingdom at Kolhapur.",
+    "Shahu himself stayed mostly at Satara. He was mild and generous, loved hunting, gardens and dogs, and kept the respect of the chiefs, who quarrelled with each other but obeyed his name. He had no son. In his last years he and Tarabai argued over an heir, and he died on 15 December 1749. Under the Peshwa [[person:balaji-baji-rao|Balaji Baji Rao]] real power moved to Pune, and the Chhatrapatis of Satara became figures of ceremony."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him the Maratha kingdom became an empire across much of India. By handing power to the Peshwas he also changed it from a kingdom of Shivaji's house into a union of chiefs led from Pune."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Marathi letters and records of his court and of the Peshwas, Mughal chronicles and the imperial grants of 1719."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his life in Aurangzeb's camp and the origin of his name come from Maratha chronicles (bakhars) written later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was a wise king who trusted able ministers or a weak one who let his power slip away."
+  }
+ ],
+ "related": [
+  "sambhaji",
+  "tarabai",
+  "baji-rao-i"
+ ],
+ "sources": [
+  {
+   "title": "Shahu I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shahu_I",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (Cambridge, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Gordon",
+   "unverified": true
+  },
+  {
+   "title": "G. S. Sardesai, New History of the Marathas, volume 2 (1948), Open Library",
+   "url": "https://openlibrary.org/search?q=New+History+of+the+Marathas+Sardesai",
+   "unverified": true
+  }
+ ]
+}
