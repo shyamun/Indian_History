@@ -10,7 +10,7 @@
   "ml": "സിഖുകാർ"
  },
  "from": 1499,
- "to": 1849,
+ "to": 2026,
  "tagline": "Ten Gurus, one Book, the Khalsa and an empire in the Punjab",
  "taglineTr": {
   "hi": "दस गुरु, एक ग्रंथ, ख़ालसा और पंजाब का एक साम्राज्य",
@@ -69,6 +69,14 @@
    "when": "1849–today",
    "text": [
     "The British filled their army with Sikhs, many of whom settled the new canal lands and, later, Canada and California. In the 1920s thousands went to jail unarmed to free their temples from corrupt managers. Partition cut their homeland in two. In the 1980s a violent movement for a separate state, the storming of the Golden Temple and the killings of November 1984 tore at the community. Read [[event:violence-of-1984|about 1984]]."
+   ]
+  },
+  {
+   "heading": "After 1984",
+   "when": "1984–2026",
+   "text": [
+    "The armed movement for Khalistan went on for almost ten years after 1984. Militants, police and civilians died in their thousands; human-rights workers later documented killings by the police and secret cremations, and one of them, Jaswant Singh Khalra, was abducted and murdered in 1995. Elections returned in 1992, and by 1993 the armed groups were broken.",
+    "In 2004 [[person:manmohan-singh|Manmohan Singh]] became India's first Sikh prime minister, and in 2005 he apologised in Parliament for the killings of 1984; a Congress leader, Sajjan Kumar, was convicted for them only in 2018. In 2019 a corridor opened to Kartarpur in Pakistan, where [[person:guru-nanak|Guru Nanak]] spent his last years, so that pilgrims could cross without a visa. In 2020 and 2021 farmers, many of them Sikhs from Punjab, camped for a year on the borders of Delhi until the government withdrew three [[event:farmers-protest|farm laws]]. Abroad, a small movement for Khalistan lives on among emigrants; in 2023 Canada's prime minister said that Indian agents might be linked to the killing of a Sikh separatist near Vancouver, which India rejected."
    ]
   }
  ],
@@ -147,14 +155,16 @@
   "annexation-of-punjab",
   "treaty-of-amritsar",
   "jallianwala-bagh",
-  "violence-of-1984"
+  "violence-of-1984",
+  "farmers-protest"
  ],
  "chapters": [
   "ch07",
   "ch08",
   "ch09",
   "ch10",
-  "ch12"
+  "ch12",
+  "ch13"
  ],
  "related": [
   "bhakti-saints",
@@ -175,6 +185,21 @@
   {
    "title": "Khushwant Singh, A History of the Sikhs, 2 volumes (Princeton University Press, 1963 and 1966)",
    "url": "https://openlibrary.org/search?q=A+History+of+the+Sikhs+Khushwant+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Insurgency in Punjab, India (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Insurgency_in_Punjab,_India",
+   "unverified": true
+  },
+  {
+   "title": "Kartarpur Corridor (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kartarpur_Corridor",
+   "unverified": true
+  },
+  {
+   "title": "Killing of Hardeep Singh Nijjar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Hardeep_Singh_Nijjar",
    "unverified": true
   }
  ]

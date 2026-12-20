@@ -10,7 +10,7 @@
   "ml": "ജ്യോതിശ്ശാസ്ത്രജ്ഞരും ഗണിതജ്ഞരും"
  },
  "from": -700,
- "to": 1743,
+ "to": 2026,
  "approx": true,
  "tagline": "From the rope and the altar to zero, the sine and the series for pi",
  "taglineTr": {
@@ -70,10 +70,18 @@
    "text": [
     "Jai Singh, prince of Jaipur, read Ptolemy, Euclid and the newest French tables, and built five observatories, with a sundial twenty-seven metres high that shows time to two seconds."
    ]
+  },
+  {
+   "heading": "After Ramanujan",
+   "when": "1913–2026",
+   "text": [
+    "In 1913 [[person:srinivasa-ramanujan|Srinivasa Ramanujan]], a clerk in the Madras port office, sent a letter full of formulas to G. H. Hardy in Cambridge. Hardy brought him to England, where in five years he wrote papers that mathematicians still mine; he died at home in 1920, aged 32. In 1931 P. C. Mahalanobis founded the Indian Statistical Institute in Calcutta, and in 1945 [[person:homi-j-bhabha|Homi Bhabha]] the Tata Institute of Fundamental Research in Bombay, where a school of mathematics grew. Harish-Chandra, from Kanpur, remade a whole branch of mathematics at Princeton; D. R. Kaprekar, a schoolteacher at Devlali, found the number 6174, where a simple game played with almost any four-digit number always ends; and C. R. Rao, whose theorems of 1945 are taught in every course on statistics, died in 2023 aged 102.",
+    "Since then mathematicians born in India or to Indian parents have won the highest prizes: S. R. S. Varadhan, from Madras, the Abel Prize in 2007; Manjul Bhargava, born in Canada, a Fields Medal in 2014; and Akshay Venkatesh, born in Delhi, another in 2018. In 2010 the International Congress of Mathematicians met in Hyderabad. Bhargava likes to tell how the numbers that Europe names after Fibonacci had been found centuries earlier by Indian scholars of Sanskrit metre."
+   ]
   }
  ],
  "legacy": [
-  "In 1913 a clerk in Madras, Srinivasa Ramanujan, sent a letter full of formulas to Cambridge. Indian satellites and prizes bear the old names."
+  "The nine digits and the zero that the whole world writes came from India by way of Arabic books. Indian satellites and prizes bear the old names."
  ],
  "howWeKnow": [
   {
@@ -143,7 +151,10 @@
   "ch04",
   "ch06",
   "ch07",
-  "ch08"
+  "ch08",
+  "ch11",
+  "ch12",
+  "ch13"
  ],
  "related": [
   "guptas",
@@ -164,6 +175,31 @@
   {
    "title": "The Jantar Mantar, Jaipur (UNESCO World Heritage Centre)",
    "url": "https://whc.unesco.org/en/list/1338/",
+   "unverified": true
+  },
+  {
+   "title": "Indian Statistical Institute (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indian_Statistical_Institute",
+   "unverified": true
+  },
+  {
+   "title": "S. R. Srinivasa Varadhan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/S._R._Srinivasa_Varadhan",
+   "unverified": true
+  },
+  {
+   "title": "Manjul Bhargava (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Manjul_Bhargava",
+   "unverified": true
+  },
+  {
+   "title": "Akshay Venkatesh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Akshay_Venkatesh",
+   "unverified": true
+  },
+  {
+   "title": "Kaprekar's routine (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kaprekar%27s_routine",
    "unverified": true
   }
  ]

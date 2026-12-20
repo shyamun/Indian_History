@@ -10,7 +10,7 @@
   "ml": "ബൗദ്ധ, ജൈന സംഘങ്ങൾ"
  },
  "from": -450,
- "to": 1200,
+ "to": 2026,
  "approx": true,
  "tagline": "Monks and nuns who owned almost nothing and shaped half of Asia",
  "taglineTr": {
@@ -66,10 +66,18 @@
    "text": [
     "In village India the Buddhist layman had never been clearly set apart from his Hindu neighbour. Temples of Shiva and Vishnu took over the gifts, bhakti singers the hearts. When Turkish armies destroyed the monasteries of Bihar around 1200 the monks fled to Nepal and Tibet, and there was no strong lay community to begin again. Jain monks had always kept close ties with lay families, and survived."
    ]
+  },
+  {
+   "heading": "Coming back",
+   "when": "1891–2026",
+   "text": [
+    "In 1891 Anagarika Dharmapala, a Buddhist from Ceylon, founded the Maha Bodhi Society and began a long fight to win back the temple at Bodh Gaya from the Hindu abbot who held it; a law of 1949 gave it to a committee of four Buddhists and four Hindus. On 14 October 1956 at Nagpur [[person:b-r-ambedkar|B. R. Ambedkar]] took the Buddhist vows with several hundred thousand followers, most of them, like him, from castes once treated as untouchable, and taught a Buddhism without caste. He died less than two months later. In 1959 the Dalai Lama fled Tibet; he and the Tibetan government in exile settled at Dharamshala, and great Tibetan monasteries rose again at Bylakuppe and Mundgod in Karnataka.",
+    "The census of 2011 counted 8.4 million Buddhists, three in four of them in Maharashtra, and 4.5 million Jains. The ruins of Nalanda became a World Heritage Site in 2016, two years after a new Nalanda University opened beside them. In 2015 a high court called the Jain fast unto death, santhara, a kind of suicide; within weeks the Supreme Court stayed that ruling. In 2025 jewels found at Piprahwa in 1898, with bones that an inscription calls relics of the Buddha, were about to be sold at auction in Hong Kong; India objected, and in July they came home. That same month the Dalai Lama, nearly ninety, declared that his own trust would one day find his successor, while China insisted that its government must approve the choice."
+   ]
   }
  ],
  "legacy": [
-  "In 1891 Anagarika Dharmapala began the fight to win back Bodh Gaya for Buddhists, and in 1956 B. R. Ambedkar led hundreds of thousands into Buddhism. India's Jains, about four and a half million, remain among its most educated people."
+  "Sanchi, Ajanta and the ruins of Nalanda draw visitors from all over Asia, and the wheel on India's flag comes from a pillar of [[person:ashoka|Ashoka]]. India's Jains remain among its most educated communities."
  ],
  "howWeKnow": [
   {
@@ -107,7 +115,10 @@
   "ch01",
   "ch02",
   "ch03",
-  "ch05"
+  "ch05",
+  "ch11",
+  "ch12",
+  "ch13"
  ],
  "related": [
   "mauryas",
@@ -129,6 +140,31 @@
   {
    "title": "Gregory Schopen, Bones, Stones, and Buddhist Monks (University of Hawaii Press, 1997)",
    "url": "https://openlibrary.org/search?q=Bones+Stones+and+Buddhist+Monks+Schopen",
+   "unverified": true
+  },
+  {
+   "title": "Maha Bodhi Society (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maha_Bodhi_Society",
+   "unverified": true
+  },
+  {
+   "title": "Dalit Buddhist movement (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dalit_Buddhist_movement",
+   "unverified": true
+  },
+  {
+   "title": "Statement affirming the continuation of the institution of Dalai Lama, 2 July 2025 (dalailama.com)",
+   "url": "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025",
+   "unverified": true
+  },
+  {
+   "title": "Ancient Buddha relics returned to India after auction is canceled (NBC News, 2025)",
+   "url": "https://www.nbcnews.com/world/asia/ancient-buddha-relics-sold-india-13-million-auction-postponed-rcna222148",
+   "unverified": true
+  },
+  {
+   "title": "Nalanda Mahavihara (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1502",
    "unverified": true
   }
  ]

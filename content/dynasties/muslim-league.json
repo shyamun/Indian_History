@@ -10,7 +10,7 @@
   "ml": "മുസ്‌ലിം ലീഗ്"
  },
  "from": 1906,
- "to": 1947,
+ "to": 2026,
  "tagline": "From a club of nawabs to the party that won Pakistan",
  "taglineTr": {
   "hi": "नवाबों की एक संस्था से पाकिस्तान हासिल करने वाली पार्टी तक",
@@ -58,6 +58,14 @@
    "text": [
     "On 23 March 1940 [[fs:lahore-resolution|the League at Lahore]] asked for \"independent states\" in the northwest and east. The word Pakistan is not in the text, and Jinnah left open what he meant. With the Congress in jail after 1942 he built his party: students from Aligarh, landlords of Punjab, peasants of Bengal hoping to be rid of Hindu landlords. In 1946 it won nearly nine in ten Muslim seats, though only people with some property or schooling, a minority of adults, could vote.",
     "When talks on a loose federation failed, the League called a Direct Action Day on 16 August 1946. In Calcutta thousands were killed in four days, and killings spread to Noakhali, Bihar and Punjab. Ten months later all sides accepted [[event:independence-and-partition|Partition]]."
+   ]
+  },
+  {
+   "heading": "Three leagues",
+   "when": "1947–2026",
+   "text": [
+    "After Partition the League went three ways. In Pakistan it ruled at first, then broke into factions; the Pakistan Muslim League (N) of Nawaz Sharif led governments in the 1990s and from 2013, and his brother Shehbaz Sharif became prime minister in 2022 and again in 2024. In East Bengal the League was swept away in the elections of 1954, and in Bangladesh it survives only as a small party.",
+    "In India the Madras lawyer Muhammad Ismail founded the Indian Union Muslim League in March 1948. Its strength lay in Kerala's Malabar. It has sat in Parliament since 1952, and in Kerala's governments with the Congress-led front; its leader C. H. Mohammed Koya was briefly chief minister in 1979, and in May 2026 the party was back in government. Critics call a party of one faith communal; its leaders answer that it defends the rights of minorities within the Constitution."
    ]
   }
  ],
@@ -114,7 +122,8 @@
  ],
  "chapters": [
   "ch11",
-  "ch12"
+  "ch12",
+  "ch13"
  ],
  "related": [
   "congress",
@@ -135,6 +144,21 @@
   {
    "title": "Francis Robinson, Separatism among Indian Muslims (Cambridge University Press, 1974)",
    "url": "https://openlibrary.org/search?q=Separatism+among+Indian+Muslims+Robinson",
+   "unverified": true
+  },
+  {
+   "title": "Indian Union Muslim League (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indian_Union_Muslim_League",
+   "unverified": true
+  },
+  {
+   "title": "Pakistan Muslim League (N) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pakistan_Muslim_League_(N)",
+   "unverified": true
+  },
+  {
+   "title": "IUML announces five ministers in Kerala cabinet (Telangana Today, 17 May 2026)",
+   "url": "https://telanganatoday.com/iuml-announces-five-ministers-in-kerala-cabinet",
    "unverified": true
   }
  ]
