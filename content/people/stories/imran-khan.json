@@ -1,0 +1,87 @@
+{
+ "id": "imran-khan",
+ "name": "Imran Khan",
+ "names": {
+  "hi": "इमरान ख़ान",
+  "kn": "ಇಮ್ರಾನ್ ಖಾನ್",
+  "ta": "இம்ரான் கான்",
+  "te": "ఇమ్రాన్ ఖాన్",
+  "ml": "ഇമ്രാൻ ഖാൻ"
+ },
+ "tagline": "Pakistan's World Cup-winning cricket captain who became prime minister in 2018, was removed in 2022 and jailed from 2023",
+ "life": "born 1952",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore",
+  "islamabad"
+ ],
+ "summary": "Imran Khan was the greatest cricketer Pakistan produced and the captain who won the World Cup in 1992. He built a cancer hospital, founded a party against corruption and became prime minister in 2018, with the help, his opponents said, of the army. In 2019 he freed a captured Indian pilot to calm a crisis. He fell out with the generals, lost a vote in Parliament in 2022 and has been in prison since August 2023.",
+ "story": [
+  {
+   "heading": "The captain",
+   "when": "1952–1996",
+   "text": [
+    "He was born in Lahore on 5 October 1952 into a well-off Pashtun family of the Niazi tribe. He went to Aitchison College in Lahore and to Oxford, where he studied philosophy, politics and economics and played for the university. He first played for Pakistan in 1971 and became one of the finest fast bowlers and all-rounders of his time, admired in India as much as at home.",
+    "As captain he led Pakistan to victory in the World Cup at Melbourne in March 1992 and retired. He used his fame to raise money for a cancer hospital in Lahore, named after his mother, which opened in 1994 and treats poor patients free of charge."
+   ]
+  },
+  {
+   "heading": "The politician",
+   "when": "1996–2022",
+   "text": [
+    "In 1996 he founded the Pakistan Tehreek-e-Insaf (PTI), the Movement for Justice, against the two families, the Sharifs and the Bhuttos, who dominated politics. For years it won almost nothing. From 2011 young people flocked to his rallies; in 2013 the PTI won the government of Khyber Pakhtunkhwa, and in 2018 it won the most seats in the national assembly, and he became prime minister on 18 August. His rivals said the army had helped him win.",
+    "With India relations were bad from the start. After the bombing at [[event:pulwama-balakot|Pulwama]] and the Indian strike at Balakot in February 2019 he announced the release of the Indian pilot Abhinandan Varthaman 'as a gesture of peace'. In November 2019 he opened the corridor that lets Indian Sikhs visit the shrine of Guru Nanak at Kartarpur without a visa. But when India ended the special position of Kashmir in [[event:article-370|August 2019]], he expelled India's high commissioner, stopped trade and spoke against the Indian government at the United Nations and elsewhere.",
+    "At home his government struggled with debt and rising prices and quarrelled with the army's leaders. On 10 April 2022 he became the first Pakistani prime minister removed by a vote of no confidence. He said that America had plotted his fall, which Washington denied, and filled the streets with supporters. In November 2022 he was shot in the leg at a rally."
+   ]
+  },
+  {
+   "heading": "The prisoner",
+   "when": "2023–2026",
+   "text": [
+    "In May 2023 he was arrested in a corruption case, and his supporters attacked army buildings; thousands were detained. On 5 August 2023 he was arrested again after a conviction for selling state gifts and sent to Adiala jail near Rawalpindi. Further convictions followed; some were overturned on appeal, others added, among them fourteen years in January 2025 and seventeen years in December 2025. His party was not allowed to use its symbol in the election of February 2024, yet candidates it backed won the most seats, and a coalition of his rivals formed the government. He and human rights groups call the cases political; the government says they are about corruption. In 2026 he was still in prison."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was a cricketer whom India loved and a politician whom many Pakistanis still see as their only honest leader; his fall showed again how much power Pakistan's army holds."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Cricket records, election results, court judgments, his own books and interviews, and reporting from Pakistan and abroad."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he came to power with the army's help, and whether the cases against him are just or political."
+  }
+ ],
+ "related": [
+  "nawaz-sharif",
+  "asim-munir",
+  "pervez-musharraf"
+ ],
+ "sources": [
+  {
+   "title": "Imran Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Imran_Khan",
+   "unverified": true
+  },
+  {
+   "title": "Imran Khan, Pakistan: A Personal History (Bantam, 2011)",
+   "url": "https://openlibrary.org/search?q=Pakistan+A+Personal+History+Imran+Khan",
+   "unverified": true
+  },
+  {
+   "title": "Pakistan: Authorities must restore Imran Khan's rights as detention reaches third anniversary (Amnesty International, August 2026)",
+   "url": "https://www.amnesty.org/en/latest/news/2026/08/pakistan-authorities-must-restore-imran-khans-rights-as-detention-reaches-third-anniversary/",
+   "unverified": true
+  },
+  {
+   "title": "Imran Khan and wife sentenced to 17 years in Toshakhana 2 case (Dawn, December 2025)",
+   "url": "https://www.dawn.com/news/1962237",
+   "unverified": true
+  }
+ ]
+}
