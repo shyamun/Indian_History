@@ -1,0 +1,83 @@
+{
+ "id": "k-p-sharma-oli",
+ "name": "K. P. Sharma Oli",
+ "names": {
+  "hi": "के. पी. शर्मा ओली",
+  "kn": "ಕೆ. ಪಿ. ಶರ್ಮಾ ಓಲಿ",
+  "ta": "கே. பி. சர்மா ஒலி",
+  "te": "కె. పి. శర్మ ఓలి",
+  "ml": "കെ. പി. ശർമ ഒലി"
+ },
+ "tagline": "Communist leader who spent fourteen years in jail; three times prime minister of Nepal, overthrown in 2025",
+ "life": "born 1952",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Khadga Prasad Sharma Oli went from a teenage rebel in the plains of eastern Nepal to the head of its largest communist party and three times prime minister. He turned Nepal towards China after the Indian border blockade of 2015 and printed a map claiming land that India holds. In September 2025 young protesters drove him from power.",
+ "story": [
+  {
+   "heading": "Fourteen years in jail",
+   "when": "1952–2014",
+   "text": [
+    "He was born on 22 February 1952 in Terhathum in the eastern hills of Nepal and grew up in Jhapa, on the border with India's Bengal. As a teenager he joined communists inspired by the [[event:naxalite-insurgency|Naxalite]] rising across the border, who killed landlords in Jhapa; arrested in 1973, he spent fourteen years in prison, four of them in solitary confinement. Freed in 1987, he rose in the Communist Party of Nepal (Unified Marxist–Leninist), was home minister in 1994–95 and foreign minister in 2006–07, and became its chairman in 2014."
+   ]
+  },
+  {
+   "heading": "Prime minister",
+   "when": "2015–2024",
+   "text": [
+    "He first became prime minister in October 2015, during the blockade of the Indian border by protesting Madhesis that many Nepalis blamed on India; read [[event:nepal-earthquake-2015|about 2015]]. In March 2016 he signed an agreement in Beijing to trade through Chinese ports. After winning the election of 2017 in alliance with [[person:pushpa-kamal-dahal|Prachanda]]'s Maoists, he governed again from 2018; in 2020 his government printed a new map that claimed Kalapani and Lipulekh, and he said that the real Ayodhya of Lord Ram lay in Nepal. He dissolved parliament twice, in December 2020 and May 2021, and twice the Supreme Court restored it. He came back as prime minister in July 2024."
+   ]
+  },
+  {
+   "heading": "Fall",
+   "when": "2025–2026",
+   "text": [
+    "In September 2025 his government banned two dozen social media platforms. Thousands of young people marched against the ban and against corruption on 8 September; police fired and killed nineteen. The next day crowds burned parliament and the houses of leaders, and he resigned. [[person:sushila-karki|Sushila Karki]] led an interim government, and in the election of 5 March 2026 Oli lost his own seat in Jhapa to [[person:balendra-shah|Balendra Shah]], who became prime minister. In March 2026 he was arrested in the inquiry into the killings of the protesters. Read [[event:nepal-uprising-2025|about 2025]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made China a real alternative for Nepal to India, and his map of 2020 still stands as Nepal's official claim."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Parliamentary and court records, the official map of 2020, reports of the inquiry into September 2025, newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "His share of responsibility for the shootings of 8 September 2025."
+  }
+ ],
+ "related": [
+  "pushpa-kamal-dahal",
+  "balendra-shah",
+  "sushila-karki"
+ ],
+ "sources": [
+  {
+   "title": "K. P. Sharma Oli (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/KP_Sharma_Oli",
+   "unverified": true
+  },
+  {
+   "title": "2025 Nepalese Gen Z protests (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests",
+   "unverified": true
+  },
+  {
+   "title": "2026 Nepalese general election (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2026_Nepalese_general_election",
+   "unverified": true
+  },
+  {
+   "title": "Nepal's ex-PM Oli detained over alleged role in deadly protest crackdown (Al Jazeera, 28 March 2026)",
+   "url": "https://www.aljazeera.com/news/2026/3/28/nepals-ex-pm-arrested-over-alleged-role-in-protest-crackdown",
+   "unverified": true
+  }
+ ]
+}

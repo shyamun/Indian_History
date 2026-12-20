@@ -1,0 +1,79 @@
+{
+ "id": "khaleda-zia",
+ "name": "Khaleda Zia",
+ "names": {
+  "hi": "ख़ालिदा ज़िया",
+  "kn": "ಖಾಲಿದಾ ಜಿಯಾ",
+  "ta": "கலீதா ஜியா",
+  "te": "ఖలీదా జియా",
+  "ml": "ഖാലിദ സിയ"
+ },
+ "tagline": "Widow of Ziaur Rahman; first woman prime minister of Bangladesh and Sheikh Hasina's lifelong rival",
+ "life": "1946–2025",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "dhaka",
+  "chittagong"
+ ],
+ "summary": "Khaleda Zia was a soldier's wife with no wish for politics when her husband, President Ziaur Rahman, was murdered in 1981. She went on to lead the Bangladesh Nationalist Party for forty years, helped bring down a military ruler, and was prime minister twice. For three decades Bangladesh's politics turned on her rivalry with Sheikh Hasina, who in the end put her in jail.",
+ "story": [
+  {
+   "heading": "A soldier's wife",
+   "when": "1946–1981",
+   "text": [
+    "She was born Khaleda Khanam on 15 August 1946 in Jalpaiguri, in Bengal, and her family moved to Dinajpur in East Bengal after Partition. In 1960 she married Ziaur Rahman, an officer of the Pakistan army. In March 1971 he announced Bangladesh's independence on the radio from Chittagong; she and her two small sons were held by the Pakistani army until the [[event:bangladesh-liberation-war|war]] ended. Zia rose to be president from 1977 and founded the Bangladesh Nationalist Party, until officers killed him in Chittagong on 30 May 1981."
+   ]
+  },
+  {
+   "heading": "Against Ershad",
+   "when": "1982–1996",
+   "text": [
+    "She became the party's leader in 1984 and refused to take part in elections under General H. M. Ershad, who had seized power in 1982. In 1990 students and both great parties, hers and [[person:sheikh-hasina|Sheikh Hasina]]'s Awami League, drove him out. Her party won the election of 1991, and she became the first woman prime minister of Bangladesh. Parliament, not the president, would rule again. Her government made primary schooling free and compulsory and paid families to keep girls in school."
+   ]
+  },
+  {
+   "heading": "Rivals",
+   "when": "1996–2025",
+   "text": [
+    "She lost to Hasina in 1996 and won again in 2001 in alliance with the Islamist Jamaat-e-Islami. Those years brought bomb attacks by Islamist militants across the country, a grenade attack on Hasina's rally in 2004, and charges of corruption around her son [[person:tarique-rahman|Tarique]]; India accused her government of sheltering rebels from its northeast, and in 2004 ten truckloads of weapons meant for them were seized at Chittagong. In 2007 the army-backed caretaker government arrested both women. Hasina won in 2008, and in 2018 a court sentenced Khaleda for embezzling money meant for an orphans' trust; she called it revenge. She was freed on 6 August 2024, the day after Hasina fled to India, and acquitted by the Supreme Court in January 2025. She died in Dhaka on 30 December 2025, weeks before her party returned to power."
+   ]
+  }
+ ],
+ "legacy": [
+  "The first woman to govern Bangladesh. Her rivalry with Hasina shaped, and often paralysed, the country's democracy for thirty years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results, court judgments, the records of the arms seizure of 2004, newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "How far she was responsible for the militancy and corruption of 2001–2006, and whether the cases against her were justice or revenge."
+  }
+ ],
+ "related": [
+  "sheikh-hasina",
+  "tarique-rahman",
+  "muhammad-yunus"
+ ],
+ "sources": [
+  {
+   "title": "Khaleda Zia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khaleda_Zia",
+   "unverified": true
+  },
+  {
+   "title": "Lawrence Ziring, Bangladesh: From Mujib to Ershad (Oxford University Press, 1992)",
+   "url": "https://openlibrary.org/search?q=Ziring+Bangladesh+From+Mujib+to+Ershad",
+   "unverified": true
+  },
+  {
+   "title": "2004 Chittagong arms haul (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2004_Chittagong_arms_haul",
+   "unverified": true
+  }
+ ]
+}

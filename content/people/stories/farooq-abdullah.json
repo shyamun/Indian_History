@@ -1,0 +1,79 @@
+{
+ "id": "farooq-abdullah",
+ "name": "Farooq Abdullah",
+ "names": {
+  "hi": "फ़ारूक़ अब्दुल्ला",
+  "kn": "ಫಾರೂಕ್ ಅಬ್ದುಲ್ಲಾ",
+  "ta": "ஃபரூக் அப்துல்லா",
+  "te": "ఫరూఖ్ అబ్దుల్లా",
+  "ml": "ഫാറൂഖ് അബ്ദുല്ല"
+ },
+ "tagline": "Doctor and son of Sheikh Abdullah; three times chief minister of Jammu and Kashmir",
+ "life": "born 1937",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Farooq Abdullah has led the National Conference, Kashmir's oldest party, for most of the years since his father's death in 1982. Three times chief minister, he lived through the rise of armed rebellion, his own dismissal by Delhi and, in 2019, seven months of detention by the government he had often supported. In 2024 his son became chief minister.",
+ "story": [
+  {
+   "heading": "Sheikh Abdullah's son",
+   "when": "1937–1982",
+   "text": [
+    "He was born on 21 October 1937 at Soura near Srinagar, the eldest son of [[person:sheikh-abdullah|Sheikh Abdullah]], who spent much of the boy's youth in Indian jails. Farooq studied medicine in Jaipur and worked for years as a doctor in Britain, where he married an English nurse, Mollie. He came home in the 1970s, was made president of the party in 1981, and became chief minister when his father died in September 1982."
+   ]
+  },
+  {
+   "heading": "Dismissal and rebellion",
+   "when": "1983–1990",
+   "text": [
+    "He won the election of 1983 against [[person:indira-gandhi|Indira Gandhi]]'s Congress, but in July 1984 the governor dismissed him after his brother-in-law G. M. Shah took away a group of his legislators. In 1986 he made peace with [[person:rajiv-gandhi|Rajiv Gandhi]], and in 1987 their alliance won an election that many Kashmiris believed was rigged. Young men who had stood against him crossed into Pakistan for arms. When Delhi sent back the governor Jagmohan in January 1990 he resigned, and the valley fell into war; read [[event:kashmir-1990|about 1990]]."
+   ]
+  },
+  {
+   "heading": "Return and detention",
+   "when": "1996–2026",
+   "text": [
+    "He returned as chief minister in 1996, and in 2000 his assembly asked for the autonomy that the state had had before 1953, which [[person:atal-bihari-vajpayee|Vajpayee]]'s government rejected. He was a minister in [[person:manmohan-singh|Manmohan Singh]]'s government from 2009 to 2014. When the special status was ended on 5 August 2019 he was held under the Public Safety Act, a law of his father's; read [[event:article-370|about 2019]]. Freed in March 2020, he led an alliance of Kashmiri parties for the return of statehood. In October 2024 his son [[person:omar-abdullah|Omar]] became chief minister of the union territory."
+   ]
+  }
+ ],
+ "legacy": [
+  "For half a century the face of Kashmiris who chose India while demanding self-rule within it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His book My Dismissal (1985), government and court records, newspapers, and the memoir of the intelligence chief A. S. Dulat."
+  },
+  {
+   "label": "debated",
+   "text": "How far the election of 1987 was rigged, and how much the blame for what followed falls on him, on Delhi or on Pakistan."
+  }
+ ],
+ "related": [
+  "sheikh-abdullah",
+  "omar-abdullah",
+  "mehbooba-mufti",
+  "rajiv-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Farooq Abdullah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Farooq_Abdullah",
+   "unverified": true
+  },
+  {
+   "title": "Farooq Abdullah, My Dismissal (Vikas, 1985)",
+   "url": "https://openlibrary.org/search?q=Farooq+Abdullah+My+Dismissal",
+   "unverified": true
+  },
+  {
+   "title": "A. S. Dulat with Neha Bhatt, The Chief Minister and the Spy (Juggernaut, 2022)",
+   "url": "https://openlibrary.org/search?q=The+Chief+Minister+and+the+Spy",
+   "unverified": true
+  }
+ ]
+}
