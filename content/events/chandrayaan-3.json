@@ -20,11 +20,11 @@
  },
  "summary": "At four minutes past six in the evening on 23 August 2023 a small Indian spacecraft named Vikram set down softly on the Moon. Schools, tea stalls and Parliament had been watching the green line on the screen. India was the fourth country to land there, after the Soviet Union, the United States and China, and the first to do so near the south pole, where there may be ice. The whole mission cost about as much as an airliner.",
  "background": [
+  "India's space programme began in 1963 when [[person:vikram-sarabhai|Vikram Sarabhai]]'s young team fired a rocket from a fishing village near Trivandrum. He wanted satellites for weather, telephones and village schools, not for glory. After 1974, when India exploded a nuclear device, others refused to sell it parts, and it had to build its own engines.",
   "The early days were improvised. The scientists at Thumba used a church as their office and workshop, carried rocket parts on bicycles and once on a bullock cart, and launched American and French sounding rockets to study the upper air. India's first satellite, Aryabhata, went up on a Soviet rocket in 1975, and in 1980 an Indian rocket, the SLV-3, put a satellite into orbit for the first time; its project director was the young engineer A. P. J. Abdul Kalam. In 1984 Rakesh Sharma flew to a Soviet space station and told the prime minister that India looked \"better than the whole world\".",
   "The hardest lesson was the cryogenic engine, which burns liquid hydrogen and oxygen and is needed to lift heavy satellites. In 1993 Russia agreed to sell India the engines and the know-how, but under American pressure it sold only the engines. Indian engineers spent two decades building their own, and the first fully successful flight of a rocket with an Indian-made cryogenic stage came in 2014.",
-  "Chandrayaan-1 carried a small probe that was dropped onto the Moon on purpose, and an American instrument on board found the signs of water spread thinly across the surface, a result announced in 2009. Chandrayaan-2's orbiter, unlike its lander, worked well, and it was still circling the Moon in 2023, ready to relay messages if needed.",
-  "India's space programme began in 1963 when [[person:vikram-sarabhai|Vikram Sarabhai]]'s young team fired a rocket from a fishing village near Trivandrum. He wanted satellites for weather, telephones and village schools, not for glory. After 1974, when India exploded a nuclear device, others refused to sell it parts, and it had to build its own engines.",
   "In 2008 Chandrayaan-1 circled the Moon and helped to find molecules of water in its soil. In 2014 India's first probe to Mars reached its orbit at the first attempt, for less money than the film Gravity had cost.",
+  "Chandrayaan-1 carried a small probe that was dropped onto the Moon on purpose, and an American instrument on board found the signs of water spread thinly across the surface, a result announced in 2009. Chandrayaan-2's orbiter, unlike its lander, worked well, and it was still circling the Moon in 2023, ready to relay messages if needed.",
   "In September 2019 Chandrayaan-2's lander crashed in the last two kilometres. On live television the prime minister held the weeping head of the agency in his arms."
  ],
  "story": [
@@ -39,20 +39,23 @@
    "heading": "Forty days",
    "when": "14 July–23 August 2023",
    "text": [
-    "The rocket rose from Sriharikota on 14 July. To save fuel the craft swung itself outwards in wider and wider loops around the Earth. Four days before its landing a Russian probe on its way to the same region crashed."
+    "The rocket rose from Sriharikota on 14 July. To save fuel the craft swung itself outwards in wider and wider loops around the Earth. Four days before its landing a Russian probe on its way to the same region crashed.",
+    "The rocket was the LVM3, India's heaviest, which had earlier carried Chandrayaan-2 and dozens of commercial satellites. It placed the craft, a lander with the rover inside and a propulsion module to carry them, into an orbit around the Earth. On 5 August the craft was captured by the Moon's gravity, and on 17 August the lander separated from the propulsion module and began to lower its orbit step by step."
    ]
   },
   {
    "heading": "Nineteen minutes",
    "when": "23 August",
    "text": [
-    "At 5.44 in the afternoon the computer on board took over. Nobody on the ground could steer any more. From thirty kilometres it fell, braked, hung for a moment at 150 metres, looked for a flat spot and sank down. \"India is on the Moon\", said Somanath. Strangers hugged each other in the streets; in mosques, temples and churches people had prayed for the machine."
+    "At 5.44 in the afternoon the computer on board took over. Nobody on the ground could steer any more. From thirty kilometres it fell, braked, hung for a moment at 150 metres, looked for a flat spot and sank down. \"India is on the Moon\", said Somanath. Strangers hugged each other in the streets; in mosques, temples and churches people had prayed for the machine.",
+    "More than eight million people watched the landing live on the space agency's YouTube channel at the same moment, a record for that site at the time. The prime minister, attending a summit in Johannesburg, joined by video and waved a small flag. Within minutes the space agency's account posted a message in the lander's voice: \"India, I reached my destination, and you too.\""
    ]
   },
   {
    "heading": "Two weeks of work",
    "when": "24 August–3 September",
    "text": [
+    "Pragyan carried two instruments that fired a laser and X-rays at the soil and read the light that came back. Besides sulphur, they found aluminium, calcium, iron, chromium, titanium, manganese, silicon and oxygen. The rover moved slowly, a centimetre a second, and its controllers had to steer it around a crater four metres wide that appeared in its path. Its wheels left prints showing the emblem of the space agency and the national lion capital.",
     "A rover of twenty-six kilos, Pragyan, rolled down a ramp and drove a hundred metres. It found sulphur in the soil. A thermometer pushed into the ground showed more than fifty degrees at the surface and ten below zero eight centimetres down. Then the Moon's night came, two weeks at minus two hundred degrees, and neither woke again.",
     "Before the night fell, the engineers tried one more thing. On 3 September they fired Vikram's engines again, and the lander rose about forty centimetres off the ground and set down again a short distance away, showing that a craft could lift off from the Moon, a step needed for any future mission to bring samples home. The propulsion module that had carried the lander to the Moon was later steered back into orbit around the Earth."
    ]
