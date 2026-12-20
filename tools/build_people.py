@@ -138,6 +138,17 @@ def span_of(text):
     return None
 
 
+
+def drop_years(role, whens):
+    """The role line is shown under the years, so a last part of it that repeats them is left out:
+    "king of Magadha, 6th–5th century BCE" under "6th–5th century BCE" becomes "king of Magadha"."""
+    head, sep, tail = role.rpartition(',')
+    nums = re.findall(r'\d+', tail)
+    if sep and head.strip() and any(w and w.strip() and (w.strip() in tail or (nums and nums == re.findall(r'\d+', w)))
+                                    for w in whens):
+        return head.rstrip()
+    return role
+
 def active_year(when, role, event_years, chapter_span):
     """A year in which the person was active: to sort the list, choose the era and open the map."""
     born = re.match(r'born (?:c\. )?(\d{4})$', when or '')
@@ -337,7 +348,9 @@ def build():
             e = entry(r['name'])
             e.setdefault('full', r['name'])
             e['rulers'].append([d['id'], i])
-            e['when'] = e['when'] or r.get('when', '')
+            if not e['when'] and r.get('when'):
+                e['when'] = r['when']
+                e['whenFrom'] = (d['id'], i)
             # The note is written for the list on the dynasty page; on its own it needs the house's name.
             if not e['role'] and r.get('note'):
                 house = re.sub(r'^The ', '', d['name'])
@@ -403,11 +416,13 @@ def build():
         if x.get('f'):
             row['f'] = 1
         for did, i in e['rulers']:
-            for lang, x in dyn_tr.get((did, i), {}).items():
-                if x.get('name'):
-                    e['names'].setdefault(lang, x['name'])
-                if e.get('roleFrom') == (did, i) and x.get('note') and dyn_house.get(did, {}).get(lang):
-                    e['roleTr'].setdefault(lang, f"{dyn_house[did][lang]} · {x['note']}")
+            for lang, rt in dyn_tr.get((did, i), {}).items():
+                if rt.get('name'):
+                    e['names'].setdefault(lang, rt['name'])
+                if e.get('whenFrom') == (did, i) and rt.get('when'):
+                    e['whenTr'].setdefault(lang, rt['when'])
+                if e.get('roleFrom') == (did, i) and rt.get('note') and dyn_house.get(did, {}).get(lang):
+                    e['roleTr'].setdefault(lang, f"{dyn_house[did][lang]} · {rt['note']}")
         for lang, n in dyn_tr_p.get(pid, {}).items():
             e['names'].setdefault(lang, n)
         if e['names']:
@@ -418,9 +433,10 @@ def build():
             if e['whenTr'] and not x.get('when'):
                 row['whenTr'] = e['whenTr']
         if e['role']:
-            row['role'] = e['role']
+            row['role'] = drop_years(e['role'], [when])
             if e['roleTr']:
-                row['roleTr'] = e['roleTr']
+                row['roleTr'] = {lang: drop_years(r, [(row.get('whenTr') or {}).get(lang), when])
+                                 for lang, r in e['roleTr'].items()}
         if e['story']:
             row['story'] = 1
             if e['storyTr']:
