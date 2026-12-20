@@ -13,6 +13,14 @@
 - `tools/check_links.py`: lists every source, finds malformed or doubled addresses (none found), and with `--online` opens each address. Not yet run online (no access to those sites from here).
 - Pictures of people: not added, because the network here refuses Wikimedia Commons.
 - Documents (PENDING_WORK.md, README.md, CONTRIBUTING.md, tools/README.md) updated for this branch.
+- 20 December 2026 (later session), small fixes and tests:
+  - One spelling per language for the Hoysala, Kakatiya and Pratihara names (Malayalam ഹൊയ്സള, Tamil ஹொய்சள and காகதீய, Telugu హొయసల, Kannada ಪ್ರತಿಹಾರ, Tamil பிரதிகார) in every text and list.
+  - Role lines no longer repeat the years shown above them ("king of Magadha" under "6th–5th century BCE"), in all six languages (`drop_years` in `tools/build_people.py`).
+  - Bug fixed in `tools/build_people.py`: 113 rulers named only on dynasty pages showed their years in Malayalam in every language; their translated years now come from the same ruler entry.
+  - Ten new Dynasties & groups pages, so every Indian power in the ruler list has one: Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras of Sindh, Kingdom of Sikkim, Kalabhras, Maitrakas of Valabhi, Gond kings of Garha, Somavamshis of Odisha, Sultanate of the Maldives (76 pages in all; 986 people). Malé added to the places.
+  - Phone layout tested in all six languages on 19 pages each: Tamil and Malayalam pushed the page wider than the screen (the "Report a problem" link in the draft notice, and long words in person and dynasty cards); fixed in `app.css`.
+  - Map popups (8 places and years), timeline bars and the panel's names open the right dynasty pages; no script errors.
+  - Offline: after "Keep every chapter offline" in Hindi, with the network off and the page reloaded, chapters, events, dynasties, people, the freedom collection, the timeline, region and state pages and the map all open.
 
 ---
 

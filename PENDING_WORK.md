@@ -65,12 +65,9 @@ The last session made its JSON with small scripts that are not in the repo. Edit
 
 ### 1. Tests still open
 
-Done tests are in Changes.md. Still to test by hand: phone layout in Hindi, Tamil and Telugu; clicking map popups, timeline rows and panel names through to dynasty pages; turning the network off after "Keep every chapter offline".
-
-Found while testing, still open:
-- [ ] Malayalam names for the Hoysalas differ (ഹൊയ്സാലർ on the page, ഹൊയ്സളന്മാർ in the ruler list); other names may differ too. For the native review.
-- [ ] Some role lines repeat the years ("king of Magadha, 6th–5th century BCE" under "6th–5th century BCE").
-- [ ] Indian powers in the ruler list with no dynasty page yet: Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras of Sindh, Sikkim, Kalabhras, Maitrakas of Valabhi, Gonds of Garha, Somavamshis of Odisha, Maldives sultanate.
+Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in all six languages, map popups, timeline rows and panel names through to dynasty pages, offline reading after "Keep every chapter offline". Still open:
+- [ ] Indic text on a real phone and on Windows (headless Chrome on Linux shows all five scripts correctly with the app's Noto fonts).
+- [ ] Translate the ten new dynasty pages of 20 December (Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras, Sikkim, Kalabhras, Maitrakas, Gonds of Garha, Somavamshis, Maldives sultanate): they show the "English" chip in the other languages.
 
 ### 2. History up to December 2026: gaps
 Checked 20 December 2026. Chapter 13 runs to December 2026, and the 31 new event pages reach 2026. The gaps:

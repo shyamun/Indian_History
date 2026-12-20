@@ -523,6 +523,9 @@ html.layout-mobile .lang-picker select { font-size: 13px; padding: 5px 24px 5px 
 html.layout-mobile .layout-menu { right: 8px; }
 html.layout-mobile .disclaimer { font-size: 12.5px; padding: 6px 10px; gap: 8px; line-height: 1.35; }
 html.layout-mobile .disclaimer [data-i18n="ui.disclaimer.text"] { display: none; }
+/* Long labels (Tamil, Malayalam) must not push the phone page wider than the screen. */
+html.layout-mobile .disclaimer p { overflow-wrap: break-word; }
+html.layout-mobile .disclaimer .link-btn { white-space: normal; text-align: right; min-width: 0; max-width: 36%; flex: 0 1 auto; }
 html.layout-mobile main { padding-bottom: var(--bottomnav-h); }
 html.layout-mobile .bottomnav {
   display: flex; position: fixed; left: 0; right: 0; bottom: 0; height: var(--bottomnav-h); z-index: 30;
@@ -923,3 +926,6 @@ html.layout-desktop .topbar.fit-menu .topnav a { padding: 8px 6px; font-size: 14
 .topbar.fit-short .topnav .nav-short { display: inline; }
 html.layout-desktop .topbar.fit-small .topnav { gap: 0; }
 html.layout-desktop .topbar.fit-small .topnav a { padding: 8px 4px; font-size: 12.5px; }
+
+/* Long words in Tamil and Malayalam must not push cards past the edge of a phone screen. */
+.person-card, .dynasty-card { min-width: 0; overflow-wrap: anywhere; }
