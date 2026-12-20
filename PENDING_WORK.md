@@ -24,7 +24,7 @@ Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged an
 
 Done on `v0.4-people-and-dynasties`:
 
-- **People tab** (`#/people`, `#/person/<id>`): 994 people, each with a page and a drawn portrait. 128 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **People tab** (`#/people`, `#/person/<id>`): 1,008 people, each with a page and a drawn portrait. 142 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 76 pages (52 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
 - **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **33 new event pages** from Naxalbari (1967) to December 2026, most of them 2,000–2,700 words, in all six languages.
 - `tools/check_content.py`: 0 errors, 215 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
@@ -70,15 +70,14 @@ Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in 
 
 ### 2. History up to December 2026: gaps
 Checked 20 December 2026. Chapter 13 runs to December 2026, and the 33 new event pages reach 2026. The gaps:
-- [ ] **Leaders of 2009 to 2026 with no person page at all.** Done on 20 December 2026: Mamata Banerjee and Nitish Kumar (life stories in all six languages). Still without a page though the texts name them: Naveen Patnaik, Chandrababu Naidu, Mulayam Singh Yadav, Rajnath Singh, Pinarayi Vijayan, Farooq Abdullah, K. P. Sharma Oli, Tarique Rahman, Akhilesh Yadav, Revanth Reddy, Mehbooba Mufti, Hemant Soren, Nirmala Sitharaman, Khaleda Zia. (Sushma Swaraj and Imran Khan have short pages; they need life stories.)
-- [ ] **Present-day people with a page but no life story:** 164 people active since 1940 had only a short page. Written on 20 December 2026, in all six languages: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus and Vijay. The rest (about 155) still have only a short page; next: Mayawati, Lalu Prasad Yadav, S. Jaishankar, Suvendu Adhikari, Anna Hazare.
+- [ ] **Present-day people with a page but no life story:** 164 people active since 1940 had only a short page. Written on 20 December 2026, in all six languages: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus and Vijay. The rest (about 155) still have only a short page; next: Mayawati, Lalu Prasad Yadav, S. Jaishankar, Suvendu Adhikari, Anna Hazare, Sushma Swaraj, Imran Khan.
 - [ ] **Events of the 2010s with no page of their own.** Written on 20 December 2026, in all six languages: the Doklam stand-off of 2017 and Pulwama and Balakot in 2019, both a little under the 2,000-word guide. Still without a page: the Uttarakhand floods of 2013, the Kerala floods of 2018, the G20 summit in Delhi in 2023.
 
-### 3. More complete life stories (128 of 994)
+### 3. More complete life stories (142 of 1,008)
 Written on 20 December 2026, in all six languages: Guru Tegh Bahadur, Nur Jahan, Hemu, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose. The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Bairam Khan, Shahu, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 4. Pictures of people
-Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 128 life stories. Never use a picture without a clear licence.
+Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 142 life stories. Never use a picture without a clear licence.
 Not possible in the sessions so far, including the one of 20 December 2026: the network refuses commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org and api.wikimedia.org, the web-fetch tool is held to the same rules, and the request to allow these sites was rejected by the environment service. It needs a machine that can reach Wikimedia Commons, or pictures the owner supplies. Quickest route: the Wikipedia API `action=query&prop=pageimages&piprop=name` for 50 names at a time gives each person's lead picture; the Commons API `action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=400` gives its licence, author and a 400-pixel copy.
 
 ### 5. Check sources
