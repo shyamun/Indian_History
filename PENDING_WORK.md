@@ -71,8 +71,8 @@ Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in 
 
 ### 2. History up to December 2026: gaps
 Checked 20 December 2026. Chapter 13 runs to December 2026, and the 31 new event pages reach 2026. The gaps:
-- [ ] **Leaders of 2009 to 2026 with no person page at all**, though the texts name them: for example Mamata Banerjee (chapter 13 and four event pages) and Nitish Kumar (three event pages). Go through chapter 13 and the new event pages for names that are not yet linked.
-- [ ] **Present-day people with a page but no life story:** of the people active since 1940, 164 have only a short page. Among the most named: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus. The 111 existing life stories all reach the person's death or 2026.
+- [ ] **Leaders of 2009 to 2026 with no person page at all.** Done on 20 December 2026: Mamata Banerjee and Nitish Kumar (life stories in English). Still without a page though the texts name them: Naveen Patnaik, Chandrababu Naidu, Mulayam Singh Yadav, Sushma Swaraj, Rajnath Singh, Pinarayi Vijayan, Farooq Abdullah, K. P. Sharma Oli, Tarique Rahman, Akhilesh Yadav, Revanth Reddy, Mehbooba Mufti, Hemant Soren, Nirmala Sitharaman, Imran Khan, Khaleda Zia.
+- [ ] **Present-day people with a page but no life story:** 164 people active since 1940 had only a short page. Written on 20 December 2026, in English: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus and Vijay. The rest (about 155) still have only a short page; next: Mayawati, Lalu Prasad Yadav, S. Jaishankar, Suvendu Adhikari, Anna Hazare.
 - [ ] **Events of the 2010s with no page of their own** (some are mentioned in passing, some not at all): for example the Uttarakhand floods of 2013, the Doklam stand-off of 2017, the Kerala floods of 2018, Pulwama and Balakot in 2019, the G20 summit in Delhi in 2023.
 
 ### 3. More complete life stories (111 of 947)
