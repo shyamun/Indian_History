@@ -4885,6 +4885,21 @@
    }
   },
   {
+   "id": "doklam-standoff",
+   "chapter": "ch13",
+   "y": 2017,
+   "when": "June–August 2017",
+   "title": "Indian soldiers stop a Chinese road on a plateau claimed by Bhutan; a 73-day standoff follows.",
+   "place": "doklam",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "tibetchina",
+    "northeast"
+   ]
+  },
+  {
    "id": "rights-judgments-2018",
    "chapter": "ch13",
    "y": 2018,
@@ -4998,6 +5013,20 @@
      "title": "ആരാണ് പൗരൻ? 2019-ലെ നിയമവും പ്രതിഷേധങ്ങളും"
     }
    }
+  },
+  {
+   "id": "pulwama-balakot",
+   "chapter": "ch13",
+   "y": 2019,
+   "when": "February 2019",
+   "title": "A suicide bomber kills forty policemen in Kashmir; Indian jets strike inside Pakistan.",
+   "place": "pulwama",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "northwest"
+   ]
   },
   {
    "id": "covid-19-in-india",
