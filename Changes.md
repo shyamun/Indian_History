@@ -2,13 +2,15 @@
 
 ## Version 0.4: People, Dynasties & groups, stories until 2026 (branch `v0.4-people-and-dynasties`)
 
-**Status, 19 December 2026:** work in progress on branch `v0.4-people-and-dynasties` (made from `main` after pull request #7, the freedom struggle collection 1857–1947, 213 events and 201 fighters in six languages). No pull request yet. What is still open is in [PENDING_WORK.md](PENDING_WORK.md), section 4.
+**Status, 20 December 2026:** work in progress on branch `v0.4-people-and-dynasties` (made from `main` after pull request #7, the freedom struggle collection 1857–1947, 213 events and 201 fighters in six languages). No pull request yet. What is still open is in [PENDING_WORK.md](PENDING_WORK.md), section 4.
 
-- **People tab** (`#/people`, `#/person/<id>`, `assets/js/person.js`, `assets/js/portrait.js`): 947 people from the chapters, events, freedom collection, life stories and dynasty pages, each once, with filters. Every person has a drawn symbol for their role (a picture can replace it in `data/portraits.json`, empty so far). 96 complete life stories in `content/people/stories/`; the 201 freedom fighters have short lives; the rest gather what the other pages say about them. Names in chapters, events, freedom and dynasty pages link to the person, in all six languages (`content/people/links/<lang>.json`). Built by `tools/build_people.py`; hand corrections in `content/people/extra.json`.
+- **People tab** (`#/people`, `#/person/<id>`, `assets/js/person.js`, `assets/js/portrait.js`): 947 people from the chapters, events, freedom collection, life stories and dynasty pages, each once, with filters. Every person has a drawn symbol for their role (a picture can replace it in `data/portraits.json`, empty so far). 111 complete life stories in `content/people/stories/`; the 201 freedom fighters have short lives; the rest gather what the other pages say about them. Names in chapters, events, freedom and dynasty pages link to the person, in all six languages (`content/people/links/<lang>.json`). Built by `tools/build_people.py`; hand corrections in `content/people/extra.json`.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`, `assets/js/dynasty.js`, `assets/js/emblem.js`): 66 pages (42 dynasties, 24 groups) in `content/dynasties/`, told from the side of the house or group, with rulers, members, events and sources; linked from the map, the panel, the timeline, person pages and search. Built and checked by `tools/build_dynasties.py`.
-- **Stories until 2026**: chapter 12 now ends in 2008; new chapter 13 "Our own time" (2009–2026, 5 story pages). 31 new event pages from Naxalbari (1967) to December 2026, about 900–1,400 words each.
+- **Stories until 2026**: chapter 12 now ends in 2008; new chapter 13 "Our own time" (2009–2026, 5 story pages). 31 new event pages from Naxalbari (1967) to December 2026; on 20 December each was lengthened from about 900–1,400 to 2,000–2,700 words, with the same paragraphs added in all five translations.
 - Dark mode repaired; top bar fits in every language; search, offline saving and `check_content.py` cover the new tabs.
-- `check_content.py`: 0 errors, about 330 warnings. Opened in headless Chrome without errors in English on every page, and in the other languages on a sample. The new texts are English only, and their sources are marked unverified.
+- `check_content.py`: 0 errors, 209 warnings. Opened in headless Chrome without errors in English on every page, and in the other languages on a sample. All new texts are translated into Hindi, Kannada, Tamil, Telugu and Malayalam (machine drafts); their sources are marked unverified.
+- `tools/check_links.py`: lists every source, finds malformed or doubled addresses (none found), and with `--online` opens each address. Not yet run online (no access to those sites from here).
+- Pictures of people: not added, because the network here refuses Wikimedia Commons.
 - Documents (PENDING_WORK.md, README.md, CONTRIBUTING.md, tools/README.md) updated for this branch.
 
 ---
@@ -184,7 +186,7 @@ In order of value. Each is static HTML, CSS and JavaScript plus JSON files.
 
 ## 5. Other fixes found in review
 
-- [ ] Check every source link with a script on a machine with internet access (`tools/check_links.py`); replace the broken ones.
+- [ ] Check every source link with a script on a machine with internet access (`tools/check_links.py`, written 20 December 2026, still to be run online); replace the broken ones.
 - [x] Make the names in `dynasties.json` match the map's names (via `polity_names.json`). Session 14: 162 entries list their map names under `map`; 81 map names now read the same as the list (`dyn` in `polity_names.json`), checked by `check_content.py`.
 - [x] Add the missing post-1947 map changes: Pondicherry and the French settlements (1954), Dadra and Nagar Haveli (1954), Daman and Diu (with Goa, 1961).
 - [ ] Switch on the FormSubmit inbox (one test report, then "Activate Form"); optionally add GitHub issue templates for reports.

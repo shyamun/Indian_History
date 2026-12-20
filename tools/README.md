@@ -8,6 +8,16 @@ Checks chapters, events, freedom pages, people, life stories, dynasty pages, pla
 python3 tools/check_content.py
 ```
 
+## check_links.py
+
+Lists and checks every source in the content (event pages, chapters, life stories, dynasty pages, freedom entries). The plain run reports malformed or doubled addresses and how many sources are still marked `unverified`; `--online` also opens every address and reports its HTTP status; `--list` prints all sources as tab-separated lines. A status of 200 only shows that the page exists: remove `unverified` by hand after reading the page.
+
+```sh
+python3 tools/check_links.py
+python3 tools/check_links.py --online            # needs ordinary internet access
+python3 tools/check_links.py --online --host openlibrary.org
+```
+
 ## build_search.py
 
 Builds the search lists in `content/search/<lang>.json` (chapters, events, people from `content/people/index.json`, places, dynasties and regions, in each language). Run it after changing chapters, events, places, dynasties or regions; `check_content.py` reports a list that is out of date.

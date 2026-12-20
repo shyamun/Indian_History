@@ -1,7 +1,7 @@
 # Pending work: read this first
 
 Hand-off for the next person or Claude session continuing Itihāsa.
-Last updated: 19 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`, no pull request yet).
+Last updated: 20 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`, no pull request yet).
 Finished work is not listed as a to-do here; its history is in [Changes.md](Changes.md). When something below is done, delete it from section 4 and say so in Changes.md. Write new pending work into section 4.
 
 ## 1. What the owner wants (19 December 2026)
@@ -26,8 +26,8 @@ Done on `v0.4-people-and-dynasties`:
 
 - **People tab** (`#/people`, `#/person/<id>`): 947 people, each with a page and a drawn portrait. 111 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 66 pages (42 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
-- **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **31 new event pages** from Naxalbari (1967) to December 2026 (list in section 4, item 4).
-- `tools/check_content.py`: 0 errors, about 330 warnings (unverified sources, untranslated new content, short new events).
+- **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **31 new event pages** from Naxalbari (1967) to December 2026, each 2,000–2,700 words, in all six languages.
+- `tools/check_content.py`: 0 errors, 209 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
 - Opened in headless Chrome with no errors: every page in English on desktop; all chapters, events and dynasties plus every third person in the other five languages on desktop and in English on a phone. Only `#/event/founding-of-the-khalsa` in Malayalam still said "Loading" when the script looked; open it once by hand.
 
 ## 3. How the new pieces work
@@ -46,6 +46,9 @@ Done on `v0.4-people-and-dynasties`:
 
 ### Links inside text
 `[[person:id|label]]`, `[[event:id|label]]` (also `#step-N`, `#background`, `#aftermath`, `#people`, `#how`), `[[dynasty:id|label]]`, `[[fs:id|label]]` for the freedom collection. In translations keep the link and translate only the words after `|`.
+
+### Translations
+All new content is translated into hi, kn, ta, te and ml (machine drafts, not yet read by native speakers). Files: `content/i18n/<lang>/chapters/ch13.json` (`pages`), `content/i18n/<lang>/events/<id>.json`, `content/i18n/<lang>/people/<id>.json`, `content/i18n/<lang>/dynasties/<id>.json`. A missing name is filled when the text that names the person is translated (a chapter, an event, or the `rulers` list of a translated dynasty page), or with a `names` entry in the life story.
 
 ### Build order after changing content (run in `tools/`)
 1. `build_freedom.py` (only if freedom pages changed)
@@ -82,30 +85,17 @@ Found while testing, still open:
 Written on 19 December 2026: Humayun, Jahangir, Iltutmish, Balban, Muhammad bin Tughlaq, Sambhaji, Tarabai, Didda, Rudrama Devi, Malik Ambar, Guru Arjan, Ibn Battuta, Srinivasa Ramanujan, C. V. Raman, Sree Narayana Guru.
 Next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Sher Shah Suri's rival Hemu, Bairam Khan, Nur Jahan, Shahu, Guru Tegh Bahadur, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
-### 3. Translations of everything new
-Kannada first, then Hindi, Tamil, Telugu, Malayalam. Until then English shows with the "English" chip.
-
-| What | Count | hi | kn | ta | te | ml |
-|---|---|---|---|---|---|---|
-| Chapter 13 story pages | 5 pages | ✔ | ✔ | ✔ | ✔ | ✔ |
-| New event pages | 31 | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Life stories | 111 | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Dynasty and group pages | 66 | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Names of people (no translated name yet) | 279 | ✔ | ✔ | ✔ | ✔ | ✔ |
-
-Files: `content/i18n/<lang>/chapters/ch13.json` (`pages`), `content/i18n/<lang>/events/<id>.json`, `content/i18n/<lang>/people/<id>.json`, `content/i18n/<lang>/dynasties/<id>.json`. A missing name is filled when the text that names the person is translated (a chapter, an event, or the `rulers` list of a translated dynasty page), or with a `names` entry in the life story.
-
-### 4. Lengthen the 31 new event pages
-They are about 900–1,400 words; the guide is 2,000–3,500 (background 300–600, story 800–1,500, aftermath 300–600). If a paragraph count changes after a page is translated, change the translations in the same commit.
-`article-370`, `ayodhya`, `bangladesh-uprising-2024`, `bhopal-gas-disaster`, `chandrayaan-3`, `citizenship-law-protests`, `covid-19-in-india`, `demonetisation-and-gst`, `election-2014`, `election-2024`, `farmers-protest`, `galwan-clash`, `gujarat-2002`, `indian-ocean-tsunami`, `kashmir-1990`, `mandal-commission`, `manipur-violence-2023`, `mumbai-attacks-2008`, `naxalite-insurgency`, `nepal-earthquake-2015`, `nepal-uprising-2025`, `operation-sindoor`, `protests-2011-2012`, `rights-judgments-2018`, `rights-laws-2005`, `sri-lanka-crisis-2022`, `state-elections-2026`, `taliban-return-2021`, `telangana-statehood`, `violence-of-1984`, `womens-reservation-and-delimitation`.
-
-### 5. Pictures of people
+### 3. Pictures of people
 Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 111 life stories. Never use a picture without a clear licence.
+Not possible in the sessions so far: their network refuses commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org and api.wikimedia.org. It needs a machine that can reach Wikimedia Commons, or pictures the owner supplies.
 
-### 6. Check sources
-Most event, story and dynasty sources are marked `unverified` (nobody opened them). Open each, fix or replace broken or wrong ones, add book sources, and remove `unverified`. The older plan named `tools/check_links.py`, but that file does not exist yet; write it, or check by hand.
+### 4. Check sources
+1,661 of the 1,822 sources (1,381 different addresses: 813 Wikipedia, 319 Open Library searches, 98 Britannica, 50 UNESCO and about 100 others) are marked `unverified`: nobody has opened them.
+- `tools/check_links.py` (written 20 December 2026) does the mechanical part: `--list` prints every source, the plain run finds malformed or doubled addresses (none left), and `--online` opens every address and reports its status. It could not be run online here, because this environment's network refuses these sites. Run it on a machine with ordinary internet access and replace what does not answer 200.
+- Then read each page and remove `unverified` only when the page supports the text. Add a book where a page cites only Wikipedia.
+- Check first the newest pages: what they say about 2026 (the state elections, women's seats and delimitation, Nepal's election, Manipur's new government, chapter 13) rests on sources nobody has opened. When the event pages were lengthened on 20 December, only background that could be stood behind was added, and those 2026 statements were left as they were.
 
-### 7. Older open points
+### 5. Older open points
 - Native-speaker review of all translations (they are machine drafts).
 - FormSubmit inbox activation (owner only; see README).
 - Indic text rendering on a real phone and on Windows.
