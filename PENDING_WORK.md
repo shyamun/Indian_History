@@ -69,7 +69,7 @@ Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in 
 - [ ] Indic text on a real phone and on Windows (headless Chrome on Linux shows all five scripts correctly with the app's Noto fonts).
 
 ### 2. History up to December 2026: gaps
-Checked 20 December 2026. Chapter 13 runs to December 2026, and the 31 new event pages reach 2026. The gaps:
+Checked 20 December 2026. Chapter 13 runs to December 2026, and the 33 new event pages reach 2026. The gaps:
 - [ ] **Leaders of 2009 to 2026 with no person page at all.** Done on 20 December 2026: Mamata Banerjee and Nitish Kumar (life stories in all six languages). Still without a page though the texts name them: Naveen Patnaik, Chandrababu Naidu, Mulayam Singh Yadav, Rajnath Singh, Pinarayi Vijayan, Farooq Abdullah, K. P. Sharma Oli, Tarique Rahman, Akhilesh Yadav, Revanth Reddy, Mehbooba Mufti, Hemant Soren, Nirmala Sitharaman, Khaleda Zia. (Sushma Swaraj and Imran Khan have short pages; they need life stories.)
 - [ ] **Present-day people with a page but no life story:** 164 people active since 1940 had only a short page. Written on 20 December 2026, in all six languages: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus and Vijay. The rest (about 155) still have only a short page; next: Mayawati, Lalu Prasad Yadav, S. Jaishankar, Suvendu Adhikari, Anna Hazare.
 - [ ] **Events of the 2010s with no page of their own.** Written on 20 December 2026, in all six languages: the Doklam stand-off of 2017 and Pulwama and Balakot in 2019, both a little under the 2,000-word guide. Still without a page: the Uttarakhand floods of 2013, the Kerala floods of 2018, the G20 summit in Delhi in 2023.
@@ -78,11 +78,11 @@ Checked 20 December 2026. Chapter 13 runs to December 2026, and the 31 new event
 Written on 20 December 2026, in all six languages: Guru Tegh Bahadur, Nur Jahan, Hemu, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose. The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Bairam Khan, Shahu, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 4. Pictures of people
-Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 111 life stories. Never use a picture without a clear licence.
+Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 128 life stories. Never use a picture without a clear licence.
 Not possible in the sessions so far, including the one of 20 December 2026: the network refuses commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org and api.wikimedia.org, the web-fetch tool is held to the same rules, and the request to allow these sites was rejected by the environment service. It needs a machine that can reach Wikimedia Commons, or pictures the owner supplies. Quickest route: the Wikipedia API `action=query&prop=pageimages&piprop=name` for 50 names at a time gives each person's lead picture; the Commons API `action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=400` gives its licence, author and a 400-pixel copy.
 
 ### 5. Check sources
-1,661 of the 1,822 sources (1,381 different addresses: 813 Wikipedia, 319 Open Library searches, 98 Britannica, 50 UNESCO and about 100 others) are marked `unverified`: nobody has opened them.
+1,781 of the 1,942 sources (1,491 different addresses: 868 Wikipedia, 345 Open Library searches, 98 Britannica, 50 UNESCO and about 130 others; counted on 20 December 2026) are marked `unverified`: nobody has opened them.
 - `tools/check_links.py` does the mechanical part: `--list` prints every source, the plain run finds malformed or doubled addresses (none left), and `--online` opens every address and reports its status. On 20 December 2026 it was run with `--online` in a cloud session whose network refuses Wikipedia, Britannica, Open Library and UNESCO, so every address failed there; asking for those sites to be allowed was rejected by the environment service. Run it on a machine with ordinary internet access and replace what does not answer 200.
 - Then read each page and remove `unverified` only when the page supports the text. Add a book where a page cites only Wikipedia.
 - **2026 claims, checked by web search on 20 December 2026** (search results only; the pages themselves were not opened, so the sources stay `unverified`): the state elections (Bengal, Tamil Nadu, Kerala, Assam, Puducherry; the swearing-in dates; Dharmendra Pradhan's resignation on 25 July), the delimitation and women's seats laws (the April defeat, the votes of 1 and 3 December, ratification by the states and the President's assent on 12 December), Nepal's election of 5 March and Balendra Shah's swearing-in on 27 March, Manipur's new government of 4 February, Bangladesh's election of 12 February, and chapter 13 (Amit Shah's statement on the Maoists, 30 March). Corrected: the BJP won 207 seats in Bengal, not 206; the Congress front 98 in Kerala, not 99; 354 votes were needed in the Lok Sabha, not about 353; and on 12 December the delimitation laws received the President's assent, they did not come into force (they start on dates the government notifies). The news reports found were added as sources.
@@ -91,7 +91,6 @@ Not possible in the sessions so far, including the one of 20 December 2026: the 
 ### 6. Older open points
 - Native-speaker review of all translations (they are machine drafts).
 - FormSubmit inbox activation (owner only; see README).
-- Indic text rendering on a real phone and on Windows.
 - Sources in the reader's language (Changes.md section 3).
 - Places named in events but missing from `data/places.json`; check event text against it when editing.
 
