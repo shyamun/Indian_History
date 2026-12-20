@@ -59,7 +59,7 @@
       "heading": "டிசம்பர்: ஆம்",
       "when": "30 நவம்பர்–12 டிசம்பர் 2026",
       "text": [
-        "30 நவம்பர் அன்று ஒரு சிறப்புக் கூட்டத்தொடரில் மூன்று மசோதாக்கள் கொண்டுவரப்பட்டன. 1 டிசம்பர் அன்று மக்களவை திருத்தத்தை 363 க்கு 166 வாக்குகளில் நிறைவேற்றியது; சுமார் 353 தேவைப்பட்டன. இரண்டு நாட்கள் கழித்து மாநிலங்களவை 177 க்கு 65 என்ற கணக்கில் பின்தொடர்ந்தது, 12 டிசம்பர் அன்று சட்டங்கள் நடைமுறைக்கு வந்தன.",
+        "30 நவம்பர் அன்று ஒரு சிறப்புக் கூட்டத்தொடரில் மூன்று மசோதாக்கள் கொண்டுவரப்பட்டன. 1 டிசம்பர் அன்று மக்களவை திருத்தத்தை 363 க்கு 166 வாக்குகளில் நிறைவேற்றியது; 354 தேவைப்பட்டன. இரண்டு நாட்கள் கழித்து மாநிலங்களவை 177 க்கு 65 என்ற கணக்கில் பின்தொடர்ந்தது, பாதிக்கும் மேற்பட்ட மாநிலச் சட்டமன்றங்கள் திருத்தத்தை ஏற்றுக்கொண்டன, கேரளம் எதிர்த்து வாக்களித்தது, 12 டிசம்பர் அன்று குடியரசுத் தலைவர் ஒப்புதல் அளித்தார். அரசு அறிவிக்கும் தேதிகளில் சட்டங்கள் நடைமுறைக்கு வரும்.",
         "மக்களவையில் இப்போது 850 இடங்கள் வரை இருக்கலாம், மாநிலங்களுக்கு 815, ஒன்றிய ஆட்சிப்பகுதிகளுக்கு 35. ஒவ்வொரு மாநிலத்தின் பங்கும் 2051 வரை 1971 கணக்கெடுப்புடன் பிணைக்கப்பட்டுள்ளது. சட்டமன்றங்களைப் போலவே, மூன்றில் ஒரு பங்கு இடங்கள் பெண்களுக்குச் செல்கின்றன, தலித்துகளுக்கும் ஆதிவாசிகளுக்கும் ஒதுக்கப்பட்டவற்றில் மூன்றில் ஒரு பங்கு உட்பட. இந்த விதி பதினைந்து ஆண்டுகள் நீடிக்கும், நீட்டிக்கப்படலாம்."
       ]
     }
@@ -157,7 +157,7 @@
     {
       "y": 2026,
       "when": "12 டிசம்பர் 2026",
-      "text": "சட்டங்கள் நடைமுறைக்கு வருகின்றன."
+      "text": "குடியரசுத் தலைவர் சட்டங்களுக்கு ஒப்புதல் அளிக்கிறார்."
     }
   ],
   "goSee": [
@@ -210,6 +210,26 @@
     {
       "title": "Raghabendra Chattopadhyay and Esther Duflo, \"Women as Policy Makers\", Econometrica 72 (2004)",
       "url": "https://doi.org/10.1111/j.1468-0262.2004.00539.x",
+      "unverified": true
+    },
+    {
+      "title": "Delimitation: Lok Sabha passes Constitutional amendment to raise its strength to 850 (Bar & Bench, 1 December 2026)",
+      "url": "https://www.barandbench.com/news/delimitation-lok-sabha-passes-constitutional-amendment-to-raise-its-strength-to-850",
+      "unverified": true
+    },
+    {
+      "title": "Delimitation bill passed in Rajya Sabha, 177 votes in favour, 65 against (Business Today, 3 December 2026)",
+      "url": "https://www.businesstoday.in/india/story/delimitation-second-bill-2026-passed-in-rajya-sabha-177-vote-in-favour-65-against-571001-2026-12-03",
+      "unverified": true
+    },
+    {
+      "title": "14 states ratify constitutional amendment bill enabling delimitation and women's quota (Swarajya, December 2026)",
+      "url": "https://swarajyamag.com/politics/14-states-ratify-constitutional-amendment-bill-enabling-delimitation-and-womens-quota-clearing-way-for-presidential-assent",
+      "unverified": true
+    },
+    {
+      "title": "President Droupadi Murmu gives assent to amendment linked to women's reservation (Business Today, 12 December 2026)",
+      "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12",
       "unverified": true
     }
   ]

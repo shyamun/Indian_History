@@ -21,6 +21,7 @@
   - Phone layout tested in all six languages on 19 pages each: Tamil and Malayalam pushed the page wider than the screen (the "Report a problem" link in the draft notice, and long words in person and dynasty cards); fixed in `app.css`.
   - Map popups (8 places and years), timeline bars and the panel's names open the right dynasty pages; no script errors.
   - Offline: after "Keep every chapter offline" in Hindi, with the network off and the page reloaded, chapters, events, dynasties, people, the freedom collection, the timeline, region and state pages and the map all open.
+- 20 December 2026 (later session), sources: `tools/check_links.py --online` was run, but this session's network refuses the source sites (all 1,419 addresses failed; asking to allow them was rejected by the environment service), so no source could be opened. The 2026 claims were checked by web search instead: the state elections, Dharmendra Pradhan's resignation, the delimitation and women's seats laws, Nepal's election, Manipur's new government, Bangladesh's election and chapter 13. Four corrections in all six languages: Bengal 207 seats (not 206), Kerala 98 (not 99), 354 votes needed in the Lok Sabha (not about 353), and the President's assent on 12 December (the laws had not come into force). News reports found by the search were added as sources (marked unverified, because they were not opened).
 
 ---
 

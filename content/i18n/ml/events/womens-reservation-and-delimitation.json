@@ -59,7 +59,7 @@
       "heading": "ഡിസംബർ: ഉവ്വ്",
       "when": "2026 നവംബർ 30–ഡിസംബർ 12",
       "text": [
-        "നവംബർ 30-ന് ഒരു പ്രത്യേക സമ്മേളനത്തിൽ മൂന്നു ബില്ലുകൾ അവതരിപ്പിച്ചു. ഡിസംബർ 1-ന് അധോസഭ 166-നെതിരെ 363 വോട്ടിന് ഭേദഗതി പാസാക്കി; ഏകദേശം 353 വേണമായിരുന്നു. രണ്ടു ദിവസത്തിനു ശേഷം 65-നെതിരെ 177 വോട്ടോടെ ഉപരിസഭ പിന്നാലെ വന്നു, ഡിസംബർ 12-ന് നിയമങ്ങൾ പ്രാബല്യത്തിൽ വന്നു.",
+        "നവംബർ 30-ന് ഒരു പ്രത്യേക സമ്മേളനത്തിൽ മൂന്നു ബില്ലുകൾ അവതരിപ്പിച്ചു. ഡിസംബർ 1-ന് അധോസഭ 166-നെതിരെ 363 വോട്ടിന് ഭേദഗതി പാസാക്കി; 354 വേണമായിരുന്നു. രണ്ടു ദിവസത്തിനു ശേഷം 65-നെതിരെ 177 വോട്ടോടെ ഉപരിസഭ പിന്നാലെ വന്നു, പകുതിയിലേറെ സംസ്ഥാന നിയമസഭകൾ ഭേദഗതി അംഗീകരിച്ചു, കേരളം എതിരായി വോട്ടു ചെയ്തു, ഡിസംബർ 12-ന് രാഷ്ട്രപതി അനുമതി നൽകി. സർക്കാർ വിജ്ഞാപനം ചെയ്യുന്ന തീയതികൾ മുതൽ നിയമങ്ങൾ പ്രാബല്യത്തിൽ വരും.",
         "ലോക്സഭയ്ക്ക് ഇപ്പോൾ 850 സീറ്റുകൾ വരെയാകാം, 815 സംസ്ഥാനങ്ങൾക്കും 35 കേന്ദ്രഭരണപ്രദേശങ്ങൾക്കും. ഓരോ സംസ്ഥാനത്തിന്റെയും പങ്ക് 2051 വരെ 1971-ലെ സെൻസസുമായി ബന്ധിച്ചുനിൽക്കുന്നു. നിയമസഭകളിലെന്നപോലെ സീറ്റുകളിൽ മൂന്നിലൊന്ന് സ്ത്രീകൾക്കു പോകുന്നു, ദളിതർക്കും ആദിവാസികൾക്കുമായി നീക്കിവച്ചവയിൽ മൂന്നിലൊന്ന് ഉൾപ്പെടെ. നിയമം പതിനഞ്ചു വർഷത്തേക്കു ബാധകമാണ്, നീട്ടാവുന്നതുമാണ്."
       ]
     }
@@ -157,7 +157,7 @@
     {
       "y": 2026,
       "when": "2026 ഡിസംബർ 12",
-      "text": "നിയമങ്ങൾ പ്രാബല്യത്തിൽ വരുന്നു."
+      "text": "രാഷ്ട്രപതി നിയമങ്ങൾക്ക് അനുമതി നൽകുന്നു."
     }
   ],
   "goSee": [
@@ -210,6 +210,26 @@
     {
       "title": "Raghabendra Chattopadhyay and Esther Duflo, \"Women as Policy Makers\", Econometrica 72 (2004)",
       "url": "https://doi.org/10.1111/j.1468-0262.2004.00539.x",
+      "unverified": true
+    },
+    {
+      "title": "Delimitation: Lok Sabha passes Constitutional amendment to raise its strength to 850 (Bar & Bench, 1 December 2026)",
+      "url": "https://www.barandbench.com/news/delimitation-lok-sabha-passes-constitutional-amendment-to-raise-its-strength-to-850",
+      "unverified": true
+    },
+    {
+      "title": "Delimitation bill passed in Rajya Sabha, 177 votes in favour, 65 against (Business Today, 3 December 2026)",
+      "url": "https://www.businesstoday.in/india/story/delimitation-second-bill-2026-passed-in-rajya-sabha-177-vote-in-favour-65-against-571001-2026-12-03",
+      "unverified": true
+    },
+    {
+      "title": "14 states ratify constitutional amendment bill enabling delimitation and women's quota (Swarajya, December 2026)",
+      "url": "https://swarajyamag.com/politics/14-states-ratify-constitutional-amendment-bill-enabling-delimitation-and-womens-quota-clearing-way-for-presidential-assent",
+      "unverified": true
+    },
+    {
+      "title": "President Droupadi Murmu gives assent to amendment linked to women's reservation (Business Today, 12 December 2026)",
+      "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12",
       "unverified": true
     }
   ]
