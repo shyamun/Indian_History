@@ -72,20 +72,28 @@ Found while testing, still open:
 - [ ] Some role lines repeat the years ("king of Magadha, 6th–5th century BCE" under "6th–5th century BCE").
 - [ ] Indian powers in the ruler list with no dynasty page yet: Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras of Sindh, Sikkim, Kalabhras, Maitrakas of Valabhi, Gonds of Garha, Somavamshis of Odisha, Maldives sultanate.
 
-### 2. More complete life stories (111 of 947)
+### 2. History up to December 2026: gaps
+Checked 20 December 2026. Chapter 13 runs to December 2026, and the 31 new event pages reach 2026. The gaps:
+- [ ] **Group pages that stop early although the group goes on today:** Sikhs (ends at 1984: nothing on the Punjab militancy, its end in the 1990s, or later), Muslim League (ends at 1954: nothing on the Indian Union Muslim League in Kerala or the Muslim Leagues of Pakistan and Bangladesh), Sangha (ends at 1956: nothing on Buddhism in India after Ambedkar), mathematicians (ends at 1913: nothing on Indian mathematics after Ramanujan). Former royal houses (Rajputs, Mysore, Nizams, Travancore and others) could add the end of the privy purses in 1971.
+- [ ] **Leaders of 2009 to 2026 with no person page at all**, though the texts name them: for example Mamata Banerjee (chapter 13 and four event pages) and Nitish Kumar (three event pages). Go through chapter 13 and the new event pages for names that are not yet linked.
+- [ ] **Present-day people with a page but no life story:** of the people active since 1940, 164 have only a short page. Among the most named: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus. The 111 existing life stories all reach the person's death or 2026.
+- [ ] **Events of the 2010s with no page of their own** (some are mentioned in passing, some not at all): for example the Uttarakhand floods of 2013, the Doklam stand-off of 2017, the Kerala floods of 2018, Pulwama and Balakot in 2019, the G20 summit in Delhi in 2023.
+- [ ] **What happened in 2026 rests on unopened sources**; see point 5 below.
+
+### 3. More complete life stories (111 of 947)
 The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Sher Shah Suri's rival Hemu, Bairam Khan, Nur Jahan, Shahu, Guru Tegh Bahadur, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
-### 3. Pictures of people
+### 4. Pictures of people
 Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 111 life stories. Never use a picture without a clear licence.
 Not possible in the sessions so far: their network refuses commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org and api.wikimedia.org. It needs a machine that can reach Wikimedia Commons, or pictures the owner supplies.
 
-### 4. Check sources
+### 5. Check sources
 1,661 of the 1,822 sources (1,381 different addresses: 813 Wikipedia, 319 Open Library searches, 98 Britannica, 50 UNESCO and about 100 others) are marked `unverified`: nobody has opened them.
 - `tools/check_links.py` (written 20 December 2026) does the mechanical part: `--list` prints every source, the plain run finds malformed or doubled addresses (none left), and `--online` opens every address and reports its status. It could not be run online here, because this environment's network refuses these sites. Run it on a machine with ordinary internet access and replace what does not answer 200.
 - Then read each page and remove `unverified` only when the page supports the text. Add a book where a page cites only Wikipedia.
 - Check first the newest pages: what they say about 2026 (the state elections, women's seats and delimitation, Nepal's election, Manipur's new government, chapter 13) rests on sources nobody has opened. When the event pages were lengthened on 20 December, only background that could be stood behind was added, and those 2026 statements were left as they were.
 
-### 5. Older open points
+### 6. Older open points
 - Native-speaker review of all translations (they are machine drafts).
 - FormSubmit inbox activation (owner only; see README).
 - Indic text rendering on a real phone and on Windows.
