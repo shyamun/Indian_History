@@ -4729,6 +4729,23 @@
    }
   },
   {
+   "id": "uttarakhand-floods-2013",
+   "chapter": "ch13",
+   "y": 2013,
+   "when": "June 2013",
+   "title": "Rain and a bursting glacial lake destroy Kedarnath and cut off the hills of Uttarakhand; thousands of pilgrims die.",
+   "place": "kedarnath",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "himalaya",
+    "ganga",
+    "northwest"
+   ],
+   "translated": [],
+   "tr": {}
+  },
+  {
    "id": "telangana-statehood",
    "chapter": "ch13",
    "y": 2014,
@@ -4960,6 +4977,22 @@
      "title": "ജഡ്ജിമാരും സ്വകാര്യജീവിതവും"
     }
    }
+  },
+  {
+   "id": "kerala-floods-2018",
+   "chapter": "ch13",
+   "y": 2018,
+   "when": "August 2018",
+   "title": "Kerala's worst floods since 1924; fishermen, soldiers and volunteers rescue people from rooftops.",
+   "place": "chengannur",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "south",
+    "deccan"
+   ],
+   "translated": [],
+   "tr": {}
   },
   {
    "id": "article-370",
@@ -5344,6 +5377,23 @@
      "title": "ഇന്ത്യ ചന്ദ്രനിൽ ഇറങ്ങുന്നു"
     }
    }
+  },
+  {
+   "id": "g20-delhi-2023",
+   "chapter": "ch13",
+   "y": 2023,
+   "when": "September 2023",
+   "title": "India chairs the G20; at the Delhi summit the African Union joins and the leaders agree on a declaration.",
+   "place": "delhi",
+   "batch": 2,
+   "written": true,
+   "regions": [
+    "ganga",
+    "northwest",
+    "south"
+   ],
+   "translated": [],
+   "tr": {}
   },
   {
    "id": "election-2024",
