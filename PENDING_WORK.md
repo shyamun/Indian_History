@@ -1,7 +1,7 @@
 # Pending work: read this first
 
 Hand-off for the next person or Claude session continuing Itihāsa.
-Last updated: 20 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`, no pull request yet).
+Last updated: 20 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`; pull request into `main` open, not merged).
 Finished work is not listed as a to-do here; its history is in [Changes.md](Changes.md). When something below is done, delete it from section 4 and say so in Changes.md. Write new pending work into section 4.
 
 ## 1. What the owner wants (19 December 2026)
@@ -18,16 +18,16 @@ Still true from before: India-centric everywhere; "Draft, not verified" banner; 
 | Branch | What it holds | State |
 |---|---|---|
 | `main` | Everything up to the freedom struggle collection (pull request #7); live on GitHub Pages | merged |
-| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 31 new events (1967–2026) | **open: the working branch, no pull request yet** |
+| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 31 new events (1967–2026) | **open: pull request into `main`, not merged** |
 
-Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. No pull requests are open.
+Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. The pull request of `v0.4-people-and-dynasties` is the only one open.
 
 Done on `v0.4-people-and-dynasties`:
 
-- **People tab** (`#/people`, `#/person/<id>`): 947 people, each with a page and a drawn portrait. 111 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
-- **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 66 pages (42 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
-- **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **31 new event pages** from Naxalbari (1967) to December 2026, each 2,000–2,700 words, in all six languages.
-- `tools/check_content.py`: 0 errors, 209 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
+- **People tab** (`#/people`, `#/person/<id>`): 994 people, each with a page and a drawn portrait. 128 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 76 pages (52 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
+- **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **33 new event pages** from Naxalbari (1967) to December 2026, most of them 2,000–2,700 words, in all six languages.
+- `tools/check_content.py`: 0 errors, 215 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
 - Opened in headless Chrome with no errors: every page in English on desktop; all chapters, events and dynasties plus every third person in the other five languages on desktop and in English on a phone.
 
 ## 3. How the new pieces work
@@ -67,16 +67,15 @@ The last session made its JSON with small scripts that are not in the repo. Edit
 
 Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in all six languages, map popups, timeline rows and panel names through to dynasty pages, offline reading after "Keep every chapter offline". Still open:
 - [ ] Indic text on a real phone and on Windows (headless Chrome on Linux shows all five scripts correctly with the app's Noto fonts).
-- [ ] Translate the ten new dynasty pages of 20 December (Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras, Sikkim, Kalabhras, Maitrakas, Gonds of Garha, Somavamshis, Maldives sultanate): they show the "English" chip in the other languages.
 
 ### 2. History up to December 2026: gaps
 Checked 20 December 2026. Chapter 13 runs to December 2026, and the 31 new event pages reach 2026. The gaps:
-- [ ] **Leaders of 2009 to 2026 with no person page at all.** Done on 20 December 2026: Mamata Banerjee and Nitish Kumar (life stories in English). Still without a page though the texts name them: Naveen Patnaik, Chandrababu Naidu, Mulayam Singh Yadav, Sushma Swaraj, Rajnath Singh, Pinarayi Vijayan, Farooq Abdullah, K. P. Sharma Oli, Tarique Rahman, Akhilesh Yadav, Revanth Reddy, Mehbooba Mufti, Hemant Soren, Nirmala Sitharaman, Imran Khan, Khaleda Zia.
-- [ ] **Present-day people with a page but no life story:** 164 people active since 1940 had only a short page. Written on 20 December 2026, in English: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus and Vijay. The rest (about 155) still have only a short page; next: Mayawati, Lalu Prasad Yadav, S. Jaishankar, Suvendu Adhikari, Anna Hazare.
-- [ ] **Events of the 2010s with no page of their own.** Written on 20 December 2026 (English only so far): the Doklam stand-off of 2017 and Pulwama and Balakot in 2019, both a little under the 2,000-word guide. Still without a page: the Uttarakhand floods of 2013, the Kerala floods of 2018, the G20 summit in Delhi in 2023.
+- [ ] **Leaders of 2009 to 2026 with no person page at all.** Done on 20 December 2026: Mamata Banerjee and Nitish Kumar (life stories in all six languages). Still without a page though the texts name them: Naveen Patnaik, Chandrababu Naidu, Mulayam Singh Yadav, Rajnath Singh, Pinarayi Vijayan, Farooq Abdullah, K. P. Sharma Oli, Tarique Rahman, Akhilesh Yadav, Revanth Reddy, Mehbooba Mufti, Hemant Soren, Nirmala Sitharaman, Khaleda Zia. (Sushma Swaraj and Imran Khan have short pages; they need life stories.)
+- [ ] **Present-day people with a page but no life story:** 164 people active since 1940 had only a short page. Written on 20 December 2026, in all six languages: Sonia Gandhi, Rahul Gandhi, Amit Shah, L. K. Advani, M. K. Stalin, Arvind Kejriwal, Droupadi Murmu, Muhammad Yunus and Vijay. The rest (about 155) still have only a short page; next: Mayawati, Lalu Prasad Yadav, S. Jaishankar, Suvendu Adhikari, Anna Hazare.
+- [ ] **Events of the 2010s with no page of their own.** Written on 20 December 2026, in all six languages: the Doklam stand-off of 2017 and Pulwama and Balakot in 2019, both a little under the 2,000-word guide. Still without a page: the Uttarakhand floods of 2013, the Kerala floods of 2018, the G20 summit in Delhi in 2023.
 
 ### 3. More complete life stories (128 of 994)
-Written on 20 December 2026, in English: Guru Tegh Bahadur, Nur Jahan, Hemu, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose. The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Bairam Khan, Shahu, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
+Written on 20 December 2026, in all six languages: Guru Tegh Bahadur, Nur Jahan, Hemu, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose. The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Bairam Khan, Shahu, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 4. Pictures of people
 Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 111 life stories. Never use a picture without a clear licence.
@@ -95,7 +94,6 @@ Not possible in the sessions so far, including the one of 20 December 2026: the 
 - Indic text rendering on a real phone and on Windows.
 - Sources in the reader's language (Changes.md section 3).
 - Places named in events but missing from `data/places.json`; check event text against it when editing.
-- Write the `v0.4-people-and-dynasties` pull request when the owner asks.
 
 ## 5. How to work
 

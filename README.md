@@ -19,10 +19,10 @@ Many of us learned history in bits and pieces: the Mauryas in one class, the Cho
 
 ## New in version 0.4 (branch `v0.4-people-and-dynasties`, work in progress)
 
-- **People tab**: 947 people who appear anywhere in the app, each with a page and a drawn symbol for their role (real pictures can be added in `data/portraits.json`). 96 have complete life stories; the others gather what the chapters, events and dynasty pages say about them. Names in chapters, events and other pages link to these pages.
-- **Dynasties & groups tab**: 66 pages (42 dynasties and 24 groups, such as the Bhakti saints or the Congress), each one story told from the side of the house or group, linked from the map, the panel and the timeline.
-- **Chapter 13, "Our own time" (2009–2026)**, and 31 new event pages from 1967 to 2026.
-- The new texts are in English for now; the other languages show them with the "English" chip until they are translated. See [PENDING_WORK.md](PENDING_WORK.md).
+- **People tab**: 994 people who appear anywhere in the app, each with a page and a drawn symbol for their role (real pictures can be added in `data/portraits.json`). 128 have complete life stories; the others gather what the chapters, events and dynasty pages say about them. Names in chapters, events and other pages link to these pages.
+- **Dynasties & groups tab**: 76 pages (52 dynasties and 24 groups, such as the Bhakti saints or the Congress), each one story told from the side of the house or group, linked from the map, the panel and the timeline.
+- **Chapter 13, "Our own time" (2009–2026)**, and 33 new event pages from 1967 to 2026.
+- All new texts are in all six languages (the five translations are machine drafts, not yet read by native speakers). What is still open is in [PENDING_WORK.md](PENDING_WORK.md).
 
 ## Run it on your computer
 
