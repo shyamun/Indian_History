@@ -1,0 +1,99 @@
+{
+ "id": "soomras-of-sindh",
+ "kind": "dynasty",
+ "name": "The Soomras of Sindh",
+ "names": {
+  "hi": "सूमरा वंश (सिंध)",
+  "kn": "ಸೂಮ್ರಾ ರಾಜವಂಶ (ಸಿಂಧ್)",
+  "ta": "சூம்ரா மரபு (சிந்து)",
+  "te": "సూమ్రా వంశం (సింధ్)",
+  "ml": "സൂമ്ര രാജവംശം (സിന്ധ്)"
+ },
+ "from": 1011,
+ "to": 1351,
+ "approx": true,
+ "tagline": "A Sindhi house that held the lower Indus between Ghazni and Delhi",
+ "regions": [
+  "northwest"
+ ],
+ "emblem": "fish",
+ "rows": [
+  "Soomra dynasty (Sindh)"
+ ],
+ "focus": {
+  "year": 1200,
+  "zoom": 5.6
+ },
+ "summary": "The Soomras were a family of Sindh who ruled the lower Indus valley for about three centuries, from the decline of the Ghaznavids in the 11th century to 1351. They paid tribute when they had to, to Ghazni, to the Ghurids and to the sultans of Delhi, and otherwise ruled on their own. Sindh remembers them in its love stories more than in its chronicles.",
+ "story": [
+  {
+   "heading": "Rise",
+   "when": "c. 1025–1200",
+   "text": [
+    "After the [[event:arab-conquest-of-sindh|Arab conquest]] of 712, Sindh was ruled by Arab governors and then by small emirates such as the Habbaris of Mansura. [[person:mahmud-of-ghazni|Mahmud of Ghazni]] broke their power in the 1020s. In the confusion that followed, the Soomras, a local family, took control of the lower Indus.",
+    "Several chroniclers say that in their early days they followed the Ismaili branch of Shia Islam, which had been strong in Multan and Sindh. How far this is true is debated."
+   ]
+  },
+  {
+   "heading": "Under the sultans",
+   "when": "c. 1200–1351",
+   "text": [
+    "The Ghurids and then the [[dynasty:delhi-sultans|sultans of Delhi]] took Sindh's towns from time to time, and the Soomras paid them tribute. In 1351 [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]], chasing a rebel into Sindh, died near Thatta. Around the same time the Sammas, another Sindhi family, took power, and the Soomras disappear from the record as rulers."
+   ]
+  },
+  {
+   "heading": "Remembered in songs",
+   "text": [
+    "Much of what Sindh remembers of the Soomras comes from folk tales. In the story of Umar and Marvi, the Soomra king Umar carries off a village girl, Marvi, who refuses his palace and longs for her desert home; the poet Shah Abdul Latif (1689–1752) retold it, and it became a song of loyalty to one's own land. In another tale Dodo Soomro dies fighting an army from Delhi. These are stories, not chronicles, and their kings cannot always be matched with real ones."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sindhi poetry kept the Soomra tales alive; Umar and Marvi is still sung and staged in Sindh."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian chronicles written much later, above all Mir Masum's history of Sindh (about 1600), and a few remarks by earlier writers."
+  },
+  {
+   "label": "tradition",
+   "text": "The tales of Umar and Marvi and of Dodo Soomro."
+  },
+  {
+   "label": "debated",
+   "text": "Their faith in the early years, and the names and dates of their kings."
+  }
+ ],
+ "rulers": [],
+ "members": [],
+ "events": [
+  "arab-conquest-of-sindh"
+ ],
+ "chapters": [
+  "ch06",
+  "ch07"
+ ],
+ "related": [
+  "delhi-sultans",
+  "sultans-of-the-regions",
+  "sufis"
+ ],
+ "sources": [
+  {
+   "title": "Soomra dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Soomra_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Umar Marvi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Umar_Marvi",
+   "unverified": true
+  },
+  {
+   "title": "M. H. Panhwar, Chronological Dictionary of Sind (1983)",
+   "url": "https://openlibrary.org/search?q=Chronological+Dictionary+of+Sind+Panhwar",
+   "unverified": true
+  }
+ ]
+}

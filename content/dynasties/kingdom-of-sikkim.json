@@ -1,0 +1,135 @@
+{
+ "id": "kingdom-of-sikkim",
+ "kind": "dynasty",
+ "name": "The Kingdom of Sikkim",
+ "names": {
+  "hi": "सिक्किम राज्य",
+  "kn": "ಸಿಕ್ಕಿಂ ರಾಜ್ಯ",
+  "ta": "சிக்கிம் அரசு",
+  "te": "సిక్కిం రాజ్యం",
+  "ml": "സിക്കിം രാജ്യം"
+ },
+ "from": 1642,
+ "to": 1975,
+ "tagline": "Buddhist kings of a Himalayan valley that became India's 22nd state",
+ "regions": [
+  "himalaya"
+ ],
+ "place": "gangtok",
+ "emblem": "lotus",
+ "rows": [
+  "Kingdom of Sikkim"
+ ],
+ "focus": {
+  "year": 1900,
+  "zoom": 6.5
+ },
+ "summary": "In 1642 three lamas crowned Phuntsog Namgyal as the first Chogyal, the 'righteous king', of Sikkim. His family ruled the small mountain kingdom between Nepal, Tibet and Bhutan for more than three centuries: on its own, then under British protection from 1861, then under India's from 1950. In 1975 Sikkim voted to end the monarchy and join India.",
+ "story": [
+  {
+   "heading": "Three lamas at Yuksom",
+   "when": "1642–1793",
+   "text": [
+    "Tradition says that three Tibetan lamas met at Yuksom and crowned Phuntsog Namgyal, a descendant of a noble family from eastern Tibet. The kingdom brought together the Lepchas, the oldest people of the valleys, the Bhutias from Tibet and the Limbus, and the court followed the Nyingma school of Buddhism; the monastery of Pemayangtse was its royal temple. The capital moved from Yuksom to Rabdentse and later to Tumlong. In the 18th century Bhutan and then the Gorkhas of Nepal took large parts of the kingdom."
+   ]
+  },
+  {
+   "heading": "Under the British",
+   "when": "1817–1947",
+   "text": [
+    "After the British defeated Nepal, the treaty of Titalia (1817) gave Sikkim back land in the west and made the British its protectors. In 1835 the Chogyal handed the hill of Darjeeling to the [[dynasty:east-india-company|East India Company]], and in 1861 the treaty of Tumlong made Sikkim a British protectorate. A British political officer, John Claude White, ran much of the state from 1889, and the capital moved to Gangtok in 1894. Farmers and workers from Nepal settled in large numbers and became the majority."
+   ]
+  },
+  {
+   "heading": "Protectorate of India",
+   "when": "1950–1975",
+   "text": [
+    "In 1950 a treaty with India kept Sikkim a protectorate: India handled its defence and foreign affairs. The last Chogyal, Palden Thondup Namgyal, wanted more independence; parties led by Kazi Lhendup Dorjee wanted democracy and closer ties with India. After protests in 1973 an elected assembly was set up. In April 1975 the assembly voted to abolish the monarchy, a referendum approved it, and on 16 May 1975 Sikkim became the 22nd state of India.",
+    "The Chogyal's supporters, and China at the time, called this an annexation; India and the Sikkimese parties called it the people's free choice."
+   ]
+  },
+  {
+   "heading": "After the kings",
+   "when": "1975–2026",
+   "text": [
+    "The palace in Gangtok stands empty, and the head of the family lives as a private person. Sikkim kept its own laws on land and seats in its assembly for Bhutias and Lepchas, and in 2016 it was declared India's first fully organic farming state. Its longest-serving chief minister, Pawan Chamling, held office from 1994 to 2019."
+   ]
+  }
+ ],
+ "legacy": [
+  "The monasteries of Pemayangtse and Rumtek, and the Namgyal Institute of Tibetology in Gangtok, opened in 1958."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Treaties, British and Indian records, and the history of Sikkim written in 1908 by the Chogyal Thutob Namgyal and his queen Yeshe Dolma."
+  },
+  {
+   "label": "tradition",
+   "text": "The crowning by three lamas at Yuksom."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the merger of 1975 was a free choice or an annexation."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Phuntsog Namgyal",
+   "when": "1642–1670",
+   "note": "First Chogyal, crowned at Yuksom"
+  },
+  {
+   "name": "Tensung Namgyal",
+   "when": "1670–1700",
+   "note": "Moved the capital to Rabdentse"
+  },
+  {
+   "name": "Thutob Namgyal",
+   "when": "1874–1914",
+   "note": "Lived under British control; wrote the history of Sikkim with his queen"
+  },
+  {
+   "name": "Tashi Namgyal of Sikkim",
+   "when": "1914–1963",
+   "note": "Signed the treaty of 1950 with India"
+  },
+  {
+   "name": "Palden Thondup Namgyal",
+   "when": "1963–1975",
+   "note": "Last Chogyal"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch08",
+  "ch09",
+  "ch10",
+  "ch11",
+  "ch12"
+ ],
+ "related": [
+  "kings-of-nepal",
+  "british-raj",
+  "east-india-company",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Kingdom of Sikkim (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim",
+   "unverified": true
+  },
+  {
+   "title": "1975 Sikkimese monarchy referendum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/1975_Sikkimese_monarchy_referendum",
+   "unverified": true
+  },
+  {
+   "title": "Andrew Duff, Sikkim: Requiem for a Himalayan Kingdom (2015)",
+   "url": "https://openlibrary.org/search?q=Sikkim+Requiem+for+a+Himalayan+Kingdom+Duff",
+   "unverified": true
+  }
+ ]
+}

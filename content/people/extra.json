@@ -358,6 +358,8 @@
   "warren-hastings": {"kind": "official", "y": 1772},
   "william-hawkins": {"kind": "traveller"},
   "yasin-malik": {"kind": "fighter", "y": 1990},
-  "zakia-jafri": {"kind": "person", "y": 2002, "f": 1}
+  "zakia-jafri": {"kind": "person", "y": 2002, "f": 1},
+  "rani-durgavati": {"kind": "queen", "f": 1},
+  "khadija-of-the-maldives": {"kind": "queen", "f": 1}
  }
 }

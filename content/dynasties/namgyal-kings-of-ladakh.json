@@ -1,0 +1,131 @@
+{
+ "id": "namgyal-kings-of-ladakh",
+ "kind": "dynasty",
+ "name": "The Namgyal kings of Ladakh",
+ "names": {
+  "hi": "नामग्याल राजा (लद्दाख)",
+  "kn": "ನಾಮ್‌ಗ್ಯಾಲ್ ರಾಜರು (ಲಡಾಖ್)",
+  "ta": "நம்கியால் அரசர்கள் (லடாக்)",
+  "te": "నమ్‌గ్యాల్ రాజులు (లద్దాఖ్)",
+  "ml": "നംഗ്യാൽ രാജാക്കന്മാർ (ലഡാക്ക്)"
+ },
+ "from": 1460,
+ "to": 1842,
+ "approx": true,
+ "tagline": "Buddhist kings of the upper Indus who built Leh palace and held the road to Tibet",
+ "regions": [
+  "himalaya"
+ ],
+ "place": "leh",
+ "emblem": "stupa",
+ "rows": [
+  "Namgyal kings (Ladakh)"
+ ],
+ "focus": {
+  "year": 1640,
+  "zoom": 5.8
+ },
+ "summary": "The Namgyal family ruled Ladakh, high on the upper Indus, from the 15th century until the Dogras of Jammu took it in 1842. Their kingdom lived on the trade between Kashmir, Tibet and Central Asia, above all in the fine goat wool that Kashmir's weavers turned into shawls. The family still lives at Stok, near Leh.",
+ "story": [
+  {
+   "heading": "Lords of the upper Indus",
+   "when": "c. 1460–1600",
+   "text": [
+    "Ladakh had kings before them, who traced their descent to the old royal house of western Tibet. Around 1460 a branch of that house, the Namgyal, or 'victorious', line, took power at Basgo. Its kings gave land to the Buddhist monasteries and fought off raiders from Kashgar and the Muslim chiefs of Baltistan to the west. Tashi Namgyal, in the 16th century, made the kingdom one."
+   ]
+  },
+  {
+   "heading": "The lion king",
+   "when": "c. 1616–1642",
+   "text": [
+    "Sengge Namgyal, whose name means 'lion', is the best known of them. He built the palace that still stands above Leh, nine storeys high. He supported the Drukpa teacher Stagtsang Raspa, who founded the monastery of Hemis, and in 1630 he conquered the old kingdom of Guge in western Tibet. His mother was a Muslim princess from Baltistan, married to his father after a lost war."
+   ]
+  },
+  {
+   "heading": "Between Tibet and the Mughals",
+   "when": "1679–1684",
+   "text": [
+    "In 1679 an army sent by the government of the Fifth Dalai Lama, with Mongol horsemen, invaded Ladakh. King Delek Namgyal asked the [[dynasty:mughals|Mughal]] governor of Kashmir for help, and a Mughal army drove the invaders back. The peace of Tingmosgang in 1684 fixed the border with Tibet near where it runs today and gave Kashmir the sole right to buy Ladakh's goat wool. Ladakh owed the Mughals a loose allegiance."
+   ]
+  },
+  {
+   "heading": "The end of the kingdom",
+   "when": "1834–1842",
+   "text": [
+    "In 1834 [[person:zorawar-singh|Zorawar Singh]], general of the Dogra raja [[person:gulab-singh|Gulab Singh]] of Jammu, marched into Ladakh. In a few campaigns he made the king a tributary, and by 1842 Ladakh was part of the [[dynasty:dogras|Dogra]] state. The last king, Tshespal Namgyal, was given the estate of Stok, where his descendants still live. Ladakh went with Jammu and Kashmir into India in 1947 and became a union territory in 2019."
+   ]
+  }
+ ],
+ "legacy": [
+  "Leh palace, Hemis and the other monasteries of the valley.",
+  "The royal chronicle of Ladakh, written at their court, is the main history of the region."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The royal chronicle of Ladakh (La dvags rgyal rabs), Tibetan, Mughal and Dogra records, and the buildings."
+  },
+  {
+   "label": "debated",
+   "text": "The exact terms of the peace of 1684, known only from later accounts."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Tashi Namgyal",
+   "when": "c. 1555–1575",
+   "note": "Made Ladakh one kingdom"
+  },
+  {
+   "name": "Jamyang Namgyal",
+   "when": "c. 1595–1616",
+   "note": "Lost a war to Baltistan and married its princess"
+  },
+  {
+   "name": "Sengge Namgyal",
+   "when": "c. 1616–1642",
+   "note": "Leh palace; took Guge"
+  },
+  {
+   "name": "Delek Namgyal",
+   "when": "c. 1675–1705",
+   "note": "War with Tibet; peace of 1684"
+  },
+  {
+   "name": "Tshespal Namgyal",
+   "when": "until 1842",
+   "note": "Last king; lost Ladakh to the Dogras"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch07",
+  "ch08",
+  "ch09",
+  "ch10"
+ ],
+ "related": [
+  "dogras",
+  "kings-of-kashmir",
+  "mughals",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Namgyal dynasty of Ladakh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Namgyal_dynasty_of_Ladakh",
+   "unverified": true
+  },
+  {
+   "title": "Luciano Petech, The Kingdom of Ladakh, c. 950–1842 A.D. (1977)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Ladakh+Petech",
+   "unverified": true
+  },
+  {
+   "title": "Janet Rizvi, Ladakh: Crossroads of High Asia (1996)",
+   "url": "https://openlibrary.org/search?q=Ladakh+Crossroads+of+High+Asia+Rizvi",
+   "unverified": true
+  }
+ ]
+}

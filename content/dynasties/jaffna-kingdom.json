@@ -1,0 +1,128 @@
+{
+ "id": "jaffna-kingdom",
+ "kind": "dynasty",
+ "name": "The Jaffna kingdom",
+ "names": {
+  "hi": "जाफ़ना राज्य",
+  "kn": "ಜಾಫ್ನಾ ರಾಜ್ಯ",
+  "ta": "யாழ்ப்பாண அரசு",
+  "te": "జాఫ్నా రాజ్యం",
+  "ml": "യാഴ്പ്പാണം രാജ്യം"
+ },
+ "from": 1215,
+ "to": 1619,
+ "approx": true,
+ "tagline": "A Tamil kingdom in the north of Sri Lanka, rich in pearls, ended by the Portuguese",
+ "regions": [
+  "lanka"
+ ],
+ "place": "jaffna",
+ "emblem": "bull",
+ "rows": [
+  "Jaffna kingdom"
+ ],
+ "focus": {
+  "year": 1350,
+  "zoom": 6
+ },
+ "summary": "For four centuries the north of Sri Lanka had a Tamil kingdom of its own, with its seat at Nallur near Jaffna. Its kings, the Aryachakravartis, came over from the Pandya country, struck coins marked Setu, the name of the causeway to Rameswaram, and grew rich on pearls. The Portuguese ended the kingdom in 1619.",
+ "story": [
+  {
+   "heading": "Out of the wars of the 13th century",
+   "when": "1215–c. 1300",
+   "text": [
+    "In 1215 an invader from Kalinga called Magha took Polonnaruwa, and the old kingdom of the island broke apart. In the north a separate state took shape. By the late 13th century it was ruled by the Aryachakravartis, a family that had served the [[dynasty:pandyas|Pandyas]] as generals and came, tradition says, from Rameswaram. Their coins show a seated bull and the word Setu.",
+    "Historians debate how the kingdom began: with Magha, with Chandrabhanu, a king from the Malay peninsula who held the north in the mid-13th century, or with the Pandya generals who followed him."
+   ]
+  },
+  {
+   "heading": "Pearls and tribute",
+   "when": "c. 1300–1467",
+   "text": [
+    "In the 14th century the kings of Jaffna were the strongest power on the island. They controlled the pearl banks of the Gulf of Mannar and took tribute from lords further south. [[person:ibn-battuta|Ibn Battuta]], who landed in 1344, met the king at Puttalam and was shown his pearls.",
+    "Around 1450 Parakramabahu VI of Kotte, the last king to rule the whole island, sent his adopted son Sapumal Kumaraya north. Sapumal held Jaffna for about seventeen years, until the old line came back."
+   ]
+  },
+  {
+   "heading": "Against the Portuguese",
+   "when": "1519–1619",
+   "text": [
+    "The Portuguese, settled at Colombo, wanted Jaffna's ports and its Catholic converts. Cankili I (1519–1561) kept them out: in 1544 he had converts on Mannar island killed, and in 1560 a Portuguese fleet from Goa took Nallur for a while before it was driven out. After another war in 1591 the kings ruled under Portuguese supervision. In 1619 the Portuguese deposed Cankili II, took him to Goa and put him to death there. The Dutch took Jaffna from them in 1658."
+   ]
+  },
+  {
+   "heading": "A Tamil court",
+   "text": [
+    "The court wrote in Tamil. Books on medicine and astrology, the Pararajasekaram and the Segarajasekaram, carry the two throne names that the kings took in turn. The temple of Murugan at Nallur was the kingdom's centre; the Portuguese pulled it down, and the present temple was built later. Much of what we know comes from a chronicle written under the Dutch in the 18th century, the Yalpana Vaipava Malai, and from Portuguese writers."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Jaffna peninsula kept its Tamil speech, its temple life and its customary law, the Thesavalamai, which the Dutch wrote down in 1707."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Setu coins, a few inscriptions, Ibn Battuta's account and Portuguese records."
+  },
+  {
+   "label": "tradition",
+   "text": "The Yalpana Vaipava Malai and the Kailaya Malai, written long after the events."
+  },
+  {
+   "label": "debated",
+   "text": "How and when the kingdom began, and the list of its early kings."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Kanakasooriya Cinkaiariyan",
+   "when": "c. 1440–1478",
+   "note": "Lost Jaffna to Kotte and won it back"
+  },
+  {
+   "name": "Sapumal Kumaraya",
+   "when": "c. 1450–1467",
+   "note": "Kotte prince who held Jaffna"
+  },
+  {
+   "name": "Cankili I",
+   "when": "1519–1561",
+   "note": "Kept the Portuguese out"
+  },
+  {
+   "name": "Cankili II",
+   "when": "1617–1619",
+   "note": "Last king; put to death in Goa"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch07",
+  "ch08"
+ ],
+ "related": [
+  "kings-of-lanka",
+  "pandyas",
+  "european-companies",
+  "tamil-kings"
+ ],
+ "sources": [
+  {
+   "title": "Jaffna kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jaffna_kingdom",
+   "unverified": true
+  },
+  {
+   "title": "S. Pathmanathan, The Kingdom of Jaffna (1978)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Jaffna+Pathmanathan",
+   "unverified": true
+  },
+  {
+   "title": "K. Indrapala, The Evolution of an Ethnic Identity: The Tamils in Sri Lanka (2005)",
+   "url": "https://openlibrary.org/search?q=The+Evolution+of+an+Ethnic+Identity+Indrapala",
+   "unverified": true
+  }
+ ]
+}

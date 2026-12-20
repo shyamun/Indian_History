@@ -1,0 +1,127 @@
+{
+ "id": "maitrakas-of-valabhi",
+ "kind": "dynasty",
+ "name": "The Maitrakas of Valabhi",
+ "names": {
+  "hi": "वलभी के मैत्रक",
+  "kn": "ವಲಭಿಯ ಮೈತ್ರಕರು",
+  "ta": "வல்லபியின் மைத்திரகர்",
+  "te": "వలభి మైత్రకులు",
+  "ml": "വലഭിയിലെ മൈത്രകന്മാർ"
+ },
+ "from": 475,
+ "to": 776,
+ "approx": true,
+ "tagline": "Kings of Saurashtra whose port city was a seat of learning",
+ "regions": [
+  "west"
+ ],
+ "place": "valabhi",
+ "emblem": "bull",
+ "rows": [
+  "Maitrakas of Valabhi"
+ ],
+ "focus": {
+  "year": 620,
+  "zoom": 6
+ },
+ "summary": "The Maitrakas began as generals of the Guptas in Saurashtra and ruled western India from Valabhi for three centuries. Valabhi was a rich port and a centre of learning that Chinese pilgrims compared with Nalanda. More than a hundred of their copper-plate grants survive.",
+ "story": [
+  {
+   "heading": "From general to king",
+   "when": "c. 475–600",
+   "text": [
+    "The founder, Bhatarka, was a senapati, a commander, in Saurashtra when [[dynasty:guptas|Gupta]] power was fading. His sons called themselves first generals and then maharajas, and by the 6th century the family ruled on its own from Valabhi, near today's Bhavnagar. Their grants, written on copper in Sanskrit, give land to Brahmins and to Buddhist monasteries alike. The kings worshipped Shiva, and their seal shows the bull Nandi."
+   ]
+  },
+  {
+   "heading": "A city of learning",
+   "when": "c. 600–700",
+   "text": [
+    "[[person:xuanzang|Xuanzang]], who came around 640, counted about a hundred Buddhist monasteries with some six thousand monks at Valabhi, and noted that its king was related by marriage to [[person:harsha|Harsha]]. A generation later [[person:yijing|Yijing]] named Valabhi beside Nalanda as the place where students went to finish their studies.",
+    "Jain tradition places at Valabhi the council, led by Devarddhi Kshamashramana in the 5th century, that wrote down the scriptures of the Shvetambara Jains."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "c. 700–776",
+   "text": [
+    "In the 8th century raiders from Arab-ruled Sindh reached Gujarat. Valabhi probably fell around 776, though how is not clear; Jain stories tell of the city's destruction. Today it is a small town, Vallabhipur, where excavations have found seals and coins of the Maitraka age."
+   ]
+  }
+ ],
+ "legacy": [
+  "Their copper plates, dated in the Gupta era, which in Gujarat came to be called the Valabhi era, are a main source for western India in these centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "More than a hundred copper-plate grants, seals and coins, and the accounts of Xuanzang and Yijing."
+  },
+  {
+   "label": "tradition",
+   "text": "The Jain council at Valabhi and the stories of the city's fall."
+  },
+  {
+   "label": "debated",
+   "text": "Who destroyed Valabhi, and when."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Bhatarka",
+   "when": "c. 475–493",
+   "note": "Gupta general who founded the house"
+  },
+  {
+   "name": "Dhruvasena I",
+   "when": "c. 519–549",
+   "note": "Ruled as maharaja"
+  },
+  {
+   "name": "Shiladitya I",
+   "when": "c. 590–615",
+   "note": "Remembered as a pious king"
+  },
+  {
+   "name": "Dhruvasena II",
+   "when": "c. 627–641",
+   "note": "King when Xuanzang came; related by marriage to Harsha"
+  },
+  {
+   "name": "Shiladitya VII",
+   "when": "c. 766–776",
+   "note": "Last known king"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch03",
+  "ch04",
+  "ch05"
+ ],
+ "related": [
+  "guptas",
+  "house-of-thanesar",
+  "chalukyas",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Maitraka dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maitraka_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Valabhi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Valabhi",
+   "unverified": true
+  },
+  {
+   "title": "Krishnakumari J. Virji, Ancient History of Saurashtra (1955)",
+   "url": "https://openlibrary.org/search?q=Ancient+History+of+Saurashtra+Virji",
+   "unverified": true
+  }
+ ]
+}

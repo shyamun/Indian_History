@@ -1,0 +1,101 @@
+{
+ "id": "kalabhras",
+ "kind": "dynasty",
+ "name": "The Kalabhras",
+ "names": {
+  "hi": "कलभ्र",
+  "kn": "ಕಳಭ್ರರು",
+  "ta": "களப்பிரர்",
+  "te": "కళభ్రులు",
+  "ml": "കളഭ്രന്മാർ"
+ },
+ "from": 250,
+ "to": 575,
+ "approx": true,
+ "tagline": "The rulers who unseated the three Tamil crowns, known almost only from their enemies",
+ "regions": [
+  "south"
+ ],
+ "place": "madurai",
+ "emblem": "tree",
+ "rows": [
+  "Kalabhras"
+ ],
+ "focus": {
+  "year": 450,
+  "zoom": 5.6
+ },
+ "summary": "Between about the 3rd and the 6th century the old Tamil kingdoms of the Cheras, Cholas and Pandyas lost their thrones to rulers called the Kalabhras. Almost all we know about them was written by the families who drove them out. Historians once called these centuries a dark age; many now see them as a time of change, when Buddhism and Jainism did well and much of the moral poetry of Tamil was written.",
+ "story": [
+  {
+   "heading": "Known from their enemies",
+   "when": "c. 250–575",
+   "text": [
+    "A copper-plate grant of the Pandya king Nedunjadaiyan, written at Velvikudi in the 8th century, says that a Kalabhra king overran the land and took back gifts made to Brahmins, until the Pandya [[person:kadungon|Kadungon]] rose like the sun and drove the Kalabhras out, in the late 6th century. The [[dynasty:pallavas|Pallava]] king [[person:simhavishnu|Simhavishnu]] also claimed to have defeated them.",
+    "Who the Kalabhras were and where they came from is not known. Suggestions range from hill chiefs of Karnataka to a family of the Tamil country itself."
+   ]
+  },
+  {
+   "heading": "Buddhists and Jains",
+   "text": [
+    "Buddhadatta, a Buddhist scholar who wrote in Pali in the Chola country in the 5th century, worked under a king called Achyutavikranta, whom many historians take to be a Kalabhra. Later Shaiva and Vaishnava writers remembered a time when Buddhist and Jain teachers had the ear of kings. It is often said that the Kalabhras favoured these faiths; the evidence is thin, but it fits the period."
+   ]
+  },
+  {
+   "heading": "A dark age?",
+   "text": [
+    "Few records of their own survive, and older books call these centuries the dark age of the Tamil country. Many historians now disagree. Trade went on, Buddhist and Jain monasteries were busy, and the Tirukkural and other works of the Eighteen Minor Classics are often dated to about this time. The darkness may be in our sources rather than in Tamil life."
+   ]
+  }
+ ],
+ "legacy": [
+  "The moral poetry of the Eighteen Minor Classics, including, by many datings, the Tirukkural."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Pandya and Pallava copper plates written centuries later, Buddhadatta's books and a few coins."
+  },
+  {
+   "label": "debated",
+   "text": "Who the Kalabhras were, which faith they favoured, and whether their time was one of decline."
+  }
+ ],
+ "rulers": [
+  {
+   "name": "Achyutavikranta",
+   "when": "c. 5th century",
+   "note": "King named by Buddhadatta, perhaps a Kalabhra"
+  }
+ ],
+ "members": [],
+ "events": [],
+ "chapters": [
+  "ch02",
+  "ch03",
+  "ch04"
+ ],
+ "related": [
+  "tamil-kings",
+  "pandyas",
+  "pallavas",
+  "sangha"
+ ],
+ "sources": [
+  {
+   "title": "Kalabhra dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalabhra_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (1955)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Noboru Karashima (ed.), A Concise History of South India (2014)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+South+India+Karashima",
+   "unverified": true
+  }
+ ]
+}
