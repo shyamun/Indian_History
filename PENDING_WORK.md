@@ -28,7 +28,7 @@ Done on `v0.4-people-and-dynasties`:
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 66 pages (42 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
 - **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **31 new event pages** from Naxalbari (1967) to December 2026, each 2,000–2,700 words, in all six languages.
 - `tools/check_content.py`: 0 errors, 209 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
-- Opened in headless Chrome with no errors: every page in English on desktop; all chapters, events and dynasties plus every third person in the other five languages on desktop and in English on a phone. Only `#/event/founding-of-the-khalsa` in Malayalam still said "Loading" when the script looked; open it once by hand.
+- Opened in headless Chrome with no errors: every page in English on desktop; all chapters, events and dynasties plus every third person in the other five languages on desktop and in English on a phone.
 
 ## 3. How the new pieces work
 
@@ -65,16 +65,7 @@ The last session made its JSON with small scripts that are not in the repo. Edit
 
 ### 1. Tests still open
 
-Tested on 19 December 2026 (branch opened through raw.githack.com in a cloud browser, since no browser could be installed here; data and code checked with scripts):
-- Search: people, dynasty pages, chapter 13, the new events and freedom entries are in all six search lists; "Hoysala" in Malayalam finds the people and the dynasty page. Fixed: a dynasty page came up twice (once from the ruler list); now once, with the ruler-list names as other names.
-- Dark mode and phone layout on a person page and a dynasty page (Kannada), the About page and an event page (Malayalam): fine. Fixed: "Dark mode" showed two check marks.
-- `#/event/founding-of-the-khalsa` in Malayalam opens fully.
-- Old freedom-fighter links (`#/freedom/<id>`) send the reader to the person page (code checked; all 201 fighters have a page).
-- Map popups, the timeline and the panel link to dynasty pages through `rows`/`map` (code checked); 125 of 190 names in `data/dynasties.json` have a page.
-- Offline: `sw.js` lists the new files. Fixed: "Keep every chapter offline" did not save the freedom struggle collection.
-- Fixed: person cards whose only description came from a dynasty list ("Founder", "That minister") now name the house ("Vakatakas · Founder"). About page: version 0.4.0, and the language note no longer says event pages are English only.
-
-Still to test by hand: phone layout in Hindi, Tamil and Telugu; clicking map popups, timeline rows and panel names through to dynasty pages; turning the network off after "Keep every chapter offline".
+Done tests are in Changes.md. Still to test by hand: phone layout in Hindi, Tamil and Telugu; clicking map popups, timeline rows and panel names through to dynasty pages; turning the network off after "Keep every chapter offline".
 
 Found while testing, still open:
 - [ ] Malayalam names for the Hoysalas differ (ഹൊയ്സാലർ on the page, ഹൊയ്സളന്മാർ in the ruler list); other names may differ too. For the native review.
@@ -82,8 +73,7 @@ Found while testing, still open:
 - [ ] Indian powers in the ruler list with no dynasty page yet: Kalachuris of Tripuri, Jaffna kingdom, Namgyal kings of Ladakh, Soomras of Sindh, Sikkim, Kalabhras, Maitrakas of Valabhi, Gonds of Garha, Somavamshis of Odisha, Maldives sultanate.
 
 ### 2. More complete life stories (111 of 947)
-Written on 19 December 2026: Humayun, Jahangir, Iltutmish, Balban, Muhammad bin Tughlaq, Sambhaji, Tarabai, Didda, Rudrama Devi, Malik Ambar, Guru Arjan, Ibn Battuta, Srinivasa Ramanujan, C. V. Raman, Sree Narayana Guru.
-Next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Sher Shah Suri's rival Hemu, Bairam Khan, Nur Jahan, Shahu, Guru Tegh Bahadur, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
+The next ones, chosen because chapters and events name them often: Qutb-ud-din Aibak, Firuz Shah Tughlaq, Sher Shah Suri's rival Hemu, Bairam Khan, Nur Jahan, Shahu, Guru Tegh Bahadur, Banda Singh Bahadur, Ayyankali, Jagadish Chandra Bose, Meghnad Saha. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 3. Pictures of people
 Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 111 life stories. Never use a picture without a clear licence.
