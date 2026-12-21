@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 node_modules/
+tools/portraits/cands.json
+tools/portraits/wd.json
+tools/portraits/info.json

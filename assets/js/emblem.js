@@ -2,6 +2,9 @@
 // well-known sign of its own it is used (the Chola tiger, the Pandya fish, the Chera bow, the Pallava
 // bull, the Chalukya boar, the Garuda of the Guptas and Rashtrakutas, the wheel of the Palas);
 // otherwise a plain sign that fits the group (a book, a ship, a flag). Drawn for this app.
+// Where data/portraits.json has a real picture for the house (a coin, seal, flag or emblem), it is shown instead.
+import { dynastyPictureOf } from './portrait.js';
+import { esc } from './util.js';
 
 // viewBox 0 0 100 100; --c1 light field, --c2 second tone, --c3 dark.
 const GLYPHS = {
@@ -67,6 +70,8 @@ export const EMBLEMS = Object.keys(GLYPHS);
 export function emblem(d, cls = '') {
   sprite();
   const [c1, c2, c3] = METALS.find((m) => (d.from + Math.min(d.to, d.from + 120)) / 2 <= m.to).c;
+  const pic = dynastyPictureOf(d.id);
+  if (pic) return `<span class="portrait emblem has-picture ${cls}" style="--c1:${c1};--c2:${c2};--c3:${c3}"><img src="${esc(pic.src)}" alt="" loading="lazy"></span>`;
   const glyph = GLYPHS[d.emblem] ? d.emblem : d.kind === 'group' ? 'people' : 'crown';
   return `<svg class="portrait emblem ${cls}" style="--c1:${c1};--c2:${c2};--c3:${c3}" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#em-${glyph}"/></svg>`;
 }

@@ -19,7 +19,7 @@ Many of us learned history in bits and pieces: the Mauryas in one class, the Cho
 
 ## New in version 0.4 (branch `v0.4-people-and-dynasties`, work in progress)
 
-- **People tab**: 994 people who appear anywhere in the app, each with a page and a drawn symbol for their role (real pictures can be added in `data/portraits.json`). 128 have complete life stories; the others gather what the chapters, events and dynasty pages say about them. Names in chapters, events and other pages link to these pages.
+- **People tab**: 994 people who appear anywhere in the app, each with a page and a real picture where a freely licensed one exists (633 of them, from Wikimedia Commons, with credit and licence), otherwise a drawn symbol for their role. 128 have complete life stories; the others gather what the chapters, events and dynasty pages say about them. Names in chapters, events and other pages link to these pages.
 - **Dynasties & groups tab**: 76 pages (52 dynasties and 24 groups, such as the Bhakti saints or the Congress), each one story told from the side of the house or group, linked from the map, the panel and the timeline.
 - **Chapter 13, "Our own time" (2009–2026)**, and 33 new event pages from 1967 to 2026.
 - All new texts are in all six languages (the five translations are machine drafts, not yet read by native speakers). What is still open is in [PENDING_WORK.md](PENDING_WORK.md).
@@ -97,7 +97,7 @@ data/states.json           today's states and union territories ("My state throu
 data/state_rulers.json     built by tools/build_states.py: map shapes covering each state's places
 content/search/            search lists, built by tools/build_search.py
 content/people/index.json  the people list, built by tools/build_people.py (extra.json: hand corrections)
-data/portraits.json        pictures of people, with credit and licence
+data/portraits.json        pictures of people and dynasties, with credit and licence
 data/regions.json          the 14 story regions
 data/dynasties.json        who ruled each region, for the panel and the timeline
 tools/                     scripts that build the map data and check the content

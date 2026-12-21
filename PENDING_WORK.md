@@ -24,7 +24,7 @@ Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged an
 
 Done on `v0.4-people-and-dynasties`:
 
-- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page and a drawn portrait. 159 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page; 633 have a real picture (21 December 2026), the rest a drawn symbol. 159 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 76 pages (52 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
 - **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **36 new event pages** from Naxalbari (1967) to December 2026, most of them 2,000–2,700 words, in all six languages.
 - `tools/check_content.py`: 0 errors, 220 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
@@ -37,7 +37,7 @@ Done on `v0.4-people-and-dynasties`:
 - `content/people/extra.json`: small hand corrections per person id: `kind` (ruler, queen, warrior, saint, monk, poet, scholar, traveller, leader, fighter, reformer, official, merchant, artist, person: decides the drawn portrait and the filter), `f: 1` for a woman, `y` a year of activity, `also`/`alsoTr` other names to link, `nolink`, `nopage`.
 - `content/people/links/<lang>.json` (built): the names that become links in texts.
 - **Life story**: `content/people/stories/<id>.json` with `id, name, tagline, life, summary, story [{heading, when, text: [...]}], legacy, howWeKnow [{label, text}], related, sources`. Copy `ashoka.json` as the model. The format is described at the top of `tools/build_people.py`.
-- **Pictures**: `data/portraits.json` (empty so far). Key = person id; `src` (file under `assets/img/people/`), `credit`, `license`, `url`. A person without an entry keeps the drawn symbol (`assets/js/portrait.js`); it is a symbol for the role, not a likeness.
+- **Pictures**: `data/portraits.json`, `portraits` (key = person id, file under `assets/img/people/`) and `dynasties` (key = dynasty id, file under `assets/img/dynasties/`); each entry has `src`, `credit`, `license`, `url`. A person or house without an entry keeps the drawn symbol (`assets/js/portrait.js`, `assets/js/emblem.js`); it is a symbol for the role, not a likeness. How the pictures were fetched and checked: `tools/portraits/README.md`.
 
 ### Dynasties & groups
 - One file per page, `content/dynasties/<id>.json`; the format is at the top of `tools/build_dynasties.py`. Copy `mauryas.json` as the model. `rows` ties a page to the names in `data/dynasties.json`, which is how the map, the panel and the timeline find it. `emblem` is a sign from `assets/js/emblem.js`.
@@ -76,9 +76,12 @@ Checked 20 December 2026. Chapter 13 runs to December 2026, and the 36 new event
 ### 3. More complete life stories (159 of 1,016)
 The next ones, chosen because chapters, events and dynasty pages name them often: Bhaskaravarman, Malik Kafur, Minhaj-us-Siraj, Banabhatta, Rudradaman I, Bimbisara, Bindusara, Megasthenes, Begum Hazrat Mahal, Mir Jafar, Devapala, Govinda III, Zorawar Singh. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
-### 4. Pictures of people
-Fill `data/portraits.json` with real pictures (coins, statues, paintings, photographs) whose licence allows it, with credit, licence and source page, starting with the 159 life stories. Never use a picture without a clear licence.
-Not possible in the sessions so far, including the one of 20 December 2026: the network refuses commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org and api.wikimedia.org, the web-fetch tool is held to the same rules, and the request to allow these sites was rejected by the environment service. Tried again on 20 December 2026 (later session): the shell still cannot reach Wikimedia, and the web-fetch tool, which can now read stored copies of Wikipedia pages, could not open the Commons API and cannot download picture files into the repository anyway. It needs a machine that can reach Wikimedia Commons, or pictures the owner supplies. Quickest route: the Wikipedia API `action=query&prop=pageimages&piprop=name` for 50 names at a time gives each person's lead picture; the Commons API `action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=400` gives its licence, author and a 400-pixel copy.
+### 4. Pictures of people and dynasties
+Done on 21 December 2026 for 633 of 1,016 people (148 of the 159 life stories) and 40 of the 76 dynasties and groups (see Changes.md). Still open:
+- **383 people without a picture.** Most have no free picture on Wikipedia: ancient and early medieval kings known only from texts, and recent people with only non-free photographs. Some were left out on purpose (`tools/portraits/wrong.txt`, `badimg.txt`). About 15 more have a free picture that Wikimedia refused to send (HTTP 429), for example Lachit Borphukan, Gadadhar Singha, Hemu Kalani and Barkatullah. Run `tools/portraits/download.py` again to fetch them.
+- **96 people found only by search** have no article chosen (`pick`) yet, so no picture. Many are minor figures with no article.
+- **36 dynasties and groups** still show the drawn emblem, because their article has no coin, seal or flag, or only a doubtful modern flag (for example the Chalukyas, Rashtrakutas, Kakatiyas, Pallavas and Delhi's Deccan sultans). The kings of Lanka coin could not be downloaded (HTTP 429). A picture of a coin from a museum collection with a free licence would do.
+- Pictures are lead images from Wikipedia. Some are later paintings or statues, not likenesses made in the person's lifetime. A caption that says so ("later painting", "coin") would help.
 
 ### 5. Check sources
 1,885 of the 2,052 sources (1,586 different addresses: 922 Wikipedia, 365 Open Library searches, 100 Britannica, 50 UNESCO and about 150 others; counted by `tools/check_links.py` on 20 December 2026) are marked `unverified`: nobody has opened them.
