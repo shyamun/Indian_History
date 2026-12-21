@@ -1,0 +1,82 @@
+{
+ "id": "sanjay-gandhi",
+ "name": "Sanjay Gandhi",
+ "names": {
+  "hi": "संजय गांधी",
+  "kn": "ಸಂಜಯ್ ಗಾಂಧಿ",
+  "ta": "சஞ்சய் காந்தி",
+  "te": "సంజయ్ గాంధీ",
+  "ml": "സഞ്ജയ് ഗാന്ധി"
+ },
+ "tagline": "Indira Gandhi's younger son, the most powerful man of the Emergency, who died flying a stunt plane in 1980",
+ "life": "1946–1980",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Sanjay Gandhi held no office when his mother declared the Emergency in 1975, yet for nineteen months he gave orders to ministers and chief ministers. His campaigns for family planning and for clearing slums led to forced sterilisations and the bulldozing of homes, and made the Congress hated in north India in 1977. He came back to win a seat in Parliament in 1980 and was seen as his mother's heir when he died in a plane crash in June that year.",
+ "story": [
+  {
+   "heading": "The car",
+   "when": "1946–1975",
+   "text": [
+    "He was born in Delhi on 14 December 1946, the younger son of [[person:indira-gandhi|Indira Gandhi]] and Feroze Gandhi, and grew up in the house of his grandfather [[person:jawaharlal-nehru|Jawaharlal Nehru]]. He left school without much distinction and trained for a time at the Rolls-Royce works in England, without finishing.",
+    "He wanted to build a cheap car for Indians. In 1970 his company, Maruti, received a licence to make 50,000 cars a year, though he had no experience and no design; the opposition called it a scandal, and land was given to the company near Delhi on easy terms. No car came out of the factory in his lifetime. After his death the government took over Maruti and, with the Japanese firm Suzuki, launched the Maruti 800 in 1983, which became India's people's car."
+   ]
+  },
+  {
+   "heading": "The Emergency",
+   "when": "1975–1977",
+   "text": [
+    "When Indira Gandhi declared [[event:the-emergency|the Emergency]] on 25 June 1975, Sanjay became the power behind her, with a circle of young loyalists and favoured officials. He announced a 'five-point programme': family planning, planting trees, ending dowry, teaching adults to read and write, and clearing slums. Ministers who disagreed were moved; the information minister who refused to obey him lost his post.",
+    "Family planning became a campaign of targets. Officials, teachers and police were told to bring in men for vasectomy, and in 1976–77 more than eight million sterilisations were recorded, many of them forced on poor men, some of them on the old and the unmarried. In Delhi slums were bulldozed and their people moved to the edge of the city; at Turkman Gate in April 1976 police fired on residents who resisted, and several were killed. A satirical film, Kissa Kursi Ka, was seized and its prints destroyed.",
+    "In the election of March 1977 the Congress was wiped out in north India, and both Indira and Sanjay lost their seats, he at Amethi. The Shah Commission later named him among those who had abused power, and he faced several cases."
+   ]
+  },
+  {
+   "heading": "Return and death",
+   "when": "1977–1980",
+   "text": [
+    "He led the Youth Congress into the streets against the Janata government, and when it fell apart Indira Gandhi won the election of January 1980. Sanjay won Amethi and became general secretary of the Congress; many of the new members of Parliament were his followers. On 23 June 1980 he crashed while flying a small aerobatic aircraft over Delhi and was killed. His elder brother Rajiv was drawn into politics in his place. His widow Maneka and their son Varun later joined the BJP."
+   ]
+  }
+ ],
+ "legacy": [
+  "For many Indians the word 'Emergency' still brings to mind forced sterilisation and bulldozers, and the fear of family planning that his campaign left behind slowed it for years.",
+  "Maruti, the car he dreamed of, became the company that put India on wheels."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Shah Commission's reports, government statistics on sterilisation, court records, newspapers after 1977, and the memoirs of officials and politicians."
+  },
+  {
+   "label": "debated",
+   "text": "How much Indira Gandhi knew of and approved what was done in his name."
+  }
+ ],
+ "related": [
+  "indira-gandhi",
+  "rajiv-gandhi",
+  "jayaprakash-narayan"
+ ],
+ "sources": [
+  {
+   "title": "Sanjay Gandhi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sanjay_Gandhi",
+   "unverified": true
+  },
+  {
+   "title": "Shah Commission of Inquiry, interim and final reports (1978)",
+   "url": "https://openlibrary.org/search?q=Shah+Commission+of+Inquiry",
+   "unverified": true
+  },
+  {
+   "title": "Christophe Jaffrelot and Pratinav Anil, India's First Dictatorship: The Emergency, 1975–77 (2020)",
+   "url": "https://openlibrary.org/search?q=India%27s+First+Dictatorship+Jaffrelot",
+   "unverified": true
+  }
+ ]
+}

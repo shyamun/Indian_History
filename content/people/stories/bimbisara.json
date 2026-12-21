@@ -1,0 +1,86 @@
+{
+ "id": "bimbisara",
+ "name": "Bimbisara",
+ "names": {
+  "hi": "बिंबिसार",
+  "kn": "ಬಿಂಬಿಸಾರ",
+  "ta": "பிம்பிசாரர்",
+  "te": "బింబిసారుడు",
+  "ml": "ബിംബിസാരൻ"
+ },
+ "tagline": "King of Magadha in the time of the Buddha and Mahavira, who began Magadha's rise to empire",
+ "life": "5th century BCE (traditional dates c. 544–492 BCE)",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "rajgir",
+  "vaishali"
+ ],
+ "summary": "Bimbisara ruled Magadha, in today's south Bihar, from the hill-ringed capital of Rajagriha. He took the kingdom of Anga, made marriage alliances with Kosala, the Licchavis and Madra, and set Magadha on the road to becoming the first great empire of India. Buddhist and Jain texts both claim him as a follower: he gave the Buddha his first monastery. The same texts say his son Ajatashatru imprisoned him and he died in captivity.",
+ "story": [
+  {
+   "heading": "The king of Rajagriha",
+   "when": "5th century BCE",
+   "text": [
+    "In the Buddha's time the Ganga plain was divided among some sixteen great kingdoms and republics, the mahajanapadas. Read [[event:mahajanapadas|the story of the sixteen kingdoms]]. Magadha, with its rich rice lands, its iron and its forests full of elephants, was one of the strongest. Bimbisara, of the dynasty that later texts call the Haryankas, came to the throne young, perhaps at fifteen. His capital, Rajagriha (today's Rajgir), lay inside a ring of five hills, guarded by long stone walls whose remains can still be seen.",
+    "He conquered Anga, the kingdom to the east with its port of Champa on the Ganga, and governed it through his son. He married Kosala Devi, a sister of King [[person:prasenajit|Prasenajit]] of Kosala, who brought as dowry a village of Kashi with its revenue; Chellana, a princess of the Licchavis of Vaishali; and Khema of Madra in the Punjab. Buddhist texts say that he kept good order, appointed officials to oversee villages and sent his physician Jivaka to cure the king of Avanti."
+   ]
+  },
+  {
+   "heading": "The Buddha and Mahavira",
+   "when": "5th century BCE",
+   "text": [
+    "Buddhist tradition tells that Bimbisara first met Siddhartha as a wandering ascetic at Rajagriha and offered him a share of his kingdom. Siddhartha refused, and the king asked only that he come back once he had found enlightenment. When [[person:the-buddha|the Buddha]] returned, the king became a lay follower and gave the community the Veluvana, the bamboo grove outside the city, its first monastery. Read [[event:buddha-and-mahavira|the story of the Buddha and Mahavira]].",
+    "Jain texts call him Shrenika and make him a devoted follower of [[person:mahavira|Mahavira]], whose mother was a Licchavi like Chellana. Both faiths wanted the great king of their region on their side; he seems to have honoured many teachers."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "5th century BCE",
+   "text": [
+    "According to the Buddhist texts, his son [[person:ajatashatru|Ajatashatru]], urged on by the Buddha's ambitious cousin Devadatta, imprisoned his father and starved him to death, and later repented. Jain texts say that Bimbisara took his own life in prison. Either way, Ajatashatru went on to defeat Kosala and the Licchavis and to build the fort that became Pataliputra, the capital of later empires."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began the expansion that made Magadha the heart of the Nanda and Maurya empires, and he is remembered by Buddhists and Jains alike as a patron of their founders."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Almost everything comes from Buddhist texts in Pali, Jain texts in Prakrit and the Puranas, written down centuries later and often disagreeing."
+  },
+  {
+   "label": "evidence",
+   "text": "The walls and remains of Rajgir and the general picture of the Ganga plain given by archaeology."
+  },
+  {
+   "label": "debated",
+   "text": "His dates: the traditional ones put him in the sixth century BCE, but many historians now place the Buddha, and so Bimbisara, about a century later."
+  }
+ ],
+ "related": [
+  "ajatashatru",
+  "the-buddha",
+  "mahavira"
+ ],
+ "sources": [
+  {
+   "title": "Bimbisara (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bimbisara",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Bimbisara (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Bimbisara",
+   "unverified": true
+  }
+ ]
+}

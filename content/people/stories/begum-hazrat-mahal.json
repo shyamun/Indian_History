@@ -1,0 +1,83 @@
+{
+ "id": "begum-hazrat-mahal",
+ "name": "Begum Hazrat Mahal",
+ "names": {
+  "hi": "बेगम हज़रत महल",
+  "kn": "ಬೇಗಂ ಹಜರತ್ ಮಹಲ್",
+  "ta": "பேகம் ஹஸ்ரத் மஹல்",
+  "te": "బేగం హజ్రత్ మహల్",
+  "ml": "ബീഗം ഹസ്രത്ത് മഹൽ"
+ },
+ "tagline": "Wife of the last Nawab of Awadh who led the revolt of 1857 in Lucknow as regent for her son and died in exile in Nepal",
+ "life": "c. 1820–1879",
+ "regions": [
+  "ganga",
+  "himalaya"
+ ],
+ "places": [
+  "lucknow",
+  "kathmandu"
+ ],
+ "summary": "Begum Hazrat Mahal rose from a poor family in Faizabad to become a wife of Wajid Ali Shah, the last Nawab of Awadh. When the British deposed him and he went into exile, she stayed in Lucknow. In the revolt of 1857 the rebels made her young son king, and she led the struggle for Awadh for more than a year. She refused British offers of a pension, answered Queen Victoria's proclamation with one of her own, and died in Kathmandu in 1879.",
+ "story": [
+  {
+   "heading": "From Faizabad to the palace",
+   "when": "c. 1820–1856",
+   "text": [
+    "She was born around 1820 in Faizabad and named Muhammadi Khanum. Her family was poor, and as a girl she entered the royal household of Lucknow, where she was trained in music and dance. [[person:wajid-ali-shah|Wajid Ali Shah]], who became Nawab of Awadh in 1847, took her as a wife and gave her the title Iftikhar-un-Nisa; after she bore him a son, Birjis Qadr, she was called Hazrat Mahal.",
+    "In February 1856 the East India Company [[event:annexation-of-awadh|annexed Awadh]], saying the Nawab misgoverned it, and Wajid Ali Shah went to Calcutta to plead his case, where he lived for the rest of his life. Hazrat Mahal stayed in Lucknow with her son."
+   ]
+  },
+  {
+   "heading": "Regent of Awadh",
+   "when": "1857–1858",
+   "text": [
+    "When the sepoys and the people of Awadh rose in [[event:revolt-of-1857|the revolt of 1857]], they besieged the British in the Residency at Lucknow, where [[person:henry-lawrence|Henry Lawrence]] was killed in the first days. On 5 July 1857 the rebel leaders crowned Birjis Qadr, a boy of about eleven, as Nawab, under the authority of the Mughal emperor in Delhi, and Hazrat Mahal governed as regent. She held court, appointed officials, paid the troops and visited the soldiers at the front. Hindu and Muslim landholders of Awadh rallied to her, and she worked with leaders such as [[person:maulvi-ahmadullah-shah|Maulvi Ahmadullah Shah]], though they often quarrelled.",
+    "A British force broke into the Residency in September 1857 but was itself besieged; a larger army evacuated it in November. In March 1858 the British took Lucknow after hard fighting. Hazrat Mahal escaped with her son and fought on in the countryside of northern Awadh, around Bahraich, for months."
+   ]
+  },
+  {
+   "heading": "The proclamation and exile",
+   "when": "1858–1879",
+   "text": [
+    "In November 1858 [[person:queen-victoria|Queen Victoria]]'s proclamation promised pardon to most rebels and respect for Indian rulers and religions. Hazrat Mahal issued a reply, pointing out that the Company had broken earlier promises, that the annexation of Awadh had been unjust, and that the pardon excluded too many, and she urged the people not to trust it.",
+    "By the end of 1859 she and her son had crossed into Nepal, with [[person:nana-sahib|Nana Sahib]] and other rebels. Jang Bahadur, the ruler of Nepal, who had helped the British retake Lucknow, gave her refuge on condition that she take no further part in politics. She refused British offers to return on a pension and died in Kathmandu on 7 April 1879. Her grave is near the Jama Masjid in central Kathmandu."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is remembered as one of the leaders of 1857 who held out longest. A park in Lucknow bears her name, and India issued a stamp in her honour in 1984."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her proclamation, British military and political records, the letters and diaries of people besieged in Lucknow, and Urdu accounts of the revolt."
+  },
+  {
+   "label": "debated",
+   "text": "How much she led in person and how much her advisers did, and what part her rivalry with other rebel leaders played in the defeat."
+  }
+ ],
+ "related": [
+  "wajid-ali-shah",
+  "rani-lakshmibai",
+  "maulvi-ahmadullah-shah"
+ ],
+ "sources": [
+  {
+   "title": "Begum Hazrat Mahal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Begum_Hazrat_Mahal",
+   "unverified": true
+  },
+  {
+   "title": "Rudrangshu Mukherjee, Awadh in Revolt, 1857–1858: A Study of Popular Resistance (1984)",
+   "url": "https://openlibrary.org/search?q=Awadh+in+Revolt+Mukherjee",
+   "unverified": true
+  },
+  {
+   "title": "Rosie Llewellyn-Jones, The Last King in India: Wajid Ali Shah (2014)",
+   "url": "https://openlibrary.org/search?q=The+Last+King+in+India+Llewellyn-Jones",
+   "unverified": true
+  }
+ ]
+}

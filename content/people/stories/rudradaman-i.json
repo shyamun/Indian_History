@@ -1,0 +1,77 @@
+{
+ "id": "rudradaman-i",
+ "name": "Rudradaman I",
+ "names": {
+  "hi": "रुद्रदामन प्रथम",
+  "kn": "ಒಂದನೇ ರುದ್ರದಾಮನ್",
+  "ta": "முதலாம் ருத்ரதாமன்",
+  "te": "మొదటి రుద్రదాముడు",
+  "ml": "രുദ്രദാമൻ ഒന്നാമൻ"
+ },
+ "tagline": "Shaka ruler of western India in the second century whose Junagadh inscription is the first long text in classical Sanskrit",
+ "life": "ruled c. 130–150 CE",
+ "regions": [
+  "west",
+  "central",
+  "deccan"
+ ],
+ "places": [
+  "ujjain",
+  "girnar"
+ ],
+ "summary": "Rudradaman was a ruler of the Western Kshatrapas, a Shaka dynasty from Central Asia that governed Gujarat, Malwa and the lands around them. Around 150 CE he had an inscription cut on the great rock at Junagadh, beside the edicts of Ashoka, recording how he rebuilt the Sudarshana lake, first built under Chandragupta Maurya. It is the earliest long royal inscription in polished Sanskrit and shows a foreign-born king presenting himself as an ideal Indian ruler.",
+ "story": [
+  {
+   "heading": "A Shaka king",
+   "when": "c. 130 CE",
+   "text": [
+    "The Shakas were nomads from Central Asia who entered the northwest of the subcontinent in the first century BCE. One of their families, the Kardamaka line of the Western Kshatrapas, ruled from Ujjain. Its founder, [[person:chashtana|Chashtana]], was Rudradaman's grandfather; the Shaka era, which begins in 78 CE and is still used in India's national calendar, may have been counted by this family. Read [[event:shaka-era|the story of the Shaka era]].",
+    "Rudradaman's coins, silver pieces with his portrait, a legend in Greek letters and another in Brahmi, show that the dynasty kept something of the Greek style of the northwest while using Indian languages and titles."
+   ]
+  },
+  {
+   "heading": "The inscription at Junagadh",
+   "when": "c. 150 CE (Shaka year 72)",
+   "text": [
+    "The inscription tells that in the month of Margashirsha of the year 72 a great storm and flood burst the dam of the Sudarshana lake near Girnar. It recalls that the lake had been made by Pushyagupta, governor for [[person:chandragupta-maurya|Chandragupta Maurya]], and fitted with channels under [[person:ashoka|Ashoka]] by the Yavana Tushaspha. Rudradaman's minister, the Pahlava Suvishakha, rebuilt it three times stronger, and the king paid for the work from his own treasury, 'without oppressing the people with taxes, forced labour or gifts'. Read [[event:rudradaman-girnar-inscription|the story of the inscription]].",
+    "The inscription praises the king's conquests: lands from Malwa and Saurashtra to Kutch, Sindh and the northern Konkan, victory over the proud Yaudheyas, and two defeats of Satakarni, 'lord of Dakshinapatha', whom he spared because they were closely related. A Satavahana inscription at Kanheri names a daughter of a Kardamaka king as the queen of a Satakarni, which may be that tie. It also claims that he was learned in grammar, music and logic and that princesses chose him as husband at their svayamvaras.",
+    "Earlier royal inscriptions in India were in Prakrit, the spoken languages; Rudradaman's is in elaborate Sanskrit prose. That a king of foreign descent chose Sanskrit, the language of Brahmin learning, for his public record is a sign of how Sanskrit was becoming the language of power across the subcontinent."
+   ]
+  }
+ ],
+ "legacy": [
+  "The rock at Junagadh, carrying Ashoka's edicts, Rudradaman's inscription and a later one of the Gupta king Skandagupta, who repaired the same lake again, is a record of seven centuries of Indian kingship on a single stone."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Junagadh rock inscription, his coins, the Kanheri inscription, and Ptolemy's geography, which names Chashtana's Ujjain."
+  },
+  {
+   "label": "debated",
+   "text": "Which Satavahana king he defeated, and whether the Shaka era was founded by his family."
+  }
+ ],
+ "related": [
+  "chashtana",
+  "pushyagupta",
+  "gautamiputra-satakarni"
+ ],
+ "sources": [
+  {
+   "title": "Rudradaman I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rudradaman_I",
+   "unverified": true
+  },
+  {
+   "title": "Junagadh rock inscription of Rudradaman, translated by F. Kielhorn, Epigraphia Indica volume 8 (1905–06), Open Library",
+   "url": "https://openlibrary.org/search?q=Epigraphia+Indica+volume+8",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

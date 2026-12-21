@@ -1,0 +1,86 @@
+{
+ "id": "bindusara",
+ "name": "Bindusara",
+ "names": {
+  "hi": "बिंदुसार",
+  "kn": "ಬಿಂದುಸಾರ",
+  "ta": "பிந்துசாரர்",
+  "te": "బిందుసారుడు",
+  "ml": "ബിന്ദുസാരൻ"
+ },
+ "tagline": "Second Mauryan emperor, son of Chandragupta and father of Ashoka",
+ "life": "ruled c. 297–273 BCE",
+ "regions": [
+  "ganga",
+  "deccan",
+  "northwest"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Bindusara ruled the Mauryan empire for about twenty-five years between his famous father Chandragupta and his more famous son Ashoka. Greek writers called him Amitrochates, slayer of foes. He kept up friendly ties with the Greek kings of the west, probably extended the empire into the Deccan, and favoured the Ajivika ascetics. Little is known for certain about him, but the empire Ashoka inherited was largely his.",
+ "story": [
+  {
+   "heading": "Son of Chandragupta",
+   "when": "c. 320–297 BCE",
+   "text": [
+    "He was the son of [[person:chandragupta-maurya|Chandragupta Maurya]], who had founded the empire at Pataliputra. A Jain legend says that his mother died while pregnant after eating poisoned food meant for the king, and that [[person:chanakya|Chanakya]] saved the child by cutting him from her womb; a drop (bindu) of the poison on his head gave him his name. When Chandragupta, Jain tradition says, gave up the throne to become a monk, Bindusara succeeded him, around 297 BCE."
+   ]
+  },
+  {
+   "heading": "Emperor",
+   "when": "c. 297–273 BCE",
+   "text": [
+    "Greek writers call him Amitrochates, from the Sanskrit Amitraghata, slayer of enemies. The Seleucid king Antiochus I sent an ambassador, [[person:deimachus|Deimachus]], to his court, as his father had received Megasthenes. Athenaeus, a Greek writer of later times, tells that Bindusara wrote to Antiochus asking for sweet wine, dried figs and a philosopher; Antiochus sent the wine and figs but replied that Greeks did not sell philosophers.",
+    "The Tibetan historian Taranatha, writing much later, says that Chanakya, serving Bindusara, destroyed the kings of sixteen cities and made him master of the land between the eastern and western seas. Historians think this may mean that the Mauryan empire reached deep into the Deccan in his reign, since Ashoka's own edicts are found as far south as Karnataka but record no conquest there except Kalinga.",
+    "Buddhist texts say that when the people of Taxila rebelled, Bindusara sent his son Ashoka, who calmed them without fighting. The same texts say that the king followed the Ajivikas, the ascetics of Makkhali Gosala, and that an Ajivika seer foretold Ashoka's greatness."
+   ]
+  },
+  {
+   "heading": "Succession",
+   "when": "c. 273–268 BCE",
+   "text": [
+    "Bindusara had many sons. Buddhist legend says that he wanted his eldest, Susima, to succeed him, but that the ministers favoured [[person:ashoka|Ashoka]], who killed his brothers and took the throne. There seems to have been a gap of some years before Ashoka's coronation, which supports the idea of a struggle. Read [[event:ashoka-becomes-king|how Ashoka became king]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He held together and probably enlarged the empire his father founded, and handed it on to Ashoka at the height of its size."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Greek and Latin writers (Strabo, Athenaeus) who mention Amitrochates and Deimachus; the extent of Ashoka's inscriptions, which shows what Ashoka inherited."
+  },
+  {
+   "label": "tradition",
+   "text": "Buddhist texts such as the Divyavadana and the Mahavamsa, Jain texts, the Puranas and Taranatha's history, all written long after."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he or his father conquered the Deccan, and how long the succession struggle after his death lasted."
+  }
+ ],
+ "related": [
+  "chandragupta-maurya",
+  "ashoka",
+  "chanakya"
+ ],
+ "sources": [
+  {
+   "title": "Bindusara (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bindusara",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

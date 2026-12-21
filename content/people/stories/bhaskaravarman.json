@@ -1,0 +1,86 @@
+{
+ "id": "bhaskaravarman",
+ "name": "Bhaskaravarman",
+ "names": {
+  "hi": "भास्करवर्मन",
+  "kn": "ಭಾಸ್ಕರವರ್ಮ",
+  "ta": "பாஸ்கரவர்மன்",
+  "te": "భాస్కరవర్మ",
+  "ml": "ഭാസ്കരവർമൻ"
+ },
+ "tagline": "King of Kamarupa in the seventh century, ally of Harsha and host of the Chinese pilgrim Xuanzang",
+ "life": "reigned c. 600–650",
+ "regions": [
+  "northeast",
+  "east",
+  "tibetchina"
+ ],
+ "places": [
+  "guwahati"
+ ],
+ "summary": "Bhaskaravarman ruled Kamarupa, in the Brahmaputra valley of today's Assam, in the first half of the seventh century. He allied with Harsha against Shashanka of Gauda, invited the Chinese pilgrim Xuanzang to his court, and sent envoys to the Tang emperor of China. Copper-plate grants and the accounts of Banabhatta and Xuanzang make him the best-known early king of the northeast.",
+ "story": [
+  {
+   "heading": "The kings of Pragjyotisha",
+   "when": "c. 600",
+   "text": [
+    "Kamarupa, whose capital Pragjyotishapura stood near today's Guwahati, was ruled from the fourth century by a line of kings known as the Varmans. They traced their descent from the legendary Naraka and his son Bhagadatta, who fights in the Mahabharata. Bhaskaravarman, also called Kumara, the prince, was the son of King Susthitavarman and came to the throne around 600, after his elder brother.",
+    "To the west lay Gauda, in Bengal, ruled by [[person:shashanka|Shashanka]], who had killed Harsha's elder brother. When [[person:harsha|Harsha]] came to power in 606, Bhaskaravarman sent an envoy named Hamsavega to him with rich gifts, among them a royal umbrella, and offered friendship. [[person:banabhatta|Banabhatta]]'s life of Harsha, the Harshacharita, describes the embassy at length. The two kings agreed to act together against Shashanka. Read [[event:harsha-comes-to-power|how Harsha came to power]]."
+   ]
+  },
+  {
+   "heading": "The pilgrim",
+   "when": "c. 638–643",
+   "text": [
+    "The Chinese monk [[person:xuanzang|Xuanzang]] was studying at Nalanda when Bhaskaravarman invited him to Kamarupa. Xuanzang wrote that the king was not a Buddhist but honoured learned men, and that the country was fertile, with a warm climate and people of upright character. When Harsha heard that the monk was in Kamarupa, he demanded that he be sent to him. Xuanzang's biographer says that Bhaskaravarman first replied that Harsha could have his head but not the master, and then, threatened, came himself with the monk and a great escort to meet Harsha. He attended Harsha's assembly at Kanauj and the great distribution of gifts at Prayag. Read [[event:xuanzang-in-india|Xuanzang's journey]].",
+    "Chinese records say that a king of eastern India called Kumara asked the Tang court for a portrait of Laozi and a Sanskrit translation of the Daodejing, and that when the Chinese envoy Wang Xuance was attacked after Harsha's death in 647, Kamarupa sent him supplies."
+   ]
+  },
+  {
+   "heading": "The plates",
+   "when": "c. 647–650",
+   "text": [
+    "After Harsha's death Bhaskaravarman seems to have advanced into Bengal. His copper-plate grant found at Nidhanpur, in Sylhet, which renews a gift of land to more than two hundred Brahmins, was issued from his camp at Karnasuvarna, which had been Shashanka's capital. The plates list his ancestors and are the main source for the Varman kings. He seems to have died without an heir around 650, and a new line, the Mlechchha dynasty of Salastambha, took power in Kamarupa."
+   ]
+  }
+ ],
+ "legacy": [
+  "His alliance with Harsha and his welcome to Xuanzang tied the northeast into the politics and learning of the whole subcontinent; in Assam he is remembered as a founder of its history, and a university bears his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Nidhanpur and Doobi copper plates, Banabhatta's Harshacharita, Xuanzang's travel account and biography, and Tang Chinese records."
+  },
+  {
+   "label": "tradition",
+   "text": "The descent of the Varmans from Naraka and Bhagadatta is a legend of the dynasty."
+  },
+  {
+   "label": "debated",
+   "text": "How far west his power reached after Harsha's death, and when exactly he died."
+  }
+ ],
+ "related": [
+  "harsha",
+  "xuanzang",
+  "shashanka"
+ ],
+ "sources": [
+  {
+   "title": "Bhaskaravarman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhaskaravarman",
+   "unverified": true
+  },
+  {
+   "title": "Edward Gait, A History of Assam (1906), Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/search/?query=History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "P. C. Choudhury, The History of Civilisation of the People of Assam to the Twelfth Century A.D. (1959)",
+   "url": "https://openlibrary.org/search?q=History+of+Civilisation+of+the+People+of+Assam",
+   "unverified": true
+  }
+ ]
+}

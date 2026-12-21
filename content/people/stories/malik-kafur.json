@@ -1,0 +1,84 @@
+{
+ "id": "malik-kafur",
+ "name": "Malik Kafur",
+ "names": {
+  "hi": "मलिक काफ़ूर",
+  "kn": "ಮಲಿಕ್ ಕಾಫೂರ್",
+  "ta": "மாலிக் காபூர்",
+  "te": "మాలిక్ కాఫుర్",
+  "ml": "മാലിക് കാഫൂർ"
+ },
+ "tagline": "Slave-general of Alauddin Khalji who led the Delhi Sultanate's armies to the far south and ruled briefly after his master's death",
+ "life": "died 1316",
+ "regions": [
+  "ganga",
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "delhi",
+  "devagiri",
+  "warangal",
+  "madurai"
+ ],
+ "summary": "Malik Kafur was captured as a young man in Gujarat, bought, it was said, for a thousand dinars, and rose to be the greatest general of Alauddin Khalji. Between 1308 and 1311 he led armies to Devagiri, Warangal, Dwarasamudra and Madurai, defeating or humbling the four great kingdoms of the Deccan and the south and carrying their treasure to Delhi. When Alauddin died in 1316 Kafur seized power for himself and was killed within weeks.",
+ "story": [
+  {
+   "heading": "The thousand-dinar slave",
+   "when": "1299–1306",
+   "text": [
+    "In 1299 Alauddin Khalji's general Nusrat Khan sacked the port of Khambhat in Gujarat and took a handsome young slave, a eunuch, whom the chroniclers later called Hazar-dinari, the thousand-dinar man, after his price. He was probably born a Hindu. He became a Muslim, and [[person:alauddin-khalji|Alauddin]] made him his favourite and gave him high rank. The historian Ziya-ud-din Barani, who wrote decades later and disliked him, hints that the sultan was infatuated with him; historians are divided on what that means."
+   ]
+  },
+  {
+   "heading": "To the south",
+   "when": "1307–1311",
+   "text": [
+    "In 1307–1308 Kafur led an army to Devagiri, whose king, [[person:ramachandra-yadava|Ramachandra]] of the Yadavas, had stopped paying tribute; Ramachandra was taken to Delhi, treated with honour and sent back as a vassal. In 1309–1310 Kafur besieged Warangal, and the Kakatiya king [[person:prataparudra|Prataparudra]] bought peace with an enormous treasure of gold, jewels, horses and elephants. In 1311 he marched on Dwarasamudra, the Hoysala capital, where [[person:ballala-iii|Ballala III]] submitted, and then into the Pandya country, then torn by a war between two brothers, reaching Madurai and, the chroniclers claim, the coast near Rameswaram. Temples were plundered for their gold.",
+    "The poet [[person:amir-khusrau|Amir Khusrau]] celebrated these campaigns in a Persian work in ornate prose, the Khazain-ul-Futuh; Barani tells of hundreds of elephants and thousands of horses brought to Delhi. Southern inscriptions and later Telugu, Kannada and Tamil sources remember them as a disaster. Read [[event:malik-kafur-in-the-south|the story of the southern campaigns]]."
+   ]
+  },
+  {
+   "heading": "Regent",
+   "when": "1312–1316",
+   "text": [
+    "Kafur became naib, the sultan's deputy, and governed Devagiri for a time. As Alauddin grew ill, Kafur turned him against his wife and sons. Barani says that Kafur hastened the sultan's death in January 1316. Kafur then produced a will naming a six-year-old prince, Shihab-ud-din Umar, as sultan with himself as regent, and had Alauddin's elder sons blinded or imprisoned. About five weeks later palace guards loyal to the old sultan killed him. Alauddin's son Mubarak Shah took the throne."
+   ]
+  }
+ ],
+ "legacy": [
+  "His campaigns brought the Delhi Sultanate's power, for the first time, to the far south, and their plunder and the tribute they imposed weakened the southern kingdoms that later fell to Muhammad bin Tughlaq."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Amir Khusrau's Khazain-ul-Futuh, written in 1311, Barani's history, Isami's Futuh-us-Salatin, and inscriptions and later chronicles of the southern kingdoms."
+  },
+  {
+   "label": "debated",
+   "text": "How far south his armies really went, how much they destroyed, and how much to trust Barani's hostile portrait of him."
+  }
+ ],
+ "related": [
+  "alauddin-khalji",
+  "prataparudra",
+  "amir-khusrau"
+ ],
+ "sources": [
+  {
+   "title": "Malik Kafur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Malik_Kafur",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Kishori Saran Lal, History of the Khaljis (1950), Open Library",
+   "url": "https://openlibrary.org/search?q=History+of+the+Khaljis+Lal",
+   "unverified": true
+  }
+ ]
+}

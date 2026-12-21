@@ -1,0 +1,81 @@
+{
+ "id": "banabhatta",
+ "name": "Banabhatta",
+ "names": {
+  "hi": "बाणभट्ट",
+  "kn": "ಬಾಣಭಟ್ಟ",
+  "ta": "பாணபட்டர்",
+  "te": "బాణభట్టు",
+  "ml": "ബാണഭട്ടൻ"
+ },
+ "tagline": "Sanskrit prose writer at the court of Harsha, author of the Harshacharita and the romance Kadambari",
+ "life": "7th century",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "thanesar"
+ ],
+ "summary": "Bana was a Brahmin from a village on the Son river who spent a wild youth wandering with actors, poets and holy men, and then became a writer at the court of King Harsha. His Harshacharita, the deeds of Harsha, is the first biography of a king written in Sanskrit prose and the main source for Harsha's rise. His novel Kadambari, finished by his son, is still read as a masterpiece of ornate Sanskrit.",
+ "story": [
+  {
+   "heading": "A wandering youth",
+   "when": "early 7th century",
+   "text": [
+    "Bana tells his own story at the start of the Harshacharita. He was born in Pritikuta, a village on the banks of the Son in today's Bihar, into a learned Brahmin family of the Vatsyayana clan. His mother died when he was a child and his father when he was fourteen. Left with some wealth and no one to guide him, he set out to see the world with a band of friends that he lists with pleasure: poets and singers, a drummer, a goldsmith, a physician, a snake-doctor, a Buddhist monk, a Jain nun, actors and gamblers. Older men shook their heads at him.",
+    "In time he came home and settled down to study. Then a messenger arrived from Krishna, a cousin of [[person:harsha|Harsha]], warning him that the king had heard bad reports of his youth and advising him to come to court. At their first meeting in Harsha's camp the king was cold and called him a rake; Bana answered that he was a Brahmin of good family and that his faults had been those of a boy. Within months he had won the king's favour."
+   ]
+  },
+  {
+   "heading": "The deeds of Harsha",
+   "when": "c. 620–640",
+   "text": [
+    "The Harshacharita, in eight chapters, tells of Harsha's family, the Pushyabhutis of Thanesar, and of the crisis of 605–606: the death of his father, the murder of Harsha's sister's husband, the king of the Maukharis, the killing of his elder brother Rajyavardhana by [[person:shashanka|Shashanka]] of Gauda, and the flight of his widowed sister [[person:rajyashri|Rajyashri]] into the Vindhya forest. Read [[event:harsha-comes-to-power|how Harsha came to power]]. It describes the embassy of [[person:bhaskaravarman|Bhaskaravarman]] of Kamarupa, Harsha's army on the march, villages, forests and hermitages in vivid detail. It ends, unfinished, when Harsha finds Rajyashri about to throw herself into a fire.",
+    "Historians use it with care, because it is a court writer's praise of his patron: Shashanka appears only as a villain, and much of the work is poetry rather than record. But checked against Harsha's inscriptions and the account of the Chinese pilgrim Xuanzang, its outline holds."
+   ]
+  },
+  {
+   "heading": "Kadambari",
+   "when": "7th century",
+   "text": [
+    "His other great work, Kadambari, is a romance of love across several lives, told in stories within stories, between Prince Chandrapida and the gandharva princess Kadambari, and between the young Brahmin Pundarika and the maiden Mahashveta. Bana died before finishing it, and his son Bhushanabhatta wrote the second part. Its long sentences and chains of images were admired for centuries; a later saying claims that all the world's writing is 'Bana's leftovers'. In several Indian languages 'kadambari' became the word for a novel."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave Sanskrit its finest prose works and gave historians their richest picture of north India in the early seventh century."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own works, the Harshacharita and Kadambari, with what he says of himself; Harsha's inscriptions and Xuanzang's account for comparison."
+  },
+  {
+   "label": "debated",
+   "text": "How far the Harshacharita can be trusted as history, and which other works attributed to him are really his."
+  }
+ ],
+ "related": [
+  "harsha",
+  "rajyashri",
+  "bhaskaravarman"
+ ],
+ "sources": [
+  {
+   "title": "Banabhatta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Banabhatta",
+   "unverified": true
+  },
+  {
+   "title": "Bana, The Harsa-carita, translated by E. B. Cowell and F. W. Thomas (1897), Open Library",
+   "url": "https://openlibrary.org/search?q=Harsa-carita+Cowell+Thomas",
+   "unverified": true
+  },
+  {
+   "title": "Bana, Kadambari, translated by C. M. Ridding (1896), Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/search/?query=Kadambari",
+   "unverified": true
+  }
+ ]
+}
