@@ -1,7 +1,7 @@
 # Pending work: read this first
 
 Hand-off for the next person or Claude session continuing Itihāsa.
-Last updated: 20 December 2026. Working branch: `v0.4-people-and-dynasties` (made from `main`; [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main` open, not merged).
+Last updated: 21 December 2026. Working branch: `v0.4-people-and-dynasties`. [Pull request #8](https://github.com/shyamun/Indian_History/pull/8) (People, Dynasties & groups, history to 2026) and [pull request #9](https://github.com/shyamun/Indian_History/pull/9) (pictures) are merged into `main`. Later commits on the branch (ten life stories, translations, source checks) are not in `main` yet; they need a new pull request.
 Finished work is not listed as a to-do here; its history is in [Changes.md](Changes.md). When something below is done, delete it from section 4 and say so in Changes.md. Write new pending work into section 4.
 
 ## 1. What the owner wants (19 December 2026)
@@ -17,10 +17,10 @@ Still true from before: India-centric everywhere; "Draft, not verified" banner; 
 
 | Branch | What it holds | State |
 |---|---|---|
-| `main` | Everything up to the freedom struggle collection (pull request #7); live on GitHub Pages | merged |
-| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 36 new events (1967–2026) | **open: [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main`, not merged** |
+| `main` | Everything up to v0.4: freedom struggle (#7), People and Dynasties & groups tabs, chapter 13 and the 2026 events (#8), pictures (#9); live on GitHub Pages | merged |
+| `v0.4-people-and-dynasties` | All of the above, plus 7 later commits: ten life stories (Narasimha Rao, Sanjay Gandhi, Nawaz Sharif, Bhaskaravarman, Malik Kafur, Banabhatta, Rudradaman I, Bimbisara, Bindusara, Begum Hazrat Mahal) in six languages, two spelling fixes, ten sources checked | **ahead of `main`: open a new pull request and merge** |
 
-Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. Pull request #8 (`v0.4-people-and-dynasties`) is the only one open.
+Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. No pull request is open.
 
 Done on `v0.4-people-and-dynasties`:
 
@@ -59,7 +59,7 @@ All new content is translated into hi, kn, ta, te and ml (machine drafts, not ye
 6. `build_search.py`
 7. `check_content.py`: 0 errors before every commit
 
-The last session made its JSON with small scripts that are not in the repo. Edit the JSON files directly.
+The last session made its JSON with small scripts that are not in the repo. Edit the JSON files directly. The picture scripts are the exception: they are in `tools/portraits/` (see its README).
 
 ## 4. Work still to do, in order
 
@@ -74,14 +74,15 @@ Checked 20 December 2026. Chapter 13 runs to December 2026, and the 36 new event
 - [ ] **Event pages a little under the 2,000-word guide:** Doklam (2017) and Pulwama and Balakot (2019).
 
 ### 3. More complete life stories (169 of 1,016)
-The next ones, chosen because chapters, events and dynasty pages name them often: Minhaj-us-Siraj, Megasthenes, Mir Jafar, Devapala, Govinda III, Zorawar Singh, Jayapala, Nagabhata II, Mahinda V, Varahamihira, Brahmagupta, Shilabhadra, Yijing. The ten stories added on 21 December 2026 have no picture check yet: see whether `data/portraits.json` should get entries for them. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
+The next ones, chosen because chapters, events and dynasty pages name them often: Minhaj-us-Siraj, Megasthenes, Mir Jafar, Devapala, Govinda III, Zorawar Singh, Jayapala, Nagabhata II, Mahinda V, Varahamihira, Brahmagupta, Shilabhadra, Yijing. 154 of the 169 life stories have a picture; the 15 without are listed in section 4.4. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 4. Pictures of people and dynasties
-Done on 21 December 2026 for 633 of 1,016 people (148 of the 159 life stories) and 40 of the 76 dynasties and groups (see Changes.md). Still open:
-- **383 people without a picture.** Most have no free picture on Wikipedia: ancient and early medieval kings known only from texts, and recent people with only non-free photographs. Some were left out on purpose (`tools/portraits/wrong.txt`, `badimg.txt`). About 15 more have a free picture that Wikimedia refused to send (HTTP 429), for example Lachit Borphukan, Gadadhar Singha, Hemu Kalani and Barkatullah. Run `tools/portraits/download.py` again to fetch them.
-- **96 people found only by search** have no article chosen (`pick`) yet, so no picture. Many are minor figures with no article.
-- **36 dynasties and groups** still show the drawn emblem, because their article has no coin, seal or flag, or only a doubtful modern flag (for example the Chalukyas, Rashtrakutas, Kakatiyas, Pallavas and Delhi's Deccan sultans). The kings of Lanka coin could not be downloaded (HTTP 429). A picture of a coin from a museum collection with a free licence would do.
-- Pictures are lead images from Wikipedia. Some are later paintings or statues, not likenesses made in the person's lifetime. A caption that says so ("later painting", "coin") would help.
+Done on 21 December 2026 (merged in pull request #9): 633 of 1,016 people and 40 of the 76 dynasties and groups have a real, freely licensed picture with credit (see Changes.md and `tools/portraits/README.md`). Still open:
+- [ ] **Life stories without a picture (15 of 169):** Alauddin Khalji, Amoghavarsha I, Banabhatta, Bhaskaravarman, Bhoja, Bindusara, Chandragupta II, Dharmapala, Kalhana, Karikala Chola, Kharavela, Lachit Borphukan, Lalitaditya Muktapida, Malik Kafur, Qutb ud-Din Aibak. For some the article's lead image is not a likeness (a temple, inscription, map or tomb). Look in the article or on Commons for a coin, statue or painting with a free licence. Chandragupta II's horseman coin was left out only because it was also the lead image for Shri Gupta; it can be added for him. Lachit Borphukan's statue was refused by Wikimedia (HTTP 429), so run `tools/portraits/download.py` again.
+- [ ] **About 15 more people with a free picture that Wikimedia refused to send (HTTP 429)**, for example Gadadhar Singha, Ramayyan Dalawa, Hoshu Sheedi, Veer Surendra Sai, Barkatullah and Hemu Kalani. Run `tools/portraits/download.py` again later.
+- [ ] **About 330 other people without a picture.** Most have no free picture: ancient and early medieval kings known only from texts, and recent people with only non-free photographs. Some were left out on purpose (`tools/portraits/wrong.txt` for wrong namesakes, `badimg.txt` for crowds, far-off statues and non-likenesses). 96 people found only by search have no article chosen (`pick` in the cache); many are minor figures with no article.
+- [ ] **36 dynasties and groups still show the drawn emblem.** Their article has only a map, or only a doubtful modern flag; examples are the Chalukyas, Rashtrakutas, Pallavas, Kakatiyas and the Deccan sultans. The kings of Lanka coin was refused by Wikimedia (HTTP 429). A freely licensed photo of a coin or seal from a museum collection would do.
+- [ ] **Captions:** many pictures are later paintings or statues, not made in the person's lifetime. A short note under the picture ("later painting", "coin of his reign", "modern statue") would help readers.
 
 ### 5. Check sources
 1,905 of the 2,082 sources (1,606 different addresses; counted by `tools/check_links.py` on 21 December 2026) are marked `unverified`: nobody has opened them.
