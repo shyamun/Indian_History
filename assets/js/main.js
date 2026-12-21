@@ -3,6 +3,7 @@
 // #/freedom, #/freedom/<id>, #/region/south, #/state/karnataka, #/people, #/person/ashoka,
 // #/dynasties, #/dynasty/mauryas, #/timeline, #/about
 import { renderAbout } from './about.js';
+import { initSourcesDrawer } from './sources-drawer.js';
 import { renderChapter, renderChapterList } from './chapters.js';
 import { CONFIG } from './config.js';
 import { renderDynasty, renderDynastyList } from './dynasty.js';
@@ -303,6 +304,7 @@ async function boot() {
   initReader();
   initGlossary();
   initOffline();
+  initSourcesDrawer();
   bindEvents();
   window.addEventListener('hashchange', route);
   route();
