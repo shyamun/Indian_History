@@ -1,0 +1,82 @@
+{
+ "id": "nawaz-sharif",
+ "name": "Nawaz Sharif",
+ "names": {
+  "hi": "नवाज़ शरीफ़",
+  "kn": "ನವಾಜ್ ಷರೀಫ್",
+  "ta": "நவாஸ் ஷெரீப்",
+  "te": "నవాజ్ షరీఫ్",
+  "ml": "നവാസ് ഷരീഫ്"
+ },
+ "tagline": "Lahore industrialist who was prime minister of Pakistan three times, tested its nuclear weapons and made peace overtures to India",
+ "life": "born 1949",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore",
+  "islamabad"
+ ],
+ "summary": "Nawaz Sharif, from a family of Kashmiri origin that came to Lahore from Amritsar, built his career under the military ruler Zia-ul-Haq and became prime minister of Pakistan three times, in 1990, 1997 and 2013. He answered India's nuclear tests with Pakistan's own in 1998, welcomed Atal Bihari Vajpayee to Lahore in 1999 and was then caught in the Kargil war. Each of his terms ended early: by a president, by a coup and by a court.",
+ "story": [
+  {
+   "heading": "Steel and politics",
+   "when": "1949–1993",
+   "text": [
+    "He was born in Lahore on 25 December 1949. His father's family came from Jati Umra near Amritsar and had built a steel foundry business in Lahore, which Zulfikar Ali Bhutto's government nationalised in 1972. Sharif studied at Government College and took a law degree at Punjab University, and entered politics after General Zia-ul-Haq overthrew Bhutto. He became finance minister of Punjab in 1981 and its chief minister in 1985.",
+    "In 1990 his alliance won the national election and he became prime minister. He opened the economy to private business and began the motorway from Lahore to Islamabad. In 1993 the president dismissed him; the Supreme Court restored him, but within weeks the army brokered the resignation of both."
+   ]
+  },
+  {
+   "heading": "Bombs and a bus",
+   "when": "1997–1999",
+   "text": [
+    "He won a large majority in 1997. When India tested nuclear weapons at Pokhran in May 1998, he came under pressure at home and abroad; on 28 May Pakistan carried out its own tests in the Chagai hills. Read [[event:nuclear-tests-1998|the story of the tests of 1998]].",
+    "Then he reached out. In February 1999 [[person:atal-bihari-vajpayee|Atal Bihari Vajpayee]] rode the first bus from Delhi to Lahore, visited the Minar-e-Pakistan and signed the Lahore Declaration with Sharif, promising to settle disputes peacefully. But that winter Pakistani soldiers had already begun to occupy heights across the line of control at [[event:kargil-war|Kargil]]. When the fighting turned against Pakistan, Sharif flew to Washington on 4 July 1999 and agreed to withdraw. He later said that [[person:pervez-musharraf|Pervez Musharraf]], his army chief, had not told him the full plan; Musharraf said he had."
+   ]
+  },
+  {
+   "heading": "Coup, exile and return",
+   "when": "1999–2026",
+   "text": [
+    "On 12 October 1999 Sharif tried to dismiss Musharraf while he was flying home from Sri Lanka; the army seized power instead. Sharif was convicted of hijacking for refusing the plane permission to land and sentenced to life imprisonment, then sent into exile in Saudi Arabia in 2000. He came back in 2007 and in 2013 became prime minister for the third time. He attended [[person:narendra-modi|Narendra Modi]]'s swearing-in in 2014, and on 25 December 2015 Modi stopped in Lahore on his way home from Kabul to greet him on his birthday. A week later militants attacked the air base at Pathankot.",
+    "In 2017 the Supreme Court of Pakistan disqualified him over assets revealed in the Panama Papers, and in 2018 he was convicted of corruption and jailed. He went to London for medical treatment in 2019, returned in 2023, and his convictions were overturned. After the election of 2024 his brother Shehbaz became prime minister and his daughter Maryam chief minister of Punjab, and Nawaz became president of his party, the Pakistan Muslim League (N), once more. His supporters say the army brought down every government he led; his critics point to the charges of corruption."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the civilian leader who went furthest in seeking peace with India, and the one whose hopes were most often overtaken by his own army."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results, court judgments, the Lahore Declaration and the record of the Kargil war, memoirs of Vajpayee's aides and of Musharraf, and Pakistani and Indian newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "How much he knew in advance about Kargil, and how fair the cases against him were."
+  }
+ ],
+ "related": [
+  "atal-bihari-vajpayee",
+  "pervez-musharraf",
+  "imran-khan"
+ ],
+ "sources": [
+  {
+   "title": "Nawaz Sharif (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nawaz_Sharif",
+   "unverified": true
+  },
+  {
+   "title": "Lahore Declaration (Ministry of External Affairs, 21 February 1999)",
+   "url": "https://www.mea.gov.in/in-focus-article.htm?18997/Lahore+Declaration+February+1999",
+   "unverified": true
+  },
+  {
+   "title": "Ayesha Jalal, The Struggle for Pakistan (Harvard, 2014)",
+   "url": "https://openlibrary.org/search?q=The+Struggle+for+Pakistan+Jalal",
+   "unverified": true
+  }
+ ]
+}
