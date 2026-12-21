@@ -7,7 +7,7 @@
 // Scripts and styles are fetched fresh when online (so updates show at once) and fall back to
 // the saved copy offline; content and data are served from the saved copy and refreshed in the
 // background. Change VERSION when the list below changes.
-const VERSION = 'v0.4-2';
+const VERSION = 'v0.4-3';
 const SHELL = `itihasa-shell-${VERSION}`;
 const CONTENT = 'itihasa-content';
 
@@ -17,7 +17,7 @@ const SHELL_FILES = [
   'assets/vendor/maplibre-gl/maplibre-gl.css', 'assets/vendor/maplibre-gl/maplibre-gl.js',
   'assets/img/favicon.svg', 'assets/img/icon-192.png', 'assets/img/icon-512.png',
   ...['about', 'chapters', 'config', 'data', 'dynasty', 'emblem', 'event', 'events', 'freedom', 'glossary', 'i18n', 'layout',
-    'main', 'map', 'names', 'offline', 'panel', 'person', 'portrait', 'reader', 'region', 'report', 'search', 'state', 'timebar',
+    'main', 'map', 'names', 'offline', 'panel', 'person', 'portrait', 'reader', 'region', 'report', 'search', 'sources-drawer', 'state', 'timebar',
     'timeline', 'util'].map((m) => `assets/js/${m}.js`),
 ];
 
