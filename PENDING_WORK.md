@@ -18,13 +18,13 @@ Still true from before: India-centric everywhere; "Draft, not verified" banner; 
 | Branch | What it holds | State |
 |---|---|---|
 | `main` | Everything up to the freedom struggle collection (pull request #7); live on GitHub Pages | merged |
-| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 33 new events (1967–2026) | **open: [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main`, not merged** |
+| `v0.4-people-and-dynasties` | People tab, Dynasties & groups tab, chapter 13 and 36 new events (1967–2026) | **open: [pull request #8](https://github.com/shyamun/Indian_History/pull/8) into `main`, not merged** |
 
 Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. Pull request #8 (`v0.4-people-and-dynasties`) is the only one open.
 
 Done on `v0.4-people-and-dynasties`:
 
-- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page; 633 have a real picture (21 December 2026), the rest a drawn symbol. 159 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page; 633 have a real picture (21 December 2026), the rest a drawn symbol. 169 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 76 pages (52 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
 - **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **36 new event pages** from Naxalbari (1967) to December 2026, most of them 2,000–2,700 words, in all six languages.
 - `tools/check_content.py`: 0 errors, 220 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
@@ -70,11 +70,11 @@ Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in 
 
 ### 2. History up to December 2026: gaps
 Checked 20 December 2026. Chapter 13 runs to December 2026, and the 36 new event pages reach 2026. The gaps:
-- [ ] **Present-day people with a page but no life story:** 163 people active since 1940 still have only a short page (life stories for 18 of them were written on 20 December 2026). Next, because the texts name them most: P. V. Narasimha Rao, Sanjay Gandhi, Nawaz Sharif, M. G. Ramachandran, Pushpa Kamal Dahal, Velupillai Prabhakaran, Yahya Khan, J. R. Jayewardene, Lord Mountbatten.
+- [ ] **Present-day people with a page but no life story:** 160 people active since 1940 still have only a short page (life stories for 21 of them were written on 20 and 21 December 2026). Next, because the texts name them most: M. G. Ramachandran, Pushpa Kamal Dahal, Velupillai Prabhakaran, Yahya Khan, J. R. Jayewardene, Lord Mountbatten.
 - [ ] **Event pages a little under the 2,000-word guide:** Doklam (2017) and Pulwama and Balakot (2019).
 
-### 3. More complete life stories (159 of 1,016)
-The next ones, chosen because chapters, events and dynasty pages name them often: Bhaskaravarman, Malik Kafur, Minhaj-us-Siraj, Banabhatta, Rudradaman I, Bimbisara, Bindusara, Megasthenes, Begum Hazrat Mahal, Mir Jafar, Devapala, Govinda III, Zorawar Singh. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
+### 3. More complete life stories (169 of 1,016)
+The next ones, chosen because chapters, events and dynasty pages name them often: Minhaj-us-Siraj, Megasthenes, Mir Jafar, Devapala, Govinda III, Zorawar Singh, Jayapala, Nagabhata II, Mahinda V, Varahamihira, Brahmagupta, Shilabhadra, Yijing. The ten stories added on 21 December 2026 have no picture check yet: see whether `data/portraits.json` should get entries for them. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
 
 ### 4. Pictures of people and dynasties
 Done on 21 December 2026 for 633 of 1,016 people (148 of the 159 life stories) and 40 of the 76 dynasties and groups (see Changes.md). Still open:
@@ -84,7 +84,8 @@ Done on 21 December 2026 for 633 of 1,016 people (148 of the 159 life stories) a
 - Pictures are lead images from Wikipedia. Some are later paintings or statues, not likenesses made in the person's lifetime. A caption that says so ("later painting", "coin") would help.
 
 ### 5. Check sources
-1,885 of the 2,052 sources (1,586 different addresses: 922 Wikipedia, 365 Open Library searches, 100 Britannica, 50 UNESCO and about 150 others; counted by `tools/check_links.py` on 20 December 2026) are marked `unverified`: nobody has opened them.
+1,905 of the 2,082 sources (1,606 different addresses; counted by `tools/check_links.py` on 21 December 2026) are marked `unverified`: nobody has opened them.
+- **21 December 2026:** the shell of the session that wrote the life stories still could not reach en.wikipedia.org or commons.wikimedia.org (refused by its network settings, also with the new Wikipedia plugin, which uses curl), so it skipped Wikipedia-based checks. Ten news and government pages for the 2026 events were opened with the web-fetch tool, support the text, and lost their `unverified` mark: All India Radio (Satheesan, 18 May), Business Standard (Pradhan, 25 July), Dawn and Al Jazeera (Balendra Shah, 5 and 27 March), PBS and Al Jazeera (Bangladesh, 12 and 17 February, 212 and 77 seats), Business Today (Rajya Sabha 177 to 65; assent on 12 December), Swarajya (14 states ratified by 10 December) and Bar & Bench (Lok Sabha vote on 1 December). The Lok Sabha figures 363 to 166 are not yet confirmed by an opened page.
 - **New route:** in the later session of 20 December 2026 the web-fetch tool could open stored copies of many pages, Wikipedia included, though the shell (and so `check_links.py --online`) still could not. Use it to read sources page by page. Pages opened that day and found to support the text, now without `unverified`: the ISAS paper on the 2026 elections (Tamil Nadu 108/59/47/1, Stalin's defeat at Kolathur, BJP 207 in Bengal), All India Radio on Suvendu Adhikari's oath of 9 May 2026, Amnesty International (August 2026) and Dawn (December 2025) on Imran Khan, ThePrint on Mayawati's announcement of 15 January 2026. The India TV results page gives Bengal as both 206 and 207, so it stays `unverified`. The Wikipedia pages on the 2013 and 2018 floods and the G20 summit support most but not all of the new event pages' claims, so they stay `unverified`.
 - `tools/check_links.py` does the mechanical part: `--list` prints every source, the plain run finds malformed or doubled addresses (none left), and `--online` opens every address and reports its status. On 20 December 2026 it was run with `--online` in a cloud session whose network refuses Wikipedia, Britannica, Open Library and UNESCO, so every address failed there; asking for those sites to be allowed was rejected by the environment service. Run it on a machine with ordinary internet access and replace what does not answer 200.
 - Then read each page and remove `unverified` only when the page supports the text. Add a book where a page cites only Wikipedia.
@@ -96,8 +97,7 @@ Done on 21 December 2026 for 633 of 1,016 people (148 of the 159 life stories) a
 - FormSubmit inbox activation (owner only; see README).
 - Sources in the reader's language (Changes.md section 3).
 - Places named in events but missing from `data/places.json`; check event text against it when editing.
-- `data/places.json` gives only the ancient name for some cities in the five languages (Guwahati as Pragjyotishpur, Peshawar as Purushapura, Thane with a note): translators of modern pages wrote the modern names in the text instead. A separate modern name per place would help.
-- Telugu spells Farooq Abdullah two ways (ఫరూఖ్ in the people index, ఫారూక్ in his own story); pick one.
+- `data/places.json` names some places by their old name (Guwahati as Pragjyotishpura, Peshawar as Purushapura, in English too), with the modern name under `today`/`todayTr`. That is by design for the map; translators of modern pages rightly write the modern names in the text.
 
 ## 5. How to work
 
