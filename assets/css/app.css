@@ -929,3 +929,5 @@ html.layout-desktop .topbar.fit-small .topnav a { padding: 8px 4px; font-size: 1
 
 /* Long words in Tamil and Malayalam must not push cards past the edge of a phone screen. */
 .person-card, .dynasty-card { min-width: 0; overflow-wrap: anywhere; }
+.portrait.emblem.has-picture img { object-fit: contain; object-position: 50% 50%; padding: 8%; box-sizing: border-box; }
+.portrait.emblem.has-picture.small img { padding: 4%; }

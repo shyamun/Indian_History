@@ -8,5 +8,756 @@
    "url": "https://commons.wikimedia.org/wiki/File:…"
   }
  },
- "portraits": {}
+ "portraits": {
+  "vasishtha": {
+   "src": "assets/img/people/vasishtha.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Vasishtha.jpg"
+  },
+  "vishvamitra": {
+   "src": "assets/img/people/vishvamitra.webp",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Varma_-_Vishvamitra_Meditation.jpg"
+  },
+  "bimbisara": {
+   "src": "assets/img/people/bimbisara.webp",
+   "credit": "Biswarup Ganguly",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bimbisara_with_his_royal_cortege_issuing_from_the_city_of_Rajagriha_to_visit_the_Buddha.jpg"
+  },
+  "prasenajit": {
+   "src": "assets/img/people/prasenajit.webp",
+   "credit": "C. Hargrave Martin",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Prasenajit_of_Kosala_pays_a_visti.jpg"
+  },
+  "cyrus-ii": {
+   "src": "assets/img/people/cyrus-ii.webp",
+   "credit": "The White House from Washington, DC",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Billy_Ray_Cyrus_2019.jpg"
+  },
+  "darius-i": {
+   "src": "assets/img/people/darius-i.webp",
+   "credit": "Rumlu",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Darius_I.jpg"
+  },
+  "ajatashatru": {
+   "src": "assets/img/people/ajatashatru.webp",
+   "credit": "Photo Dharma from Penang, Malaysia",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Indian_Museum_Sculpture_-_Ajatasattu_worships_the_Buddha_(9217704485).jpg"
+  },
+  "mahapajapati-gotami": {
+   "src": "assets/img/people/mahapajapati-gotami.webp",
+   "credit": "Painting by Maligawage Sarlis. Photo by MediaJet, 2009",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Prince_Siddhartha_with_his_maternal_aunt_Queen_Mahaprajapati_Gotami.JPG"
+  },
+  "mahavira": {
+   "src": "assets/img/people/mahavira.webp",
+   "credit": "Dayodaya",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mahavir.jpg"
+  },
+  "panini": {
+   "src": "assets/img/people/panini.webp",
+   "credit": "Jameela P.",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Panini_1.jpg"
+  },
+  "the-buddha": {
+   "src": "assets/img/people/the-buddha.webp",
+   "credit": "พระมหาเทวประภาส วชิรญาณเมธี…",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg"
+  },
+  "udayin": {
+   "src": "assets/img/people/udayin.webp",
+   "credit": "Deva Sahaya Trived",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Udayi_-_ASI.jpg"
+  },
+  "herodotus": {
+   "src": "assets/img/people/herodotus.webp",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan…",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg"
+  },
+  "chanakya": {
+   "src": "assets/img/people/chanakya.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Chanakya_artistic_depiction.jpg"
+  },
+  "porus": {
+   "src": "assets/img/people/porus.webp",
+   "credit": "User PHGCOM",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Porus_alexander_coin.png"
+  },
+  "alexander-of-macedon": {
+   "src": "assets/img/people/alexander-of-macedon.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg"
+  },
+  "ambhi": {
+   "src": "assets/img/people/ambhi.webp",
+   "credit": "François Verdier 1651 Paris 1730",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Taxiles_offering_presents_to_Alexander.jpg"
+  },
+  "chandragupta-maurya": {
+   "src": "assets/img/people/chandragupta-maurya.webp",
+   "credit": "आशीष भटनागर at Hindi Wikipedia",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Chandragupt_maurya_Birla_mandir_6_dec_2009_(31)_(cropped).JPG"
+  },
+  "pushyagupta": {
+   "src": "assets/img/people/pushyagupta.webp",
+   "credit": "Prashantsangani",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lake_on_Girnar_Taleti.jpg"
+  },
+  "seleucus-i-nicator": {
+   "src": "assets/img/people/seleucus-i-nicator.webp",
+   "credit": "Allan Gluck",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Seleukos_I_Nikator_Bronze_Roman_100BCE-100CE_Museo_Archeologico_Nazionale_Naples_AN_5590_1.jpg"
+  },
+  "sanghamitta": {
+   "src": "assets/img/people/sanghamitta.webp",
+   "credit": "MediaJet",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Arhat_Sangamitta_Theri.jpg"
+  },
+  "devanampiya-tissa": {
+   "src": "assets/img/people/devanampiya-tissa.webp",
+   "credit": "The National Archives UK",
+   "license": "No restrictions",
+   "url": "https://commons.wikimedia.org/wiki/File:King_Devanampiya_Tissa.jpg"
+  },
+  "samprati": {
+   "src": "assets/img/people/samprati.webp",
+   "credit": "Zenmodeone",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Emperor_Samprati_Maurya.jpg"
+  },
+  "agnimitra": {
+   "src": "assets/img/people/agnimitra.webp",
+   "credit": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SungaMasculine.jpg"
+  },
+  "pushyamitra-shunga": {
+   "src": "assets/img/people/pushyamitra-shunga.webp",
+   "credit": "Leiden University Library / Royal Netherlands Institute of Southeast Asian and Caribbean…",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Bharhut_Sunga_individual.jpg"
+  },
+  "menander-i": {
+   "src": "assets/img/people/menander-i.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Menander_I,_portrait_from_coinage.jpg"
+  },
+  "demetrius-i": {
+   "src": "assets/img/people/demetrius-i.webp",
+   "credit": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Demetrios_Poliorketes_MAN_Napoli_Inv6149.jpg"
+  },
+  "nagasena": {
+   "src": "assets/img/people/nagasena.webp",
+   "credit": "Horace van Ruith",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:King_Milinda_ask_questions.jpg"
+  },
+  "agathokleia": {
+   "src": "assets/img/people/agathokleia.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Strato_I_Soter_with_the_Divine_Agathokleia.jpg"
+  },
+  "antialkidas": {
+   "src": "assets/img/people/antialkidas.webp",
+   "credit": "CNG coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Antialcidas_portrait.jpg"
+  },
+  "vikramaditya-of-ujjain": {
+   "src": "assets/img/people/vikramaditya-of-ujjain.webp",
+   "credit": "Harshadpd at English Wikipedia",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Vetal.jpg"
+  },
+  "azes-i": {
+   "src": "assets/img/people/azes-i.webp",
+   "credit": "Uploadalt",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Coin_of_Azes_I.jpg"
+  },
+  "strato-ii": {
+   "src": "assets/img/people/strato-ii.webp",
+   "credit": "CNG Coins. Uploaded by Beads and Reels",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Strato_II_fine.jpg"
+  },
+  "kujula-kadphises": {
+   "src": "assets/img/people/kujula-kadphises.webp",
+   "credit": "Classical Numismatic Group;[1]",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Coin_of_the_Kushan_king_Kujula_Kadphises.jpg"
+  },
+  "vima-taktu": {
+   "src": "assets/img/people/vima-taktu.webp",
+   "credit": "Per Honor et Gloria",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Coin_of_Kushan_King_Vima_Takto.jpg"
+  },
+  "kanishka": {
+   "src": "assets/img/people/kanishka.webp",
+   "credit": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:KanishkaCoin3.JPG"
+  },
+  "ashvaghosha": {
+   "src": "assets/img/people/ashvaghosha.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Ashvaghosha.jpg"
+  },
+  "chashtana": {
+   "src": "assets/img/people/chashtana.webp",
+   "credit": "PHGCOM",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Coin_of_Chastana.jpg"
+  },
+  "gautami-balashri": {
+   "src": "assets/img/people/gautami-balashri.webp",
+   "credit": "Rapson, E. J. (Edward James), 1861-1937",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Coinage_of_Gautamiputra_Satakarni_with_Brahmi_legend.jpg"
+  },
+  "gautamiputra-satakarni": {
+   "src": "assets/img/people/gautamiputra-satakarni.webp",
+   "credit": "Rapson, E. J. (Edward James), 1861-1937",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Coinage_of_Gautamiputra_Satakarni_with_Brahmi_legend.jpg"
+  },
+  "huvishka": {
+   "src": "assets/img/people/huvishka.webp",
+   "credit": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:HuvishkaBMCoin.jpg"
+  },
+  "nagarjuna": {
+   "src": "assets/img/people/nagarjuna.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagarjuna_with_84_mahasiddha_cropped.jpg"
+  },
+  "nahapana": {
+   "src": "assets/img/people/nahapana.webp",
+   "credit": "Uploadalt",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Silver_coin_of_Nahapana_British_Museum.jpg"
+  },
+  "rudradaman-i": {
+   "src": "assets/img/people/rudradaman-i.webp",
+   "credit": "Uploadalt",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rudradaman_coin.jpg"
+  },
+  "vasishthiputra-pulumavi": {
+   "src": "assets/img/people/vasishthiputra-pulumavi.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Satavahanas._Sri_Vasisthiputra_Pulumavi.jpg"
+  },
+  "vasishthiputra-satakarni": {
+   "src": "assets/img/people/vasishthiputra-satakarni.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Satavahanas._Sri_Vasisthiputra_Pulumavi.jpg"
+  },
+  "vima-kadphises": {
+   "src": "assets/img/people/vima-kadphises.webp",
+   "credit": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Double_stater_Vima_Kadphises_Guimet_MG24356_(cropped).jpg"
+  },
+  "vasudeva-i": {
+   "src": "assets/img/people/vasudeva-i.webp",
+   "credit": "Xarbold",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:VASUDEVA_I.jpg"
+  },
+  "rudrasimha-iii": {
+   "src": "assets/img/people/rudrasimha-iii.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bhadramukhas_ruler_Rudrasimha_III_Circa_385-415_CE.jpg"
+  },
+  "chandragupta-i": {
+   "src": "assets/img/people/chandragupta-i.webp",
+   "credit": "Uploadalt",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Queen_Kumaradevi_and_King_Chandragupta_I_on_a_coin.jpg"
+  },
+  "samudragupta": {
+   "src": "assets/img/people/samudragupta.webp",
+   "credit": "PHGCOM",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SamudraguptaCoin.png"
+  },
+  "kumaradevi": {
+   "src": "assets/img/people/kumaradevi.webp",
+   "credit": "Uploadalt",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Queen_Kumaradevi_and_King_Chandragupta_I_on_a_coin.jpg"
+  },
+  "kalidasa": {
+   "src": "assets/img/people/kalidasa.webp",
+   "credit": "William Douglas Almond",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Kalidasa_inditing_the_cloud_Messenger,_A.D._375.jpg"
+  },
+  "faxian": {
+   "src": "assets/img/people/faxian.webp",
+   "credit": "Ms Sarah Welch",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Faxian_statue_in_Maritime_Experiential_Museum_%26_Aquarium_Singapore.jpg"
+  },
+  "kumaragupta-i": {
+   "src": "assets/img/people/kumaragupta-i.webp",
+   "credit": "PHGCOM",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:KumaraguptaFightingLion.jpg"
+  },
+  "chakrapalita": {
+   "src": "assets/img/people/chakrapalita.webp",
+   "credit": "Prashantsangani",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lake_on_Girnar_Taleti.jpg"
+  },
+  "parnadatta": {
+   "src": "assets/img/people/parnadatta.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Skandagupta_Circa_455-480_CE.jpg"
+  },
+  "skandagupta": {
+   "src": "assets/img/people/skandagupta.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Skandagupta_Circa_455-480_CE.jpg"
+  },
+  "manadeva": {
+   "src": "assets/img/people/manadeva.webp",
+   "credit": "Gerd Eichmann",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Changu_Narayan-Manadeva-Saeule-02-2014-gje.jpg"
+  },
+  "aryabhata": {
+   "src": "assets/img/people/aryabhata.webp",
+   "credit": "Cpjha13",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aryabhatta_of_Bihar.jpg"
+  },
+  "mihirakula": {
+   "src": "assets/img/people/mihirakula.webp",
+   "credit": "CNG coins. Contoured by me पाटलिपुत्र (talk)",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mihirakula_portrait.jpg"
+  },
+  "narasimhagupta-baladitya": {
+   "src": "assets/img/people/narasimhagupta-baladitya.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Narasinhagupta_I_Circa_414-455_AD.jpg"
+  },
+  "toramana": {
+   "src": "assets/img/people/toramana.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Toramana_portrait_and_initials_Tora.jpg"
+  },
+  "yashodharman": {
+   "src": "assets/img/people/yashodharman.webp",
+   "credit": "Ambrose Dudley",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:The_defeat_of_the_Ephalites,_or_White_Huns_A.D._528.jpg"
+  },
+  "karaikkal-ammaiyar": {
+   "src": "assets/img/people/karaikkal-ammaiyar.webp",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan…",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:MET_DT7391.jpg"
+  },
+  "simhavishnu": {
+   "src": "assets/img/people/simhavishnu.webp",
+   "credit": "Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Simhavishnu_portrait_in_stone.jpg"
+  },
+  "mahendravarman-i": {
+   "src": "assets/img/people/mahendravarman-i.webp",
+   "credit": "Chakravarthi.bharati",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mahendravarman_I.jpg"
+  },
+  "harsha": {
+   "src": "assets/img/people/harsha.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Harshavardhana_Circa_AD_606-647.jpg"
+  },
+  "shashanka": {
+   "src": "assets/img/people/shashanka.webp",
+   "credit": "Classical Numismatic Group",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gauda_ruler_Sasanka_Deva._Circa_AD_600-635._Samatata_type._Assam_mint.jpg"
+  },
+  "pulakeshin-ii": {
+   "src": "assets/img/people/pulakeshin-ii.webp",
+   "credit": "Unknown artist",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pulakeshin_statue,_badami.png"
+  },
+  "xuanzang": {
+   "src": "assets/img/people/xuanzang.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Xuanzang_w.jpg"
+  },
+  "narasimhavarman-i": {
+   "src": "assets/img/people/narasimhavarman-i.webp",
+   "credit": "G41rn8",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mamallapuram_si0497.jpg"
+  },
+  "barha-tegin": {
+   "src": "assets/img/people/barha-tegin.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Turk_Shahi_portrait._King_Sri_Ranasrikari._Late_7th_to_early_8th_century_CE.jpg"
+  },
+  "muhammad-bin-qasim": {
+   "src": "assets/img/people/muhammad-bin-qasim.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Umayyad_Caliphate_coinage_temp_Suleiman_ibn_Abd_al-Malik_al-Hind_(possibly_Multan)_mint._Dated_AH_97_(AD_715-6).jpg"
+  },
+  "yashovarman": {
+   "src": "assets/img/people/yashovarman.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Coinage_of_Yasovarman.jpg"
+  },
+  "adi-shankara": {
+   "src": "assets/img/people/adi-shankara.webp",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg"
+  },
+  "dantidurga": {
+   "src": "assets/img/people/dantidurga.webp",
+   "credit": "Shraman revival",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rashtrakutas_Coins_25-07-23_15-44-48-445.png"
+  },
+  "mihira-bhoja": {
+   "src": "assets/img/people/mihira-bhoja.webp",
+   "credit": "User:Ancientcoinsofindia1, English Wikipedia",
+   "license": "CC BY 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Pratihara_bhoja.JPG"
+  },
+  "andal": {
+   "src": "assets/img/people/andal.webp",
+   "credit": "https://www.ramanuja.org/sv/alvars/andal/tiruppavai.html",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Andal-painting.jpg"
+  },
+  "balaputradeva": {
+   "src": "assets/img/people/balaputradeva.webp",
+   "credit": "Gunawan Kartapranata",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Balaputradewa.jpg"
+  },
+  "didda": {
+   "src": "assets/img/people/didda.webp",
+   "credit": "Old India Coins",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Queen_Didda_coin.jpg"
+  },
+  "rajaraja-i": {
+   "src": "assets/img/people/rajaraja-i.webp",
+   "credit": "No machine-readable author provided. Venu62~commonswiki assumed (based on copyright…",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Raraja_detail.png"
+  },
+  "al-biruni": {
+   "src": "assets/img/people/al-biruni.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Ab%C5%AB_Al-Ray%E1%B8%A5%C4%81n_Al-B%C4%ABr%C5%ABn%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+  },
+  "mahmud-of-ghazni": {
+   "src": "assets/img/people/mahmud-of-ghazni.webp",
+   "credit": "1314-15",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Mahmud_of_Ghazni,_Ghaznavid_ruler,_conquering_Qasdar_(modern_Khuzdar)_in_India,_miniature_from_the_Jami%CA%BF_al-Tawarikh_of_Rashid_al-Din_Il-Khanid_Tabriz_Ms_Or_20_f.108v.jpg"
+  },
+  "rajendra-i": {
+   "src": "assets/img/people/rajendra-i.webp",
+   "credit": "David George",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Rajendra_Chola_(cropped).JPG"
+  },
+  "gangeyadeva": {
+   "src": "assets/img/people/gangeyadeva.webp",
+   "credit": "Classical Numismatic Group",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kalachuris_of_Tripuri._Gangeya._Circa_1015-1040._Lakshmi_seated_facing_-_%E2%80%9C%C5%9Arimad_Gangeya_Devah%E2%80%9D_in_three_lines.jpg"
+  },
+  "atisha-dipankara-shrijnana": {
+   "src": "assets/img/people/atisha-dipankara-shrijnana.webp",
+   "credit": "Unknown不具名 [Tibet (a Kadampa monastery)]",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Atisha.jpg"
+  },
+  "farrukhi-sistani": {
+   "src": "assets/img/people/farrukhi-sistani.webp",
+   "credit": "Darvîsh 'Abdî (calligrapher)",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Firdaus%C3%AE_approaches_the_three_poets_of_Sh%C3%A2h_Mahm%C3%BBd_who_sit_reading_while_servants_prepare_meat_on_a_spit_behind_them.jpg"
+  },
+  "anawrahta": {
+   "src": "assets/img/people/anawrahta.webp",
+   "credit": "Phyo WP",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Anawrahta_at_National_museum.JPG"
+  },
+  "virarajendra": {
+   "src": "assets/img/people/virarajendra.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Coin_of_Virarajendra_Chola.jpg"
+  },
+  "harsha-of-kashmir": {
+   "src": "assets/img/people/harsha-of-kashmir.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Harshadeva_of_Kashmir_1089-1101_CE.jpg"
+  },
+  "ramanuja": {
+   "src": "assets/img/people/ramanuja.webp",
+   "credit": "Todayindian",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Shri_Ramanujar_pics_2.jpg"
+  },
+  "anantavarman-chodaganga": {
+   "src": "assets/img/people/anantavarman-chodaganga.webp",
+   "credit": "Deepak Kumar Nayak (Cuttack)",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chodaganga_Deva.jpg"
+  },
+  "basavanna": {
+   "src": "assets/img/people/basavanna.webp",
+   "credit": "Sscheral",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Basava_Gaint_Statue_108_feet,_Basava_Kalyana.JPG"
+  },
+  "bhaskara-ii": {
+   "src": "assets/img/people/bhaskara-ii.webp",
+   "credit": "Own work",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF.jpg"
+  },
+  "rajaraja-ii": {
+   "src": "assets/img/people/rajaraja-ii.webp",
+   "credit": "Sivaganesht",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rajaraja-2.png"
+  },
+  "parakramabahu-i": {
+   "src": "assets/img/people/parakramabahu-i.webp",
+   "credit": "Graham Racher from London, UK",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Relief_of_Parakramabahu_in_Polonnaruwa.jpg"
+  },
+  "akka-mahadevi": {
+   "src": "assets/img/people/akka-mahadevi.webp",
+   "credit": "Kannadiga",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%95_%E0%B2%AE%E0%B2%B9%E0%B2%BE%E0%B2%A6%E0%B3%87%E0%B2%B5%E0%B2%BF.jpg"
+  },
+  "bhillama-v": {
+   "src": "assets/img/people/bhillama-v.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Yadavas_of_Devagiri._Bhillama_V._1185-1193.jpg"
+  },
+  "prithviraj-chauhan": {
+   "src": "assets/img/people/prithviraj-chauhan.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Posthumous_painting_depicting_Prithviraj_Chauhan_from_Kota_(colour).jpg"
+  },
+  "muhammad-of-ghor": {
+   "src": "assets/img/people/muhammad-of-ghor.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mu%27izz_al-Din_Muhammad._AH_599-602_AD_1171-1206.jpg"
+  },
+  "chand-bardai": {
+   "src": "assets/img/people/chand-bardai.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Painting_of_Prithviraj_Chauhan_hunting_a_tiger,_with_Chand_Bardai_beside_him,_Jodhpur,_ca.1830.jpg"
+  },
+  "muhammad-bin-bakhtiyar-khalji": {
+   "src": "assets/img/people/muhammad-bin-bakhtiyar-khalji.webp",
+   "credit": "Margaret Dovaston",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:The_end_of_Buddhist_Monks,_A.D._1193_(cropped).jpg"
+  },
+  "baba-farid": {
+   "src": "assets/img/people/baba-farid.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Painting_of_Sheikh_Fareed_Shakarganj,_ca.1823%E2%80%9324_(cropped).jpg"
+  },
+  "anangabhima-iii": {
+   "src": "assets/img/people/anangabhima-iii.webp",
+   "credit": "Manjit Keshari Nayak",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Anangabhima_Deva_III_.jpg"
+  },
+  "iltutmish": {
+   "src": "assets/img/people/iltutmish.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Islamic_Sultanates._Delhi._Shams_al-D%C4%ABn_Iltutmish._AH_607-633_AD_1210-1235._AR_Tanka_(25mm,_11.07_g,_6h)._Sind_type.jpg"
+  },
+  "razia-sultan": {
+   "src": "assets/img/people/razia-sultan.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Painting_of_Razia_Sultana_of_the_Delhi_Sultanate,_from_the_lacquer-binding_cover_of_a_manuscript_of_Tulsi_Das%27_%27Ramcharitmanas%27,_ca.1830%E2%80%9336.jpg"
+  },
+  "ghiyas-ud-din-balban": {
+   "src": "assets/img/people/ghiyas-ud-din-balban.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sultan_Ghayas-ud-Din_Balban.jpg"
+  },
+  "nizamuddin-auliya": {
+   "src": "assets/img/people/nizamuddin-auliya.webp",
+   "credit": "Unknown artist",
+   "license": "CC BY-SA 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:NIZAM_AL-DIN_AWLIYA_GRASPING_A_SWORD.jpg"
+  },
+  "jnaneshwar": {
+   "src": "assets/img/people/jnaneshwar.webp",
+   "credit": "Swapniladitya",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Dnyaneshwar2.jpg"
+  },
+  "marco-polo": {
+   "src": "assets/img/people/marco-polo.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png"
+  },
+  "amir-khusrau": {
+   "src": "assets/img/people/amir-khusrau.webp",
+   "credit": "Anonymous artist from Bokhara",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Amir_Khusro.jpg"
+  },
+  "namdev": {
+   "src": "assets/img/people/namdev.webp",
+   "credit": "Laxman Pralhad Mule, Picture Merchant, Pandharpur",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Oleograph_of_Namdev,_ca.1920.jpg"
+  },
+  "muhammad-bin-tughlaq": {
+   "src": "assets/img/people/muhammad-bin-tughlaq.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Muhammad_bin_Tughlaq_crop.jpg"
+  },
+  "harihara-i": {
+   "src": "assets/img/people/harihara-i.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:HariHara_I_coin.png"
+  },
+  "ibn-battuta": {
+   "src": "assets/img/people/ibn-battuta.webp",
+   "credit": "Léon Benett",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt,_a_painting_by_Hippolyte_Leon_Benett..jpg"
+  },
+  "shah-mir": {
+   "src": "assets/img/people/shah-mir.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Islamic_Sultanates._Kashmir._AR_Sasnu_(6.26_g)._Kashmir_mint._Fixed_date_AH_842_on_reverse.jpg"
+  },
+  "firuz-shah-tughlaq": {
+   "src": "assets/img/people/firuz-shah-tughlaq.webp",
+   "credit": "Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://en.wikipedia.org/wiki/File:Firoz_Shah_Taghlak_(cropped).jpg"
+  },
+  "chokhamela": {
+   "src": "assets/img/people/chokhamela.webp",
+   "credit": "AviSonkar",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sant_Chokhamela.jpg"
+  },
+  "harihara-and-bukka": {
+   "src": "assets/img/people/harihara-and-bukka.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:HariHara_I_coin.png"
+  },
+  "vidyaranya": {
+   "src": "assets/img/people/vidyaranya.webp",
+   "credit": "This plate is contained in the book “Vijayanagara Paintings”",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Plate-5-vidyaranya-taken-in-procession.jpg"
+  },
+  "bukka-i": {
+   "src": "assets/img/people/bukka-i.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Bukkaraya_I_Coin.png"
+  },
+  "jayasthiti-malla": {
+   "src": "assets/img/people/jayasthiti-malla.webp",
+   "credit": "Unknown artist",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Jayasthimalla_Malla.jpg"
+  },
+  "timur": {
+   "src": "assets/img/people/timur.webp",
+   "credit": "user:shakko",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Timur_reconstruction03.jpg"
+  },
+  "ibrahim-shah-sharqi": {
+   "src": "assets/img/people/ibrahim-shah-sharqi.webp",
+   "credit": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jaunpur_Sultante,_Shams_al-Din_Ibrahim_Shah,_dated_1438.jpg"
+  }
+ }
 }

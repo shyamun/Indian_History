@@ -102,9 +102,16 @@ function sprite() {
 }
 
 let pictures = {};
+let dynastyPictures = {};
 
 export function setPortraits(data) {
   pictures = (data && data.portraits) || {};
+  dynastyPictures = (data && data.dynasties) || {};
+}
+
+// A picture for a dynasty or group (a coin, seal, flag or emblem of the house), if there is one.
+export function dynastyPictureOf(id) {
+  return dynastyPictures[id] || null;
 }
 
 // The picture that stands in for the drawing, if the project has one: { src, credit, license, url }.

@@ -9,7 +9,7 @@ import { applyGlossary } from './glossary.js';
 import { chapterField, dynastyPageName, dynastySpan, dynastyTagline, eventTitle, fmtSpan, getLang, localText, personName, placeLabel, regionName, t } from './i18n.js';
 import { linkNames } from './names.js';
 import { peopleStrip } from './person.js';
-import { portrait } from './portrait.js';
+import { dynastyPictureOf, portrait } from './portrait.js';
 import { pageTools } from './reader.js';
 import { esc } from './util.js';
 
@@ -119,6 +119,7 @@ export async function renderDynasty(el, id) {
   const { en, tr } = data;
   const name = dynastyPageName(d);
   const kicker = t(d.kind === 'group' ? 'ui.dynasty.group' : 'ui.dynasty.dynasty');
+  const dpic = dynastyPictureOf(d.id);
   const at = (part) => `${t(d.kind === 'group' ? 'ui.dynasty.group' : 'ui.dynasty.dynasty')} · ${d.name} · ${part}`;
   const f = (key) => (tr && tr[key] !== undefined ? { v: tr[key], ok: true } : { v: en[key], ok: lang === 'en' });
   const tag = dynastyTagline(d);
@@ -168,7 +169,7 @@ export async function renderDynasty(el, id) {
             <a href="#/dynasties">${esc(t('ui.dynasty.list'))}</a> › <span>${esc(name)}</span>
           </nav>
           <header class="person-head">
-            <figure>${emblem(d, 'large')}</figure>
+            <figure>${emblem(d, 'large')}${dpic ? `<figcaption><a href="${esc(dpic.url || dpic.src)}" target="_blank" rel="noopener">${esc(t('ui.person.pictureBy', { credit: dpic.credit || '' }))}</a>${dpic.license ? ` · ${esc(dpic.license)}` : ''}</figcaption>` : ''}</figure>
             <div>
               <p class="kicker">${esc(kicker)} <span class="status-chip">${esc(t('ui.draft'))}</span>${tr ? ` <span class="status-chip">${esc(t('ui.draftTranslation'))}</span>` : ''}</p>
               <h1>${esc(name)}</h1>
