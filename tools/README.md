@@ -96,3 +96,7 @@ python3 tools/build_states.py
 It also writes `data/basemap/states.geojson`. After any map rebuild, run `build_states.py` again.
 
 What the script changes in Cliopatria (simplification, clipping, merging) is listed in [docs/DATA_SOURCES.md](../docs/DATA_SOURCES.md); keep that list up to date if you change the script, because the CC BY 4.0 licence asks us to say what we changed.
+
+## portraits/
+
+Scripts that fetched the pictures in `data/portraits.json` from Wikipedia and Wikimedia Commons, with the hand-made lists of corrections. See `portraits/README.md`.

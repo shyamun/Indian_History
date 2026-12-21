@@ -7,7 +7,7 @@
 // Scripts and styles are fetched fresh when online (so updates show at once) and fall back to
 // the saved copy offline; content and data are served from the saved copy and refreshed in the
 // background. Change VERSION when the list below changes.
-const VERSION = 'v0.4-1';
+const VERSION = 'v0.4-2';
 const SHELL = `itihasa-shell-${VERSION}`;
 const CONTENT = 'itihasa-content';
 
