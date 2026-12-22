@@ -1,0 +1,83 @@
+{
+ "id": "raghuram-rajan",
+ "name": "Raghuram Rajan",
+ "names": {
+  "hi": "रघुराम राजन",
+  "kn": "ರಘುರಾಮ್ ರಾಜನ್",
+  "ta": "ரகுராம் ராஜன்",
+  "te": "రఘురామ్ రాజన్",
+  "ml": "രഘുറാം രാജൻ"
+ },
+ "tagline": "Chicago economist who warned of the 2008 crash and governed the Reserve Bank of India, 2013–2016",
+ "life": "born 1963",
+ "regions": [
+  "central",
+  "west"
+ ],
+ "places": [
+  "bhopal",
+  "bombay",
+  "delhi"
+ ],
+ "summary": "Raghuram Rajan is an economist from Bhopal who became chief economist of the International Monetary Fund and, in 2005, warned that the world's banks were taking dangerous risks. As governor of the Reserve Bank of India from 2013 to 2016 he steadied a falling rupee, brought down inflation and made banks own up to their bad loans. He was not given a second term, and he later wrote that he had advised against the withdrawal of notes in 2016.",
+ "story": [
+  {
+   "heading": "From Bhopal to Chicago",
+   "when": "1963–2012",
+   "text": [
+    "He was born in Bhopal on 3 February 1963. He studied electrical engineering at the Indian Institute of Technology in Delhi, management at the Indian Institute of Management in Ahmedabad, and took a doctorate at the Massachusetts Institute of Technology. He then taught finance at the University of Chicago.",
+    "From 2003 to 2006 he was chief economist and director of research at the International Monetary Fund. At a meeting of central bankers in 2005 he argued that the new ways of spreading risk had made the financial system more fragile, not less. Some in the room dismissed the warning; after the crash of 2008 it made him famous. His book Fault Lines (2010) won the Financial Times prize for the best business book of the year."
+   ]
+  },
+  {
+   "heading": "Governor",
+   "when": "2012–2016",
+   "text": [
+    "In 2012 [[person:p-chidambaram|P. Chidambaram]], finance minister in [[person:manmohan-singh|Manmohan Singh]]'s government, brought him to Delhi as chief economic adviser. A year later he was named governor of the Reserve Bank and took office on 4 September 2013, when the rupee had fallen to record lows. A special scheme drew in large deposits of dollars from Indians abroad, and the rupee steadied.",
+    "He set the bank on the road to targeting inflation, which fell over the next three years, and a committee to set interest rates was later written into law. In 2015 he ordered a review that forced the banks to declare loans that were not being repaid as bad, which showed how deep the trouble in the public sector banks ran. He also spoke in public about tolerance and the value of debate, which some ministers and BJP politicians thought was not a central banker's business, and the BJP member of Parliament Subramanian Swamy attacked him openly. In June 2016 he announced that he would go back to teaching when his term ended in September. [[person:urjit-patel|Urjit Patel]], his deputy, succeeded him."
+   ]
+  },
+  {
+   "heading": "Back to teaching",
+   "when": "2016–2026",
+   "text": [
+    "Two months after he left, the government withdrew the old 500 and 1,000 rupee notes. In his book I Do What I Do (2017) he wrote that he had been consulted earlier that year and had said that the costs would outweigh the gains. Read [[event:demonetisation-and-gst|the story of the notes]].",
+    "He went back to Chicago, where he is a professor at the Booth School of Business. In December 2022 he walked for a day with [[person:rahul-gandhi|Rahul Gandhi]] on his march across India, which his critics saw as a sign of party loyalty and he described as support for the march's message. With Rohit Lamba he wrote Breaking the Mold (2023), which argues that India should build on services and skills rather than try to copy China's factories."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the governor who made India's banks face their bad loans, and his warning of 2005 is one of the best-known forecasts of the crash of 2008."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Reserve Bank records and speeches, his own books and papers, and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the clean-up of bad loans he began was necessary medicine or slowed lending and growth, and why he was not given a second term."
+  }
+ ],
+ "related": [
+  "urjit-patel",
+  "manmohan-singh",
+  "p-chidambaram"
+ ],
+ "sources": [
+  {
+   "title": "Raghuram G. Rajan, faculty page (University of Chicago Booth School of Business)",
+   "url": "https://faculty.chicagobooth.edu/raghuram-rajan"
+  },
+  {
+   "title": "Raghuram Rajan, I Do What I Do (HarperCollins India, 2017)",
+   "url": "https://openlibrary.org/search?q=I+Do+What+I+Do+Rajan",
+   "unverified": true
+  },
+  {
+   "title": "Raghuram Rajan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raghuram_Rajan",
+   "unverified": true
+  }
+ ]
+}

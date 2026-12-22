@@ -1,0 +1,77 @@
+{
+ "id": "gaddar",
+ "name": "Gaddar",
+ "names": {
+  "hi": "गद्दर",
+  "kn": "ಗದ್ದರ್",
+  "ta": "கத்தர்",
+  "te": "గద్దర్",
+  "ml": "ഗദ്ദർ"
+ },
+ "tagline": "Balladeer of the Telugu revolutionary left whose songs became the voice of the Telangana movement",
+ "life": "1949–2023",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "hyderabad"
+ ],
+ "summary": "Gaddar, born Gummadi Vittal Rao, sang for half a century for the poor and the landless, first for the Maoist left and then for the cause of a Telangana state. Dressed in a blanket and carrying a stick, he could hold tens of thousands of people with his songs. He survived being shot in 1997, lived with a bullet in his spine, and in old age left the Maoists and called himself a follower of Ambedkar.",
+ "story": [
+  {
+   "heading": "The singer of the left",
+   "when": "1949–1997",
+   "text": [
+    "He was born on 31 January 1949 at Toopran, in what was then Medak district, into a Dalit family. He studied engineering in Hyderabad, where the Naxalbari uprising and the Dalit Panthers drew him to radical politics. He took the name Gaddar from the Ghadar Party, the Punjabi revolutionaries who fought British rule. In the 1970s he founded the Jana Natya Mandali, a troupe that took songs and plays to villages as the cultural wing of the Maoist group later called the People's War. He was arrested during the Emergency, and in the 1980s he went underground. Read about [[event:naxalite-insurgency|the Naxalite movement]].",
+    "In April 1997 unknown gunmen shot him at his home in Secunderabad. He survived, but one bullet stayed lodged in his spine for the rest of his life."
+   ]
+  },
+  {
+   "heading": "Voice of Telangana",
+   "when": "1997–2014",
+   "text": [
+    "From the late 1990s he threw himself into the campaign for a Telangana state. His songs, among them \"Podustunna Poddumeeda\" and \"Amma Telanganamma\", were sung at rallies, sit-ins and student protests. In 2011 his song for the film Jai Bolo Telangana won the state's Nandi award for playback singing, after he had turned down a Nandi award for his lyrics in 1995. Read [[event:telangana-statehood|how Telangana became a state]]."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "2014–2023",
+   "text": [
+    "After the state was made, with [[person:k-chandrashekar-rao|K. Chandrashekar Rao]] as its chief minister, Gaddar turned to the ballot box. He enrolled as a voter in 2017 and voted for the first time in 2018, and in 2017 he formally broke with the Maoist party and called himself an Ambedkarite. He died in a hospital in Hyderabad on 6 August 2023, aged 74. In 2024 the new Congress government said it would name the state's film awards after him, and the first Gaddar awards were presented in June 2025."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made the songs of the poor and of Telangana a political force, and the Telangana film awards now carry his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Recordings of his songs, films, award records and newspaper reports of his life and death."
+  },
+  {
+   "label": "debated",
+   "text": "Who was behind the attempt on his life in 1997: reports describe the gunmen only as unidentified men."
+  }
+ ],
+ "related": [
+  "k-chandrashekar-rao",
+  "k-jayashankar",
+  "kondapalli-seetharamaiah"
+ ],
+ "sources": [
+  {
+   "title": "Gaddar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gaddar",
+   "unverified": true
+  },
+  {
+   "title": "Revolutionary singer-activist Gaddar passes away in Hyderabad (The News Minute, August 2023)",
+   "url": "https://www.thenewsminute.com/article/revolutionary-singer-activist-gaddar-passes-away-hyderabad-180703"
+  },
+  {
+   "title": "Gaddar Telangana Film Awards to be presented on June 14 (Siasat, April 2025)",
+   "url": "https://www.siasat.com/gaddar-telangana-film-awards-to-be-presented-on-june-14-3210943/amp/"
+  }
+ ]
+}

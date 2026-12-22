@@ -1,0 +1,75 @@
+{
+ "id": "adar-poonawalla",
+ "name": "Adar Poonawalla",
+ "names": {
+  "hi": "अदार पूनावाला",
+  "kn": "ಅದಾರ್ ಪೂನಾವಾಲಾ",
+  "ta": "அதார் பூனாவாலா",
+  "te": "అదార్ పూనావాలా",
+  "ml": "അദാർ പൂനാവാല"
+ },
+ "tagline": "Head of the Serum Institute of India in Pune, the world's largest maker of vaccines, which made most of India's Covid vaccine",
+ "life": "born 1981",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "pune"
+ ],
+ "summary": "Adar Poonawalla runs the Serum Institute of India, the vaccine company his father founded in Pune in 1966. In 2020 he bet hundreds of millions of dollars of the family's money on making the Oxford vaccine before trials had shown that it worked. Covishield became the vaccine given in most of India's two billion doses. The second wave of 2021 also brought him a row over prices, halted exports and threats that drove him briefly to London.",
+ "story": [
+  {
+   "heading": "The family firm",
+   "when": "1966–2019",
+   "text": [
+    "His father, Cyrus Poonawalla, came from a family of horse breeders and founded the Serum Institute in Pune in 1966; its first product, a tetanus vaccine, came out the next year. The company grew by making cheap vaccines for children in poor countries and became the largest vaccine maker in the world by number of doses. Adar, born in 1981, worked in many departments of the firm, especially exports, and became its chief executive in 2011, at the age of thirty."
+   ]
+  },
+  {
+   "heading": "Covishield",
+   "when": "2020–2021",
+   "text": [
+    "When the [[event:covid-19-in-india|pandemic]] began, he agreed with AstraZeneca and the University of Oxford to make their vaccine and started production in 2020, before the trials were finished. Business Today reported that the company put about 800 million dollars of its own money into the gamble. Covishield was approved in January 2021, and according to the health ministry it made up close to four in five of the doses given in India. Early in 2021 India sent millions of doses abroad.",
+    "Then the second wave struck. In April 2021 the company priced the vaccine at 400 rupees a dose for state governments and 600 for private hospitals, after selling early doses to the central government at 150; after criticism it cut the price for states to 300. Exports were stopped, leaving the global scheme for poor countries short. The government gave him armed security, and in an interview with The Times of London he said that he had received aggressive calls from some of the most powerful people in India demanding vaccine, and had gone to London with his family. He denied making excessive profits. In 2021 the company made about 1.9 billion doses."
+   ]
+  },
+  {
+   "heading": "After the boom",
+   "when": "2022–2026",
+   "text": [
+    "Demand fell after the pandemic, and the company's income dropped sharply. He put much of the windfall into new vaccines: Cervavac, an Indian vaccine against the virus that causes cervical cancer, launched in 2023, and a malaria vaccine developed at Oxford and supplied to African countries. The family also bought a finance company, and a firm he leads agreed to buy half of Dharma Productions, Karan Johar's film studio, for about 1,000 crore rupees."
+   ]
+  }
+ ],
+ "legacy": [
+  "His early bet made India the largest supplier of Covid vaccine in the world and showed how much of the world's medicine depends on a few factories in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company and government statements, interviews he gave, published accounts and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the prices of 2021 were fair, and who was to blame for the shortage of doses during the second wave."
+  }
+ ],
+ "related": [
+  "k-k-shailaja",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "How this millennial CEO steered Serum Institute of India during Covid (CNBC, 16 December 2022)",
+   "url": "https://www.cnbc.com/2022/12/16/how-this-millennial-ceo-steered-serum-institute-of-india-during-covid.html"
+  },
+  {
+   "title": "Adar Poonawalla says he has been receiving threats, left India for London (The News Minute, 2 May 2021)",
+   "url": "https://www.thenewsminute.com/article/adar-poonawalla-says-he-has-been-receiving-threats-left-india-london-148184"
+  },
+  {
+   "title": "The new-look Serum: How Adar Poonawalla is looking to recapture the Covid windfall (Business Today, May 2025)",
+   "url": "https://www.businesstoday.in/amp/magazine/cover-story/story/the-new-look-serum-how-adar-poonawalla-is-looking-to-recapture-the-covid-windfall-477593-2025-05-23"
+  }
+ ]
+}

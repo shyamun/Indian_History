@@ -1,0 +1,83 @@
+{
+ "id": "ranil-wickremesinghe",
+ "name": "Ranil Wickremesinghe",
+ "names": {
+  "hi": "रनिल विक्रमसिंघे",
+  "kn": "ರಣಿಲ್ ವಿಕ್ರಮಸಿಂಘೆ",
+  "ta": "ரணில் விக்ரமசிங்க",
+  "te": "రణిల్ విక్రమసింఘే",
+  "ml": "റനിൽ വിക്രമസിംഗെ"
+ },
+ "tagline": "Colombo lawyer, six times prime minister of Sri Lanka, and the president who steered it out of bankruptcy, 2022–2024",
+ "life": "born 1949",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "colombo"
+ ],
+ "summary": "Ranil Wickremesinghe sat in Sri Lanka's Parliament for more than four decades and was prime minister six times, yet lost every race for the presidency he entered. In 2022, with the country bankrupt and the Rajapaksa family in flight, Parliament made him president. He won a loan from the International Monetary Fund and steadied the economy, but the protesters saw him as a shield for the old order, and voters put him third in 2024. In 2025 he was arrested in a case about the use of public money.",
+ "story": [
+  {
+   "heading": "The long apprenticeship",
+   "when": "1949–2005",
+   "text": [
+    "He was born in Colombo in 1949 into a family of newspaper owners and politicians, and is a nephew of [[person:j-r-jayewardene|J. R. Jayewardene]], who led the United National Party and became Sri Lanka's first executive president. He studied law and entered Parliament for the party in 1977. When President Ranasinghe Premadasa was killed by a suicide bomber in 1993, Wickremesinghe became prime minister for the first time.",
+    "In 2001 his party won the parliamentary election and he became prime minister again. In February 2002 his government and the Tamil Tigers of [[person:velupillai-prabhakaran|Velupillai Prabhakaran]] signed a ceasefire brokered by Norway, and several rounds of peace talks followed. Critics in the south said that he gave the Tigers too much; the talks broke down. In the presidential election of 2005 he lost narrowly to Mahinda Rajapaksa, after the Tigers kept most Tamils in the north from voting."
+   ]
+  },
+  {
+   "heading": "In and out of office",
+   "when": "2015–2022",
+   "text": [
+    "In 2015 he became prime minister under President Maithripala Sirisena, who had defeated Rajapaksa. The two quarrelled, and in October 2018 Sirisena dismissed him and named Rajapaksa in his place; the Supreme Court ruled that the dissolution of Parliament had been unlawful, and Wickremesinghe was back in office by December. Months later came the Easter bombings of 2019, and an inquiry found that warnings, some from India, had not been acted on. In the election of 2020 his party was nearly wiped out and he sat in Parliament as its only member."
+   ]
+  },
+  {
+   "heading": "President of the crisis",
+   "when": "2022–2026",
+   "text": [
+    "In May 2022, after Mahinda Rajapaksa resigned, President [[person:gotabaya-rajapaksa|Gotabaya Rajapaksa]] made him prime minister for the sixth time, hoping that his friends abroad would bring money. On 9 July, the day protesters took over the president's palace, another crowd burned Wickremesinghe's private house and library. Parliament elected him president on 20 July. A day later soldiers cleared the protest camp, and student leaders were arrested. Read [[event:sri-lanka-crisis-2022|about Sri Lanka's struggle]].",
+    "In March 2023 he secured a loan of about three billion dollars from the IMF, after India, Japan and China agreed to restructure their debts. He raised taxes and electricity prices, and inflation fell from about 70 per cent to almost nothing. India had been the first to help, and in July 2023 he visited Delhi to discuss closer links in energy and trade. In September 2024 he stood as an independent and came third with about 17 per cent; his supporters said he had saved the country, his critics that ordinary people had paid for it.",
+    "On 22 August 2025 police arrested him over the use of about 16.6 million rupees of public money on a stop in London in 2023 to attend his wife's graduation, which investigators called a private visit. He says that no state money was misused. He was granted bail four days later. In August 2026 the Attorney General was still deciding whether to file charges."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the experienced administrator who brought Sri Lanka through its default and back to the IMF, and as a symbol of the old political class that the protests of 2022 wanted gone."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results, the Supreme Court ruling of December 2018, IMF documents, the inquiry into the Easter bombings, court records and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his peace talks of 2002 strengthened the Tigers or nearly ended the war, and whether his recovery of 2022–2024 saved the country or protected the old order."
+  }
+ ],
+ "related": [
+  "j-r-jayewardene",
+  "gotabaya-rajapaksa",
+  "anura-kumara-dissanayake"
+ ],
+ "sources": [
+  {
+   "title": "Ranil Wickremesinghe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ranil_Wickremesinghe",
+   "unverified": true
+  },
+  {
+   "title": "Former Sri Lanka President Ranil Wickremesinghe arrested (Al Jazeera, 22 August 2025)",
+   "url": "https://www.aljazeera.com/news/2025/8/22/former-sri-lanka-president-ranil-wickremesinghe-arrested"
+  },
+  {
+   "title": "Where is the Ranil UK trip case headed? (News 1st, 18 August 2026)",
+   "url": "https://english.newsfirst.lk/2026/08/18/where-is-the-ranil-uk-trip-case-headed-why-are-indictments-still-pending"
+  },
+  {
+   "title": "Sri Lanka picks Marxist-leaning Dissanayake as president to fix economy (Dawn, September 2024)",
+   "url": "https://www.dawn.com/news/1860422"
+  }
+ ]
+}

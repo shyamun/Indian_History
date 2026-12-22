@@ -1,0 +1,85 @@
+{
+ "id": "s-somanath",
+ "name": "S. Somanath",
+ "names": {
+  "hi": "एस. सोमनाथ",
+  "kn": "ಎಸ್. ಸೋಮನಾಥ್",
+  "ta": "எஸ். சோமநாத்",
+  "te": "ఎస్. సోమనాథ్",
+  "ml": "എസ്. സോമനാഥ്"
+ },
+ "tagline": "Rocket engineer from Kerala who headed the space agency from 2022 to 2025, when Chandrayaan-3 landed near the Moon's south pole",
+ "life": "born 1963",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "alappuzha",
+  "trivandrum",
+  "bengaluru"
+ ],
+ "summary": "S. Somanath, a mechanical engineer from Kerala, joined India's rocket programme in 1985 and spent his career on launch vehicles, from the PSLV to the heavy rocket now called LVM3. As head of the space agency from January 2022 to January 2025 he oversaw the Chandrayaan-3 landing near the Moon's south pole, the Aditya-L1 mission to study the Sun and the first test of the Gaganyaan crew escape system. In 2026 he joined the central board of the Reserve Bank of India.",
+ "story": [
+  {
+   "heading": "Rockets",
+   "when": "1963–2018",
+   "text": [
+    "Sreedhara Panicker Somanath was born in 1963 and grew up in Alappuzha in Kerala. His father, a Hindi teacher, brought him science books in English and Malayalam, and he studied in Malayalam at school. At the TKM College of Engineering in Kollam he took a degree in mechanical engineering and, by his own account, persuaded a teacher to give a course on rocket propulsion that about ten students took.",
+    "In 1985 he joined the Vikram Sarabhai Space Centre near Trivandrum, named after the founder of the programme, [[person:vikram-sarabhai|Vikram Sarabhai]], just as it was hiring engineers for a new rocket, the PSLV, and he led teams that put its early versions together. He later took a master's degree in aerospace engineering at the Indian Institute of Science in Bengaluru, with a gold medal, and a doctorate at IIT Madras. He became the lead system engineer of the heavy GSLV Mark III, now called LVM3, and in December 2014 was project director of its first experimental flight, which also tested a crew capsule. He then ran the centre for liquid-fuel engines in 2015–2018, where the large cryogenic stage of LVM3 was built."
+   ]
+  },
+  {
+   "heading": "Head of the space agency",
+   "when": "2018–2025",
+   "text": [
+    "From 2018 to 2021 he directed the Vikram Sarabhai Space Centre, which built the rocket that carried Chandrayaan-2 in 2019. When that mission's lander crashed, he later said, the failure became the real teacher of the next one. In January 2022 he became chairman of ISRO and secretary of the Department of Space.",
+    "Under him the team planned Chandrayaan-3 for failure, and on 23 August 2023 it landed near the lunar south pole; \"India is on the Moon\", he announced. Read [[event:chandrayaan-3|the story of the landing]]. The agency also launched Aditya-L1 to watch the Sun, an X-ray astronomy satellite and an experiment in docking two craft in orbit, and flew the first test of the escape system for Gaganyaan, India's planned mission to carry astronauts.",
+    "In 2023 he withdrew his memoir in Malayalam, Nilavu Kudicha Simhangal, before its release, after reports said it accused his predecessor, K. Sivan, of trying to block his rise. Somanath said the book had been misread. In January 2025 he handed the agency to V. Narayanan."
+   ]
+  },
+  {
+   "heading": "After ISRO",
+   "when": "2025–2026",
+   "text": [
+    "He stayed on as the agency's Vikram Sarabhai professor, became a visiting professor at the Indian Institute of Science and, in June 2025, chancellor of Chanakya University in Karnataka. In August 2026 the government named him to the central board of the Reserve Bank of India for four years."
+   ]
+  }
+ ],
+ "legacy": [
+  "He led the space agency when India first landed on the Moon, and his career spans the rockets, from the PSLV to LVM3, that carry India's missions."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The space agency's official biography and mission records, his interviews, and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "What his withdrawn memoir said about his predecessor; reports and his own account differ."
+  }
+ ],
+ "related": [
+  "vikram-sarabhai",
+  "p-veeramuthuvel",
+  "a-p-j-abdul-kalam"
+ ],
+ "sources": [
+  {
+   "title": "Dr. S. Somanath, chairman 2022–2025 (Indian Space Research Organisation)",
+   "url": "https://www.isro.gov.in/ISRO_EN/DrS_Somanath.html"
+  },
+  {
+   "title": "From a Hindi teacher's son to ISRO chairman: meet Dr S Somanath (DNA, January 2022)",
+   "url": "https://dnaindia.com/india/report-from-a-hindi-teacher-s-son-to-isro-chairman-meet-dr-s-somanath-indian-space-agency-s-new-head-2928159"
+  },
+  {
+   "title": "ISRO chief withdraws autobiography amid controversy (Scroll, November 2023)",
+   "url": "https://scroll.in/latest/1058648/isro-chief-withdraws-autobiography-amid-controversy"
+  },
+  {
+   "title": "Reserve Bank of India, central board: Shri Somanath Sreedhara Panicker",
+   "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5153"
+  }
+ ]
+}

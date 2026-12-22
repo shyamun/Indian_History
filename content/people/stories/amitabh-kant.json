@@ -1,0 +1,91 @@
+{
+ "id": "amitabh-kant",
+ "name": "Amitabh Kant",
+ "names": {
+  "hi": "अमिताभ कांत",
+  "kn": "ಅಮಿತಾಭ್ ಕಾಂತ್",
+  "ta": "அமிதாப் காந்த்",
+  "te": "అమితాబ్ కాంత్",
+  "ml": "അമിതാഭ് കാന്ത്"
+ },
+ "tagline": "Civil servant behind 'God's Own Country' and 'Incredible India', head of NITI Aayog, and India's G20 sherpa in 2023",
+ "life": "born 1956",
+ "regions": [
+  "south",
+  "ganga"
+ ],
+ "places": [
+  "calicut",
+  "delhi"
+ ],
+ "summary": "Amitabh Kant spent forty-five years as a civil servant, first in Kerala and then in Delhi. He is best known for campaigns that sold India and Kerala to tourists and investors, and for running the government's think tank, NITI Aayog. As India's 'sherpa' for its year as chair of the G20, he led the officials who negotiated the leaders' declaration in Delhi in September 2023. He left government in June 2025.",
+ "story": [
+  {
+   "heading": "Kerala",
+   "when": "1980–2001",
+   "text": [
+    "He went to Modern School and St. Stephen's College in Delhi, where he read economics, and took a master's degree at Jawaharlal Nehru University. In 1980 he joined the Indian Administrative Service and was sent to the Kerala cadre. His official record lists posts as head of Matsyafed, the fishermen's cooperative federation, as district collector of Kozhikode (Calicut), where reports credit him with civic improvements in the town, and as managing director of the state's industrial development corporation.",
+    "As Kerala's secretary of tourism he is credited with the campaign that called the state 'God's Own Country'. The slogan stayed, and Kerala became one of the best-known names in Indian tourism."
+   ]
+  },
+  {
+   "heading": "Selling India",
+   "when": "2001–2016",
+   "text": [
+    "In Delhi he became joint secretary in the Ministry of Tourism and helped shape the 'Incredible India' campaign of the early 2000s; he later told the story in his book Branding India: An Incredible Story. He also ran the India Tourism Development Corporation. From 2009 to 2014 he headed the corporation building the Delhi–Mumbai Industrial Corridor.",
+    "From 2014 to 2016 he was secretary of the Department of Industrial Policy and Promotion under [[person:narendra-modi|Narendra Modi]]'s new government. He was closely linked with 'Make in India', 'Startup India' and the drive to raise India's place in the World Bank's ranking for the ease of doing business. He said later that India climbed 79 places."
+   ]
+  },
+  {
+   "heading": "NITI Aayog and the G20",
+   "when": "2016–2025",
+   "text": [
+    "From 2016 to 2022 he was chief executive of NITI Aayog, the planning body that had replaced the Planning Commission. It ran the Aspirational Districts Programme for the poorest districts and the Atal Innovation Mission, and wrote policy on digital payments, green hydrogen and batteries. In December 2020 he was widely criticised after he was reported as saying that India was 'too much of a democracy' for tough reforms. He first denied the words, then said he had meant that India could not copy China's model.",
+    "In July 2022 he succeeded Piyush Goyal as India's G20 sherpa, the official who negotiates for the head of government. For India's year as chair he pressed the concerns of poorer countries and offered India's digital payment and identity systems as 'public infrastructure' for others. At the [[event:g20-delhi-2023|Delhi summit]] of September 2023 the leaders, split over the war in Ukraine, still agreed a declaration. Kant said that his team had held about 300 meetings, gone through 15 drafts and negotiated for more than 200 hours, the paragraphs on Ukraine being the hardest.",
+    "He wrote an account of the year, How India Scaled Mt G20 (2024). On 16 June 2025 he announced that he was stepping down as sherpa and leaving government after forty-five years, to work with startups, think tanks and universities."
+   ]
+  }
+ ],
+ "legacy": [
+  "His campaigns gave Kerala and India brand names, 'God's Own Country' and 'Incredible India', that are still in use.",
+  "He was the official face of India's G20 year and of the Delhi declaration."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records and his official CV, the G20 documents, and newspaper reports, including his own statements after the Delhi summit and on leaving government."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of the story of the tourism campaigns and the G20 talks comes from his own books and from colleagues' memories."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the rise in the ease-of-doing-business ranking reflected real change for businesses."
+  }
+ ],
+ "related": [
+  "narendra-modi",
+  "s-jaishankar",
+  "azali-assoumani"
+ ],
+ "sources": [
+  {
+   "title": "Amitabh Kant steps down as G20 Sherpa, marks end of 45-year govt career (Business Standard, 16 June 2025)",
+   "url": "https://www.business-standard.com/india-news/amitabh-kant-resigns-g20-sherpa-125061600186_1.html"
+  },
+  {
+   "title": "A man for all seasons: profile of Amitabh Kant (Business Today, 11 March 2024)",
+   "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/a-man-for-all-seasons-heres-what-makes-amitabh-kant-one-of-indias-finest-policymakers-420904-2024-03-11"
+  },
+  {
+   "title": "300 meetings, 200-plus hours of negotiations: Amitabh Kant on the Delhi Declaration (ThePrint, September 2023)",
+   "url": "https://theprint.in/india/300-meetings-200-plus-hours-of-negotiations-amitabh-kant-hails-dynamic-team-for-delhi-declaration/1755196"
+  },
+  {
+   "title": "Niti Aayog's Kant denies saying India is 'too much of a democracy' (Scroll.in, December 2020)",
+   "url": "https://scroll.in/latest/980656/niti-aayogs-kant-denies-saying-india-is-too-much-of-a-democracy-twitter-users-share-audio-clip",
+   "unverified": true
+  }
+ ]
+}

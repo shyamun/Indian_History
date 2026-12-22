@@ -1,0 +1,91 @@
+{
+ "id": "masood-azhar",
+ "name": "Masood Azhar",
+ "names": {
+  "hi": "मसूद अज़हर",
+  "kn": "ಮಸೂದ್ ಅಜರ್",
+  "ta": "மசூத் அசார்",
+  "te": "మసూద్ అజర్",
+  "ml": "മസൂദ് അസ്ഹർ"
+ },
+ "tagline": "Pakistani cleric whom India freed in exchange for hostages in 1999, and who founded the militant group Jaish-e-Mohammed",
+ "life": "born 1968",
+ "regions": [
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "bahawalpur",
+  "kandahar",
+  "pulwama"
+ ],
+ "summary": "Masood Azhar is a Pakistani cleric and writer who was arrested in Kashmir in 1994 and freed by India five years later to end the hijacking of an Indian plane. Weeks later he founded Jaish-e-Mohammed, a group that India blames for some of the worst attacks on its soil, among them the bombing at Pulwama in 2019. The United Nations listed him as a terrorist in 2019. In 2025 Indian missiles struck his group's centre at Bahawalpur, and he said that ten of his relatives were killed.",
+ "story": [
+  {
+   "heading": "A preacher from Bahawalpur",
+   "when": "1968–1994",
+   "text": [
+    "He was born in 1968 in Bahawalpur, in Pakistan's Punjab, the son of a religious teacher. A profile by the Jamestown Foundation, an American research group, says he studied at a large seminary in the Binori Town area of Karachi and then taught there. From 1989 he edited the magazine of a militant group fighting in Afghanistan and Kashmir, Harkat-ul-Ansar, and by 1993 he was one of its leaders, travelling abroad to raise money and recruits.",
+    "In January 1994 he entered India on a Portuguese passport under a false name. On 11 February 1994 he was arrested at Khanabal in the Anantnag district of Kashmir, and spent almost six years in Indian jails."
+   ]
+  },
+  {
+   "heading": "The prisoner who was traded",
+   "when": "1995–1999",
+   "text": [
+    "His comrades tried several times to free him. In July 1995 militants kidnapped six foreign tourists near Pahalgam and demanded his release. India refused. One hostage escaped and one was found beheaded; the others were never seen again.",
+    "In December 1999 an Indian Airlines plane on a flight from Kathmandu was hijacked and flown to Kandahar, then under Taliban rule. After a week the government of [[person:atal-bihari-vajpayee|Atal Bihari Vajpayee]] agreed to release three militants, among them Azhar, to save the passengers, and the foreign minister flew with them to Kandahar himself. Read how this was remembered when [[event:taliban-return-2021|the Taliban returned in 2021]]."
+   ]
+  },
+  {
+   "heading": "Army of Muhammad",
+   "when": "2000–2019",
+   "text": [
+    "On 31 January 2000 he founded Jaish-e-Mohammed in Karachi. India says its men attacked Parliament in December 2001 together with another group, and blamed it for the attack on the airbase at Pathankot in 2016. Pakistan banned the group in 2002, but Azhar went on preaching and writing; he is credited with some thirty books. On 14 February 2019 a Jaish bomber killed forty men of the Central Reserve Police Force at [[event:pulwama-balakot|Pulwama]]. China had blocked efforts to list him at the United Nations for about ten years; on 1 May 2019 it let the listing go through. In 2020 India's National Investigation Agency charged him with the Pulwama attack."
+   ]
+  },
+  {
+   "heading": "After Sindoor",
+   "when": "2025–2026",
+   "text": [
+    "After the killing of tourists at Pahalgam in April 2025, Indian missiles struck the group's centre in Bahawalpur on 7 May, during [[event:operation-sindoor|Operation Sindoor]]. India called it Jaish's headquarters; Pakistan said that women and children had died at a mosque. In a statement Azhar said that ten members of his family, among them his elder sister and five children, and four of his associates were killed. In July 2025 Bilawal Bhutto Zardari, a former foreign minister of Pakistan, said that Pakistan did not know where Azhar was and believed he was in Afghanistan. In September 2026 the Taliban government said that he was not there. He has rarely been seen in public for years."
+   ]
+  }
+ ],
+ "legacy": [
+  "For India his release in 1999 became the lasting example of the cost of bargaining with hijackers, and his name is tied to the attacks of 2001, 2016 and 2019."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Indian court and investigation records, the United Nations listing of 2019, his own statements and writings, and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "How far Pakistan's state protected him, and where he has lived since 2025. India says Pakistan shelters him; Pakistan has denied it."
+  }
+ ],
+ "related": [
+  "atal-bihari-vajpayee",
+  "imran-khan",
+  "abhinandan-varthaman"
+ ],
+ "sources": [
+  {
+   "title": "The Jihadi Demagogue: A Profile of Maulana Masood Azhar of Pakistan (Jamestown Foundation, 2013)",
+   "url": "https://jamestown.org/the-jihadi-demagogue-a-profile-of-maulana-masood-azhar-of-pakistan/"
+  },
+  {
+   "title": "10 family members of Jaish chief killed in Operation Sindoor (The Tribune, May 2025)",
+   "url": "https://www.tribuneindia.com/news/india/10-family-members-of-jaish-chief-killed-in-operation-sindoor"
+  },
+  {
+   "title": "Bilawal Bhutto says Masood Azhar may be in Afghanistan (Business Today, July 2025)",
+   "url": "https://www.businesstoday.in/india/story/bilawal-bhutto-masood-azhar-afghanistan-india-terror-funding-imf-aid-pakistan-483233-2025-07-05"
+  },
+  {
+   "title": "Taliban rejects Pakistan's claim that Masood Azhar is operating from Afghanistan (ThePrint, September 2026)",
+   "url": "https://theprint.in/diplomacy/taliban-rejects-pakistans-claim-that-masood-azhar-is-operating-from-afghanistan/3037968/"
+  }
+ ]
+}

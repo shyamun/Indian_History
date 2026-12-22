@@ -1,0 +1,87 @@
+{
+ "id": "pushpa-kamal-dahal",
+ "name": "Pushpa Kamal Dahal (Prachanda)",
+ "names": {
+  "hi": "पुष्प कमल दहाल (प्रचंड)",
+  "kn": "ಪುಷ್ಪ ಕಮಲ್ ದಹಲ್ (ಪ್ರಚಂಡ)",
+  "ta": "புஷ்ப கமல் தஹால் (பிரசண்டா)",
+  "te": "పుష్ప కమల్ దహాల్ (ప్రచండ)",
+  "ml": "പുഷ്പകമൽ ദഹൽ (പ്രചണ്ഡ)"
+ },
+ "tagline": "Schoolteacher who led Nepal's Maoist war for ten years, then brought his party into elections and was prime minister three times",
+ "life": "born 1954",
+ "regions": [
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "kathmandu",
+  "delhi",
+  "gorkha"
+ ],
+ "summary": "Pushpa Kamal Dahal, known by his war name Prachanda, \"the fierce one\", led the Maoist rising that shook Nepal from 1996 to 2006. He then signed a peace deal, won the first election of the republic and became its first prime minister. For the next sixteen years he made and broke alliances with the older parties, and was prime minister twice more. In 2026 he was the only one of Nepal's three veteran leaders to keep his seat.",
+ "story": [
+  {
+   "heading": "The commander underground",
+   "when": "1954–2006",
+   "text": [
+    "He was born in 1954 in the hills of Kaski in central Nepal, to a Brahmin farming family, and grew up in the plains of Chitwan. He studied agriculture and worked for a time as a teacher, while joining the small communist groups that the king's government had banned.",
+    "In February 1996 his Communist Party of Nepal (Maoist), with [[person:baburam-bhattarai|Baburam Bhattarai]] as its chief thinker, began a \"people's war\" against the monarchy and the parliamentary parties. For ten years he directed it from hiding, and was rarely photographed. The war cost some seventeen thousand lives; human rights groups accused both the rebels and the army of killings, torture and disappearances. Read [[event:nepal-becomes-a-republic|how the war ended and the monarchy fell]].",
+    "In November 2005, after King Gyanendra seized full power, the Maoists and the main parties agreed a 12-point understanding in New Delhi. In 2006 he came above ground and signed the peace agreement with [[person:girija-prasad-koirala|Girija Prasad Koirala]]."
+   ]
+  },
+  {
+   "heading": "Prime minister of the republic",
+   "when": "2008–2024",
+   "text": [
+    "In April 2008 the Maoists won the most seats in the Constituent Assembly, and in August he became prime minister. His first trip abroad as prime minister was to Beijing for the close of the Olympic Games, and many in India read it as a sign of a new direction, since Nepal's leaders had usually gone to Delhi first. In May 2009 he tried to dismiss the army chief in a quarrel over the future of the Maoist fighters; the president overruled him, and he resigned.",
+    "He signed the constitution of 2015 as one of its makers. He was prime minister again in 2016–17, and from December 2022, when his party had finished only third, until 12 July 2024, when he lost a vote of confidence by 63 to 194 after [[person:k-p-sharma-oli|K. P. Sharma Oli]]'s party left his coalition.",
+    "In January 2020 he said that, if pressed, he could take responsibility for five thousand of the war's deaths. In 2023 two victims of the war petitioned the Supreme Court for a criminal investigation. He answered that he had never accepted such blame, that his words were political speech, and that war cases belonged to the truth commissions promised in the peace agreement."
+   ]
+  },
+  {
+   "heading": "After the uprising",
+   "when": "2025–2026",
+   "text": [
+    "After young protesters brought down Oli's government in September 2025, Prachanda merged his party with nine other left groups, including Madhav Kumar Nepal's, into a new Nepali Communist Party on 5 November 2025, and became its coordinator. In the election of 5 March 2026 the new Rastriya Swatantra Party swept the country, but he won Rukum East, in the old heartland of the war, with 10,240 votes, his fifth election to parliament in a row. Read [[event:nepal-uprising-2025|about 2025]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He led the war that ended Nepal's monarchy and then brought a rebel army into elected politics, a path few insurgencies in South Asia have taken.",
+  "Victims' families on both sides of the war still wait for the truth and justice the peace agreement promised."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The peace agreement of 2006, election results, records of parliament and of the Supreme Court, and reports of human rights groups and the United Nations mission in Nepal."
+  },
+  {
+   "label": "debated",
+   "text": "How far he is personally answerable for killings and abuses by Maoist fighters during the war; he and his party say such cases belong to the transitional justice process."
+  }
+ ],
+ "related": [
+  "baburam-bhattarai",
+  "girija-prasad-koirala",
+  "k-p-sharma-oli"
+ ],
+ "sources": [
+  {
+   "title": "Nepal's prime minister loses a confidence vote, forcing him to step down (VOA, 12 July 2024)",
+   "url": "https://www.voanews.com/a/nepal-s-prime-minister-loses-a-confidence-vote-forcing-him-to-step-down/7695396.html"
+  },
+  {
+   "title": "Nepal PM requests SC to scrap petition on 5,000 Maoist insurgency killings (Business Standard, April 2023)",
+   "url": "https://business-standard.com/world-news/nepal-pm-requests-sc-to-scrap-petition-on-5-000-maoist-insurgency-killings-123041400555_1.html"
+  },
+  {
+   "title": "10 leftist parties merge in Nepal to form Nepali Communist Party (Tribune, 5 November 2025)",
+   "url": "https://www.tribuneindia.com/news/world/10-leftist-parties-merge-in-nepal-to-form-nepali-communist-party-as-a-result-after-change-brought-by-gen-z-uprising"
+  },
+  {
+   "title": "Former prime minister Pushpa Kamal Dahal secures fifth consecutive term in parliament (Kathmandu Post, 6 March 2026)",
+   "url": "https://kathmandupost.com/national/2026/03/06/former-prime-minister-pushpa-kamal-dahal-secures-fifth-consecutive-term-in-parliament"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "sudan-gurung",
+ "name": "Sudan Gurung",
+ "names": {
+  "hi": "सुदन गुरुंग",
+  "kn": "ಸುದನ್ ಗುರುಂಗ್",
+  "ta": "சுதன் குருங்",
+  "te": "సుదన్ గురుంగ్",
+  "ml": "സുദൻ ഗുരുങ്"
+ },
+ "tagline": "Nightclub DJ turned relief worker whose group Hami Nepal called the school-uniform march of September 2025; later Nepal's home minister",
+ "life": "born 1987",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu",
+  "gorkha"
+ ],
+ "summary": "Sudan Gurung ran parties in Kathmandu until the earthquake of 2015 turned him to relief work and to founding Hami Nepal. In September 2025 his group asked students to march in uniform against a ban on social media and against corruption, and the protest brought down the government. He then entered politics, won a seat in March 2026 and became home minister, resigned within a month over questions about his wealth, and returned in June after a government inquiry cleared him.",
+ "story": [
+  {
+   "heading": "From DJ to volunteer",
+   "when": "1987–2024",
+   "text": [
+    "Reports say he was born on 18 July 1987 in Gorkha district and grew up in Chitwan. He did not finish his A-levels and made his name in Kathmandu as an event manager and nightclub DJ.",
+    "The [[event:nepal-earthquake-2015|earthquake of April 2015]] changed his life. He began bringing food and shelter to villages and gathered hundreds of volunteers, and out of this work grew Hami Nepal, \"We Nepal\", with him as its head. The group later raised money during the Covid pandemic; in 2026 reporters asked why some of that money had passed through his personal account."
+   ]
+  },
+  {
+   "heading": "The march",
+   "when": "September 2025",
+   "text": [
+    "When [[person:k-p-sharma-oli|K. P. Sharma Oli]]'s government blocked twenty-six platforms on 4 September 2025, Hami Nepal applied to hold a march and Gurung told students to come in school uniform and bring their books, so that it would look peaceful. On 8 September police shot nineteen protesters dead, and the next day Oli resigned while crowds burned the parliament. Read [[event:nepal-uprising-2025|the story of the uprising]].",
+    "Gurung became one of the best-known faces of the movement. On 27 September he said that he would stand in the election of March 2026 with a group of like-minded young people. He asked the interim government of [[person:sushila-karki|Sushila Karki]] to speed up the inquiries into corruption and into the killings, so that those responsible could not stand, and said Nepal should keep good relations with both India and China without outside interference."
+   ]
+  },
+  {
+   "heading": "Minister, twice",
+   "when": "2026",
+   "text": [
+    "In January 2026 he joined the Rastriya Swatantra Party, which [[person:balendra-shah|Balendra Shah]] led into the election. On 5 March he won the Gorkha-1 seat, and on 27 March, when Shah became prime minister, Gurung became home minister. He ordered the arrest of Oli and of Oli's home minister, Ramesh Lekhak, over the shootings of September.",
+    "Within weeks his own declaration of assets drew questions. Newspapers reported shares in two insurance companies and money that had passed through his personal accounts. Gurung said the money was a loan and called the reports rumours spread by corrupt people, but on 22 April he resigned and said the questions should be investigated. A committee set up by the government cleared him; the cabinet accepted its report on 9 June 2026, and he was sworn in as home minister again the same day."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed how a relief group with a large following online could turn a protest into a change of government, and then how quickly the questions put to old politicians are put to new ones."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Nepali and international newspapers, interviews he gave, election results and the government's decisions on his resignation and return."
+  },
+  {
+   "label": "debated",
+   "text": "How large his part in the protests really was. Many young people organised them online, and his exact role is disputed."
+  }
+ ],
+ "related": [
+  "balendra-shah",
+  "sushila-karki",
+  "k-p-sharma-oli"
+ ],
+ "sources": [
+  {
+   "title": "Why Home Minister Sudan Gurung resigned over wealth disclosures and alleged business ties (Nepal News, April 2026)",
+   "url": "https://english.nepalnews.com/s/politics/why-home-minister-sudan-gurung-resigned-over-wealth-disclosures-and-alleged-business-ties/"
+  },
+  {
+   "title": "Nepal's home minister resigns, second cabinet exit in one month (Al Jazeera, 22 April 2026)",
+   "url": "https://www.aljazeera.com/amp/news/2026/4/22/nepals-home-minister-resigns-second-cabinet-exit-in-one-month"
+  },
+  {
+   "title": "Nepal protest leader says he will run in upcoming elections (Al Jazeera, 27 September 2025)",
+   "url": "https://www.aljazeera.com/news/2025/9/27/nepal-protest-leader-says-he-will-run-in-upcoming-elections"
+  },
+  {
+   "title": "Nepal PM to expand cabinet, Sudan Gurung to be reappointed as Home Minister (Times of Oman, 9 June 2026)",
+   "url": "https://timesofoman.com/article/172787-nepal-pm-to-expand-cabinet-sudan-gurung-to-be-reappointed-as-home-minister"
+  }
+ ]
+}

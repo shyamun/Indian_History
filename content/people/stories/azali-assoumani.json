@@ -1,0 +1,81 @@
+{
+ "id": "azali-assoumani",
+ "name": "Azali Assoumani",
+ "names": {
+  "hi": "अज़ाली असूमानी",
+  "kn": "ಅಜಾಲಿ ಅಸ್ಸೌಮಾನಿ",
+  "ta": "அசாலி அசுமானி",
+  "te": "అజాలీ అసౌమానీ",
+  "ml": "അസാലി അസൂമാനി"
+ },
+ "tagline": "Army officer who took power in the Comoros in a coup in 1999, later won elections, and as chairman of the African Union took its new seat in the G20 at Delhi in 2023",
+ "life": "born 1959",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Azali Assoumani is the president of the Comoros, a small island nation in the Indian Ocean between Mozambique and Madagascar. An army officer, he seized power in a coup in 1999, later won elections, and has ruled for most of the years since 2016, though his opponents reject his victories. In 2023, as chairman of the African Union, he was led to the African Union's new permanent seat at the G20 summit in Delhi. India sees the Comoros as a partner in the western Indian Ocean.",
+ "story": [
+  {
+   "heading": "Soldier and president",
+   "when": "1959–2006",
+   "text": [
+    "He was born on 1 January 1959 and trained as an officer at the royal military academy at Meknes in Morocco and at the war college in Paris. The Comoros had become independent of France in 1975, and it has seen some twenty coups and attempted coups since. In 1999, as chief of staff of the army, he seized power during a crisis in which the islands of Anjouan and Mohéli wanted to break away.",
+    "An agreement in 2001 created a looser union of the three islands, with a presidency that would rotate between them. Azali won the election of 2002 and in 2006 handed power to an elected civilian from Anjouan. He then retired from politics and took up farming."
+   ]
+  },
+  {
+   "heading": "Return to power",
+   "when": "2016–2026",
+   "text": [
+    "He came back and won the presidential election of 2016, a vote marred by violence and claims of irregularities. Constitutional reforms in 2018 lengthened presidential rule, and he was re-elected in 2019 and again in January 2024, when the official results gave him about 63 per cent. Opposition candidates said that both elections were rigged, and protests after the vote of 2024 left at least one person dead; the government denied the claims. He was sworn in for a new five-year term in May 2024. His main rival, the former president Ahmed Abdallah Sambi, was sentenced to life imprisonment for high treason over the sale of passports. In 2024 Azali gave wide powers in the government to his son Nour El Fath; critics said he was preparing a successor, and the government said it had only set out the duties of the post."
+   ]
+  },
+  {
+   "heading": "India and the African Union seat",
+   "when": "2018–2024",
+   "text": [
+    "He came to India in March 2018 for the founding conference of the International Solar Alliance. In October 2019 Vice President Venkaiah Naidu made the first visit of such rank to the Comoros; the two countries signed agreements on defence, health and culture, and Azali gave Naidu the Order of the Green Crescent, the country's highest honour. India sent a medical team on a naval ship during the Covid-19 pandemic in 2020 and rice in 2021.",
+    "In February 2023 he became chairman of the African Union for a year. India had made membership for the African Union a goal of its G20 year, and on the first morning of the [[event:g20-delhi-2023|Delhi summit]], 9 September 2023, [[person:narendra-modi|Narendra Modi]] asked the leaders to welcome it as a permanent member. Azali was led to his seat, and the G20 became, in effect, the G21. He took part again in India's online summits of the 'Global South' that November."
+   ]
+  }
+ ],
+ "legacy": [
+  "He occupied the African Union's first seat as a permanent member of the G20, a seat India had pressed for.",
+  "At home he is remembered both as the officer who held the islands together after 1999 and as a ruler whose elections his opponents call unfair."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results and observers' reports, news agencies, India's Ministry of External Affairs brief on India–Comoros relations, and the record of the Delhi summit."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his victories of 2019 and 2024 were fair: the electoral authorities say yes, the opposition and many observers say no."
+  }
+ ],
+ "related": [
+  "narendra-modi",
+  "amitabh-kant"
+ ],
+ "sources": [
+  {
+   "title": "India–Comoros bilateral brief (Ministry of External Affairs, February 2025)",
+   "url": "https://fsi.mea.gov.in/Portal/ForeignRelation/India-Comoros-Feb-2025.pdf"
+  },
+  {
+   "title": "Azali Assoumani, the Comoros' putschist turned president (AFP via IBTimes, January 2024)",
+   "url": "https://www.ibtimes.com/azali-assoumani-comoros-putschist-turned-president-3722229"
+  },
+  {
+   "title": "Comoros president sworn in for fourth term after disputed poll (BBC via MyJoyOnline, May 2024)",
+   "url": "https://www.myjoyonline.com/comoros-president-sworn-in-for-fourth-term-after-disputed-poll/"
+  },
+  {
+   "title": "Venkaiah Naidu conferred highest civilian honour of Comoros (The Quint, October 2019)",
+   "url": "https://www.thequint.com/news/world/venkaiah-naidu-conferred-highest-civilian-honour-of-comoros"
+  }
+ ]
+}

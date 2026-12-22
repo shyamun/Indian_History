@@ -1,0 +1,88 @@
+{
+ "id": "vijay-gokhale",
+ "name": "Vijay Gokhale",
+ "names": {
+  "hi": "विजय गोखले",
+  "kn": "ವಿಜಯ್ ಗೋಖಲೆ",
+  "ta": "விஜய் கோகலே",
+  "te": "విజయ్ గోఖలే",
+  "ml": "വിജയ് ഗോഖലെ"
+ },
+ "tagline": "Chinese-speaking diplomat who was ambassador in Beijing during the Doklam standoff and foreign secretary, 2018–2020",
+ "life": "born 1959",
+ "regions": [
+  "tibetchina",
+  "himalaya",
+  "west"
+ ],
+ "places": [
+  "doklam",
+  "delhi",
+  "pune"
+ ],
+ "summary": "Vijay Gokhale spent most of his thirty-nine years as a diplomat dealing with China and East Asia. He was India's ambassador in Beijing during the standoff at Doklam in 2017, and as foreign secretary he announced the air strike at Balakot in 2019. Since retiring he has written a series of books on how China negotiates and fights.",
+ "story": [
+  {
+   "heading": "Learning China",
+   "when": "1981–2016",
+   "text": [
+    "He studied history at Delhi University and joined the Indian Foreign Service, which sent him to learn Mandarin at the Chinese University of Hong Kong in 1983–84. He served in Hong Kong and Beijing, and from 2003 to 2007 headed the India-Taipei Association, India's unofficial mission in Taiwan. He then ran the East Asia division of the foreign ministry, and was high commissioner to Malaysia from 2010 and ambassador to Germany from 2013."
+   ]
+  },
+  {
+   "heading": "Doklam",
+   "when": "2016–2017",
+   "text": [
+    "In January 2016 he became ambassador in Beijing. In June 2017 Indian soldiers stopped a Chinese road crew on the Doklam plateau, land claimed by both Bhutan and China. While Chinese officials and newspapers spoke of 1962 almost every day, India said little in public. Behind the scenes Gokhale looked for a way out, and on 28 August 2017 India announced that both sides were disengaging. Read [[event:doklam-standoff|the story of Doklam]]. The next spring [[person:narendra-modi|Narendra Modi]] and China's leader Xi Jinping met informally at Wuhan to steady relations."
+   ]
+  },
+  {
+   "heading": "Foreign secretary",
+   "when": "2018–2020",
+   "text": [
+    "In January 2018 he succeeded [[person:s-jaishankar|S. Jaishankar]] as foreign secretary, the senior official of the foreign ministry, under [[person:sushma-swaraj|Sushma Swaraj]]. After the bombing at Pulwama in February 2019 it was Gokhale who read India's statement on 26 February that its aircraft had struck a training camp of Jaish-e-Mohammed at Balakot, calling it a 'non-military pre-emptive action'. Read [[event:pulwama-balakot|the story of Pulwama and Balakot]]. In May 2019 China dropped its objection, and the United Nations listed Jaish's founder, Masood Azhar, as a terrorist. Gokhale retired in January 2020."
+   ]
+  },
+  {
+   "heading": "Writer",
+   "when": "2020–2026",
+   "text": [
+    "He has since taught at Symbiosis International University in Pune and is a senior fellow of Carnegie India. His books include Tiananmen Square: The Making of a Protest (2021), The Long Game: How the Chinese Negotiate with India (2021), Crosswinds (2024), on Nehru, Zhou Enlai and the great powers, and China's Wars (2026), on the politics behind China's use of force. In The Long Game he argues that China plans its talks with India over decades and that Indian negotiators should do the same."
+   ]
+  }
+ ],
+ "legacy": [
+  "Few Indian diplomats have written as much about China from the inside, and his books are read by those who now negotiate with it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Statements of the foreign ministry, his own books and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "What exactly was agreed at Doklam in 2017, which neither government has published in full."
+  }
+ ],
+ "related": [
+  "s-jaishankar",
+  "sushma-swaraj",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "Vijay Gokhale, profile (Carnegie India)",
+   "url": "https://carnegieendowment.org/india/people/vijay-gokhale"
+  },
+  {
+   "title": "Vijay Gokhale, The Long Game: How the Chinese Negotiate with India (Penguin Random House India, 2021)",
+   "url": "https://www.penguin.co.in/book/the-long-game/",
+   "unverified": true
+  },
+  {
+   "title": "Vijay Gokhale (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vijay_Gokhale",
+   "unverified": true
+  }
+ ]
+}

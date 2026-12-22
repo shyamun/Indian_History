@@ -1,0 +1,81 @@
+{
+ "id": "joginder-singh-ugrahan",
+ "name": "Joginder Singh Ugrahan",
+ "names": {
+  "hi": "जोगिंदर सिंह उगराहां",
+  "kn": "ಜೋಗಿಂದರ್ ಸಿಂಗ್ ಉಗ್ರಾಹನ್",
+  "ta": "ஜோகிந்தர் சிங் உக்ரஹான்",
+  "te": "జోగిందర్ సింగ్ ఉగ్రహాన్",
+  "ml": "ജോഗീന്ദർ സിങ് ഉഗ്രഹാൻ"
+ },
+ "tagline": "Former soldier and small farmer from Sangrur who built Punjab's union of small farmers and led its camp in the protest of 2020–21",
+ "life": "born 1945",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Joginder Singh Ugrahan, a small farmer from Sangrur district in Punjab who served briefly in the army, founded the Bharatiya Kisan Union Ekta (Ugrahan) in 2002. Its strength lay among the small farmers of the Malwa, and it was known for pressing the state to help the families of farmers who had taken their own lives. In 2020–21 his union was one of the largest at the camps around Delhi against the three farm laws, and it kept its own stage and its own line. He has kept it out of party politics.",
+ "story": [
+  {
+   "heading": "A union of small farmers",
+   "when": "1945–2020",
+   "text": [
+    "Reports say he was born in 1945 into a large family. He takes his name from his village, Ugrahan, in Sangrur district. He joined the army but did not stay long; he has said that he did not fit in, and he went home to farm, on about five acres.",
+    "In 2002 he founded his own branch of the Bharatiya Kisan Union. Its base was the cotton and wheat districts of southern Punjab, the Malwa, where many small farmers were deep in debt. The union pressed the government to pay compensation to the families of farmers who died by suicide, and it brought many women into its work; his wife led its women's wing until her death in 2014. Before the Punjab election of 2017 he told members to press NOTA, the button for none of the candidates, rather than vote for any party."
+   ]
+  },
+  {
+   "heading": "Tikri",
+   "when": "2020–2021",
+   "text": [
+    "When the government issued the new farm laws in 2020, his union at first kept apart from the joint front of some thirty unions and ran its own protests. In September it sat outside the homes of the former chief minister Parkash Singh Badal and the chief minister Amarinder Singh, and later blocked railway lines and picketed malls, company petrol pumps and the homes of BJP leaders. At the end of November it marched to Delhi by its own route and camped at Tikri, on the western edge of the city, with [[person:rakesh-tikait|Rakesh Tikait]] and others holding the camps on other roads. Read [[event:farmers-protest|the story of the protest]].",
+    "On 10 December 2020, Human Rights Day, its stage showed posters of jailed activists and scholars, among them Sudha Bharadwaj, Varavara Rao and Umar Khalid, and called for their release. Some Union ministers said the movement had been taken over by leftists and Maoists. Ugrahan answered that the charge was a deliberate attempt to divide the farmers. Other unions said the posters had harmed the movement. His union stayed at Tikri until [[person:narendra-modi|Narendra Modi]] withdrew the laws in November 2021 and the camps broke up in December."
+   ]
+  },
+  {
+   "heading": "After the camps",
+   "when": "2021–2026",
+   "text": [
+    "He went on leading the union from Punjab and kept it out of the elections that followed. In March 2025, when the Punjab police stopped farmers going to a protest in Chandigarh, he was detained on the road with his convoy and later released."
+   ]
+  }
+ ],
+ "legacy": [
+  "He built a union of small farmers, women and indebted families that stood apart from political parties, and gave the protest of 2020–21 much of its strength in Punjab."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Interviews he gave and reports by newspapers during and after the protest of 2020–21."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his union's call to free jailed activists helped or harmed the farmers' movement. The ministers' charge of Maoist influence was not tested in any court, and he denied it."
+  }
+ ],
+ "related": [
+  "rakesh-tikait",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "Joginder Ugrahan, ex-army man leading farm protest, says Naxal tag is only to divide farmers (ThePrint, December 2020)",
+   "url": "https://theprint.in/india/joginder-ugrahan-ex-army-man-leading-farm-protest-says-naxal-tag-is-only-to-divide-farmers/568792"
+  },
+  {
+   "title": "BKU Ugrahan, the outlier kisan union that the farmers' protest cannot do without (ThePrint, 16 December 2020)",
+   "url": "https://theprint.in/india/bku-ugrahan-the-outlier-kisan-union-that-the-farmers-protest-cannot-do-without/567097"
+  },
+  {
+   "title": "Soldier turned farmer: Joginder Singh, the face of farmer protest (The Quint)",
+   "url": "https://www.thequint.com/news/india/soldier-turned-farmer-joginder-singh-the-face-of-farmer-protest"
+  },
+  {
+   "title": "Farmer leader Joginder Ugrahan released by police (Rozana Spokesman, 5 March 2025)",
+   "url": "https://www.rozanaspokesman.com/news/punjab/050325/farmer-leader-joginder-ugrahan-release-by-police.html"
+  }
+ ]
+}

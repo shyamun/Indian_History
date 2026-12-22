@@ -1,0 +1,84 @@
+{
+ "id": "sushila-karki",
+ "name": "Sushila Karki",
+ "names": {
+  "hi": "सुशीला कार्की",
+  "kn": "ಸುಶೀಲಾ ಕಾರ್ಕಿ",
+  "ta": "சுஷிலா கார்கி",
+  "te": "సుశీలా కార్కి",
+  "ml": "സുശീല കാർകി"
+ },
+ "tagline": "Nepal's first woman chief justice, who led the interim government after the uprising of 2025 and handed over after an election",
+ "life": "born 1952",
+ "regions": [
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Sushila Karki studied in Varanasi, became a lawyer and judge known for taking on the powerful, and in 2016 became the first woman chief justice of Nepal. A year later lawmakers of the ruling parties tried to impeach her. In September 2025, after young protesters brought down the government, they chose her in an online vote to lead the country, and she became Nepal's first woman head of government. She held the promised election in March 2026 and went back into retirement.",
+ "story": [
+  {
+   "heading": "Varanasi and the courts",
+   "when": "1952–2016",
+   "text": [
+    "She was born in 1952 in Biratnagar in eastern Nepal, the daughter of a farming family. She took a master's degree in political science at Banaras Hindu University in 1975, and there met Durga Prasad Subedi, a young Nepali Congress activist whom she married; he had been one of the hijackers of a Nepali airliner in 1973. She later studied law in Kathmandu and began to practise in 1979.",
+    "She became a judge of the Supreme Court. In 2012 she was one of the two judges who sent a serving minister to jail for corruption, the first time this had happened in Nepal."
+   ]
+  },
+  {
+   "heading": "Chief justice",
+   "when": "2016–2017",
+   "text": [
+    "In 2016 she became the first woman chief justice of Nepal. Under her the court sentenced three soldiers to twenty years for the murder of a teenage girl during the war, one of the few convictions for wartime crimes.",
+    "In April 2017, after her court overturned the government's choice for chief of police, lawmakers of the ruling Nepali Congress and the Maoist party of Prime Minister [[person:pushpa-kamal-dahal|Pushpa Kamal Dahal]] filed a motion to impeach her. The court halted the move, the United Nations called it politically motivated, and the motion was dropped. She retired in June 2017."
+   ]
+  },
+  {
+   "heading": "A government chosen online",
+   "when": "2025–2026",
+   "text": [
+    "On 8 September 2025 police shot nineteen young protesters in Kathmandu, and the next day [[person:k-p-sharma-oli|K. P. Sharma Oli]] resigned as crowds burned parliament. The army chief asked the young whom they wanted; on the chat platform Discord thousands argued and voted, and the choice fell on her. Many had wanted [[person:balendra-shah|Balendra Shah]], who backed her instead. On 12 September 2025, at seventy-three, she was sworn in. On her advice the president dissolved parliament and set an election for 5 March 2026. Read [[event:nepal-uprising-2025|about 2025]].",
+    "She led a small cabinet of people from outside the parties, and set up a commission under a former judge to find who had ordered the shooting; it recommended prosecuting Oli, who was arrested in March 2026. She had described herself as a friend of India. Having said she never wanted the job, she gave a farewell broadcast on 26 March 2026, handed over to Balendra Shah the next day and returned to retirement."
+   ]
+  }
+ ],
+ "legacy": [
+  "She was the first woman to lead both Nepal's judiciary and its government, and she kept her promise to hand power to an elected government within six months."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records, the impeachment motion of 2017, the election results of 2026 and news reports in Nepal and India."
+  },
+  {
+   "label": "debated",
+   "text": "Whether a prime minister chosen by the army chief, the president and an online vote, with no rule for it in the constitution, set a good or a dangerous precedent."
+  }
+ ],
+ "related": [
+  "k-p-sharma-oli",
+  "balendra-shah",
+  "pushpa-kamal-dahal"
+ ],
+ "sources": [
+  {
+   "title": "Nepal's first woman PM Sushila Karki returns to retirement (The Star, 27 March 2026)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/27/nepals-first-woman-pm-sushila-karki-returns-to-retirement"
+  },
+  {
+   "title": "From BHU to Kathmandu: Nepal's interim PM Sushila Karki shares deep India connect (Deccan Herald, 13 September 2025)",
+   "url": "https://www.deccanherald.com/india/from-bhu-to-kathmandu-nepals-interim-pm-sushila-karki-shares-deep-india-connect-3726267"
+  },
+  {
+   "title": "Rapper Shah sworn in as Nepali prime minister (Dawn, 28 March 2026)",
+   "url": "https://www.dawn.com/news/1986102"
+  },
+  {
+   "title": "Nepal, September 2025 (International IDEA, Democracy Tracker)",
+   "url": "https://www.idea.int/democracytracker/report/nepal/september-2025",
+   "unverified": true
+  }
+ ]
+}

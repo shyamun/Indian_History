@@ -1,0 +1,90 @@
+{
+ "id": "urjit-patel",
+ "name": "Urjit Patel",
+ "names": {
+  "hi": "उर्जित पटेल",
+  "kn": "ಊರ್ಜಿತ್ ಪಟೇಲ್",
+  "ta": "உர்ஜித் படேல்",
+  "te": "ఉర్జిత్ పటేల్",
+  "ml": "ഉർജിത് പട്ടേൽ"
+ },
+ "tagline": "Economist who designed India's inflation target and was governor of the Reserve Bank during the note withdrawal of 2016",
+ "life": "born 1963",
+ "regions": [
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "bombay",
+  "delhi"
+ ],
+ "summary": "Urjit Patel, an economist from a Gujarati family in Kenya, wrote the plan by which the Reserve Bank of India now targets inflation. He became governor in September 2016, two months before the government withdrew most of the country's cash, and said little in public. In December 2018, after a long quarrel with the government over the bank's reserves and powers, he resigned before his term ended.",
+ "story": [
+  {
+   "heading": "An economist abroad",
+   "when": "1963–2013",
+   "text": [
+    "He was born in 1963 into a Gujarati family with a business in Nairobi, and was a Kenyan citizen until 2013. He studied at the London School of Economics and at Oxford, and took a doctorate in economics at Yale. He worked at the International Monetary Fund, which in 1996–97 lent him to the Reserve Bank of India to advise on its debt and currency markets. Later he advised India's finance ministry and worked in private companies."
+   ]
+  },
+  {
+   "heading": "The inflation target",
+   "when": "2013–2016",
+   "text": [
+    "In January 2013 he joined the Reserve Bank as a deputy governor. [[person:raghuram-rajan|Raghuram Rajan]] asked him to chair a committee on how the bank should set interest rates. Its report of January 2014 proposed that the bank should aim to keep retail price inflation at 4 per cent, within a band of 2 per cent either side. This became law in 2016, together with a committee of six that votes on interest rates."
+   ]
+  },
+  {
+   "heading": "Governor",
+   "when": "2016–2018",
+   "text": [
+    "He took office as the bank's twenty-fourth governor on 4 September 2016. On 8 November the bank's board met hours before [[person:narendra-modi|Narendra Modi]] announced that the old 500 and 1,000 rupee notes would cease to be money. Through the weeks of queues that followed Patel made almost no public statement, which his critics took as a sign that the bank had given way to the government. In August 2018 the bank reported that almost all the old notes had come back. Read [[event:demonetisation-and-gst|the story of the notes]].",
+    "In 2018 the government and the bank fell out openly. Reports said the government wanted the bank to hand over more of its reserves, and ease its curbs on lending, and that it had used powers never used before to send the governor letters on these questions. In October a deputy governor, Viral Acharya, warned in a speech that governments which undermine their central banks pay for it later. On 10 December 2018 Patel resigned with immediate effect, giving personal reasons, about nine months before his term was due to end. The government, in which [[person:arun-jaitley|Arun Jaitley]] was finance minister, appointed Shaktikanta Das in his place."
+   ]
+  },
+  {
+   "heading": "Later years",
+   "when": "2019–2026",
+   "text": [
+    "In his book Overdraft: Saving the Indian Saver (2020) he wrote about the bad loans of India's banks. In August 2025 the government appointed him India's executive director at the International Monetary Fund for three years."
+   ]
+  }
+ ],
+ "legacy": [
+  "The inflation target he designed still guides how India's central bank sets interest rates."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Reserve Bank reports and board minutes, the committee's report of 2014, his book, and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "How far the bank should have resisted the note withdrawal, and whether his resignation was a defence of the bank's independence or simply the end of a working relationship."
+  }
+ ],
+ "related": [
+  "raghuram-rajan",
+  "arun-jaitley",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "Former RBI Governor Urjit Patel appointed as Executive Director at IMF (All India Radio News, 29 August 2025)",
+   "url": "https://www.newsonair.gov.in/former-rbi-governor-urjit-patel-appointed-as-executive-director-at-imf"
+  },
+  {
+   "title": "India central bank chief Urjit Patel resigns amid government spat (Al Jazeera, 10 December 2018)",
+   "url": "https://www.aljazeera.com/amp/economy/2018/12/10/india-central-bank-chief-urjit-patel-resigns-amid-government-spat"
+  },
+  {
+   "title": "Urjit Patel resignation: profile (Onmanorama, 10 December 2018)",
+   "url": "https://onmanorama.com/news/india/2018/12/10/urjit-patel-resignation-profile.html"
+  },
+  {
+   "title": "Urjit Patel (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Urjit_Patel",
+   "unverified": true
+  }
+ ]
+}

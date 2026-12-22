@@ -1,0 +1,83 @@
+{
+ "id": "p-veeramuthuvel",
+ "name": "P. Veeramuthuvel",
+ "names": {
+  "hi": "पी. वीरमुथुवेल",
+  "kn": "ಪಿ. ವೀರಮುತ್ತುವೇಲ್",
+  "ta": "பி. வீரமுத்துவேல்",
+  "te": "పి. వీరముత్తువేల్",
+  "ml": "പി. വീരമുത്തുവേൽ"
+ },
+ "tagline": "Railway technician's son from Villupuram who began at a polytechnic and led the Chandrayaan-3 landing on the Moon",
+ "life": "born 1976",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "bengaluru",
+  "sriharikota"
+ ],
+ "summary": "P. Veeramuthuvel grew up in railway quarters in Villupuram in Tamil Nadu, the son of a railway technician, and began with a diploma from a local polytechnic. He worked in industry and at Hindustan Aeronautics before joining the space agency, where he worked on satellites, including the probe to Mars. Named project director of Chandrayaan-3 in 2019, after Chandrayaan-2's lander crashed, he led the team that set the lander Vikram down near the Moon's south pole on 23 August 2023.",
+ "story": [
+  {
+   "heading": "From the railway quarters",
+   "when": "1976–2019",
+   "text": [
+    "He was born on 22 October 1976 in Villupuram district. His father, Pachaiappan Palanivel, was a senior technician in the mechanical department of the railways and later an official of the Southern Railway workers' union. The boy studied up to Class 10 at the Railway Mixed High School in Villupuram. His father later told reporters that he had been an average student at school and in his diploma course, but came first in his engineering degree.",
+    "After a diploma in mechanical engineering at Elumalai Polytechnic College in Villupuram, he took a degree at Sri Sairam Engineering College in Chennai and a master's degree in production engineering at the National Institute of Technology, Tiruchirappalli, in 2003. He worked for Lakshmi Machine Works in Coimbatore and then as a design engineer in the helicopter division of Hindustan Aeronautics in Bengaluru.",
+    "At the space agency he worked on remote-sensing and scientific satellites, including the Mars Orbiter Mission, and led its first team for nanosatellites. Between 2011 and 2015 he earned a doctorate at IIT Madras on reducing vibration in spacecraft structures. By 2019 he was a deputy director in the agency's Space Infrastructure Programme Office in Bengaluru, and reports say he was its point of contact with NASA for Chandrayaan-2."
+   ]
+  },
+  {
+   "heading": "The Moon",
+   "when": "2019–2023",
+   "text": [
+    "In September 2019 Chandrayaan-2's lander crashed in its last moments, and before the end of that year he was named project director of a third mission. With his associate director [[person:kalpana-kalahasti|Kalpana Kalahasti]] and the agency's head, [[person:s-somanath|S. Somanath]], he led a team that planned for failure: the new lander had stronger legs, more fuel, a wider landing zone and cameras to look for rocks. The work went on through the pandemic.",
+    "Chandrayaan-3 was launched from Sriharikota on 14 July 2023. On 23 August Vikram landed near the south pole, the first craft to come down so close to it, and the rover Pragyan rolled out to study the soil. Read [[event:chandrayaan-3|the story of the landing]]. He said afterwards that the mission had gone exactly to its timeline, from launch to landing."
+   ]
+  },
+  {
+   "heading": "Afterwards",
+   "when": "2023",
+   "text": [
+    "In 2023 the Tamil Nadu government honoured the space scientists from the state and gave him an award of 25 lakh rupees. He gave all of it, in four equal parts, to the alumni associations of his polytechnic, his engineering college, NIT Tiruchirappalli and IIT Madras."
+   ]
+  }
+ ],
+ "legacy": [
+  "His path from a small-town polytechnic to the head of a Moon mission made him a model for students of government schools and polytechnics in Tamil Nadu."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the space agency, interviews with him and his father, and reports by Indian newspapers in 2019 and 2023."
+  },
+  {
+   "label": "debated",
+   "text": "Reports differ on the year he joined the space agency, so it is left out here."
+  }
+ ],
+ "related": [
+  "s-somanath",
+  "kalpana-kalahasti",
+  "vikram-sarabhai"
+ ],
+ "sources": [
+  {
+   "title": "From railway staff quarters to Moon: trajectory of Chandrayaan-3 project director Veeramuthuvel (South First, 2023)",
+   "url": "https://thesouthfirst.com/tamilnadu/from-railway-staff-quarters-to-moon-trajectory-of-chandrayaan-3-project-director-veera-muthuvel/"
+  },
+  {
+   "title": "Dr P Veeramuthuvel: an epitome of scientific prowess and perseverance (IIT Madras alumni)",
+   "url": "https://joyofgiving.alumni.iitm.ac.in/alma-matters/alumni-spotlight/dr-p-veeramuthuvel-an-epitome-of-scientific-prowess-and-perseverance"
+  },
+  {
+   "title": "All eyes on Chandrayaan-3: meet the key scientists behind ISRO's Moon mission (ThePrint, July 2023)",
+   "url": "https://theprint.in/science/all-eyes-on-chandrayaan-3-meet-the-key-scientists-behind-isros-moon-mission/1726858"
+  },
+  {
+   "title": "Chandrayaan-3 project director P Veeramuthuvel to donate Rs 25 lakh award money to alma maters (Business Today, November 2023)",
+   "url": "https://www.businesstoday.in/amp/latest/story/chandrayaan-3-project-director-p-veeramuthuvel-to-donate-rs-25-lakh-award-money-to-alma-matars-405493-2023-11-12"
+  }
+ ]
+}

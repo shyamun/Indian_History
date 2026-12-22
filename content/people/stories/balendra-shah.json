@@ -1,0 +1,84 @@
+{
+ "id": "balendra-shah",
+ "name": "Balendra Shah",
+ "names": {
+  "hi": "बालेंद्र शाह",
+  "kn": "ಬಾಲೇಂದ್ರ ಶಾ",
+  "ta": "பாலேந்திர ஷா",
+  "te": "బాలేంద్ర షా",
+  "ml": "ബാലേന്ദ്ര ഷാ"
+ },
+ "tagline": "Engineer and rapper who was elected mayor of Kathmandu without a party and became Nepal's youngest prime minister in 2026",
+ "life": "born 1990",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu",
+  "bengaluru"
+ ],
+ "summary": "Balendra Shah, known as Balen, is a structural engineer who studied in Bengaluru and made his name as a rapper with songs about poverty and corruption. In 2022 he was elected mayor of Kathmandu as an independent. After the youth uprising of 2025 he led the Rastriya Swatantra Party to a landslide in March 2026, defeated K. P. Sharma Oli in Oli's own seat, and became prime minister at thirty-five. As mayor he had clashed with India; as prime minister he made a friendly visit to Delhi in November 2026.",
+ "story": [
+  {
+   "heading": "Engineer and rapper",
+   "when": "1990–2022",
+   "text": [
+    "He was born in 1990 at Naradevi in Kathmandu, into a Madhesi family whose roots are in the southern plains; his father, Ram Narayan Shah, practised Ayurvedic medicine. He trained as a structural engineer, and in 2016 went to Bengaluru for a master's degree in structural engineering at the Nitte Meenakshi Institute of Technology. After the earthquake of 2015 he took part in rescue work and in surveying damaged buildings.",
+    "He began making music in 2012. In rap battles and songs posted online he sang about poverty, corruption and a country whose young people had to leave to find work."
+   ]
+  },
+  {
+   "heading": "Mayor of Kathmandu",
+   "when": "2022–2026",
+   "text": [
+    "In May 2022 he stood for mayor of Kathmandu without a party, campaigning almost only on social media, and won by a wide margin. As mayor he cleared street vendors, demolished buildings put up against the rules and pursued tax defaulters, often filming himself doing it; his supporters saw energy, and his critics said he was hard on the poor.",
+    "He also picked fights with India. In June 2023 he stopped Hindi films in Kathmandu's cinemas over a line in the film Adipurush that called Sita a daughter of India, until a court overruled him, and when India's new Parliament building showed a mural of an ancient India that included places in Nepal, he hung a map of a \"Greater Nepal\" in his office."
+   ]
+  },
+  {
+   "heading": "Prime minister",
+   "when": "2025–2026",
+   "text": [
+    "When young people rose against the government in September 2025, he backed them. Many wanted him to lead the interim government, but he refused and supported [[person:sushila-karki|Sushila Karki]]. In January 2026 he resigned as mayor and stood for the Rastriya Swatantra Party, founded in 2022 by Rabi Lamichhane, as its candidate for prime minister. Read [[event:nepal-uprising-2025|about 2025]].",
+    "In the election of 5 March 2026 the party won 182 of the 275 seats. In Jhapa-5 he beat [[person:k-p-sharma-oli|K. P. Sharma Oli]] by 68,348 votes to 18,734. He was sworn in on 27 March 2026, the youngest head of government in Nepal's history.",
+    "He had said he would make no bilateral visit abroad for a year, but on 23 November 2026 he came to Delhi and met [[person:narendra-modi|Narendra Modi]] and President Droupadi Murmu. India announced a package of about 1.6 billion dollars in grants and loans, the two sides signed eight agreements and launched a rail service from Janakpur to Ayodhya, but the dispute over Lipulekh was not settled."
+   ]
+  }
+ ],
+ "legacy": [
+  "His rise from rapper to prime minister became the symbol of a generation's revolt against Nepal's old party leaders."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results, official statements from both governments, and reports in Nepali and Indian newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his nationalist gestures as mayor were posturing or conviction, and whether a party carried to power by a protest wave can deliver the change it promised."
+  }
+ ],
+ "related": [
+  "sushila-karki",
+  "k-p-sharma-oli",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "Balendra Shah defeats UML chair Oli in Jhapa-5 (Kathmandu Post, 7 March 2026)",
+   "url": "https://kathmandupost.com/national/2026/03/07/balendra-shah-defeats-uml-chair-oli-in-jhapa-5"
+  },
+  {
+   "title": "Profile: from rapper to mayor to prime minister, Balen Shah reshapes Nepal's politics (Anadolu Agency, 2026)",
+   "url": "https://www.aa.com.tr/en/asia-pacific/profile-rapper-mayor-prime-minister-balen-shah-reshapes-nepal-s-politics/3881293"
+  },
+  {
+   "title": "Rapper Shah sworn in as Nepali prime minister (Dawn, 28 March 2026)",
+   "url": "https://www.dawn.com/news/1986102"
+  },
+  {
+   "title": "Balendra Shah's India trip: from nationalist posturing to realpolitik (Kathmandu Post, 27 November 2026)",
+   "url": "https://kathmandupost.com/the-long-view/2026/11/27/balendra-shah-s-india-trip-from-nationalist-posturing-to-realpolitik"
+  }
+ ]
+}

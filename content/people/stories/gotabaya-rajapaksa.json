@@ -1,0 +1,84 @@
+{
+ "id": "gotabaya-rajapaksa",
+ "name": "Gotabaya Rajapaksa",
+ "names": {
+  "hi": "गोटाबाया राजपक्षे",
+  "kn": "ಗೋಟಬಯ ರಾಜಪಕ್ಸ",
+  "ta": "கோத்தபய ராஜபக்ச",
+  "te": "గోటబాయ రాజపక్స",
+  "ml": "ഗോതബയ രാജപക്സ"
+ },
+ "tagline": "Army officer and defence secretary who directed the last phase of Sri Lanka's war, then president until the crisis of 2022 drove him out",
+ "life": "born 1949",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "colombo",
+  "jaffna"
+ ],
+ "summary": "Gotabaya Rajapaksa was a soldier, then an engineer of computers in America, then the defence secretary who ran the war that destroyed the Tamil Tigers in 2009. Ten years later, after the Easter bombings, Sri Lankans elected him president to keep them safe. His tax cuts and a sudden ban on fertiliser helped push the country into bankruptcy, and in July 2022 crowds walked into his palace and he fled abroad. Since then courts and police have questioned him in several cases.",
+ "story": [
+  {
+   "heading": "Soldier and defence secretary",
+   "when": "1949–2015",
+   "text": [
+    "He was born in 1949 in the Matara district of the south, one of the sons of a political family. He joined the army, fought against the Tamil Tigers in the north, retired as a lieutenant colonel and moved to the United States, where he worked in computing.",
+    "In 2005 his elder brother Mahinda became president and made him secretary of defence. Gotabaya expanded the army and ran the [[event:sri-lankan-civil-war|war against the Tigers]] to its end in May 2009, when their leader [[person:velupillai-prabhakaran|Velupillai Prabhakaran]] was killed. To most Sinhalese the brothers were heroes. United Nations investigators and rights groups said that tens of thousands of Tamil civilians died in the last months, and critics accused the defence ministry of abducting journalists and opponents in unmarked white vans. He denied this, and no court has convicted him."
+   ]
+  },
+  {
+   "heading": "President",
+   "when": "2019–2022",
+   "text": [
+    "After Islamist bombers killed 269 people on Easter Sunday 2019, voters turned back to the man they saw as strong on security, and he was elected president in November 2019. His first trip abroad was to New Delhi at the end of that month, where [[person:narendra-modi|Narendra Modi]] offered credit of 450 million dollars and he promised to work with India to keep the Indian Ocean peaceful. India had long watched his family's closeness to China, whose loans had built the port of Hambantota.",
+    "He cut taxes deeply. In April 2021 he banned artificial fertiliser overnight, and the rice harvest fell by about a third. With tourists gone because of the pandemic, the dollars ran out. In April 2022 Sri Lanka stopped paying its foreign debts. Crowds camped by the sea in Colombo with one slogan, \"Gota, go home\". On 9 July 2022 they walked into his palace. He flew to the Maldives and then Singapore, and resigned by e-mail on 14 July. Read [[event:sri-lanka-crisis-2022|about Sri Lanka's struggle]]. India sent fuel, food, medicine and credit of about four billion dollars while he was still in office and after."
+   ]
+  },
+  {
+   "heading": "After the fall",
+   "when": "2022–2026",
+   "text": [
+    "He came home in September 2022 and was given a house and security by the state. In November 2023 the Supreme Court found that he, his brothers and senior officials had broken the public's trust by their handling of the economy. After [[person:anura-kumara-dissanayake|Anura Kumara Dissanayake]] won power in 2024, police and the anti-corruption commission questioned him in several cases. In June 2026 a magistrate in Colombo barred him from leaving the country while police investigated who was behind the Easter bombings; he has not been charged, and he has denied any part in them."
+   ]
+  }
+ ],
+ "legacy": [
+  "To his supporters he is the man who ended a war of twenty-six years; to his critics he is the president whose decisions bankrupted the country and the symbol of a family's grip on power, which the protests of 2022 broke."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election results, central bank figures, the Supreme Court judgment of November 2023, reports of the United Nations on the end of the war, court records and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "His responsibility for the deaths of civilians in 2009 and for abductions while he was defence secretary, and how much of the crisis of 2022 was his doing rather than the pandemic's and earlier debt."
+  }
+ ],
+ "related": [
+  "velupillai-prabhakaran",
+  "ranil-wickremesinghe",
+  "anura-kumara-dissanayake"
+ ],
+ "sources": [
+  {
+   "title": "Gotabaya Rajapaksa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gotabaya_Rajapaksa",
+   "unverified": true
+  },
+  {
+   "title": "India, Sri Lanka reset relationship as Sri Lankan leader visits New Delhi (VOA, 29 November 2019)",
+   "url": "https://www.globalsecurity.org/wmd/library/news/india/2019/india-191129-voa01.htm"
+  },
+  {
+   "title": "Court imposes travel ban on Sri Lanka's ex-president Gotabaya (News 1st, 3 June 2026)",
+   "url": "https://newsfirst.lk/2026/06/03/planned-and-coordinated-by-salley-court-imposes-travel-ban-on-sri-lanka-s-ex-president-gotabaya"
+  },
+  {
+   "title": "Asoka Bandarage, Crisis in Sri Lanka and the World (De Gruyter, 2023)",
+   "url": "https://openlibrary.org/search?q=Crisis+in+Sri+Lanka+and+the+World+Bandarage",
+   "unverified": true
+  }
+ ]
+}

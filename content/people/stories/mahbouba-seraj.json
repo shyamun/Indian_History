@@ -1,0 +1,75 @@
+{
+ "id": "mahbouba-seraj",
+ "name": "Mahbouba Seraj",
+ "names": {
+  "hi": "महबूबा सिराज",
+  "kn": "ಮಹಬೂಬಾ ಸೆರಾಜ್",
+  "ta": "மஹ்பூபா சிராஜ்",
+  "te": "మహబూబా సిరాజ్",
+  "ml": "മഹ്ബൂബ സിറാജ്"
+ },
+ "tagline": "Afghan women's rights activist from the old royal family who stayed in Kabul after the Taliban returned and ran its last shelter for abused women",
+ "life": "born 1948",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "kabul"
+ ],
+ "summary": "Mahbouba Seraj was jailed and driven into exile by Afghanistan's communist government in 1978 and spent more than twenty-five years in the United States. She came home in 2003 to work for women and girls, and when the Taliban took Kabul in 2021 she chose to stay. For four more years she kept a shelter for abused women open, until Taliban officials closed it in December 2025.",
+ "story": [
+  {
+   "heading": "Exile and return",
+   "when": "1948–2021",
+   "text": [
+    "She was born in Afghanistan in 1948 into the old royal family; news reports describe her as a niece of a former king. She trained as a historian. In 1978, after the communist coup, the new government imprisoned her and then forced her into exile. She settled in the United States, where she lived for more than twenty-five years and became an Afghan American.",
+    "In 2003, after the fall of the first Taliban government, she returned to Kabul. She became a leader of the Afghan Women's Network, worked on projects that dug wells and taught health care and schooling, and from 2017 her organisation ran a shelter in Kabul for women escaping violence at home. In 2021 Time magazine named her among the hundred most influential people in the world."
+   ]
+  },
+  {
+   "heading": "Staying",
+   "when": "2021–2026",
+   "text": [
+    "She was in her office on 15 August 2021 when the government of [[person:ashraf-ghani|Ashraf Ghani]] fell. Many activists fled. She stayed, saying, \"I decided not to be a refugee again,\" and wrote that she wanted to be with the people she cared about. With help from UN Women she kept running a centre in Kabul. Read [[event:taliban-return-2021|the story of the Taliban's return]].",
+    "Under the decrees of the Taliban's leader, [[person:hibatullah-akhundzada|Hibatullah Akhundzada]], girls lost their secondary schools and women their universities and most of their jobs. The Taliban closed nearly all of the country's shelters for abused women, which had once numbered about twenty-seven; hers was among the last still open. She argued, unlike many other activists, that the world should talk to the Taliban and reach agreements step by step, while insisting that they must recognise women's rights before the world recognised them.",
+    "On 10 December 2025 officials of the Taliban's labour and social affairs ministry closed her shelter and took the girls living there to an orphanage in Kabul. Eight months later she told an interviewer that she had not been allowed to see them and could no longer do her work. At seventy-eight she was still in Kabul in August 2026, weighing whether to leave, and said she would go on speaking for women who could not speak for themselves."
+   ]
+  }
+ ],
+ "legacy": [
+  "She became one of the best-known voices of Afghan women who stayed inside the country after 2021."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her own interviews and writings, and reports by news agencies and the United Nations."
+  },
+  {
+   "label": "debated",
+   "text": "Whether talking to the Taliban, as she urges, helps Afghan women or only lends the Taliban legitimacy."
+  }
+ ],
+ "related": [
+  "hibatullah-akhundzada",
+  "ashraf-ghani"
+ ],
+ "sources": [
+  {
+   "title": "'I promised the women of Afghanistan that I will be their voice': Reflections on five years of Taliban rule (The World, 17 August 2026)",
+   "url": "https://theworld.org/stories/2026/08/17/i-promised-the-women-of-afghanistan-that-i-will-be-their-voice-reflections-on-five-years-of-taliban-rule"
+  },
+  {
+   "title": "The Afghan women's rights activist who says the world should talk to the Taliban (NBC News, December 2023)",
+   "url": "https://www.nbcnews.com/news/world/afghan-womens-rights-activist-says-world-talk-taliban-rcna127126"
+  },
+  {
+   "title": "In the words of Mahbouba Seraj: 'We are the hope, we are the power keeping Afghanistan together' (UN Women, 12 August 2022)",
+   "url": "https://www.unwomen.org/en/news-stories/in-the-words-of/2022/08/in-the-words-of-mahbouba-seraj-we-are-the-hope-we-are-the-power-keeping-afghanistan-together"
+  },
+  {
+   "title": "Mahbouba Seraj (Time 100, 2021)",
+   "url": "https://time.com/collection/100-most-influential-people-2021/6096014/mahbouba-seraj",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "abhinandan-varthaman",
+ "name": "Abhinandan Varthaman",
+ "names": {
+  "hi": "अभिनंदन वर्धमान",
+  "kn": "ಅಭಿನಂದನ್ ವರ್ಧಮಾನ್",
+  "ta": "அபிநந்தன் வர்த்தமான்",
+  "te": "అభినందన్ వర్ధమాన్",
+  "ml": "അഭിനന്ദൻ വർധമാൻ"
+ },
+ "tagline": "Air force pilot from Chennai who was shot down and held in Pakistan for about sixty hours in 2019",
+ "life": "born 1983",
+ "regions": [
+  "south",
+  "himalaya"
+ ],
+ "places": [
+  "madras",
+  "srinagar"
+ ],
+ "summary": "Abhinandan Varthaman, a fighter pilot and the son of an air marshal, became known across India in February 2019, when his old MiG-21 was shot down over Kashmir and he was captured in Pakistan. He was handed back at Wagah two days later. India said that he had shot down a Pakistani F-16 first, which Pakistan denies. He received the Vir Chakra, rose to group captain and, after leaving the air force, became an airline pilot in 2026.",
+ "story": [
+  {
+   "heading": "A family of airmen",
+   "when": "1983–2019",
+   "text": [
+    "He was born in Chennai on 21 June 1983. His father, S. Varthaman, was an air marshal of the Indian Air Force. He studied at the Sainik School at Amaravathinagar in Tamil Nadu and at the National Defence Academy, and was commissioned as a fighter pilot in June 2004. By early 2019 he was a wing commander in a squadron of MiG-21 Bison jets, an old Soviet design, based at Srinagar."
+   ]
+  },
+  {
+   "heading": "Shot down",
+   "when": "27 February – 1 March 2019",
+   "text": [
+    "Two weeks after the bombing at [[event:pulwama-balakot|Pulwama]] and a day after India's strike at Balakot, Pakistani jets crossed the Line of Control near Rajouri and Poonch on the morning of 27 February. Indian fighters rose to meet them. According to his official citation, he spotted a low-flying Pakistani aircraft on his radar, warned the other pilots, chased a fighter and shot down an F-16 with a missile before a missile hit his own plane. He came down by parachute in Pakistani Kashmir, was beaten by villagers until Pakistani soldiers took him away, and appeared in a video drinking tea and politely refusing to answer questions. Pakistan denied losing any F-16, and the claim is still disputed.",
+    "On 28 February Pakistan's prime minister, [[person:imran-khan|Imran Khan]], told his parliament that the pilot would be freed as a gesture of peace. On the night of 1 March, after about sixty hours in captivity, Abhinandan walked across the border at Wagah. India said that it had not bargained for him, and after his return both countries stepped back from the brink."
+   ]
+  },
+  {
+   "heading": "Hero, then airline pilot",
+   "when": "2019–2026",
+   "text": [
+    "He was welcomed as a hero, and his thick, curled moustache was copied across the country. In November 2021 the air force promoted him to group captain, and on 22 November President Ram Nath Kovind gave him the Vir Chakra, India's third-highest award for bravery in war, at Rashtrapati Bhavan. He later left the air force, and reports in September 2026 said that he had joined FLY91, a small regional airline, as a pilot."
+   ]
+  }
+ ],
+ "legacy": [
+  "His capture and quick release became the most remembered moment of the crisis of 2019, when two nuclear powers came close to war."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Official statements of both governments, his Vir Chakra citation, videos released in Pakistan, and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he shot down a Pakistani F-16. India's air force says he did; Pakistan says no F-16 was lost."
+  }
+ ],
+ "related": [
+  "imran-khan",
+  "masood-azhar"
+ ],
+ "sources": [
+  {
+   "title": "Group Captain Abhinandan Varthaman accorded Vir Chakra (Deccan Herald / PTI, 22 November 2021)",
+   "url": "https://www.deccanherald.com/india/group-captain-abhinandan-varthaman-accorded-vir-chakra-1053324.html"
+  },
+  {
+   "title": "From MiG-21 fighter jet to ATR: Abhinandan Varthaman begins a new flight as commercial pilot (The Pioneer, September 2026)",
+   "url": "https://dailypioneer.com/news/slug-lite/from-mig21-fighter-jet-to-atr-abhinandan-varthaman-begins-a-new-flight-as-commercial-pilot?year=2026"
+  },
+  {
+   "title": "After retiring from IAF, Abhinandan Varthaman takes cockpit seat at Fly91 (Business Today, September 2026)",
+   "url": "https://www.businesstoday.in/india/story/after-retiring-from-iaf-legendary-pilot-abhinandan-varthaman-takes-cockpit-seat-at-fly91-553022-2026-09-03"
+  }
+ ]
+}
