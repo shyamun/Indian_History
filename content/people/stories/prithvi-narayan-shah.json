@@ -1,0 +1,87 @@
+{
+ "id": "prithvi-narayan-shah",
+ "name": "Prithvi Narayan Shah",
+ "names": {
+  "hi": "पृथ्वी नारायण शाह",
+  "kn": "ಪೃಥ್ವಿ ನಾರಾಯಣ ಶಾ",
+  "ta": "பிருத்வி நாராயண் ஷா",
+  "te": "పృథ్వీ నారాయణ్ షా",
+  "ml": "പൃഥ്വി നാരായൺ ഷാ"
+ },
+ "tagline": "King of the hill state of Gorkha who conquered the Kathmandu valley in 1768–69 and founded the kingdom of Nepal",
+ "life": "1723–1775",
+ "regions": [
+  "himalaya",
+  "tibetchina"
+ ],
+ "places": [
+  "gorkha",
+  "kathmandu"
+ ],
+ "summary": "Prithvi Narayan Shah became king of the small hill state of Gorkha in 1743 and spent most of his reign trying to take the rich Newar cities of the Kathmandu valley. He did it slowly, with forts, alliances and a blockade of the valley's trade, and took Kathmandu, Patan and Bhaktapur in 1768–69. The kingdom he founded, ruled by his [[dynasty:kings-of-nepal|descendants]] until 2008, became modern Nepal. Nepal has long honoured him as its founder; some of the peoples he conquered remember him differently.",
+ "story": [
+  {
+   "heading": "The king of Gorkha",
+   "when": "1723–1757",
+   "text": [
+    "He was born in January 1723, the son of King Nara Bhupal Shah, and became king of Gorkha in 1743, at about twenty. Gorkha was poor, but it overlooked the routes north and west out of the valley. In 1744 he took Nuwakot, the fort on the road to Tibet. He made alliances with some hill kings, kept others neutral, and drew soldiers from Khas, Magar, Gurung and other hill communities, rewarding them with land.",
+    "His first attack on Kirtipur, a Newar town near Kathmandu, failed in 1757. His leading commander, [[person:kalu-pande|Kalu Pande]], was killed, and he is said to have barely escaped."
+   ]
+  },
+  {
+   "heading": "Blockade and conquest",
+   "when": "1757–1769",
+   "text": [
+    "Over the next ten years Gorkha took the passes around the valley, including Makwanpur on the road to Bihar in 1762, and cut its trade. Kirtipur fell after a third siege, in 1767 by most accounts. The Capuchin missionary [[person:father-giuseppe-of-rovato|Father Giuseppe]], who was in the valley, wrote that the Gorkhas cut off the noses and lips of many of its men; Nepali tradition also tells the story, though how severe the punishment was is debated. In 1767 an East India Company force sent to help Kathmandu failed in the hills.",
+    "In September 1768, during the festival of Indra Jatra, his troops entered Kathmandu. Patan fell soon after, and Bhaktapur in November 1769. Read [[event:gorkha-conquest-of-kathmandu|the Gorkha conquest of Kathmandu]]. He made Kathmandu his capital."
+   ]
+  },
+  {
+   "heading": "A yam between two boulders",
+   "when": "1769–1775",
+   "text": [
+    "In his last years he pushed east into the Kirat hills and kept a close watch on foreign traders; the Capuchin missionaries left the valley in 1769. He died in January 1775 near Nuwakot. Sayings attributed to him, gathered as the Dibya Upadesh, call his kingdom a yam between two boulders, Qing China and the Company's India, and advise caution towards both, self-reliance in trade and a strong army. The text survives in later copies, and scholars debate how closely it records his words."
+   ]
+  }
+ ],
+ "legacy": [
+  "His successors carried Gorkha rule along the Himalaya from Sikkim to Garhwal until war with the Company in 1814–16 fixed much of Nepal's southern border.",
+  "Since the monarchy ended in 2008 his memory has been argued over: to many Nepalis he is the unifier of the country, to others, including many Newars and other conquered peoples, a conqueror."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "East India Company letters about the Kinloch expedition, the account of Father Giuseppe and Capuchin mission records, and coins, inscriptions and land grants of the Malla and Shah kings."
+  },
+  {
+   "label": "tradition",
+   "text": "Nepali chronicles and Shah court histories written later, including the story that he received the Kumari's blessing at Indra Jatra in 1768."
+  },
+  {
+   "label": "debated",
+   "text": "How far the Dibya Upadesh preserves his own words, and how harsh the blockade and the punishment of Kirtipur were."
+  }
+ ],
+ "related": [
+  "kalu-pande",
+  "jaya-prakash-malla",
+  "ranajit-malla"
+ ],
+ "sources": [
+  {
+   "title": "Prithvi Narayan Shah (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Prithvi-Narayan-Shah",
+   "unverified": true
+  },
+  {
+   "title": "Prithvi Narayan Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prithvi_Narayan_Shah",
+   "unverified": true
+  },
+  {
+   "title": "Ludwig F. Stiller, The Rise of the House of Gorkha (1973)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+the+House+of+Gorkha+Stiller",
+   "unverified": true
+  }
+ ]
+}

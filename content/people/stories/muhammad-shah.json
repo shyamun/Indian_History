@@ -1,0 +1,93 @@
+{
+ "id": "muhammad-shah",
+ "name": "Muhammad Shah",
+ "names": {
+  "hi": "मुहम्मदशाह",
+  "kn": "ಮಹಮ್ಮದ್ ಶಾ",
+  "ta": "முகம்மது ஷா",
+  "te": "మహమ్మద్ షా",
+  "ml": "മുഹമ്മദ് ഷാ"
+ },
+ "tagline": "Mughal emperor for almost thirty years, whose reign saw the provinces break away and Delhi sacked by Nadir Shah, and whose court nurtured music and painting",
+ "life": "1702–1748",
+ "regions": [
+  "ganga",
+  "northwest",
+  "deccan"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Muhammad Shah was placed on the Mughal throne in 1719 by the Sayyid brothers, the king-makers of the day, and reigned until his death in 1748. In those years the great governors turned their provinces into states of their own, Maratha armies reached the edge of Delhi, and in 1739 Nadir Shah of Iran sacked the capital. Older histories blame him for the decline; more recent historians stress that he inherited an empire already in deep trouble. His court is also remembered for its music and painting.",
+ "story": [
+  {
+   "heading": "A throne given by king-makers",
+   "when": "1702–1720",
+   "text": [
+    "He was born Roshan Akhtar in 1702, a grandson of the emperor Bahadur Shah I. After Bahadur Shah died in 1712 the throne of the [[dynasty:mughals|Mughals]] passed quickly from hand to hand. In 1719 the Sayyid brothers of Barha, who controlled the court, deposed and killed Farrukhsiyar and set up three young princes one after another. The third was Roshan Akhtar, crowned in September 1719 as Muhammad Shah.",
+    "At first the Sayyids watched him closely. In 1720 rival nobles struck: Husain Ali Khan was murdered in October, and his brother Abdullah Khan was defeated and captured a month later. The young emperor now ruled in his own name, but the nobles who had freed him expected their reward."
+   ]
+  },
+  {
+   "heading": "The provinces slip away",
+   "when": "1722–1738",
+   "text": [
+    "In 1722 he made [[person:nizam-ul-mulk-asaf-jah-i|Nizam-ul-Mulk]] his wazir, the chief minister. The Nizam's reforms were blocked by favourites at court, and late in 1723 he left for the Deccan. The emperor quietly encouraged the governor of Hyderabad to stop him, but after the battle of Shakar Kheda in 1724 he had no army to send and confirmed the Nizam as viceroy of the Deccan. Read [[event:nizams-of-hyderabad|how the Nizams' state began]].",
+    "Governors in Bengal and Awadh did much the same, while still reading the emperor's name in Friday prayers and striking coins in it. Meanwhile the Marathas pushed north, and in 1737 the Peshwa Baji Rao I raided the outskirts of Delhi itself. By the late 1730s the emperor held real power over little more than the country around Delhi and Agra."
+   ]
+  },
+  {
+   "heading": "Nadir Shah and after",
+   "when": "1739–1748",
+   "text": [
+    "In February 1739 [[person:nadir-shah|Nadir Shah]], the new ruler of Iran, defeated the Mughal army at Karnal. Muhammad Shah came to his camp and was kept there, and the two rulers entered Delhi together. After a riot, Nadir ordered a massacre in which many thousands of the city's people died. In May he placed the crown back on Muhammad Shah's head, took all the lands west of the Indus, and left with the treasury, the Peacock Throne and the Koh-i-Noor. Read [[event:nadir-shah-sacks-delhi|the story of the sack of Delhi]].",
+    "He reigned nine more years. Early in 1748 Ahmad Shah Durrani invaded the Punjab; a Mughal army under the crown prince beat him at Manupur, near Sirhind, but the wazir Qamar-ud-din Khan was killed. The emperor died in Delhi in April 1748 and was buried in the shrine complex of Nizamuddin Auliya."
+   ]
+  },
+  {
+   "heading": "A court of music and painting",
+   "when": "1719–1748",
+   "text": [
+    "Writers called him Rangila, 'the colourful', for his love of pleasure. The same court was a home for the arts. The musician Niamat Khan, known as Sadarang, and his nephew Adarang made popular the khayal style of singing that is still at the heart of Hindustani classical music. Painters such as Nidha Mal and Chitarman painted scenes of court life, and the astronomer-king Jai Singh II of Amber named his tables of the stars, the Zij-i Muhammad Shahi, after the emperor."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign is when the Mughal empire turned from a working state into a symbol that regional rulers still honoured, while Delhi's court culture lived on in the music and painting he supported."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian court histories and memoirs of officials such as Anand Ram Mukhlis, accounts of Nadir Shah's invasion written at the time, coins, and paintings made for the court."
+  },
+  {
+   "label": "tradition",
+   "text": "The picture of a careless 'Rangila' emperor comes partly from later writers and stories; the tale that Nadir got the Koh-i-Noor by exchanging turbans with him is a later legend."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the empire's decline was his fault: older historians saw a weak, pleasure-loving ruler, while more recent ones point to faction among the nobles, money troubles and Maratha expansion that began long before him."
+  }
+ ],
+ "related": [
+  "nadir-shah",
+  "nizam-ul-mulk-asaf-jah-i",
+  "baji-rao-i"
+ ],
+ "sources": [
+  {
+   "title": "Muhammad Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Shah"
+  },
+  {
+   "title": "William Irvine, Later Mughals (edited by Jadunath Sarkar, 1922)",
+   "url": "https://openlibrary.org/search?q=Later+Mughals+Irvine",
+   "unverified": true
+  },
+  {
+   "title": "Muzaffar Alam, The Crisis of Empire in Mughal North India: Awadh and the Punjab, 1707–48 (1986)",
+   "url": "https://openlibrary.org/search?q=Crisis+of+Empire+in+Mughal+North+India+Alam",
+   "unverified": true
+  }
+ ]
+}

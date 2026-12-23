@@ -1,0 +1,82 @@
+{
+ "id": "richard-wellesley",
+ "name": "Richard Wellesley",
+ "names": {
+  "hi": "रिचर्ड वेलेज़्ली",
+  "kn": "ರಿಚರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿ",
+  "ta": "ரிச்சர்ட் வெல்லெஸ்லி",
+  "te": "రిచర్డ్ వెల్లెస్లీ",
+  "ml": "റിച്ചാർഡ് വെല്ലസ്ലി"
+ },
+ "tagline": "Governor-General of the East India Company, 1798–1805, who overthrew Tipu Sultan and used subsidiary alliances to make the Company supreme",
+ "life": "1760–1842",
+ "regions": [
+  "east",
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "calcutta",
+  "srirangapatna",
+  "hyderabad"
+ ],
+ "summary": "Richard Wellesley, Earl of Mornington and later Marquess Wellesley, was an Anglo-Irish nobleman sent to India as Governor-General of the [[dynasty:east-india-company|East India Company]] in 1798, when Britain was at war with revolutionary France. In seven years he destroyed Tipu Sultan's Mysore, bound Hyderabad, Awadh and the Peshwa to the Company by subsidiary alliances, and fought the Maratha chiefs. British admirers saw him as a builder of empire; his own directors thought him reckless and recalled him in 1805.",
+ "story": [
+  {
+   "heading": "Fear of France",
+   "when": "1760–1799",
+   "text": [
+    "He was born in Ireland in 1760, the eldest son of the Earl of Mornington, and inherited the title in 1781. He sat in Parliament and on the board that oversaw the Company's affairs before being made Governor-General, and he reached Calcutta in 1798. Napoleon Bonaparte landed in Egypt that summer, and Wellesley feared that France would use Mysore as a base.",
+    "He first made the Nizam of Hyderabad accept a subsidiary alliance: the Nizam paid for Company troops in his state and dismissed his French-officered corps. When [[person:tipu-sultan|Tipu Sultan]] answered his demands slowly, Company armies marched in February 1799, with his younger brother [[person:arthur-wellesley|Arthur Wellesley]] among the commanders. On 4 May they stormed Srirangapatna and Tipu was killed. Wellesley put a Wodeyar boy on the throne of a smaller Mysore under Company protection. Read [[event:fall-of-srirangapatna|the fall of Srirangapatna]]. He was made Marquess Wellesley that year."
+   ]
+  },
+  {
+   "heading": "The Company supreme",
+   "when": "1799–1805",
+   "text": [
+    "He used the same method elsewhere. In 1801 the Nawab of Awadh was pressed to give up about half his lands to pay for Company troops. In 1802 the Peshwa [[person:baji-rao-ii|Baji Rao II]], driven from Pune, signed the treaty of Bassein. The Shinde and Bhonsle chiefs saw it as surrender and went to war; Company armies won at Assaye and Laswari and took Delhi, where the emperor Shah Alam II came under Company protection.",
+    "In 1800 he founded Fort William College in Calcutta to train young officials in Indian languages. But the war with Yashwant Rao Holkar went badly in 1804–05, debts mounted, and the directors in London, alarmed by the cost, recalled him in 1805."
+   ]
+  }
+ ],
+ "legacy": [
+  "The subsidiary alliance became the Company's main tool for controlling Indian states. Many Indian historians see it as a road to annexation; earlier British writers praised him as the man who made the Company the paramount power. He later served as Britain's foreign secretary and twice as Lord Lieutenant of Ireland, and died in 1842."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Wellesley's own dispatches and letters, published in the nineteenth century, the Company's records and treaties, and Indian and British accounts of the wars of 1799 and 1803."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Tipu's contacts with France were a real danger or a reason Wellesley exaggerated to justify a war he wanted."
+  }
+ ],
+ "related": [
+  "tipu-sultan",
+  "arthur-wellesley",
+  "baji-rao-ii"
+ ],
+ "sources": [
+  {
+   "title": "Richard Wellesley, 1st Marquess Wellesley (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Richard_Wellesley,_1st_Marquess_Wellesley",
+   "unverified": true
+  },
+  {
+   "title": "Richard Wellesley, Marquess Wellesley (1760–1842), biography (University of Nottingham Manuscripts and Special Collections)",
+   "url": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/learning/biographies/richardwellesley%2Cmarquesswellesley%281760-1842%29.aspx",
+   "unverified": true
+  },
+  {
+   "title": "Iris Butler, The Eldest Brother: The Marquess Wellesley (1973)",
+   "url": "https://openlibrary.org/search?q=The+Eldest+Brother+Marquess+Wellesley+Iris+Butler",
+   "unverified": true
+  },
+  {
+   "title": "C. A. Bayly, Indian Society and the Making of the British Empire (Cambridge, 1988)",
+   "url": "https://openlibrary.org/search?q=Indian+Society+and+the+Making+of+the+British+Empire+Bayly",
+   "unverified": true
+  }
+ ]
+}

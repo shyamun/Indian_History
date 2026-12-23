@@ -1,0 +1,92 @@
+{
+ "id": "mir-qasim",
+ "name": "Mir Qasim",
+ "names": {
+  "hi": "मीर क़ासिम",
+  "kn": "ಮೀರ್ ಖಾಸಿಂ",
+  "ta": "மீர் காசிம்",
+  "te": "మీర్ ఖాసిం",
+  "ml": "മീർ കാസിം"
+ },
+ "tagline": "Nawab of Bengal, 1760–1763, who tried to rule free of the East India Company and fought it at Buxar",
+ "life": "died 1777",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "murshidabad",
+  "patna",
+  "buxar"
+ ],
+ "summary": "Mir Qasim was the son-in-law of Mir Jafar, and the East India Company made him Nawab of Bengal in his place in 1760. He paid the Company well, then tried to rule on his own: he moved his capital to Monghyr, built a new army and, in 1763, abolished inland duties for all traders. War with the Company followed. Defeated in 1763, and again at Buxar in 1764 with his allies, he died in obscurity near Delhi in 1777.",
+ "story": [
+  {
+   "heading": "The Company's choice",
+   "when": "1760–1762",
+   "text": [
+    "Little is known of his early life. He enters the records as the husband of the daughter of [[person:mir-jafar|Mir Jafar]], whom the Company had made Nawab after Plassey and who could no longer pay what he owed. In October 1760 the Company's council at Calcutta replaced Mir Jafar with Mir Qasim at Murshidabad. In return he gave the Company the revenue of Burdwan, Midnapore and Chittagong and paid large sums in cash to the council. In 1761 he received the wandering emperor [[person:shah-alam-ii|Shah Alam II]] at Patna.",
+    "Then he set out to make the [[dynasty:nawabs-and-nizams|Nawab's]] office strong again. He moved his court up the Ganga to Monghyr (Munger) in Bihar, further from Calcutta. He took back rent-free lands, had the land surveyed again, raised the revenue and paid his army's arrears. He built a new army drilled in the European way, with gunsmiths making muskets at Monghyr, under commanders such as the Armenian Gurgin Khan and the German Walter Reinhardt, called Sumru."
+   ]
+  },
+  {
+   "heading": "The quarrel over trade",
+   "when": "1762–1763",
+   "text": [
+    "The Company's goods for export passed through Bengal free of duty on a pass called a dastak. Its servants used these passes for their own private trade inside Bengal, in salt, betel nut and tobacco, and Indian merchants who paid duties could not compete. The governor Henry Vansittart and Warren Hastings tried to reach a compromise with the Nawab, but the Calcutta council refused it. In 1763 Mir Qasim abolished inland duties for everyone. To the Company this was an attack on its privileges.",
+    "In June 1763 William Ellis, head of the Company's factory at Patna, seized the city. The Nawab's troops took it back, and war began. The Company declared Mir Jafar Nawab again, and its army beat Mir Qasim's new troops at Katwa, Giria and Udhua Nala and took Monghyr. As he retreated, Mir Qasim ordered the killing of the English prisoners he held at Patna; in October 1763 Sumru's men killed Ellis and dozens of others. He had earlier put to death some of his own officials and former allies, among them the bankers of the house of Jagat Seth."
+   ]
+  },
+  {
+   "heading": "Buxar and after",
+   "when": "1763–1777",
+   "text": [
+    "In December 1763 he crossed into Awadh and joined its Nawab, [[person:shuja-ud-daula|Shuja-ud-daula]], and Shah Alam. The alliance was uneasy, and Mir Qasim, whose treasury was nearly empty, quarrelled with Shuja over paying for the war. On 22 October 1764 the Company defeated the three allies at [[event:battle-of-buxar|Buxar]]. Mir Qasim fled west with what he could carry. He never regained power, and he died in poverty near Delhi in 1777."
+   ]
+  }
+ ],
+ "legacy": [
+  "Historians still argue over him. Many see a capable reformer who tried to protect Bengal's merchants and was driven into war by the Company's abuses; British writers of the time stressed his killing of the prisoners at Patna. Most agree that after him no Nawab of Bengal ruled on his own."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "East India Company letters and council minutes, Henry Vansittart's Narrative of the Transactions in Bengal (1766), and Ghulam Husain Khan's Persian history, the Siyar-ul-Mutakherin, written in the 1780s by a noble who knew the court."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories told in Bihar and Awadh about his flight and his last years."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was forced into war or overreached, and who was most to blame for the fighting of 1763."
+  }
+ ],
+ "related": [
+  "mir-jafar",
+  "shah-alam-ii",
+  "shuja-ud-daula"
+ ],
+ "sources": [
+  {
+   "title": "Mir Qasim (Banglapedia, the National Encyclopedia of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Mir_Qasim",
+   "unverified": true
+  },
+  {
+   "title": "Henry Vansittart, A Narrative of the Transactions in Bengal (1766)",
+   "url": "https://openlibrary.org/search?q=Narrative+of+the+Transactions+in+Bengal+Vansittart",
+   "unverified": true
+  },
+  {
+   "title": "P. J. Marshall, Bengal: The British Bridgehead, Eastern India 1740–1828 (Cambridge, 1987)",
+   "url": "https://openlibrary.org/search?q=Bengal+the+British+Bridgehead+Marshall",
+   "unverified": true
+  },
+  {
+   "title": "Mir Qasim (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mir_Qasim",
+   "unverified": true
+  }
+ ]
+}

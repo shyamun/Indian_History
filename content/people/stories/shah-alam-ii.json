@@ -1,0 +1,88 @@
+{
+ "id": "shah-alam-ii",
+ "name": "Shah Alam II",
+ "names": {
+  "hi": "शाह आलम द्वितीय",
+  "kn": "ಎರಡನೇ ಶಾ ಆಲಂ",
+  "ta": "இரண்டாம் ஷா ஆலம்",
+  "te": "రెండవ షా ఆలం",
+  "ml": "ഷാ ആലം രണ്ടാമൻ"
+ },
+ "tagline": "Mughal emperor for nearly half a century, 1759–1806, who granted the East India Company the diwani of Bengal and reigned at Delhi under Maratha and then British protection",
+ "life": "1728–1806",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "delhi",
+  "prayagraj",
+  "patna"
+ ],
+ "summary": "Shah Alam II, born Prince Ali Gauhar, fled Delhi as a young man and was proclaimed emperor in exile in 1759. He spent years looking for a kingdom in Bihar and Awadh, fought the East India Company at Buxar in 1764 and, in 1765, granted it the diwani of Bengal, Bihar and Orissa. With Maratha help he returned to Delhi in 1772, was blinded by a Rohilla chief in 1788, and from 1803 lived under British protection. He reigned longer than almost any Mughal, with less power than any before him.",
+ "story": [
+  {
+   "heading": "A prince on the run",
+   "when": "1728–1764",
+   "text": [
+    "He was born in 1728 into the [[dynasty:mughals|Mughal]] house, a son of the prince who became the emperor Alamgir II in 1754. At Delhi the real power lay with the minister Imad-ul-Mulk (Ghazi-ud-din), who kept the heir under watch. Ali Gauhar escaped and went east to find a kingdom of his own. In 1759 Imad-ul-Mulk had Alamgir II killed, and the prince proclaimed himself emperor as Shah Alam II. In 1761 the Afghan ruler Ahmad Shah Durrani, who had just crushed the Marathas at [[event:third-battle-of-panipat|Panipat]], recognised him as emperor before going home.",
+    "He tried to take Bihar, but the Company's troops drove him back, and in 1761 he came to terms with them; at Patna he was received by the new Nawab of Bengal, [[person:mir-qasim|Mir Qasim]]. He then lived under the protection of the Nawab of Awadh. In 1764 he joined Mir Qasim and Shuja-ud-daula against the Company, but at [[event:battle-of-buxar|Buxar]] his small force took little part, and within days of the defeat he wrote to the Company's commander."
+   ]
+  },
+  {
+   "heading": "The diwani and the road home",
+   "when": "1765–1772",
+   "text": [
+    "In August 1765, at Allahabad, he granted the Company the diwani of Bengal, Bihar and Orissa, the right to collect their land revenue, in return for 26 lakh rupees a year and the districts of Kora and Allahabad. British writers saw it as Clive's master stroke; many Indian historians see it as the moment a trading company became the government of Bengal. For the emperor it meant money and a court, but he lived at Allahabad almost as the Company's guest. In 1771, against British advice, he set out with the Marathas, and early in 1772 he entered Delhi, escorted by [[person:mahadji-shinde|Mahadji Shinde]]. Soon after, the Company stopped the yearly payment and handed Kora and Allahabad to Awadh."
+   ]
+  },
+  {
+   "heading": "The blind emperor",
+   "when": "1772–1806",
+   "text": [
+    "In Delhi he depended on whoever held the strongest army: his own general Mirza Najaf Khan until 1782, and from 1784 Mahadji, whom he named his regent. In 1788, while Mahadji was away, the Rohilla chief Ghulam Qadir, a grandson of Najib-ud-daula, seized the palace, searched it for treasure and blinded the emperor. Mahadji's troops retook Delhi that autumn, and Ghulam Qadir was caught and put to death.",
+    "Shah Alam reigned on, blind, and wrote poetry in Persian and Urdu under the pen name Aftab. In September 1803, in the second Anglo-Maratha war, the Company's General Lake defeated the Maratha army outside Delhi, and the emperor passed under British protection on a Company allowance. He died in Delhi in 1806 and was succeeded by his son Akbar II."
+   ]
+  }
+ ],
+ "legacy": [
+  "Even powerless, he mattered: the Company, the Marathas and others sought grants in his name to make their power lawful, long after he ruled little beyond Delhi."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The treaties of Allahabad and the grant of the diwani, East India Company records, Maratha letters, and Persian histories such as Ghulam Husain Khan's Siyar-ul-Mutakherin."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the grant of the diwani was a surrender or the best bargain an emperor without an army could make, and how much real choice he had at each turn. Most sources date his death to 1806, a few to 1805."
+  }
+ ],
+ "related": [
+  "mir-qasim",
+  "mahadji-shinde",
+  "shuja-ud-daula"
+ ],
+ "sources": [
+  {
+   "title": "Shah Alam II (Banglapedia, the National Encyclopedia of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Shah_Alam_II",
+   "unverified": true
+  },
+  {
+   "title": "William Dalrymple, The Anarchy: The Relentless Rise of the East India Company (Bloomsbury, 2019)",
+   "url": "https://openlibrary.org/search?q=The+Anarchy+Dalrymple",
+   "unverified": true
+  },
+  {
+   "title": "H. G. Keene, The Fall of the Moghul Empire of Hindustan (Project Gutenberg)",
+   "url": "https://gutenberg.org/cache/epub/1470/pg1470-images.html",
+   "unverified": true
+  },
+  {
+   "title": "Shah Alam II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shah_Alam_II",
+   "unverified": true
+  }
+ ]
+}

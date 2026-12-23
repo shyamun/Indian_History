@@ -1,0 +1,81 @@
+{
+ "id": "ibrahim-khan-gardi",
+ "name": "Ibrahim Khan Gardi",
+ "names": {
+  "hi": "इब्राहीम ख़ाँ गार्दी",
+  "kn": "ಇಬ್ರಾಹಿಂ ಖಾನ್ ಗಾರ್ದಿ",
+  "ta": "இப்ராகிம் கான் கார்டி",
+  "te": "ఇబ్రహీం ఖాన్ గార్దీ",
+  "ml": "ഇബ്രാഹിം ഖാൻ ഗാർദി"
+ },
+ "tagline": "Deccani soldier trained by the French who commanded the Maratha guns and infantry at Panipat in 1761",
+ "life": "died 1761",
+ "regions": [
+  "deccan",
+  "ganga"
+ ],
+ "places": [
+  "panipat",
+  "hyderabad",
+  "pune"
+ ],
+ "summary": "Ibrahim Khan Gardi was a Muslim soldier of the Deccan who learned European-style drill and gunnery with the French. He served the Nizam's state at Hyderabad and then joined the Maratha Peshwa. At the third battle of Panipat in 1761 his trained infantry and artillery did great damage to the Afghan side, but the Marathas lost, and he was captured and put to death. Little is known of his life before he became famous.",
+ "story": [
+  {
+   "heading": "A soldier of the new kind",
+   "when": "before 1760",
+   "text": [
+    "Almost nothing is recorded about his birth or family. 'Gardi' was the name given in the Deccan to soldiers trained and drilled in the European manner, with muskets and field guns. In the 1750s the French general Bussy commanded such troops in the service of the Nizam's family at Hyderabad, and Ibrahim Khan learned his trade there.",
+    "By 1760 he had left the Nizam's service for that of the [[dynasty:marathas|Maratha]] Peshwa, bringing a corps of trained infantry and gunners with him. Maratha accounts say his guns helped the Peshwa's army against the Nizam at Udgir in 1760."
+   ]
+  },
+  {
+   "heading": "Panipat",
+   "when": "1760–1761",
+   "text": [
+    "When [[person:sadashivrao-bhau|Sadashivrao Bhau]] led a great army north in 1760 to meet [[person:ahmad-shah-durrani|Ahmad Shah Durrani]], Ibrahim Khan's corps was at its core. Some Maratha chiefs preferred their old way of fighting, with fast cavalry that raided and avoided pitched battles. Bhau chose to rely on the trained infantry and guns.",
+    "On 14 January 1761 the starving Maratha army left its camp to attack. On the left, Ibrahim Khan's guns and musketeers struck the Rohilla troops and caused heavy losses. But by the afternoon the battle had turned, and the Maratha line broke. Read [[event:third-battle-of-panipat|the story of the battle]].",
+    "Ibrahim Khan was captured, badly wounded. Accounts of his last hours differ. Kashiraj Pandit, a secretary of Shuja-ud-Daula who was in the Afghan camp, wrote that he was brought before Ahmad Shah. All accounts agree that he was put to death soon after the battle."
+   ]
+  }
+ ],
+ "legacy": [
+  "His corps showed what European-style infantry and artillery could do in an Indian army, a lesson that Mahadji Shinde and others later took up. In Maharashtra he is remembered as a Muslim commander who stayed loyal to the Marathas to the end, and he appears in plays and films about Panipat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Persian account of the battle by Kashiraj Pandit, Maratha letters and chronicles, and Afghan and Mughal histories. None tells us much about his life before 1760."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his words to Ahmad Shah after his capture, and of how he died, vary between accounts and were told and retold later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Bhau was right to fight a pitched battle around the trained infantry, rather than the old Maratha way of mobile cavalry warfare."
+  }
+ ],
+ "related": [
+  "sadashivrao-bhau",
+  "ahmad-shah-durrani",
+  "vishwasrao"
+ ],
+ "sources": [
+  {
+   "title": "T. S. Shejwalkar, Panipat: 1761 (Deccan College, Pune, 1946)",
+   "url": "https://openlibrary.org/search?q=Panipat+1761+Shejwalkar",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, Fall of the Mughal Empire, vol. 2 (1934)",
+   "url": "https://openlibrary.org/search?q=Fall+of+the+Mughal+Empire+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Ibrahim Khan Gardi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_Khan_Gardi",
+   "unverified": true
+  }
+ ]
+}

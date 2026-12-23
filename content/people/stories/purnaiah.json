@@ -1,0 +1,85 @@
+{
+ "id": "purnaiah",
+ "name": "Purnaiah",
+ "names": {
+  "hi": "पूर्णैया",
+  "kn": "ಪೂರ್ಣಯ್ಯ",
+  "ta": "பூர்ணையா",
+  "te": "పూర్ణయ్య",
+  "ml": "പൂർണയ്യ"
+ },
+ "tagline": "Brahmin accountant who rose to run the finances of Hyder Ali and Tipu Sultan, then governed the restored Wodeyar state of Mysore as diwan",
+ "life": "c. 1746–1812",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "srirangapatna"
+ ],
+ "summary": "Purnaiah was a Madhva Brahmin from the Tamil country who began as a clerk and rose to manage the treasury of Hyder Ali and Tipu Sultan. After Tipu fell at Srirangapatna in 1799, the East India Company made him diwan of the smaller Mysore it handed back to the Wodeyar family. For about ten years he ran the state for the boy king Krishnaraja Wodeyar III. Some historians call him a gifted administrator; others say he helped bring about Tipu's fall.",
+ "story": [
+  {
+   "heading": "In Hyder's and Tipu's service",
+   "when": "c. 1746–1799",
+   "text": [
+    "According to most accounts he was born in 1746 at Tirukambur in the Tiruchirappalli country, into a Madhva Brahmin family; some writers give an earlier year. His father died when he was a boy. He worked as a clerk for merchants and then joined the accounts office at Srirangapatna under [[person:hyder-ali|Hyder Ali]], where his skill with figures brought him to the top of the treasury.",
+    "In December 1782 Hyder died in camp during the war with the Company, while his son Tipu was far away on the west coast. Accounts say Purnaiah and other officers kept the death secret and held the army together until Tipu arrived, so that the succession passed without a fight. Under [[person:tipu-sultan|Tipu Sultan]] he remained one of the chief ministers in charge of revenue and finance."
+   ]
+  },
+  {
+   "heading": "1799: loyal or not?",
+   "when": "1792–1799",
+   "text": [
+    "What he did in Tipu's last war is disputed. The Mysore historian Kirmani wrote that Purnaiah worked to ruin Tipu's state and that Tipu's son surrendered on his advice. Much later the historian Mohibbul Hasan argued that he turned against Tipu after the defeat of 1792, that letters he exchanged with the enemy were intercepted in 1797, and that he did little to slow the Company's advance in 1799.",
+    "Others point out that after the fall of Srirangapatna Purnaiah first proposed that Tipu's son Fateh Haidar be made ruler, which a traitor seeking reward would hardly do. British officers recorded that proposal. Read [[event:fall-of-srirangapatna|the story of the fall of Srirangapatna]]."
+   ]
+  },
+  {
+   "heading": "Diwan of Mysore",
+   "when": "1799–1812",
+   "text": [
+    "The Company chose instead to restore the [[dynasty:mysore|Wodeyar]] family. In June 1799 the five-year-old Krishnaraja Wodeyar III was placed on the throne, with Purnaiah as diwan, over the protests of the queen Lakshmi Ammanni. Mysore became a subsidiary ally: the Company controlled its defence and foreign affairs, and the state paid a yearly subsidy for Company troops.",
+    "For the next decade Purnaiah was the real ruler. He found the money for the subsidy, put down rebel chiefs and won warm praise from the Company's officials. He also built rest houses for travellers across the old Mysore country, still remembered as Purnaiah's chatras. Critics note that under Company pressure he cut back grants to temples and monasteries.",
+    "As the young raja came of age, the two quarrelled, and Purnaiah lost British support when he asked for the diwan's office to be made hereditary. He left office and died at his house in Srirangapatna on 27 March 1812."
+   ]
+  }
+ ],
+ "legacy": [
+  "He served three very different governments and kept the Mysore state solvent through the change from Tipu's rule to British protection. Whether that makes him a master survivor or a betrayer of Tipu is still argued."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company records and letters of Wellesley, Harris and the residents at Mysore; the Mysore state's own records; and Persian histories of Tipu's reign such as Kirmani's."
+  },
+  {
+   "label": "debated",
+   "text": "His loyalty to Tipu in 1797–1799, and the year of his birth."
+  }
+ ],
+ "related": [
+  "tipu-sultan",
+  "hyder-ali",
+  "richard-wellesley"
+ ],
+ "sources": [
+  {
+   "title": "Statesman survivor (Deccan Herald)",
+   "url": "https://www.deccanherald.com/content/135632/statesman-survivor.html"
+  },
+  {
+   "title": "The Master Survivor of Mysore (Open magazine)",
+   "url": "https://openthemagazine.com/columns/the-master-survivor-of-mysore"
+  },
+  {
+   "title": "Was Purnaiya the Brahman a traitor? (Notes on Indian History)",
+   "url": "https://notesonindianhistory.com/2019/03/was-purnaiya-brahman-traitor.html"
+  },
+  {
+   "title": "Mohibbul Hasan, History of Tipu Sultan (1951)",
+   "url": "https://openlibrary.org/search?q=History+of+Tipu+Sultan+Mohibbul+Hasan",
+   "unverified": true
+  }
+ ]
+}

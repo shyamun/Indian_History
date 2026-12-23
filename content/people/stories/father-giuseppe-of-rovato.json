@@ -1,0 +1,78 @@
+{
+ "id": "father-giuseppe-of-rovato",
+ "name": "Father Giuseppe of Rovato",
+ "names": {
+  "hi": "रोवातो के फ़ादर ज्युसेप्पे",
+  "kn": "ರೊವಾಟೊದ ಫಾದರ್ ಜುಸೆಪ್ಪೆ",
+  "ta": "ரொவாட்டோவின் ஃபாதர் ஜூசெப்பே",
+  "te": "రొవాటోకు చెందిన ఫాదర్ గియుసెప్పే",
+  "ml": "റൊവാത്തോയിലെ ഫാദർ ജൂസെപ്പെ"
+ },
+ "tagline": "Italian Capuchin priest whose eyewitness account of the Gorkha conquest of the Kathmandu valley is one of the few written at the time",
+ "life": "active 1760s",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Father Giuseppe was an Italian Capuchin friar, named after the town of Rovato in northern Italy, who served the Catholic mission in the Kathmandu valley in the 1760s. He saw the last years of the Newar kingdoms and their conquest by Prithvi Narayan Shah of Gorkha. His short account of Nepal, later published in English by the Asiatic Society in Calcutta, is one of the few written by an eyewitness. Very little is known about his own life.",
+ "story": [
+  {
+   "heading": "A mission in the valley",
+   "when": "1760s",
+   "text": [
+    "The Capuchins, an order of Italian friars, had worked in Tibet and Nepal since the early 1700s. By the middle of the century their main base in the region was in the Kathmandu valley, then divided between three Newar kingdoms ruled by kings of the [[dynasty:kings-of-nepal|Malla]] family: Kathmandu, Patan and Bhaktapur. Father Giuseppe lived there as a priest of the mission. We do not know for certain when he was born, when he arrived or when he died."
+   ]
+  },
+  {
+   "heading": "Witness to a conquest",
+   "when": "1767–1769",
+   "text": [
+    "He was in the valley during the final campaign of [[person:prithvi-narayan-shah|Prithvi Narayan Shah]]. He wrote that the Gorkha king, after failing to take Kirtipur by force, tried to starve the valley by holding the passes, and that people caught carrying salt or cotton were hanged. When Kirtipur surrendered, he said, the Gorkhas cut off the noses and lips of many of its men as a punishment. Nepali tradition remembers this too, though the numbers vary.",
+    "He described the quarrels among the Malla kings and their nobles, the Gorkha king's use of promises to divide them, and the fall of the valley's cities in 1768 and 1769, when [[person:jaya-prakash-malla|Jaya Prakash Malla]] lost his throne. He also praised the valley's buildings and water supply. Read [[event:gorkha-conquest-of-kathmandu|the story of the conquest]].",
+    "In 1769 the missionaries left the valley. According to mission records, a small group of Newar Christians went with them to Bettiah in Bihar."
+   ]
+  },
+  {
+   "heading": "The account",
+   "when": "published 1790",
+   "text": [
+    "His 'Account of the Kingdom of Nepal' was put into English through John Shore, a senior Company official, and printed in the second volume of the Asiatic Society's journal, Asiatick Researches, at Calcutta in 1790. It was one of the first descriptions of Nepal that British readers could see."
+   ]
+  }
+ ],
+ "legacy": [
+  "His few pages remain a key source for the end of the Malla kingdoms. Historians use them with care: the conquest destroyed his mission, and he wrote as a hostile witness to the Gorkha king."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own 'Account of the Kingdom of Nepal' in Asiatick Researches, and the records of the Capuchin mission."
+  },
+  {
+   "label": "debated",
+   "text": "How far his picture of Gorkha cruelty can be trusted, since he wrote as an opponent of the new kingdom; Nepali chronicles tell the same events from the Gorkha side."
+  }
+ ],
+ "related": [
+  "prithvi-narayan-shah",
+  "jaya-prakash-malla",
+  "ranajit-malla"
+ ],
+ "sources": [
+  {
+   "title": "Father Giuseppe, Account of the Kingdom of Nepal, Asiatic Researches vol. 2, pp. 307–322 (catalogue entry, Nepalica, Heidelberg Academy of Sciences)",
+   "url": "https://nepalica.hadw-bw.de/nepal/books/viewitem/493"
+  },
+  {
+   "title": "Bipin Adhikari, Giuseppe de Rovato on King Prithvi Narayan Shah (Spotlight Nepal, 2013)",
+   "url": "https://www.spotlightnepal.com/2013/01/14/giuseppe-de-rovato-on-king-prithvi-narayan-shah/"
+  },
+  {
+   "title": "Ludwig F. Stiller, The Rise of the House of Gorkha (1973)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+the+House+of+Gorkha+Stiller",
+   "unverified": true
+  }
+ ]
+}

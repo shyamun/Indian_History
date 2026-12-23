@@ -1,0 +1,89 @@
+{
+ "id": "mahadji-shinde",
+ "name": "Mahadji Shinde",
+ "names": {
+  "hi": "महादजी शिंदे",
+  "kn": "ಮಹಾದಜಿ ಶಿಂದೆ",
+  "ta": "மகாதாஜி ஷிண்டே",
+  "te": "మహద్జీ శిందే",
+  "ml": "മഹാദ്ജി ഷിൻഡെ"
+ },
+ "tagline": "Maratha chief who survived Panipat, rebuilt Maratha power in the north and became the real master of the Mughal court",
+ "life": "c. 1730–1794",
+ "regions": [
+  "ganga",
+  "central",
+  "deccan"
+ ],
+ "places": [
+  "ujjain",
+  "delhi",
+  "pune"
+ ],
+ "summary": "Mahadji Shinde (Scindia) was a younger son of a Maratha family from Malwa that served the Peshwas. He escaped badly wounded from the Maratha defeat at Panipat in 1761 and spent the next thirty years restoring Maratha power in northern India. He fought the English East India Company to a standstill, helped make the treaty of Salbai, and from 1784 controlled the Mughal emperor in Delhi. His army, trained by European officers, made him the strongest Indian ruler of his day.",
+ "story": [
+  {
+   "heading": "Panipat",
+   "when": "c. 1730–1761",
+   "text": [
+    "He was born around 1730, a son of Ranoji Shinde, a commander of the Peshwa [[dynasty:marathas|Maratha]] state who held lands around Ujjain. His elder brother Dattaji was killed by the Afghans near Delhi in 1760. At the [[event:third-battle-of-panipat|third battle of Panipat]] in January 1761 Mahadji escaped badly wounded, while his nephew Jankoji was captured and put to death. In the years that followed he became head of the family."
+   ]
+  },
+  {
+   "heading": "Return to the north",
+   "when": "1771–1784",
+   "text": [
+    "Under the young Peshwa Madhavrao I, Maratha armies went north again. In 1772 they brought the emperor [[person:shah-alam-ii|Shah Alam II]] back to Delhi, and Mahadji was one of their chief commanders. In the First Anglo-Maratha War he trapped a Company army from Bombay at Wadgaon in 1779 and forced it to sign a convention. He then acted as go-between with the Governor-General [[person:warren-hastings|Warren Hastings]], and the treaty of Salbai in 1782 brought peace between the Company and the Marathas.",
+    "In 1784 he secured from Shah Alam the office of regent of the empire for the Peshwa, with himself as deputy. From then on he controlled Delhi, Agra and the emperor's army."
+   ]
+  },
+  {
+   "heading": "Master of Delhi",
+   "when": "1784–1794",
+   "text": [
+    "His power was never safe. In 1787 the armies of Jaipur and Jodhpur forced him to retreat after a battle at Lalsot, and in 1788 the Rohilla chief Ghulam Qadir seized Delhi and blinded Shah Alam. Mahadji's forces retook the city, captured Ghulam Qadir and put him to death. He relied more and more on infantry and artillery trained by the Savoyard officer Benoît de Boigne, which won at Patan and Merta in 1790 and against the rival Holkar army at Lakheri in 1793.",
+    "Maratha writers remember him as the man who restored their power after Panipat. Others note that his wars with Rajputs and with fellow Maratha chiefs, and his rivalry with Nana Phadnavis at Pune, weakened the confederacy from within. He died near Pune in February 1794. His grand-nephew and heir, [[person:daulat-rao-scindia|Daulat Rao Scindia]], lost much of what he had built to the Company in 1803."
+   ]
+  }
+ ],
+ "legacy": [
+  "For about ten years he was the most powerful man in northern India, and his house, which later ruled from Gwalior, survived as a princely state until 1947."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Maratha state papers and letters from Pune, Persian newsletters from Delhi, and the records of the East India Company, including the treaty of Salbai."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his northern power strengthened the Maratha confederacy or, by setting him against Nana Phadnavis and the Holkars, helped divide it."
+  }
+ ],
+ "related": [
+  "shah-alam-ii",
+  "warren-hastings",
+  "daulat-rao-scindia"
+ ],
+ "sources": [
+  {
+   "title": "Mahadaji Shinde (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahadaji_Shinde",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (Cambridge, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Stewart+Gordon",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, Fall of the Mughal Empire, vols. 3–4",
+   "url": "https://openlibrary.org/search?q=Fall+of+the+Mughal+Empire+Jadunath+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "H. G. Keene, Madhava Rao Sindhia (Rulers of India, 1891)",
+   "url": "https://openlibrary.org/search?q=Madhava+Rao+Sindhia+Keene",
+   "unverified": true
+  }
+ ]
+}

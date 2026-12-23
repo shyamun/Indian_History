@@ -1,0 +1,90 @@
+{
+ "id": "ahmad-shah-durrani",
+ "name": "Ahmad Shah Durrani",
+ "names": {
+  "hi": "अहमदशाह दुर्रानी",
+  "kn": "ಅಹ್ಮದ್ ಶಾ ದುರಾನಿ",
+  "ta": "அகமது ஷா துரானி",
+  "te": "అహ్మద్ షా దురానీ",
+  "ml": "അഹ്മദ് ഷാ ദുറാനി"
+ },
+ "tagline": "Afghan commander of Nadir Shah who founded the Durrani kingdom, invaded northern India several times and defeated the Marathas at Panipat in 1761",
+ "life": "c. 1722–1772",
+ "regions": [
+  "northwest",
+  "ganga",
+  "iran"
+ ],
+ "places": [
+  "kandahar",
+  "lahore",
+  "panipat"
+ ],
+ "summary": "Ahmad Shah Abdali, later called Durrani, was an Afghan cavalry commander of Nadir Shah who was chosen king at Kandahar in 1747. He built a kingdom from Khorasan to the Indus and invaded northern India several times, taking the Punjab and Kashmir and sacking Delhi in 1757. In 1761 he defeated the Marathas at the third battle of Panipat, but he never ruled Delhi and lost the Punjab to the Sikhs. Afghans remember him as Ahmad Shah Baba, the father of the nation; in India he is remembered mostly as an invader.",
+ "story": [
+  {
+   "heading": "From Nadir's camp to a throne",
+   "when": "c. 1722–1748",
+   "text": [
+    "He was born about 1722, into the Sadozai clan of the Abdali Pashtuns; writers disagree whether this was at Herat or at Multan. As a young man he commanded Abdali horsemen in the army of [[person:nadir-shah|Nadir Shah]] of Iran, and he is said to have been with Nadir on the campaign that ended in the [[event:nadir-shah-sacks-delhi|sack of Delhi]] in 1739.",
+    "When Nadir was murdered in 1747, Afghan chiefs gathered near Kandahar and chose Ahmad as their king. He took the title Durr-i Durran, \"pearl of pearls\", and his tribe became known as the Durranis. With Nadir's treasure, including, by most accounts, the Koh-i-Noor diamond, he could pay an army. Like Nadir, he looked to the rich plains of India for more."
+   ]
+  },
+  {
+   "heading": "Invasions of India",
+   "when": "1748–1761",
+   "text": [
+    "He first crossed the Indus early in 1748 and took Lahore, but a Mughal army beat him near Sirhind and he withdrew. Later campaigns went better. The governors of the Punjab agreed to pay him, and by 1752 Lahore, Multan and Kashmir were his. In January 1757 he took Delhi and plundered Mathura and the pilgrim towns around it, then left his son Timur Shah to govern Lahore.",
+    "The Marathas drove Timur out in 1758 and reached Attock on the Indus. Ahmad Shah came back in 1759, killed the Maratha commander Dattaji Shinde near Delhi in January 1760, and won over the Rohilla chief [[person:najib-ud-daula|Najib-ud-daula]] and the Nawab of Awadh. At Panipat he cut the army of [[person:sadashivrao-bhau|Sadashivrao Bhau]] off from Delhi and besieged its camp for two months. On 14 January 1761 the starving Marathas attacked, and by the afternoon they were broken. The [[event:third-battle-of-panipat|third battle of Panipat]] was one of the bloodiest of the century."
+   ]
+  },
+  {
+   "heading": "A victory without a kingdom",
+   "when": "1761–1772",
+   "text": [
+    "He did not stay. His own losses were heavy and his men wanted to go home. In March 1761 he left Delhi, after recognising Shah Alam II as emperor and leaving Najib-ud-daula in charge. In 1762 he inflicted a terrible defeat on the Sikhs near Kup, remembered by Sikhs as the Vadda Ghallughara, the great massacre, and destroyed the Harmandir Sahib at Amritsar. Yet by 1765 the Sikh chiefs held Lahore and struck their own coins, and his later campaigns could not win it back.",
+    "He died in 1772 and was buried at Kandahar, the city he had rebuilt as his capital. His son Timur Shah succeeded him. He also wrote poetry in Pashto."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Afghanistan he is honoured as the founder of the state, and his tomb at Kandahar is still visited. In Indian memory, especially Maratha and Sikh memory, he is remembered for Panipat, the sack of Delhi and Mathura and the attacks on Amritsar.",
+  "His invasions weakened both the Mughals and the Marathas in the north, and helped open the way for the Sikh misls in the Punjab and for the East India Company in the east."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories written at his court and in Delhi, Maratha letters from the Panipat camp, the account of Kashiraj Pandit, who was in Shuja-ud-daula's camp at Panipat, and Sikh chronicles."
+  },
+  {
+   "label": "tradition",
+   "text": "Afghan tradition remembers him as Ahmad Shah Baba; Maratha ballads and bakhars and Sikh tradition tell the same wars as tragedy and resistance."
+  },
+  {
+   "label": "debated",
+   "text": "Where he was born, and whether his raids into India were mainly about plunder to pay his army or about a lasting claim to the Punjab."
+  }
+ ],
+ "related": [
+  "nadir-shah",
+  "sadashivrao-bhau",
+  "shuja-ud-daula"
+ ],
+ "sources": [
+  {
+   "title": "Ahmad Shah Durrani (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Ahmad-Shah-Durrani",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, Fall of the Mughal Empire, vol. 2 (1934)",
+   "url": "https://openlibrary.org/search?q=Fall+of+the+Mughal+Empire+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Ahmad Shah Durrani (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani",
+   "unverified": true
+  }
+ ]
+}

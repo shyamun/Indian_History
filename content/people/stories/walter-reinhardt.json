@@ -1,0 +1,87 @@
+{
+ "id": "walter-reinhardt",
+ "name": "Walter Reinhardt (Sumru)",
+ "names": {
+  "hi": "वाल्टर राइनहार्ट (समरू)",
+  "kn": "ವಾಲ್ಟರ್ ರೈನ್‌ಹಾರ್ಟ್ (ಸುಮ್ರು)",
+  "ta": "வால்டர் ரெய்ன்ஹார்ட் (சம்ரு)",
+  "te": "వాల్టర్ రీన్‌హార్ట్ (సుమ్రూ)",
+  "ml": "വാൾട്ടർ റെയ്ൻഹാർട്ട് (സുമ്രു)"
+ },
+ "tagline": "European soldier of fortune, known in India as Sumru, who led troops for Mir Qasim and later held lands at Sardhana",
+ "life": "c. 1720–1778",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "patna",
+  "agra",
+  "meerut"
+ ],
+ "summary": "Walter Reinhardt was a European mercenary, usually called German, who came to India as a soldier of the French and spent the rest of his life selling his services to Indian rulers. He helped train and lead part of Mir Qasim's new army in Bengal, and his men carried out the killing of English prisoners at Patna in 1763. After Buxar he served the Jat rulers of Bharatpur and the Mughal court, was given lands around Sardhana, and died at Agra in 1778. His wife, Begum Samru, ruled Sardhana after him for more than fifty years.",
+ "story": [
+  {
+   "heading": "An uncertain beginning",
+   "when": "c. 1720–1760",
+   "text": [
+    "Even his birth is uncertain. A church register in the Palatinate in Germany records a Walter Reinhardt born in 1723; other accounts say he came from Trier or Strasbourg. He served in French forces, where comrades are said to have nicknamed him 'le Sombre' for his dark looks; in India this became Sumru or Samru. Accounts say he reached India with the French East India Company in the 1750s and, after the English took the French settlement of Chandernagore in 1757, passed into Indian service."
+   ]
+  },
+  {
+   "heading": "Mir Qasim's officer",
+   "when": "1760–1764",
+   "text": [
+    "Under [[person:mir-qasim|Mir Qasim]], Nawab of Bengal, he helped drill the new infantry built up at Monghyr under the Armenian general Gurgin Khan. When war broke out with the East India Company in 1763, he commanded some of these troops. In October 1763, as the Nawab retreated, Sumru's men killed William Ellis and dozens of other English prisoners at Patna on Mir Qasim's orders. British writers remembered him above all for this, and a monument in the cemetery at Patna names him a renegade.",
+    "At [[event:battle-of-buxar|Buxar]] in October 1764 he led Mir Qasim's infantry on one flank of the allied army. After the defeat he left the ruined Nawab."
+   ]
+  },
+  {
+   "heading": "Bharatpur, Agra and Sardhana",
+   "when": "1765–1778",
+   "text": [
+    "He raised his own small brigade of infantry, cavalry and guns, with some European officers, and hired it out. He served the Jat rulers of Bharatpur, among them Jawahir Singh, and later the [[dynasty:mughals|Mughal]] court of [[person:shah-alam-ii|Shah Alam II]]. For a time he held the fort of Agra, where he helped repair the Jesuit church. In the 1770s lands around Sardhana, near Meerut, were granted to him to pay his troops, and he made Sardhana his base.",
+    "About 1767 he had taken as his wife or companion a young dancer of Delhi named Farzana, later known as Begum Samru. He died at Agra on 4 May 1778 and was buried in the old Catholic cemetery there, under an inscription in Portuguese."
+   ]
+  }
+ ],
+ "legacy": [
+  "Begum Samru took over his brigade and his lands, became a Catholic and ruled Sardhana until her death in 1836, when the Company took it over; the church she built there still stands. His life shows how much the armies of eighteenth-century India depended on hired soldiers, Indian and European."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "East India Company records of the war of 1763, his tomb at Agra, inscriptions at the Agra church, and Persian histories of the time."
+  },
+  {
+   "label": "tradition",
+   "text": "Accounts kept at Sardhana and in later biographies of Begum Samru, which tell of his early life and his years in French service."
+  },
+  {
+   "label": "debated",
+   "text": "Where and when he was born, and how far the killings at Patna were his own doing rather than the Nawab's."
+  }
+ ],
+ "related": [
+  "mir-qasim",
+  "shah-alam-ii",
+  "hector-munro"
+ ],
+ "sources": [
+  {
+   "title": "'Sumru' – Walter Reinhardt (Basilica of Our Lady of Graces, Sardhana)",
+   "url": "https://sardhanachurch.org/SumruWalterReinhardt.aspx",
+   "unverified": true
+  },
+  {
+   "title": "H. G. Keene, The Fall of the Moghul Empire of Hindustan (Project Gutenberg)",
+   "url": "https://gutenberg.org/cache/epub/1470/pg1470-images.html",
+   "unverified": true
+  },
+  {
+   "title": "Walter Reinhardt Sombre (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Walter_Reinhardt_Sombre",
+   "unverified": true
+  }
+ ]
+}

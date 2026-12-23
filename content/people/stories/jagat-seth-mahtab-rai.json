@@ -1,0 +1,79 @@
+{
+ "id": "jagat-seth-mahtab-rai",
+ "name": "Jagat Seth Mahtab Rai",
+ "names": {
+  "hi": "जगत सेठ महताब राय",
+  "kn": "ಜಗತ್ ಸೇಠ್ ಮಹತಾಬ್ ರಾಯ್",
+  "ta": "ஜகத் சேத் மஹ்தாப் ராய்",
+  "te": "జగత్ సేఠ్ మెహతాబ్ రాయ్",
+  "ml": "ജഗത് സേത്ത് മഹ്താബ് റായ്"
+ },
+ "tagline": "Head of the Jagat Seth banking house of Murshidabad, who helped plot the fall of Siraj-ud-daulah and was killed on Mir Qasim's orders",
+ "life": "died 1763",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "murshidabad",
+  "plassey"
+ ],
+ "summary": "Mahtab Rai (also called Mahtab Chand) led the house of Jagat Seth, the richest banking firm in eighteenth-century Bengal, from 1744. His house handled the government's revenue, ran the mint at Murshidabad and lent money to nawabs and European companies alike. In 1757 he and his cousin Swarup Chand joined the plot that brought down the Nawab Siraj-ud-daulah at Plassey. Six years later another nawab, Mir Qasim, had them both killed.",
+ "story": [
+  {
+   "heading": "The bankers of the world",
+   "when": "to 1756",
+   "text": [
+    "The family were Jain merchants from Marwar in Rajasthan. Manikchand moved with the revenue office of Bengal from Dhaka to Murshidabad in 1704 and became the chief financial adviser of the governor, Murshid Quli Khan. His nephew and adopted son Fatehchand received from the Mughal emperor in 1723 the title Jagat Seth, 'banker of the world'. The firm's bills of exchange (hundis) were honoured across India.",
+    "Fatehchand's grandson Mahtab Rai succeeded to the title in 1744, and his cousin Swarup Chand was given the title Maharaja. Under the Nawab Alivardi Khan the two cousins had great influence at court. They collected and moved the revenue, struck the coins and lent to the English, French and Dutch companies."
+   ]
+  },
+  {
+   "heading": "Plassey",
+   "when": "1756–1757",
+   "text": [
+    "Alivardi's grandson [[person:siraj-ud-daulah|Siraj-ud-daulah]] became nawab in 1756 and soon alienated the bankers. Accounts written after Plassey say he humiliated Mahtab Rai at court over a demand for money. The bankers also feared for their wealth in a province at war with the English.",
+    "In 1757 Mahtab Rai and Swarup Chand joined the plot of the nawab's commander [[person:mir-jafar|Mir Jafar]], the official Rai Durlabh and the merchant Amir Chand. William Watts, the Company's agent at Murshidabad, carried messages between them and [[person:robert-clive|Robert Clive]]. The bankers had the money and the contacts at court that the plot needed. On 23 June 1757, at [[event:battle-of-plassey|the battle of Plassey]], much of the nawab's army stood aside. Bengali writers later said that the bankers' money and the English sword together had overthrown the nawab; British writers stressed Clive's daring. Historians still argue how much each side used the other."
+   ]
+  },
+  {
+   "heading": "A bloody end",
+   "when": "1757–1763",
+   "text": [
+    "Under Mir Jafar the bankers were at the height of their power, and the new nawab depended on them. But his successor [[person:mir-qasim|Mir Qasim]] wanted to rule without either the Company or its allies at court. He pushed the Jagat Seths out, and when he went to war with the Company in 1763 he took Mahtab Rai and Swarup Chand with him as prisoners and had them put to death. Accounts differ on exactly how and where they died. The house never recovered its old power, and after the Company took the revenue of Bengal in 1765 it slowly faded."
+   ]
+  }
+ ],
+ "legacy": [
+  "His story shows how money as much as soldiers decided the fate of Bengal in the 1750s, and how a banker who helped make one nawab could be destroyed by the next."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "East India Company letters and records of the Plassey plot, Persian histories of Bengal such as the Siyar al-Mutakhkhirin, and modern studies of the firm based on them."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the bankers led the plot or were drawn into it by the Company, and the details of how Mahtab Rai was killed."
+  }
+ ],
+ "related": [
+  "siraj-ud-daulah",
+  "mir-jafar",
+  "mir-qasim"
+ ],
+ "sources": [
+  {
+   "title": "Jagat Sheth Family (Banglapedia, Sirajul Islam)",
+   "url": "https://en.banglapedia.org/index.php/Jagat_Sheth_Family"
+  },
+  {
+   "title": "Jagat Sheth (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Jagat_Sheth"
+  },
+  {
+   "title": "J. H. Little, House of Jagatseth (Calcutta Historical Society, reprinted 1967)",
+   "url": "https://openlibrary.org/search?q=House+of+Jagatseth",
+   "unverified": true
+  }
+ ]
+}

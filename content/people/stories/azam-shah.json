@@ -1,0 +1,85 @@
+{
+ "id": "azam-shah",
+ "name": "Azam Shah",
+ "names": {
+  "hi": "आज़म शाह",
+  "kn": "ಆಜಮ್ ಶಾ",
+  "ta": "ஆசம் ஷா",
+  "te": "ఆజం షా",
+  "ml": "ആസം ഷാ"
+ },
+ "tagline": "Aurangzeb's son who crowned himself emperor in 1707, freed the Maratha prince Shahu and died fighting his brother at Jajau",
+ "life": "1653–1707",
+ "regions": [
+  "deccan",
+  "ganga",
+  "west",
+  "east"
+ ],
+ "places": [
+  "ahmednagar",
+  "agra",
+  "dhaka"
+ ],
+ "summary": "Muhammad Azam Shah was a son of the emperor [[person:aurangzeb|Aurangzeb]] and spent most of his life as a governor and general. When his father died at Ahmadnagar in 1707, he was the son nearest the camp and proclaimed himself emperor. Within three months he was dead, killed with two of his sons in battle against his elder brother. His short claim is remembered mostly for one act: he released Shahu, the Maratha heir.",
+ "story": [
+  {
+   "heading": "A prince in his father's wars",
+   "when": "1653–1706",
+   "text": [
+    "He was born at Burhanpur in 1653. His mother was Dilras Banu Begum, Aurangzeb's first wife, who came from a family of Iranian nobles. The domed tomb at Aurangabad known as the Bibi ka Maqbara, built in her memory and modelled on the Taj Mahal, was raised by Azam during his father's reign.",
+    "Like other [[dynasty:mughals|Mughal]] princes, he was given provinces and armies to command. He governed Bengal for a short time around 1678–79, and in Dhaka he began the fort now called Lalbagh, which was never finished. He fought in his father's long wars in the Deccan and was governor of Gujarat from 1701 to 1706. In 1706 Aurangzeb, aware of the rivalry between his sons, sent him to Malwa and kept him away from his brothers."
+   ]
+  },
+  {
+   "heading": "Emperor for three months",
+   "when": "March – June 1707",
+   "text": [
+    "Aurangzeb died on 3 March 1707. Azam returned to the camp at Ahmadnagar and was proclaimed emperor there. Read [[event:death-of-aurangzeb|the death of Aurangzeb and the war that followed]]. He then marched north to take Agra and its treasury.",
+    "Before leaving the Deccan he released Shahu, Sambhaji's son, who had been a Mughal prisoner since he was a child in 1689. Most accounts say that he hoped Shahu would divide the Marathas. In part he did, but [[person:shahu|Shahu]] soon won over most Maratha commanders and was crowned at Satara in 1708.",
+    "Meanwhile his elder brother Muazzam had crowned himself near Lahore as [[person:bahadur-shah-i|Bahadur Shah]], and Muazzam's son already held Agra. The armies met at Jajau, near Agra, in June 1707. Azam was killed in the fighting, and so were two of his sons; one of them, Bidar Bakht, had been a respected commander. Azam was buried at Khuldabad, near his father's grave."
+   ]
+  }
+ ],
+ "legacy": [
+  "His release of Shahu set in motion the rise of the Peshwas, which reshaped the Maratha state and much of eighteenth-century India.",
+  "The Bibi ka Maqbara at Aurangabad, built under him for his mother, is one of the best-known Mughal tombs of the Deccan."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Mughal court histories such as the Maasir-i-Alamgiri, Khafi Khan's Muntakhab al-Lubab and Bhimsen's memoir, the letters of Aurangzeb, and Maratha papers on Shahu's release."
+  },
+  {
+   "label": "debated",
+   "text": "His character. Later Mughal writers, who wrote after his brother had won, often describe him as brave but proud and quick to quarrel with the nobles he needed; how fair that picture is, and whether he could have won at Jajau, is open to argument."
+  }
+ ],
+ "related": [
+  "aurangzeb",
+  "bahadur-shah-i",
+  "shahu"
+ ],
+ "sources": [
+  {
+   "title": "Muhammad Azam Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Azam_Shah",
+   "unverified": true
+  },
+  {
+   "title": "Battle of Jajau (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Jajau",
+   "unverified": true
+  },
+  {
+   "title": "William Irvine, Later Mughals, vol. 1 (1922)",
+   "url": "https://openlibrary.org/search?q=Later+Mughals+Irvine",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Parties and Politics at the Mughal Court, 1707–1740",
+   "url": "https://openlibrary.org/search?q=Parties+and+Politics+at+the+Mughal+Court+Satish+Chandra",
+   "unverified": true
+  }
+ ]
+}

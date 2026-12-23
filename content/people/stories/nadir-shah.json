@@ -1,0 +1,91 @@
+{
+ "id": "nadir-shah",
+ "name": "Nadir Shah",
+ "names": {
+  "hi": "नादिरशाह",
+  "kn": "ನಾದಿರ್ ಶಾ",
+  "ta": "நாதிர் ஷா",
+  "te": "నాదిర్ షా",
+  "ml": "നാദിർ ഷാ"
+ },
+ "tagline": "Afshar soldier who made himself shah of Iran and in 1739 sacked Delhi, carrying off the Peacock Throne and the Koh-i-Noor",
+ "life": "1688–1747",
+ "regions": [
+  "iran",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "kandahar",
+  "lahore"
+ ],
+ "summary": "Nadir Shah was born in 1688 into the Afshar tribe of Khorasan in northeastern Iran. He rose by driving Afghan rebels out of Iran and had himself crowned shah in 1736. In 1738–39 he marched through Kabul and Lahore, crushed the Mughal army at Karnal and entered Delhi, where he ordered a massacre and emptied the imperial treasury. He went home with the empire's lands west of the Indus, and was murdered by his own officers in 1747.",
+ "story": [
+  {
+   "heading": "From soldier to shah",
+   "when": "1688–1736",
+   "text": [
+    "He was born Nadr Qoli in 1688, in a family of the Afshar, a Turkic tribe of Khorasan. In 1722 Afghan rebels from Kandahar captured Isfahan and brought down the Safavid kings. Nadir made his name as a commander for the Safavid prince Tahmasp, and by 1729 he had driven the Afghans out.",
+    "He then fought the Ottomans and the Russians and won back lost provinces. In 1732 he deposed Tahmasp and ruled as regent for the prince's infant son. In 1736 he had an assembly of notables choose him as shah. He needed money to pay his large, experienced army."
+   ]
+  },
+  {
+   "heading": "Delhi, 1739",
+   "when": "1738–1739",
+   "text": [
+    "In March 1738 he took Kandahar. He then complained that the Mughals sheltered Afghan fugitives in Kabul and ignored his envoys. Whether this was a real grievance or a pretext, historians still discuss. He took Kabul, forced the Khyber Pass and reached Lahore in January 1739.",
+    "On 24 February 1739 he defeated the much larger army of the emperor [[person:muhammad-shah|Muhammad Shah]] at Karnal, north of Delhi. Talks followed, and the two rulers entered Delhi together in March. When a rumour of Nadir's death led to attacks on his soldiers, he ordered a massacre on 22 March. Estimates of the dead range from about 20,000 to more than twice that; no count was made. Read [[event:nadir-shah-sacks-delhi|the story of the sack of Delhi]].",
+    "For two months his officers collected the wealth of the city, including the Peacock Throne and the Koh-i-Noor diamond. In May he crowned Muhammad Shah again, took all Mughal lands west of the Indus, and marched home. He never came back."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1739–1747",
+   "text": [
+    "The plunder let him excuse Iran from taxes for three years. He then campaigned in Central Asia, against Bukhara and Khiva, and again against the Ottomans. He proposed that Iran's Shia faith be accepted as a fifth school of Sunni law, but the Ottomans did not agree.",
+    "His later rule was harsh. Taxes rose and revolts spread. He had his son Reza Qoli blinded, accusing him of a plot against his life. In 1747 officers in his own camp in Khorasan killed him. One of his Afghan commanders, [[person:ahmad-shah-durrani|Ahmad Shah Abdali]], then founded a kingdom at Kandahar and led armies into India in his turn."
+   ]
+  }
+ ],
+ "legacy": [
+  "The sack of Delhi showed that the [[dynasty:mughals|Mughal]] emperor could not defend his own capital, and opened the road for Afghan invasions. In Indian languages 'Nadir Shahi' came to mean sudden, ruthless violence.",
+  "In Iran he is remembered differently, as the soldier who saved the country from foreign occupation, though also as a cruel ruler in his last years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian accounts written in Delhi, above all by Anand Ram Mukhlis, who lived through the massacre; the court history of Nadir's reign by his secretary Mirza Mahdi Khan Astarabadi; letters of Maratha agents in Delhi; and coins struck in his name at the Delhi mint."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the invasion was planned as a raid for treasure from the start; how many died in Delhi; and how much the Mughal nobles who negotiated with him were to blame."
+  }
+ ],
+ "related": [
+  "muhammad-shah",
+  "ahmad-shah-durrani",
+  "anand-ram-mukhlis"
+ ],
+ "sources": [
+  {
+   "title": "Nader Shah Afshar (1688–1747), Encyclopedia of Modern Asia via Encyclopedia.com",
+   "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nader-shah-afshar-1688-1747"
+  },
+  {
+   "title": "Michael Axworthy, The Sword of Persia: Nader Shah, from Tribal Warrior to Conquering Tyrant (2006)",
+   "url": "https://openlibrary.org/search?q=The+Sword+of+Persia+Axworthy",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, Nadir Shah in India (1925)",
+   "url": "https://openlibrary.org/search?q=Nadir+Shah+in+India+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Nader Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nader_Shah",
+   "unverified": true
+  }
+ ]
+}

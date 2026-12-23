@@ -1,0 +1,89 @@
+{
+ "id": "baji-rao-ii",
+ "name": "Baji Rao II",
+ "names": {
+  "hi": "बाजीराव द्वितीय",
+  "kn": "ಎರಡನೇ ಬಾಜಿರಾವ್",
+  "ta": "இரண்டாம் பாஜிராவ்",
+  "te": "రెండవ బాజీరావు",
+  "ml": "ബാജിറാവു രണ്ടാമൻ"
+ },
+ "tagline": "The last Peshwa, who accepted British protection in 1802, rose against it in 1817 and ended his life as a pensioner at Bithur",
+ "life": "1775–1851",
+ "regions": [
+  "deccan",
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "pune",
+  "kanpur"
+ ],
+ "summary": "Baji Rao II, son of Raghunathrao, became Peshwa of the Maratha state at Pune in 1796 amid bitter court rivalries. Driven out of Pune by Yashwant Rao Holkar in 1802, he signed the Treaty of Bassein and returned under the protection of East India Company troops. In 1817 he tried to throw off that control, lost a short war and surrendered in 1818. The office of Peshwa was abolished, and he spent his last thirty-three years on a pension at Bithur near Kanpur.",
+ "story": [
+  {
+   "heading": "A Peshwa amid rivals",
+   "when": "1775–1802",
+   "text": [
+    "He was born in 1775, the son of Raghunathrao (Raghoba), who had fought the Peshwa's ministers for power and sought British help in the 1770s. Under the regency of Nana Phadnavis, Baji Rao grew up in confinement. When the young Peshwa Sawai Madhavrao died after a fall in 1795, the chiefs and ministers of the [[dynasty:marathas|Maratha]] state argued over who should succeed. After much manoeuvring, Baji Rao was installed as Peshwa in December 1796.",
+    "He leaned on Daulat Rao Scindia, whose army dominated Pune. After Nana died in 1800, Scindia and Yashwant Rao Holkar fought for control of Pune and of the Peshwa. In 1801 Baji Rao had Holkar's brother Vithoji put to death. In October 1802 Holkar defeated the armies of the Peshwa and Scindia near Pune, and Baji Rao fled to the coast."
+   ]
+  },
+  {
+   "heading": "Under the Company's protection",
+   "when": "1802–1817",
+   "text": [
+    "At Bassein, on the last day of 1802, he signed a treaty with the Company. He accepted a force of Company troops, paid for with his own lands, and gave up an independent foreign policy, in return for being restored at Pune. Company troops under [[person:arthur-wellesley|Arthur Wellesley]] brought him back in May 1803. Scindia and the Bhonsle of Nagpur saw the treaty as a surrender of Maratha independence and went to war with the Company, and lost.",
+    "For fourteen years he ruled at Pune under the eye of the British resident, from 1811 [[person:mountstuart-elphinstone|Mountstuart Elphinstone]]. In 1815 Gangadhar Shastri, an envoy of the Gaekwad of Baroda, was murdered at Pandharpur. Elphinstone blamed the Peshwa's favourite, Trimbakji Dengle, and forced Baji Rao to hand him over. In June 1817 the Treaty of Poona made him give up his claim to lead the Maratha chiefs and cede more land."
+   ]
+  },
+  {
+   "heading": "The last war and Bithur",
+   "when": "1817–1851",
+   "text": [
+    "He began quietly to gather an army. On 5 November 1817 his troops attacked the Company's force at Khadki, outside Pune, and failed; within days the Company held the city. For months he moved across the Deccan, pursued by Company columns. On 1 January 1818 his army could not overcome a small Company force, largely of Mahar soldiers, at Koregaon, a battle that Dalit communities commemorate every year. In February his best general, Bapu Gokhale, was killed at Ashti, and on 3 June 1818 Baji Rao surrendered to John Malcolm. Read [[event:end-of-the-maratha-wars|the story of the end of the Maratha wars]].",
+    "The Company gave him a pension of eight lakh rupees a year and sent him to Bithur, on the Ganga near Kanpur. There he adopted Nana Sahib as his heir. When Baji Rao died in January 1851, the Company refused to continue the pension, a grievance that helped make Kanpur a centre of the revolt of 1857."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the Peshwa under whom Pune lost its independence, and his household at Bithur linked the fall of the Peshwas to the revolt of 1857."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Peshwas' own records kept in Pune, the treaties of Bassein and Poona, the letters of Elphinstone and other Company officers, and James Grant Duff's History of the Mahrattas (1826), written by a Company officer."
+  },
+  {
+   "label": "debated",
+   "text": "Company writers such as Grant Duff portrayed him as weak and treacherous; other historians see a prince trapped by the Treaty of Bassein, with little room to act, whose rising in 1817 was a last attempt to win back his state."
+  }
+ ],
+ "related": [
+  "mountstuart-elphinstone",
+  "nana-sahib",
+  "daulat-rao-scindia"
+ ],
+ "sources": [
+  {
+   "title": "Baji Rao II (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Baji-Rao-II",
+   "unverified": true
+  },
+  {
+   "title": "Baji Rao II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Baji_Rao_II",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (Cambridge, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Gordon",
+   "unverified": true
+  },
+  {
+   "title": "James Grant Duff, A History of the Mahrattas (1826)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Mahrattas+Grant+Duff",
+   "unverified": true
+  }
+ ]
+}

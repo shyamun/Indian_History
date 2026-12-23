@@ -1,0 +1,83 @@
+{
+ "id": "shuja-ud-daula",
+ "name": "Shuja-ud-daula",
+ "names": {
+  "hi": "शुजाउद्दौला",
+  "kn": "ಶುಜಾ-ಉದ್-ದೌಲ",
+  "ta": "சுஜா-உத்-தௌலா",
+  "te": "షుజా-ఉద్-దౌలా",
+  "ml": "ഷുജാഉദ്ദൗള"
+ },
+ "tagline": "Nawab of Awadh and wazir of the Mughal empire who sided with the Afghans at Panipat, fought the Company at Buxar and then became its ally",
+ "life": "1732–1775",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "faizabad",
+  "buxar",
+  "prayagraj"
+ ],
+ "summary": "Shuja-ud-daula ruled Awadh from 1754 to 1775 and was also wazir, chief minister, of the Mughal empire. He joined Ahmad Shah Durrani against the Marathas at Panipat in 1761, and in 1764 led the main allied army against the East India Company at Buxar. After his defeat the Company gave him back Awadh as its ally, and with Company troops he conquered Rohilkhand in 1774. He made Faizabad his capital and is buried there.",
+ "story": [
+  {
+   "heading": "Heir of Awadh",
+   "when": "1732–1761",
+   "text": [
+    "He was born in Delhi on 19 January 1732, the son of Safdar Jang, Nawab of Awadh and a leading noble of the Mughal court, and through his mother a grandson of Saadat Khan, who founded the [[dynasty:nawabs-and-nizams|nawabs]] of Awadh. He succeeded his father in October 1754.",
+    "In 1760, as Ahmad Shah Durrani and the Marathas faced each other near Delhi, the Rohilla chief Najib Khan persuaded Shuja to join the Afghan side. Peace talks went on through his camp during the siege at Panipat; Kashiraj Pandit, a Deccani brahmin in his service, was one of the go-betweens and later wrote an account of the battle. He returned to Awadh stronger after the [[event:third-battle-of-panipat|third battle of Panipat]]."
+   ]
+  },
+  {
+   "heading": "Buxar",
+   "when": "1762–1765",
+   "text": [
+    "The exiled emperor [[person:shah-alam-ii|Shah Alam II]] made him wazir of the empire. In 1763 Mir Qasim, driven out of Bengal by the Company, came to them for help. The three agreed to fight the Company together, though each wanted something different: Mir Qasim wanted Bengal back, Shuja wanted Bihar and wealth, and the emperor wanted an army and a share of Bengal's revenue.",
+    "On 22 October 1764, at the [[event:battle-of-buxar|battle of Buxar]], Shuja's troops, with Afghan and Rohilla cavalry, made the main attacks, but Major Hector Munro's smaller army won. Shuja fought on, lost his forts at Chunar and Allahabad, and after another defeat near Kora in May 1765 he surrendered. By the treaty made at Allahabad in August 1765 he got Awadh back, paid the Company 50 lakh rupees and became its ally. A British Resident now lived at his court."
+   ]
+  },
+  {
+   "heading": "Faizabad and Rohilkhand",
+   "when": "1765–1775",
+   "text": [
+    "Shuja made Faizabad his capital and rebuilt his army. In 1773 the governor-general [[person:warren-hastings|Warren Hastings]] agreed to sell him Kora and Allahabad, which Shah Alam had left when he went to Delhi with the Marathas, and to lend him a Company brigade in return for payment.",
+    "With that brigade Shuja invaded Rohilkhand in 1774. On 23 April, at Miranpur Katra, the Rohilla leader Hafiz Rahmat Khan was killed, and Rohilkhand was annexed to Awadh; one Rohilla chief, Faizullah Khan, kept a small state at Rampur. In London the war later became one of the charges brought against Hastings at his impeachment. Shuja died at Faizabad on 26 January 1775, and his son Asaf-ud-daula succeeded him and moved the capital to Lucknow."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign set the pattern for Awadh for eighty years: a rich and cultured court that depended more and more on the Company, until the British annexed the state in 1856.",
+  "His tomb, the Gulab Bari, still stands in Faizabad."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian chronicles of Awadh and Delhi, the account of Kashiraj Pandit, Company records and treaties, and the papers of Hastings's impeachment."
+  },
+  {
+   "label": "debated",
+   "text": "Historians differ over whether he was a skilled ruler who kept Awadh strong between the Marathas, Afghans and British, or a ruler whose alliance with the Company tied his state to it for good. The Rohilla war is judged very differently in British, Awadh and Rohilla accounts."
+  }
+ ],
+ "related": [
+  "shah-alam-ii",
+  "mir-qasim",
+  "warren-hastings"
+ ],
+ "sources": [
+  {
+   "title": "Shuja-ud-Daula (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shuja-ud-Daula"
+  },
+  {
+   "title": "Richard B. Barnett, North India Between Empires: Awadh, the Mughals, and the British, 1720–1801 (University of California Press, 1980)",
+   "url": "https://openlibrary.org/search?q=North+India+Between+Empires+Barnett",
+   "unverified": true
+  },
+  {
+   "title": "First Rohilla War (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/First_Rohilla_War"
+  }
+ ]
+}
