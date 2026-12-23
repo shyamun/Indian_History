@@ -1,10 +1,10 @@
 # Pending work: read this first
 
 Hand-off for the next person or Claude session continuing Itihāsa.
-Last updated: 21 December 2026. Working branch: `v0.4-people-and-dynasties`. [Pull request #8](https://github.com/shyamun/Indian_History/pull/8) (People, Dynasties & groups, history to 2026) and [pull request #9](https://github.com/shyamun/Indian_History/pull/9) (pictures) are merged into `main`. Later commits on the branch (ten life stories, translations, source checks) are not in `main` yet; they need a new pull request.
-**Two sessions are working on this branch (23 December 2026, 19:30 UTC). Who has what:**
-- Session A: chapters 13, 12 and 10 are finished in all six languages. Next: **chapter 9** life stories, then chapter 8, working backwards.
-- Session B: chapter 11 is finished in all six languages (its last commit says so). Change this line when you take something new.
+Last updated: 23 December 2026. Working branch: `v0.4-people-and-dynasties`. [Pull request #8](https://github.com/shyamun/Indian_History/pull/8) (People, Dynasties & groups, history to 2026) and [pull request #9](https://github.com/shyamun/Indian_History/pull/9) (pictures) are merged into `main`. Later commits on the branch (173 life stories in six languages, source checks, the sources drawer) are not in `main` yet; they need a new pull request.
+**Two sessions are working on this branch (23 December 2026, 19:50 UTC). Who has what:**
+- Session A: chapters 13, 12 and 10 are finished in all six languages. Next: **chapter 9** life stories (The long 18th century, 1707–1817), then chapter 7.
+- Session B: chapter 11 is finished in all six languages. Now writing **chapter 8** (The Mughals and their rivals, 1526–1706): life stories for the 34 people named on its event pages who have none yet, first in English, then in the other five languages. After that: chapter 6.
 - Fetch before starting a batch, push the claim before writing, and change this list when a chapter is finished or handed over. Twice today both sessions wrote the same files (30 translations, 12 stories).
 
 Finished work is not listed as a to-do here; its history is in [Changes.md](Changes.md). When something below is done, delete it from section 4 and say so in Changes.md. Write new pending work into section 4.
@@ -23,13 +23,13 @@ Still true from before: India-centric everywhere; "Draft, not verified" banner; 
 | Branch | What it holds | State |
 |---|---|---|
 | `main` | Everything up to v0.4: freedom struggle (#7), People and Dynasties & groups tabs, chapter 13 and the 2026 events (#8), pictures (#9); live on GitHub Pages | merged |
-| `v0.4-people-and-dynasties` | All of the above, plus 7 later commits: ten life stories (Narasimha Rao, Sanjay Gandhi, Nawaz Sharif, Bhaskaravarman, Malik Kafur, Banabhatta, Rudradaman I, Bimbisara, Bindusara, Begum Hazrat Mahal) in six languages, two spelling fixes, ten sources checked | **ahead of `main`: open a new pull request and merge** |
+| `v0.4-people-and-dynasties` | All of the above, plus later commits: the life stories written since 21 December (every public figure named in chapters 13, 12, 11 and 10, and ten earlier ones) with their translations, spelling fixes, sources checked, the sources drawer | **ahead of `main`: open a new pull request and merge** |
 
 Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged and can be deleted. No pull request is open.
 
 Done on `v0.4-people-and-dynasties`:
 
-- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page; 633 have a real picture (21 December 2026), the rest a drawn symbol. 332 have complete life stories (`content/people/stories/`, 23 December 2026; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **People tab** (`#/people`, `#/person/<id>`): 1,015 people, each with a page; 632 have a real picture (23 December 2026), the rest a drawn symbol. 332 have complete life stories (`content/people/stories/`, 23 December 2026; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 76 pages (52 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
 - **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **36 new event pages** from Naxalbari (1967) to December 2026, most of them 2,000–2,700 words, in all six languages.
 - `tools/check_content.py`: 0 errors, 220 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
@@ -79,7 +79,7 @@ Checked 20 December 2026. Chapter 13 runs to December 2026, and the 36 new event
 - [ ] **Event pages a little under the 2,000-word guide:** Doklam (2017) and Pulwama and Balakot (2019).
 
 ### 3. More complete life stories (332 of 1,015, 23 December 2026)
-Being written chapter by chapter from the last one backwards. Done: every public figure named in chapters 13, 12, 11 and 10 (163 stories on 22–23 December, all in six languages; 332 life stories in all). Next: chapter 9 (Session A), then chapters 8, 7 and so on. Still without a story from earlier chapters, because chapters, events and dynasty pages name them often: Minhaj-us-Siraj, Megasthenes, Mir Jafar, Devapala, Govinda III, Jayapala, Nagabhata II, Mahinda V, Varahamihira, Brahmagupta, Shilabhadra, Yijing. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened). The new stories have no picture yet unless the person already had one. Left out of chapter 10 because too little is known: Tatyasaheb Bhide and Usman Sheikh.
+Being written chapter by chapter from the last one backwards. Done: every public figure named in chapters 13, 12, 11 and 10 (163 stories on 22–23 December, all in six languages; 332 life stories in all). Next: chapter 9 (Session A, 40 people without a story) and chapter 8 (Session B, 34 people), then chapters 7 (28), 6 (20), 5 (27), 4 (21), 3 (29), 2 (32), 1 (18) and 0 (29). Still without a story from earlier chapters, because chapters, events and dynasty pages name them often: Minhaj-us-Siraj, Megasthenes, Mir Jafar, Devapala, Govinda III, Jayapala, Nagabhata II, Mahinda V, Varahamihira, Brahmagupta, Shilabhadra, Yijing. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened). The new stories have no picture yet unless the person already had one. Left out of chapter 10 because too little is known: Tatyasaheb Bhide and Usman Sheikh.
 - [ ] **Small points found while writing the new stories (not yet changed):**
   - Kerala 2026: the app says the UDF won 98 seats (`state-elections-2026`, `pinarayi-vijayan`); news reports give 97, 98 or 102. Check the Election Commission result before changing.
   - Role lines taken from event pages read like spans of office but are lifetimes: Tajuddin Ahmad "prime minister of the provisional government, 1925–1975" (`bangladesh-liberation-war`), Velupillai Prabhakaran "leader of the LTTE, 1954–2009" (`sri-lankan-civil-war`); Tshering Tobgay's role should add "and since 2024" (`doklam`).
