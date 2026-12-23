@@ -29,7 +29,7 @@ Older branches (`mvp-v0.1`, `v0.2-*`, `v0.3-freedom-struggle`) are all merged an
 
 Done on `v0.4-people-and-dynasties`:
 
-- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page; 633 have a real picture (21 December 2026), the rest a drawn symbol. 169 have complete life stories (`content/people/stories/`; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
+- **People tab** (`#/people`, `#/person/<id>`): 1,016 people, each with a page; 633 have a real picture (21 December 2026), the rest a drawn symbol. 299 have complete life stories (`content/people/stories/`, 23 December 2026; 96 before 19 December), the 201 freedom fighters have short lives from the freedom collection, and the rest gather what the chapters, events and dynasty pages say about them. Names in chapters, events, freedom pages and dynasty pages link to these pages in all six languages.
 - **Dynasties & groups tab** (`#/dynasties`, `#/dynasty/<id>`): 76 pages (52 dynasties, 24 groups), linked from the map, the panel, the timeline, person pages and search.
 - **Chapter 13 "Our own time" (2009–2026)**, 5 story pages; chapter 12 now ends in 2008. **36 new event pages** from Naxalbari (1967) to December 2026, most of them 2,000–2,700 words, in all six languages.
 - `tools/check_content.py`: 0 errors, 220 warnings (mostly unverified sources and some short older chapter pages). `tools/check_links.py` (new) lists and checks every source.
@@ -75,11 +75,19 @@ Tested on 20 December 2026 in headless Chrome (see Changes.md): phone layout in 
 
 ### 2. History up to December 2026: gaps
 Checked 20 December 2026. Chapter 13 runs to December 2026, and the 36 new event pages reach 2026. The gaps:
-- [ ] **Present-day people with a page but no life story:** 160 people active since 1940 still have only a short page (life stories for 21 of them were written on 20 and 21 December 2026). Next, because the texts name them most: M. G. Ramachandran, Pushpa Kamal Dahal, Velupillai Prabhakaran, Yahya Khan, J. R. Jayewardene, Lord Mountbatten.
+- [ ] **Present-day people with a page but no life story:** every public figure named in chapters 12 and 13 now has one (22–23 December 2026). Four left out on purpose because they are private people or too little is known: Syed Adil Hussain Shah, Nyima Tenzin, Bilkis Dadi and Kalpana Kalahasti (chapter 13), and J. Radhakrishnan (chapter 12).
 - [ ] **Event pages a little under the 2,000-word guide:** Doklam (2017) and Pulwama and Balakot (2019).
 
-### 3. More complete life stories (169 of 1,016)
-The next ones, chosen because chapters, events and dynasty pages name them often: Minhaj-us-Siraj, Megasthenes, Mir Jafar, Devapala, Govinda III, Zorawar Singh, Jayapala, Nagabhata II, Mahinda V, Varahamihira, Brahmagupta, Shilabhadra, Yijing. 154 of the 169 life stories have a picture; the 15 without are listed in section 4.4. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened).
+### 3. More complete life stories (299 of 1,016, 23 December 2026)
+Being written chapter by chapter from the last one backwards. Done: every public figure named in chapters 13, 12 and 11 (130 stories on 22–23 December, in all six languages except the chapter 11 Malayalam, Telugu and Tamil, which Session B is writing). Next: chapter 10 (Session A), then chapters 9, 8 and so on. Still without a story from earlier chapters, because chapters, events and dynasty pages name them often: Minhaj-us-Siraj, Megasthenes, Mir Jafar, Devapala, Govinda III, Jayapala, Nagabhata II, Mahinda V, Varahamihira, Brahmagupta, Shilabhadra, Yijing. Each story says how we know, keeps to what sources support, and gives sources (marked `unverified` until opened). The new stories have no picture yet unless the person already had one.
+- [ ] **Small points found while writing the new stories (not yet changed):**
+  - Kerala 2026: the app says the UDF won 98 seats (`state-elections-2026`, `pinarayi-vijayan`); news reports give 97, 98 or 102. Check the Election Commission result before changing.
+  - Role lines taken from event pages read like spans of office but are lifetimes: Tajuddin Ahmad "prime minister of the provisional government, 1925–1975" (`bangladesh-liberation-war`), Velupillai Prabhakaran "leader of the LTTE, 1954–2009" (`sri-lankan-civil-war`); Tshering Tobgay's role should add "and since 2024" (`doklam`).
+  - `mumbai-attacks-2008` calls Tukaram Omble "the constable"; he was an assistant sub-inspector. The same page names a child witness who was nine at the time.
+  - `kashmir-1990`, section "January 1990": two paragraphs repeat each other and give different counts for Gawkadal; the Rubaiya Sayeed kidnapping is also told twice.
+  - Freedom collection: `e11.json` calls Aruna Asaf Ali "forty-three" in August 1942 (she was 33); `f02.json` says Aurobindo "passed the Indian Civil Service examination" (he passed the written part but was not admitted).
+  - `telangana-statehood` story[1] repeats the KCR fast paragraph; Madhav Gadgil died on 7 January 2026; Vikram Misri was followed as foreign secretary by Pavan Kapoor from 30 December 2026; `manipur-violence-2023` has a Scroll address that looks broken.
+  - Translations: Telugu and Malayalam give Mirwaiz Yusuf Shah as Mirwaiz Farooq's father's brother, where the English says only "uncle"; check. Hindi and Kannada `gyanendra-shah` still say the Rana government "left him behind" (the English was made clearer on 23 December).
 
 ### 4. Pictures of people and dynasties
 Done on 21 December 2026 (merged in pull request #9): 633 of 1,016 people and 40 of the 76 dynasties and groups have a real, freely licensed picture with credit (see Changes.md and `tools/portraits/README.md`). Still open:
