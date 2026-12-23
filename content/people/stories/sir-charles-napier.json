@@ -1,0 +1,85 @@
+{
+ "id": "sir-charles-napier",
+ "name": "Sir Charles Napier",
+ "names": {
+  "hi": "सर चार्ल्स नेपियर",
+  "kn": "ಸರ್ ಚಾರ್ಲ್ಸ್ ನೇಪಿಯರ್",
+  "ta": "சர் சார்லஸ் நேப்பியர்",
+  "te": "సర్ చార్లెస్ నేపియర్",
+  "ml": "സർ ചാൾസ് നേപ്പിയർ"
+ },
+ "tagline": "British general who conquered Sindh for the Company in 1843, governed it until 1847, and later quarrelled with Dalhousie as commander-in-chief",
+ "life": "1782–1853",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hyderabad_sindh",
+  "karachi"
+ ],
+ "summary": "Charles Napier was a veteran of Britain's wars in Europe who came to India at about sixty. In 1842–43 he forced a harsh treaty on the Talpur Mirs of Sindh, defeated their armies at Miani and Dubba, and became the first British governor of the province. Many in Britain, and the Company's own officer James Outram, called the conquest unjust. He returned in 1849 as commander-in-chief but resigned after a clash with Lord Dalhousie.",
+ "story": [
+  {
+   "heading": "A soldier of Europe",
+   "when": "1782–1841",
+   "text": [
+    "He was born in 1782 and was given an army commission at the age of twelve, with the help of his cousin, the politician Charles James Fox. He fought in the Peninsular War against Napoleon's armies in Spain and Portugal and in the war with the United States of 1812–14. In the 1820s he served as a British resident in the Ionian islands of Greece, and in 1839 he commanded the troops in the north of England during the Chartist unrest. In 1841 he accepted a post in India."
+   ]
+  },
+  {
+   "heading": "The conquest of Sindh",
+   "when": "1842–1847",
+   "text": [
+    "In 1842 the governor-general, [[person:lord-ellenborough|Lord Ellenborough]], sent him to Sindh with full military and political power. Napier collected reports that some of the Mirs had written hostile letters during the Afghan war; the Mirs denied it, and historians still argue over the letters. He demanded Karachi, Sukkur and other lands, the end of the Mirs' own coinage and fuel for British steamers. To the Mirs this meant giving up their sovereignty piece by piece.",
+    "In February 1843 Baloch fighters attacked the British Residency at Hyderabad, and [[person:james-outram|James Outram]] escaped by river. On 17 February, at Miani, Napier's army of fewer than 3,000 men, most of them sepoys of the Bombay Army, defeated a much larger Talpur force after hours of hand-to-hand fighting. On 24 March he beat [[person:mir-sher-muhammad-talpur|Mir Sher Muhammad Talpur]] at Dubba. Sindh was annexed, the Mirs were exiled, and Napier governed the province from Karachi until 1847. He organised a new police force, separate from the army, and he and his troops received large sums of prize money from the Mirs' treasuries. Read more in [[event:conquest-of-sindh|the conquest of Sindh]].",
+    "His own journal, as it is often quoted, called the seizure of Sindh 'a very advantageous, useful, humane piece of rascality'. The famous one-word message 'Peccavi', I have sinned, was not his: it was a joke printed in the magazine Punch in 1844."
+   ]
+  },
+  {
+   "heading": "Commander-in-chief",
+   "when": "1849–1853",
+   "text": [
+    "In 1849 he returned as commander-in-chief of the Company's armies. Soon sepoys in the newly conquered Punjab protested at cuts to their allowances, and Napier restored an older rule on pay without waiting for the government's approval. [[person:lord-dalhousie|Lord Dalhousie]] rebuked him for going beyond his powers and denied his warning that India was in danger. Napier resigned, left India in 1851 and died in England in August 1853."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Britain he was celebrated as a hero, with a statue in Trafalgar Square in London. In Sindh he is remembered as the conqueror who ended the rule of the Talpurs, while the men who fought him, such as Hosh Muhammad Sheedi, are honoured as heroes.",
+  "Karachi grew under British rule from his headquarters into a great port."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Official despatches, Napier's letters and journals published by his brother William Napier, and James Outram's rival account of the conquest of Sindh, all written by people involved."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Mirs really plotted against the British, and whether Napier deliberately pushed them into war, as Outram argued."
+  }
+ ],
+ "related": [
+  "james-outram",
+  "mir-sher-muhammad-talpur",
+  "lord-ellenborough"
+ ],
+ "sources": [
+  {
+   "title": "Napier, Sir Charles James (The Oxford Companion to British History, via Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/sir-charles-james-napier"
+  },
+  {
+   "title": "John Kaye and G. B. Malleson, History of the Indian Mutiny, vol. 1, book 2, chapter 4 (on Napier and Dalhousie)",
+   "url": "https://ibiblio.org/britishraj/KayeMalleson1/bk02ch04.html"
+  },
+  {
+   "title": "Charles James Napier (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Charles-James-Napier",
+   "unverified": true
+  },
+  {
+   "title": "James Outram, The Conquest of Scinde: A Commentary (1846)",
+   "url": "https://openlibrary.org/search?q=The+Conquest+of+Scinde+Outram",
+   "unverified": true
+  }
+ ]
+}

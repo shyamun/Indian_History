@@ -1,0 +1,87 @@
+{
+ "id": "gambhir-singh",
+ "name": "Gambhir Singh",
+ "names": {
+  "hi": "गंभीर सिंह",
+  "kn": "ಗಂಭೀರ್ ಸಿಂಗ್",
+  "ta": "கம்பீர் சிங்",
+  "te": "గంభీర్ సింగ్",
+  "ml": "ഗംഭീർ സിംഗ്"
+ },
+ "tagline": "Exiled prince who raised the Manipur Levy, drove the Burmese out of Manipur in 1825 and rebuilt the kingdom",
+ "life": "died 1834",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "imphal"
+ ],
+ "summary": "Gambhir Singh was a prince of Manipur's royal family who lived in exile in Cachar after Burmese armies overran his homeland in 1819. In 1824 he made common cause with the East India Company and raised a force known as the Manipur Levy. In June 1825 it drove the Burmese out of Manipur, and the Treaty of Yandabo recognised him as its ruler. Manipur honours him as the liberator who ended the 'seven years' devastation'.",
+ "story": [
+  {
+   "heading": "Exile",
+   "when": "to 1824",
+   "text": [
+    "Gambhir Singh was one of the sons of King [[person:bhagyachandra|Bhagyachandra]], and he and his brothers fought among themselves for the throne. In 1819 Burmese forces overran Manipur, beginning what Manipuris call the 'seven years' devastation'. The princes fled west to Cachar, where they carved out lands for themselves; Gambhir Singh came to hold most of the country.",
+    "Early in 1824 Burmese troops moved into Cachar too, and the Company declared war on Burma. The Company's agent on the frontier, [[person:david-scott|David Scott]], persuaded Gambhir Singh to join the British side, and on the promise that he could have Manipur if he won it back, he raised a force of about five hundred Manipuri soldiers. The Company armed, paid and trained it, but Manipuri historians stress that Gambhir Singh himself commanded it."
+   ]
+  },
+  {
+   "heading": "Liberation",
+   "when": "1825–1826",
+   "text": [
+    "In May 1825 the Levy set out from Sylhet with a British officer, Lieutenant Pemberton, and the Manipuri commander Nara Singh, marching through the monsoon rains into the western hills. According to Manipuri accounts, it beat the Burmese at Maklang, west of the capital, on 10 June, and the Burmese left the capital the next day. Gambhir Singh took the throne. Under the [[event:treaty-of-yandabo|Treaty of Yandabo]] in February 1826, Burma agreed to recognise him as ruler of Manipur."
+   ]
+  },
+  {
+   "heading": "Rebuilding the kingdom",
+   "when": "1826–1834",
+   "text": [
+    "He set about restoring a land that had been emptied and ruined. Reports say he built palaces at Langthabal and elsewhere, and temples and markets. He led campaigns into the Naga hills of the north, reaching the area of Kohima in 1832. The Company gave him the Jiribam border tract, and an agreement of 1833 set the terms of Manipur's relations with the British for decades.",
+    "His great disappointment was the Kabaw valley, the lowland east of the hills, which both Manipur and Burma claimed. The Governor-General, [[person:lord-william-bentinck|Lord William Bentinck]], decided to hand it to Burma, and Manipuri histories say the transfer took place on the very day Gambhir Singh died, 9 January 1834. His young son Chandrakirti succeeded him, with Nara Singh as regent. In recent years Manipur's government has marked his death anniversary at his memorial at Langthabal."
+   ]
+  }
+ ],
+ "legacy": [
+  "He restored Manipur as a kingdom after Burmese occupation, and the arrangements of his reign shaped its relations with the British until 1891."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Treaty of Yandabo, the Company's frontier correspondence and the reports of officers such as Pemberton."
+  },
+  {
+   "label": "tradition",
+   "text": "The Manipuri royal chronicle and later Manipuri histories, which tell the liberation as the work of Gambhir Singh and Nara Singh."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the victory belonged to the Manipuri prince and how much to the Company that armed and paid his force."
+  }
+ ],
+ "related": [
+  "bhagyachandra",
+  "david-scott",
+  "archibald-campbell"
+ ],
+ "sources": [
+  {
+   "title": "Budha Kamei, Maharaja Gambhir Singh (The Sangai Express, January 2022)",
+   "url": "https://www.thesangaiexpress.com/Encyc/2022/1/11/Dr-Budha-KameiContd-from-previous-issueGovind-Chandra-requested-Chourjit-Singh-and-Gambhir-Singh.html"
+  },
+  {
+   "title": "Gangmumei Kamei, Treaty of Yandabu and Maharaja Gambhir Singh (The Sangai Express, October 2024)",
+   "url": "https://www.thesangaiexpress.com/Encyc/2024/10/21/Gangmumei-KameiTreaty-of-Yandabu-and-Maharaja-Gambhir-SinghThe-treaty-of-Yandabu-recognized-the-independen.html"
+  },
+  {
+   "title": "Manipur marks Maharaj Gambhir Singh's death anniversary (Imphal Free Press)",
+   "url": "https://www.ifp.co.in/manipur/manipur-cm-biren-pays-tribute-to-maharaj-gambhir-singh-on-189th-death-anniversary",
+   "unverified": true
+  },
+  {
+   "title": "Gambhir Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gambhir_Singh",
+   "unverified": true
+  }
+ ]
+}

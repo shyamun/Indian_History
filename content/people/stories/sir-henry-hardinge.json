@@ -1,0 +1,88 @@
+{
+ "id": "sir-henry-hardinge",
+ "name": "Sir Henry Hardinge",
+ "names": {
+  "hi": "सर हेनरी हार्डिंग",
+  "kn": "ಸರ್ ಹೆನ್ರಿ ಹಾರ್ಡಿಂಜ್",
+  "ta": "சர் ஹென்றி ஹார்டிஞ்ச்",
+  "te": "సర్ హెన్రీ హార్డింజ్",
+  "ml": "സർ ഹെൻറി ഹാർഡിഞ്ച്"
+ },
+ "tagline": "British soldier who was Governor-General, 1844–1848, fought the First Anglo-Sikh War and handed Kashmir to Gulab Singh",
+ "life": "1785–1856",
+ "regions": [
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "lahore",
+  "amritsar"
+ ],
+ "summary": "Sir Henry Hardinge, a veteran of the wars against Napoleon who had lost his left hand in battle, became Governor-General in 1844. When the Sikh army crossed the Sutlej in December 1845, he served under his own commander-in-chief in the hard battles that followed. He then made the peace: the Treaty of Lahore cut down the Sikh state, and the Treaty of Amritsar gave Kashmir to Gulab Singh of Jammu. He was made Viscount Hardinge and left India in 1848.",
+ "story": [
+  {
+   "heading": "A soldier's career",
+   "when": "1785–1844",
+   "text": [
+    "Henry Hardinge was born in Kent on 30 March 1785 and spent his youth in the army. He fought through the Peninsular War in Spain and Portugal and was badly wounded more than once. At Ligny, two days before Waterloo, a stone thrown up by a cannon-ball shattered his left hand, and it was cut off at the wrist.",
+    "He then went into politics and was twice Secretary at War in London. In July 1844, at 59, he arrived in Calcutta as Governor-General in place of Lord Ellenborough, whom the Company had recalled."
+   ]
+  },
+  {
+   "heading": "War on the Sutlej",
+   "when": "1844–1846",
+   "text": [
+    "Across the Sutlej, the Sikh kingdom of Lahore had been in turmoil since [[person:ranjit-singh|Ranjit Singh]]'s death in 1839, and the Khalsa army's councils held real power. The Company gathered troops on the frontier. British writers said this was defence against a restless army; many Sikh writers and some later historians see it as pressure that helped bring on the war.",
+    "In December 1845 the Sikh army crossed the river. Hardinge offered to serve as second-in-command under [[person:lord-gough|Sir Hugh Gough]]. At Ferozeshah on 21–22 December he led part of the line, and the British came close to defeat. At Sobraon on 10 February 1846 the Sikh army was driven back across the Sutlej with very heavy losses. Some Sikh commanders, among them [[person:lal-singh|Lal Singh]], were accused of betraying their own side, a charge that is hard to prove."
+   ]
+  },
+  {
+   "heading": "The peace and Kashmir",
+   "when": "1846–1856",
+   "text": [
+    "By the Treaty of Lahore on 9 March 1846 the Sikh state gave up the land between the Beas and the Sutlej, cut its army, accepted a British force at Lahore, and, unable to pay the war indemnity, ceded the hills between the Beas and the Indus, Kashmir among them. Hardinge thought the mountains would be costly to hold and wanted a strong ally there. A week later the [[event:treaty-of-amritsar|Treaty of Amritsar]] handed them to [[person:gulab-singh|Gulab Singh]] for 75 lakh rupees, making him Maharaja of Jammu and Kashmir. Many Kashmiris later called it a sale.",
+    "In December 1846 a further treaty put the Lahore government under a council guided by the British Resident, Henry Lawrence, while the boy Duleep Singh remained Maharaja. Hardinge was made Viscount Hardinge of Lahore. Reports say he also made early plans for railways and the Ganges Canal. He left India in January 1848; within little more than a year his successor, Lord Dalhousie, had fought a second war and annexed the Punjab.",
+    "At home he became commander-in-chief of the British Army in 1852 and was blamed by many for its failures in the Crimean War. He died on 24 September 1856. His grandson, also Lord Hardinge, was Viceroy of India from 1910 to 1916."
+   ]
+  }
+ ],
+ "legacy": [
+  "The princely state of Jammu and Kashmir, which his peace created in 1846, lasted until 1947, and its making is still argued over."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The texts of the treaties of Lahore and Amritsar, his letters from India, later published by the Royal Historical Society, British despatches on the battles, and Sikh and Punjabi accounts of the war."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Company provoked the war by massing troops on the Sutlej, and why Hardinge gave Kashmir away instead of keeping it: to save money, to weaken Lahore, or to create a loyal ally in the hills."
+  }
+ ],
+ "related": [
+  "gulab-singh",
+  "lord-gough",
+  "maharaja-duleep-singh"
+ ],
+ "sources": [
+  {
+   "title": "Henry Hardinge, first Viscount Hardinge (historyhome.co.uk, after the Dictionary of National Biography)",
+   "url": "https://historyhome.co.uk/people/hardinge.htm"
+  },
+  {
+   "title": "Hardinge, Lord (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Hardinge,_Lord",
+   "unverified": true
+  },
+  {
+   "title": "The Hardinge letters, ed. Bawa Satinder Singh (Camden Fourth Series, Royal Historical Society)",
+   "url": "https://www.cambridge.org/core/journals/camden-fourth-series/article/hardinge-letters/B1979339A033044432CF923BFBF7B6C2",
+   "unverified": true
+  },
+  {
+   "title": "Henry Hardinge, 1st Viscount Hardinge (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Henry_Hardinge,_1st_Viscount_Hardinge",
+   "unverified": true
+  }
+ ]
+}

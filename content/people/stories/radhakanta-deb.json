@@ -1,0 +1,83 @@
+{
+ "id": "radhakanta-deb",
+ "name": "Radhakanta Deb",
+ "names": {
+  "hi": "राधाकांत देब",
+  "kn": "ರಾಧಾಕಾಂತ ದೇಬ್",
+  "ta": "ராதாகாந்த தேவ்",
+  "te": "రాధాకాంత దేవ్",
+  "ml": "രാധാകാന്ത ദേബ്"
+ },
+ "tagline": "Sanskrit scholar and leader of Calcutta's orthodox Hindus, who backed schools and girls' education but defended sati",
+ "life": "1784–1867",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta"
+ ],
+ "summary": "Radhakanta Deb was a wealthy and learned leader of Calcutta's orthodox Hindus. He helped found Hindu College and backed schoolbooks, elementary schools and the education of girls, and he spent decades compiling a great Sanskrit dictionary, the Shabdakalpadruma. He also opposed the reformers, defending sati when the government banned it in 1829. He later led the British Indian Association, the main body of Bengal's landholders.",
+ "story": [
+  {
+   "heading": "A Calcutta family",
+   "when": "1784–1817",
+   "text": [
+    "He was born in 1784 into the Deb family of Shobhabazar in Calcutta. His grandfather by adoption, Nabakrishna Deb, had been a trusted Persian secretary of the East India Company under Robert Clive and Warren Hastings, and had grown rich and powerful. His father, Gopimohan Deb, was a leading figure in Calcutta's Hindu society.",
+    "Radhakanta learned Sanskrit, Persian and Arabic, and some English. Through his long life he was both a traditional scholar and a man of public affairs."
+   ]
+  },
+  {
+   "heading": "Schools and a dictionary",
+   "when": "1817–1858",
+   "text": [
+    "He played a leading part in founding Hindu College in 1817 and served as one of its directors for over thirty years. He was active in the Calcutta School-Book Society, founded in 1817, and the Calcutta School Society, founded in 1818, which spread elementary schooling. He also supported the education of girls, and in 1822 he helped to bring out a Bengali book that argued for it.",
+    "His greatest work was the Shabdakalpadruma, a huge Sanskrit dictionary printed in Bengali script, which gives the meaning, origin and use of words. It came out in several volumes over more than thirty years and was finished in the 1850s. It brought him honours from learned societies in Europe, including the Royal Asiatic Society in London."
+   ]
+  },
+  {
+   "heading": "Defender of custom",
+   "when": "1818–1867",
+   "text": [
+    "He was firmly opposed to government interference in religion, and he led the orthodox side against reformers such as [[person:ram-mohan-roy|Ram Mohan Roy]]. Sati was not practised in his own family, but when [[person:lord-william-bentinck|Lord William Bentinck]] [[event:ban-on-sati|banned sati]] in 1829, he defended it as a sacred custom that the Company had promised not to touch. In January 1830 he and other leading men formed the Dharma Sabha, which petitioned against the ban and appealed to the Privy Council in London. In 1832 the appeal was rejected.",
+    "In 1851 he was elected president of the British Indian Association, and he held the post until his death. He was knighted in 1866, a few months before he died in April 1867."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered both as the leader of the orthodox side against social reform and as a builder of schools and a great Sanskrit scholar, a reminder that the line between 'reformers' and 'conservatives' in nineteenth-century Bengal was not simple."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Shabdakalpadruma itself, the petitions of the Dharma Sabha, the records of Hindu College and the school societies, and Calcutta newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "Some details of his life: sources give 1783 or 1784 as his birth year, and differ on when the first and last volumes of the Shabdakalpadruma appeared."
+  }
+ ],
+ "related": [
+  "ram-mohan-roy",
+  "lord-william-bentinck",
+  "mrityunjay-vidyalankar"
+ ],
+ "sources": [
+  {
+   "title": "Deb, Radhakanta (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Deb,_Radhakanta"
+  },
+  {
+   "title": "Shabdakalpadruma (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Shabdakalpadruma"
+  },
+  {
+   "title": "Radhakant Deb (Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/radhakant-deb"
+  },
+  {
+   "title": "Radhakanta Deb (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Radhakanta_Deb",
+   "unverified": true
+  }
+ ]
+}

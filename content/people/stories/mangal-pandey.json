@@ -1,0 +1,82 @@
+{
+ "id": "mangal-pandey",
+ "name": "Mangal Pandey",
+ "names": {
+  "hi": "मंगल पांडे",
+  "kn": "ಮಂಗಲ್ ಪಾಂಡೆ",
+  "ta": "மங்கள் பாண்டே",
+  "te": "మంగళ్ పాండే",
+  "ml": "മംഗൾ പാണ്ഡെ"
+ },
+ "tagline": "Sepoy of the 34th Bengal Native Infantry whose attack on his officers at Barrackpore in March 1857 came to stand for the start of the great revolt",
+ "life": "1827–1857",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "barrackpore",
+  "ballia"
+ ],
+ "summary": "Mangal Pandey was a sepoy of the Company's Bengal Army at a time of anger over the new greased cartridges. On 29 March 1857, at Barrackpore near Calcutta, he called on his comrades to rise and attacked British officers on the parade ground. Few joined him, and he was hanged on 8 April. Six weeks later the great revolt began at Meerut, and his name became a symbol of it.",
+ "story": [
+  {
+   "heading": "A sepoy from Ballia",
+   "when": "1827–1857",
+   "text": [
+    "He was born in 1827 at Nagwa near Ballia, in today's Uttar Pradesh, into a Brahmin family, and joined the Bengal Army as a young man. Like many sepoys of the Bengal Army, he came from the country of the middle Ganga. By early 1857 he was serving in the 34th Bengal Native Infantry at Barrackpore, an old cantonment where, in 1824, sepoys who refused to march to the [[event:treaty-of-yandabo|Burmese war]] had been fired on.",
+    "That winter a rumour spread that the cartridges of the new Enfield rifle were greased with the fat of cows and pigs, which would defile both Hindus and Muslims who bit them open. In February the 19th Bengal Native Infantry at Berhampore refused its cartridges and was disbanded."
+   ]
+  },
+  {
+   "heading": "29 March 1857",
+   "when": "March–April 1857",
+   "text": [
+    "On the afternoon of 29 March he came out on the parade ground with a loaded musket and called on his fellow sepoys to rise. Records say he wounded the adjutant, Lieutenant Baugh, and also attacked the British sergeant-major. Most sepoys watched without joining; one, Shaikh Paltu, held him back, while the guard under a jemadar did not act. When more officers arrived, Pandey turned his musket on himself, but survived.",
+    "He was tried by court martial and hanged on 8 April 1857. The jemadar who had not stopped him was hanged soon after, and the regiment was disbanded. At his trial, the records say, he stated that he had acted on his own and had been taking bhang and opium. Historians differ on how much weight to give that statement."
+   ]
+  },
+  {
+   "heading": "The name of a revolt",
+   "when": "1857 onwards",
+   "text": [
+    "On 10 May the sepoys at Meerut rose and marched to Delhi, where they proclaimed [[person:bahadur-shah-zafar|Bahadur Shah Zafar]] their leader, and the [[event:revolt-of-1857|revolt of 1857]] spread across the north. British soldiers began to call all rebel sepoys 'Pandies' after him. Later Indian nationalists made him the first martyr of the revolt, and his life has been told in books, plays and the film Mangal Pandey: The Rising (2005)."
+   ]
+  }
+ ],
+ "legacy": [
+  "His act at Barrackpore is remembered in India as the opening of the revolt of 1857, the first great rising against Company rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of his court martial and that of the jemadar, and the reports of British officers at Barrackpore; these give the British side and say little about his own reasons."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he acted alone in a moment of anger or as part of a wider plan among the sepoys, and how far he meant to start a revolt. The historian Rudrangshu Mukherjee asked whether he was a brave martyr or an accidental hero."
+  }
+ ],
+ "related": [
+  "bahadur-shah-zafar",
+  "kunwar-singh",
+  "nana-sahib"
+ ],
+ "sources": [
+  {
+   "title": "Rudrangshu Mukherjee, Mangal Pandey: Brave Martyr or Accidental Hero? (Penguin, 2005)",
+   "url": "https://openlibrary.org/search?q=Mangal+Pandey+Brave+Martyr+or+Accidental+Hero",
+   "unverified": true
+  },
+  {
+   "title": "Mutiny at Barrackpore (FIBIS Wiki)",
+   "url": "https://wiki.fibis.org/w/Mutiny_at_Barrackpore",
+   "unverified": true
+  },
+  {
+   "title": "Mangal Pandey (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mangal_Pandey",
+   "unverified": true
+  }
+ ]
+}

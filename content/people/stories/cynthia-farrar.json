@@ -1,0 +1,75 @@
+{
+ "id": "cynthia-farrar",
+ "name": "Cynthia Farrar",
+ "names": {
+  "hi": "सिंथिया फ़रार",
+  "kn": "ಸಿಂಥಿಯಾ ಫರಾರ್",
+  "ta": "சிந்தியா ஃபாரர்",
+  "te": "సింథియా ఫరార్",
+  "ml": "സിന്തിയ ഫറാർ"
+ },
+ "tagline": "American missionary who ran girls' schools in Bombay and Ahmednagar for thirty-five years; biographies say Savitribai Phule trained with her",
+ "life": "1795–1862",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "ahmednagar",
+  "bombay"
+ ],
+ "summary": "Cynthia Farrar was an unmarried American woman who came to Bombay in 1827 to run schools for girls for the Marathi Mission of the American Board of Commissioners for Foreign Missions. From 1839 until her death in 1862 she directed girls' schools at Ahmednagar. Biographies of Savitribai Phule say that Savitribai took a teacher's course there, though the details are not well documented.",
+ "story": [
+  {
+   "heading": "From New Hampshire to Bombay",
+   "when": "1795–1837",
+   "text": [
+    "She was born on 20 April 1795 in Marlborough, New Hampshire, and studied at Union Academy in Plainfield. In 1815 she joined the Congregational church.",
+    "In 1826 the American missionaries in western India, the Marathi Mission, asked for a single woman to direct their schools for girls in Bombay. Farrar sailed from Boston on 5 June 1827 and began work in Bombay at the end of that year. By 1829, records say, her schools taught more than four hundred Indian girls, at a time when very few girls in the region were taught to read."
+   ]
+  },
+  {
+   "heading": "Ahmednagar",
+   "when": "1837–1862",
+   "text": [
+    "Illness sent her home to the United States in 1837. She came back in 1839 and was posted to Ahmednagar, where she set up and ran schools for girls for the rest of her life. She died at Ahmednagar on 25 January 1862.",
+    "Accounts say that [[person:jyotirao-phule|Jyotirao Phule]] visited her school at Ahmednagar in about 1848, and biographies say that [[person:savitribai-phule|Savitribai Phule]] trained as a teacher there before she taught in Pune. Read [[event:phules-girls-school|the story of the Phules' school for girls]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her schools were among the earliest regular schools for girls in western India, and through the Phules her work touched the first schools for girls run by Indians in Pune."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Mission reports and letters of the American Board, and American reference works on notable women."
+  },
+  {
+   "label": "debated",
+   "text": "How much of Savitribai's training came from Farrar: biographies say she trained at Ahmednagar, but the details are not well documented. Farrar is also often called the first unmarried American woman sent abroad as a missionary, though at least two others went before her."
+  }
+ ],
+ "related": [
+  "savitribai-phule",
+  "jyotirao-phule",
+  "fatima-sheikh"
+ ],
+ "sources": [
+  {
+   "title": "Farrar, Cynthia (1795–1862), Women in World History (Encyclopedia.com)",
+   "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/farrar-cynthia-1795-1862",
+   "unverified": true
+  },
+  {
+   "title": "Edward T. James and others (eds), Notable American Women, 1607–1950 (Harvard, 1971)",
+   "url": "https://openlibrary.org/search?q=Notable+American+Women+1607-1950",
+   "unverified": true
+  },
+  {
+   "title": "Cynthia Farrar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cynthia_Farrar",
+   "unverified": true
+  }
+ ]
+}

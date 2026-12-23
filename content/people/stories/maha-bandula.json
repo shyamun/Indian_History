@@ -1,0 +1,92 @@
+{
+ "id": "maha-bandula",
+ "name": "Maha Bandula",
+ "names": {
+  "hi": "महा बंदुला",
+  "kn": "ಮಹಾ ಬಂದುಲ",
+  "ta": "மகா பந்துலா",
+  "te": "మహా బందుల",
+  "ml": "മഹാ ബന്ദുല"
+ },
+ "tagline": "Burma's most famous general, who carried the Konbaung wars to Manipur, Assam and the Bengal border and died fighting the Company",
+ "life": "1782–1825",
+ "regions": [
+  "seasia",
+  "northeast",
+  "east"
+ ],
+ "places": [
+  "yangon",
+  "chittagong",
+  "imphal"
+ ],
+ "summary": "Maha Bandula was the leading commander of the Konbaung kings of Burma when their power reached furthest west. He fought in Manipur and Assam, and in 1824 he defeated a Company force at Ramu, near Chittagong. He was then called back to defend Burma against a British landing at Rangoon, and was killed at Danubyu in April 1825. In Myanmar he is honoured as a national hero.",
+ "story": [
+  {
+   "heading": "General of the Konbaung kings",
+   "when": "1782–1823",
+   "text": [
+    "Records give his birth year as 1782. Little is known about his early life. He rose in the service of the Konbaung kings of Burma, whose court was at Ava, at a time when they had already conquered Arakan on the Bay of Bengal.",
+    "Records list him leading an expedition against Manipur in 1819 and an attack on Assam in 1821, in the years when Burmese armies took control of both lands. Assamese and Manipuri memory recalls this occupation for its cruelty, and thousands of people fled to Bengal and Cachar. The Burmese advance brought the kingdom of King [[person:bagyidaw|Bagyidaw]] right up to the border of the Company's Bengal."
+   ]
+  },
+  {
+   "heading": "War with the Company",
+   "when": "1824",
+   "text": [
+    "The Company declared war in March 1824. Bandula advanced from Arakan towards Chittagong, and in May 1824 he defeated a Company force at Ramu. Reports say there was alarm in Calcutta.",
+    "But the Company sent an army by sea instead. In May 1824 troops under [[person:archibald-campbell|Archibald Campbell]] landed at Rangoon, and the court recalled Bandula to defend the heartland. In December 1824 he brought a large army south and attacked Campbell's lines around Rangoon and the Shwedagon pagoda. British accounts put his army at about 60,000 men, a figure that cannot be checked. After days of fighting he was beaten back and withdrew up the Irrawaddy."
+   ]
+  },
+  {
+   "heading": "Danubyu",
+   "when": "1825",
+   "text": [
+    "Bandula then held the fortified town of Danubyu on the Irrawaddy. On 1 April 1825 he was killed there while the British attacked; accounts differ on whether a shell or a rocket struck him. His army broke up. Campbell marched on towards the capital, and in February 1826 Burma made peace in the [[event:treaty-of-yandabo|treaty of Yandabo]], giving up Assam, Manipur, Arakan and Tenasserim."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Myanmar he is remembered as a national hero who stood against a colonial invasion; in Assam and Manipur, the years of Burmese rule that he helped to win are remembered with fear.",
+  "His defeat opened the Northeast to British rule, with the tea gardens, migrants and new borders that followed."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company despatches and the narratives of British officers, such as John Snodgrass's account of the campaign published in 1827, and the Burmese royal chronicles."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his courage told in Myanmar, and Assamese and Manipuri chronicles and memory of the Burmese occupation."
+  },
+  {
+   "label": "debated",
+   "text": "The size of the armies on each side, and exactly how he was killed."
+  }
+ ],
+ "related": [
+  "archibald-campbell",
+  "bagyidaw",
+  "gambhir-singh"
+ ],
+ "sources": [
+  {
+   "title": "First Burma War, 1824–1826 (National Army Museum, London)",
+   "url": "https://www.nam.ac.uk/explore/first-burma-war"
+  },
+  {
+   "title": "Bandula, Mengyee Maha, 1782–1825, general and statesman (SNAC)",
+   "url": "https://snaccooperative.org/history/36594122/5346381"
+  },
+  {
+   "title": "Anglo-Burmese Wars (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Anglo-Burmese-Wars",
+   "unverified": true
+  },
+  {
+   "title": "Thant Myint-U, The River of Lost Footsteps (2006)",
+   "url": "https://openlibrary.org/search?q=The+River+of+Lost+Footsteps",
+   "unverified": true
+  }
+ ]
+}

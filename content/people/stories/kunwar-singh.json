@@ -1,0 +1,84 @@
+{
+ "id": "kunwar-singh",
+ "name": "Kunwar Singh",
+ "names": {
+  "hi": "कुँवर सिंह",
+  "kn": "ಕುಂವರ್ ಸಿಂಗ್",
+  "ta": "குன்வர் சிங்",
+  "te": "కున్వర్ సింగ్",
+  "ml": "കുൻവർ സിംഗ്"
+ },
+ "tagline": "Elderly zamindar of Jagdishpur who led the revolt of 1857 in Bihar",
+ "life": "1777–1858",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "jagdishpur",
+  "arrah"
+ ],
+ "summary": "Kunwar Singh was the head of the Ujjainiya Rajput zamindars of Jagdishpur in the Bhojpur area of Bihar. In July 1857, at about eighty, he took command of the sepoys who rose at Danapur and besieged the British at Arrah. For nine months he fought a moving war across Bihar and Awadh, and in April 1858 he came home, won a last victory near Jagdishpur, and died of his wounds. Bihar remembers him as Veer Kunwar Singh.",
+ "story": [
+  {
+   "heading": "The lord of Jagdishpur",
+   "when": "1777–1857",
+   "text": [
+    "He was born in 1777 into the family that held the Jagdishpur estate, a branch of the Ujjainiya Rajputs, and became its head after his father died in 1826. By 1857 he was about eighty years old, and he was in difficulties with the Company over his debts and his estates."
+   ]
+  },
+  {
+   "heading": "Arrah",
+   "when": "July–August 1857",
+   "text": [
+    "When the [[event:revolt-of-1857|revolt of 1857]] spread down the Ganga plain, the sepoy regiments at Danapur, near Patna, rose on 25 July. Kunwar Singh took command of them. Together they occupied Arrah, the district town, and besieged a handful of Europeans and about sixty Sikh police who had fortified a house there.",
+    "A relief force sent from Danapur was ambushed and driven back with heavy losses. On 3 August Major Vincent Eyre broke the siege with a small force and guns, and that month he took and destroyed Jagdishpur."
+   ]
+  },
+  {
+   "heading": "The long march home",
+   "when": "1857–1858",
+   "text": [
+    "Kunwar Singh did not give up. Accounts of his movements over the next months differ; by several, he reached Lucknow, then held by the forces of [[person:begum-hazrat-mahal|Begum Hazrat Mahal]], in December 1857. In March 1858 his men occupied Azamgarh and beat back the first British attempts to retake it, until a relief force reached the town in April.",
+    "Pursued by British columns, he turned back towards Bihar. On the night of 21–22 April he got most of his men across the Ganga at Shivpur ghat. He was badly wounded in the hand, most accounts say during the crossing. A well-known story says that he cut off his shattered hand and offered it to the river; the British history of Kaye and Malleson records that his wrist was amputated.",
+    "On 23 April, near Jagdishpur, he routed a British force sent from Arrah under Captain Le Grand. He died three days later, on 26 April 1858. His brother Amar Singh kept up the fight in the district for months afterwards."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Bihar as Veer Kunwar Singh. Bhojpuri songs tell his story, his victory of 23 April is celebrated every year, and Veer Kunwar Singh University at Arrah, founded in 1992, bears his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military reports, accounts of the siege of Arrah, and histories written soon after, such as Kaye and Malleson's history of the revolt."
+  },
+  {
+   "label": "tradition",
+   "text": "Bhojpuri folk songs and local stories, including the story of the severed hand."
+  },
+  {
+   "label": "debated",
+   "text": "His route between August 1857 and March 1858, and how far his debts and quarrels with the Company, rather than the call of the sepoys, drew him into the revolt."
+  }
+ ],
+ "related": [
+  "rani-lakshmibai",
+  "nana-sahib",
+  "begum-hazrat-mahal"
+ ],
+ "sources": [
+  {
+   "title": "Kaye and Malleson, History of the Indian Mutiny, vol. 4, book 12, chapter 3",
+   "url": "https://ibiblio.org/britishraj/KayeMalleson4/bk12ch03.html"
+  },
+  {
+   "title": "Siege of Arrah (FIBIS wiki)",
+   "url": "https://wiki.fibis.org/w/Siege_of_Arrah"
+  },
+  {
+   "title": "Kunwar Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kunwar_Singh",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "maharaja-duleep-singh",
+ "name": "Maharaja Duleep Singh",
+ "names": {
+  "hi": "महाराजा दलीप सिंह",
+  "kn": "ಮಹಾರಾಜ ದುಲೀಪ್ ಸಿಂಗ್",
+  "ta": "மகாராஜா துலீப் சிங்",
+  "te": "మహారాజా దులీప్ సింగ్",
+  "ml": "മഹാരാജാ ദുലീപ് സിംഗ്"
+ },
+ "tagline": "Ranjit Singh's youngest son, the boy king who lost the Punjab and the Koh-i-noor to the Company and died in exile in Paris",
+ "life": "1838–1893",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore",
+  "calcutta"
+ ],
+ "summary": "Duleep Singh, the youngest son of Ranjit Singh, became Maharaja of the Sikh kingdom at the age of five. At ten he had to give up his kingdom and the Koh-i-noor diamond when the East India Company annexed the Punjab in 1849. Raised by British guardians, he became a Christian and lived most of his life in England. Late in life he returned to the Sikh faith and tried, without success, to win back his kingdom, and he died in Paris in 1893.",
+ "story": [
+  {
+   "heading": "A child on the throne",
+   "when": "1838–1846",
+   "text": [
+    "He was born in Lahore on 6 September 1838, the son of [[person:ranjit-singh|Ranjit Singh]]. His father died the next year, and in the years of murders and coups that followed, his father's successors died one after another. On 18 September 1843, at five, he was proclaimed Maharaja, with his mother, [[person:maharani-jind-kaur|Maharani Jind Kaur]], as regent. Real power lay with ministers and with the councils of the Khalsa army.",
+    "In December 1845 the army crossed the Sutlej. After its defeat, the treaties of 1846 took away much of the kingdom, including Kashmir. Duleep Singh stayed on the throne, but a further treaty, signed at Bhyrowal in December 1846, made the Punjab almost a British protectorate."
+   ]
+  },
+  {
+   "heading": "Losing the Punjab",
+   "when": "1848–1854",
+   "text": [
+    "In 1848 the British removed his mother from Punjab, and a revolt at Multan grew into a second war. After it, [[person:lord-dalhousie|Lord Dalhousie]] [[event:annexation-of-punjab|annexed the Punjab]]. On 29 March 1849, at a durbar in Lahore, the terms were accepted on behalf of the ten-year-old Maharaja. He gave up all claim to the kingdom for himself and his heirs, kept his title and a pension, and had to live wherever the Company chose. The Koh-i-noor was surrendered to Queen Victoria. Critics then and later pointed out that the boy had not made the war.",
+    "He was placed under a guardian, Dr John Login, and moved to Fatehgarh on the Ganga in 1850. There, on 8 March 1853, he was baptised a Christian. In 1854 he sailed for England."
+   ]
+  },
+  {
+   "heading": "England, and a return to the faith",
+   "when": "1854–1893",
+   "text": [
+    "In England he was received at court, and Queen Victoria wrote warmly of him. He met his mother again at Calcutta in 1861, after years apart, and when she died in 1863 he took her body to India for cremation. From 1864 he lived on the Elveden estate in Suffolk, and that year he married Bamba Müller.",
+    "In his last years he set out to reclaim the Punjab. In 1886 he left for India, but the government stopped him at Aden, where on 25 May he was initiated again into the Sikh faith. In 1887 he went from Paris to St Petersburg to seek the Russian Tsar's help, without result. In 1890 he was reconciled with the Queen and received a pardon. He died in Paris on 22 October 1893 and was buried at Elveden."
+   ]
+  }
+ ],
+ "legacy": [
+  "His life is often told as the story of the Punjab's loss: a boy king who signed away his kingdom and the Koh-i-noor, and spent his last years trying to take them back. The diamond is still among the British Crown Jewels."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The treaties of 1846, the terms of annexation of 1849, British official papers, Queen Victoria's journals, and his own letters and petitions."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the annexation was just, when the Lahore government was run by the British resident and the boy Maharaja had not made the war."
+  }
+ ],
+ "related": [
+  "ranjit-singh",
+  "maharani-jind-kaur",
+  "lord-dalhousie"
+ ],
+ "sources": [
+  {
+   "title": "Duleep Singh, Maharaja (1838–1893), The Encyclopaedia of Sikhism (Punjabi University, Patiala)",
+   "url": "https://eos.learnpunjabi.org/DULEEP%20SINGH%20MAHARAJA%20(1838-1893).html"
+  },
+  {
+   "title": "Duleep Singh (Historic Royal Palaces, Tower of London)",
+   "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/duleep-singh/"
+  },
+  {
+   "title": "Duleep Singh (Making Britain, The Open University)",
+   "url": "https://university.open.ac.uk/research-projects/making-britain/content/duleep-singh",
+   "unverified": true
+  }
+ ]
+}

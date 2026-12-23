@@ -1,0 +1,86 @@
+{
+ "id": "wajid-ali-shah",
+ "name": "Wajid Ali Shah",
+ "names": {
+  "hi": "वाजिद अली शाह",
+  "kn": "ವಾಜಿದ್ ಅಲಿ ಶಾ",
+  "ta": "வாஜித் அலி ஷா",
+  "te": "వాజిద్ అలీ షా",
+  "ml": "വാജിദ് അലി ഷാ"
+ },
+ "tagline": "Last king of Awadh: poet, composer and patron of music and dance, deposed when the Company annexed his kingdom in 1856",
+ "life": "1822–1887",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "lucknow",
+  "calcutta"
+ ],
+ "summary": "Wajid Ali Shah became king of Awadh in 1847 and made Lucknow a centre of music, dance, poetry and theatre. British officials accused his government of disorder, and in February 1856 the East India Company annexed his kingdom after he refused to sign it away. He spent his last thirty years at Metiabruz near Calcutta, where he built a small Lucknow. A year after he lost his throne, Awadh rose in the revolt of 1857.",
+ "story": [
+  {
+   "heading": "Prince and poet",
+   "when": "1822–1847",
+   "text": [
+    "He was born in Lucknow on 30 July 1822, the second son of Amjad Ali Shah, and was not at first in line for the throne. He was made heir in 1842 and became king of Awadh in February 1847, at about twenty-five.",
+    "He wrote poetry under the pen name Akhtar and composed music and plays. His court was a centre for the dance that later became known as Kathak and for the light classical song called thumri. He built the Qaiserbagh palace complex in Lucknow and raised new regiments for his army."
+   ]
+  },
+  {
+   "heading": "The king who would not sign",
+   "when": "1847–1856",
+   "text": [
+    "British reports described a ruler who left government to favourites and spent the revenue on pleasure. Some were written by men who already wanted Awadh annexed, so historians read them with care; Indian accounts also speak of weak administration in parts of the countryside. The Resident [[person:william-sleeman|William Sleeman]] toured the kingdom in 1849–50 and reported misrule, but warned against annexation. In 1855 his successor, [[person:james-outram|James Outram]], wrote a report that gave Lord Dalhousie the case he wanted.",
+    "Early in February 1856 Outram presented the king with a treaty handing the government of Awadh to the Company forever, in return for his title and a pension. Accounts say he took off his turban and placed it in Outram's hands as a sign of helplessness, but he would not sign. He told his people and soldiers not to resist by force, and the Company [[event:annexation-of-awadh|annexed Awadh]] on its own authority."
+   ]
+  },
+  {
+   "heading": "A little Lucknow on the Hooghly",
+   "when": "1856–1887",
+   "text": [
+    "In March 1856 he left Lucknow for Calcutta, meaning to go on to London to appeal. Illness kept him in Calcutta, and his mother, Malika Kishwar, went to England with his brother and his heir; the appeal failed, and she died in Paris in 1858. In 1857, when [[event:revolt-of-1857|the revolt]] reached Lucknow, his wife [[person:begum-hazrat-mahal|Begum Hazrat Mahal]] had their son Birjis Qadr proclaimed ruler and led the rebel government.",
+    "The king settled at Metiabruz on the river south of Calcutta. With a government pension, and running up large debts, he recreated a small Lucknow there, with palaces, an imambara, musicians, poets and a famous menagerie, and wrote a memoir, Ishqnama. He died there on 1 September 1887 and was buried in the Sibtainabad Imambara."
+   ]
+  }
+ ],
+ "legacy": [
+  "His household carried Lucknow's music, dance, poetry and cooking into Bengal. The loss of his kingdom became a theme of memory in Urdu writing, and in 1977 Satyajit Ray's film Shatranj Ke Khilari retold the days before the annexation."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Sleeman's published diary, Outram's report and Dalhousie's minutes, Company records, and the king's own writings."
+  },
+  {
+   "label": "tradition",
+   "text": "Popular stories credit him with the thumri 'Babul mora naihar chhuto jaye' and his cooks with famous dishes; these are widely told but hard to prove."
+  },
+  {
+   "label": "debated",
+   "text": "Was he a careless ruler, as British reports claimed, or a cultured king whose real power had already been taken away by the Company's alliance?"
+  }
+ ],
+ "related": [
+  "begum-hazrat-mahal",
+  "james-outram",
+  "william-sleeman"
+ ],
+ "sources": [
+  {
+   "title": "Wajid Ali Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Wajid_Ali_Shah",
+   "unverified": true
+  },
+  {
+   "title": "'From Galouti kebabs to the uprising of 1857, Wajid Ali Shah left an indelible mark on India', ThePrint",
+   "url": "https://theprint.in/theprint-profile/from-galouti-kebabs-to-the-uprising-of-1857-wajid-ali-shah-left-an-indelible-mark-on-india/1691820"
+  },
+  {
+   "title": "Rosie Llewellyn-Jones, The Last King in India: Wajid Ali Shah (2014)",
+   "url": "https://openlibrary.org/search?q=The+Last+King+in+India+Wajid+Ali+Shah",
+   "unverified": true
+  }
+ ]
+}

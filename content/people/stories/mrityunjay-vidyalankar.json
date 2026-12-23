@@ -1,0 +1,77 @@
+{
+ "id": "mrityunjay-vidyalankar",
+ "name": "Mrityunjay Vidyalankar",
+ "names": {
+  "hi": "मृत्युंजय विद्यालंकार",
+  "kn": "ಮೃತ್ಯುಂಜಯ ವಿದ್ಯಾಲಂಕಾರ",
+  "ta": "மிருத்யுஞ்சய் வித்யாலங்கார்",
+  "te": "మృత్యుంజయ విద్యాలంకార్",
+  "ml": "മൃത്യുഞ്ജയ് വിദ്യാലങ്കാർ"
+ },
+ "tagline": "Sanskrit scholar and chief pandit of Fort William College in Calcutta, an early master of Bengali prose who said the shastras did not make sati a duty",
+ "life": "c. 1762–1819",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "calcutta",
+  "midnapore"
+ ],
+ "summary": "Mrityunjay Vidyalankar was a Sanskrit scholar from Medinipur in Bengal who became the chief pandit of the East India Company's Fort William College in Calcutta. The textbooks he wrote for the college were among the first printed books of Bengali prose. Later, as a pandit advising the Supreme Court in Calcutta, he gave an opinion that the shastras did not make sati a duty, an argument that reformers used in the years before the ban of 1829.",
+ "story": [
+  {
+   "heading": "Pandit of the college",
+   "when": "c. 1762–1816",
+   "text": [
+    "He was born in about 1762 in Medinipur district, which was then counted as part of Orissa. Little is recorded of his early life beyond his training as a Sanskrit scholar.",
+    "In 1800 the governor-general [[person:richard-wellesley|Lord Wellesley]] founded Fort William College in Calcutta to teach Indian languages to young officials of the Company. On 4 May 1801, on the recommendation of the missionary William Carey, Mrityunjay became head pandit of its Bengali department, and in 1805 head pandit of its Sanskrit department.",
+    "The college needed books in Bengali, and he wrote several: Batrish Singhasan (1802), Hitopadesh (1808) and Rajabali (1808), a history of the kings of India. Prabodhachandrika, written in about 1813, was printed only in 1833. Most of these were based on Sanskrit works, but his style was his own. Banglapedia calls him the best prose writer of his time before Ishwar Chandra Vidyasagar. His prose was full of Sanskrit words, and it gave written Bengali a formal character, different from the spoken language."
+   ]
+  },
+  {
+   "heading": "The court and the shastras",
+   "when": "1816–1819",
+   "text": [
+    "In July 1816 he left the college and became the judge-pandit of the Supreme Court in Calcutta, whose British judges needed learned men to explain Hindu law to them.",
+    "He gave an opinion that the shastras did not make sati, the burning of a widow with her dead husband, a duty. Banglapedia notes that he opposed the practice before [[person:ram-mohan-roy|Ram Mohan Roy]] did, and that Roy's pamphlet against sati relied on the same scriptural authority. He was not a follower of Roy, however. His Vedantachandrika (1817) is usually read as a defence of image worship against Roy's writings on the Vedanta.",
+    "He died in early June 1819. Ten years later [[person:lord-william-bentinck|Lord William Bentinck]] banned sati, and those who argued for the ban could point to his opinion. Read [[event:ban-on-sati|the ban on sati]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He helped turn Bengali into a language of printed prose, and showed that an orthodox pandit could argue from the shastras against sati."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His printed books, the records of Fort William College, and accounts of the debate on sati."
+  },
+  {
+   "label": "debated",
+   "text": "How far he and the college shaped modern Bengali by preferring Sanskrit words over Persian and Arabic ones, and whether that was a gain."
+  }
+ ],
+ "related": [
+  "ram-mohan-roy",
+  "radhakanta-deb",
+  "lord-william-bentinck"
+ ],
+ "sources": [
+  {
+   "title": "Mrityunjay Vidyalankar (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Mrityunjay_Vidyalankar",
+   "unverified": true
+  },
+  {
+   "title": "Sisir Kumar Das, Sahibs and Munshis: An Account of the College of Fort William (1978)",
+   "url": "https://openlibrary.org/search?q=Sahibs+and+Munshis+Sisir+Kumar+Das",
+   "unverified": true
+  },
+  {
+   "title": "Lata Mani, Contentious Traditions: The Debate on Sati in Colonial India (University of California Press, 1998)",
+   "url": "https://openlibrary.org/search?q=Contentious+Traditions+Lata+Mani",
+   "unverified": true
+  }
+ ]
+}

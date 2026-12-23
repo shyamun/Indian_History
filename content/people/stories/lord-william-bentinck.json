@@ -1,0 +1,87 @@
+{
+ "id": "lord-william-bentinck",
+ "name": "Lord William Bentinck",
+ "names": {
+  "hi": "लॉर्ड विलियम बेंटिंक",
+  "kn": "ಲಾರ್ಡ್ ವಿಲಿಯಂ ಬೆಂಟಿಂಕ್",
+  "ta": "வில்லியம் பெண்டிங்க் பிரபு",
+  "te": "లార్డ్ విలియం బెంటింక్",
+  "ml": "വില്യം ബെന്റിങ്ക് പ്രഭു"
+ },
+ "tagline": "Governor-General of the East India Company, 1828–1835, who banned sati and turned government schooling towards English",
+ "life": "1774–1839",
+ "regions": [
+  "east",
+  "ganga",
+  "south"
+ ],
+ "places": [
+  "calcutta",
+  "madras"
+ ],
+ "summary": "Lord William Bentinck, a son of a British duke, was Governor of Madras from 1803 and was sent home after the sepoy rising at Vellore in 1806. He came back in 1828 as Governor-General in Calcutta. His government banned sati in 1829, backed the campaign against the thugs, cut the Company's costs, opened more posts as judges to Indians, and in 1835 chose to spend its education money on English. British liberals praised him as a reformer; many historians also point out that his reforms served the Company's finances and its claim to rule.",
+ "story": [
+  {
+   "heading": "Madras and Vellore",
+   "when": "1774–1827",
+   "text": [
+    "William Bentinck was born in 1774, the second son of the third Duke of Portland, who was twice prime minister of Britain. He became an army officer and, still under thirty, was made Governor of Madras in 1803.",
+    "In July 1806 the sepoys at Vellore rose against their British officers. New army rules on dress and appearance had alarmed them, and they feared for their religion. The rising was crushed with heavy loss of life, and Bentinck was recalled in 1807. Records show the lesson stayed with him: years later he moved slowly on anything that touched the faith of the army. In between he fought in Spain, served as a British envoy in Sicily and sat in Parliament."
+   ]
+  },
+  {
+   "heading": "Savings and sati",
+   "when": "1828–1832",
+   "text": [
+    "He arrived in Calcutta as Governor-General in July 1828. The Company was in debt after its war in Burma, and his first task was to save money. He cut allowances paid to officers, which made him unpopular in the army.",
+    "The great question of the day was sati. [[person:ram-mohan-roy|Ram Mohan Roy]] and other reformers argued that Hindu scripture did not require it; orthodox leaders said it was a sacred custom. Bentinck asked judges, magistrates and army officers whether a ban would cause unrest, and most said it would not. On 4 December 1829 his council passed Regulation XVII, which made sati a crime in the Bengal Presidency. Read [[event:ban-on-sati|the story of the ban]]. [[person:radhakanta-deb|Radhakanta Deb]] and the Dharma Sabha appealed to London, and lost in 1832."
+   ]
+  },
+  {
+   "heading": "Thugs, courts and English",
+   "when": "1830–1839",
+   "text": [
+    "His government backed [[person:william-sleeman|William Sleeman]]'s campaign of arrests and trials against the thugs. In 1831 it took over the government of Mysore, saying it was badly run. It ended the old provincial courts of appeal, gave Indians more and better-paid posts as judges and deputy magistrates, and in 1835 founded a medical college in Calcutta. Under the Charter Act of 1833 his title became Governor-General of India.",
+    "Officials were divided over what Indians should learn: Sanskrit, Arabic and Persian, or English. In March 1835, after Thomas Macaulay's famous minute, Bentinck's government decided to spend its education funds on English teaching. He left India that month, sat in Parliament for Glasgow, and died in 1839."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the governor-general who banned sati and set Indian education on an English path; his reforms helped shape the idea that British rule was a duty to improve India, an idea Indian nationalists later challenged."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His minute of 8 November 1829 on sati, his letters (published in full in 1977), the regulations of his government and the records of the Company."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his reforms came mainly from Indian reformers, from missionaries, from British liberal ideas or from the Company's own needs, and how far the decision of 1835 weakened learning in Indian languages."
+  }
+ ],
+ "related": [
+  "ram-mohan-roy",
+  "william-sleeman",
+  "radhakanta-deb"
+ ],
+ "sources": [
+  {
+   "title": "Bentinck, Lord William (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Bentinck,_Lord_William"
+  },
+  {
+   "title": "Biography of Lord William Henry Cavendish-Bentinck (Manuscripts and Special Collections, University of Nottingham)",
+   "url": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/collectionsindepth/family/portland/biographies/biographyoflordwilliamhenrycavendish-bentinck(1774-1839;mpandgovernorgeneralofindia).aspx"
+  },
+  {
+   "title": "John Rosselli, Lord William Bentinck: The Making of a Liberal Imperialist (1974), Open Library",
+   "url": "https://openlibrary.org/search?q=Lord+William+Bentinck+Rosselli",
+   "unverified": true
+  },
+  {
+   "title": "Lord William Bentinck (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lord_William_Bentinck",
+   "unverified": true
+  }
+ ]
+}

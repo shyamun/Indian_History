@@ -1,0 +1,79 @@
+{
+ "id": "jagannath-shankarshet",
+ "name": "Jagannath Shankarshet",
+ "names": {
+  "hi": "जगन्नाथ शंकरशेट",
+  "kn": "ಜಗನ್ನಾಥ ಶಂಕರಶೇಟ್",
+  "ta": "ஜகந்நாத் ஷங்கர்சேட்",
+  "te": "జగన్నాథ్ శంకర్‌శేట్",
+  "ml": "ജഗന്നാഥ് ശങ്കർശേഠ്"
+ },
+ "tagline": "Bombay merchant known as Nana, who backed schools, the city's first railway and early Indian political associations",
+ "life": "1803–1865",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "bombay",
+  "thane"
+ ],
+ "summary": "Jagannath Shankarshet, called Nana, was a rich Bombay merchant who spent much of his life and money on the city's public life. He helped found the society that grew into Bombay's system of schools and Elphinstone College, and he was one of the two Indians on the board of the Great Indian Peninsula Railway, which ran India's first passenger train in 1853. He helped found the Bombay Association in 1852 and was among the first Indians named to Bombay's Legislative Council.",
+ "story": [
+  {
+   "heading": "A merchant family",
+   "when": "1803–1822",
+   "text": [
+    "He was born in 1803 into a wealthy Daivadnya family of jewellers and traders. His father, Shankar Murkute, did so well in jewels and diamonds that he was called Shankar Sheth, and a street in the old city, Gunbow Street, was named after the family's grandfather, Ganba Shett. Accounts say foreign merchants trusted Jagannath to keep their wealth for them."
+   ]
+  },
+  {
+   "heading": "Schools",
+   "when": "1822–1856",
+   "text": [
+    "In 1822, under the governor [[person:mountstuart-elphinstone|Mountstuart Elphinstone]], Shankarshet was among the founders of a society for schools and school books, which became the Bombay Native Education Society and, after several changes of name, the Elphinstone institution. He sat on the Board of Education, helped set up Elphinstone College, and was one of the first Indians admitted to the Asiatic Society of Bombay. He helped pay for the girls' schools of the Students' Literary and Scientific Society, though some in his own community opposed them, and he gave land at Grant Road for a theatre."
+   ]
+  },
+  {
+   "heading": "Railway and council",
+   "when": "1845–1865",
+   "text": [
+    "In 1845 he and [[person:sir-jamsetjee-jejeebhoy|Sir Jamsetjee Jejeebhoy]] formed an Indian Railway Association to press for a line from Bombay. When the Great Indian Peninsula Railway was set up, the two were the only Indians among its directors, and Shankarshet rode on [[event:first-passenger-train|the first passenger train]] to Thane on 16 April 1853.",
+    "On 26 August 1852 he was among the founders of the Bombay Association, one of the first political bodies of Indians in the city. After the revolt of 1857 the British suspected him of a part in it, but nothing was proved. Under the Indian Councils Act of 1861 he was nominated to the Bombay Legislative Council and sat from 1862 until his death on 31 July 1865."
+   ]
+  }
+ ],
+ "legacy": [
+  "A statue of him stands at the Asiatic Society of Mumbai, and Nana Chowk at Grant Road is named after him. In July 2025 the chief minister of Maharashtra said the state had approved renaming Mumbai Central station after him and was waiting for the central government's approval."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Bombay Native Education Society, the railway company and the Legislative Council, and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "His exact date and place of birth: some accounts give 10 February 1803 at Murbad near Thane, others a date in Bombay."
+  }
+ ],
+ "related": [
+  "sir-jamsetjee-jejeebhoy",
+  "mountstuart-elphinstone",
+  "dadabhai-naoroji"
+ ],
+ "sources": [
+  {
+   "title": "Jagannath Nana Shankar Shett (Mumbai pages, Tata Institute of Fundamental Research)",
+   "url": "https://theory.tifr.res.in/bombay/persons/jagannath-shankarshet.html",
+   "unverified": true
+  },
+  {
+   "title": "Jagannath Shankarseth (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jagannath_Shankarseth",
+   "unverified": true
+  },
+  {
+   "title": "Will Mumbai Central soon be known by a new name? CM Devendra Fadnavis responds (Lokmat Times, 14 July 2025)",
+   "url": "https://www.lokmattimes.com/mumbai/will-mumbai-central-soon-be-known-by-a-new-name-cm-devendra-fadnavis-responds-a525"
+  }
+ ]
+}

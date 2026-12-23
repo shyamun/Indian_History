@@ -1,0 +1,81 @@
+{
+ "id": "diwan-mulraj",
+ "name": "Diwan Mulraj",
+ "names": {
+  "hi": "दीवान मूलराज",
+  "kn": "ದಿವಾನ್ ಮೂಲರಾಜ್",
+  "ta": "திவான் மூல்ராஜ்",
+  "te": "దీవాన్ మూల్‌రాజ్",
+  "ml": "ദിവാൻ മൂൽരാജ്"
+ },
+ "tagline": "Sikh state's governor of Multan whose revolt in 1848 began the Second Anglo-Sikh War",
+ "life": "1814–1851",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "multan",
+  "lahore",
+  "buxar"
+ ],
+ "summary": "Diwan Mulraj governed Multan for the Sikh state of Lahore, a post he inherited from his father in 1844. In April 1848, after he had resigned, soldiers of his garrison killed two British officers sent to take over the city, and he found himself at the head of a revolt that grew into the Second Anglo-Sikh War. He held Multan through a long siege and surrendered in January 1849. Whether he planned the killings or was swept along by his soldiers is still argued.",
+ "story": [
+  {
+   "heading": "Governor of Multan",
+   "when": "1814–1847",
+   "text": [
+    "Mulraj was the son of Diwan Sawan Mal, who governed Multan for [[person:ranjit-singh|Ranjit Singh]] and his successors. During his father's lifetime he served as a district officer at Shujabad and Jhang. When Sawan Mal died in September 1844, Mulraj took over Multan, paying the Lahore government a large yearly revenue.",
+    "The Lahore court, short of money, demanded a heavy succession fee as well, which according to the Encyclopaedia of Sikhism he could not pay. In 1846 the terms were changed: part of his territory was taken away and the revenue raised. After the First Anglo-Sikh War the Lahore government was run under British direction. In December 1847 Mulraj offered to resign, and the British resident accepted, from March 1848."
+   ]
+  },
+  {
+   "heading": "Revolt",
+   "when": "1848",
+   "text": [
+    "A new governor, Sardar Kahn Singh, came to Multan with two British officers, Patrick Vans Agnew and William Anderson. In April 1848, soon after they arrived, soldiers of the Multan garrison attacked and killed the two officers. One account says the troops also held Mulraj himself captive. Whether he ordered the attack or was forced along by his soldiers is still argued, but he now led an open revolt.",
+    "A young British officer, Herbert Edwardes, raised local troops, joined forces with the state of Bahawalpur, beat Mulraj's men in the field and shut him inside Multan. [[person:lord-dalhousie|Lord Dalhousie]] and [[person:lord-gough|Lord Gough]] waited for the cooler season before sending a large army, and meanwhile Sikh commanders elsewhere in the Punjab rose too. What began at Multan became [[event:annexation-of-punjab|the war that ended the Sikh kingdom]]."
+   ]
+  },
+  {
+   "heading": "Siege and captivity",
+   "when": "1848–1851",
+   "text": [
+    "A large Company army besieged Multan from December 1848. A shell blew up the main powder store in the fort, and after weeks of bombardment the city was stormed. Mulraj surrendered on 22 January 1849. He was tried for the killing of the two officers and sentenced to death, but Dalhousie changed the sentence to transportation for life. He died in British custody near Buxar, on the way east, in August 1851."
+   ]
+  }
+ ],
+ "legacy": [
+  "The revolt he led, willingly or not, gave the Company the occasion to fight and annex the Punjab in 1849."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British official papers on the Punjab, the record of his trial, and Herbert Edwardes's own account of the campaign, A Year on the Punjab Frontier."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Mulraj ordered the killing of Vans Agnew and Anderson or was pushed into revolt by his own troops; British officials at the time blamed him; some later historians think his own troops forced his hand."
+  }
+ ],
+ "related": [
+  "lord-dalhousie",
+  "lord-gough",
+  "ranjit-singh"
+ ],
+ "sources": [
+  {
+   "title": "Mul Raj, Diwan (1814–1851), Encyclopaedia of Sikhism (Punjabi University)",
+   "url": "https://eos.learnpunjabi.org/MUL%20RAJ%20DIWAN%20(1814-1851).html"
+  },
+  {
+   "title": "Herbert Edwardes, A Year on the Punjab Frontier in 1848–49 (1851)",
+   "url": "https://openlibrary.org/search?q=A+Year+on+the+Punjab+Frontier+Edwardes",
+   "unverified": true
+  },
+  {
+   "title": "Diwan Mulraj Chopra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dewan_Mulraj",
+   "unverified": true
+  }
+ ]
+}

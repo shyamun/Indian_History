@@ -1,0 +1,94 @@
+{
+ "id": "lord-ellenborough",
+ "name": "Lord Ellenborough",
+ "names": {
+  "hi": "लॉर्ड एलनबरो",
+  "kn": "ಲಾರ್ಡ್ ಎಲೆನ್‌ಬರೋ",
+  "ta": "எலன்பரோ பிரபு",
+  "te": "లార్డ్ ఎలెన్‌బరో",
+  "ml": "എല്ലൻബറോ പ്രഭു"
+ },
+ "tagline": "Governor-General of the East India Company, 1842–1844, who ended the Afghan war, approved the conquest of Sindh and was recalled by the Company's directors",
+ "life": "1790–1871",
+ "regions": [
+  "northwest",
+  "central"
+ ],
+ "places": [
+  "hyderabad_sindh",
+  "gwalior",
+  "agra"
+ ],
+ "summary": "Lord Ellenborough, a British politician who had several times headed the government's board for Indian affairs, came to India in 1842 just after the disaster in Afghanistan. He brought the Company's armies out of Afghanistan, approved the conquest of Sindh in 1843 and sent an army against Gwalior later that year. The Company's directors recalled him in 1844. In 1858, back in charge of Indian affairs in London, he had to resign after attacking Lord Canning's handling of the revolt.",
+ "story": [
+  {
+   "heading": "A minister for India",
+   "when": "1790–1841",
+   "text": [
+    "Edward Law was born in 1790, the son of a Lord Chief Justice of England, and became Lord Ellenborough on his father's death. A Tory politician, he was president of the Board of Control, the British government's office that supervised the East India Company, in 1828–1830, 1834–1835 and again in 1841. He was among those who argued that India should be governed directly by the Crown rather than by a trading company."
+   ]
+  },
+  {
+   "heading": "Out of Afghanistan",
+   "when": "1842",
+   "text": [
+    "He took office in Calcutta on 28 February 1842, weeks after the British army retreating from Kabul had been destroyed in the passes. He wanted to leave Afghanistan, but first to restore British prestige. That autumn two British armies marched back to Kabul, damaged the city and then withdrew, and Dost Muhammad, the ruler the British had overthrown in 1839, returned to the throne.",
+    "Ellenborough ordered that a pair of gates be carried from Mahmud of Ghazni's tomb to India, claiming they were the gates of Somnath, and issued a 'Proclamation of the Gates' about avenging an old insult. The gates turned out to be Afghan work and were kept in the Agra Fort. The proclamation was mocked in the British Parliament. Read more in [[event:sack-of-somnath|the story of Somnath]]."
+   ]
+  },
+  {
+   "heading": "Sindh and Gwalior",
+   "when": "1842–1844",
+   "text": [
+    "Later in 1842 he sent [[person:sir-charles-napier|Sir Charles Napier]] to Sindh with full military and political power. Napier forced a harsh new treaty on the Talpur Mirs, defeated their armies at Miani and Dubba in 1843, and Ellenborough announced that Sindh was annexed. [[person:james-outram|James Outram]], who had dealt with the Mirs, said Napier had provoked the war; many in Britain called the conquest unjust. Read [[event:conquest-of-sindh|the conquest of Sindh]].",
+    "In 1843 a quarrel broke out at Gwalior over who should govern for the boy ruler of the Scindia family. Ellenborough sent an army, which defeated Gwalior's troops in two battles in December 1843, and the state was put under a regency council supervised by a British Resident.",
+    "His quarrels with the Company's civil officials and the cost of his wars wore out the directors' patience. In June 1844 they used their right to recall him. The British government, which had supported him, made him an earl."
+   ]
+  },
+  {
+   "heading": "The despatch of 1858",
+   "when": "1858–1871",
+   "text": [
+    "In 1858 he headed the Board of Control once more, just as the Crown was taking over India from the Company. He wrote a sharp despatch criticising [[person:lord-canning|Lord Canning]]'s proclamation on confiscating land in Awadh after the revolt. It was made public, the outcry was loud, and he resigned. He died in 1871."
+   ]
+  }
+ ],
+ "legacy": [
+  "His two years in India added Sindh to British India and tightened the Company's grip on Gwalior; his showmanship over the Somnath gates helped make an old raid a symbol in modern Indian politics."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His proclamations and letters, the papers on Afghanistan and Sindh printed for Parliament, the debates in Parliament, and the rival books of Napier and Outram on Sindh."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he and Napier planned the conquest of Sindh from the start or were drawn into it, and how far his wars were about defence, trade or prestige."
+  }
+ ],
+ "related": [
+  "sir-charles-napier",
+  "james-outram",
+  "lord-canning"
+ ],
+ "sources": [
+  {
+   "title": "Ellenborough, Lord (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Ellenborough,_Lord"
+  },
+  {
+   "title": "Ellenborough, Earl of (Encyclopedia.com)",
+   "url": "https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ellenborough-earl"
+  },
+  {
+   "title": "Albert H. Imlah, Lord Ellenborough: A Biography of Edward Law, Earl of Ellenborough (Harvard, 1939), Open Library",
+   "url": "https://openlibrary.org/search?q=Lord+Ellenborough+Imlah",
+   "unverified": true
+  },
+  {
+   "title": "Edward Law, 1st Earl of Ellenborough (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Edward_Law,_1st_Earl_of_Ellenborough",
+   "unverified": true
+  }
+ ]
+}

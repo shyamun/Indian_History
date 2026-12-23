@@ -1,0 +1,93 @@
+{
+ "id": "archibald-campbell",
+ "name": "Archibald Campbell",
+ "names": {
+  "hi": "आर्चिबाल्ड कैंपबेल",
+  "kn": "ಆರ್ಚಿಬಾಲ್ಡ್ ಕ್ಯಾಂಪ್‌ಬೆಲ್",
+  "ta": "ஆர்ச்சிபால்ட் கேம்பெல்",
+  "te": "ఆర్చిబాల్డ్ కాంప్‌బెల్",
+  "ml": "ആർക്കിബാൾഡ് കാംബെൽ"
+ },
+ "tagline": "Scottish general who led the East India Company's invasion of Burma in 1824–26 and forced the peace of Yandabo",
+ "life": "1769–1843",
+ "regions": [
+  "seasia",
+  "northeast",
+  "east"
+ ],
+ "places": [
+  "yangon",
+  "calcutta"
+ ],
+ "summary": "Archibald Campbell was a Scottish soldier who spent most of his life in Britain's wars, first in south India, then in Portugal and finally in Burma. In 1824 he led the East India Company's sea-borne expedition to Rangoon. In 1826 his advance up the Irrawaddy brought the Burmese court to make peace at Yandabo, a treaty that ended Burmese rule in Assam and Manipur and opened the Northeast to the Company. Thousands of his men died on the way, most of them from disease.",
+ "story": [
+  {
+   "heading": "Mysore and Portugal",
+   "when": "1769–1821",
+   "text": [
+    "He was born on 12 March 1769, the son of an army officer, and joined the British army in 1787. The next year he sailed to India with his regiment. Accounts of his career say he fought in the wars against [[person:tipu-sultan|Tipu Sultan]] of Mysore in the 1790s and was present when Seringapatam was taken in 1799. Ill health sent him home in 1801.",
+    "In the long war against Napoleon he served in Portugal, where he helped to train the Portuguese army and rose to be a general. He stayed in Portuguese service until 1820."
+   ]
+  },
+  {
+   "heading": "Rangoon and the Irrawaddy",
+   "when": "1824–1826",
+   "text": [
+    "In 1824 the Company went to war with Burma, whose armies had overrun Assam and Manipur and reached the borders of Bengal. On 11 May 1824 a fleet from Calcutta and Madras landed Campbell's troops at Rangoon. The people of the town had fled, taking their food with them. Through the monsoon his army held Rangoon but suffered badly from fever, dysentery and hunger.",
+    "In December 1824 the Burmese general [[person:maha-bandula|Maha Bandula]] attacked Campbell's lines around the Shwedagon pagoda and was beaten back. Bandula was killed at Danubyu in April 1825, and Campbell moved up the river to Prome. Talks failed late in 1825, and early in 1826 his army pushed on, defeating a last Burmese stand at Pagan. When it was a few days' march from Ava, the envoys of King [[person:bagyidaw|Bagyidaw]] accepted the Company's terms at Yandabo on 24 February 1826. Read [[event:treaty-of-yandabo|the story of the treaty]].",
+    "British accounts of the time praised the campaign for the obstacles it overcame. In Myanmar it is remembered as a foreign invasion, and Bandula as a national hero. Historians also point to its cost: it was one of the most expensive wars the Company had fought, and disease killed far more of its soldiers, British and Indian, than battle did."
+   ]
+  },
+  {
+   "heading": "After the war",
+   "when": "1826–1843",
+   "text": [
+    "After the treaty he commanded the Company's troops on the newly ceded Tenasserim coast and served there as civil commissioner, until ill health took him home in 1829. He was made a baronet in 1831. From 1831 to 1837 he was lieutenant-governor of New Brunswick in British North America, where he quarrelled with the elected assembly and was recalled. He died on 6 October 1843."
+   ]
+  }
+ ],
+ "legacy": [
+  "His march up the Irrawaddy settled the fate of the Brahmaputra valley: the treaty it won brought Assam under British rule and fixed Manipur's place as a protected kingdom."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The text of the Treaty of Yandabo, the army's dispatches printed in the London Gazette, memoirs of officers who served under him, and records of his later posts."
+  },
+  {
+   "label": "tradition",
+   "text": "Burmese court chronicles and memory, which tell the war from the other side and honour Maha Bandula."
+  },
+  {
+   "label": "debated",
+   "text": "How much credit belongs to Campbell's generalship, and how much to the Company's ships, supplies and numbers, given the heavy losses to disease."
+  }
+ ],
+ "related": [
+  "maha-bandula",
+  "bagyidaw",
+  "gambhir-singh"
+ ],
+ "sources": [
+  {
+   "title": "Sir Archibald Campbell (The Canadian Encyclopedia)",
+   "url": "https://thecanadianencyclopedia.ca/en/article/sir-archibald-campbell",
+   "unverified": true
+  },
+  {
+   "title": "Sir Archibald Campbell, in The Scottish Nation (Electric Scotland)",
+   "url": "https://electricscotland.com/HISTORY/other/campbell_archibald2.htm",
+   "unverified": true
+  },
+  {
+   "title": "Thant Myint-U, The River of Lost Footsteps: A Personal History of Burma (2006)",
+   "url": "https://openlibrary.org/search?q=The+River+of+Lost+Footsteps+Thant+Myint-U",
+   "unverified": true
+  },
+  {
+   "title": "Sir Archibald Campbell, 1st Baronet (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sir_Archibald_Campbell,_1st_Baronet",
+   "unverified": true
+  }
+ ]
+}

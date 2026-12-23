@@ -1,0 +1,85 @@
+{
+ "id": "henry-lawrence",
+ "name": "Henry Lawrence",
+ "names": {
+  "hi": "हेनरी लॉरेंस",
+  "kn": "ಹೆನ್ರಿ ಲಾರೆನ್ಸ್",
+  "ta": "ஹென்றி லாரன்ஸ்",
+  "te": "హెన్రీ లారెన్స్",
+  "ml": "ഹെൻറി ലോറൻസ്"
+ },
+ "tagline": "Company officer who ran the Punjab from Lahore after the first Anglo-Sikh war and was killed defending the Lucknow Residency in 1857",
+ "life": "1806–1857",
+ "regions": [
+  "northwest",
+  "ganga",
+  "himalaya"
+ ],
+ "places": [
+  "lahore",
+  "lucknow",
+  "kathmandu"
+ ],
+ "summary": "Henry Lawrence was an artillery officer who became one of the East India Company's best-known political officers. After the First Anglo-Sikh War he signed the treaty of Amritsar and, as resident at Lahore, governed the Punjab in the name of the boy Maharaja. He argued for gentler treatment of the Sikh nobles and lost that argument to Dalhousie. In 1857 he was Chief Commissioner of Awadh and was killed in the first days of the siege of Lucknow.",
+ "story": [
+  {
+   "heading": "Soldier and surveyor",
+   "when": "1806–1846",
+   "text": [
+    "He was born on 28 June 1806 in Ceylon, where his father, an army officer of Irish family, was serving. He joined the Company's Bengal Artillery in 1823 and served in the war against Burma in Arakan, where he fell ill and was sent home to recover.",
+    "Back in India he worked on the revenue survey of the North-Western Provinces, which taught him much about villages and land. During the First Afghan War he served as a political officer on the Punjab frontier, and from 1843 to 1846 he was the British resident at the court of Nepal."
+   ]
+  },
+  {
+   "heading": "Master of Lahore",
+   "when": "1846–1853",
+   "text": [
+    "After the Company defeated the Sikh army in 1846, Lawrence and Frederick Currie signed [[event:treaty-of-amritsar|the treaty of Amritsar]], which gave Kashmir to [[person:gulab-singh|Gulab Singh]] for 75 lakh rupees. Critics then and later said that the people of Kashmir had been sold without being asked. Under the Treaty of Bhyrowal in December 1846, Lawrence as resident had 'full authority' over every department of the Lahore state until Duleep Singh came of age. Maharani Jind Kaur was removed from the regency and sent away from Lahore in 1847. Many Sikhs resented both her treatment and the British presence in their capital.",
+    "In 1847 he founded a school at Sanawar in the hills for the children of British soldiers, the first of the Lawrence schools. After the Second Anglo-Sikh War and [[event:annexation-of-punjab|the annexation of the Punjab]] in 1849, he led its Board of Administration with his brother John. Henry, who knew the Sikh nobles well, wanted them treated generously; [[person:lord-dalhousie|Lord Dalhousie]] preferred John's more direct methods. In 1853 Henry was moved to Rajputana."
+   ]
+  },
+  {
+   "heading": "Lucknow",
+   "when": "1857",
+   "text": [
+    "In March 1857 he became Chief Commissioner of Awadh, a year after [[event:annexation-of-awadh|its annexation]]. He is said to have tried to win back the taluqdars and the old court's servants, angered by the new land settlement, and he began to store food and arms in the Residency.",
+    "When the sepoys rose, he led a force out against them, and on 30 June it was defeated at Chinhat. The British, their families and loyal sepoys, some three thousand people, withdrew into the Residency compound. On 2 July Lawrence was badly wounded by a shell, and he died on 4 July 1857. The garrison held out until it was brought out in November."
+   ]
+  }
+ ],
+ "legacy": [
+  "British writers made him the hero of Lucknow and a model of the sympathetic officer. Indian historians also see him as an able agent of the Company's expansion, who helped transfer Kashmir and ran the Punjab in a Maharaja's name before it was annexed."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His letters and official reports, Company records on the Punjab and Awadh, and diaries of survivors of the siege of Lucknow. The first full biography, by his friend Herbert Edwardes and Herman Merivale, is admiring."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his gentler policy towards the Sikh and Awadh nobility was a real alternative to Dalhousie's, or a softer road to the same end."
+  }
+ ],
+ "related": [
+  "lord-dalhousie",
+  "gulab-singh",
+  "begum-hazrat-mahal"
+ ],
+ "sources": [
+  {
+   "title": "Henry Montgomery Lawrence (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Henry_Montgomery_Lawrence",
+   "unverified": true
+  },
+  {
+   "title": "Sir Henry Lawrence (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Henry-Montgomery-Lawrence",
+   "unverified": true
+  },
+  {
+   "title": "Herbert Edwardes and Herman Merivale, Life of Sir Henry Lawrence (1872)",
+   "url": "https://openlibrary.org/search?q=Life+of+Sir+Henry+Lawrence+Edwardes",
+   "unverified": true
+  }
+ ]
+}

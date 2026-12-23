@@ -1,0 +1,88 @@
+{
+ "id": "bagyidaw",
+ "name": "Bagyidaw",
+ "names": {
+  "hi": "बाग्यीदॉ",
+  "kn": "ಬಾಗ್ಯಿದಾ",
+  "ta": "பாக்யிதாவ்",
+  "te": "బాగ్యిదా",
+  "ml": "ബാഗിഡോ"
+ },
+ "tagline": "King of Burma whose armies held Assam and Manipur, and who lost them, with Arakan and Tenasserim, in the first war with the East India Company",
+ "life": "1784–1846",
+ "regions": [
+  "seasia",
+  "northeast"
+ ],
+ "places": [
+  "yangon",
+  "guwahati",
+  "imphal"
+ ],
+ "summary": "Bagyidaw ruled Burma from 1819, when the Konbaung kingdom was at its widest and its armies held Assam and Manipur. That advance brought Burma to the edge of the Company's Bengal, and in 1824 the two went to war. His envoys signed the treaty of Yandabo in 1826, giving up Assam, Manipur, Arakan and Tenasserim. In 1837 his brother took the throne, and he died a prisoner in 1846.",
+ "story": [
+  {
+   "heading": "The widest kingdom",
+   "when": "1784–1824",
+   "text": [
+    "Bagyidaw was born in 1784, a grandson of King Bodawpaya of the Konbaung dynasty, and succeeded him in 1819. Little is known of him as a person beyond what courtiers and, later, British envoys wrote.",
+    "In the year he came to the throne, Burmese armies entered Assam again and overran Manipur. By about 1821 Burma ruled Assam directly. Assamese chronicles remember these years as a time of killings and captives, the time of the Maan, the Burmese; Manipuris call them the 'seven years' devastation'. Burma's leading general was [[person:maha-bandula|Maha Bandula]]. Disputes over refugees, over a small island at the mouth of the Naf river and over Cachar followed, and in March 1824 the Company declared war."
+   ]
+  },
+  {
+   "heading": "War and the treaty",
+   "when": "1824–1826",
+   "text": [
+    "The court at Ava was confident; Burmese armies had won many wars against their neighbours. But in May 1824 a Company fleet landed troops under [[person:archibald-campbell|Archibald Campbell]] at Rangoon. Bandula was recalled to defend the heartland and was killed at Danubyu in April 1825. In the northeast, Company troops took Guwahati and the old Ahom capital, and [[person:gambhir-singh|Gambhir Singh]] drove the Burmese out of Manipur.",
+    "Talks late in 1825 failed because the court would not accept the Company's terms. After a last defeat at Pagan, Bagyidaw's envoys signed [[event:treaty-of-yandabo|the treaty of Yandabo]] on 24 February 1826. Burma gave up all claims on Assam, Cachar and Jaintia, recognised Gambhir Singh in Manipur, ceded Arakan and Tenasserim and agreed to pay one crore rupees in instalments."
+   ]
+  },
+  {
+   "heading": "After the defeat",
+   "when": "1826–1846",
+   "text": [
+    "The indemnity was a heavy burden, and the commercial treaty that the Company's envoy John Crawfurd obtained at Ava later in 1826 gave the Company little. A British resident later lived at Ava, and in 1834 the Company accepted that the Kabaw valley, between Manipur and Burma, belonged to Burma, a decision Manipur resented.",
+    "British envoys reported that the king took less part in government, and that his queen and her brother gained great power at court. In 1837 his brother, the Tharrawaddy prince, rose against him and took the throne. Bagyidaw lived under guard until his death in 1846."
+   ]
+  }
+ ],
+ "legacy": [
+  "The treaty signed in his name ended Burmese rule in Assam and Manipur and brought the Company into the northeast; the frontier it began to shape still divides India from Myanmar. In Myanmar his reign is remembered as the first loss of Burmese land to the British."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The text of the treaty of Yandabo, Company dispatches and the published accounts of British envoys to Ava, with the Burmese royal chronicles."
+  },
+  {
+   "label": "tradition",
+   "text": "Assamese and Manipuri chronicles and memory of the Burmese invasions, whose figures for the dead and captured vary widely."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Company went to war to protect Bengal or used the frontier crisis to expand."
+  }
+ ],
+ "related": [
+  "maha-bandula",
+  "gambhir-singh",
+  "archibald-campbell"
+ ],
+ "sources": [
+  {
+   "title": "Bagyidaw (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bagyidaw",
+   "unverified": true
+  },
+  {
+   "title": "Anglo-Burmese Wars (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Anglo-Burmese-Wars",
+   "unverified": true
+  },
+  {
+   "title": "Thant Myint-U, The River of Lost Footsteps: Histories of Burma (2006)",
+   "url": "https://openlibrary.org/search?q=The+River+of+Lost+Footsteps",
+   "unverified": true
+  }
+ ]
+}

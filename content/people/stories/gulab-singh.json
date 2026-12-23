@@ -1,0 +1,93 @@
+{
+ "id": "gulab-singh",
+ "name": "Gulab Singh",
+ "names": {
+  "hi": "गुलाब सिंह",
+  "kn": "ಗುಲಾಬ್ ಸಿಂಗ್",
+  "ta": "குலாப் சிங்",
+  "te": "గులాబ్ సింగ్",
+  "ml": "ഗുലാബ് സിംഗ്"
+ },
+ "tagline": "Dogra noble of Ranjit Singh's court who became the first Maharaja of Jammu and Kashmir under the Treaty of Amritsar",
+ "life": "1792–1857",
+ "regions": [
+  "himalaya",
+  "northwest"
+ ],
+ "places": [
+  "srinagar",
+  "lahore",
+  "amritsar"
+ ],
+ "summary": "Gulab Singh was a Dogra Rajput from Jammu who rose in the service of Maharaja Ranjit Singh and was made Raja of Jammu in 1822. Through his general Zorawar Singh he built a mountain territory reaching to Ladakh and Baltistan. After the Sikh state lost its first war with the British in 1846, he received Kashmir from the East India Company for 75 lakh rupees under the Treaty of Amritsar and became Maharaja of a new state, Jammu and Kashmir, which his family ruled until 1947. Dogra histories remember him as a builder; many Kashmiris remember the treaty as a sale.",
+ "story": [
+  {
+   "heading": "In Ranjit Singh's service",
+   "when": "1792–1839",
+   "text": [
+    "He was born on 18 October 1792 into the Jamwal clan of Dogra Rajputs, whose family had long ruled in the Jammu hills. In about 1812 he joined the army of [[person:ranjit-singh|Ranjit Singh]] at Lahore. He and his brothers Dhian Singh and Suchet Singh rose high at the Sikh court: Dhian Singh became chief minister, and in 1822 Ranjit Singh confirmed Gulab Singh as Raja of Jammu.",
+    "Though a vassal of Lahore, he built a large territory of his own. His general [[person:zorawar-singh|Zorawar Singh]] conquered Ladakh in the 1830s and Baltistan around 1840, and was killed invading western Tibet in 1841. Control of Ladakh gave the Dogras a hold on the trade in pashm wool, the raw material of Kashmir's shawls."
+   ]
+  },
+  {
+   "heading": "Between Lahore and the Company",
+   "when": "1839–1846",
+   "text": [
+    "After Ranjit Singh died in 1839, the Lahore court fell into years of murder and intrigue. Dhian Singh was killed in 1843, and Suchet Singh and Dhian Singh's son Hira Singh were also killed soon after. In 1844 the court sent troops against Jammu to extract money from him, but failed.",
+    "When the First Anglo-Sikh War began in December 1845, Gulab Singh kept his forces out of the fighting and stayed in touch with the British. After the Sikh defeat at Sobraon, the Lahore court asked him to negotiate the peace. By the Treaty of Lahore the Sikh state gave up the hill country, including Kashmir, in place of a war indemnity. A week later, on 16 March 1846, the Company signed the [[event:treaty-of-amritsar|Treaty of Amritsar]] with him: it handed him the hills between the Indus and the Ravi for 75 lakh rupees and a yearly token tribute, and he accepted British supremacy. His critics, then and since, say he betrayed the Sikh state; his admirers say he was a realist who saved what he could."
+   ]
+  },
+  {
+   "heading": "Maharaja",
+   "when": "1846–1857",
+   "text": [
+    "He did not get Kashmir at once. The Sikh governor of the valley resisted, on secret orders from Lahore, until British and Lahore troops came against him in November 1846. Gulab Singh now ruled Jammu, Kashmir, Ladakh and Baltistan, peoples of many languages and faiths. Accounts by European travellers and later Kashmiri writers describe heavy taxes, forced labour and great hardship in the valley in these years; Dogra histories stress order and peace, and historians weigh these accounts differently.",
+    "He stayed on the British side in the Second Anglo-Sikh War of 1848–49 and again in the revolt of 1857, when troops of his state helped the British at Delhi. He died on 30 June 1857 and was succeeded by his son [[person:ranbir-singh|Ranbir Singh]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded the princely state of Jammu and Kashmir, joining lands and peoples that had never been ruled together; the arguments over that state, and over the treaty that made it, run through South Asian history to this day."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The texts of the Treaties of Lahore and Amritsar, British political correspondence, Persian chronicles of the Lahore and Jammu courts, and European travellers' accounts of Kashmir."
+  },
+  {
+   "label": "tradition",
+   "text": "Dogra family histories such as the Gulabnama, which present him as a skilled ruler who united the hills, and Kashmiri poems and memories of the treaty as the sale of a people."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he betrayed the Lahore state or acted as a realist, and how harsh early Dogra rule in the valley really was."
+  }
+ ],
+ "related": [
+  "ranjit-singh",
+  "zorawar-singh",
+  "ranbir-singh"
+ ],
+ "sources": [
+  {
+   "title": "Gulab Singh (New World Encyclopedia)",
+   "url": "https://www.newworldencyclopedia.org/entry/Gulab_Singh",
+   "unverified": true
+  },
+  {
+   "title": "Gulab Singh (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Gulab-Singh",
+   "unverified": true
+  },
+  {
+   "title": "Mridu Rai, Hindu Rulers, Muslim Subjects: Islam, Rights, and the History of Kashmir (2004)",
+   "url": "https://openlibrary.org/search?q=Hindu+Rulers+Muslim+Subjects+Mridu+Rai",
+   "unverified": true
+  },
+  {
+   "title": "Gulab Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gulab_Singh",
+   "unverified": true
+  }
+ ]
+}

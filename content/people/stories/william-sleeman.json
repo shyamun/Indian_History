@@ -1,0 +1,87 @@
+{
+ "id": "william-sleeman",
+ "name": "William Sleeman",
+ "names": {
+  "hi": "विलियम स्लीमैन",
+  "kn": "ವಿಲಿಯಂ ಸ್ಲೀಮನ್",
+  "ta": "வில்லியம் ஸ்லீமன்",
+  "te": "విలియం స్లీమన్",
+  "ml": "വില്യം സ്ലീമാൻ"
+ },
+ "tagline": "Company officer who led the campaign against the thugs and, as Resident at Lucknow, warned against annexing Awadh",
+ "life": "1788–1856",
+ "regions": [
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "jabalpur",
+  "lucknow",
+  "gwalior"
+ ],
+ "summary": "William Sleeman was an officer of the East India Company's Bengal army who spent most of his career in central and northern India. From Jabalpur he led the campaign of the 1830s against the thugs, gangs said to strangle travellers in the name of the goddess Kali. As Resident at Lucknow he toured Awadh in 1849–50 and described its troubles in detail, yet warned the Company not to annex it. Historians still argue over how far his picture of the thugs was true.",
+ "story": [
+  {
+   "heading": "An officer in central India",
+   "when": "1788–1830",
+   "text": [
+    "Sleeman was born on 8 August 1788 at Stratton in Cornwall and joined the Company's Bengal army as a young man. He served in the war with Nepal in 1814–1816. From 1820 he held civil posts in the Saugor and Nerbudda territories, the land around Jabalpur in central India."
+   ]
+  },
+  {
+   "heading": "The campaign against the thugs",
+   "when": "1826–1848",
+   "text": [
+    "From about 1826 Sleeman began to collect reports of gangs who joined travellers on the road, strangled them and took their goods. With the backing of [[person:lord-william-bentinck|Lord William Bentinck]]'s government, he built up a campaign of arrests and trials. Its main tool was the 'approver': a captured man who was spared in return for naming others. Approvers were held in a special prison at Jabalpur, and their statements were used to draw up family trees and lists of suspects. A law of 1836 made it a crime simply to belong to a gang of thugs.",
+    "From 1835 Sleeman ran the work as superintendent, and from 1839 as commissioner for both thuggee and dacoity. Accounts of the time say that more than 1,400 men were hanged or transported for life. He also wrote a glossary of the thugs' secret language and a lively book about India, Rambles and Recollections of an Indian Official.",
+    "Historians read these records with care. Much of what is known comes from approvers who had every reason to say what officials wanted to hear. Some scholars argue that 'thuggee' as one ancient secret cult was largely a British idea; others, such as Kim Wagner, accept that gangs who robbed and killed travellers were real, but see them as bands of robbers rather than a single religious order."
+   ]
+  },
+  {
+   "heading": "Gwalior and Lucknow",
+   "when": "1843–1856",
+   "text": [
+    "Sleeman then served as Resident at the court of Gwalior, and in 1849 became Resident at Lucknow, at the court of [[person:wajid-ali-shah|Wajid Ali Shah]]. Over the winter of 1849–1850 he toured Awadh for about three months and kept a diary of robberies, fights between landholders and heavy revenue demands; it was later published as A Journey through the Kingdom of Oude. He was a sharp critic of the king's government, and supporters of annexation used his reports.",
+    "But he argued against taking the kingdom. Annexation, he warned, would look like greed, would damage British good faith with other rulers, and would anger the many sepoys who came from Awadh. He suggested that the Company run the administration for a time and leave the kingdom and its revenue to the royal family. He retired in 1854, and [[person:james-outram|James Outram]] followed him. Sleeman died at sea off Ceylon on 10 February 1856, on his way home, in the very days the Company was taking over Awadh. Read [[event:annexation-of-awadh|the annexation of Awadh]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name is tied to the British picture of the thugs, which shaped colonial policing and, many historians argue, later laws aimed at whole groups. His warning that annexing Awadh would anger the sepoys came true in 1857. A village in Madhya Pradesh, Sleemanabad, is named after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Sleeman's own reports and books, the records of the Thuggee and Dacoity Department, and his published diary of the tour of Awadh, a detailed but one-sided picture by a British official."
+  },
+  {
+   "label": "debated",
+   "text": "How real and how widespread thuggee was, and how far the approvers' testimony and British fears shaped the picture."
+  }
+ ],
+ "related": [
+  "lord-william-bentinck",
+  "wajid-ali-shah",
+  "james-outram"
+ ],
+ "sources": [
+  {
+   "title": "Sleeman, Sir William Henry (Encyclopaedia Britannica, 1911, on Wikisource)",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sleeman,_Sir_William_Henry"
+  },
+  {
+   "title": "Sir William Henry 'Thuggee' Sleeman (MANAS, University of California, Los Angeles)",
+   "url": "https://southasia.ucla.edu/history-politics/colonial-epistemologies/william-henry-thugee-sleeman"
+  },
+  {
+   "title": "W. H. Sleeman, A Journey through the Kingdom of Oude in 1849–1850 (Cambridge University Press reissue)",
+   "url": "https://cambridge.org/core/books/a-journey-through-the-kingdom-of-oude-in-18491850/DEAEBE8776766807FFE778AF8A66E358",
+   "unverified": true
+  },
+  {
+   "title": "Kim A. Wagner, Thuggee: Banditry and the British in Early Nineteenth-Century India (2007), Open Library",
+   "url": "https://openlibrary.org/search?q=Thuggee+Banditry+and+the+British+Wagner",
+   "unverified": true
+  }
+ ]
+}

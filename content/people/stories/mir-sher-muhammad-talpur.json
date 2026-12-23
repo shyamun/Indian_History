@@ -1,0 +1,79 @@
+{
+ "id": "mir-sher-muhammad-talpur",
+ "name": "Mir Sher Muhammad Talpur",
+ "names": {
+  "hi": "मीर शेर मुहम्मद तालपुर",
+  "kn": "ಮೀರ್ ಶೇರ್ ಮುಹಮ್ಮದ್ ತಾಲ್ಪುರ",
+  "ta": "மீர் ஷேர் முகம்மது தால்பூர்",
+  "te": "మీర్ షేర్ ముహమ్మద్ తాల్పూర్",
+  "ml": "മീർ ഷേർ മുഹമ്മദ് താൽപൂർ"
+ },
+ "tagline": "Talpur ruler of Mirpur Khas, the 'Lion of Sindh', who fought on against the Company after the other Mirs surrendered in 1843",
+ "life": "1810–1874",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hyderabad_sindh"
+ ],
+ "summary": "Mir Sher Muhammad Talpur ruled Mirpur Khas in eastern Sindh, one of the branches of the Talpur family that governed Sindh. When Sir Charles Napier defeated the senior Mirs at Miani in February 1843 and they surrendered, he refused to give up. He was beaten at Dubba in March 1843 and went into exile, and Sindh remembers him as Sher-e-Sindh, the Lion of Sindh.",
+ "story": [
+  {
+   "heading": "Mir of Mirpur Khas",
+   "when": "1810–1842",
+   "text": [
+    "He was born in 1810, the son of Mir Ali Murad Talpur, who founded Mirpur Khas. (He is not the same man as the Ali Murad of Khairpur who later sided with the British.) The Talpurs, a Baloch family, had ruled Sindh since 1783, with senior Mirs at Hyderabad and other branches at Khairpur and Mirpur Khas. Sher Muhammad succeeded his father in 1829."
+   ]
+  },
+  {
+   "heading": "The Lion of Sindh",
+   "when": "1843",
+   "text": [
+    "In 1842 [[person:sir-charles-napier|Sir Charles Napier]] came to Sindh and pressed a harsh new treaty on the Mirs. After Baloch fighters attacked the British Residency at Hyderabad in February 1843, Napier defeated the army of the Mirs at Miani on 17 February, and the senior Mirs of Hyderabad surrendered.",
+    "Sher Muhammad did not. He gathered a new army and advanced on Hyderabad. On 24 March 1843 Napier beat him at Dubba, close to the city. The commander [[person:hosh-muhammad-sheedi|Hosh Muhammad Sheedi]] was killed in the battle. Read [[event:conquest-of-sindh|the conquest of Sindh]]."
+   ]
+  },
+  {
+   "heading": "Resistance and exile",
+   "when": "1843–1874",
+   "text": [
+    "Sher Muhammad escaped and kept up resistance for some months before he went into exile, and the Company annexed Sindh. The sources used here say little about his later years. His death is usually dated to 24 August 1874."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Sindh he is remembered as the ruler who would not surrender, and his family's histories call him a pioneer of Sindh's freedom struggle."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military and political records of 1843, Napier's own papers, and James Outram's book against Napier's account."
+  },
+  {
+   "label": "tradition",
+   "text": "Sindhi songs, poetry and family histories of the Talpurs, which keep his memory as the Lion of Sindh."
+  }
+ ],
+ "related": [
+  "sir-charles-napier",
+  "hosh-muhammad-sheedi",
+  "james-outram"
+ ],
+ "sources": [
+  {
+   "title": "Mir Sher Muhammad Talpur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mir_Sher_Muhammad_Talpur",
+   "unverified": true
+  },
+  {
+   "title": "Sher-e-Sindh Mir Sher Muhammad Khan Talpur (talpur.org, family history site)",
+   "url": "https://talpur.org/royaltalpurs/mirpur-khas/hhmsmt/",
+   "unverified": true
+  },
+  {
+   "title": "H. T. Lambrick, Sir Charles Napier and Sind (Oxford, 1952)",
+   "url": "https://openlibrary.org/search?q=Sir+Charles+Napier+and+Sind+Lambrick",
+   "unverified": true
+  }
+ ]
+}
