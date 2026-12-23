@@ -1,0 +1,82 @@
+{
+ "id": "a-q-khan",
+ "name": "A. Q. Khan",
+ "names": {
+  "hi": "ए. क्यू. ख़ान",
+  "kn": "ಎ. ಕ್ಯೂ. ಖಾನ್",
+  "ta": "ஏ. க்யூ. கான்",
+  "te": "ఎ. క్యూ. ఖాన్",
+  "ml": "എ. ക്യൂ. ഖാൻ"
+ },
+ "tagline": "Bhopal-born metallurgist who built Pakistan's uranium enrichment plant and later admitted selling nuclear secrets abroad",
+ "life": "1936–2021",
+ "regions": [
+  "central",
+  "northwest"
+ ],
+ "places": [
+  "bhopal",
+  "islamabad"
+ ],
+ "summary": "Abdul Qadeer Khan was born in Bhopal, moved to Pakistan as a young man and trained as a metallurgist in Europe. Working for a Dutch firm linked to a European enrichment plant, he gained access to centrifuge designs, and in 1976 he began to build Pakistan's enrichment laboratory at Kahuta. The uranium made there was used in Pakistan's nuclear tests of 1998, which made him a national hero. In 2004 he confessed on television to selling nuclear technology to other countries.",
+ "story": [
+  {
+   "heading": "From Bhopal to Europe",
+   "when": "1936–1975",
+   "text": [
+    "He was born in Bhopal in 1936, when it was a princely state ruled by a nawab. In 1952 he moved to Pakistan and took a science degree in Karachi. He then studied metallurgy in West Berlin and at Delft in the Netherlands, and took a doctorate at Leuven in Belgium in 1972. That year he joined a Dutch engineering firm that worked for URENCO, a European company enriching uranium with gas centrifuges, and he saw its secret designs.",
+    "After India's first nuclear test in 1974, and with the defeat of [[event:bangladesh-liberation-war|1971]] still fresh, he wrote to Prime Minister Zulfikar Ali Bhutto offering his help. At the end of 1975 he left the Netherlands for Pakistan. A Dutch court later convicted him in his absence of trying to obtain secret information; the verdict was overturned on appeal on a point of procedure."
+   ]
+  },
+  {
+   "heading": "Kahuta",
+   "when": "1976–1998",
+   "text": [
+    "In 1976 he set up a laboratory at Kahuta, near Islamabad, to enrich uranium; in 1981 the military ruler Zia-ul-Haq named it Khan Research Laboratories. Pakistan bought parts through front companies in Europe and elsewhere. In 1987 the Indian journalist Kuldip Nayar published an interview in which Khan was reported to say that Pakistan had the bomb; Khan said he had been misquoted. His laboratory also built the Ghauri missile, tested in April 1998.",
+    "When India tested again at Pokhran in May 1998, [[person:nawaz-sharif|Nawaz Sharif]]'s government answered with tests in the Chagai hills, using uranium from Kahuta. The tests were led by the Pakistan Atomic Energy Commission, with Khan's laboratory also involved, but in Pakistan he was hailed as the father of the bomb. Read [[event:nuclear-tests-1998|the story of the tests of 1998]]."
+   ]
+  },
+  {
+   "heading": "Confession",
+   "when": "2001–2021",
+   "text": [
+    "In 2001 he was removed from Kahuta. In 2004 it became public that his network had sold enrichment technology and designs to Iran, Libya and North Korea. On television he confessed and asked for forgiveness. [[person:pervez-musharraf|Pervez Musharraf]], then president, pardoned him, but he was kept under house arrest for years. Later he said that he had been made to take the blame alone. He died in Islamabad in October 2021 and was given a state funeral."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave Pakistan the material for the bomb that has shaped its rivalry with India ever since, and he ran the largest known private trade in nuclear secrets."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Dutch court records, his televised confession of 2004, investigations by the International Atomic Energy Agency and by governments into the network, and Pakistani and Indian newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he sold nuclear technology on his own, as Pakistan's government said, or with the knowledge of army leaders, as he later claimed."
+  }
+ ],
+ "related": [
+  "nawaz-sharif",
+  "pervez-musharraf",
+  "a-p-j-abdul-kalam"
+ ],
+ "sources": [
+  {
+   "title": "Abdul Qadeer Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+   "unverified": true
+  },
+  {
+   "title": "Feroz Hassan Khan, Eating Grass: The Making of the Pakistani Bomb (Stanford, 2012)",
+   "url": "https://openlibrary.org/search?q=Eating+Grass+Making+of+the+Pakistani+Bomb",
+   "unverified": true
+  },
+  {
+   "title": "International Institute for Strategic Studies, Nuclear Black Markets: Pakistan, A. Q. Khan and the Rise of Proliferation Networks (2007)",
+   "url": "https://openlibrary.org/search?q=Nuclear+Black+Markets+Pakistan+A.+Q.+Khan",
+   "unverified": true
+  }
+ ]
+}

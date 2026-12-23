@@ -1,0 +1,84 @@
+{
+ "id": "mirwaiz-maulvi-farooq",
+ "name": "Mirwaiz Maulvi Farooq",
+ "names": {
+  "hi": "मीरवाइज़ मौलवी फ़ारूक़",
+  "kn": "ಮೀರ್‌ವಾಯಿಜ್ ಮೌಲ್ವಿ ಫಾರೂಕ್",
+  "ta": "மீர்வாயிஸ் மௌல்வி ஃபாரூக்",
+  "te": "మీర్‌వాయిజ్ మౌల్వీ ఫారూఖ్",
+  "ml": "മിർവായിസ് മൗലവി ഫാറൂഖ്"
+ },
+ "tagline": "Hereditary chief preacher of Srinagar's Jamia Masjid and leader of the Awami Action Committee, killed by militants in 1990",
+ "life": "c. 1944–1990",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Maulvi Muhammad Farooq was the Mirwaiz, the hereditary chief preacher, of the Jamia Masjid in Srinagar, and one of the main religious and political voices of the Kashmir valley from the 1960s. His Awami Action Committee stood apart from Sheikh Abdullah's National Conference. On 21 May 1990, as the armed revolt in the valley grew, gunmen shot him dead at his home, and paramilitary police fired on his funeral procession.",
+ "story": [
+  {
+   "heading": "The pulpit of the Jamia Masjid",
+   "when": "c. 1944–1974",
+   "text": [
+    "He was born in about 1944 into the family that had long held the title of Mirwaiz of Kashmir and preached at the Jamia Masjid, the great mosque of old Srinagar. He was taught at home in religious learning. His uncle, Mirwaiz Yusuf Shah, had been a rival of [[person:sheikh-abdullah|Sheikh Abdullah]] before 1947 and lived on the Pakistani side after the first war over Kashmir.",
+    "Farooq first became widely known in the winter of 1963–64, when a relic revered as a hair of the Prophet disappeared from the Hazratbal shrine. Huge crowds came out in protest, and as the young preacher of the Jamia Masjid he led the Awami Action Committee in the movement until the relic was found in January 1964. The committee became his political party. When his uncle died in Rawalpindi in 1968, he was named Mirwaiz."
+   ]
+  },
+  {
+   "heading": "Between Delhi and the street",
+   "when": "1975–1990",
+   "text": [
+    "When Sheikh Abdullah made peace with Indira Gandhi in 1975, Farooq's party stayed in opposition to the National Conference. In 1977 he gave a public welcome in Srinagar to the new prime minister, Morarji Desai. In 1987 the Awami Action Committee joined the Muslim United Front, which fought the National Conference and its ally the Congress in an election in which the count was openly falsified in several seats.",
+    "When young men took up guns in 1989, the Mirwaiz spoke for talks. Some of the new armed groups called leaders like him agents of India. Read [[event:kashmir-1990|the story of Kashmir in 1990]]."
+   ]
+  },
+  {
+   "heading": "21 May 1990",
+   "when": "1990–2023",
+   "text": [
+    "On 21 May 1990 three young men came to his house at Nigeen, near the Hazratbal shrine, and shot him in his office. He died in hospital at Soura. As crowds carried his body towards the old city, paramilitary police of the CRPF fired on the procession at Hawal. A local newspaper gives the dead as 56, and rights groups say more than sixty; the CRPF said that militants among the mourners fired first. Within days the governor, [[person:jagmohan|Jagmohan]], was replaced. The Mirwaiz was buried in the martyrs' graveyard at the Idgah, and his son Umar Farooq, then seventeen, became Mirwaiz in his place.",
+    "Police said that the killers belonged to the Hizbul Mujahideen, a group that wanted Kashmir to join Pakistan. One of them was convicted and sentenced to life in prison, and two were later killed in gun battles with the forces. In May 2023 the police arrested two more men who had been absconding for decades and handed them to the Central Bureau of Investigation. His son has said that the full truth of his father's death is still not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "His killing removed one of the few leaders of the valley who could speak both to the crowds and to Delhi. The pulpit of the Jamia Masjid passed to his son, who later became a leader of the Hurriyat Conference."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records, the case of the Central Bureau of Investigation, debates in Parliament in May 1990, and Indian and Kashmiri newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Who ordered his killing and why, and how many people died at Hawal and who fired first."
+  }
+ ],
+ "related": [
+  "jagmohan",
+  "farooq-abdullah",
+  "yasin-malik"
+ ],
+ "sources": [
+  {
+   "title": "Who was Mirwaiz Moulvi Farooq? (Greater Kashmir)",
+   "url": "https://www.greaterkashmir.com/opinion/who-was-mirwaiz-moulvi-farooq/"
+  },
+  {
+   "title": "Mirwaiz assassination suspects arrested after 3 decades (Outlook, May 2023)",
+   "url": "https://www.outlookindia.com/national/mirwaiz-assassination-suspects-arrested-after-3-decades-bringing-back-memories-of-a-troubled-past-news-286779"
+  },
+  {
+   "title": "Lok Sabha debates, 22 May 1990 (Parliament Digital Library)",
+   "url": "https://eparlib.nic.in/bitstream/123456789/809927/1/pms_09_02_22-05-1990.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Hawal massacre (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hawal_massacre",
+   "unverified": true
+  }
+ ]
+}

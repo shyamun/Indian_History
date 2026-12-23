@@ -1,0 +1,87 @@
+{
+ "id": "raj-narain",
+ "name": "Raj Narain",
+ "names": {
+  "hi": "राज नारायण",
+  "kn": "ರಾಜ್ ನಾರಾಯಣ್",
+  "ta": "ராஜ் நாராயண்",
+  "te": "రాజ్ నారాయణ్",
+  "ml": "രാജ് നാരായൺ"
+ },
+ "tagline": "Socialist from Varanasi whose election case against Indira Gandhi led to the Emergency, and who beat her at Rae Bareli in 1977",
+ "life": "1917–1986",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "prayagraj",
+  "delhi"
+ ],
+ "summary": "Raj Narain was a socialist of the school of Ram Manohar Lohia, famous for his protests and his many spells in jail. After losing to Indira Gandhi at Rae Bareli in 1971 he took her to court, and the Allahabad High Court's judgement of June 1975 set aside her election. In 1977 he defeated her at the polls, became health minister, and then helped bring down the Janata government of Morarji Desai.",
+ "story": [
+  {
+   "heading": "The agitator",
+   "when": "1917–1971",
+   "text": [
+    "He was born on 23 November 1917 at Motikot, near Varanasi, and studied at Banaras Hindu University, where he took degrees in arts and law. During the Quit India movement of 1942 he led student protests in the Varanasi district, went underground, and was arrested that September; he was held until 1945.",
+    "After independence he followed [[person:ram-manohar-lohia|Ram Manohar Lohia]] in the socialist movement. He was elected to the Uttar Pradesh assembly in 1952 and led the opposition there for years. He was known for noisy protests in the house and on the street, and accounts say he went to jail dozens of times. He later sat in the Rajya Sabha."
+   ]
+  },
+  {
+   "heading": "The case",
+   "when": "1971–1977",
+   "text": [
+    "In 1971 he stood for the Samyukta Socialist Party against [[person:indira-gandhi|Indira Gandhi]] at Rae Bareli and lost. He then filed an election petition in the Allahabad High Court. He accused her of corrupt practices, such as using the help of government officials in her campaign.",
+    "On 12 June 1975 Justice Jagmohanlal Sinha found her guilty on two charges, declared her election void and barred her from elected office for six years. Less than two weeks later [[event:the-emergency|the Emergency]] was declared, and Raj Narain was among the opposition leaders arrested. In November 1975 the Supreme Court, in the case known as Indira Gandhi v. Raj Narain, upheld her election under a changed election law, but struck down the part of a new amendment that put her election beyond the courts.",
+    "In March 1977 he stood against her again as a candidate of the Janata alliance and won Rae Bareli by more than 50,000 votes, reports say."
+   ]
+  },
+  {
+   "heading": "Minister and rebel",
+   "when": "1977–1986",
+   "text": [
+    "Morarji Desai made him minister of health and family welfare. He criticised the government openly, sided with Charan Singh in his quarrel with Desai, and lost his place in the cabinet. In 1979 he helped split the Janata Party; enough members left that Desai resigned in July and Charan Singh became prime minister.",
+    "He never won a national election again. He lost at Varanasi in 1980 and at Baghpat in 1984, where he stood against his old ally Charan Singh. He died in Delhi on 31 December 1986. His admirers remember a fearless common man's leader; his critics, including many in his own camp, saw him as a wrecker who helped bring down the first government that was not of the Congress."
+   ]
+  }
+ ],
+ "legacy": [
+  "His election petition produced one of the most important judgements in India's history, and his victory at Rae Bareli became a symbol of the voters' answer to the Emergency."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Allahabad High Court judgement of 12 June 1975, the Supreme Court's decision in Indira Gandhi v. Raj Narain (1975), election results and parliamentary records, and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his role in breaking up the Janata Party in 1979 was a stand on principle or a blow that helped bring Indira Gandhi back to power."
+  }
+ ],
+ "related": [
+  "indira-gandhi",
+  "jayaprakash-narayan",
+  "ram-manohar-lohia"
+ ],
+ "sources": [
+  {
+   "title": "The aam aadmi's maverick (Governance Now)",
+   "url": "https://www.governancenow.com/views/columns/the-aam-aadmis-maverick"
+  },
+  {
+   "title": "Raj Narain (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raj_Narain",
+   "unverified": true
+  },
+  {
+   "title": "Indira Nehru Gandhi v. Shri Raj Narain, Supreme Court of India, 7 November 1975 (Indian Kanoon)",
+   "url": "https://indiankanoon.org/search/?formInput=Indira+Nehru+Gandhi+v+Raj+Narain",
+   "unverified": true
+  },
+  {
+   "title": "Ramachandra Guha, India After Gandhi (2007)",
+   "url": "https://openlibrary.org/search?q=India+After+Gandhi+Guha",
+   "unverified": true
+  }
+ ]
+}

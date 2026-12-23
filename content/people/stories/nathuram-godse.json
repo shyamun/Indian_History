@@ -1,0 +1,82 @@
+{
+ "id": "nathuram-godse",
+ "name": "Nathuram Godse",
+ "names": {
+  "hi": "नाथूराम गोडसे",
+  "kn": "ನಾಥೂರಾಮ್ ಗೋಡ್ಸೆ",
+  "ta": "நாதுராம் கோட்சே",
+  "te": "నాథూరామ్ గాడ్సే",
+  "ml": "നാഥുറാം ഗോഡ്സെ"
+ },
+ "tagline": "Hindu nationalist journalist from Poona who shot Mahatma Gandhi in Delhi on 30 January 1948",
+ "life": "1910–1949",
+ "regions": [
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "pune",
+  "delhi"
+ ],
+ "summary": "Nathuram Godse was a Marathi-speaking brahmin from Poona who worked for the Hindu Mahasabha and edited a Hindu nationalist newspaper. On 30 January 1948 he shot Mahatma Gandhi at his evening prayer meeting at Birla House in Delhi. He blamed Gandhi for Partition and for what he saw as giving in to Muslims and Pakistan. A special court sentenced him to death, and he was hanged in November 1949.",
+ "story": [
+  {
+   "heading": "Poona and the Mahasabha",
+   "when": "1910–1947",
+   "text": [
+    "He was born on 19 May 1910 at Baramati, in the Poona district of the Bombay Presidency. He left school without finishing his studies and did odd jobs before turning to politics in the 1930s. He was associated with the Rashtriya Swayamsevak Sangh and became a worker of the Hindu Mahasabha, the party of [[person:vinayak-damodar-savarkar|V. D. Savarkar]]. In 1938 he was jailed for joining the Mahasabha's protest against the Nizam's rule in Hyderabad.",
+    "In the 1940s he and his friend Narayan Apte ran a Marathi daily in Poona, first called Agrani and later Hindu Rashtra. It attacked the Congress, and Gandhi above all, for accepting Partition. The killings of 1947 and the arrival of refugees from Punjab hardened the anger of his circle."
+   ]
+  },
+  {
+   "heading": "Birla House",
+   "when": "January 1948",
+   "text": [
+    "In January 1948 [[person:mahatma-gandhi|Gandhi]] fasted in Delhi for peace between communities, and the government agreed to pay Pakistan its share of the cash balances. Godse, Apte and several others planned to kill him. Their first attempt failed on 20 January, when Madanlal Pahwa set off a small bomb at Birla House and was caught. Ten days later, on the evening of 30 January, Godse stepped out of the crowd at the prayer meeting, bowed and fired three shots at close range. He was seized on the spot. Read [[event:gandhi-assassination-and-hyderabad|the story of 1948]]."
+   ]
+  },
+  {
+   "heading": "The trial",
+   "when": "1948–1949",
+   "text": [
+    "The trial was held in a special court in the Red Fort. Godse admitted the killing and gave a long statement explaining why he had done it. In February 1949 he and Apte were sentenced to death and several others to life imprisonment; Savarkar was acquitted for lack of corroborating evidence. Godse appealed against the conspiracy finding, not the killing, and the High Court upheld the sentences. He and Apte were hanged at Ambala jail on 15 November 1949.",
+    "His statement was banned in India for many years and later published by his brother Gopal Godse, who had been jailed for life in the same case. In the 1960s the Kapur Commission looked again at the conspiracy and at how the police had failed to act on warnings after the bomb of 20 January."
+   ]
+  }
+ ],
+ "legacy": [
+  "For almost all Indians he is the man who killed the father of the nation. A few groups have praised him in public in recent decades, and such remarks have been widely condemned, often by leaders of their own parties."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Red Fort trial, including Godse's own statement, the High Court judgment, the report of the Kapur Commission, and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "How close his ties to the RSS still were in 1948: he told the court he had left it, while the RSS said he was not a member and his brother later said he never left. Whether Savarkar knew of the plot is also disputed; he was acquitted, but the Kapur Commission later pointed to his group."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "vinayak-damodar-savarkar",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Nathuram Godse (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nathuram_Godse",
+   "unverified": true
+  },
+  {
+   "title": "Manohar Malgonkar, The Men Who Killed Gandhi (1978)",
+   "url": "https://openlibrary.org/search?q=The+Men+Who+Killed+Gandhi+Malgonkar",
+   "unverified": true
+  },
+  {
+   "title": "Report of the Commission of Inquiry into the Conspiracy to Murder Mahatma Gandhi (J. L. Kapur, 1969)",
+   "url": "https://archive.org/search?query=Kapur+Commission+conspiracy+murder+Mahatma+Gandhi",
+   "unverified": true
+  }
+ ]
+}

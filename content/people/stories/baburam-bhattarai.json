@@ -1,0 +1,85 @@
+{
+ "id": "baburam-bhattarai",
+ "name": "Baburam Bhattarai",
+ "names": {
+  "hi": "बाबूराम भट्टराई",
+  "kn": "ಬಾಬುರಾಮ್ ಭಟ್ಟರಾಯ್",
+  "ta": "பாபுராம் பட்டாராய்",
+  "te": "బాబూరామ్ భట్టరాయ్",
+  "ml": "ബാബുറാം ഭട്ടറായി"
+ },
+ "tagline": "Indian-educated architect who became the chief thinker of Nepal's Maoists and prime minister of Nepal, 2011–2013",
+ "life": "born 1954",
+ "regions": [
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "kathmandu",
+  "gorkha",
+  "delhi"
+ ],
+ "summary": "Baburam Bhattarai was the main thinker of Nepal's Maoists, who fought a ten-year war against the monarchy from 1996. He had studied in Chandigarh and Delhi, and in 2005 he was a key negotiator of the understanding, agreed in New Delhi, that joined the Maoists and the parliamentary parties against the king and led to the republic of 2008. He was prime minister from 2011 to 2013, left the Maoists in 2015, and has since led or backed a series of small new parties.",
+ "story": [
+  {
+   "heading": "A student in India",
+   "when": "1954–1996",
+   "text": [
+    "He was born on 18 June 1954 at Belbas in Gorkha district, in the hills west of Kathmandu. In 1970 he came first in Nepal's school-leaving examination, and a Colombo Plan scholarship took him to India. He graduated in architecture in Chandigarh in 1977, took a master's degree at the School of Planning and Architecture in Delhi, and in 1986 earned a doctorate at Jawaharlal Nehru University in Delhi.",
+    "Back in Nepal he became a leader of the radical left. On 4 February 1996 he handed the government of Sher Bahadur Deuba a list of forty demands and warned of armed struggle if they were not met. Days later the Communist Party of Nepal (Maoist), led by [[person:pushpa-kamal-dahal|Pushpa Kamal Dahal (Prachanda)]] and Bhattarai, began its 'People's War'."
+   ]
+  },
+  {
+   "heading": "From war to a republic",
+   "when": "1996–2011",
+   "text": [
+    "For ten years he lived underground as the party's leading writer and theorist. In 2004–05 he fell out with Prachanda and was suspended from the party for a time, but the two were reconciled. After [[person:gyanendra-shah|King Gyanendra]] took full power in February 2005, the Maoists and the seven parliamentary parties met in New Delhi, and in November 2005 they agreed a 12-point understanding against what they called autocratic monarchy. Bhattarai was a key negotiator. Read [[event:nepal-becomes-a-republic|how Nepal became a republic]].",
+    "In the election to the Constituent Assembly in 2008 he won his seat in Gorkha with one of the largest votes in the country, and he became finance minister in Prachanda's government."
+   ]
+  },
+  {
+   "heading": "Prime minister and after",
+   "when": "2011–2026",
+   "text": [
+    "On 28 August 2011 the assembly elected him prime minister. In his time the Maoist army was dissolved, with some fighters joining the Nepal Army. In October 2011 he visited India, where the two governments signed an agreement to promote and protect investment and India offered a credit of 250 million dollars. Hard-liners in his own party called the agreement anti-national, and Prachanda said it was wrong. The assembly failed to agree on a constitution and was dissolved in May 2012, and in March 2013 he handed over to an interim government under the chief justice.",
+    "In September 2015 he left the Maoist party, and in 2016 he founded a new party, Naya Shakti, followed by a string of mergers and splits. He won Gorkha again in 2017. In February 2025 he was elected chairman of the Nepal Samajbadi Party. During the youth protests of September 2025 his house was set on fire, though he had backed their demands, and on 24 September he gave up the chair. In November he became patron of a new Pragatisheel Loktantrik Party. He registered as a candidate in Gorkha for the election of 5 March 2026, then withdrew, saying he wished to stay above electoral contest; his party won about a quarter of one per cent of the vote. Read [[event:nepal-uprising-2025|the story of 2025]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the Maoist leader most closely tied to India by education and by diplomacy, and a main author of the turn that brought Nepal's rebels from war into elections. Admirers credit him with that peace; critics, including some former comrades, said his deals with India gave away too much."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The text of the forty demands (1996), the 12-point understanding (2005), election results, Indian and Nepali government records of the 2011 visit, and Nepali and Indian newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "How large a part India played in bringing the Maoists and the parties together, and whether his agreements with India served Nepal's interests."
+  }
+ ],
+ "related": [
+  "pushpa-kamal-dahal",
+  "girija-prasad-koirala",
+  "manmohan-singh"
+ ],
+ "sources": [
+  {
+   "title": "JNU scholar is Nepal's new PM (Deccan Herald, 28 August 2011)",
+   "url": "https://www.deccanherald.com/international/jnu-scholar-is-nepals-new-pm-180841.html"
+  },
+  {
+   "title": "Political Cost of PM Bhattarai's India Visit (Manohar Parrikar Institute for Defence Studies and Analyses)",
+   "url": "https://idsa.in/publisher/comments/political-cost-of-pm-bhattarais-india-visit"
+  },
+  {
+   "title": "Baburam Bhattarai steps down as party chair (The Kathmandu Post, 24 September 2025)",
+   "url": "https://kathmandupost.com/politics/2025/09/24/baburam-bhattarai-steps-down-as-party-chair"
+  },
+  {
+   "title": "Political rivals watch Baburam Bhattarai's next move in Gorkha constituency 2 (The Kathmandu Post, 9 February 2026)",
+   "url": "https://kathmandupost.com/national/2026/02/09/political-rivals-watch-baburam-bhattarai-s-next-move-in-gorkha-constituency-2"
+  }
+ ]
+}

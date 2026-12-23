@@ -1,0 +1,84 @@
+{
+ "id": "h-r-khanna",
+ "name": "H. R. Khanna",
+ "names": {
+  "hi": "एच. आर. खन्ना",
+  "kn": "ಎಚ್. ಆರ್. ಖನ್ನಾ",
+  "ta": "எச். ஆர். கன்னா",
+  "te": "హెచ్. ఆర్. ఖన్నా",
+  "ml": "എച്ച്. ആർ. ഖന്ന"
+ },
+ "tagline": "Supreme Court judge who alone dissented in the Emergency's habeas corpus case and was passed over as chief justice",
+ "life": "1912–2008",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "amritsar",
+  "delhi"
+ ],
+ "summary": "Hans Raj Khanna was a judge from Amritsar who sat on the Supreme Court from 1971 to 1977. In 1973 he was part of the narrow majority in the Kesavananda Bharati case, which held that Parliament could not destroy the basic structure of the Constitution. In 1976, during the Emergency, he was the only one of five judges to hold that detainees could still go to court. He was passed over for chief justice, resigned, and is now remembered as an example of judicial courage.",
+ "story": [
+  {
+   "heading": "From Amritsar to the bench",
+   "when": "1912–1971",
+   "text": [
+    "He was born on 3 July 1912 and went to school and college in Amritsar, then studied at the Law College in Lahore. He practised as a lawyer in Amritsar until 1952, when he became a district and sessions judge, first at Ferozepore and later at Ambala and Delhi. He led an inquiry into a police firing at Kalka railway station in 1956. In 1962 he became a judge of the Punjab High Court, moved to the new Delhi High Court, and was its chief justice from 1969. In September 1971 he was appointed to the Supreme Court."
+   ]
+  },
+  {
+   "heading": "Two great cases",
+   "when": "1973–1977",
+   "text": [
+    "In 1973 thirteen judges heard the case of Kesavananda Bharati on how far Parliament could change the Constitution. They divided seven to six. Khanna's opinion, which many scholars see as the deciding one, held that Parliament could amend any part of the Constitution but could not destroy its basic structure. Soon afterwards the government passed over three senior judges to make A. N. Ray chief justice.",
+    "Then came [[event:the-emergency|the Emergency]] of 1975. Many thousands of people were held without trial, and several high courts heard their petitions. In April 1976, in the case known as ADM Jabalpur, four judges of the Supreme Court held that while the Emergency lasted no detainee could go to court, even if the detention was illegal. Khanna alone dissented. He held that the state could not take a person's life or liberty without the authority of law, and that this right did not depend on the Constitution alone. The New York Times praised his dissent in an editorial.",
+    "In January 1977 the government of [[person:indira-gandhi|Indira Gandhi]] made Justice M. H. Beg, who was junior to Khanna, chief justice. Khanna resigned in protest and left the court in March 1977."
+   ]
+  },
+  {
+   "heading": "Later years",
+   "when": "1977–2008",
+   "text": [
+    "In 1978 Parliament's Forty-Fourth Amendment made sure that the rights to life and liberty could no longer be suspended in an emergency. In 1982 Khanna stood for President against Zail Singh and lost. He wrote an autobiography, Neither Roses Nor Thorns. He died on 25 February 2008, aged 95. At a memorial meeting soon after, the chief justice of the day said that his dissent was probably the reason he had been passed over.",
+    "In 2017, in the Puttaswamy case on the right to privacy, the Supreme Court said that the majority in ADM Jabalpur had been seriously wrong and was no longer good law. The opinion that said so most fully was written by [[person:d-y-chandrachud|D. Y. Chandrachud]], whose father had been one of the four judges in the majority of 1976, and it praised Khanna's dissent."
+   ]
+  }
+ ],
+ "legacy": [
+  "His dissent of 1976 is taught and cited in India as the classic statement that judges must protect liberty even when the government says they may not."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The judgments in Kesavananda Bharati (1973), ADM Jabalpur (1976) and Puttaswamy (2017), the Supreme Court's record of his career, and his own autobiography."
+  },
+  {
+   "label": "debated",
+   "text": "How far his dissent alone explains why he was passed over; the government gave no public reason, and later chief justices and writers have judged that it did."
+  }
+ ],
+ "related": [
+  "indira-gandhi",
+  "d-y-chandrachud",
+  "jayaprakash-narayan"
+ ],
+ "sources": [
+  {
+   "title": "Justice Hans Raj Khanna, former judges (Supreme Court of India)",
+   "url": "https://www.sci.gov.in/?p=10010"
+  },
+  {
+   "title": "'Justice H. R. Khanna: A Great Defender Of Rule Of Law, Human Rights & Dignity' (LiveLaw)",
+   "url": "https://www.livelaw.in/columns/justice-h-r-khanna-great-defender-of-rule-of-law-human-rights-and-dignity-192832"
+  },
+  {
+   "title": "Obituary of Justice H. R. Khanna (Communalism Combat, April 2008)",
+   "url": "https://sabrang.com/cc/archive/2008/april08/obituary.html"
+  },
+  {
+   "title": "Leap of Faith, vol. 2 (Election Commission of India), on the presidential election of 1982",
+   "url": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page214.html"
+  }
+ ]
+}

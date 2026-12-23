@@ -1,0 +1,82 @@
+{
+ "id": "yasin-malik",
+ "name": "Yasin Malik",
+ "names": {
+  "hi": "यासीन मलिक",
+  "kn": "ಯಾಸಿನ್ ಮಲಿಕ್",
+  "ta": "யாசின் மாலிக்",
+  "te": "యాసిన్ మాలిక్",
+  "ml": "യാസിൻ മാലിക്"
+ },
+ "tagline": "Kashmiri separatist who led the JKLF's armed revolt of 1989–90, gave up arms in 1994 and was sentenced to life in prison in 2022",
+ "life": "born 1966",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar",
+  "delhi"
+ ],
+ "summary": "Yasin Malik was a young election worker in Srinagar in 1987 who, after a vote widely seen as rigged, went to Pakistan for arms training and came back as a leader of the Jammu Kashmir Liberation Front, whose gunmen began the armed revolt of 1989–90. In 1994 he declared a ceasefire and turned to politics as a separatist who said he rejected violence. In 2022, after he pleaded guilty, an Indian court sentenced him to life in prison for financing terrorism. Cases from 1990 have since been pressed against him as well.",
+ "story": [
+  {
+   "heading": "From the ballot to the gun",
+   "when": "1966–1990",
+   "text": [
+    "He was born in Srinagar in 1966. In the state election of March 1987 he worked as an election agent for Mohammad Yusuf Shah, a candidate of the Muslim United Front in Srinagar. The count was openly falsified in several seats, and candidates and their agents were beaten and jailed; Malik was among them. Shah later led the Hizbul Mujahideen as Syed Salahuddin. In 1988 Malik crossed the Line of Control for training in Pakistani camps, and he became one of the leaders of the JKLF, which wanted a Kashmir independent of both India and Pakistan. Read [[event:kashmir-1990|the revolt of 1990]].",
+    "Through 1989 and 1990 the JKLF shot officials and political workers. Prosecutors have charged Malik in the kidnapping of Rubaiya Sayeed, the home minister's daughter, in December 1989, and in the shooting of four Indian Air Force men at Rawalpora in Srinagar on 25 January 1990. Charges in the air force case were framed in a court in Jammu in 2020, and the trial was still going on in 2026. He was arrested in 1990 and spent four years in jail."
+   ]
+  },
+  {
+   "heading": "Ceasefire and politics",
+   "when": "1994–2019",
+   "text": [
+    "Out of jail in 1994, he declared a ceasefire for the JKLF and said it would follow peaceful means. The fighting passed to groups that wanted union with Pakistan. His JKLF was part of the All Parties Hurriyat Conference; he called for boycotts of elections and for Kashmiris to be part of any talks between India and Pakistan. He met Indian leaders, among them [[person:manmohan-singh|Manmohan Singh]] in 2006, and in Pakistan that year he met Hafiz Saeed, the founder of the Lashkar-e-Taiba. He was detained many times."
+   ]
+  },
+  {
+   "heading": "Prison",
+   "when": "2019–2026",
+   "text": [
+    "He was detained after the attack at [[event:pulwama-balakot|Pulwama]] in February 2019, and the government banned the JKLF. The National Investigation Agency charged him with raising money for militancy. In May 2022 he pleaded guilty, and a special court in Delhi sentenced him to life in prison; it held that the case did not meet the 'rarest of rare' test for death, and rejected his claim to have followed Gandhi's non-violence. The agency appealed to the Delhi High Court for a death sentence, and in January 2026 the appeal was still pending.",
+    "In an affidavit in 2025 he said that a senior Indian intelligence officer had asked him to meet Hafiz Saeed, and that Manmohan Singh had thanked him afterwards; these are his claims, not findings of a court. In June 2026 Jammu and Kashmir's investigation agency charged him in the murder of Sarla Bhat, a Pandit nurse killed in April 1990. In September he denied any role, said he would not contest the trial and asked for the death penalty. He is held in Tihar jail in Delhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "To his supporters he is the man who gave up the gun for politics and was then jailed; to many who lost family in 1990, and to the prosecutors, he led a campaign of killing. So far he stands convicted, on his own plea, of financing terrorism."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The judgment of 2022, charge sheets and court hearings, his own affidavits, and Indian and Pakistani newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "His part in the killings of 1990, which the trials in Jammu and Srinagar are still examining and which he denies in the Sarla Bhat case, and his claim that governments which once talked to him later turned on him."
+  }
+ ],
+ "related": [
+  "farooq-abdullah",
+  "jagmohan",
+  "manmohan-singh"
+ ],
+ "sources": [
+  {
+   "title": "Delhi High Court to hear in April NIA's plea seeking death penalty for Yasin Malik (LiveLaw, 28 January 2026)",
+   "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-yasin-malik-plea-for-death-penalty-520878"
+  },
+  {
+   "title": "'Not guilty but won't contest trial in Sarla Bhat killing case': Yasin Malik to TADA court (LiveLaw, 4 September 2026)",
+   "url": "https://www.livelaw.in/news-updates/yasin-malik-denies-role-in-sarla-bhat-killing-says-he-will-not-contest-trial-seeks-capital-punishment-through-his-affidavit-before-special-tada-court-srinagar-548639"
+  },
+  {
+   "title": "From PMs to tycoons, 'I was their man': Yasin Malik's affidavit before HC (The Tribune, 18 September 2025)",
+   "url": "https://www.tribuneindia.com/news/india/from-pms-to-tycoons-i-was-their-man-yasin-maliks-explosive-affidavit-before-hc"
+  },
+  {
+   "title": "IAF personnel killing case of 1990: eyewitness identifies another accused (Organiser, 1 February 2026)",
+   "url": "https://organiser.org/2026/02/01/337999/bharat/iaf-personnel-killing-case-of-1990-eye-witness-identifies-another-accused-who-is-a-close-confidante-of-yasin-malik/"
+  }
+ ]
+}

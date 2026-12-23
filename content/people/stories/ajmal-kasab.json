@@ -1,0 +1,81 @@
+{
+ "id": "ajmal-kasab",
+ "name": "Ajmal Kasab",
+ "names": {
+  "hi": "अजमल कसाब",
+  "kn": "ಅಜ್ಮಲ್ ಕಸಬ್",
+  "ta": "அஜ்மல் கசாப்",
+  "te": "అజ్మల్ కసబ్",
+  "ml": "അജ്മൽ കസബ്"
+ },
+ "tagline": "Pakistani gunman of the Lashkar-e-Taiba, the only one of the ten attackers of Mumbai in 2008 taken alive; tried and hanged in 2012",
+ "life": "1987–2012",
+ "regions": [
+  "west",
+  "northwest"
+ ],
+ "places": [
+  "bombay",
+  "karachi",
+  "pune"
+ ],
+ "summary": "Mohammed Ajmal Amir Kasab was a young man from a poor family in Pakistan's Punjab who was trained by the Lashkar-e-Taiba and sent with nine others to attack Mumbai in November 2008. He and his partner killed dozens of people at the main railway station and three senior police officers in the streets. A policeman armed with a stick caught him alive. After a public trial with defence lawyers and three rounds of appeal, he was hanged in Pune in November 2012.",
+ "story": [
+  {
+   "heading": "From a village near Okara",
+   "when": "1987–2008",
+   "text": [
+    "Court records and his own statements say that he came from Faridkot, a village in Okara district of Pakistan's Punjab, the son of a poor labouring family. He left school early and drifted between labouring jobs. He told investigators that he and a friend first joined the Lashkar-e-Taiba hoping to get weapons for robbery, and that his father agreed to his going in return for money. He trained for months in Lashkar camps in shooting, explosives and moving at sea, and was chosen as one of the ten."
+   ]
+  },
+  {
+   "heading": "The night of 26 November",
+   "when": "26–27 November 2008",
+   "text": [
+    "The ten left Karachi by ship, seized an Indian fishing boat and landed in Mumbai in a rubber dinghy on the evening of 26 November. Kasab and his partner, Abu Ismail, walked into the Chhatrapati Shivaji Terminus and fired into the waiting crowd; the station's cameras filmed him with his rifle and rucksack. More than fifty people died there. Near the Cama hospital the pair killed [[person:hemant-karkare|Hemant Karkare]], head of the state's anti-terror squad, and the officers Ashok Kamte and Vijay Salaskar, and took their jeep. Read [[event:mumbai-attacks-2008|the story of the attack]].",
+    "At a road block on Girgaum Chowpatty, early on 27 November, police stopped the car the two had seized. Ismail was shot dead. Assistant sub-inspector [[person:tukaram-omble|Tukaram Omble]], armed only with a stick, grabbed the barrel of Kasab's rifle and held it while he was shot, so that his colleagues could take Kasab alive. He was twenty-one."
+   ]
+  },
+  {
+   "heading": "Trial and execution",
+   "when": "2009–2012",
+   "text": [
+    "At first Pakistan's government questioned whether he was Pakistani; in January 2009 it accepted that he was. He was tried before a special court in a secure room in Mumbai's Arthur Road jail, under Judge M. L. Tahaliyani, with lawyers appointed by the court to defend him. He confessed to a magistrate in February 2009 and withdrew the confession in court in April. More than three hundred witnesses gave evidence, and the court heard the recorded calls in which handlers in Pakistan directed the gunmen.",
+    "On 3 May 2010 the court found him guilty of murder and of waging war against India, and on 6 May sentenced him to death. Two Indian men accused of helping to prepare the attack were acquitted. The Bombay High Court upheld the sentence in February 2011 and the Supreme Court in August 2012. President Pranab Mukherjee rejected his plea for mercy on 5 November. He was hanged in secret at Yerawada jail in Pune on 21 November 2012 and buried inside the jail."
+   ]
+  }
+ ],
+ "legacy": [
+  "As the only attacker taken alive, he gave India direct evidence of who had planned and directed the attack; his open trial was held up by many as proof that the country would answer terror through its courts."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The trial court's judgment, the judgments of the Bombay High Court and of the Supreme Court in State of Maharashtra v. Mohammed Ajmal Mohammad Amir Kasab (2012), station and hotel camera film, intercepted calls, and newspapers in India and Pakistan."
+  },
+  {
+   "label": "debated",
+   "text": "His own story changed several times, so details of his early life rest on statements that he later withdrew; who in Pakistan beyond the Lashkar's commanders knew of the plan is still disputed."
+  }
+ ],
+ "related": [
+  "tukaram-omble",
+  "hemant-karkare",
+  "p-chidambaram"
+ ],
+ "sources": [
+  {
+   "title": "The Kasab story: a timeline of events (Business Standard, 21 November 2012)",
+   "url": "https://www.business-standard.com/article/economy-policy/the-kasab-story-a-timeline-of-events-112112103003_1.html"
+  },
+  {
+   "title": "Ajmal Kasab hanged secretly (Dawn, 22 November 2012)",
+   "url": "https://www.dawn.com/news/765867"
+  },
+  {
+   "title": "Mohammed Ajmal Mohammad Amir Kasab v. State of Maharashtra, Supreme Court of India judgment (29 August 2012)",
+   "url": "https://indiankanoon.org/search/?formInput=Ajmal+Kasab+State+of+Maharashtra",
+   "unverified": true
+  }
+ ]
+}

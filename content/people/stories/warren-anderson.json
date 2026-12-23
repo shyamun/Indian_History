@@ -1,0 +1,82 @@
+{
+ "id": "warren-anderson",
+ "name": "Warren Anderson",
+ "names": {
+  "hi": "वॉरेन एंडरसन",
+  "kn": "ವಾರೆನ್ ಆಂಡರ್ಸನ್",
+  "ta": "வாரன் ஆண்டர்சன்",
+  "te": "వారెన్ ఆండర్సన్",
+  "ml": "വാറൻ ആൻഡേഴ്സൺ"
+ },
+ "tagline": "American chairman of Union Carbide at the time of the Bhopal gas leak, declared a fugitive by an Indian court",
+ "life": "1921–2014",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "bhopal",
+  "delhi"
+ ],
+ "summary": "Warren Anderson was the chairman and chief executive of the American chemical company Union Carbide when gas leaked from its pesticide factory in Bhopal in December 1984. He flew to Bhopal, was arrested and released on bail the same day, and left India. Charged with culpable homicide, he never came back to face trial, and the United States refused to send him. For the survivors he became the face of a disaster for which, they say, no one at the top was ever punished.",
+ "story": [
+  {
+   "heading": "The salesman who rose",
+   "when": "1921–1984",
+   "text": [
+    "He was born on 29 November 1921 in Brooklyn, New York, the son of Swedish immigrants. He studied chemistry at Colgate University. He joined Union Carbide as a salesman and rose through the company to become its chief executive and chairman in the early 1980s. Its Indian arm, Union Carbide India Limited, ran a plant in Bhopal that made a pesticide from the poisonous gas methyl isocyanate, MIC."
+   ]
+  },
+  {
+   "heading": "Seven days in December",
+   "when": "December 1984",
+   "text": [
+    "On the night of 2–3 December 1984 gas from tank 610 spread over the sleeping city; read [[event:bhopal-gas-disaster|the story of Bhopal]]. Anderson flew to India, and on 7 December he reached Bhopal with two senior Indian managers. Police arrested all three. Amnesty International's report says he signed a bail bond for 25,000 rupees, with a promise to return when summoned, and was flown to Delhi the same day in a state government aircraft, where officials of the American embassy met him. He then left the country. According to reports at the time, he accepted the company's moral responsibility for the disaster; the company later said a worker had sabotaged the tank, which Indian investigators did not accept."
+   ]
+  },
+  {
+   "heading": "The fugitive",
+   "when": "1985–2014",
+   "text": [
+    "Criminal charges of culpable homicide were filed against him, the company and the Indian managers. The settlement of 1989, made by [[person:rajiv-gandhi|Rajiv Gandhi]]'s government, ended the criminal cases too, but the Supreme Court revived them in 1991. He did not answer the summons, and in February 1992 the chief judicial magistrate of Bhopal declared him an absconder. In May 2003 India asked the United States to extradite him; in June 2004 the American Department of Justice refused, saying the evidence was not enough.",
+    "He retired from Union Carbide in 1986. In June 2010 a Bhopal court convicted former Indian managers of the company of causing death by negligence, and the short sentences caused an outcry. Newspapers and politicians then argued over who had let Anderson go in 1984, the state government of Madhya Pradesh or the central government; officials of the time gave different accounts. He died in a nursing home in Vero Beach, Florida, on 29 September 2014, aged 92. His death became known a month later from public records. Survivors' groups said he had died without ever facing an Indian court."
+   ]
+  }
+ ],
+ "legacy": [
+  "His departure from India in 1984 remains, for many survivors, the sign that a powerful foreign company escaped justice for the world's worst industrial disaster."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records in Bhopal, India's extradition request and the American reply, Amnesty International's report of 2009, and Indian and American newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Who in India's state and central governments allowed him to leave in December 1984, and why."
+  }
+ ],
+ "related": [
+  "rajiv-gandhi",
+  "rajkumar-keswani"
+ ],
+ "sources": [
+  {
+   "title": "Amnesty International, Bhopal: Justice Delayed, Justice Denied (ASA 20/024/2009, November 2009)",
+   "url": "https://www.amnesty.org/fr/wp-content/uploads/2021/07/asa200242009en.pdf"
+  },
+  {
+   "title": "Warren Anderson, 'fugitive' in Bhopal gas tragedy case, dies in US (Down To Earth, 31 October 2014)",
+   "url": "https://www.downtoearth.org.in/environment/warren-anderson-fugitive-in-bhopal-gas-tragedy-case-dies-in-us-47193"
+  },
+  {
+   "title": "Told to give quick bail for Anderson: MP official (Business Standard, June 2010)",
+   "url": "https://business-standard.com/article/economy-policy/told-to-give-quick-bail-for-anderson-mp-official-110061000068_1.html",
+   "unverified": true
+  },
+  {
+   "title": "Warren Anderson (American businessman) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Warren_Anderson_(American_businessman)",
+   "unverified": true
+  }
+ ]
+}

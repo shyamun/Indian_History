@@ -1,0 +1,89 @@
+{
+ "id": "saiyid-fazl-ali",
+ "name": "Saiyid Fazl Ali",
+ "names": {
+  "hi": "सैयद फ़ज़ल अली",
+  "kn": "ಸಯ್ಯದ್ ಫಜಲ್ ಅಲಿ",
+  "ta": "சையித் பசல் அலி",
+  "te": "సయ్యద్ ఫజల్ అలీ",
+  "ml": "സയ്യിദ് ഫസൽ അലി"
+ },
+ "tagline": "Judge from Bihar who sat on India's first Supreme Court and chaired the commission that redrew the map of states in 1955",
+ "life": "1886–1959",
+ "regions": [
+  "east",
+  "ganga",
+  "northeast"
+ ],
+ "places": [
+  "patna",
+  "delhi",
+  "prayagraj"
+ ],
+ "summary": "Saiyid Fazl Ali was a barrister from Bihar who became the first Indian to be the permanent chief justice of the Patna High Court and one of the first eight judges of the Supreme Court of India. On that court he was known for dissents in favour of personal liberty. He chaired the States Reorganisation Commission, whose report of 1955 became the basis of India's new map of states, and he died in 1959 while governor of Assam.",
+ "story": [
+  {
+   "heading": "The barrister from Bihar",
+   "when": "1886–1946",
+   "text": [
+    "The Supreme Court's record gives his birth as 19 September 1886; the Supreme Court Observer says he was born in Varanasi into a family of lawyers. He studied at Queen's College in Benares and at Muir Central College in Allahabad, then read law at the Middle Temple in London and was called to the bar in 1912. He practised at Chapra in Bihar and then at Patna.",
+    "In April 1928 he became a judge of the Patna High Court, and in January 1943 its permanent chief justice, the first Indian in that post. The British government knighted him in 1941. In 1946 he chaired the commission that inquired into the mutiny in the Royal Indian Navy, and he sat on the commission that looked into the killings in Calcutta that year."
+   ]
+  },
+  {
+   "heading": "A judge who disagreed",
+   "when": "1947–1952",
+   "text": [
+    "In June 1947 he joined the Federal Court, and on 26 January 1950 he became one of the first eight judges of the new Supreme Court. In A. K. Gopalan's case of 1950, the first great test of preventive detention, the majority held that a detention law did not have to answer to the freedom of movement in the Constitution. Fazl Ali dissented and said that it did. Later judgments, such as Maneka Gandhi's case in 1978, moved towards his reading. In the free speech cases of the same year he dissented the other way, holding that the state could act to keep public peace; Parliament soon added 'public order' to the Constitution as a ground for limiting speech.",
+    "He retired in September 1951, was recalled, and left the court for good in May 1952. Days before his retirement he was made governor of Orissa, which some criticised because he was still a sitting judge."
+   ]
+  },
+  {
+   "heading": "Drawing the new map",
+   "when": "1953–1959",
+   "text": [
+    "In December 1953 the government set up the [[event:states-reorganisation|States Reorganisation Commission]] after the death of [[person:potti-sriramulu|Potti Sriramulu]] and the creation of Andhra. [[person:jawaharlal-nehru|Jawaharlal Nehru]] asked Fazl Ali to chair it, and he left Orissa to do so. With K. M. Panikkar and Hriday Nath Kunzru he toured the country and heard the case of every region. Their report of 30 September 1955 accepted language as an important basis for states but not the only test, and asked for safeguards for linguistic minorities. The government changed several proposals, keeping Telangana and Vidarbha out of the separate states the commission had suggested.",
+    "In 1956 he became governor of Assam. He died in office on 22 August 1959."
+   ]
+  }
+ ],
+ "legacy": [
+  "The map of 1 November 1956, which still shapes most of India's states, grew from the report that bears his name.",
+  "His dissent in Gopalan's case is often remembered as an early defence of personal liberty under the Constitution."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Supreme Court's own record of its judges, the law reports of his judgments, and the Report of the States Reorganisation Commission (1955)."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the government was right to set aside some of the commission's proposals, such as separate states for Telangana and Vidarbha, and whether a judge should have accepted a governorship while still on the bench."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "potti-sriramulu",
+  "b-r-ambedkar"
+ ],
+ "sources": [
+  {
+   "title": "Justice Sir Saiyid Fazl Ali (Supreme Court of India)",
+   "url": "https://www.sci.gov.in/judge/justice-sir-saiyid-fazl-ali/"
+  },
+  {
+   "title": "Justice Saiyid Fazl Ali (Supreme Court Observer)",
+   "url": "https://www.scobserver.in/judges/justice-saiyid-fazl-ali/"
+  },
+  {
+   "title": "Report of the States Reorganisation Commission (Government of India, 1955)",
+   "url": "https://openlibrary.org/search?q=Report+of+the+States+Reorganisation+Commission+1955",
+   "unverified": true
+  },
+  {
+   "title": "Fazl Ali (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fazl_Ali",
+   "unverified": true
+  }
+ ]
+}

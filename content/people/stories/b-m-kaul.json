@@ -1,0 +1,87 @@
+{
+ "id": "b-m-kaul",
+ "name": "B. M. Kaul",
+ "names": {
+  "hi": "बी. एम. कौल",
+  "kn": "ಬಿ. ಎಂ. ಕೌಲ್",
+  "ta": "பி. எம். கௌல்",
+  "te": "బి. ఎం. కౌల్",
+  "ml": "ബി. എം. കൗൾ"
+ },
+ "tagline": "Army general close to Nehru who commanded the corps that China routed in the east in 1962",
+ "life": "1912–1972",
+ "regions": [
+  "northeast",
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "tawang",
+  "delhi",
+  "lahore"
+ ],
+ "summary": "Brij Mohan Kaul, known as Bijji, was a well-connected officer who rose to the top of Army Headquarters in the years before the war with China. In October 1962 he was given a new corps to push the Chinese back below Thag La, and within weeks it had been driven out of Tawang, Se La and Bomdila. He resigned after the war, and an army inquiry later faulted the staff work done under him. He spent his last years defending his record.",
+ "story": [
+  {
+   "heading": "A general in Delhi",
+   "when": "1912–1962",
+   "text": [
+    "He was born in Lahore on 1 May 1912 and was commissioned into the army in 1933. He served in the Rajputana Rifles and then in the Army Service Corps, which handles supply. Records list him as a relative of [[person:jawaharlal-nehru|Jawaharlal Nehru]], and after independence he was close to the prime minister and to the defence minister, [[person:v-k-krishna-menon|V. K. Krishna Menon]].",
+    "Accounts of the period say that Menon pressed the army chief, K. S. Thimayya, to bring Kaul to Delhi as Quartermaster General. After Thimayya retired in 1961, Kaul became Chief of General Staff, the key operational post at Army Headquarters. His critics called him a political general. In these years India followed the forward policy of setting up small posts in disputed land."
+   ]
+  },
+  {
+   "heading": "IV Corps",
+   "when": "October–November 1962",
+   "text": [
+    "When Chinese troops surrounded the Indian post at Dhola in September 1962, the government ordered the army to push them back. In early October a new IV Corps was formed for the eastern sector under Kaul. He went up to the front himself and trekked for days near the Namka Chu, where 7 Infantry Brigade was short of warm clothing, ammunition and heavy weapons.",
+    "Reports say that on 18 October he fell ill with pulmonary oedema, a sickness of high altitude, and was flown to Delhi. Two days later China attacked, the brigade at the Namka Chu was overrun and Tawang was lost. Kaul later took command again. On 14 November he ordered an attack near Walong that failed. During China's second offensive he was away at Walong while the position at Se La was being surrounded, and the orders he sent left commanders to act on their own. Se La was abandoned and Bomdila fell. Read [[event:india-china-war|the story of the war of 1962]]."
+   ]
+  },
+  {
+   "heading": "The reckoning",
+   "when": "1962–1972",
+   "text": [
+    "After the ceasefire of 21 November he resigned. An army inquiry by Lieutenant General T. B. Henderson Brooks and Brigadier P. S. Bhagat studied the defeat. Its report said that the General Staff had never given the government an appraisal of what the forward policy might lead to, and that Kaul had picked officers for key posts himself. The report was kept secret. In 2014 the journalist Neville Maxwell put most of it on the internet; the government said it was still classified.",
+    "Kaul answered his critics in a memoir, The Untold Story (1967), in which he defended his conduct and pointed to the army's lack of men and equipment. He also wrote Confrontation with Pakistan. He died on 18 April 1972."
+   ]
+  }
+ ],
+ "legacy": [
+  "He remains the commander most often named when Indians argue over the defeat of 1962: his critics see a general promoted for his connections, while his own book argues that he was made to carry blame that belonged to others."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Army and government records, the Henderson Brooks report as published in 2014, the memoirs of officers such as J. P. Dalvi, and Kaul's own book."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the defeat was Kaul's fault, and how much belonged to the politicians, the army chief and the shortages he inherited."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "v-k-krishna-menon",
+  "major-shaitan-singh"
+ ],
+ "sources": [
+  {
+   "title": "Brij Mohan Kaul (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Brij_Mohan_Kaul",
+   "unverified": true
+  },
+  {
+   "title": "Revisiting 1962 war with China (The Week, October 2022)",
+   "url": "https://www.theweek.in/magazine/theweek/cover/2022/10/14/revisiting-1962-war-with-china-when-indias-prestige-was-in-a-shambles.amp.html"
+  },
+  {
+   "title": "1962: India's misadventure with China (Business Standard, 18 March 2014)",
+   "url": "https://www.business-standard.com/article/current-affairs/1962-india-s-misadventure-with-china-114031801224_1.html"
+  },
+  {
+   "title": "Nehru and his generals (Scroll.in)",
+   "url": "https://amp.scroll.in/article/940806/scroll_in"
+  }
+ ]
+}
