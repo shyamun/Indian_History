@@ -2,6 +2,11 @@
 
 Hand-off for the next person or Claude session continuing Itihāsa.
 Last updated: 21 December 2026. Working branch: `v0.4-people-and-dynasties`. [Pull request #8](https://github.com/shyamun/Indian_History/pull/8) (People, Dynasties & groups, history to 2026) and [pull request #9](https://github.com/shyamun/Indian_History/pull/9) (pictures) are merged into `main`. Later commits on the branch (ten life stories, translations, source checks) are not in `main` yet; they need a new pull request.
+**Two sessions are working on this branch (23 December 2026, 13:30 UTC). Who has what:**
+- Session A (Kannada, Tamil, Telugu and Malayalam for chapter 12): finishing the last 12 Malayalam files, then **chapter 10** (1757–1857) life stories, then chapter 9, working backwards.
+- Session B: the **chapter 11** (1858–1946) life stories, English first, then the five translations. Please do not write these; they are pushed in small batches.
+- Fetch before starting a batch, and change this list when a chapter is finished or handed over.
+
 Finished work is not listed as a to-do here; its history is in [Changes.md](Changes.md). When something below is done, delete it from section 4 and say so in Changes.md. Write new pending work into section 4.
 
 ## 1. What the owner wants (19 December 2026)
