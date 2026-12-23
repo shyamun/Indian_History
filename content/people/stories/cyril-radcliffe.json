@@ -1,0 +1,86 @@
+{
+ "id": "cyril-radcliffe",
+ "name": "Cyril Radcliffe",
+ "names": {
+  "hi": "सिरिल रैडक्लिफ़",
+  "kn": "ಸಿರಿಲ್ ರ‍್ಯಾಡ್‌ಕ್ಲಿಫ್",
+  "ta": "சிரில் ராட்கிளிஃப்",
+  "te": "సిరిల్ రాడ్‌క్లిఫ్",
+  "ml": "സിറിൽ റാഡ്ക്ലിഫ്"
+ },
+ "tagline": "British lawyer who drew the borders between India and Pakistan in Punjab and Bengal in 1947",
+ "life": "1899–1977",
+ "regions": [
+  "northwest",
+  "east"
+ ],
+ "places": [
+  "lahore",
+  "amritsar",
+  "calcutta"
+ ],
+ "summary": "Cyril Radcliffe was a leading London lawyer who had never been to India when he was asked, in 1947, to chair the commissions that would divide Punjab and Bengal. He had about five weeks. His line, made public two days after independence, cut through villages, farms, canals and railways, and both India and Pakistan found fault with it. He left India on the day of independence and is said to have destroyed his papers.",
+ "story": [
+  {
+   "heading": "A London lawyer",
+   "when": "1899–1947",
+   "text": [
+    "He was born on 30 March 1899 at Llanychan in Denbighshire, Wales. Poor eyesight kept him from the front in the First World War, and he served in a labour corps. He studied at Oxford, won a fellowship at All Souls College and was called to the bar in 1924, where he became one of the best-known lawyers of his day. In the Second World War he ran the Ministry of Information as its Director-General."
+   ]
+  },
+  {
+   "heading": "Five weeks",
+   "when": "July–August 1947",
+   "text": [
+    "On 3 June 1947 [[person:lord-mountbatten|Lord Mountbatten]] announced that British India would be divided. Radcliffe arrived on 8 July. He chaired two commissions, for Punjab and for Bengal. Each had four judges, two named by the Congress and two by the Muslim League, who usually disagreed, so the decisions fell to him. He was told to divide the provinces by contiguous areas with Muslim and non-Muslim majorities, taking 'other factors' into account. He worked from census figures, maps and the parties' submissions, and made no survey on the ground.",
+    "His award was ready by 12 August but published only on 17 August, after [[event:independence-and-partition|independence and partition]]. Lahore went to Pakistan and Amritsar to India. Calcutta went to India and the eastern districts with Dhaka to Pakistan. The Chittagong Hill Tracts, mostly Buddhist, went to Pakistan, and parts of Gurdaspur district, with a small Muslim majority, went to India."
+   ]
+  },
+  {
+   "heading": "Blamed on both sides",
+   "when": "1947–1977",
+   "text": [
+    "Pakistani critics say that Gurdaspur and the Ferozepur area were moved to India at the last moment under pressure from Mountbatten, and that Gurdaspur gave India a road to Kashmir. Indian critics point to the Chittagong Hill Tracts and to Lahore. Radcliffe and Mountbatten denied that any change was made under pressure, and historians still debate it. Reports say he refused his fee of 40,000 rupees. Years later he told the Indian journalist Kuldip Nayar that with two or three years he might have drawn a better line.",
+    "Back in Britain he became a law lord in 1949. He chaired inquiries into the monetary system and drafted constitutional proposals for Cyprus, and was made a viscount in 1962. He died in London on 1 April 1977."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Radcliffe Line still forms much of the border between India and Pakistan in Punjab, and between India and Bangladesh in Bengal."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The awards and maps of 1947, the commissions' records and the parties' submissions, officials' papers, and his own later interviews."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Gurdaspur and Ferozepur decisions were changed under Mountbatten's influence, and whether any line drawn so fast could have saved lives."
+  }
+ ],
+ "related": [
+  "lord-mountbatten",
+  "jawaharlal-nehru",
+  "muhammad-ali-jinnah"
+ ],
+ "sources": [
+  {
+   "title": "Radcliffe, Cyril John (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Radcliffe,_Cyril_John"
+  },
+  {
+   "title": "Five Weeks’ Notice: The Rush to Partition a Subcontinent (Live History India)",
+   "url": "https://livehistoryindia.com/story/eras/cyril-radcliffe"
+  },
+  {
+   "title": "Lucy Chester, Borders and Conflict in South Asia: The Radcliffe Boundary Commission and the Partition of Punjab (2009)",
+   "url": "https://openlibrary.org/search?q=Borders+and+Conflict+in+South+Asia+Chester",
+   "unverified": true
+  },
+  {
+   "title": "Cyril Radcliffe, 1st Viscount Radcliffe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cyril_Radcliffe,_1st_Viscount_Radcliffe",
+   "unverified": true
+  }
+ ]
+}

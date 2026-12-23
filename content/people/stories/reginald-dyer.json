@@ -1,0 +1,82 @@
+{
+ "id": "reginald-dyer",
+ "name": "Reginald Dyer",
+ "names": {
+  "hi": "रेजिनाल्ड डायर",
+  "kn": "ರೆಜಿನಾಲ್ಡ್ ಡಯರ್",
+  "ta": "ரெஜினால்ட் டயர்",
+  "te": "రెజినాల్డ్ డయ్యర్",
+  "ml": "റെജിനാൾഡ് ഡയർ"
+ },
+ "tagline": "Indian Army brigadier-general who ordered the firing at the Jallianwala Bagh in Amritsar in 1919",
+ "life": "1864–1927",
+ "regions": [
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "amritsar",
+  "simla"
+ ],
+ "summary": "Reginald Dyer was born in British India and spent his life in its army. On 13 April 1919, at the Jallianwala Bagh in Amritsar, he ordered his soldiers to fire without warning on a crowd for about ten minutes; the government counted 379 dead and Indian inquiries about a thousand. An official inquiry censured him and he was made to resign, yet many in Britain praised him. For Indians his name became a byword for the cruelty of colonial rule.",
+ "story": [
+  {
+   "heading": "A soldier of the frontier",
+   "when": "1864–1918",
+   "text": [
+    "He was born on 9 October 1864 at Murree, a hill station in Punjab, where his father managed a brewery. He went to school at Murree and Simla and then in Ireland, and trained at Sandhurst. Commissioned in 1885, he soon moved to the Indian Army and served in Burma, on the North-West Frontier and in the relief of Chitral in 1895. In the First World War he commanded a small force in Seistan, on the borders of Persia, and rose to brigadier-general."
+   ]
+  },
+  {
+   "heading": "Amritsar",
+   "when": "April 1919",
+   "text": [
+    "In April 1919, after protests against the Rowlatt Act, the arrest of two local leaders and riots in which several Europeans were killed, Dyer came from Jalandhar and took charge of Amritsar on 11 April. On the morning of 13 April he had it announced that meetings were banned, but only in some places, and many people coming in for the Baisakhi festival did not hear.",
+    "That afternoon he marched into the [[event:jallianwala-bagh|Jallianwala Bagh]] with fifty riflemen and, without warning, ordered them to fire. By his own account they fired 1,650 rounds, aiming where the crowd was thickest, and stopped only when ammunition ran low. He left without arranging help for the wounded. Under the martial law that followed he issued the 'crawling order', forcing Indians to crawl along the lane where an English missionary, Marcella Sherwood, had been attacked. [[person:michael-o-dwyer|Michael O'Dwyer]], the head of the Punjab government, approved his action."
+   ]
+  },
+  {
+   "heading": "Inquiry and after",
+   "when": "1919–1927",
+   "text": [
+    "In May 1919 his brigade relieved the fort of Thal in the Third Afghan War. In October the government appointed the Hunter Committee. Dyer gave evidence openly and did not hide his intentions. The committee found that he had erred in firing without warning and in firing so long, and its Indian members went further. He was relieved of his command and told to resign, and he retired in July 1920.",
+    "In the House of Commons, Winston Churchill called the massacre 'monstrous', and members backed the government's decision. The House of Lords passed a motion in his favour, and a fund raised by the Morning Post newspaper gave him about £26,000. He died near Bristol on 23 July 1927. In 1940 [[person:udham-singh|Udham Singh]] shot O'Dwyer dead in London."
+   ]
+  }
+ ],
+ "legacy": [
+  "The massacre and the praise Dyer received in Britain turned many moderate Indians against British rule; [[person:rabindranath-tagore|Rabindranath Tagore]] gave up his knighthood, and Gandhi's non-cooperation movement grew into a mass campaign."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The report of the Hunter Committee (1920) with its minority report and printed evidence, including Dyer's own testimony; the Congress inquiry; and the debates in the British Parliament."
+  },
+  {
+   "label": "debated",
+   "text": "How many people died, whether there was a real danger of a wider rising in Punjab, and whether Dyer acted alone or as part of the hard line of O'Dwyer's government."
+  }
+ ],
+ "related": [
+  "michael-o-dwyer",
+  "udham-singh",
+  "lord-chelmsford"
+ ],
+ "sources": [
+  {
+   "title": "Reginald Dyer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Reginald_Dyer",
+   "unverified": true
+  },
+  {
+   "title": "The Amritsar Massacre (History Today)",
+   "url": "https://www.historytoday.com/archive/months-past/amritsar-massacre",
+   "unverified": true
+  },
+  {
+   "title": "Nigel Collett, The Butcher of Amritsar: General Reginald Dyer (Hambledon and London, 2005)",
+   "url": "https://openlibrary.org/search?q=The+Butcher+of+Amritsar+Collett",
+   "unverified": true
+  }
+ ]
+}

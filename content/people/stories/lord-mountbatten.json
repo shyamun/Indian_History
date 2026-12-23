@@ -1,0 +1,84 @@
+{
+ "id": "lord-mountbatten",
+ "name": "Lord Mountbatten",
+ "names": {
+  "hi": "लॉर्ड माउंटबेटन",
+  "kn": "ಲಾರ್ಡ್ ಮೌಂಟ್‌ಬ್ಯಾಟನ್",
+  "ta": "மவுண்ட்பேட்டன் பிரபு",
+  "te": "లార్డ్ మౌంట్‌బాటెన్",
+  "ml": "മൗണ്ട്ബാറ്റൺ പ്രഭു"
+ },
+ "tagline": "Last viceroy of British India, who brought the transfer of power forward to August 1947 and stayed on as independent India's first governor-general",
+ "life": "1900–1979",
+ "regions": [
+  "ganga",
+  "northwest",
+  "east"
+ ],
+ "places": [
+  "delhi",
+  "karachi",
+  "simla"
+ ],
+ "summary": "Louis Mountbatten, a great-grandson of Queen Victoria and a naval commander, came to India in March 1947 to end British rule. Within weeks he concluded that the Congress and the Muslim League could not agree on a united India, announced partition on 3 June, and brought independence forward to August 1947. He stayed on as India's governor-general until June 1948 and helped bring the princely states into India. Admirers credit his speed with preventing worse chaos; critics blame it for the slaughter of partition.",
+ "story": [
+  {
+   "heading": "The admiral",
+   "when": "1900–1946",
+   "text": [
+    "He was born at Windsor on 25 June 1900 and joined the Royal Navy as a boy. In the Second World War he commanded a destroyer, and in 1943 he became Supreme Allied Commander in South East Asia, with his headquarters later at Kandy in Ceylon. His command retook Burma from the Japanese, and in September 1945 he accepted the Japanese surrender at Singapore."
+   ]
+  },
+  {
+   "heading": "The last viceroy",
+   "when": "1947",
+   "text": [
+    "In February 1947 the British government announced that it would leave India by June 1948, and Mountbatten arrived as viceroy in March. He held talks with [[person:jawaharlal-nehru|Jawaharlal Nehru]], [[person:muhammad-ali-jinnah|Muhammad Ali Jinnah]], Gandhi and others. A first plan, which would have let each province choose its own future, was dropped in May after Nehru objected. On 3 June he announced that British India would be divided into two dominions. The legislatures of Punjab and Bengal would vote on dividing those provinces, the North-West Frontier Province and Sylhet would hold referendums, and the princes would be free to join either side.",
+    "He also brought the date forward to 15 August 1947. A boundary commission under Cyril Radcliffe drew the new lines in about five weeks, and its awards were made public only on 17 August, two days after independence. Read [[event:independence-and-partition|the story of independence and partition]]."
+   ]
+  },
+  {
+   "heading": "Governor-general",
+   "when": "1947–1979",
+   "text": [
+    "On 14 August he handed over power in Karachi, where Jinnah became Pakistan's governor-general. India asked Mountbatten to stay on as its own. With [[person:vallabhbhai-patel|Vallabhbhai Patel]] and V. P. Menon he had already pressed the princes to sign accession to India, and nearly all did by 15 August. In October 1947, after raiders from Pakistan entered Kashmir, Maharaja [[person:hari-singh|Hari Singh]] signed accession to India. Mountbatten accepted it, saying the question should be settled by reference to the people once order was restored, and he urged India to take the dispute to the United Nations, which it did on 1 January 1948.",
+    "In June 1948 he tried a last compromise with Hyderabad, which failed, and left India later that month; C. Rajagopalachari succeeded him. He later headed the Royal Navy and Britain's armed forces. On 27 August 1979 he was killed by a bomb planted by the Irish Republican Army on his boat off the coast of Ireland."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in India both as the viceroy who handed over power quickly and on friendly terms, and as the man whose haste critics blame for the bloodshed of partition."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The British government's published Transfer of Power documents, his reports as viceroy, the Instrument of Accession of Jammu and Kashmir, and memoirs of his staff and of V. P. Menon."
+  },
+  {
+   "label": "debated",
+   "text": "Whether bringing the date forward to August 1947 caused the lack of preparation, or whether delay would have brought even more violence; and whether he influenced Radcliffe's line in Punjab in India's favour, as some Pakistani writers charge and others deny."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "muhammad-ali-jinnah",
+  "cyril-radcliffe"
+ ],
+ "sources": [
+  {
+   "title": "Louis Mountbatten, 1st Earl Mountbatten of Burma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma",
+   "unverified": true
+  },
+  {
+   "title": "Nicholas Mansergh (ed.), The Transfer of Power 1942–7, vols. X–XII (HMSO, 1981–83)",
+   "url": "https://openlibrary.org/search?q=Mansergh+Transfer+of+Power+1942-7",
+   "unverified": true
+  },
+  {
+   "title": "Alex von Tunzelmann, Indian Summer: The Secret History of the End of an Empire (2007)",
+   "url": "https://openlibrary.org/search?q=von+Tunzelmann+Indian+Summer",
+   "unverified": true
+  }
+ ]
+}

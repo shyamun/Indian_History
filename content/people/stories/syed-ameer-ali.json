@@ -1,0 +1,84 @@
+{
+ "id": "syed-ameer-ali",
+ "name": "Syed Ameer Ali",
+ "names": {
+  "hi": "सैयद अमीर अली",
+  "kn": "ಸೈಯದ್ ಅಮೀರ್ ಅಲಿ",
+  "ta": "சையது அமீர் அலி",
+  "te": "సయ్యద్ అమీర్ అలీ",
+  "ml": "സയ്യിദ് അമീർ അലി"
+ },
+ "tagline": "Calcutta judge and writer on Islam who led the Muslim League's London branch and pressed for separate electorates",
+ "life": "1849–1928",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta",
+  "cuttack"
+ ],
+ "summary": "Syed Ameer Ali was a Calcutta lawyer and judge and the author of The Spirit of Islam, a widely read account of the faith in English. In 1877 he founded one of the first political bodies of Indian Muslims. After he settled in England he set up the London branch of the Muslim League in 1908, pressed the British government for separate electorates, and became the first Indian on the Privy Council. Late in life he tried to save the caliphate in Turkey.",
+ "story": [
+  {
+   "heading": "Calcutta",
+   "when": "1849–1904",
+   "text": [
+    "He was born at Cuttack in Orissa on 6 April 1849, into a Shia family. Family history says an ancestor came to India from Mashhad in Iran with Nadir Shah's army in 1739. He studied at Hooghly and at Calcutta University, which gave him degrees in arts and law by 1869. That year he went to England, where he was called to the bar through the Inner Temple. In 1873 he published a book on the life and teachings of the Prophet, later known as The Spirit of Islam.",
+    "Back in Calcutta, in 1877 he founded the National Mahommedan Association, later the Central National Mohammedan Association, and was its secretary for about twenty-five years. It asked for modern education and a political voice for Muslims. He became chief presidency magistrate of Calcutta in 1879, sat on the Bengal council and, from 1883 to 1885, the Governor-General's council, and wrote standard books on Muslim law. From 1890 to 1904 he was a judge of the Calcutta High Court."
+   ]
+  },
+  {
+   "heading": "London",
+   "when": "1904–1913",
+   "text": [
+    "He retired to England in 1904. After the [[event:muslim-league-founded|All-India Muslim League]] was founded at Dhaka in 1906, he set up its London branch in 1908 and became its president, to put the League's case to the British government and Parliament. Above all he pressed for separate electorates, in which Muslims would vote for Muslim members. The reforms of 1909, made while [[person:lord-minto|Lord Minto]] was Viceroy, granted them.",
+    "In 1909 he became the first Indian appointed to the Privy Council, whose judicial committee heard final appeals from India. In 1911 he formed the British Red Crescent Society to help the wounded in the wars of the Ottoman Empire. He resigned from the London League in 1913; one account says he found its new course too extreme."
+   ]
+  },
+  {
+   "heading": "The caliph",
+   "when": "1919–1928",
+   "text": [
+    "He supported the Khilafat cause after the First World War. In late 1923, with [[person:aga-khan-iii|the Aga Khan]], he wrote to Turkey's new government asking it to keep the caliphate, and British papers reported that their warnings went to both Constantinople and Ankara. In March 1924 Turkey's assembly abolished the caliphate altogether. He died at his home in Sussex on 3 August 1928."
+   ]
+  }
+ ],
+ "legacy": [
+  "His books shaped how English readers, and many educated Muslims, understood Islam.",
+  "He was one of the main voices for separate electorates, which shaped Indian politics until 1947."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His books and memoirs, the records of his association and of the London League, court records, and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "Whether separate electorates protected a minority or deepened the divide that led to partition; and whether his letter of 1923 helped Turkey's leaders justify ending the caliphate."
+  }
+ ],
+ "related": [
+  "syed-ahmad-khan",
+  "aga-khan-iii",
+  "lord-minto"
+ ],
+ "sources": [
+  {
+   "title": "Ali, Syed Ameer (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Ali,_Syed_Ameer"
+  },
+  {
+   "title": "Syed Ameer Ali (Making Britain, The Open University)",
+   "url": "https://www5.open.ac.uk/research-projects/making-britain/node/116"
+  },
+  {
+   "title": "The Spectator, 22 December 1923, page 3",
+   "url": "https://archive.spectator.co.uk/article/22nd-december-1923/3/it-seems-that-the-aga-khan-and-mr-ameer-ali"
+  },
+  {
+   "title": "K. K. Aziz, Ameer Ali: His Life and Work (1968)",
+   "url": "https://openlibrary.org/search?q=Ameer+Ali+His+Life+and+Work+Aziz",
+   "unverified": true
+  }
+ ]
+}

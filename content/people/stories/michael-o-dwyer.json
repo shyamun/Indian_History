@@ -1,0 +1,84 @@
+{
+ "id": "michael-o-dwyer",
+ "name": "Michael O'Dwyer",
+ "names": {
+  "hi": "माइकल ओ'डायर",
+  "kn": "ಮೈಕೆಲ್ ಓ'ಡ್ವಯರ್",
+  "ta": "மைக்கேல் ஓ'டுவையர்",
+  "te": "మైకేల్ ఓ'డయ్యర్",
+  "ml": "മൈക്കൽ ഒ'ഡ്വയർ"
+ },
+ "tagline": "Irish-born head of the Punjab government in 1913–1919, who approved the firing at Jallianwala Bagh and was shot dead in London in 1940",
+ "life": "1864–1940",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore",
+  "amritsar"
+ ],
+ "summary": "Sir Michael O'Dwyer ruled Punjab as lieutenant-governor from 1913 to 1919. He raised huge numbers of soldiers for the First World War, crushed the Ghadar rising and pressed for the emergency powers that became the Rowlatt Act. In April 1919 he approved General Dyer's firing at Jallianwala Bagh and placed much of Punjab under martial law. Twenty-one years later Udham Singh shot him dead in London.",
+ "story": [
+  {
+   "heading": "An Irish official in Punjab",
+   "when": "1864–1913",
+   "text": [
+    "He was born on 28 April 1864 in County Tipperary in Ireland, into a Catholic family of landholders. He studied at Balliol College, Oxford, and joined the Indian Civil Service, arriving in India in 1885. He spent most of his career in Punjab, much of it assessing land revenue in the villages, and also served on the frontier, in Hyderabad and in Central India. He came to admire the Punjabi peasant and soldier and to distrust the educated townsmen who led political movements."
+   ]
+  },
+  {
+   "heading": "War, Ghadar and Rowlatt",
+   "when": "1913–1919",
+   "text": [
+    "He became lieutenant-governor of Punjab in 1913. When the First World War began, Punjab gave far more soldiers to the Indian army than any other province, and he drove the recruiting campaign hard. He was proud of the result. His critics, among them the judge Sankaran Nair, accused his officials of forcing villages to supply men. In 1914–15 members of the Ghadar movement came home from North America to start a revolt. His government arrested hundreds, and special tribunals at Lahore sentenced many to death or transportation.",
+    "He regarded reforms that would give Indians a larger share in government as dangerous, and his warnings helped shape the Rowlatt Act of 1919. When protests against that act spread in April 1919, his government kept Gandhi out of the province and had the Amritsar leaders [[person:saifuddin-kitchlew|Saifuddin Kitchlew]] and Dr Satyapal removed from the city on 10 April. Riots followed. On 13 April troops under [[person:reginald-dyer|Reginald Dyer]] fired on an unarmed crowd at the [[event:jallianwala-bagh|Jallianwala Bagh]]. O'Dwyer approved Dyer's action. Martial law followed in five districts, and aircraft bombed crowds near Gujranwala."
+   ]
+  },
+  {
+   "heading": "Defending his record",
+   "when": "1919–1940",
+   "text": [
+    "His term ended in May 1919. The Hunter Committee, set up by the Government of India, criticised Dyer, and its Indian members condemned the martial-law regime as a whole. O'Dwyer defended both Dyer and himself for the rest of his life. In 1924 he sued Sankaran Nair in London for libel over the book Gandhi and Anarchy, which blamed him for the cruelties in Punjab. The jury found for O'Dwyer. In 1925 he published his memoir, India as I Knew It.",
+    "On 13 March 1940, at a meeting in Caxton Hall in London, [[person:udham-singh|Udham Singh]] shot him dead. He was seventy-five. Some in India celebrated; Gandhi and Nehru disowned the killing. He is often confused with Dyer, but the two men were not related."
+   ]
+  }
+ ],
+ "legacy": [
+  "To his admirers he was the firm ruler who kept Punjab quiet in wartime; to most Indians he was the governor behind the massacre at Amritsar and the martial law that followed."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Hunter Committee report and its minority report, the Congress inquiry of 1920, the record of the libel trial of 1924, his memoir and the record of Udham Singh's trial."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Dyer acted alone or was encouraged by O'Dwyer's hard line, and how far wartime recruiting in Punjab was forced."
+  }
+ ],
+ "related": [
+  "reginald-dyer",
+  "udham-singh",
+  "lord-chelmsford"
+ ],
+ "sources": [
+  {
+   "title": "Ferdinand Mount, review of Kim Wagner, Amritsar 1919 (London Review of Books, 2019)",
+   "url": "https://www.lrb.co.uk/v41/n07/ferdinand-mount/they-would-have-laughed"
+  },
+  {
+   "title": "Of Nair, Dyer, O'Dwyer and Empire (Business Standard, 2019)",
+   "url": "https://www.business-standard.com/amp/article/beyond-business/of-nair-dyer-o-dwyer-and-empire-119090401542_1.html"
+  },
+  {
+   "title": "Michael O'Dwyer, India as I Knew It, 1885–1925 (1925)",
+   "url": "https://openlibrary.org/search?q=India+as+I+Knew+It+O%27Dwyer",
+   "unverified": true
+  },
+  {
+   "title": "Michael O'Dwyer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Michael_O%27Dwyer",
+   "unverified": true
+  }
+ ]
+}

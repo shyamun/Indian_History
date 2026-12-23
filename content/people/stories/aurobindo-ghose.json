@@ -1,0 +1,83 @@
+{
+ "id": "aurobindo-ghose",
+ "name": "Aurobindo Ghose",
+ "names": {
+  "hi": "अरविंद घोष",
+  "kn": "ಅರವಿಂದ ಘೋಷ್",
+  "ta": "அரவிந்த கோஷ்",
+  "te": "అరవింద ఘోష్",
+  "ml": "അരബിന്ദോ ഘോഷ്"
+ },
+ "tagline": "Bengali nationalist who called for complete independence, then became the spiritual teacher Sri Aurobindo of Pondicherry",
+ "life": "1872–1950",
+ "regions": [
+  "east",
+  "west",
+  "south"
+ ],
+ "places": [
+  "calcutta",
+  "pondicherry"
+ ],
+ "summary": "Aurobindo Ghose was raised and educated in England, served the state of Baroda for thirteen years, and came to Calcutta in 1906 as a leader of the swadeshi movement. Through his paper Bande Mataram he called openly for complete independence. Tried in the Alipore bomb case and acquitted in 1909, he left politics in 1910 for French Pondicherry, where, as Sri Aurobindo, he taught a philosophy he called integral yoga until his death in 1950.",
+ "story": [
+  {
+   "heading": "England and Baroda",
+   "when": "1872–1906",
+   "text": [
+    "He was born in Calcutta on 15 August 1872. At seven he was taken to England, where he studied at St Paul's School in London and King's College, Cambridge. He passed the written examination for the Indian Civil Service but was not admitted after he did not appear for the riding test. He returned to India in 1893 and served the Maharaja of Baroda for about thirteen years, as an official and as a professor at Baroda College. There he began writing against the moderate politics of the Congress, joined a secret revolutionary society and, from 1905, practised yoga."
+   ]
+  },
+  {
+   "heading": "Bande Mataram and Alipore",
+   "when": "1906–1909",
+   "text": [
+    "After the [[event:partition-of-bengal-and-swadeshi|partition of Bengal]] he moved to Calcutta in 1906 and became principal of the new Bengal National College. In the paper Bande Mataram he argued for complete independence, boycott and passive resistance, and with [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] he led the 'Extremist' side that split from the Moderates at the Surat Congress of 1907. He was linked with the Anushilan Samiti, and his younger brother [[person:barindra-kumar-ghose|Barindra Kumar Ghose]] ran a group that made bombs.",
+    "In May 1908, after the Muzaffarpur bombing, police raided Barindra's garden house at Maniktala and arrested Aurobindo as the alleged leader. He spent a year in Alipore jail while the trial went on. Defended by [[person:chittaranjan-das|Chittaranjan Das]], he was acquitted in May 1909. He later said that in jail he had the spiritual experiences that changed his life."
+   ]
+  },
+  {
+   "heading": "Sri Aurobindo of Pondicherry",
+   "when": "1910–1950",
+   "text": [
+    "In 1910, expecting to be arrested again, he left British India, first for French Chandernagore and then for Pondicherry, and gave up politics. There he spent forty years writing and teaching. His main works include The Life Divine, The Synthesis of Yoga and the long poem Savitri. In 1926 he and Mirra Alfassa, known to his followers as the Mother, founded the Sri Aurobindo Ashram.",
+    "India became independent on his seventy-fifth birthday, 15 August 1947, and he gave a message for the day. He died in Pondicherry on 5 December 1950."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was among the first Indian leaders to demand complete independence in public, and his writings on yoga and on Indian civilisation are still widely read; the ashram in Pondicherry and the township of Auroville grew from his work."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own writings and letters, the files of Bande Mataram, the court record of the Alipore trial, and police reports."
+  },
+  {
+   "label": "debated",
+   "text": "How far he directed the bomb-making of his brother's group. The court found the evidence against him not enough; his ashram's own biography says that in Baroda and Bengal he took a leading part in secret preparations for a rising."
+  }
+ ],
+ "related": [
+  "barindra-kumar-ghose",
+  "bal-gangadhar-tilak",
+  "chittaranjan-das"
+ ],
+ "sources": [
+  {
+   "title": "Sri Aurobindo (Sri Aurobindo Ashram, Pondicherry)",
+   "url": "https://www.sriaurobindoashram.org/sriaurobindo",
+   "unverified": true
+  },
+  {
+   "title": "Peter Heehs, The Lives of Sri Aurobindo (Columbia University Press, 2008)",
+   "url": "https://openlibrary.org/search?q=The+Lives+of+Sri+Aurobindo+Heehs",
+   "unverified": true
+  },
+  {
+   "title": "Sri Aurobindo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+   "unverified": true
+  }
+ ]
+}

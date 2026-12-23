@@ -1,0 +1,82 @@
+{
+ "id": "amartya-sen",
+ "name": "Amartya Sen",
+ "names": {
+  "hi": "अमर्त्य सेन",
+  "kn": "ಅಮರ್ತ್ಯ ಸೇನ್",
+  "ta": "அமர்த்தியா சென்",
+  "te": "అమర్త్య సేన్",
+  "ml": "അമർത്യ സെൻ"
+ },
+ "tagline": "Economist from Santiniketan who studied famine and poverty and won the Nobel Prize in 1998",
+ "life": "born 1933",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta",
+  "dhaka"
+ ],
+ "summary": "Amartya Sen grew up in Tagore's Santiniketan and saw the Bengal famine of 1943 as a boy of nine. Decades later he argued that the famine was caused less by a lack of food than by the collapse of poor people's ability to buy it, and that democracies with a free press rarely suffer great famines. He taught at Calcutta, Delhi, London, Oxford, Cambridge and Harvard, won the Nobel Prize in economics in 1998 and the Bharat Ratna in 1999. He has also been an outspoken voice in Indian public life.",
+ "story": [
+  {
+   "heading": "Santiniketan and the famine",
+   "when": "1933–1953",
+   "text": [
+    "He was born on 3 November 1933 at Santiniketan in Bengal, in the home of his mother's father, the scholar Kshitimohan Sen. [[person:rabindranath-tagore|Rabindranath Tagore]] chose his name. His father, Ashutosh Sen, taught chemistry at Dhaka University. As a small child Amartya lived for some years in Mandalay in Burma, where his father was a visiting professor, and went briefly to school in Dhaka. From the age of seven he studied at Tagore's school in Santiniketan.",
+    "In 1943, when he was nine, he saw starving people from the countryside in Santiniketan, many of them on their way to Calcutta in search of food. Read about [[event:bengal-famine|the Bengal famine]]. In the communal violence of the 1940s, he later recalled, a Muslim labourer who had been stabbed came to his family's house for help and died. Both memories shaped his later work. He studied economics at Presidency College in Calcutta and in 1953 sailed for Trinity College, Cambridge."
+   ]
+  },
+  {
+   "heading": "Famine, choice and freedom",
+   "when": "1953–2004",
+   "text": [
+    "He taught at Jadavpur University, the Delhi School of Economics, the London School of Economics and Oxford. His early work was on social choice: how a society can fairly add up what its members want. In Poverty and Famines (1981) he argued that in Bengal in 1943 there was not much less rice than usual. Wartime prices rose faster than the wages of labourers and fishermen, and they starved. Not everyone agrees; some historians think the crop losses were larger than he allowed.",
+    "He also helped the United Nations design the Human Development Index, first published in 1990, which measures countries by health and schooling as well as income. In 1998 he received the Nobel Prize in economics for his work on welfare economics, and became Master of Trinity College, a post he held until 2004. India gave him the Bharat Ratna in 1999."
+   ]
+  },
+  {
+   "heading": "A public argument",
+   "when": "2004–2026",
+   "text": [
+    "He returned to Harvard, where he had taught before, and kept writing for general readers, in books such as The Argumentative Indian and The Idea of Justice, and with Jean Drèze on hunger, health and schools in India. He was the first chancellor of the revived Nalanda University and left in 2015, saying the government did not want him to stay. He has often criticised the policies of the central government.",
+    "In 2023 Visva-Bharati University said that he held more land at his family home in Santiniketan than his father's lease allowed, and ordered him to give part of it up. He denied this. In January 2024 a district court in Birbhum set the order aside, finding that he had not been given a fair hearing. In January 2026, during the revision of voters' rolls before the [[event:state-elections-2026|Bengal election]], the Election Commission questioned his entry because the recorded gap between his age and his mother's looked too small. Officials collected his documents at his home in Bolpur while he was in the United States, where he was still a professor at Harvard. He said the revision was being done in a hurry and was unfair to poorer voters."
+   ]
+  }
+ ],
+ "legacy": [
+  "He changed how the world thinks about famine and poverty: as failures of people's ability to command food and of governments' answerability, not only of harvests."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His books and papers, the Nobel citation, court orders, and newspaper reports of 2023–2026."
+  },
+  {
+   "label": "debated",
+   "text": "Whether there was a real shortage of rice in Bengal in 1943; Sen argued there was not, others think crop losses were larger than he allowed."
+  }
+ ],
+ "related": [
+  "rabindranath-tagore",
+  "manmohan-singh"
+ ],
+ "sources": [
+  {
+   "title": "Tracing Amartya Sen's path from childhood during the Raj to Nobel Prize and beyond (Harvard Gazette, 2021)",
+   "url": "https://news.harvard.edu/gazette/story/2021/06/tracing-amartya-sens-path-from-childhood-during-the-raj-to-nobel-prize-and-beyond/"
+  },
+  {
+   "title": "Election officials collect documents from Amartya Sen's ancestral home for SIR (Outlook, 16 January 2026)",
+   "url": "https://www.outlookindia.com/national/election-officials-collect-documents-from-amartya-sen-s-ancestral-home-for-sir"
+  },
+  {
+   "title": "SIR in Bengal done in hurry, says Nobel laureate Amartya Sen (PTI via Siasat, 24 January 2026)",
+   "url": "https://www.siasat.com/sir-in-bengal-done-in-hurry-says-nobel-laureate-amartya-sen-3330669/amp/"
+  },
+  {
+   "title": "Santiniketan land: court sets aside Visva-Bharati's eviction order against Amartya Sen (ThePrint, January 2024)",
+   "url": "https://theprint.in/india/santiniketan-land-court-sets-aside-visva-bharatis-eviction-order-against-amartya-sen/1947521/"
+  }
+ ]
+}

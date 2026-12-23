@@ -1,0 +1,84 @@
+{
+ "id": "nawab-mohsin-ul-mulk",
+ "name": "Nawab Mohsin-ul-Mulk",
+ "names": {
+  "hi": "नवाब मोहसिन-उल-मुल्क",
+  "kn": "ನವಾಬ ಮೊಹ್ಸಿನ್-ಉಲ್-ಮುಲ್ಕ್",
+  "ta": "நவாப் மொஹ்சின்-உல்-முல்க்",
+  "te": "నవాబ్ మొహసిన్-ఉల్-ముల్క్",
+  "ml": "നവാബ് മുഹ്സിനുൽ മുൽക്ക്"
+ },
+ "tagline": "Hyderabad official and follower of Syed Ahmad Khan who ran the Aligarh college and organised the Simla deputation of 1906",
+ "life": "1837–1907",
+ "regions": [
+  "ganga",
+  "deccan"
+ ],
+ "places": [
+  "aligarh",
+  "hyderabad",
+  "simla"
+ ],
+ "summary": "Syed Mehdi Ali, known by his Hyderabad title Mohsin-ul-Mulk, was a revenue official who became one of Syed Ahmad Khan's closest allies. After Syed Ahmad's death he ran the Aligarh college. In 1906 he organised the Muslim deputation to the Viceroy at Simla and became a joint secretary of the new Muslim League, but he died the following year.",
+ "story": [
+  {
+   "heading": "From Etawah to Hyderabad",
+   "when": "1837–1893",
+   "text": [
+    "He was born Syed Mehdi Ali at Etawah in the North-Western Provinces in 1837. He began as a clerk in the British revenue service and rose to be a deputy collector. At first he wrote against [[person:syed-ahmad-khan|Syed Ahmad Khan]]'s religious ideas, but he came to share his views on education and became one of his most loyal supporters.",
+    "In 1874 he joined the service of the Nizam of Hyderabad, the largest princely state, where he rose high in revenue and finance and received the title Mohsin-ul-Mulk. After nearly twenty years there he retired and settled at Aligarh."
+   ]
+  },
+  {
+   "heading": "Running the college",
+   "when": "1893–1906",
+   "text": [
+    "At Aligarh he worked beside Syed Ahmad Khan, and after Syed Ahmad died in 1898 he became secretary of the Muhammadan Anglo-Oriental College. Accounts of the college say that he raised money across India and steadied its finances. He also led the Muhammadan Educational Conference, which spread the Aligarh message from city to city.",
+    "In 1900 the government of the North-Western Provinces allowed the Devanagari script in its courts alongside the Persian script. Mohsin-ul-Mulk helped lead the Urdu-speaking protest against the order. The lieutenant-governor, Antony MacDonnell, warned that the college's government support could suffer, and Mohsin-ul-Mulk stepped back from the campaign. The episode convinced many in his circle that Muslims needed a political voice of their own."
+   ]
+  },
+  {
+   "heading": "Simla and Dacca",
+   "when": "1906–1907",
+   "text": [
+    "In the summer of 1906, when new elected councils were being planned, he began to organise an address from Muslims to the Viceroy, [[person:lord-minto|Lord Minto]]. The British principal of the college, W. A. J. Archbold, asked Minto's staff whether the Viceroy would receive it. On 1 October 1906 a deputation led by [[person:aga-khan-iii|the Aga Khan]] met Minto at Simla and asked for separate Muslim electorates. Critics later called it a 'command performance' arranged with British help; many historians think it was both a real Muslim initiative and one that officials welcomed.",
+    "In December 1906, at the Educational Conference in Dacca, the [[event:muslim-league-founded|All-India Muslim League]] was founded. Mohsin-ul-Mulk and Viqar-ul-Mulk were named joint secretaries of its provisional committee. He died in October 1907 at Simla."
+   ]
+  }
+ ],
+ "legacy": [
+  "He kept Syed Ahmad Khan's college alive after its founder's death and carried the Aligarh circle from education into politics."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The printed address of the Simla deputation, the letters of Minto, Archbold and Minto's staff, and the records of the Aligarh college and the Educational Conference."
+  },
+  {
+   "label": "debated",
+   "text": "How far the Simla deputation he organised was a Muslim initiative and how far it was encouraged by British officials."
+  }
+ ],
+ "related": [
+  "syed-ahmad-khan",
+  "nawab-viqar-ul-mulk",
+  "aga-khan-iii"
+ ],
+ "sources": [
+  {
+   "title": "Mohsin-ul-Mulk (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohsin-ul-Mulk",
+   "unverified": true
+  },
+  {
+   "title": "Francis Robinson, Separatism Among Indian Muslims: The Politics of the United Provinces' Muslims, 1860–1923 (Cambridge, 1974)",
+   "url": "https://openlibrary.org/search?q=Separatism+Among+Indian+Muslims+Robinson",
+   "unverified": true
+  },
+  {
+   "title": "David Lelyveld, Aligarh's First Generation (Princeton, 1978)",
+   "url": "https://openlibrary.org/search?q=Aligarh%27s+First+Generation+Lelyveld",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "c-rajagopalachari",
+ "name": "C. Rajagopalachari",
+ "names": {
+  "hi": "सी. राजगोपालाचारी",
+  "kn": "ಸಿ. ರಾಜಗೋಪಾಲಾಚಾರಿ",
+  "ta": "சி. ராஜகோபாலாச்சாரி",
+  "te": "సి. రాజగోపాలాచారి",
+  "ml": "സി. രാജഗോപാലാചാരി"
+ },
+ "tagline": "Salem lawyer and Gandhi's ally who led the salt march in the Tamil country and became the only Indian governor-general of India",
+ "life": "1878–1972",
+ "regions": [
+  "south",
+  "ganga"
+ ],
+ "places": [
+  "madras",
+  "vedaranyam",
+  "calcutta"
+ ],
+ "summary": "Chakravarti Rajagopalachari, known as Rajaji, was a lawyer of Salem who joined Gandhi in 1919 and became the leading Congressman of the Tamil country. He led the salt march to Vedaranyam, was premier of the Madras Presidency, and broke with the Congress in 1942 to seek agreement with the Muslim League. After independence he was the only Indian governor-general of India, and in old age he founded the Swatantra Party to fight what he called the permit-licence raj.",
+ "story": [
+  {
+   "heading": "Salem and the salt march",
+   "when": "1878–1930",
+   "text": [
+    "He was born in 1878 at Thorapalli in Salem district, studied in Bangalore and Madras, and built a large law practice in Salem, where he was also chairman of the town council. In 1919 he joined [[person:mahatma-gandhi|Gandhi]]'s campaign against the Rowlatt Act and gave up his practice. He ran an ashram at Tiruchengode that spun khadi and campaigned against liquor and untouchability, and he brought E. V. Ramasamy into the Congress.",
+    "In the [[event:salt-march|salt satyagraha]] of 1930 he set out from Tiruchirappalli on 13 April with about a hundred volunteers and walked through the Thanjavur delta to Vedaranyam on the coast. Officials warned villagers not to feed the marchers, but many did. They made salt on 30 April, and he was arrested and jailed."
+   ]
+  },
+  {
+   "heading": "Premier, and a break with the Congress",
+   "when": "1937–1947",
+   "text": [
+    "After the elections of 1937 he became premier of the Madras Presidency. His government brought in prohibition in some districts, relief for indebted farmers and a law to open temples to Dalits. It also made Hindi a compulsory subject in many secondary schools, which Tamil scholars, the Justice Party and E. V. Ramasamy fought as an attack on Tamil. Like the other Congress ministries, his resigned in 1939 when Britain took India into the war without consulting Indians.",
+    "In 1942 he disagreed with the [[event:quit-india|Quit India]] resolution and left the Congress. He proposed a formula: after the war, a commission would mark out the Muslim-majority areas, and their people would decide by plebiscite whether to separate, with defence and communications shared. It led to the talks between Gandhi and [[person:muhammad-ali-jinnah|Jinnah]] in 1944, which failed. Many Congressmen were angry with him; his admirers say he saw early where events were going. In 1946 he joined the interim government in Delhi."
+   ]
+  },
+  {
+   "heading": "Governor-general and dissenter",
+   "when": "1947–1972",
+   "text": [
+    "At independence he became governor of West Bengal, and in June 1948 he replaced Lord Mountbatten as governor-general. On 26 January 1950, when the [[event:constitution-of-india|Constitution]] came into force, he handed over to Rajendra Prasad as President. He then served as Union home minister and, from 1952 to 1954, as chief minister of Madras, where a new scheme for primary schools, which critics said would push children into their parents' trades, led to his resignation.",
+    "He came to oppose Nehru's planned economy and in 1959 founded the Swatantra Party, which defended free enterprise and attacked the system of permits and licences. In 1967 he backed C. N. Annadurai's DMK, which defeated the Congress in Madras. He also retold the Ramayana and the Mahabharata in Tamil and English. He died in Madras in December 1972."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was one of the first three people given the Bharat Ratna in 1954, and his phrase for the licence system, the permit-licence raj, outlived the Swatantra Party.",
+  "His retellings of the epics are still widely read in Tamil and English."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government and Congress records, the proceedings of the Madras legislature, his own speeches, letters and writings, and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his formula of 1942–44 was a realistic attempt to keep India together or an early acceptance of Partition; and whether his school scheme of 1953 was a practical reform or one that entrenched caste."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "e-v-ramasamy",
+  "k-kamaraj"
+ ],
+ "sources": [
+  {
+   "title": "C. Rajagopalachari (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+   "unverified": true
+  },
+  {
+   "title": "Rajmohan Gandhi, Rajaji: A Life (Penguin, 1997)",
+   "url": "https://openlibrary.org/search?q=Rajaji+A+Life+Rajmohan+Gandhi",
+   "unverified": true
+  },
+  {
+   "title": "Former Governors-General and Presidents (Rashtrapati Bhavan)",
+   "url": "https://presidentofindia.nic.in/former-presidents",
+   "unverified": true
+  }
+ ]
+}

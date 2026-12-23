@@ -1,0 +1,84 @@
+{
+ "id": "lord-stanley",
+ "name": "Lord Stanley",
+ "names": {
+  "hi": "लॉर्ड स्टैनली",
+  "kn": "ಲಾರ್ಡ್ ಸ್ಟ್ಯಾನ್ಲಿ",
+  "ta": "ஸ்டான்லி பிரபு",
+  "te": "లార్డ్ స్టాన్లీ",
+  "ml": "സ്റ്റാൻലി പ്രഭു"
+ },
+ "tagline": "British minister who carried the act that ended the East India Company's rule and became the first Secretary of State for India, 1858–1859",
+ "life": "1826–1893",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "prayagraj",
+  "calcutta"
+ ],
+ "summary": "Edward Henry Stanley, known as Lord Stanley until he became the 15th Earl of Derby in 1869, was the minister who presented the bill that ended the East India Company's rule. In August 1858 he became the first Secretary of State for India, the member of the British cabinet who governed India from London. He held the post for ten months, while the Company's army, officials and debts passed to the Crown. No Indian had a say in the system he set up, and some of its promises were kept only slowly.",
+ "story": [
+  {
+   "heading": "A young traveller",
+   "when": "1826–1858",
+   "text": [
+    "He was born on 21 July 1826, the eldest son of the 14th Earl of Derby, a leader of the Conservative party who was three times prime minister. He studied at Eton, Rugby and Trinity College, Cambridge, and in 1848 he was elected to Parliament for King's Lynn. He travelled widely. In 1852 he was in India when his father's first government made him under-secretary for foreign affairs. When his father formed a second government in February 1858, Stanley became Colonial Secretary, and in June he moved to the Board of Control, the body in London that oversaw the Company."
+   ]
+  },
+  {
+   "heading": "The India Act",
+   "when": "1858",
+   "text": [
+    "After the [[event:revolt-of-1857|revolt of 1857]], both main parties in Britain wanted to take India away from the Company. Stanley presented his government's India Bill in the House of Commons, and it became law on 2 August 1858. Under the Act he became the first Secretary of State for India. He answered to Parliament and was advised by a Council of India of fifteen members, most of whom had served or lived in India. In Calcutta the Governor-General, [[person:lord-canning|Lord Canning]], became the first Viceroy.",
+    "On 1 November 1858 Canning read out a proclamation in the name of [[person:queen-victoria|Queen Victoria]] at Allahabad. It promised to honour treaties with the princes, to take no more territory, not to interfere with religion, equal protection of the law, and government offices open to qualified Indians of any race or creed. Read [[event:crown-rule-begins|how the Crown took over]]."
+   ]
+  },
+  {
+   "heading": "At the India Office and after",
+   "when": "1858–1893",
+   "text": [
+    "In his months in office the Company's records, armies, civil service and debts were moved to the new India Office. His despatch on education in 1859 largely confirmed the plan for schools and universities laid down in 1854, and questioned claims that Christian mission schools had helped to cause the revolt. He left office in June 1859, when his father's government fell. A biography says he left the India Office with a good name as a man of business.",
+    "Indian critics later pointed out that the new system gave Indians no voice in how they were ruled, and that the promise of open offices was slow to come true: for decades the examination for the higher civil service was held only in England. Stanley went on to be Foreign Secretary in 1866–1868 and 1874–1878. In his second term Britain bought shares in the Suez Canal, on the sea route to India. He later joined the Liberals and was Colonial Secretary from 1882 to 1885. He died at Knowsley on 21 April 1893."
+   ]
+  }
+ ],
+ "legacy": [
+  "He set up the India Office, through which a cabinet minister in London governed India until 1947."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Government of India Act of 1858, the Queen's proclamation, debates in Parliament, his despatches and his own published diaries."
+  },
+  {
+   "label": "debated",
+   "text": "How much the change from Company to Crown altered life for Indians, beyond the names of the rulers."
+  }
+ ],
+ "related": [
+  "lord-canning",
+  "queen-victoria"
+ ],
+ "sources": [
+  {
+   "title": "Edward Henry Stanley, 15th Earl of Derby (Colonial Despatches project, University of Victoria)",
+   "url": "https://bcgenesis.uvic.ca/stanley.html"
+  },
+  {
+   "title": "Clive Whitehead, 'The Christian missions and the British Raj', Education Research and Perspectives 31:2 (2004)",
+   "url": "https://www.erpjournal.net/wp-content/uploads/2020/02/ERPV31-2_Whitehead-C.-2004.-The-Christian-missions.pdf"
+  },
+  {
+   "title": "John Vincent (ed.), Disraeli, Derby and the Conservative Party: Journals and Memoirs of Edward Henry, Lord Stanley, 1849–1869 (1978)",
+   "url": "https://openlibrary.org/search?q=Disraeli+Derby+and+the+Conservative+Party+Vincent",
+   "unverified": true
+  },
+  {
+   "title": "Edward Stanley, 15th Earl of Derby (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Edward_Stanley,_15th_Earl_of_Derby",
+   "unverified": true
+  }
+ ]
+}

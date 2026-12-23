@@ -1,0 +1,83 @@
+{
+ "id": "satyendranath-tagore",
+ "name": "Satyendranath Tagore",
+ "names": {
+  "hi": "सत्येंद्रनाथ टैगोर",
+  "kn": "ಸತ್ಯೇಂದ್ರನಾಥ ಠಾಗೋರ್",
+  "ta": "சத்யேந்திரநாத் தாகூர்",
+  "te": "సత్యేంద్రనాథ్ ఠాగూర్",
+  "ml": "സത്യേന്ദ്രനാഥ ടാഗോർ"
+ },
+ "tagline": "The first Indian to join the Indian Civil Service, a judge in western India, and a writer who backed women's freedom",
+ "life": "1842–1923",
+ "regions": [
+  "east",
+  "west"
+ ],
+ "places": [
+  "calcutta",
+  "ahmedabad",
+  "satara"
+ ],
+ "summary": "Satyendranath Tagore, the second son of Debendranath Tagore of Calcutta, passed the Indian Civil Service examination in London in 1863 and became the first Indian member of the service. He spent more than thirty years as a magistrate and judge in the Bombay Presidency. He was also a Brahmo leader, a writer and translator, and an early supporter of freedom for women, beginning in his own home.",
+ "story": [
+  {
+   "heading": "Calcutta and London",
+   "when": "1842–1864",
+   "text": [
+    "He was born in 1842 into the Tagore family of Jorasanko in Calcutta, the second son of Debendranath Tagore and an elder brother of [[person:rabindranath-tagore|Rabindranath Tagore]]. He studied English and Sanskrit at home, passed the entrance examination from Hindu School in 1857 and went on to Presidency College. As a student he was drawn to the Brahmo Samaj, the reform movement his father led. In 1859 he married Jnanadanandini Devi.",
+    "Under [[event:crown-rule-begins|the Crown's new rule]], the Indian Civil Service was recruited by an examination held only in London. In 1862 he sailed for England, and in 1863 he passed. He came home in 1864 as the first Indian in a service that ran the districts of British India."
+   ]
+  },
+  {
+   "heading": "A judge in western India",
+   "when": "1865–1897",
+   "text": [
+    "His first posting, in 1865, was as assistant magistrate and collector in Ahmedabad, and almost all his career was spent in the Bombay Presidency. He rose to be a district and sessions judge and retired in 1897 as judge of Satara. In 1878 the teenage Rabindranath lived with him in western India while preparing for study in England. Other Indians followed him into the service, among them [[person:surendranath-banerjea|Surendranath Banerjea]], but for decades they remained a small minority.",
+    "At home he went against custom. He took his wife to England and encouraged her to leave purdah. Jnanadanandini became known for a new way of wearing the sari with a blouse, which spread among educated women in Bengal, and records say she was the first Indian woman to enter Government House at the Viceroy's invitation."
+   ]
+  },
+  {
+   "heading": "Writer and Brahmo leader",
+   "when": "1867–1923",
+   "text": [
+    "He wrote books in Bengali and English, including a play, memoirs of his years in Bombay and a short work on women's freedom. He translated Kalidasa's Meghaduta and the songs of the Marathi saint Tukaram into Bengali. He was closely linked with the Hindu Mela, a yearly fair begun in Calcutta in 1867 to encourage pride in Indian arts and goods, and his song 'Mile sabe Bharat santan' was sung there and is remembered as one of the first patriotic songs in Bengali.",
+    "After retiring he presided over the Bengal provincial conference at Natore in 1897 and the Bangiya Sahitya Parishad in 1900 and 1901, and in 1907 he became acharya and president of the Adi Brahmo Samaj. He died in Calcutta in 1923."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed that an Indian could pass the hardest examination of the empire and serve as a judge, and the Indian Civil Service, later the Indian Administrative Service, honours him as its first Indian member."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Civil Service records, his own books and memoirs, and the memoirs and letters of the Tagore family."
+  },
+  {
+   "label": "tradition",
+   "text": "Family accounts are the main source for the story of Jnanadanandini's new style of sari and for life in his household."
+  }
+ ],
+ "related": [
+  "rabindranath-tagore",
+  "surendranath-banerjea"
+ ],
+ "sources": [
+  {
+   "title": "Tagore, Satyendranath (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Tagore,_Satyendranath",
+   "unverified": true
+  },
+  {
+   "title": "Satyendranath Tagore (Making Britain, The Open University)",
+   "url": "https://university.open.ac.uk/research-projects/making-britain/content/satyendranath-tagore",
+   "unverified": true
+  },
+  {
+   "title": "Satyendranath Tagore (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Satyendranath_Tagore",
+   "unverified": true
+  }
+ ]
+}

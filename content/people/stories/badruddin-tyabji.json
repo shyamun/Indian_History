@@ -1,0 +1,85 @@
+{
+ "id": "badruddin-tyabji",
+ "name": "Badruddin Tyabji",
+ "names": {
+  "hi": "बदरुद्दीन तैयबजी",
+  "kn": "ಬದ್ರುದ್ದೀನ್ ತ್ಯಾಬ್ಜಿ",
+  "ta": "பத்ருதீன் தியாப்ஜி",
+  "te": "బద్రుద్దీన్ తయ్యబ్జీ",
+  "ml": "ബദ്റുദ്ദീൻ തയ്യബ്ജി"
+ },
+ "tagline": "Bombay's first Indian barrister, first Muslim president of the Congress in 1887, and later a judge of the Bombay High Court",
+ "life": "1844–1906",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "bombay",
+  "madras"
+ ],
+ "summary": "Badruddin Tyabji came from a family of Muslim merchants in Bombay and became the first Indian barrister at the Bombay High Court. He helped found the Bombay Presidency Association and the Indian National Congress, and in 1887 at Madras he became the Congress's first Muslim president. He worked for modern education for Muslims and for women. In 1895 he became a judge, and in 1902 the first Indian to act as Chief Justice of Bombay.",
+ "story": [
+  {
+   "heading": "A Bombay barrister",
+   "when": "1844–1882",
+   "text": [
+    "He was born in Bombay on 10 October 1844, into a Sulaimani Bohra family of merchants whose forebears had come from Cambay. In 1860 he was sent to England to study. He entered London University and the Middle Temple, but poor eyesight forced him home for a year. He was called to the bar in April 1867 and returned to Bombay that December as the first Indian barrister in its High Court.",
+    "He soon became a leading public figure. He was elected to the city's municipal corporation in the early 1870s and sat on the senate of the University of Bombay from 1875 to 1905. In 1876, with his brother Camruddin, he helped found the Anjuman-i-Islam, which set up schools to bring modern education to Bombay's Muslims."
+   ]
+  },
+  {
+   "heading": "Congress president",
+   "when": "1882–1895",
+   "text": [
+    "He sat on the Bombay Legislative Council from 1882 to 1886, when ill health made him resign. With [[person:pherozeshah-mehta|Pherozeshah Mehta]] and K. T. Telang he formed the Bombay Presidency Association in 1885, which hosted the first meeting of the [[event:indian-national-congress-founded|Indian National Congress]] in Bombay that December. He was elected president of its third session, at Madras in 1887, and urged Muslims to join the national movement.",
+    "Many Muslim leaders of north India kept away. [[person:syed-ahmad-khan|Syed Ahmad Khan]] argued that elections would leave Muslims at the mercy of the majority. Tyabji answered that Muslims should work with the Congress and protect their interests from inside it. To reassure them, a rule was adopted in 1888 that the Congress would not take up a question that Hindu or Muslim delegates as a body opposed. Most Muslim leaders of the north still stayed away."
+   ]
+  },
+  {
+   "heading": "Judge and reformer",
+   "when": "1895–1906",
+   "text": [
+    "In June 1895 he became a judge of the Bombay High Court, the first Muslim and the third Indian to do so. In 1902 he served as acting Chief Justice, the first Indian in that post at Bombay. The Congress's own history records that he granted bail to [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] after other judges had refused it.",
+    "He campaigned against purdah, his family was among the first Muslim families to give it up, and his daughters were educated abroad. He supported the Age of Consent Bill of 1891, which raised the age of marriage for girls, though many opposed it. He died suddenly in London on 19 August 1906, while on leave. His nephew [[person:abbas-tyabji|Abbas Tyabji]] later became a close follower of Gandhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed that a Muslim leader could stand at the head of the early Congress, and the rule of 1888 was an early attempt to share power fairly between communities."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Reports of the Congress sessions, Bombay High Court records, his speeches and letters, and a biography by his son."
+  },
+  {
+   "label": "debated",
+   "text": "How far his views spoke for India's Muslims, when most Muslim leaders of the north followed Syed Ahmad Khan."
+  }
+ ],
+ "related": [
+  "pherozeshah-mehta",
+  "abbas-tyabji",
+  "syed-ahmad-khan"
+ ],
+ "sources": [
+  {
+   "title": "Badruddin Tyabji (Indian National Congress, past party presidents)",
+   "url": "https://inc.in/leadership/past-party-presidents/badruddin-tyabji"
+  },
+  {
+   "title": "Badruddin Tyabji (Making Britain, The Open University)",
+   "url": "https://www5.open.ac.uk/research-projects/making-britain/node/307"
+  },
+  {
+   "title": "Husain B. Tyabji, Badruddin Tyabji: A Biography (1952)",
+   "url": "https://openlibrary.org/search?q=Badruddin+Tyabji+biography",
+   "unverified": true
+  },
+  {
+   "title": "Badruddin Tyabji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Badruddin_Tyabji",
+   "unverified": true
+  }
+ ]
+}

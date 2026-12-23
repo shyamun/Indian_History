@@ -1,0 +1,83 @@
+{
+ "id": "lord-linlithgow",
+ "name": "Lord Linlithgow",
+ "names": {
+  "hi": "लॉर्ड लिनलिथगो",
+  "kn": "ಲಾರ್ಡ್ ಲಿನ್‌ಲಿತ್‌ಗೋ",
+  "ta": "லின்லித்கோ பிரபு",
+  "te": "లార్డ్ లిన్‌లిత్‌గో",
+  "ml": "ലിൻലിത്ഗോ പ്രഭു"
+ },
+ "tagline": "Scottish nobleman who was Viceroy of India through the 1937 elections, the outbreak of war, the Quit India rising and the Bengal famine",
+ "life": "1887–1952",
+ "regions": [
+  "ganga",
+  "east",
+  "west"
+ ],
+ "places": [
+  "delhi",
+  "simla"
+ ],
+ "summary": "Lord Linlithgow was Viceroy of India from 1936 to 1943, longer than any other viceroy. He brought in provincial self-government under the Government of India Act of 1935, then declared India at war in 1939 without consulting Indian leaders. He crushed the Quit India rising of 1942 and left office as famine spread in Bengal. His defenders say he kept India in the war; his critics say he widened the gulf with the Congress and failed Bengal.",
+ "story": [
+  {
+   "heading": "An expert on India",
+   "when": "1887–1936",
+   "text": [
+    "Victor Hope, the second Marquess of Linlithgow, was born in Scotland in 1887 and educated at Eton, and served as an officer in the First World War. He chaired the Royal Commission on Agriculture in India in the late 1920s and then the parliamentary committee on Indian constitutional reform of 1933–34, whose plan became the Government of India Act of 1935. In April 1936 he came to India as Viceroy to put that Act into force."
+   ]
+  },
+  {
+   "heading": "Provinces and war",
+   "when": "1936–1941",
+   "text": [
+    "Under the new Act, elections were held in 1937, and elected ministries took office in every province, most of them led by the Congress. The other half of the Act, a federation of the provinces and the princely states, never came into being, because too few princes agreed to join.",
+    "On 3 September 1939 Linlithgow declared that India was at war with Germany without asking any Indian leader. The Congress ministries resigned in protest, and [[person:muhammad-ali-jinnah|Muhammad Ali Jinnah]]'s Muslim League celebrated their departure. In August 1940 he offered a larger council and a promise of self-government after the war, with no new constitution against the will of minorities; the Congress rejected it. Historians note that he dealt more easily with Jinnah than with the Congress, and some argue that this strengthened the League's claim."
+   ]
+  },
+  {
+   "heading": "Quit India and famine",
+   "when": "1942–1943",
+   "text": [
+    "When the Congress launched [[event:quit-india|Quit India]] in August 1942, he had [[person:mahatma-gandhi|Mahatma Gandhi]] and the whole Congress leadership arrested before dawn on 9 August. Police and troops put down the rising that followed with great force. He told Winston Churchill that it was by far the most serious rebellion since 1857. Some writers also blame him for helping the Cripps mission fail earlier that year. In February 1943 Gandhi fasted for twenty-one days in detention, and Linlithgow refused to release him.",
+    "In 1943 prices of rice soared in Bengal and the [[event:bengal-famine|Bengal famine]] began; the famine was never formally declared. In October 1943 [[person:lord-wavell|Lord Wavell]] replaced him and visited Calcutta within days, and critics have contrasted the two men's responses. Back in Britain Linlithgow became chairman of the Midland Bank. He died in 1952."
+   ]
+  }
+ ],
+ "legacy": [
+  "His seven years saw India move from elected provincial governments to wartime rule by decree, and his handling of the Congress in 1939 and 1942 is often seen as a step towards both independence and partition."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His official papers and his letters to London, published in the British government's volumes on the transfer of power, Congress and League records, and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he could have won Congress support for the war, whether he favoured the Muslim League against the Congress, and how much of the blame for the Bengal famine is his."
+  }
+ ],
+ "related": [
+  "lord-wavell",
+  "mahatma-gandhi",
+  "muhammad-ali-jinnah"
+ ],
+ "sources": [
+  {
+   "title": "Linlithgow, Marquis (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Linlithgow,_Marquis",
+   "unverified": true
+  },
+  {
+   "title": "Linlithgow, Lord (Encyclopedia of India, via Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/linlithgow-lord",
+   "unverified": true
+  },
+  {
+   "title": "Gowher Rizvi, Linlithgow and India (Royal Historical Society, 1978)",
+   "url": "https://openlibrary.org/search?q=Linlithgow+and+India+Rizvi",
+   "unverified": true
+  }
+ ]
+}

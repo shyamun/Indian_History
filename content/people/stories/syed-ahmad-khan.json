@@ -1,0 +1,83 @@
+{
+ "id": "syed-ahmad-khan",
+ "name": "Syed Ahmad Khan",
+ "names": {
+  "hi": "सैयद अहमद ख़ाँ",
+  "kn": "ಸಯ್ಯದ್ ಅಹ್ಮದ್ ಖಾನ್",
+  "ta": "சையது அகமது கான்",
+  "te": "సయ్యద్ అహ్మద్ ఖాన్",
+  "ml": "സയ്യിദ് അഹ്മദ് ഖാൻ"
+ },
+ "tagline": "Delhi-born judicial officer who founded the Aligarh college and urged Indian Muslims towards modern education",
+ "life": "1817–1898",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "aligarh"
+ ],
+ "summary": "Syed Ahmad Khan was a judicial officer of the East India Company who stayed loyal in 1857 and then spent forty years trying to bring Indian Muslims into modern education. He founded the school at Aligarh that became the Muhammadan Anglo-Oriental College and later Aligarh Muslim University. He urged Muslims to keep away from the Indian National Congress, and historians still argue over what that advice began.",
+ "story": [
+  {
+   "heading": "Delhi and 1857",
+   "when": "1817–1859",
+   "text": [
+    "He was born in Delhi in 1817 into a family of good standing with ties to the Mughal court. In 1838 he entered the judicial service of the East India Company and rose to be a sub-judge. In Delhi he wrote a careful book on the city's buildings and monuments, published in 1847.",
+    "When the [[event:revolt-of-1857|revolt of 1857]] broke out he was serving at Bijnor, and records show that he helped British residents there to safety. Soon afterwards he wrote a short book on the causes of the revolt. He argued that the government had shut Indians out of its councils and so did not understand their grievances, a bold thing for an official to say at the time."
+   ]
+  },
+  {
+   "heading": "Schools, books and Aligarh",
+   "when": "1859–1886",
+   "text": [
+    "He came to believe that Muslims of the north, distrusted by the British after 1857 and slow to learn English, were falling behind. He opened schools at Moradabad and Ghazipur and in 1864 founded a Scientific Society to translate Western books into Urdu. After a visit to England in 1869–70 he started an Urdu journal on social and religious reform. In his religious writings he argued that the Quran and the laws of nature could not conflict; many conservative scholars attacked him for this.",
+    "In 1875 he opened a school at Aligarh that became the Muhammadan Anglo-Oriental College. It taught Western science and literature in English along with Islamic studies, and it was modelled in part on the colleges of Cambridge. In 1886 he founded the Muhammadan Educational Conference, which met each year in a different city."
+   ]
+  },
+  {
+   "heading": "Against the Congress",
+   "when": "1887–1898",
+   "text": [
+    "When the [[event:indian-national-congress-founded|Indian National Congress]] began to meet, he told Muslims to stay away. In speeches in 1887 and 1888 he argued that elections on the British model would leave Muslims, as a minority, permanently outvoted, and that they should first catch up in education. In 1888 he and Raja Shiva Prasad of Benares formed the United Indian Patriotic Association to oppose the Congress. The British knighted him the same year. In earlier years he had spoken of Hindus and Muslims as people of one land, and his supporters say his later view was about protecting a minority, not hostility to Hindus.",
+    "He died at Aligarh in 1898. His colleague [[person:nawab-mohsin-ul-mulk|Mohsin-ul-Mulk]] took over the college, and men from its circle later helped found the [[event:muslim-league-founded|Muslim League]] in 1906."
+   ]
+  }
+ ],
+ "legacy": [
+  "Aligarh Muslim University, which grew out of his college in 1920, trained generations of Muslim lawyers, officials, writers and politicians, some of whom joined the Muslim League and others the Congress.",
+  "He is claimed as a founder by many: as a pioneer of modern education, as a reformer of Urdu prose, and, in Pakistan, as an early voice of Muslim political identity."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own books, essays and speeches in Urdu, the records of the Aligarh college and the Educational Conference, and government papers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his fears about majority rule were a reasonable concern for minority rights or the beginning of a separatist politics that led towards Partition."
+  }
+ ],
+ "related": [
+  "nawab-mohsin-ul-mulk",
+  "nawab-viqar-ul-mulk",
+  "badruddin-tyabji"
+ ],
+ "sources": [
+  {
+   "title": "Syed Ahmad Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Syed_Ahmad_Khan",
+   "unverified": true
+  },
+  {
+   "title": "David Lelyveld, Aligarh's First Generation: Muslim Solidarity in British India (Princeton, 1978)",
+   "url": "https://openlibrary.org/search?q=Aligarh%27s+First+Generation+Lelyveld",
+   "unverified": true
+  },
+  {
+   "title": "Aligarh Muslim University: history of the university (official site)",
+   "url": "https://www.amu.ac.in/about-us/history",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "nawab-viqar-ul-mulk",
+ "name": "Nawab Viqar-ul-Mulk",
+ "names": {
+  "hi": "नवाब वक़ार-उल-मुल्क",
+  "kn": "ನವಾಬ ವಿಕಾರ್-ಉಲ್-ಮುಲ್ಕ್",
+  "ta": "நவாப் விகார்-உல்-முல்க்",
+  "te": "నవాబ్ విఖార్-ఉల్-ముల్క్",
+  "ml": "നവാബ് വിഖാറുൽ മുൽക്ക്"
+ },
+ "tagline": "Hyderabad official and Aligarh leader who chaired the meeting at Dacca that founded the All-India Muslim League in 1906",
+ "life": "1841–1917",
+ "regions": [
+  "ganga",
+  "deccan",
+  "east"
+ ],
+ "places": [
+  "aligarh",
+  "hyderabad",
+  "dhaka"
+ ],
+ "summary": "Mushtaq Hussain, known by his Hyderabad title Viqar-ul-Mulk, was one of Syed Ahmad Khan's closest followers. He served the Nizam's government for many years, then gave his later life to the Aligarh college. On 30 December 1906 he chaired the meeting at Dacca that founded the All-India Muslim League, and he became one of its first joint secretaries. From 1907 to 1912 he ran the Aligarh college as its secretary.",
+ "story": [
+  {
+   "heading": "A follower of Syed Ahmad",
+   "when": "1841–1875",
+   "text": [
+    "He was born Mushtaq Hussain on 24 March 1841 in Meerut district, in the North-Western Provinces. He studied Arabic, hadith and Islamic law, and in 1861 entered government service. Biographies say that his relief work during a famine in Moradabad brought him to the notice of [[person:syed-ahmad-khan|Syed Ahmad Khan]].",
+    "From 1866 he worked in Syed Ahmad's circle and joined his Scientific Society, which translated Western books into Urdu. In 1870 he won a prize in an essay competition held by a society for the spread of education among Muslims."
+   ]
+  },
+  {
+   "heading": "Hyderabad and Aligarh",
+   "when": "1875–1906",
+   "text": [
+    "In 1875 he was invited to Hyderabad, the largest princely state, and he served the Nizam's government for about seventeen years, rising to senior posts. In 1890 he received the title Viqar-ul-Mulk.",
+    "In 1892 he settled at Aligarh and worked for the Muhammadan Anglo-Oriental College. He sat on its fund committee and, according to Aligarh accounts, raised large sums for it. In 1906 he was a member of the Muslim deputation to the Viceroy at Simla, organised by the college secretary, [[person:nawab-mohsin-ul-mulk|Mohsin-ul-Mulk]]."
+   ]
+  },
+  {
+   "heading": "Dacca and after",
+   "when": "1906–1917",
+   "text": [
+    "In December 1906 the Muhammadan Educational Conference met at Dacca, hosted by [[person:nawab-khwaja-salimullah|Nawab Salimullah]]. On 30 December, after the educational sessions, a special meeting under Viqar-ul-Mulk's chairmanship voted to found [[event:muslim-league-founded|the All-India Muslim League]]. Its stated aims were loyalty to the British government, the protection of Muslim political rights, and the prevention of hostility towards other communities. He and Mohsin-ul-Mulk became joint secretaries of the committee that was to draw up its constitution.",
+    "When Mohsin-ul-Mulk died in 1907, Viqar-ul-Mulk became honorary secretary of the Aligarh college. Contemporaries described him as stern, a man more respected than loved. He gave up the post because of ill health in 1912. He died on 27 January 1917 and was buried in his family's graveyard at Amroha."
+   ]
+  }
+ ],
+ "legacy": [
+  "He linked Syed Ahmad Khan's college to the Muslim League: the same Aligarh circle that ran schools and conferences now gave Muslims of the upper and middle classes their first all-India political party."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The proceedings of the Dacca meeting of 1906, the records of the Aligarh college and the Educational Conference, and Urdu biographies written by his contemporaries."
+  },
+  {
+   "label": "debated",
+   "text": "Historians differ on the League's beginnings: some see a loyal party of landholders and officials welcomed by the British, others a real effort by Muslims to secure a political voice before elected councils were created."
+  }
+ ],
+ "related": [
+  "syed-ahmad-khan",
+  "nawab-mohsin-ul-mulk",
+  "nawab-khwaja-salimullah"
+ ],
+ "sources": [
+  {
+   "title": "Nawab Viqar-ul-Mulk (Iqbal Academy Pakistan)",
+   "url": "https://www.allamaiqbal.com/webcont/393/NawabViqar-ul-Mulk.html",
+   "unverified": true
+  },
+  {
+   "title": "Waqar-ul-Mulk (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Waqar-ul-Mulk",
+   "unverified": true
+  },
+  {
+   "title": "David Lelyveld, Aligarh's First Generation: Muslim Solidarity in British India (Princeton, 1978)",
+   "url": "https://openlibrary.org/search?q=Aligarh%27s+First+Generation+Lelyveld",
+   "unverified": true
+  }
+ ]
+}
