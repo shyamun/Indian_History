@@ -62,6 +62,7 @@ SAME = {
     'minhaj i siraj juzjani': 'minhaj us siraj',
     'nizam ul mulk asaf jah i': 'nizam ul mulk asaf jah',
     'prithviraj iii': 'prithviraj chauhan',
+    'sheikh mohammad abdullah': 'sheikh abdullah',
 }
 
 # One name, two people: (event id, key) -> the key and name used for the second person.
