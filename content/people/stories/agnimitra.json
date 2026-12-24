@@ -1,0 +1,81 @@
+{
+ "id": "agnimitra",
+ "name": "Agnimitra",
+ "names": {
+  "hi": "अग्निमित्र",
+  "kn": "ಅಗ್ನಿಮಿತ್ರ",
+  "ta": "அக்கினிமித்திரன்",
+  "te": "అగ్నిమిత్రుడు",
+  "ml": "അഗ്നിമിത്രൻ"
+ },
+ "tagline": "Son of Pushyamitra Shunga, viceroy at Vidisha and hero of Kalidasa's play Malavikagnimitra",
+ "life": "r. c. 149–141 BCE",
+ "regions": [
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "vidisha",
+  "pataliputra"
+ ],
+ "summary": "Agnimitra was the son of Pushyamitra, founder of the Shunga dynasty. While his father ruled at Pataliputra, he governed Vidisha in Malwa as viceroy, and after his father's death he became king, for about eight years according to the Puranas. Almost everything else we know about him comes from Kalidasa's play Malavikagnimitra, written perhaps five or six centuries later, which tells of his war with Vidarbha and his love for the maid Malavika.",
+ "story": [
+  {
+   "heading": "Viceroy at Vidisha",
+   "when": "c. 185–149 BCE",
+   "text": [
+    "When [[person:pushyamitra-shunga|Pushyamitra]] took the throne, Vidisha, a town of Malwa close to the stupas of Sanchi, became the second centre of the new kingdom, and Agnimitra governed it. See [[event:shunga-dynasty|the founding of the Shunga dynasty]].",
+    "[[person:kalidasa|Kalidasa]]'s play describes a war between Agnimitra and Yajnasena, king of Vidarbha, to the south. Agnimitra's army wins, and Vidarbha is divided between Yajnasena and his cousin Madhavasena, who rule the two banks of the Varada (Wardha) river. The play is the only source for this war, but many historians accept that it keeps a memory of real events."
+   ]
+  },
+  {
+   "heading": "The king in the play",
+   "when": "written c. 4th–5th century CE",
+   "text": [
+    "Malavikagnimitra is a romance. In it Agnimitra lives at Vidisha with his queens Dharini and Iravati, and falls in love with Malavika, a maid in Dharini's household, who turns out to be a princess, the sister of Madhavasena. Near the end a letter arrives from the old king Pushyamitra. The horse let loose for his sacrifice, guarded by Agnimitra's son [[person:vasumitra|Vasumitra]], had been seized by Yavanas (Greeks) on the banks of the Sindhu, and Vasumitra had beaten them and brought it back. Agnimitra is invited to the sacrifice."
+   ]
+  },
+  {
+   "heading": "King",
+   "when": "c. 149–141 BCE",
+   "text": [
+    "The Puranas list Agnimitra as the second Shunga king, after his father, and give him a reign of eight years. Nothing is recorded of what he did as king. Copper coins with the name Agnimitra have been found in the old Panchala country, west of the middle Ganga, but they belong to a series of local rulers whose names end in -mitra, and whether this Agnimitra is the Shunga king is debated."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through Kalidasa, Agnimitra became one of the few early kings of India remembered on the stage, and the play is still read and studied as a classic of Sanskrit drama."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Almost everything comes from two kinds of later text: the Puranas' king lists, which give his place and reign length, and Kalidasa's play, a romance written centuries after him. No inscription of his is known."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Agnimitra of the Panchala coins is the same man, and how much of Kalidasa's war with Vidarbha is history."
+  }
+ ],
+ "related": [
+  "pushyamitra-shunga",
+  "vasumitra",
+  "kalidasa"
+ ],
+ "sources": [
+  {
+   "title": "Agnimitra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Agnimitra",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Kalidasa, Malavikagnimitra (library record search)",
+   "url": "https://openlibrary.org/search?q=Malavikagnimitra+Kalidasa",
+   "unverified": true
+  }
+ ]
+}

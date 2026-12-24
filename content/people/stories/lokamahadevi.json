@@ -1,0 +1,73 @@
+{
+ "id": "lokamahadevi",
+ "name": "Lokamahadevi",
+ "names": {
+  "hi": "लोकमहादेवी",
+  "kn": "ಲೋಕಮಹಾದೇವಿ",
+  "ta": "லோகமகாதேவி",
+  "te": "లోకమహాదేవి",
+  "ml": "ലോകമഹാദേവി"
+ },
+ "tagline": "Chalukya queen who built the Virupaksha temple at Pattadakal to mark her husband's victory over the Pallavas",
+ "life": "8th century",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "pattadakal",
+  "badami"
+ ],
+ "summary": "Lokamahadevi was the senior queen of the Chalukya king Vikramaditya II of Badami. Around the 740s she built a great temple at Pattadakal, then called Lokeshvara after her and now known as the Virupaksha temple. An inscription on the temple links it to her husband's victory over the Pallavas of Kanchi. Almost everything we know about her comes from that temple and its inscriptions.",
+ "story": [
+  {
+   "heading": "Queen of the Chalukyas",
+   "when": "c. 730s–740s",
+   "text": [
+    "She is described as coming from the Haihaya family, and her sister [[person:trailokyamahadevi|Trailokyamahadevi]] was also a queen of [[person:vikramaditya-ii|Vikramaditya II]]. Around 740 her husband [[event:chalukyas-take-kanchipuram|took Kanchipuram]], the capital of the Pallavas, and his records say he spared the city and its temples."
+   ]
+  },
+  {
+   "heading": "The Lokeshvara temple",
+   "when": "c. 740s",
+   "text": [
+    "At Pattadakal, on the Malaprabha river near Badami, where Chalukya kings were crowned, Lokamahadevi built a large temple to Shiva. An inscription on it says she built it to mark her husband's victory over the Pallavas, three times according to some readings. Another inscription names its architect, Gunda, with the title Anivaritachari.",
+    "The temple is in the southern style, with a pyramid-shaped tower, an enclosure and a gateway, and it closely resembles the Kailasanatha temple at Kanchi. Many historians think craftsmen from Kanchi worked on it, but no inscription proves this. A few decades later its plan was followed closely in the [[event:kailasa-temple-ellora|Kailasa temple at Ellora]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Virupaksha temple she built is still in worship, and it is the centre of the Group of Monuments at Pattadakal, which UNESCO listed as a World Heritage Site in 1987."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The inscriptions on the Virupaksha temple at Pattadakal, which name her, the victory over the Pallavas and the architect. Beyond these, very little is recorded about her life. She is not the Chola queen of the same name recorded in the Brihadishvara temple at Thanjavur more than two centuries later."
+  },
+  {
+   "label": "tradition",
+   "text": "The idea that builders from Kanchi made her temple rests on the likeness of the buildings, not on a record."
+  }
+ ],
+ "related": [
+  "vikramaditya-ii",
+  "trailokyamahadevi",
+  "kirtivarman-ii"
+ ],
+ "sources": [
+  {
+   "title": "Group of Monuments at Pattadakal (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/239",
+   "unverified": true
+  },
+  {
+   "title": "George Michell, Pattadakal (Monumental Legacy series, Oxford University Press, 2002)",
+   "url": "https://openlibrary.org/search?q=Pattadakal+George+Michell",
+   "unverified": true
+  },
+  {
+   "title": "Virupaksha Temple, Pattadakal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Pattadakal",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "varahamihira",
+ "name": "Varahamihira",
+ "names": {
+  "hi": "वराहमिहिर",
+  "kn": "ವರಾಹಮಿಹಿರ",
+  "ta": "வராகமிகிரர்",
+  "te": "వరాహమిహిరుడు",
+  "ml": "വരാഹമിഹിരൻ"
+ },
+ "tagline": "Astronomer of Ujjain who collected five systems of astronomy and wrote an encyclopedia of omens, weather and gems",
+ "life": "died c. 587",
+ "regions": [
+  "central",
+  "west"
+ ],
+ "places": [
+  "ujjain"
+ ],
+ "summary": "Varahamihira lived in the sixth century in the country of Avanti, around Ujjain. His Panchasiddhantika summed up five older systems of astronomy, two of them shaped by Greek learning, and his Brihat Samhita gathered what was known of omens, weather, rain, plants, gems, buildings and images. He also wrote some of the most used books on horoscopes in Sanskrit. Later tradition made him one of the nine jewels at the court of a king Vikramaditya.",
+ "story": [
+  {
+   "heading": "A man of Avanti",
+   "when": "6th century",
+   "text": [
+    "Almost all we know of his life comes from a few lines in his own books. He says he was the son of Adityadasa, that he learned from his father, and that he was from Avanti, the country around Ujjain. He also names a place called Kapitthaka, where he received his learning; nobody is sure where it was.",
+    "His astronomy takes 505 CE, Shaka year 427, as the starting point for its calculations. Read about [[event:shaka-era|the Shaka era]], which astronomers like him kept alive. A later commentator says that he died in 587. Both dates are often given as the span of his life, but neither is certain."
+   ]
+  },
+  {
+   "heading": "Five systems",
+   "when": "c. 550",
+   "text": [
+    "The Panchasiddhantika, 'the five siddhantas', sets out the methods of five older works: the Paitamaha, the Vasishtha, the Paulisha, the Romaka and the Surya. The Romaka was named after the Romans and the Paulisha after a Greek-influenced teacher, and both show ideas that came from Alexandria with the traders. Varahamihira judged the Surya Siddhanta the most accurate. Several of these older works are lost, so his summary is one of our best windows on Indian astronomy before [[person:aryabhata|Aryabhata]]. Read [[event:aryabhatiya|the story of the Aryabhatiya]].",
+    "He wrote that the Yavanas, the Greeks, deserved respect as sages for their skill in astronomy. He also noted that the points where the sun turns at the solstices had moved since older texts were written."
+   ]
+  },
+  {
+   "heading": "The great collection",
+   "when": "6th century",
+   "text": [
+    "The Brihat Samhita is a different kind of book. Its chapters cover the movements of the planets and comets, signs of rain and drought, earthquakes, how to find water under the ground, farming, trees, perfumes, gems, horses and elephants, the plans of houses and temples, and how images of the gods should be made. Much of it is about reading omens, but it is also a rich record of daily life and craft in his time. His Brihat Jataka and shorter books on horoscopes, marriage and the timing of military marches were used by astrologers for centuries."
+   ]
+  }
+ ],
+ "legacy": [
+  "Around 1030 the scholar [[person:al-biruni|al-Biruni]] read his books and turned parts of them into Arabic, and astrologers in India still cite the Brihat Jataka today. A late verse names him among the nine jewels of Vikramaditya's court, beside the poet Kalidasa; read [[event:vikram-samvat|the page on the Vikram Samvat]] for why historians treat that list as tradition."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own books, the Panchasiddhantika, the Brihat Samhita and the Brihat Jataka, with the few lines about himself that they contain, and later commentaries on them."
+  },
+  {
+   "label": "tradition",
+   "text": "The year 587 for his death comes from a later commentator. His place among the nine jewels of Vikramaditya is a much later legend; the scholars it names lived in different centuries."
+  },
+  {
+   "label": "debated",
+   "text": "Where Kapitthaka was, and whether he was born around 505 or that year is only the starting point of his tables."
+  }
+ ],
+ "related": [
+  "aryabhata",
+  "brahmagupta",
+  "al-biruni"
+ ],
+ "sources": [
+  {
+   "title": "Varahamihira (MacTutor History of Mathematics, University of St Andrews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Varahamihira/",
+   "unverified": true
+  },
+  {
+   "title": "O. Neugebauer and D. Pingree (editors), The Pañcasiddhāntikā of Varāhamihira (Copenhagen, 1970–71)",
+   "url": "https://openlibrary.org/search?q=Pancasiddhantika+Varahamihira+Neugebauer+Pingree",
+   "unverified": true
+  },
+  {
+   "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker",
+   "unverified": true
+  },
+  {
+   "title": "Varāhamihira (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Var%C4%81hamihira",
+   "unverified": true
+  }
+ ]
+}

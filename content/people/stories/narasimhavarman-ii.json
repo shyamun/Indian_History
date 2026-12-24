@@ -1,0 +1,85 @@
+{
+ "id": "narasimhavarman-ii",
+ "name": "Narasimhavarman II (Rajasimha)",
+ "names": {
+  "hi": "नरसिंहवर्मन द्वितीय (राजसिंह)",
+  "kn": "ಇಮ್ಮಡಿ ನರಸಿಂಹವರ್ಮ (ರಾಜಸಿಂಹ)",
+  "ta": "இரண்டாம் நரசிம்மவர்மன் (இராஜசிம்மன்)",
+  "te": "రెండవ నరసింహవర్మ (రాజసింహుడు)",
+  "ml": "നരസിംഹവർമൻ രണ്ടാമൻ (രാജസിംഹൻ)"
+ },
+ "tagline": "Pallava king who built the Kailasanatha temple at Kanchipuram and the Shore Temple at Mamallapuram",
+ "life": "r. c. 700–728",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "kanchipuram",
+  "mamallapuram"
+ ],
+ "summary": "Narasimhavarman II, better known by his title Rajasimha, ruled the Pallava kingdom from Kanchipuram for about three decades in the early eighth century. His reign was largely peaceful, and he is remembered above all as a builder. The Kailasanatha temple at Kanchipuram and the Shore Temple at Mamallapuram, among the first large temples in the Tamil country built of cut stone, are his work.",
+ "story": [
+  {
+   "heading": "A peaceful reign",
+   "when": "c. 700–728",
+   "text": [
+    "Rajasimha was the son of the Pallava king Parameshvaravarman I and a descendant of [[person:narasimhavarman-i|Narasimhavarman I]], who had taken Badami. The wars with the Chalukyas, which had filled the reigns of his forefathers, seem to have paused in his time, and his inscriptions speak more of piety and the arts than of battles.",
+    "Chinese court records tell of an embassy from a king of south India, whose name historians read as Narasimha, which reached the Tang court around 720. It offered war elephants and horses to fight the Arabs and the Tibetans, and the emperor sent back a title. Most historians identify this king with Rajasimha. A few years earlier, [[event:arab-conquest-of-sindh|Arab armies had conquered Sindh]]."
+   ]
+  },
+  {
+   "heading": "Temples of stone",
+   "when": "early 8th century",
+   "text": [
+    "Earlier Pallava kings had cut shrines into rock. Rajasimha built free-standing temples of dressed stone. At Kanchipuram he raised the Rajasimheshvara, now called the Kailasanatha, a temple to Shiva with a pyramid-shaped tower and a courtyard ringed by small shrines. Its walls carry a long list of his titles, which praise him as a devotee of Shiva and a lover of music and learning. A short inscription there also names his queen, Rangapataka.",
+    "At Mamallapuram, on the shore, he built the twin-towered Shore Temple, whose shrines carry names formed from his titles. A temple at Panamalai is also his. Tamil Shaiva tradition tells that a Pallava king was asked by Shiva in a dream to delay consecrating his temple, because the god would first enter a temple that a poor devotee, Pusalar, had built only in his mind; this king is usually taken to be Rajasimha."
+   ]
+  },
+  {
+   "heading": "After him",
+   "when": "c. 728–740",
+   "text": [
+    "His son Parameshvaravarman II ruled only a few years, and with him the line ended. The court then chose a boy from a distant branch of the family, [[person:nandivarman-ii-pallavamalla|Nandivarman II]]. Around 740 the Chalukya king [[person:vikramaditya-ii|Vikramaditya II]] [[event:chalukyas-take-kanchipuram|entered Kanchipuram]]. A Kannada inscription in Rajasimha's temple records that the conqueror returned its treasure to the god."
+   ]
+  }
+ ],
+ "legacy": [
+  "His temples began the great tradition of stone temple building in the Tamil country, and their style travelled to Pattadakal and Ellora in the Deccan."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The temples themselves and the inscriptions on them, Pallava copper plates, and Chinese court records of the embassy of about 720."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of Pusalar's temple of the mind, from the Periya Puranam of the twelfth century."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the king of the Chinese embassy was Rajasimha, and whether the Sanskrit writer Dandin lived at his court, as some historians think."
+  }
+ ],
+ "related": [
+  "narasimhavarman-i",
+  "nandivarman-ii-pallavamalla",
+  "vikramaditya-ii"
+ ],
+ "sources": [
+  {
+   "title": "Narasimhavarman II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Narasimhavarman_II",
+   "unverified": true
+  },
+  {
+   "title": "Group of Monuments at Mahabalipuram (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/249/",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

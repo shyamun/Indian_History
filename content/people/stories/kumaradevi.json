@@ -1,0 +1,74 @@
+{
+ "id": "kumaradevi",
+ "name": "Kumaradevi",
+ "names": {
+  "hi": "कुमारदेवी",
+  "kn": "ಕುಮಾರದೇವಿ",
+  "ta": "குமாரதேவி",
+  "te": "కుమారదేవి",
+  "ml": "കുമാരദേവി"
+ },
+ "tagline": "Licchavi princess whose marriage to Chandragupta I raised the Guptas, and whose son proudly named her family",
+ "life": "4th century",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "vaishali",
+  "pataliputra"
+ ],
+ "summary": "Kumaradevi was a princess of the Licchavis, one of the oldest ruling clans of the Ganga plain, and the wife of [[person:chandragupta-i|Chandragupta I]]. Her marriage seems to have given the young Gupta family prestige and perhaps power. She appears beside her husband on gold coins, and her son [[person:samudragupta|Samudragupta]] called himself 'daughter's son of the Licchavis', naming his mother's family rather than his father's. Little else is known of her life.",
+ "story": [
+  {
+   "heading": "A princess of an old clan",
+   "when": "early 4th century",
+   "text": [
+    "The Licchavis were famous in the time of the Buddha as rulers of the republic of Vaishali in north Bihar. By the fourth century, centuries later, they were still respected enough that an alliance with them was worth celebrating. Whether they still held Vaishali then, or had moved to the Kathmandu valley, where a Licchavi dynasty is known from inscriptions a century later, is not certain.",
+    "Kumaradevi married Chandragupta I, probably around the time he took the title 'great king of kings', in about 320. Samudragupta's inscription calls her Mahadevi, 'great queen'. See [[event:rise-of-the-guptas|the rise of the Guptas]]."
+   ]
+  },
+  {
+   "heading": "Queen on the coins",
+   "when": "4th century",
+   "text": [
+    "Among the earliest Gupta gold coins is a type showing Chandragupta and Kumaradevi standing face to face, each named beside them. On the reverse a goddess sits on a lion, with the word 'Licchavayah', 'the Licchavis'. It is rare for a queen to appear so on early Indian coins. Historians debate whether Chandragupta issued them himself, or Samudragupta in memory of his parents; either way, the dynasty chose to put the marriage on its money.",
+    "Her son's title, Licchavi-dauhitra, appears in his inscriptions and was repeated in later Gupta records. Historians think the alliance may have brought the Guptas land or soldiers as well as honour, but no record says what she brought or what part, if any, she played in government."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through her the Guptas linked themselves to one of the oldest names in the Ganga plain, and her son's pride in her family shows how much a marriage could raise a dynasty."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The king-and-queen gold coins and Samudragupta's inscriptions, which name her as his mother and call him daughter's son of the Licchavis. Nothing else about her life is recorded."
+  },
+  {
+   "label": "debated",
+   "text": "Where the Licchavis ruled in her time, what the marriage brought the Guptas, and who issued the coins that show her."
+  }
+ ],
+ "related": [
+  "chandragupta-i",
+  "samudragupta"
+ ],
+ "sources": [
+  {
+   "title": "Kumaradevi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kumaradevi",
+   "unverified": true
+  },
+  {
+   "title": "A. S. Altekar, The Coinage of the Gupta Empire (1957) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Altekar+Coinage+of+the+Gupta+Empire",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and Their Successors, Corpus Inscriptionum Indicarum volume 3 (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  }
+ ]
+}

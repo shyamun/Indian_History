@@ -1,0 +1,76 @@
+{
+ "id": "dhanyavishnu",
+ "name": "Dhanyavishnu",
+ "names": {
+  "hi": "धन्यविष्णु",
+  "kn": "ಧನ್ಯವಿಷ್ಣು",
+  "ta": "தான்யவிஷ்ணு",
+  "te": "ధాన్యవిష్ణువు",
+  "ml": "ധന്യവിഷ്ണു"
+ },
+ "tagline": "Local chief at Eran who set up a pillar under a Gupta emperor and then built a boar temple under the Huna king Toramana",
+ "life": "late 5th–early 6th century",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "eran"
+ ],
+ "summary": "Dhanyavishnu belonged to a family of local rulers at Eran, in the Sagar district of Madhya Pradesh. He is known from two inscriptions. In 484–485, with his elder brother Matrivishnu, he set up a tall pillar to Vishnu in the reign of the Gupta emperor Budhagupta. Some years later he built the temple of a great stone boar of Vishnu, and its inscription is dated in the first year of the Huna king Toramana.",
+ "story": [
+  {
+   "heading": "A pillar for a Gupta emperor",
+   "when": "484–485",
+   "text": [
+    "The pillar still stands at Eran, about 48 feet (some 15 metres) high. Its inscription calls it a flagstaff of the god Vishnu and dates it in the reign of Budhagupta, when a maharaja named Surashmichandra governed the land between the Kalindi (Yamuna) and the Narmada for the emperor. It names the two brothers who raised it, Matrivishnu, who held the title maharaja, and his younger brother Dhanyavishnu."
+   ]
+  },
+  {
+   "heading": "Under a new overlord",
+   "when": "c. 500–510",
+   "text": [
+    "Within a few decades the Gupta hold on central India had gone. A colossal stone image of Vishnu as the boar (Varaha) at Eran carries an inscription dated in the first year of the reign of the king of kings [[person:toramana|Toramana]], a ruler of the [[dynasty:hunas|Hunas]]. It records that Dhanyavishnu built the boar's temple. By then his brother Matrivishnu had died.",
+    "The family had changed its overlord and kept its place, and went on worshipping Vishnu at the same site. Eran did not stay quiet: a memorial stone there of 510–511 records a chief killed in a famous battle. Read more in [[event:toramana-and-mihirakula|Toramana and Mihirakula]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His two inscriptions show how local families in central India came through the fall of the Gupta empire by accepting whoever held power over them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Two inscriptions at Eran: the pillar dated 484–485 under Budhagupta, and the boar image dated in Toramana's first year. Nothing else is known of him."
+  },
+  {
+   "label": "debated",
+   "text": "The year in which Toramana's first year at Eran fell is uncertain, so the date of the boar temple is given only as about 500–510."
+  }
+ ],
+ "related": [
+  "toramana",
+  "skandagupta",
+  "mihirakula"
+ ],
+ "sources": [
+  {
+   "title": "Budhagupta, with the Eran pillar inscription (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Budhagupta"
+  },
+  {
+   "title": "Eran Boar Inscription, IN00099 (SIDDHAM, the Asian Inscriptions Database)",
+   "url": "https://siddham.network/inscription/in00099/",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Corpus Inscriptionum Indicarum volume 3: Inscriptions of the Early Gupta Kings and Their Successors (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The Alkhan: A Hunnic People in South Asia (2020) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Bakker+The+Alkhan+Hunnic+People+South+Asia",
+   "unverified": true
+  }
+ ]
+}

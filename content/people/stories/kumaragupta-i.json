@@ -1,0 +1,94 @@
+{
+ "id": "kumaragupta-i",
+ "name": "Kumaragupta I",
+ "names": {
+  "hi": "कुमारगुप्त प्रथम",
+  "kn": "ಮೊದಲನೇ ಕುಮಾರಗುಪ್ತ",
+  "ta": "முதலாம் குமாரகுப்தர்",
+  "te": "మొదటి కుమారగుప్తుడు",
+  "ml": "കുമാരഗുപ്തൻ ഒന്നാമൻ"
+ },
+ "tagline": "Gupta emperor whose long, mostly peaceful reign saw the founding of Nalanda",
+ "life": "r. c. 415–455",
+ "regions": [
+  "ganga",
+  "east",
+  "central",
+  "west"
+ ],
+ "places": [
+  "pataliputra",
+  "nalanda"
+ ],
+ "summary": "Kumaragupta I, son of Chandragupta II and queen Dhruvadevi, ruled the Gupta empire for about forty years, from about 415 to 455. Inscriptions of his reign are found from Bengal to Malwa, and he issued more types of gold coin than any other Gupta king. Most historians identify him with Shakraditya, the king whom a later Chinese pilgrim named as the first founder of Nalanda. Signs of trouble appear only at the end of his reign.",
+ "story": [
+  {
+   "heading": "An empire inherited",
+   "when": "c. 415–450",
+   "text": [
+    "He succeeded his father, [[person:chandragupta-ii|Chandragupta II]], who had extended Gupta rule to the Arabian Sea. Gupta records name his mother as Dhruvadevi, the queen of the old story of Ramagupta. His earliest known inscription, on a pillar at Bilsad in western Uttar Pradesh, is dated in the Gupta year 96, about 415 CE.",
+    "Records of his reign, left by officers and subjects, come from across the empire: copper plates from Damodarpur in north Bengal recording sales of land, a Jain image at Udayagiri near Vidisha, a Buddha image from Mankuwar near Allahabad dated about 448, and an inscription of 436 at Mandasor in western Malwa. That last one was put up by a guild of silk weavers who had built a temple of the Sun, and it says that Kumaragupta ruled the earth while Bandhuvarman governed the town."
+   ]
+  },
+  {
+   "heading": "Coins and titles",
+   "when": "c. 415–455",
+   "text": [
+    "His gold coins show him riding an elephant or a horse, killing a lion or a rhinoceros, and feeding a peacock, with the war god Kartikeya, whose other name Kumara he shared, riding a peacock on the other side. Some coins mark a horse sacrifice (ashvamedha), the old rite of a king claiming supremacy. In the west he went on striking silver coins in the style taken over from the Satraps. He used the title Mahendraditya."
+   ]
+  },
+  {
+   "heading": "Nalanda",
+   "when": "5th century",
+   "text": [
+    "About two centuries later [[person:xuanzang|Xuanzang]] was told at Nalanda that its first monastery had been built by a king called Shakraditya. Shakra and Mahendra are both names of the god Indra, so most historians identify Shakraditya with Kumaragupta. No foundation inscription has been found, and some date the first monastery a little later. Read [[event:nalanda-founded|the founding of Nalanda]]."
+   ]
+  },
+  {
+   "heading": "A troubled end",
+   "when": "c. 455",
+   "text": [
+    "The Bhitari pillar inscription of his son [[person:skandagupta|Skandagupta]] says that the fortunes of the family had been shaken, and names enemies whose name is usually read as Pushyamitras. The Hunas from Central Asia were also pressing on the northwest. Some phrases in Skandagupta's records hint at a contested succession; another son, Purugupta, later became king. Read [[event:skandagupta-and-the-hunas|Skandagupta and the Hunas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His long reign held together the empire his father had built, and the monastery linked with his name, Nalanda, became the most famous centre of learning in Asia."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Dated inscriptions of his reign from the Gupta year 96 (about 415) onwards, and his many gold and silver coins, including those in the great hoard of Gupta gold coins found at Bayana in Rajasthan in 1946."
+  },
+  {
+   "label": "tradition",
+   "text": "Xuanzang's account, from the seventh century, of a king Shakraditya who founded Nalanda."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Shakraditya was Kumaragupta, who the enemies of his last years were, and whether his death was followed by a fight for the throne."
+  }
+ ],
+ "related": [
+  "chandragupta-ii",
+  "skandagupta",
+  "xuanzang"
+ ],
+ "sources": [
+  {
+   "title": "Kumaragupta I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kumaragupta_I",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and their Successors (Corpus Inscriptionum Indicarum III, 1888)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Early+Gupta+Kings+Fleet",
+   "unverified": true
+  }
+ ]
+}

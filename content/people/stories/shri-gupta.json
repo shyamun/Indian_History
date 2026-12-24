@@ -1,0 +1,78 @@
+{
+ "id": "shri-gupta",
+ "name": "Shri Gupta",
+ "names": {
+  "hi": "श्रीगुप्त",
+  "kn": "ಶ್ರೀಗುಪ್ತ",
+  "ta": "ஸ்ரீகுப்தர்",
+  "te": "శ్రీగుప్తుడు",
+  "ml": "ശ്രീഗുപ്തൻ"
+ },
+ "tagline": "First known king of the Gupta family, remembered only as a name at the head of his descendants' family tree",
+ "life": "late 3rd century",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "nalanda",
+  "prayagraj"
+ ],
+ "summary": "Shri Gupta (or simply Gupta) was the first king of the family that became the Gupta empire. He left no inscription and no coin of his own. His great-grandson [[person:samudragupta|Samudragupta]] named him at the head of the family tree as Maharaja Shri Gupta, and that line is almost all we know. He probably ruled a small kingdom somewhere in the middle or lower Ganga plain in the second half of the third century.",
+ "story": [
+  {
+   "heading": "A name on a pillar",
+   "when": "late 3rd century",
+   "text": [
+    "The [[event:samudragupta-campaigns|Allahabad pillar inscription]], carved for Samudragupta in the fourth century, lists his forefathers: his great-grandfather Maharaja Shri Gupta, his grandfather Maharaja Ghatotkacha, and his father, the great king of kings, Chandragupta. Later Gupta records repeat the same list.",
+    "The title maharaja, 'great king', was used in this period by many modest rulers, so Shri Gupta was probably a local king, perhaps under a greater power. Scholars disagree even about his name. The pillar has 'Shri Gupta', but other Gupta records give only 'Gupta', and 'Shri' was often added to names as a mark of respect. Proposed dates for his rule fall between about 240 and 300 CE, but none can be confirmed."
+   ]
+  },
+  {
+   "heading": "A temple for Chinese monks?",
+   "when": "7th-century report",
+   "text": [
+    "In the late seventh century the Chinese monk [[person:yijing|Yijing]], who studied at Nalanda, wrote that long before, a king he called Shri-gupta had built a temple for Chinese pilgrims near a place called Mrigashikhavana and endowed it with the income of twenty-four villages. By Yijing's time only its brick foundations were left.",
+    "Some historians think this king was the founder of the Gupta family, and use the note to place the early Guptas in Bengal or in Magadha; others, reading the place name differently, look to eastern Uttar Pradesh. But Yijing said the king lived about five hundred years before him, which would be far too early. The link remains uncertain, and so does the family's homeland. See [[event:rise-of-the-guptas|the rise of the Guptas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered because his descendants remembered him: the founder named at the head of the [[dynasty:guptas|Gupta]] line, from which came the empire of Samudragupta and Chandragupta II."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only his name and title, in the family tree of the Allahabad pillar inscription and later Gupta records. No inscription or coin of his own survives, so the record is very thin."
+  },
+  {
+   "label": "tradition",
+   "text": "Yijing's report, written some four centuries later, of a king Shri-gupta who built a temple for Chinese monks."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his name was Gupta or Shri Gupta, when he ruled, where his kingdom lay, and whether he is Yijing's king."
+  }
+ ],
+ "related": [
+  "ghatotkacha",
+  "chandragupta-i",
+  "samudragupta"
+ ],
+ "sources": [
+  {
+   "title": "Gupta (king) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Srigupta"
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and Their Successors, Corpus Inscriptionum Indicarum volume 3 (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  },
+  {
+   "title": "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (1989) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Ashvini+Agrawal+Rise+and+Fall+of+the+Imperial+Guptas",
+   "unverified": true
+  }
+ ]
+}

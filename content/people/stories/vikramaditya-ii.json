@@ -1,0 +1,84 @@
+{
+ "id": "vikramaditya-ii",
+ "name": "Vikramaditya II",
+ "names": {
+  "hi": "विक्रमादित्य द्वितीय",
+  "kn": "ಇಮ್ಮಡಿ ವಿಕ್ರಮಾದಿತ್ಯ",
+  "ta": "இரண்டாம் விக்கிரமாதித்தன்",
+  "te": "రెండవ విక్రమాదిత్యుడు",
+  "ml": "വിക്രമാദിത്യൻ രണ്ടാമൻ"
+ },
+ "tagline": "Chalukya king of Badami who took Kanchipuram around 740 and, his records say, spared the city",
+ "life": "reigned c. 733–746",
+ "regions": [
+  "deccan",
+  "south",
+  "west"
+ ],
+ "places": [
+  "badami",
+  "kanchipuram",
+  "pattadakal"
+ ],
+ "summary": "Vikramaditya II was a king of the Chalukyas of Badami in the western Deccan. Around 740 he defeated the young Pallava king Nandivarman II and entered Kanchipuram, the Pallava capital. His own inscription in the Kailasanatha temple there, and the grants of his son, say that he did not destroy the city and gave back treasure to its temples. His queens built two great temples at Pattadakal to mark the victory.",
+ "story": [
+  {
+   "heading": "An old grievance",
+   "when": "c. 733–740",
+   "text": [
+    "He was the son of the Chalukya king Vijayaditya, who had reigned for more than thirty years in relative peace, and he came to the throne around 733. The Chalukyas and the Pallavas of Kanchi had fought for more than a century. In 642 the Pallava king Narasimhavarman I had [[event:pallavas-take-badami|taken Badami]] itself. When the Pallava throne passed to a boy of about twelve, [[person:nandivarman-ii-pallavamalla|Nandivarman II]], the new Chalukya king saw his chance.",
+    "At the same time his kingdom was threatened from the north-west. A copper-plate grant from Navsari in Gujarat, dated 739, records that a Chalukya prince governing the Gujarat coast defeated an Arab army that had come from Sindh. According to the grant, Vikramaditya rewarded him with titles."
+   ]
+  },
+  {
+   "heading": "Kanchi spared",
+   "when": "c. 740",
+   "text": [
+    "The exact year is not known; most historians place the campaign around 740. The grants of his son say that he marched quickly to the country around Kanchi, helped by his allies the Western Gangas, defeated the Pallava king and took his war drums, banners and elephants. Such lists are the usual language of royal praise.",
+    "Then, the grants say, he [[event:chalukyas-take-kanchipuram|entered Kanchi without destroying it]], gave gifts to brahmanas and to the poor, and returned gold and jewels to the temples built by the Pallava king Rajasimha. A Kannada inscription on a pillar of the Kailasanatha temple confirms that he saw the temple's wealth and gave it back to the god. It still stands there. Historians debate whether this shows personal piety, political good sense, or the words of court poets."
+   ]
+  },
+  {
+   "heading": "Victory temples",
+   "when": "c. 740–746",
+   "text": [
+    "Back home, his two senior queens, the sisters [[person:lokamahadevi|Lokamahadevi]] and Trailokyamahadevi, built the temples now called Virupaksha and Mallikarjuna at Pattadakal, the royal centre near Badami. An inscription links the Virupaksha temple to his victory over the Pallavas. He died around 744–746 and was succeeded by his son [[person:kirtivarman-ii|Kirtivarman II]], who lost the kingdom to the Rashtrakutas within about ten years."
+   ]
+  }
+ ],
+ "legacy": [
+  "His taking of Kanchi was the last great triumph of the Chalukyas of Badami. The temples his queens built at Pattadakal are now part of a UNESCO World Heritage Site, and his inscription in an enemy temple is remembered for its message of restraint."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His Kannada inscription in the Kailasanatha temple at Kanchipuram, the copper-plate grants of his son such as the Vakkaleri plates of 757, the inscriptions on the Virupaksha temple at Pattadakal, and the Navsari grant of 739."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year of the campaign, how many times the Chalukyas reached Kanchi, and how far his gentle treatment of the city was real conduct rather than court praise."
+  }
+ ],
+ "related": [
+  "nandivarman-ii-pallavamalla",
+  "lokamahadevi",
+  "kirtivarman-ii"
+ ],
+ "sources": [
+  {
+   "title": "Chalukya dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Chalukya-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford, 1955)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Vikramaditya II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vikramaditya_II",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "prabhavatigupta",
+ "name": "Prabhavatigupta",
+ "names": {
+  "hi": "प्रभावतीगुप्त",
+  "kn": "ಪ್ರಭಾವತಿಗುಪ್ತೆ",
+  "ta": "பிரபாவதிகுப்தா",
+  "te": "ప్రభావతీగుప్త",
+  "ml": "പ്രഭാവതീഗുപ്ത"
+ },
+ "tagline": "Gupta princess who ruled the Vakataka kingdom of the Deccan as regent for her young sons",
+ "life": "regent c. 390–410",
+ "regions": [
+  "deccan",
+  "ganga"
+ ],
+ "places": [
+  "nagpur",
+  "pataliputra"
+ ],
+ "summary": "Prabhavatigupta was the daughter of the Gupta king Chandragupta II and his queen Kuberanaga, of the Naga family. She married Rudrasena II, king of the Vakatakas of Vidarbha in the northern Deccan, and when he died after a short reign she ruled for her young sons for many years. Her copper-plate land grants, issued in her own name, are among the few records of a ruling queen in early India. In them she gives her father's family tree, not her husband's.",
+ "story": [
+  {
+   "heading": "A marriage between two kingdoms",
+   "when": "c. 380–390",
+   "text": [
+    "Her father, [[person:chandragupta-ii|Chandragupta II]], married her to [[person:rudrasena-ii|Rudrasena II]] of the [[dynasty:vakatakas|Vakatakas]], the strongest power of the northern Deccan. Many historians think the alliance protected the Gupta southern flank while Chandragupta fought the Western Satraps, though no source says so directly; read [[event:chandragupta-ii-and-the-satraps|the Gupta conquest of the west]].",
+    "Rudrasena reigned only about five years and died around 390. He left young sons, among them Divakarasena and Damodarasena."
+   ]
+  },
+  {
+   "heading": "Queen and regent",
+   "when": "c. 390–410",
+   "text": [
+    "Prabhavatigupta then governed in their name. A copper-plate grant found at Pune, dated in the thirteenth year of her rule, calls her the mother of the crown prince (yuvaraja) Divakarasena, so her regency lasted at least thirteen years. Divakarasena does not appear in later records as king and seems to have died young.",
+    "Her grants record gifts of land to Brahmins and show her as a devotee of Vishnu. They give the family tree of the Gupta kings down to her father, and name her gotra as Dharana, her father's, instead of the Vakataka gotra. This was unusual, and historians read it as a sign of how much weight her Gupta birth carried at the Vakataka court."
+   ]
+  },
+  {
+   "heading": "Queen mother",
+   "when": "c. 410–c. 430",
+   "text": [
+    "Around 410 the throne passed to Damodarasena. Many historians identify him with [[person:pravarasena-ii|Pravarasena II]], the poet-king who founded a new capital, Pravarapura. A grant of Pravarasena II's nineteenth year still names her, as the mother of the kings Damodarasena and Pravarasena, so she lived well into his reign. One of her charters was issued from the feet of Ramagirisvamin, her family deity, the god of the hill of Ramtek near Nagpur."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her grants are the best evidence that a woman could rule a major kingdom of early India in her own name, and they show how the Gupta–Vakataka alliance tied the north and the Deccan together for a generation."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper-plate grants issued by her, and later grants of her son, which name her, her husband, her sons and her parents."
+  },
+  {
+   "label": "debated",
+   "text": "How long the regency lasted (at least thirteen years, perhaps about twenty), whether Damodarasena and Pravarasena II were one person or two, and how far she acted for Gupta interests."
+  }
+ ],
+ "related": [
+  "chandragupta-ii",
+  "rudrasena-ii",
+  "pravarasena-ii"
+ ],
+ "sources": [
+  {
+   "title": "Prabhavatigupta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prabhavatigupta",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar and A. S. Altekar (eds), The Vakataka-Gupta Age (1946)",
+   "url": "https://openlibrary.org/search?q=The+Vakataka-Gupta+Age",
+   "unverified": true
+  },
+  {
+   "title": "Hans Bakker, The Vakatakas: An Essay in Hindu Iconology (1997)",
+   "url": "https://openlibrary.org/search?q=The+Vakatakas+An+Essay+in+Hindu+Iconology+Bakker",
+   "unverified": true
+  }
+ ]
+}

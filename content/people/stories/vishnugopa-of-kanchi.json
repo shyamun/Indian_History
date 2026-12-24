@@ -1,0 +1,71 @@
+{
+ "id": "vishnugopa-of-kanchi",
+ "name": "Vishnugopa of Kanchi",
+ "names": {
+  "hi": "कांची के विष्णुगोप",
+  "kn": "ಕಾಂಚಿಯ ವಿಷ್ಣುಗೋಪ",
+  "ta": "காஞ்சியின் விஷ்ணுகோபன்",
+  "te": "కంచికి చెందిన విష్ణుగోపుడు",
+  "ml": "കാഞ്ചിയിലെ വിഷ്ണുഗോപൻ"
+ },
+ "tagline": "Pallava king of Kanchipuram, one of the twelve southern kings Samudragupta captured and set free",
+ "life": "mid-4th century",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "kanchipuram"
+ ],
+ "summary": "Vishnugopa of Kanchi was a king of Kanchipuram in the mid-fourth century, almost certainly of the [[dynasty:pallavas|Pallava]] family. He is known from a single line of the Allahabad pillar inscription, which names him among twelve kings of the south whom [[person:samudragupta|Samudragupta]] captured and then released. He is the earliest king of Kanchi whose name can be fixed in time by a northern record.",
+ "story": [
+  {
+   "heading": "One line on a pillar",
+   "when": "c. 350–360",
+   "text": [
+    "[[person:harishena|Harishena]]'s praise poem lists the kings of Dakshinapatha, the south, whom Samudragupta seized and then set free as a favour: from Mahendra of Kosala and Vyaghraraja of Mahakantara to Hastivarman of Vengi and others. Vishnugopa of Kanchi is seventh in the list. The poem gives only his name and his city. It does not call him a Pallava, but Kanchipuram was the Pallava capital in this period, so historians take him to be a Pallava king. See [[event:samudragupta-campaigns|Samudragupta's campaigns]].",
+    "Under the policy the poem calls seizing, releasing and showing favour, the southern kings kept their thrones and accepted Gupta supremacy. Some historians doubt whether Samudragupta really reached Kanchi, or think Vishnugopa and others came to him to submit, or that he turned back after meeting resistance. The poem, being praise, mentions no setbacks."
+   ]
+  },
+  {
+   "heading": "A Pallava king",
+   "when": "4th century",
+   "text": [
+    "The early Pallavas are known from land grants in Prakrit and later Sanskrit, and from family trees written down much later. These name more than one Vishnugopa. Modern reconstructions place a Vishnugopa in the mid-fourth century, but the order and dates of the early Pallava kings are uncertain, so which of the names in the copper plates is the king of the pillar cannot be settled. The Pallavas themselves went on to rule from Kanchipuram for centuries."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name ties the early Pallavas of the far south to a dated northern record, one of the few fixed points in their early history."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One line of the Allahabad pillar inscription, which names him and his city. That is almost the whole record."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Samudragupta really fought him at Kanchi, and which Vishnugopa of the later Pallava family trees he was."
+  }
+ ],
+ "related": [
+  "samudragupta",
+  "harishena",
+  "mahendravarman-i"
+ ],
+ "sources": [
+  {
+   "title": "Allahabad Pillar Inscription of Samudragupta (e-PG Pathshala, INFLIBNET, module on Indian epigraphy)",
+   "url": "https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001689/M022047/ET/1504072712P08-M33-AllahabadPillarInscriptionofSamudragupta-ET.pdf"
+  },
+  {
+   "title": "Vishnugopa I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vishnugopa_I",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Nilakanta+Sastri+History+of+South+India",
+   "unverified": true
+  }
+ ]
+}

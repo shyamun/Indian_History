@@ -1,0 +1,84 @@
+{
+ "id": "yijing",
+ "name": "Yijing",
+ "names": {
+  "hi": "इत्सिंग",
+  "kn": "ಇತ್ಸಿಂಗ್",
+  "ta": "யீஜிங்",
+  "te": "ఇత్సింగ్",
+  "ml": "യിജിങ്"
+ },
+ "tagline": "Chinese monk who sailed to India, studied at Nalanda for ten years and described how its monks lived",
+ "life": "635–713",
+ "regions": [
+  "ganga",
+  "east",
+  "seasia",
+  "tibetchina"
+ ],
+ "places": [
+  "nalanda",
+  "bodhgaya",
+  "rajgir"
+ ],
+ "summary": "Yijing was a Chinese Buddhist monk who went to India by sea in 671, a generation after Xuanzang walked there. He studied Sanskrit in Srivijaya on Sumatra and then spent about ten years at Nalanda. His record of how Buddhist monks lived in India, written on his way home, is one of the main sources for Nalanda and for Indian monastic life in the seventh century. He brought back hundreds of texts and spent his last years translating them.",
+ "story": [
+  {
+   "heading": "By sea to India",
+   "when": "635–673",
+   "text": [
+    "He was born in 635 in northern China and became a monk as a boy. He admired [[person:faxian|Faxian]] and [[person:xuanzang|Xuanzang]], who had gone to India before him. In 671 he sailed from Guangzhou on a merchant ship. He stopped for about six months in Srivijaya, a kingdom centred on Palembang in Sumatra, to learn Sanskrit; read about [[event:borobudur|Buddhism in Southeast Asia]]. In 673 he reached Tamralipti, the port near today's Tamluk in Bengal, and stayed there a year before going up the Ganga."
+   ]
+  },
+  {
+   "heading": "Ten years at Nalanda",
+   "when": "673–685",
+   "text": [
+    "He visited the holy places, among them Bodh Gaya and the Vulture Peak at Rajgir, and then settled at Nalanda for about ten years. He gives a smaller number of monks than Xuanzang's biographer, a little over three thousand. He describes the strict daily routine, the rules for food and bathing, the water clocks and bells that marked the hours, and how the community ran its affairs. Read [[event:nalanda-founded|the founding of Nalanda]].",
+    "He also says that students from all over India went to Nalanda and to Valabhi in Gujarat to finish their studies, and he tells how boys learned Sanskrit grammar. He recorded a story that some five hundred years earlier a king called Shri-gupta had built a temple for Chinese monks east of Nalanda; historians still argue over whether this was the founder of the Guptas."
+   ]
+  },
+  {
+   "heading": "Writing in Sumatra, translating in China",
+   "when": "685–713",
+   "text": [
+    "Around 685 he left India from Tamralipti and returned to Srivijaya, where he spent most of the next ten years copying and translating. There he wrote his record of Buddhist practice in India, and a set of short lives of about sixty monks from China and Korea who had travelled to India, many of whom died on the way. In 695 he reached Luoyang, where the empress Wu Zetian welcomed him. He translated dozens of works, many of them on the rules for monks, and died in 713."
+   ]
+  }
+ ],
+ "legacy": [
+  "Read together with Faxian and Xuanzang, his books are among the most important sources for Indian history between the fifth and the seventh centuries, and his advice to study Sanskrit in Sumatra on the way was followed by later pilgrims."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own books, especially his record of Buddhist practice in India, translated into English by J. Takakusu in 1896, and his lives of the pilgrim monks, together with Chinese records of his return."
+  },
+  {
+   "label": "debated",
+   "text": "How to read some of his numbers and dates, such as the 'five hundred years' in his story of Shri-gupta."
+  }
+ ],
+ "related": [
+  "xuanzang",
+  "faxian",
+  "shilabhadra"
+ ],
+ "sources": [
+  {
+   "title": "I-tsing (Yijing), A Record of the Buddhist Religion as Practised in India and the Malay Archipelago, translated by J. Takakusu (Oxford, 1896)",
+   "url": "https://openlibrary.org/search?q=Record+of+the+Buddhist+Religion+Takakusu",
+   "unverified": true
+  },
+  {
+   "title": "Tansen Sen, Buddhism, Diplomacy, and Trade: The Realignment of Sino-Indian Relations, 600–1400 (University of Hawai'i Press, 2003)",
+   "url": "https://openlibrary.org/search?q=Buddhism+Diplomacy+and+Trade+Tansen+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Yijing (monk) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yijing_(monk)",
+   "unverified": true
+  }
+ ]
+}

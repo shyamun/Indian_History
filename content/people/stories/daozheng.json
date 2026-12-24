@@ -1,0 +1,69 @@
+{
+ "id": "daozheng",
+ "name": "Daozheng",
+ "names": {
+  "hi": "दाओझेंग",
+  "kn": "ದಾವೋಜೆಂಗ್",
+  "ta": "தாவோசெங்",
+  "te": "దావోజెంగ్",
+  "ml": "ദാവോഷെങ്"
+ },
+ "tagline": "Chinese monk who walked to India with Faxian and chose to stay there",
+ "life": "active 399–c. 408",
+ "regions": [
+  "ganga",
+  "northwest",
+  "centralasia",
+  "tibetchina"
+ ],
+ "places": [
+  "pataliputra",
+  "peshawar"
+ ],
+ "summary": "Daozheng was one of the monks who left Chang'an with Faxian in 399 to look for the full rules of monastic life in India. He was the only one of the first companions to reach the Ganga plain with Faxian. At Pataliputra, moved by the discipline of the Indian monks, he decided to stay in India for good. Faxian's book is our only source for him, and it says nothing of his later life.",
+ "story": [
+  {
+   "heading": "Across Asia",
+   "when": "399–c. 402",
+   "text": [
+    "Faxian lists Daozheng among the four monks who agreed in Chang'an to travel with him to India, together with [[person:huijing|Huijing]]. Several times Daozheng went ahead of the main party with Huijing and another monk. In the northwest, when Huijing fell ill, Daozheng stayed to look after him, and he was with Faxian when Huijing died of cold crossing the mountains south of Nagarahara. The two survivors went on together through the Punjab and Mathura into the Gupta lands."
+   ]
+  },
+  {
+   "heading": "Staying in the Middle Kingdom",
+   "when": "c. 405–408",
+   "text": [
+    "At Pataliputra, while [[person:faxian|Faxian]] learned Sanskrit and copied texts, Daozheng watched how the Indian monks and novices kept their rules. Faxian writes that he admired them, and grieved at how incomplete the rules were in the monasteries of China. He vowed that, until he reached Buddhahood, he would never again be born in a frontier land, and he stayed in India instead of going home. Faxian went on alone. Read more in [[event:faxian-in-india|Faxian in India]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His choice shows how Chinese monks of the time saw India: as the centre of the Buddhist world, with China on its edge."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Faxian's Record of Buddhist Kingdoms is the only source that names him."
+  },
+  {
+   "label": "evidence",
+   "text": "Where he lived after Faxian left, and when and where he died, are not recorded."
+  }
+ ],
+ "related": [
+  "faxian",
+  "huijing"
+ ],
+ "sources": [
+  {
+   "title": "James Legge (translator), A Record of Buddhistic Kingdoms: the travels of Fa-Hien (1886), Project Gutenberg",
+   "url": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm",
+   "unverified": true
+  },
+  {
+   "title": "Faxian (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Faxian",
+   "unverified": true
+  }
+ ]
+}

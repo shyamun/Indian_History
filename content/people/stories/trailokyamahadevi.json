@@ -1,0 +1,68 @@
+{
+ "id": "trailokyamahadevi",
+ "name": "Trailokyamahadevi",
+ "names": {
+  "hi": "त्रैलोक्यमहादेवी",
+  "kn": "ತ್ರೈಲೋಕ್ಯಮಹಾದೇವಿ",
+  "ta": "த்ரைலோக்யமகாதேவி",
+  "te": "త్రైలోక్యమహాదేవి",
+  "ml": "ത്രൈലോക്യമഹാദേവി"
+ },
+ "tagline": "Chalukya queen who built the Mallikarjuna temple at Pattadakal and was the mother of Kirtivarman II",
+ "life": "8th century",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "pattadakal",
+  "badami"
+ ],
+ "summary": "Trailokyamahadevi was a queen of the Chalukya king Vikramaditya II of Badami and the sister of his senior queen, Lokamahadevi. Around the 740s she built a temple at Pattadakal, then called Trailokeshvara after her and now known as the Mallikarjuna temple. She was the mother of Kirtivarman II, the last ruling king of the Chalukyas of Badami. The record of her life is very thin.",
+ "story": [
+  {
+   "heading": "A queen and a temple",
+   "when": "c. 740s",
+   "text": [
+    "Like her sister [[person:lokamahadevi|Lokamahadevi]], she is described as coming from the Haihaya family. Both were married to [[person:vikramaditya-ii|Vikramaditya II]], who [[event:chalukyas-take-kanchipuram|took Kanchipuram]] from the Pallavas around 740.",
+    "At Pattadakal, the royal centre near Badami, the two sisters built temples side by side after the victory. Trailokyamahadevi's temple, the Trailokeshvara, stands beside her sister's larger Lokeshvara, now the Virupaksha temple, and follows a similar southern design. Together the two temples show the style of the Pallava temples of Kanchi carried into the Deccan."
+   ]
+  },
+  {
+   "heading": "Mother of the last king",
+   "when": "c. 746–757",
+   "text": [
+    "Her son [[person:kirtivarman-ii|Kirtivarman II]] fought the Pallavas as crown prince and became king around 744–746. Within a few years the Rashtrakuta chief Dantidurga took the northern Deccan from him, and the Chalukya kingdom of Badami came to an end. Nothing is recorded about what became of Trailokyamahadevi herself."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Mallikarjuna temple she built is part of the Group of Monuments at Pattadakal, a UNESCO World Heritage Site since 1987."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Chalukya inscriptions that name her as Vikramaditya's queen and as Kirtivarman's mother, and the temple at Pattadakal that carried her name. Little else is known."
+  },
+  {
+   "label": "tradition",
+   "text": "That craftsmen from Kanchi built the Pattadakal temples is an inference from their likeness to the Kailasanatha temple, not a recorded fact."
+  }
+ ],
+ "related": [
+  "lokamahadevi",
+  "vikramaditya-ii",
+  "kirtivarman-ii"
+ ],
+ "sources": [
+  {
+   "title": "Group of Monuments at Pattadakal (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/239",
+   "unverified": true
+  },
+  {
+   "title": "George Michell, Pattadakal (Monumental Legacy series, Oxford University Press, 2002)",
+   "url": "https://openlibrary.org/search?q=Pattadakal+George+Michell",
+   "unverified": true
+  }
+ ]
+}

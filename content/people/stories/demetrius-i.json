@@ -1,0 +1,81 @@
+{
+ "id": "demetrius-i",
+ "name": "Demetrius I",
+ "names": {
+  "hi": "डेमेट्रियस प्रथम",
+  "kn": "ಒಂದನೇ ಡೆಮೆಟ್ರಿಯಸ್",
+  "ta": "முதலாம் டெமெட்ரியஸ்",
+  "te": "మొదటి డెమెట్రియస్",
+  "ml": "ഡിമിട്രിയസ് ഒന്നാമൻ"
+ },
+ "tagline": "Greek king of Bactria who first led Greek rule south of the Hindu Kush into Gandhara and the Punjab",
+ "life": "r. c. 200–180 BCE",
+ "regions": [
+  "centralasia",
+  "northwest"
+ ],
+ "places": [
+  "kabul",
+  "taxila"
+ ],
+ "summary": "Demetrius I was a Greek king of Bactria, in today's northern Afghanistan, and the son of King Euthydemus. Around 190–180 BCE, as Mauryan power faded, he crossed the Hindu Kush into the Kabul valley and Gandhara and began nearly two centuries of Greek rule in the northwest of the subcontinent. His coins show him wearing the scalp of an elephant, a sign of his Indian conquests. How far he went, and how much of what writers credit to 'Demetrius' was really his, is still argued.",
+ "story": [
+  {
+   "heading": "A prince of Bactria",
+   "when": "c. 206 BCE",
+   "text": [
+    "Greek settlers had stayed in Bactria after Alexander, and in the 3rd century BCE their rulers broke away from the Seleucid empire. Demetrius was the son of Euthydemus, who had taken the Bactrian throne. The Greek historian Polybius says that when the Seleucid king Antiochus III besieged Bactria and then made peace, around 206 BCE, Euthydemus sent the young Demetrius to settle the terms. Antiochus, impressed by him, promised him one of his daughters in marriage, and then crossed the Hindu Kush into India."
+   ]
+  },
+  {
+   "heading": "Across the Hindu Kush",
+   "when": "c. 190–180 BCE",
+   "text": [
+    "After Ashoka's death the Maurya empire lost its hold on the northwest (see [[event:death-of-ashoka|the death of Ashoka]]). Around 190–180 BCE Demetrius led Greek forces from Bactria into the Kabul valley, Gandhara and the Punjab. Other Greek kings followed, and the age of the Indo-Greeks began; read [[event:menander-of-sagala|the story of Menander of Sagala]], the greatest of them.",
+    "His silver coins show his portrait wearing an elephant's scalp as a headdress, a claim to victories in India. Strabo, quoting [[person:apollodorus-of-artemita|Apollodorus of Artemita]], says the Greeks of Bactria conquered more peoples than Alexander, partly under Menander and partly under Demetrius son of Euthydemus, and took the Indus delta and the coast beyond, as far as the kingdom of 'Saraostus', usually taken to be Saurashtra."
+   ]
+  },
+  {
+   "heading": "How far east?",
+   "when": "debated",
+   "text": [
+    "Some historians have credited Demetrius with the Yavana raids that reached Saketa, Mathura and Pataliputra, which others link with Menander. A damaged line of the Hathigumpha inscription of [[person:kharavela|Kharavela]] was once read as naming a Yavana king 'Dimita' who retreated to Mathura, but most scholars now doubt that reading. The Roman writer Justin speaks of a 'Demetrius, king of the Indians' who later fought the Bactrian usurper Eucratides; whether he was Demetrius I or a later king of the same name is debated. How and when Demetrius I died is not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "He opened the way for the Indo-Greek kingdoms, whose bilingual coins and mixed culture shaped the northwest for two centuries and fed into the art of Gandhara."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, and short passages in Greek and Roman writers: Polybius on his youth, Strabo quoting Apollodorus on the conquests, and Justin."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, how far into India he went, and which deeds belong to him rather than to Menander or to a later Demetrius."
+  }
+ ],
+ "related": [
+  "menander-i",
+  "apollodorus-of-artemita",
+  "kharavela"
+ ],
+ "sources": [
+  {
+   "title": "Polybius, The Histories, Book 11 (LacusCurtius, Loeb translation)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/11*.html",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Narain, The Indo-Greeks (Oxford, 1957)",
+   "url": "https://search.worldcat.org/search?q=The+Indo-Greeks+Narain",
+   "unverified": true
+  },
+  {
+   "title": "Demetrius I of Bactria (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Demetrius_I_of_Bactria",
+   "unverified": true
+  }
+ ]
+}

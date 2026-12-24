@@ -1,0 +1,85 @@
+{
+ "id": "narasimhagupta-baladitya",
+ "name": "Narasimhagupta Baladitya",
+ "names": {
+  "hi": "नरसिंहगुप्त बालादित्य",
+  "kn": "ನರಸಿಂಹಗುಪ್ತ ಬಾಲಾದಿತ್ಯ",
+  "ta": "நரசிம்மகுப்த பாலாதித்யர்",
+  "te": "నరసింహగుప్త బాలాదిత్యుడు",
+  "ml": "നരസിംഹഗുപ്ത ബാലാദിത്യൻ"
+ },
+ "tagline": "Late Gupta king of the early sixth century, usually identified with the Baladitya who captured Mihirakula in Xuanzang's story",
+ "life": "early 6th century",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "nalanda"
+ ],
+ "summary": "Narasimhagupta was one of the last kings of the Gupta family, ruling in the Ganga plain in the early sixth century, after the empire had lost its western lands. Seals and coins give his name, his title Baladitya and his place in the family. He is usually identified with Baladitya, king of Magadha, who in a story told to Xuanzang captured the Huna king Mihirakula and set him free, and who built a monastery at Nalanda. Very little else is known about his reign.",
+ "story": [
+  {
+   "heading": "A king of a shrinking empire",
+   "when": "early 6th century",
+   "text": [
+    "Clay seals of his family found at Nalanda name Narasimhagupta as a son of Purugupta, the prince who may once have been a rival of [[person:skandagupta|Skandagupta]], and as the father of a later Kumaragupta. His gold coins carry the title Baladitya and contain less gold than those of earlier [[dynasty:guptas|Gupta]] kings.",
+    "The order and dates of the later Gupta kings are uncertain, and several may have ruled at the same time in different parts of the old empire. No inscription gives the years of Narasimhagupta's reign."
+   ]
+  },
+  {
+   "heading": "Baladitya and the Huna king",
+   "when": "c. 530",
+   "text": [
+    "[[person:xuanzang|Xuanzang]], who travelled in India in the 630s, heard that Baladitya, king of Magadha, refused to pay tribute to the Huna king [[person:mihirakula|Mihirakula]] and withdrew to an island. Mihirakula followed him, was captured, and was let go only when Baladitya's mother asked for mercy.",
+    "Most historians identify this Baladitya with Narasimhagupta, but the identification is not certain, and the story was told a century after the events, from a Buddhist point of view. Mihirakula's defeat by Yashodharman of Mandasor around 530 is recorded in inscriptions; whether Baladitya's victory was a second defeat, or another telling of the same war, is debated."
+   ]
+  },
+  {
+   "heading": "A builder at Nalanda",
+   "when": "early 6th century",
+   "text": [
+    "Xuanzang also lists Baladitya among the kings who built the monasteries of [[event:nalanda-founded|Nalanda]]: he built one to the north-east, and his son Vajra another to the west. If this Baladitya is Narasimhagupta, he was a patron of Nalanda, which fits the seals of his family found there. But Xuanzang's list does not quite match the known order of Gupta kings."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Buddhist memory he became the king who humbled the persecutor Mihirakula and helped build Nalanda; the evidence of his own time is a few seals and coins."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Clay seals from Nalanda that give his family, and gold coins with the title Baladitya. No inscription of his reign gives events or dates."
+  },
+  {
+   "label": "tradition",
+   "text": "Xuanzang's accounts of Baladitya, the capture of Mihirakula and the building at Nalanda, written about a century later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Xuanzang's Baladitya is Narasimhagupta, when he reigned, and how his war with Mihirakula relates to Yashodharman's."
+  }
+ ],
+ "related": [
+  "mihirakula",
+  "xuanzang",
+  "skandagupta"
+ ],
+ "sources": [
+  {
+   "title": "Gupta dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Gupta-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Narasimhagupta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Narasimhagupta",
+   "unverified": true
+  },
+  {
+   "title": "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (1989) (library search, Open Library)",
+   "url": "https://openlibrary.org/search?q=Rise+and+Fall+of+the+Imperial+Guptas",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "yashodharman",
+ "name": "Yashodharman",
+ "names": {
+  "hi": "यशोधर्मन",
+  "kn": "ಯಶೋಧರ್ಮ",
+  "ta": "யசோதர்மன்",
+  "te": "యశోధర్ముడు",
+  "ml": "യശോധർമൻ"
+ },
+ "tagline": "King of Dashapura (Mandasor) in Malwa whose victory pillars claim that the Huna king Mihirakula bowed at his feet",
+ "life": "active c. 530",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "ujjain"
+ ],
+ "summary": "Yashodharman was a king of Dashapura, the modern Mandsaur in western Malwa, north-west of Ujjain, around 530. He is known only from inscriptions at and near Mandsaur. They claim that he ruled from the Brahmaputra to the western ocean and from the Himalaya to the Mahendra hills, and that the Huna king Mihirakula paid homage to him. The claim to rule the whole north is probably exaggerated, and he is not heard of again, but his victory over Mihirakula is generally accepted.",
+ "story": [
+  {
+   "heading": "Dashapura and its kings",
+   "when": "c. 515–530",
+   "text": [
+    "Dashapura was an old town of Malwa, on the roads that linked the northwest with the Ganga plain and the ports of Gujarat. In 515 a king of Dashapura named Prakashadharma, of the Aulikara family, recorded in a stone found at Risthal that he had defeated the Huna king [[person:toramana|Toramana]]. Most historians think Yashodharman belonged to, or followed, this line, but how exactly is not known."
+   ]
+  },
+  {
+   "heading": "Pillars of victory",
+   "when": "c. 530",
+   "text": [
+    "Two tall stone pillars at Sondani, near Mandsaur, carry the same inscription in praise of Yashodharman. It says that he held lands that even the Gupta kings had not held, and where the commands of the Huna chiefs had not reached, from the Lauhitya (Brahmaputra) river to the western ocean and from the Himalaya to the Mahendra hills. It says that [[person:mihirakula|Mihirakula]], whose head had bowed before no one but the god Shiva, worshipped at his feet.",
+    "Another stone inscription at Mandsaur, dated in the Malava year 589 (about 532), records the building of a well. It praises Yashodharman together with a king called Vishnuvardhana. Whether these are one man with two names or two different rulers is debated."
+   ]
+  },
+  {
+   "heading": "A short-lived power",
+   "when": "after c. 532",
+   "text": [
+    "After these records Yashodharman disappears. No later inscription mentions him, and his claims to rule the north are not borne out by other sources. Xuanzang, a century later, gave the credit for humbling Mihirakula to a Gupta king, [[person:narasimhagupta-baladitya|Baladitya]]. Read more in [[event:toramana-and-mihirakula|Toramana and Mihirakula]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His pillars are the main evidence that the Huna advance into India was turned back around 530, by an Indian king of Malwa rather than by the Guptas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Sondani pillar inscriptions and the Mandsaur stone inscription of about 532, both written to praise him; and, for his family's background, Prakashadharma's Risthal stone of 515."
+  },
+  {
+   "label": "debated",
+   "text": "How much of his claimed empire was real, whether he and Vishnuvardhana were the same person, how he was related to the Aulikaras, and where he fought Mihirakula."
+  }
+ ],
+ "related": [
+  "mihirakula",
+  "toramana",
+  "narasimhagupta-baladitya"
+ ],
+ "sources": [
+  {
+   "title": "Yasodharman (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Yasodharman"
+  },
+  {
+   "title": "J. F. Fleet, Corpus Inscriptionum Indicarum volume 3: Inscriptions of the Early Gupta Kings and Their Successors (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The Alkhan: A Hunnic People in South Asia (2020) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Bakker+The+Alkhan+Hunnic+People+South+Asia",
+   "unverified": true
+  }
+ ]
+}

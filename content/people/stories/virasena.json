@@ -1,0 +1,81 @@
+{
+ "id": "virasena",
+ "name": "Virasena (Shaba)",
+ "names": {
+  "hi": "वीरसेन (शाब)",
+  "kn": "ವೀರಸೇನ (ಶಾಬ)",
+  "ta": "வீரசேனர் (சாபர்)",
+  "te": "వీరసేనుడు (శాబుడు)",
+  "ml": "വീരസേനൻ (ശാബൻ)"
+ },
+ "tagline": "Poet and minister of peace and war who came to Udayagiri with Chandragupta II",
+ "life": "active c. 400",
+ "regions": [
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "udayagiri_mp",
+  "vidisha",
+  "pataliputra"
+ ],
+ "summary": "Virasena, also known as Shaba, was a poet from Pataliputra who served the Gupta king Chandragupta II as minister of peace and war. All we know of him comes from one short Sanskrit verse inscription in a cave at Udayagiri, near Vidisha. In it he says that he came there with the king, who was seeking to conquer the whole earth, and had the cave made as a shrine to Shiva. Historians take this as a sign that the king and his court were in eastern Malwa during the war against the Western Satraps.",
+ "story": [
+  {
+   "heading": "A hereditary minister",
+   "when": "c. 400",
+   "text": [
+    "The inscription names him Virasena by family name, known as Shaba, of the Kautsa lineage, and from Pataliputra, the Gupta capital. It calls him a poet, and says that his office of minister of peace and war (sandhivigrahika) came to him by descent from his family.",
+    "This minister handled the king's dealings with other rulers: alliances, treaties and war. A generation earlier [[person:harishena|Harishena]], who composed Samudragupta's Allahabad pillar inscription, had held the same title."
+   ]
+  },
+  {
+   "heading": "The cave at Udayagiri",
+   "when": "c. 401",
+   "text": [
+    "The verse says that Virasena came to this place together with the king himself, [[person:chandragupta-ii|Chandragupta II]], who was 'seeking to conquer the whole earth', and that out of devotion he had the cave made for Shambhu, a name of Shiva. The cave is usually numbered Cave 8.",
+    "His record is not dated. Another cave at Udayagiri has an inscription of the Gupta year 82 (about 401 CE) by a local ruler who calls himself the king's vassal, and historians place Virasena's visit around the same time. Most link the king's 'conquest of the whole earth' with [[event:chandragupta-ii-and-the-satraps|the war against the Western Satraps]], which ended Shaka rule at Ujjain."
+   ]
+  }
+ ],
+ "legacy": [
+  "His few lines are one of the very few direct records of a Gupta king on campaign, and of the men who ran his foreign affairs."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One undated verse inscription in Cave 8 at Udayagiri, first noticed by Alexander Cunningham and edited by J. F. Fleet in 1888. No other record names him; his birth, death and later career are unknown."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the king's campaign was the war against the Western Satraps, as most historians think, and the exact date of the visit."
+  }
+ ],
+ "related": [
+  "chandragupta-ii",
+  "amrakardava",
+  "harishena"
+ ],
+ "sources": [
+  {
+   "title": "Udayagiri Cave 8 inscription of the time of Candragupta II (Dharmalekha / Siddham)",
+   "url": "https://dharmalekha.info/texts/INSSiddham00014",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and their Successors (Corpus Inscriptionum Indicarum III, 1888)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Early+Gupta+Kings+Fleet",
+   "unverified": true
+  },
+  {
+   "title": "Michael Willis, The Archaeology of Hindu Ritual (Cambridge, 2009)",
+   "url": "https://openlibrary.org/search?q=The+Archaeology+of+Hindu+Ritual+Willis",
+   "unverified": true
+  },
+  {
+   "title": "Virasena Saba (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Virasena_Saba",
+   "unverified": true
+  }
+ ]
+}

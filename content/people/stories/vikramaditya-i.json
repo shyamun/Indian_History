@@ -1,0 +1,83 @@
+{
+ "id": "vikramaditya-i",
+ "name": "Vikramaditya I",
+ "names": {
+  "hi": "विक्रमादित्य प्रथम",
+  "kn": "ಒಂದನೇ ವಿಕ್ರಮಾದಿತ್ಯ",
+  "ta": "முதலாம் விக்கிரமாதித்தன்",
+  "te": "మొదటి విక్రమాదిత్యుడు",
+  "ml": "വിക്രമാദിത്യൻ ഒന്നാമൻ"
+ },
+ "tagline": "Chalukya king of Badami who restored his dynasty after the Pallava conquest and carried the war back to Kanchi",
+ "life": "r. c. 655–681",
+ "regions": [
+  "deccan",
+  "south",
+  "west"
+ ],
+ "places": [
+  "badami",
+  "kanchipuram"
+ ],
+ "summary": "Vikramaditya I was a son of the great Chalukya king Pulakeshin II. After the Pallavas took Vatapi (Badami) around 642 and Pulakeshin died, the Chalukya kingdom fell into years of confusion. Around 655 Vikramaditya drove the Pallavas out and restored the dynasty. Later he led his armies deep into the Pallava country, reaching the Kaveri.",
+ "story": [
+  {
+   "heading": "Winning back the kingdom",
+   "when": "c. 642–655",
+   "text": [
+    "In 642 the Pallava king [[person:narasimhavarman-i|Narasimhavarman I]] captured Vatapi, and [[person:pulakeshin-ii|Pulakeshin II]] seems to have died in the war. Read [[event:pallavas-take-badami|the Pallavas take Badami]]. The years that followed are among the least known in Chalukya history. Grants issued in the names of other sons of Pulakeshin suggest that the brothers held parts of the kingdom, or competed for it.",
+    "Vikramaditya's own grants say that he won back his father's royal fortune, which had been taken by three kings, and then defeated the Pallavas and made the kingdom whole again. Who the three kings were is not clear. By about 655 he was ruling from Vatapi as king of the Chalukyas. Grants from Gujarat show that he gave his younger brother Jayasimhavarman the southern part of Gujarat to govern, where a branch of the family ruled for some decades."
+   ]
+  },
+  {
+   "heading": "War in the Pallava country",
+   "when": "c. 670s",
+   "text": [
+    "Like his father, Vikramaditya fought the Pallavas for most of his reign. Chalukya grants claim that he defeated three Pallava kings in turn and reached Kanchi. His Gadval plates, dated 674, were issued from his camp at Uragapura, on the Kaveri in the Chola country, which shows how far south his army had gone.",
+    "The Pallavas told the story differently. The Kuram copper plates of the Pallava king Parameshvaravarman I say that he routed Vikramaditya's great army at Peruvalanallur. Each side claimed victory, as in the earlier wars, and neither destroyed the other."
+   ]
+  },
+  {
+   "heading": "Succession",
+   "when": "c. 681",
+   "text": [
+    "Vikramaditya died around 681 and was followed by his son Vinayaditya. The kingdom he had rebuilt stayed strong for another seventy years. His great-grandson [[person:vikramaditya-ii|Vikramaditya II]] would [[event:chalukyas-take-kanchipuram|enter Kanchipuram]] around 740."
+   ]
+  }
+ ],
+ "legacy": [
+  "He saved the Chalukyas of Badami from collapse after 642 and kept the long rivalry with the Pallavas alive for another century."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own copper-plate grants, such as the Gadval plates of 674, and Pallava records such as the Kuram plates, which give the other side of the war."
+  },
+  {
+   "label": "debated",
+   "text": "What happened between 642 and 655, who the three kings in his grants were, and who won the battles of the 670s."
+  }
+ ],
+ "related": [
+  "pulakeshin-ii",
+  "narasimhavarman-i",
+  "vikramaditya-ii"
+ ],
+ "sources": [
+  {
+   "title": "Vikramaditya I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vikramaditya_I",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "G. Yazdani (ed.), The Early History of the Deccan (Oxford University Press, 1960)",
+   "url": "https://openlibrary.org/search?q=Early+History+of+the+Deccan+Yazdani",
+   "unverified": true
+  }
+ ]
+}

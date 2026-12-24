@@ -1,0 +1,78 @@
+{
+ "id": "rudrasimha-iii",
+ "name": "Rudrasimha III",
+ "names": {
+  "hi": "रुद्रसिंह तृतीय",
+  "kn": "ಮೂರನೇ ರುದ್ರಸಿಂಹ",
+  "ta": "மூன்றாம் ருத்ரசிம்மர்",
+  "te": "మూడవ రుద్రసింహుడు",
+  "ml": "രുദ്രസിംഹൻ മൂന്നാമൻ"
+ },
+ "tagline": "Last known king of the Western Satraps, whose dated silver coins end as the Guptas took Ujjain",
+ "life": "late 4th century",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "ujjain",
+  "girnar"
+ ],
+ "summary": "Rudrasimha III was the last known ruler of the Western Satraps (Kshatrapas), a line of kings of Shaka origin that had ruled Malwa, Gujarat and Saurashtra from Ujjain for about three centuries. He is known only from his silver coins. After them the series stops, and coins of the Gupta king [[person:chandragupta-ii|Chandragupta II]], made in the Satraps' own style, take their place.",
+ "story": [
+  {
+   "heading": "A king known from coins",
+   "when": "from c. 388",
+   "text": [
+    "The Western Satraps struck silver coins dated year by year in the [[event:shaka-era|Shaka era]], which makes them one of the best-dated dynasties of early India. Rudrasimha III's coins call him mahakshatrapa, 'great satrap', and swami, and name his father as the great satrap Satyasimha, a king known from no other source. His earliest dated coins are from Shaka year 310, about 388 CE.",
+    "His dynasty went back to rulers such as Chashtana and [[person:rudradaman-i|Rudradaman I]], whose Sanskrit inscription at Girnar is one of the great records of the second century. Gaps in Rudrasimha's coin series suggest a troubled reign."
+   ]
+  },
+  {
+   "heading": "The end of the Satraps",
+   "when": "c. 395–410",
+   "text": [
+    "No inscription describes his fall. After his coins, no more issues of the dynasty are known, and Chandragupta II's silver coins appear in the same markets, with a royal head on one side and the Gupta bird Garuda on the other. Historians therefore date the Gupta conquest to about 400. How Rudrasimha's reign ended, and whether he died in the war, is not recorded. See [[event:chandragupta-ii-and-the-satraps|Chandragupta II defeats the Western Satraps]].",
+    "A later play and a mention by the poet Bana tell of Chandragupta killing a Shaka king while disguised as a woman. Whether that king was one of the Western Satraps, let alone Rudrasimha, is not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "With him ends a dynasty of about three centuries whose dated coins remain one of the best tools for the chronology of early western India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His dated silver coins, which give his title and his father's name. No inscription of his is known, and nothing else about his life is recorded."
+  },
+  {
+   "label": "debated",
+   "text": "When his coins end. Most accounts place his last dated issues in the 390s, but one coin catalogue reads dates as late as Shaka year 337, about 415, which would put the Gupta conquest later."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of Chandragupta in disguise killing a Shaka king, from a later play and from Bana; it may not concern him at all."
+  }
+ ],
+ "related": [
+  "chandragupta-ii",
+  "rudradaman-i",
+  "chashtana"
+ ],
+ "sources": [
+  {
+   "title": "Rudrasimha III coin gallery (CoinIndia, virtual museum of Indian coins)",
+   "url": "https://coinindia.com/galleries-rudrasimha3.html"
+  },
+  {
+   "title": "Western Satraps (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Western_Satraps",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar and A. S. Altekar (eds), The Vakataka-Gupta Age (1946) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Majumdar+Altekar+Vakataka-Gupta+Age",
+   "unverified": true
+  }
+ ]
+}

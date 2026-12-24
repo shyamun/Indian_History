@@ -1,0 +1,79 @@
+{
+ "id": "bhaskara-i",
+ "name": "Bhaskara I",
+ "names": {
+  "hi": "भास्कर प्रथम",
+  "kn": "ಒಂದನೇ ಭಾಸ್ಕರ",
+  "ta": "முதலாம் பாஸ்கரர்",
+  "te": "మొదటి భాస్కరుడు",
+  "ml": "ഭാസ്കരൻ ഒന്നാമൻ"
+ },
+ "tagline": "Astronomer who wrote the oldest surviving commentary on Aryabhata, in 629",
+ "life": "c. 600–c. 680",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "valabhi"
+ ],
+ "summary": "Bhaskara I was a seventh-century follower of Aryabhata. In 629 he wrote the oldest commentary on the Aryabhatiya that survives, explaining its packed verses with worked examples. In two books of his own he set out Aryabhata's astronomy for students, and gave a simple formula for the sine that was remarkably accurate. Very little is known about his life.",
+ "story": [
+  {
+   "heading": "A shadowy life",
+   "when": "7th century",
+   "text": [
+    "Bhaskara tells us almost nothing about himself. His dates are worked out from his commentary, which he wrote in 629, a year after [[person:brahmagupta|Brahmagupta]] finished his great book. Places named in his writings point to Saurashtra in today's Gujarat, where Valabhi was the capital of the [[dynasty:maitrakas-of-valabhi|Maitraka]] kings, and to Ashmaka, a country in the Deccan around the Godavari. Some scholars think he was born in Saurashtra and taught in Ashmaka, but this is a guess from scattered clues.",
+    "He called [[person:aryabhata|Aryabhata]] 'the Ashmaka', and the school he belonged to was the one that followed Aryabhata's book."
+   ]
+  },
+  {
+   "heading": "Explaining the verses",
+   "when": "629",
+   "text": [
+    "The Aryabhatiya is so short that without a teacher it can hardly be understood. Bhaskara's commentary covers its thirty-three verses on mathematics and gives examples for many of them, such as problems on finding whole numbers that leave set remainders when divided. He said plainly that no exact measure of a circle's circumference by its diameter was known, and he rejected the old value, the square root of ten. Read [[event:aryabhatiya|the story of the Aryabhatiya]], whose oldest surviving commentary this is."
+   ]
+  },
+  {
+   "heading": "Two textbooks",
+   "when": "7th century",
+   "text": [
+    "His Mahabhaskariya, in eight chapters, and the shorter Laghubhaskariya teach how to calculate the places of the planets, eclipses and the rising of the moon by Aryabhata's methods. In the Mahabhaskariya he gives a rule for the sine of an angle using only ordinary fractions, without a table. Its error is under one per cent, and he credited the idea to Aryabhata."
+   ]
+  }
+ ],
+ "legacy": [
+  "His books kept Aryabhata's school alive and were studied for centuries, especially in the south, where astronomers such as [[person:nilakantha-somayaji|Nilakantha Somayaji]] still wrote on the Aryabhatiya around 1500."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His three books: the commentary on the Aryabhatiya (629), the Mahabhaskariya and the Laghubhaskariya."
+  },
+  {
+   "label": "debated",
+   "text": "Where he was born and where he worked; the years of his birth and death are only estimates."
+  }
+ ],
+ "related": [
+  "aryabhata",
+  "brahmagupta",
+  "nilakantha-somayaji"
+ ],
+ "sources": [
+  {
+   "title": "Bhaskara I (MacTutor History of Mathematics, University of St Andrews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_I/"
+  },
+  {
+   "title": "K. S. Shukla (editor and translator), Mahā-Bhāskarīya (Lucknow University, 1960)",
+   "url": "https://openlibrary.org/search?q=Maha-Bhaskariya+Shukla",
+   "unverified": true
+  },
+  {
+   "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker",
+   "unverified": true
+  }
+ ]
+}

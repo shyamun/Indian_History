@@ -1,0 +1,81 @@
+{
+ "id": "kalaka",
+ "name": "Kalaka (Kalakacharya)",
+ "names": {
+  "hi": "कालक (कालकाचार्य)",
+  "kn": "ಕಾಲಕ (ಕಾಲಕಾಚಾರ್ಯ)",
+  "ta": "காலகர் (காலகாச்சாரியர்)",
+  "te": "కాలకుడు (కాలకాచార్యుడు)",
+  "ml": "കാലകൻ (കാലകാചാര്യൻ)"
+ },
+ "tagline": "Jain teacher of legend who, in the Kalakacharya-katha, brought the Shakas to Ujjain",
+ "life": "c. 1st century BCE",
+ "regions": [
+  "central",
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "ujjain",
+  "paithan"
+ ],
+ "summary": "Kalaka, or Kalakacharya, 'the teacher Kalaka', is a Jain monk known from the Kalakacharya-katha, a Shvetambara Jain tale told in many versions. In it he brings the Shakas from the west to overthrow Gardabhilla, the wicked king of Ujjain, who had carried off his sister, a nun. The tale also explains why the Jain festival of Paryushana begins a day earlier than before. No record from his own time names him, and historians treat his story as tradition.",
+ "story": [
+  {
+   "heading": "The teacher and the king",
+   "when": "1st century BCE in tradition",
+   "text": [
+    "In the best-known version, Kalaka's sister Sarasvati was a Jain nun. When Gardabhilla, king of Ujjain, seized her, Kalaka asked him to free her and was refused. He then went west to the land of the Shakas, whose rulers the story calls Shahis. A master of magical arts, the story says, who could turn brick into gold, he won their help and led them back to Ujjain. Gardabhilla was defeated and brought captive before him, and his sister was freed.",
+    "The Jain account goes on to say that some years later Gardabhilla's son, [[person:vikramaditya-of-ujjain|Vikramaditya]], drove out the Shakas and began a new era. This ties Kalaka's story to the founding of the [[event:vikram-samvat|Vikram Samvat]] in 57 BCE."
+   ]
+  },
+  {
+   "heading": "Paryushana moved a day",
+   "when": "in tradition",
+   "text": [
+    "The last part of the story takes Kalaka south to Pratishthana (Paithan), the city of the Satavahana kings. There, it says, he moved the start of Paryushana, the Jain festival of the rainy season, from the fifth to the fourth day of the bright half of the month of Bhadrapada. Because of this episode the tale is often copied after the Kalpasutra, which is read during the festival.",
+    "Jain tradition itself counts more than one teacher called Kalaka, at different dates, and scholars think the deeds of several may have been joined into one story."
+   ]
+  },
+  {
+   "heading": "The story in books and paintings",
+   "when": "11th–15th century CE",
+   "text": [
+    "One Prakrit version forms part of a commentary by Devachandra Suri composed in 1089 CE. Later, scribes and painters in Gujarat made richly illustrated copies. A manuscript copied at Patan in 1437, now in the British Library, and a painting of about 1450 at the Los Angeles County Museum of Art, showing Gardabhilla brought captive to Kalaka, are two examples."
+   ]
+  }
+ ],
+ "legacy": [
+  "The story is still copied and read in Shvetambara Jain tradition, and it keeps a memory, in legend, of the Shakas' arrival in western India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Versions of the Kalakacharya-katha in Prakrit and Sanskrit, written down from about the 11th century CE onwards, more than a thousand years after the events they describe."
+  },
+  {
+   "label": "debated",
+   "text": "Whether a real Kalaka lies behind the legend, and how many teachers of that name were merged. The Shakas did come into western and central India in these centuries, but no evidence of the time confirms the story's details."
+  }
+ ],
+ "related": [
+  "vikramaditya-of-ujjain",
+  "mahavira",
+  "azes-i"
+ ],
+ "sources": [
+  {
+   "title": "The Sahi in his palace: Kalakacharya-katha manuscript, British Library (Jainpedia)",
+   "url": "https://jainpedia.org/manuscript/the-sahi-in-his-palace"
+  },
+  {
+   "title": "King Gardabhilla Brought Captive to Kalaka (Los Angeles County Museum of Art)",
+   "url": "https://collections.lacma.org/node/2267739"
+  },
+  {
+   "title": "W. Norman Brown, The Story of Kalaka (Freer Gallery of Art, 1933)",
+   "url": "https://openlibrary.org/search?q=The+Story+of+Kalaka+Norman+Brown",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "shashanka",
+ "name": "Shashanka",
+ "names": {
+  "hi": "शशांक",
+  "kn": "ಶಶಾಂಕ",
+  "ta": "சசாங்கன்",
+  "te": "శశాంకుడు",
+  "ml": "ശശാങ്കൻ"
+ },
+ "tagline": "King of Gauda in Bengal and Harsha's great rival, a villain to his enemies' writers and, in Bengal, its first great king",
+ "life": "r. c. 600–625",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "murshidabad",
+  "kannauj",
+  "bodhgaya"
+ ],
+ "summary": "Shashanka made himself king of Gauda, in western Bengal, around the year 600, with his capital at Karnasuvarna near today's Murshidabad. He seems to have begun as a chief under a greater overlord, and went on to rule much of Bengal and, for a time, coastal Odisha. Harsha's poet and the Chinese pilgrim Xuanzang blame him for killing Harsha's brother and for persecuting Buddhists, but no account from his own side survives. Harsha never defeated him, and after his death Bengal fell into a long time of disorder.",
+ "story": [
+  {
+   "heading": "From chief to king",
+   "when": "c. 600–605",
+   "text": [
+    "Little is known of his origins. A seal mould found at Rohtasgarh in Bihar names a 'great feudatory' (mahasamanta) Shashankadeva, which suggests that he began as a subordinate chief, perhaps of the Later Guptas or the Maukharis. By the first years of the seventh century he was king of Gauda, ruling from Karnasuvarna.",
+    "His gold coins show the god Shiva with his bull, and his records show him as a devotee of Shiva."
+   ]
+  },
+  {
+   "heading": "The war with Thanesar",
+   "when": "605–606",
+   "text": [
+    "Around 605 Gauda and Malava seem to have acted together against the Maukharis of Kannauj. After the king of Malava had killed Grahavarman of Kannauj, [[person:rajyavardhana|Rajyavardhana]] of Thanesar defeated the Malava army. Shashanka, advancing towards Kannauj, then killed him. Bana says it was treachery; Xuanzang says Shashanka lured him to a meeting. Both wrote for his enemies.",
+    "[[person:harsha|Harsha]] vowed revenge and allied with [[person:bhaskaravarman|Bhaskaravarman]] of Kamarupa, Shashanka's enemy on his eastern side. Read more in [[event:harsha-comes-to-power|Harsha comes to power]]."
+   ]
+  },
+  {
+   "heading": "King of the east",
+   "when": "606–c. 625",
+   "text": [
+    "The revenge did not come. Shashanka kept Gauda and extended his power to the south. A copper-plate grant of the Shailodbhava ruler Madhavaraja, found in Ganjam in Odisha and dated 619, names Shashanka as overlord.",
+    "Buddhist writers later remembered him as an enemy of their faith. Xuanzang, who visited Bengal and Bodh Gaya in the 630s, says that Shashanka cut down the bodhi tree, tried to remove an image of the Buddha and destroyed monasteries, and that he died of a terrible illness as punishment. Historians treat these stories with care: they come from his enemies, and Xuanzang himself found Buddhist monasteries flourishing at Karnasuvarna.",
+    "The year of his death is not known; most historians place it between about 619 and 637. Harsha and Bhaskaravarman then seem to have divided his lands, and Bengal had no strong king again until [[event:gopala-and-the-palas|the Palas]], more than a century later."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Bengal he is often remembered as the first king to rule much of the region from a Bengali capital, and the remains of Karnasuvarna are an important archaeological site."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His gold coins, the Rohtasgarh seal mould, land grants of his reign, and the Ganjam grant of 619, which show that he stayed in power long after 606."
+  },
+  {
+   "label": "debated",
+   "text": "The stories of his killing of Rajyavardhana and his treatment of Buddhists come only from enemy writers: Bana, Harsha's grants, Xuanzang and later Buddhist texts."
+  },
+  {
+   "label": "debated",
+   "text": "Some in Bengal link the start of the Bengali calendar, whose years count from 593–94, to his reign; others credit the Mughal emperor Akbar. The question is open."
+  }
+ ],
+ "related": [
+  "harsha",
+  "rajyavardhana",
+  "bhaskaravarman"
+ ],
+ "sources": [
+  {
+   "title": "R. C. Majumdar (ed.), The History of Bengal, Volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=History+of+Bengal+volume+1+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Samuel Beal (translator), Si-Yu-Ki: Buddhist Records of the Western World (Trübner, 1884)",
+   "url": "https://openlibrary.org/search?q=Si-Yu-Ki+Buddhist+Records+of+the+Western+World+Beal",
+   "unverified": true
+  },
+  {
+   "title": "Shashanka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shashanka",
+   "unverified": true
+  }
+ ]
+}

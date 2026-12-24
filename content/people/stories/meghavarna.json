@@ -1,0 +1,77 @@
+{
+ "id": "meghavarna",
+ "name": "Meghavarna",
+ "names": {
+  "hi": "मेघवर्ण",
+  "kn": "ಮೇಘವರ್ಣ",
+  "ta": "மேகவர்ணன்",
+  "te": "మేఘవర్ణుడు",
+  "ml": "മേഘവർണൻ"
+ },
+ "tagline": "King of Anuradhapura in Sri Lanka who sent gifts to Samudragupta for a monastery at Bodh Gaya",
+ "life": "4th century",
+ "regions": [
+  "lanka",
+  "ganga"
+ ],
+ "places": [
+  "anuradhapura",
+  "bodhgaya"
+ ],
+ "summary": "Meghavarna (Sirimeghavanna, Kitsiri Mevan) was a king of Anuradhapura in Sri Lanka in the fourth century. Chinese records say that he sent an embassy with gifts to the Gupta king [[person:samudragupta|Samudragupta]] and asked permission to build a monastery for Sri Lankan pilgrims at Bodh Gaya, where the Buddha attained enlightenment. The monastery was built and was still flourishing three centuries later. Sri Lankan tradition remembers his reign as the time the Buddha's tooth relic came to the island.",
+ "story": [
+  {
+   "heading": "A monastery at Bodh Gaya",
+   "when": "mid-4th century",
+   "text": [
+    "According to a Chinese record of the seventh century, from the envoy Wang Xuance, the king of Sri Lanka, whose name it gives in Chinese as Chi-mi-kia-po-mo, sent jewels and gifts to the Indian king San-meou-to-lo-kiu-to, that is Meghavarna to Samudragupta, and asked leave to build a monastery. Leave was granted. See [[event:samudragupta-campaigns|Samudragupta's campaigns]].",
+    "When the Chinese monk [[person:xuanzang|Xuanzang]] visited around 630, he saw a great monastery of Sri Lankan monks just north of the enclosure of the Bodhi tree, with tall walls, towers and more than a thousand monks, and heard a version of the same story. In the nineteenth century a large mound on that side of the tree was taken to mark its site."
+   ]
+  },
+  {
+   "heading": "Gifts, not tribute",
+   "when": "mid-4th century",
+   "text": [
+    "[[person:harishena|Harishena]]'s praise poem on the Prayagraj pillar lists Simhala, Sri Lanka, among the distant lands that offered Samudragupta service and gifts. Historians read this as the Gupta court's way of describing a friendly exchange between two courts linked by Buddhism, not real submission.",
+    "Sri Lankan chronicles remember Meghavarna for something else. They say that in his reign the Buddha's tooth relic was brought to the island from Kalinga, on India's east coast, and placed in Anuradhapura, where it became a treasure of Sri Lankan kingship."
+   ]
+  }
+ ],
+ "legacy": [
+  "His monastery at Bodh Gaya gave Sri Lankan pilgrims a home at the holiest site of Buddhism for centuries, a sign of the ties that ran between the island and the Ganga plain."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Chinese record naming him and Samudragupta, Xuanzang's description of the monastery, and the Sri Lankan chronicles' account of his reign and the tooth relic, all written down long after."
+  },
+  {
+   "label": "evidence",
+   "text": "Harishena's poem names Simhala among the lands in contact with Samudragupta, but it does not name the king."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates. One reckoning of the chronicle places his reign at about 352–379, which makes him a contemporary of Samudragupta; other reckonings place it some decades earlier."
+  }
+ ],
+ "related": [
+  "samudragupta",
+  "xuanzang",
+  "harishena"
+ ],
+ "sources": [
+  {
+   "title": "Cultural power projection in ancient Lanka (Sunday Observer, Sri Lanka)",
+   "url": "https://archives1.sundayobserver.lk/node/45576"
+  },
+  {
+   "title": "Political history of the early Gupta kings: Meghavarna of Ceylon (The Indian Analyst, inscriptions series)",
+   "url": "https://whatisindia.com/inscriptions/earlyguptakings/politicalhistory31.html"
+  },
+  {
+   "title": "Sirimeghavanna (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sirimeghavanna",
+   "unverified": true
+  }
+ ]
+}

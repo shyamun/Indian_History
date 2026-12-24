@@ -1,0 +1,74 @@
+{
+ "id": "nagasena",
+ "name": "Nagasena",
+ "names": {
+  "hi": "नागसेन",
+  "kn": "ನಾಗಸೇನ",
+  "ta": "நாகசேனர்",
+  "te": "నాగసేనుడు",
+  "ml": "നാഗസേനൻ"
+ },
+ "tagline": "Buddhist monk who answers the Indo-Greek king Menander in the Questions of King Milinda",
+ "life": "c. 2nd century BCE",
+ "regions": [
+  "northwest",
+  "ganga",
+  "himalaya"
+ ],
+ "places": [
+  "sagala",
+  "pataliputra"
+ ],
+ "summary": "Nagasena is the monk who answers King Milinda, the Indo-Greek king Menander, in the Milindapanha, 'The Questions of Milinda'. His chariot simile, which explains the Buddhist teaching that there is no lasting self, is one of the best-known passages in Buddhist literature. Everything we know about him comes from that text and from later tradition, so even whether he was a real person cannot be proved.",
+ "story": [
+  {
+   "heading": "A brahmana boy from the hills",
+   "when": "in tradition",
+   "text": [
+    "The opening of the Milindapanha gives him a life story. It says he was born in a brahmana village called Kajangala at the foot of the Himalaya, the son of a brahmana named Sonuttara, and that he learned the three Vedas quickly as a boy but found them empty. A monk named Rohana, the text says, had come to the family's door for alms for more than seven years before the boy was given to him.",
+    "Nagasena became a novice and was fully ordained at twenty. He spent a rainy season with the elder Assagutta at the Vattaniya hermitage, and was then sent to Pataliputra, where in the Asoka park he learned the Buddha's teaching from the elder Dhammarakkhita and, the text says, became an arhat. The story is told with miracles and an earlier life in heaven, and historians read it as tradition."
+   ]
+  },
+  {
+   "heading": "Questions at Sagala",
+   "when": "c. 150 BCE in tradition",
+   "text": [
+    "In the story, the monks of the Himalaya send Nagasena to answer [[person:menander-i|King Milinda]] of Sagala, a clever debater whom no teacher could satisfy. Nagasena stays at the Sankheyya hermitage near the city, and the king comes to see him. At their first meeting the king asks his name. Nagasena says that 'Nagasena' is only a name, and that no lasting person is found behind it. He then asks how the king came: by chariot. Is the chariot the pole, the axle, the wheels or the frame? None of these alone, the king agrees. 'Chariot' is a name for the parts taken together, and so is 'Nagasena'. Read [[event:menander-of-sagala|the story of Menander]].",
+    "The dialogue goes on to rebirth, karma, memory, nirvana and puzzles in the Buddha's words, and Nagasena answers with everyday comparisons. At the end, the text says, the king became a follower of the Buddha; the Pali version adds that he handed his kingdom to his son and became a monk. No other source supports this ending."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through the Milindapanha, read for centuries in Sri Lanka, Myanmar and Thailand, Nagasena became the model of a teacher who answers hard questions with plain images. In Myanmar the text is counted as part of the Buddhist canon."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything about Nagasena comes from the Milindapanha, preserved in Pali and in an early Chinese version. Its core was probably composed in north India in the 1st century BCE or CE and expanded later. His birth, teachers and journey are told with miracles."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Nagasena was a real monk who met Menander, or a figure created to voice Buddhist teaching in a debate with a famous king, cannot be settled. No inscription or coin names him."
+  }
+ ],
+ "related": [
+  "menander-i",
+  "agathokleia"
+ ],
+ "sources": [
+  {
+   "title": "The Questions of King Milinda, part 1, Book I, trans. T. W. Rhys Davids (Sacred Books of the East, vol. 35)",
+   "url": "https://sacred-texts.com/book/the-questions-of-king-milinda-part-i/book-i"
+  },
+  {
+   "title": "Milinda's Questions, trans. I. B. Horner (Pali Text Society, 1963–1964)",
+   "url": "https://openlibrary.org/search?q=Milinda%27s+Questions+Horner",
+   "unverified": true
+  },
+  {
+   "title": "Nagasena (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nagasena",
+   "unverified": true
+  }
+ ]
+}

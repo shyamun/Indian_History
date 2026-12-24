@@ -1,0 +1,74 @@
+{
+ "id": "apollodorus-of-artemita",
+ "name": "Apollodorus of Artemita",
+ "names": {
+  "hi": "आर्टेमिटा के अपोलोडोरस",
+  "kn": "ಅರ್ಟೆಮಿಟಾದ ಅಪೊಲೊಡೋರಸ್",
+  "ta": "ஆர்ட்டெமிட்டாவின் அப்பொல்லோடோரஸ்",
+  "te": "ఆర్టెమిటాకు చెందిన అపొలొడోరస్",
+  "ml": "ആർട്ടെമിറ്റയിലെ അപ്പോളോഡോറസ്"
+ },
+ "tagline": "Greek historian of Parthia whose lost book is one of the few Greek sources for the Indo-Greek wars in India",
+ "life": "c. 1st century BCE",
+ "regions": [
+  "iran",
+  "centralasia",
+  "northwest"
+ ],
+ "places": [
+  "sagala"
+ ],
+ "summary": "Apollodorus of Artemita was a Greek writer from Artemita, a Greek town east of the Tigris, in today's Iraq, then ruled by the Parthian kings of Iran. He wrote a history of the Parthians, the Parthika, which is lost. A few passages survive because the geographer Strabo quoted them, and they are among the very few Greek reports on the Greek kings who ruled Bactria and northwestern India. Through him we hear that Menander may have led an army beyond the Beas.",
+ "story": [
+  {
+   "heading": "A Greek in the Parthian world",
+   "when": "c. 1st century BCE",
+   "text": [
+    "Almost nothing is known about his life. His name tells us only where he came from: Artemita, one of the towns settled by Greeks after Alexander's conquests, in the lands between the Tigris and the Iranian plateau. By his time these lands belonged to the Parthian kings. He wrote in Greek, and a later writer cites the fourth book of his Parthika, so it was a long work.",
+    "He seems to have lived in the late second or early first century BCE, since he wrote about events of that time, but his exact dates are not known."
+   ]
+  },
+  {
+   "heading": "Reports from Bactria and India",
+   "when": "quoted by Strabo, early 1st century CE",
+   "text": [
+    "Strabo, writing in the early first century CE, used Apollodorus as a source for the far east of the Greek world. From him Strabo took the claim that the Greeks who ruled Bactria grew so strong that they conquered more peoples than Alexander. Some, he says, were conquered by [[person:menander-i|Menander]], if he really crossed the Hypanis (the Beas) towards the east, and some by [[person:demetrius-i|Demetrius]], son of Euthydemus. The Greek kings held not only Patalene, the Indus delta, but also the coast beyond it, which Strabo calls the kingdom of Saraostus and Sigerdis; Saraostus is usually taken to mean Saurashtra.",
+    "Indian sources help to test his report. The Yuga Purana describes Yavanas, that is Greeks, reaching Saketa, Mathura and Pataliputra before quarrelling among themselves and leaving. Historians therefore take Apollodorus seriously, but many think the campaigns east of the Beas were raids rather than lasting rule. Read [[event:menander-of-sagala|the story of Menander]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Without the few lines Strabo copied from him, the Greek side of the Indo-Greek story would rest almost entirely on coins. He is a reminder of how much of India's ancient history survives only at second hand."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only quotations in Strabo's Geography and a brief mention in a later writer. No copy of his own book survives, so we cannot check what he wrote or where he got it from."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates, and how far Menander and Demetrius really went into India."
+  }
+ ],
+ "related": [
+  "menander-i",
+  "demetrius-i"
+ ],
+ "sources": [
+  {
+   "title": "Apollodorus of Artemita (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Apollodorus_of_Artemita",
+   "unverified": true
+  },
+  {
+   "title": "Strabo, Geography, translated by H. L. Jones (Loeb Classical Library), on LacusCurtius",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/home.html",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Narain, The Indo-Greeks (Oxford, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Indo-Greeks+Narain",
+   "unverified": true
+  }
+ ]
+}

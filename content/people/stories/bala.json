@@ -1,0 +1,72 @@
+{
+ "id": "bala",
+ "name": "Bala",
+ "names": {
+  "hi": "बल",
+  "kn": "ಬಲ",
+  "ta": "பாலர்",
+  "te": "బల",
+  "ml": "ബലൻ"
+ },
+ "tagline": "Buddhist monk who set up some of the earliest dated Buddhist images, at Sarnath in Kanishka's third year",
+ "life": "active c. 130 CE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "sarnath",
+  "mathura"
+ ],
+ "summary": "Bala was a Buddhist monk of the Kushan period, known only from the inscriptions on statues he gave. In the third year of the emperor Kanishka he set up a large standing Bodhisattva of red Mathura sandstone at Sarnath, where the Buddha first taught. Similar images given by him are known from Mathura and Shravasti. They are among the earliest dated Buddhist images in India.",
+ "story": [
+  {
+   "heading": "The gift at Sarnath",
+   "when": "year 3 of Kanishka",
+   "text": [
+    "The inscriptions on the image and on the tall stone shaft that held its umbrella name the gift and the giver. Bala calls himself a monk who knows the three baskets of the Buddhist teaching, the Tripitaka. He set up the image at Varanasi, at the place where, the record says, the Buddha used to walk up and down. The record also names the nun Buddhamitra and two Kushan officials, the great satrap Kharapallana and the satrap Vanaspara.",
+    "The statue was carved in the workshops of Mathura and carried a long way down the Ganga. The date is counted in the reign of [[person:kanishka|Kanishka]]; if his first year was about 127 CE, the gift was made about 130. Read [[event:kanishka|the story of Kanishka's reign]]."
+   ]
+  },
+  {
+   "heading": "A Bodhisattva that looks like a Buddha",
+   "when": "2nd century CE",
+   "text": [
+    "The inscription calls the figure a Bodhisattva, yet it is dressed in a monk's robe, not in a prince's jewels, and looks much like a Buddha. Art historians think that in early Mathura the word Bodhisattva was used even for such images. Because Bala's images carry dates, they help to date the early Mathura style, and they show that large Buddhist images were being set up across the Ganga plain soon after Kanishka came to power."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Sarnath image, with its stone umbrella, is still kept at Sarnath, and is one of the fixed points by which historians date early Buddhist art in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Everything we know comes from a few short inscriptions on the images he gave. Nothing is known of his birth, his teachers or his death."
+  },
+  {
+   "label": "debated",
+   "text": "The date of Kanishka's first year, and so the exact year of the gift."
+  }
+ ],
+ "related": [
+  "kanishka",
+  "ashvaghosha"
+ ],
+ "sources": [
+  {
+   "title": "J. Ph. Vogel, \"Epigraphical discoveries at Sarnath\", Epigraphia Indica volume 8 (1905–06)",
+   "url": "https://openlibrary.org/search?q=Epigraphia+Indica+volume+8",
+   "unverified": true
+  },
+  {
+   "title": "John M. Rosenfield, The Dynastic Arts of the Kushans (University of California Press, 1967)",
+   "url": "https://openlibrary.org/search?q=The+Dynastic+Arts+of+the+Kushans+Rosenfield",
+   "unverified": true
+  },
+  {
+   "title": "Sarnath (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sarnath",
+   "unverified": true
+  }
+ ]
+}

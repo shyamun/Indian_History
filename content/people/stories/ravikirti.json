@@ -1,0 +1,80 @@
+{
+ "id": "ravikirti",
+ "name": "Ravikirti",
+ "names": {
+  "hi": "रविकीर्ति",
+  "kn": "ರವಿಕೀರ್ತಿ",
+  "ta": "ரவிகீர்த்தி",
+  "te": "రవికీర్తి",
+  "ml": "രവികീർത്തി"
+ },
+ "tagline": "Jain poet at the court of Pulakeshin II who wrote the Aihole inscription and claimed the fame of Kalidasa",
+ "life": "fl. 634",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "aihole",
+  "badami"
+ ],
+ "summary": "Ravikirti was a Jain poet at the court of the Chalukya king Pulakeshin II. In 634–35 he built a stone temple to a Jina on the Meguti hill at Aihole and carved on its wall a long Sanskrit poem in praise of his king. The poem is our main source for the early Chalukyas, and its last lines, in which Ravikirti claims the fame of Kalidasa and Bharavi, are the earliest dated mention of those two poets. Nothing else is known of his life.",
+ "story": [
+  {
+   "heading": "The poet and his king",
+   "when": "634–35",
+   "text": [
+    "Everything we know about Ravikirti comes from the one inscription he wrote himself. He says that he was a Jain, that he enjoyed the favour of [[person:pulakeshin-ii|Pulakeshin II]], also called Satyashraya, and that he built the stone temple of the Jina on which the poem is carved. The Meguti temple stands on a low hill above Aihole, about thirty kilometres from the Chalukya capital at Badami. It is among the earliest dated temples of stone blocks in the Deccan."
+   ]
+  },
+  {
+   "heading": "What he wrote",
+   "when": "634–35",
+   "text": [
+    "The poem tells the history of the Chalukya family, from Pulakeshin I to the civil war in which Pulakeshin II defeated his uncle [[person:mangalesha|Mangalesha]]. It then lists the king's victories, from the western coast to Vengi in the east and the Pallava capital Kanchipuram. Its best-known verse is a pun on the name of [[person:harsha|Harsha]] of Kannauj, whose harsha, his joy, melted away in fear when his elephants fell.",
+    "Ravikirti dated the poem in two ways: 556 years of the Shaka kings, which is 634–35 CE, and 3,735 years after the Mahabharata war. As a court poem it praises one side only, but it was written within a few years of the events, which makes it very valuable evidence. Read more in [[event:aihole-inscription|the Aihole inscription]]."
+   ]
+  },
+  {
+   "heading": "Kalidasa and Bharavi",
+   "when": "634–35",
+   "text": [
+    "The poem ends with a boast: Ravikirti, it says, is a poet who has attained the fame of Kalidasa and Bharavi. The line is one of the most quoted in Indian literary history. It shows that by 634 both poets were already famous models of Sanskrit verse, and since Kalidasa's own dates are not known, it gives the latest date by which he must have lived."
+   ]
+  }
+ ],
+ "legacy": [
+  "His one surviving poem made the Meguti temple a landmark of Indian history and fixed a date by which Kalidasa was already famous."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Aihole inscription itself, dated 634–35, is the only source. Nothing outside it mentions him; his family, birthplace and any other works are unknown."
+  },
+  {
+   "label": "debated",
+   "text": "How far his account of Pulakeshin's wars can be trusted, since he wrote to praise his patron. Pallava records, for example, remember the war at Kanchipuram as their own victory."
+  }
+ ],
+ "related": [
+  "pulakeshin-ii",
+  "kalidasa",
+  "mangalesha"
+ ],
+ "sources": [
+  {
+   "title": "Aihole inscription of Pulakesin II, ed. F. Kielhorn (Epigraphia Indica VI)",
+   "url": "https://openlibrary.org/search?q=Epigraphia+Indica+volume+VI",
+   "unverified": true
+  },
+  {
+   "title": "Aihole (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/place/Aihole",
+   "unverified": true
+  },
+  {
+   "title": "Durga Prasad Dikshit, Political History of the Chālukyas of Badami (Abhinav, 1980)",
+   "url": "https://openlibrary.org/search?q=Political+History+of+the+Chalukyas+of+Badami+Dikshit",
+   "unverified": true
+  }
+ ]
+}

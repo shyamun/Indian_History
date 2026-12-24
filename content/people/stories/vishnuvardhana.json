@@ -1,0 +1,81 @@
+{
+ "id": "vishnuvardhana",
+ "name": "Vishnuvardhana",
+ "names": {
+  "hi": "विष्णुवर्धन",
+  "kn": "ವಿಷ್ಣುವರ್ಧನ",
+  "ta": "விஷ்ணுவர்த்தனன்",
+  "te": "విష్ణువర్ధనుడు",
+  "ml": "വിഷ്ണുവർധനൻ"
+ },
+ "tagline": "Younger brother of Pulakeshin II who governed the conquered east and founded the Eastern Chalukya line of Vengi",
+ "life": "r. c. 624–641",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "badami",
+  "aihole"
+ ],
+ "summary": "Vishnuvardhana was a younger brother of the Chalukya king Pulakeshin II of Badami. When Pulakeshin conquered the Andhra coast between the Godavari and Krishna rivers, he placed Vishnuvardhana in charge of it. Vishnuvardhana's descendants, the Eastern Chalukyas of Vengi, ruled there for about four hundred years, long after the main line at Badami had ended. Later records call him Kubja Vishnuvardhana, 'the hunchbacked'.",
+ "story": [
+  {
+   "heading": "A prince of Badami",
+   "when": "c. 610–620s",
+   "text": [
+    "He was a son of Kirtivarman I and a brother of [[person:pulakeshin-ii|Pulakeshin II]], who won the throne from their uncle Mangalesha around 610. A copper-plate grant that Vishnuvardhana issued as crown prince (yuvaraja), found at Satara in Maharashtra, shows that he first served his brother in the western Deccan."
+   ]
+  },
+  {
+   "heading": "The conquest of the east",
+   "when": "c. 620s",
+   "text": [
+    "The [[event:aihole-inscription|Aihole inscription]] of 634–35 describes Pulakeshin's campaign in the eastern Deccan. The Kosalas and Kalingas, it says, submitted in fear; he took the fort of Pishtapura, today's Pithapuram on the Andhra coast, and fought a battle at the Kunala lake, usually identified with Kolleru. The poem does not name Vishnuvardhana, but other records show that the conquered lands were given to him."
+   ]
+  },
+  {
+   "heading": "Founder of a line",
+   "when": "c. 624–641",
+   "text": [
+    "Vishnuvardhana governed the east, first from Pishtapura and later from Vengi, near today's Eluru. The year his rule began is usually given as about 624, but it is uncertain. Later copper plates of his family say he ruled for eighteen years and give him the title Vishamasiddhi, often translated as 'successful in difficult places'. Whether he became fully independent of Badami in his own lifetime is not clear.",
+    "His line outlasted the main Chalukya family. The Eastern Chalukyas ruled the Krishna–Godavari delta for about four centuries. In the eleventh century, under their patronage, the poet Nannaya began a Telugu version of the Mahabharata, and the family married into the Cholas: one Eastern Chalukya prince became the Chola king [[person:kulottunga-i|Kulottunga I]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded the longest-lived branch of the Chalukya family, which ruled coastal Andhra for some four hundred years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His Satara grant as crown prince, the Aihole inscription's account of the eastern campaign, and the copper plates of his descendants, which list the kings of the line and the length of each reign."
+  },
+  {
+   "label": "debated",
+   "text": "The year his rule at Vengi began, and when the eastern branch became independent of Badami."
+  }
+ ],
+ "related": [
+  "pulakeshin-ii",
+  "kulottunga-i",
+  "mangalesha"
+ ],
+ "sources": [
+  {
+   "title": "N. Venkataramanayya, The Eastern Cāḷukyas of Vēṅgī (Madras, 1950)",
+   "url": "https://openlibrary.org/search?q=Eastern+Chalukyas+of+Vengi+Venkataramanayya",
+   "unverified": true
+  },
+  {
+   "title": "Chalukya dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Chalukya-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Durga Prasad Dikshit, Political History of the Chālukyas of Badami (Abhinav, 1980)",
+   "url": "https://openlibrary.org/search?q=Political+History+of+the+Chalukyas+of+Badami+Dikshit",
+   "unverified": true
+  }
+ ]
+}

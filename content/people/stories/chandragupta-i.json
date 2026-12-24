@@ -1,0 +1,92 @@
+{
+ "id": "chandragupta-i",
+ "name": "Chandragupta I",
+ "names": {
+  "hi": "चंद्रगुप्त प्रथम",
+  "kn": "ಒಂದನೇ ಚಂದ್ರಗುಪ್ತ",
+  "ta": "முதலாம் சந்திரகுப்தர்",
+  "te": "మొదటి చంద్రగుప్తుడు",
+  "ml": "ചന്ദ്രഗുപ്തൻ ഒന്നാമൻ"
+ },
+ "tagline": "Third king of the Guptas, the first to call himself great king of kings, husband of the Licchavi princess Kumaradevi",
+ "life": "r. c. 319–335",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "pataliputra",
+  "vaishali",
+  "prayagraj"
+ ],
+ "summary": "Chandragupta I turned a small family kingdom of the Ganga plain into the base of an empire. He took the title maharajadhiraja, 'great king of kings', married [[person:kumaradevi|Kumaradevi]], a princess of the old Licchavi clan, and probably ruled Magadha and the lands along the Ganga towards Prayaga. The Gupta era, which begins in 319–320, is usually linked to his reign. No inscription of his own survives; we know him through his son [[person:samudragupta|Samudragupta]] and through gold coins.",
+ "story": [
+  {
+   "heading": "Great king of kings",
+   "when": "c. 319–320",
+   "text": [
+    "He was the son of Maharaja [[person:ghatotkacha|Ghatotkacha]] and grandson of Shri Gupta, both modest local kings. Chandragupta was the first of the family to use the title maharajadhiraja, the title of an overlord above other kings. No record says how his power grew, whether by war, by alliance or both.",
+    "Later Gupta inscriptions are dated in a Gupta era. In the eleventh century the scholar Alberuni wrote that it began 241 years after the Shaka era, which puts its first year in 319–320. Most historians think it counts from Chandragupta's accession or from the day he took his new title, though no Gupta record says so. See [[event:rise-of-the-guptas|the rise of the Guptas]]."
+   ]
+  },
+  {
+   "heading": "The Licchavi marriage",
+   "when": "c. 320",
+   "text": [
+    "He married Kumaradevi, a princess of the Licchavis, the clan that had ruled Vaishali in north Bihar in the time of the Buddha. The marriage clearly mattered: their son called himself 'daughter's son of the Licchavis', and gold coins show Chandragupta and Kumaradevi standing face to face, with the word 'Licchavayah', 'the Licchavis', on the reverse. Historians think the alliance brought prestige and perhaps land or soldiers. Whether he issued these coins himself, or Samudragupta struck them in memory of his parents, is debated."
+   ]
+  },
+  {
+   "heading": "Kingdom and heir",
+   "when": "c. 320–335",
+   "text": [
+    "A verse in several Puranas says that kings of the Gupta line would enjoy the lands along the Ganga: Prayaga, Saketa and Magadha. Many historians take this to describe Chandragupta's kingdom, the middle Ganga plain from around Prayagraj to south Bihar, with Pataliputra probably one of its centres. A Sanskrit play, the Kaumudimahotsava, was once read as the story of how he seized Magadha, but most historians now doubt it refers to him.",
+    "The Allahabad pillar records the end of his reign. Before the assembled court, the old king embraced Samudragupta with tears in his eyes and said, 'You are worthy: protect the earth,' while other princes looked on with downcast faces. Some historians see a disputed succession here, and coins of a king named Kacha add to the puzzle. Samudragupta probably came to the throne between about 335 and 350."
+   ]
+  }
+ ],
+ "legacy": [
+  "Of Chandragupta I himself we know very little: a title, a marriage, a new era and a few coins. His importance lies in what his son and grandson built on the kingdom he left, the [[dynasty:guptas|Gupta]] empire that dominated north India for more than a century."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Allahabad pillar inscription of his son, the king-and-queen gold coins, dated Gupta inscriptions, and Alberuni's statement fixing the Gupta era."
+  },
+  {
+   "label": "tradition",
+   "text": "The Puranic verse on the Gupta lands along the Ganga, written down later."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly what began the Gupta era, how far his kingdom reached, who issued the coins with Kumaradevi, and whether his choice of heir was contested."
+  }
+ ],
+ "related": [
+  "kumaradevi",
+  "samudragupta",
+  "ghatotkacha"
+ ],
+ "sources": [
+  {
+   "title": "Chandragupta I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chandragupta_I",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Upinder+Singh+History+of+Ancient+and+Early+Medieval+India",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and Their Successors, Corpus Inscriptionum Indicarum volume 3 (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  },
+  {
+   "title": "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (1989) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Ashvini+Agrawal+Rise+and+Fall+of+the+Imperial+Guptas",
+   "unverified": true
+  }
+ ]
+}

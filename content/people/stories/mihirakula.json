@@ -1,0 +1,94 @@
+{
+ "id": "mihirakula",
+ "name": "Mihirakula",
+ "names": {
+  "hi": "मिहिरकुल",
+  "kn": "ಮಿಹಿರಕುಲ",
+  "ta": "மிகிரகுலன்",
+  "te": "మిహిరకులుడు",
+  "ml": "മിഹിരകുലൻ"
+ },
+ "tagline": "Huna king who ruled from Sakala, was defeated in central India around 530, and is remembered in Buddhist and Kashmiri tradition as cruel",
+ "life": "r. c. 515–540",
+ "regions": [
+  "northwest",
+  "central",
+  "himalaya"
+ ],
+ "places": [
+  "sagala",
+  "gwalior",
+  "srinagar"
+ ],
+ "summary": "Mihirakula was the son of the Huna king Toramana and ruled after him from about 515, from Sakala (Sialkot) in the Punjab. An inscription shows that his rule was accepted at Gwalior for at least fifteen years. Around 530 he was defeated in central India, by Yashodharman of Mandasor and, according to a later story, by a Gupta king named Baladitya. He then turned to Kashmir and Gandhara. Later Buddhist and Kashmiri writers remembered him as a cruel persecutor, but most of what they tell is tradition.",
+ "story": [
+  {
+   "heading": "Son of Toramana",
+   "when": "c. 515–530",
+   "text": [
+    "Mihirakula followed his father [[person:toramana|Toramana]] around 515. An inscription on the hill at Gwalior, dated in the fifteenth year of his reign, records the building of a temple to the Sun by a man named Matricheta, and names Mihirakula as Toramana's son. His coins carry a bull and his name in Brahmi script, and later Kashmiri tradition says he built a temple to Shiva.",
+    "Two foreign visitors may describe him. Around 520 the Chinese pilgrim Song Yun met a Huna ruler in Gandhara who kept war elephants and was at war with Kashmir. Around 550 the Greek merchant Cosmas wrote of a 'White Hun' king of India called Gollas, with a great army and elephants. Many historians think both mean Mihirakula, but this is not certain."
+   ]
+  },
+  {
+   "heading": "Defeat in central India",
+   "when": "c. 530",
+   "text": [
+    "Victory pillars of [[person:yashodharman|Yashodharman]], king of Dashapura (Mandasor), claim that Mihirakula, whose head had bowed before no one but the god Shiva, paid homage at his feet.",
+    "Xuanzang, who travelled in India a century later, heard another story. Mihirakula wanted to learn the Buddhist teaching, was offended when the monks sent him a servant as teacher, and ordered Buddhism destroyed in his lands. [[person:narasimhagupta-baladitya|Baladitya]], king of Magadha, refused him tribute and withdrew to an island. Mihirakula followed, was captured, and was set free only because Baladitya's mother asked for mercy. Whether he was defeated twice, or the two accounts describe the same events, is debated."
+   ]
+  },
+  {
+   "heading": "Kashmir and the legend",
+   "when": "c. 530–540s",
+   "text": [
+    "In Xuanzang's story, Mihirakula's brother took his throne while he was a captive. He went to Kashmir, killed the king who had given him shelter, and attacked Gandhara, destroying stupas and monasteries. Xuanzang found many Gandhara monasteries empty around 630 and blamed him; archaeologists say the decline was gradual and had several causes.",
+    "In the twelfth century [[person:kalhana|Kalhana]] told in his Rajatarangini how Mihirakula enjoyed the scream of an elephant falling from a mountain pass and had a hundred more pushed over. Kalhana placed him centuries too early, and his stories are legend. After about 540 no inscription mentions Mihirakula. Read more in [[event:toramana-and-mihirakula|Toramana and Mihirakula]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name lived on mainly as a byword for cruelty in Buddhist and Kashmiri tradition, while the inscriptions of his reign show an ordinary king whose subjects built temples to the Sun."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Gwalior inscription of his fifteenth year, his coins, Yashodharman's pillar inscriptions at Mandasor, and the reports of Song Yun (c. 520) and Cosmas (c. 550), if these describe him."
+  },
+  {
+   "label": "tradition",
+   "text": "Xuanzang's story of Mihirakula and Baladitya, heard about a century later, and Kalhana's Rajatarangini, written in the twelfth century."
+  },
+  {
+   "label": "debated",
+   "text": "The dates of his reign, whether he was defeated once or twice, and how far the stories of persecution and cruelty are history rather than later moral tales."
+  }
+ ],
+ "related": [
+  "toramana",
+  "yashodharman",
+  "narasimhagupta-baladitya"
+ ],
+ "sources": [
+  {
+   "title": "Mihirakula (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Mihirakula",
+   "unverified": true
+  },
+  {
+   "title": "Mihirakula (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mihirakula",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The Alkhan: A Hunnic People in South Asia (2020) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Bakker+The+Alkhan+Hunnic+People+South+Asia",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Corpus Inscriptionum Indicarum volume 3: Inscriptions of the Early Gupta Kings and Their Successors (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  }
+ ]
+}

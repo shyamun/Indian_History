@@ -1,0 +1,77 @@
+{
+ "id": "buddhabhadra",
+ "name": "Buddhabhadra",
+ "names": {
+  "hi": "बुद्धभद्र",
+  "kn": "ಬುದ್ಧಭದ್ರ",
+  "ta": "புத்தபத்திரர்",
+  "te": "బుద్ధభద్రుడు",
+  "ml": "ബുദ്ധഭദ്രൻ"
+ },
+ "tagline": "Monk from the Indian northwest who taught meditation in China and translated texts with Faxian",
+ "life": "359–429",
+ "regions": [
+  "northwest",
+  "himalaya",
+  "tibetchina"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Buddhabhadra was a Buddhist monk from the northwest of the Indian world who went to China in the early fifth century and became one of its leading translators. He was known as a master of meditation and of monastic discipline. In Jiankang (Nanjing) he worked with Faxian to translate texts that Faxian had brought from India, and he led the first Chinese translation of the Avatamsaka sutra.",
+ "story": [
+  {
+   "heading": "From the northwest to Kashmir",
+   "when": "359–c. 406",
+   "text": [
+    "Chinese biographies say he belonged to the Shakya clan, the Buddha's own. Modern accounts place his birth at Nagarahara, near today's Jalalabad in Afghanistan, a town that [[person:faxian|Faxian]] visited around 402. He studied meditation under a Kashmiri teacher named Buddhasena. A Chinese monk, Zhiyan, met him there and invited him to China."
+   ]
+  },
+  {
+   "heading": "A difficult welcome",
+   "when": "c. 406–c. 410",
+   "text": [
+    "He reached Chang'an, capital of the Later Qin kingdom, between about 406 and 408. The great translator Kumarajiva was working there, and the two debated in public. Buddhabhadra soon gathered followers as a teacher of meditation, but rivalry between his circle and Kumarajiva's led to his being forced out of Chang'an around 410. He went south to Mount Lu, where the monk Huiyuan asked him to translate texts on meditation."
+   ]
+  },
+  {
+   "heading": "Translator in the south",
+   "when": "later years, to 429",
+   "text": [
+    "He then settled at the Daochang monastery in Jiankang, the southern capital. Faxian, back from India, joined him there, and with their team they translated the Mahasanghika Vinaya, the rules Faxian had found at Pataliputra, and a version of the Mahaparinirvana sutra. Buddhabhadra also led the first Chinese translation of the Avatamsaka sutra, in sixty fascicles. He died in 429. Read [[event:faxian-in-india|Faxian's journey]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Avatamsaka translation was studied by the scholars from whom the Huayan school of Chinese Buddhism later grew, and his meditation teaching shaped practice in China. He was one of many monks from the Indian northwest and Kashmir who carried Indian Buddhist learning to East Asia."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His translations, which survive in the Chinese Buddhist canon, and Faxian's own record of their work together."
+  },
+  {
+   "label": "tradition",
+   "text": "His clan, his studies and the story of his quarrel with Kumarajiva's followers come from early Chinese biographies of eminent monks."
+  },
+  {
+   "label": "debated",
+   "text": "Where exactly he was born, and the exact years of his journey to China."
+  }
+ ],
+ "related": [
+  "faxian",
+  "xuanzang"
+ ],
+ "sources": [
+  {
+   "title": "Buddhabhadra (translator) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Buddhabhadra_(translator)"
+  },
+  {
+   "title": "Robert E. Buswell and Donald S. Lopez, The Princeton Dictionary of Buddhism (2014)",
+   "url": "https://openlibrary.org/search?q=Princeton+Dictionary+of+Buddhism",
+   "unverified": true
+  }
+ ]
+}

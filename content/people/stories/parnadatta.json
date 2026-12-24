@@ -1,0 +1,71 @@
+{
+ "id": "parnadatta",
+ "name": "Parnadatta",
+ "names": {
+  "hi": "पर्णदत्त",
+  "kn": "ಪರ್ಣದತ್ತ",
+  "ta": "பர்ணதத்தர்",
+  "te": "పర్ణదత్తుడు",
+  "ml": "പർണദത്തൻ"
+ },
+ "tagline": "Governor of Saurashtra under the Gupta emperor Skandagupta, known from one inscription at Girnar",
+ "life": "active c. 455–458",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "girnar"
+ ],
+ "summary": "Parnadatta was the governor of Saurashtra, the peninsula of Gujarat, under the Gupta emperor Skandagupta in the 450s. Everything we know about him comes from one inscription, carved on the great rock at Girnar near Junagadh. It says that the emperor thought long before choosing him to guard the western land, and that his son Chakrapalita rebuilt the Sudarshana dam while he was governor.",
+ "story": [
+  {
+   "heading": "Chosen to guard the west",
+   "when": "c. 455",
+   "text": [
+    "Saurashtra had come under Gupta rule about two generations earlier, when [[event:chandragupta-ii-and-the-satraps|Chandragupta II ended the rule of the Western Satraps]]. It was a rich frontier province, with ports on the Arabian Sea.",
+    "The Junagadh inscription says that [[person:skandagupta|Skandagupta]], after thinking over the matter for days and nights, picked Parnadatta out of all his servants as the one best able to protect the land of the Surashtras. It compares the choice to the gods setting Varuna, lord of the waters, to guard the west, after which they could rest easy. Such praise was the usual language of court poets, so it tells us more about how the king wished to be seen than about Parnadatta himself."
+   ]
+  },
+  {
+   "heading": "Father of the city governor",
+   "when": "c. 455–458",
+   "text": [
+    "Parnadatta appointed his son [[person:chakrapalita|Chakrapalita]] to govern the city at the foot of Girnar. When heavy rain burst the dam of the Sudarshana lake in the Gupta year 136 (about 455–456), it was Chakrapalita who had it rebuilt. The later part of the inscription probably named Parnadatta again, but the rock has peeled away there.",
+    "We do not know where Parnadatta came from, how long he governed, or what became of him. Later in the century, Saurashtra passed to the Maitrakas of Valabhi, who set up a kingdom of their own."
+   ]
+  }
+ ],
+ "legacy": [
+  "His appointment is a rare glimpse of how a Gupta emperor chose and trusted the governor of a distant province."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One source only: the Junagadh rock inscription of Skandagupta, dated in the Gupta years 136–138 (about 455–458), on the same boulder as Ashoka's edicts and Rudradaman's inscription. Parts of it are damaged."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the praise is convention. Nothing outside this inscription is known about him."
+  }
+ ],
+ "related": [
+  "skandagupta",
+  "chakrapalita",
+  "suvishakha"
+ ],
+ "sources": [
+  {
+   "title": "J. F. Fleet, The Gupta Inscriptions: introduction to the Junagadh rock inscription of Skandagupta (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/earlyguptakings/theguptainscriptions95.html"
+  },
+  {
+   "title": "J. F. Fleet, The Gupta Inscriptions: Junagadh rock inscription of Skandagupta, the repair and the temple (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/earlyguptakings/theguptainscriptions96.html"
+  },
+  {
+   "title": "J. F. Fleet, Corpus Inscriptionum Indicarum volume 3: Inscriptions of the Early Gupta Kings and Their Successors (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  }
+ ]
+}

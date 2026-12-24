@@ -1,0 +1,70 @@
+{
+ "id": "agathokleia",
+ "name": "Agathokleia",
+ "names": {
+  "hi": "एगाथोक्लिया",
+  "kn": "ಅಗಥೊಕ್ಲಿಯಾ",
+  "ta": "அகதோக்ளியா",
+  "te": "అగాథోక్లియా",
+  "ml": "അഗതോക്ലിയ"
+ },
+ "tagline": "Indo-Greek queen of the 2nd century BCE, one of the first women shown on coins in the subcontinent",
+ "life": "c. 2nd century BCE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "sagala",
+  "taxila"
+ ],
+ "summary": "Agathokleia was a Greek queen in Punjab and Gandhara who issued coins with her own portrait and royal title, an early case of a woman ruling openly in the subcontinent. Her coins always link her with the young king Strato I. Most historians think she was Strato's mother and ruled for him while he was a child, and many think she was the widow of Menander, but no text names her, and neither link is proven.",
+ "story": [
+  {
+   "heading": "A queen on the coins",
+   "when": "after c. 130 BCE",
+   "text": [
+    "Agathokleia is known only from coins. On a small silver coin now in the British Museum, her portrait, a woman with plaited hair, fills one side, with a Greek legend calling her 'Queen Agathokleia, the God-like' (theotropos). The other side shows an armed figure with shield and spear, and a legend in Prakrit, in the Kharoshthi script, naming 'the Great King Strato, the Saviour, the Just'. Like [[person:menander-i|Menander]]'s coins, it speaks to Greek and Indian subjects in their own languages.",
+    "Other coins carry her name together with Strato's, and some bronze pieces show the goddess Athena on one side and Heracles on the other. The scholar E. J. Rapson read the order of their coins as power passing from her to Strato as he grew up. Newer studies have questioned parts of his reconstruction."
+   ]
+  },
+  {
+   "heading": "After Menander",
+   "when": "c. 130–100 BCE",
+   "text": [
+    "After [[event:menander-of-sagala|Menander]] died, around 130 BCE, the Greek lands south of the Hindu Kush split among rival kings. Some bronze coins of Agathokleia and Strato were struck over older coins of Menander, and the later king Heliocles II in turn struck his own coins over hers. These overstrikes help to place her reign between theirs, though exact dates are not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is one of the first women whose portrait and title appear on coins in the subcontinent, a sign that a queen could rule in her own name in the Indo-Greek kingdoms."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her coins, in silver and bronze, with Greek and Kharoshthi legends, always issued together with Strato I, and the overstrikes that link them with Menander and Heliocles II."
+  },
+  {
+   "label": "debated",
+   "text": "Whether she was Strato's mother or his wife, whether she was Menander's widow, and when exactly she ruled. No written source mentions her."
+  }
+ ],
+ "related": [
+  "menander-i",
+  "demetrius-i"
+ ],
+ "sources": [
+  {
+   "title": "Silver tetradrachm issued in the names of Agathocleia and Strato (British Museum, on Google Arts & Culture)",
+   "url": "https://artsandculture.google.com/asset/silver-indian-tetradrachm-issued-in-the-names-of-agathocleia-and-strato/6AHwMEnhCl8BbA"
+  },
+  {
+   "title": "Agathocleia Theotropos (SILVER coin database, Royal Library of Belgium)",
+   "url": "https://silver.kbr.be/Agathocleia_Theotropos_(Indo-Greek_queen,_2nd_century_BC)"
+  },
+  {
+   "title": "Agathokleia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Agathokleia",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "nahapana",
+ "name": "Nahapana",
+ "names": {
+  "hi": "नहपान",
+  "kn": "ನಹಪಾನ",
+  "ta": "நகபானர்",
+  "te": "నహపానుడు",
+  "ml": "നഹപാനൻ"
+ },
+ "tagline": "Shaka ruler of the western coast whose silver coins were restruck by the Satavahana king who defeated him",
+ "life": "early 2nd century CE (dates debated)",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "nashik",
+  "karla"
+ ],
+ "summary": "Nahapana was the best-known king of the Kshaharata family of Shaka Kshatrapas, who held the coast of western India and the northern Deccan. He is known from his silver coins and from the cave inscriptions of his son-in-law Ushavadata at Nashik and Karla, which record great gifts to Brahmins and Buddhist monks. The Satavahana king Gautamiputra Satakarni defeated him and restruck thousands of his coins. When he ruled is debated.",
+ "story": [
+  {
+   "heading": "The Kshaharata king",
+   "when": "years 41–46 of an unnamed era",
+   "text": [
+    "Nahapana was one of the [[dynasty:shakas|Shakas]], and used the titles raja, kshatrapa and, later, mahakshatrapa. His silver coins show his portrait with legends in Greek letters and in Indian scripts, a style taken from the Indo-Greek kings. Records of his time are dated in years 41 to 46 of an era they do not name; one, at Junnar, names his minister Ayama in year 46. If the era is the one later called Shaka, he ruled around 119 to 124 CE; if not, he may be earlier.",
+    "A Greek sailors' guide, the Periplus of the Erythraean Sea, names a king 'Nambanus' on the coast around Barygaza (Bharuch). Many historians think this is Nahapana."
+   ]
+  },
+  {
+   "heading": "Ushavadata's gifts",
+   "when": "early 2nd century CE",
+   "text": [
+    "Much of what we know comes from his son-in-law Ushavadata (Rishabhadatta), who married Nahapana's daughter Dakshamitra. His inscriptions at Nashik say that he gave three hundred thousand cows and villages to gods and Brahmins, built rest houses and wells, and set up ferries across rivers of the coast. At Nashik he gave a cave to Buddhist monks and left money with weavers' guilds so that the interest would pay for their robes. At Karla he gave a village to the monks. He also says that, on Nahapana's orders, he led troops to rescue a people besieged by the Malayas.",
+    "These records show a Shaka family giving to Brahmins and Buddhists alike, and a busy world of guilds, money and trade on the routes between the Deccan and the ports."
+   ]
+  },
+  {
+   "heading": "Defeat",
+   "when": "early 2nd century CE",
+   "text": [
+    "[[person:gautamiputra-satakarni|Gautamiputra Satakarni]] attacked and, in his mother's words, uprooted the Kshaharata family. In 1906 a hoard of thousands of Nahapana's silver coins was found at Jogalthembi near Nashik; many had been struck again with Gautamiputra's name and symbols. Gautamiputra also granted to the Nashik monks a field that had once belonged to Ushavadata. Read [[event:shaka-era|the story of the Shaka era]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His coins and his son-in-law's cave records are the best evidence for Shaka rule on the Deccan coast, and his dates are one of the key puzzles in fixing the chronology of the Satavahanas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins and the Jogalthembi hoard, Ushavadata's inscriptions at Nashik and Karla, Ayama's inscription at Junnar, and Gautami Balashri's inscription at Nashik."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the years 41 to 46 are Shaka years, and whether the Periplus's Nambanus is Nahapana. If both are true, the dates do not easily fit together."
+  }
+ ],
+ "related": [
+  "gautamiputra-satakarni",
+  "gautami-balashri",
+  "chashtana"
+ ],
+ "sources": [
+  {
+   "title": "Nahapana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nahapana",
+   "unverified": true
+  },
+  {
+   "title": "E. Senart, \"The inscriptions in the caves at Nasik\", Epigraphia Indica volume 8 (1905–06)",
+   "url": "https://openlibrary.org/search?q=Epigraphia+Indica+volume+8",
+   "unverified": true
+  },
+  {
+   "title": "E. J. Rapson, Catalogue of the Coins of the Andhra Dynasty, the Western Kshatrapas, the Traikutaka Dynasty and the \"Bodhi\" Dynasty (British Museum, 1908)",
+   "url": "https://openlibrary.org/search?q=Catalogue+of+the+coins+of+the+Andhra+dynasty+Rapson",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "paranjoti",
+ "name": "Paranjoti (Siruttondar)",
+ "names": {
+  "hi": "परंजोति (शिरुत्तोंडर)",
+  "kn": "ಪರಂಜೋತಿ (ಸಿರುತ್ತೊಂಡರ್)",
+  "ta": "பரஞ்சோதி (சிறுத்தொண்டர்)",
+  "te": "పరంజోతి (శిరుత్తొండర్)",
+  "ml": "പരഞ്ജോതി (സിറുത്തൊണ്ടർ)"
+ },
+ "tagline": "Pallava general who, in Tamil Shaiva tradition, destroyed Vatapi and became the saint Siruttondar",
+ "life": "7th century",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "kanchipuram",
+  "badami"
+ ],
+ "summary": "Paranjoti is remembered in Tamil tradition as the general who led the Pallava army that captured Vatapi (Badami), the Chalukya capital, around 642. The same tradition says that he then left the king's service and lived as a humble devotee of Shiva, Siruttondar, one of the sixty-three Nayanar saints. Almost everything told about him comes from the Periya Puranam, written about five hundred years later. No inscription of his own time names him.",
+ "story": [
+  {
+   "heading": "The general",
+   "when": "c. 642 (tradition)",
+   "text": [
+    "The capture of Vatapi is well recorded. Pallava copper plates say that [[person:narasimhavarman-i|Narasimhavarman I]] defeated the Chalukya king [[person:pulakeshin-ii|Pulakeshin II]] near Kanchipuram and then destroyed Vatapi, and a short Pallava inscription was cut on a rock at Badami itself. Read [[event:pallavas-take-badami|the Pallavas take Badami]]. These records speak of the king. They do not name his commanders.",
+    "The name of the general comes from the Periya Puranam, the lives of the Shaiva saints written by Sekkizhar in the twelfth century. It says that Paranjoti came from Tiruchengattankudi in the Kaveri country, was learned in medicine and skilled in arms, and rose to command the Pallava army. He marched north, destroyed Vatapi and came back with heaps of treasure, elephants and horses."
+   ]
+  },
+  {
+   "heading": "The humble servant",
+   "when": "7th century (tradition)",
+   "text": [
+    "In Sekkizhar's telling, the king then learned that his general was a devoted worshipper of Shiva, and was troubled that he had sent such a man to war. He released Paranjoti with rich gifts. Paranjoti went home to Tiruchengattankudi, married, and spent his life serving the devotees of Shiva, so humbly that he was called Siruttondar, 'the little servant'.",
+    "The best-known story about him is a legend of a test of faith. Shiva comes to his house disguised as a fierce ascetic and makes a terrible demand concerning Siruttondar's only son; the parents obey, and Shiva restores the child to life and blesses the family. The story is still told at the temple of Tiruchengattankudi.",
+    "A popular tradition adds that Paranjoti brought an image of Ganesha back from Vatapi and set it up at Tiruchengattankudi, and links the name Vatapi Ganapati, known from a famous Carnatic song by Muthuswami Dikshitar, with this story."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Tamil memory he joins two stories, the Pallava triumph over Badami and the devotion of the Shaiva saints, and he is still worshipped as one of the sixty-three Nayanars."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Pallava inscriptions and copper plates record the capture of Vatapi under Narasimhavarman I, but none of them names Paranjoti."
+  },
+  {
+   "label": "tradition",
+   "text": "A devotee called Siruttondar of Tiruchengattankudi is named in the early Tamil Shaiva hymns. His identity as the Pallava general, his life and the legend of his son come from Sekkizhar's Periya Puranam of the twelfth century."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the saint and the general were really the same man, and whether the Vatapi Ganapati image story has any basis, cannot be checked against records of the time."
+  }
+ ],
+ "related": [
+  "narasimhavarman-i",
+  "pulakeshin-ii",
+  "vikramaditya-i"
+ ],
+ "sources": [
+  {
+   "title": "Siruthondar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Siruthondar",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Sekkizhar, Periya Puranam, translated by T. N. Ramachandran (Tamil University, Thanjavur)",
+   "url": "https://openlibrary.org/search?q=Periya+Puranam+Sekkizhar",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "rajyashri",
+ "name": "Rajyashri",
+ "names": {
+  "hi": "राज्यश्री",
+  "kn": "ರಾಜ್ಯಶ್ರೀ",
+  "ta": "ராஜ்யஸ்ரீ",
+  "te": "రాజ్యశ్రీ",
+  "ml": "രാജ്യശ്രീ"
+ },
+ "tagline": "Princess of Thanesar and queen of Kannauj, Harsha's sister, whose capture set off the war that made him king",
+ "life": "fl. c. 605–643",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "thanesar",
+  "kannauj"
+ ],
+ "summary": "Rajyashri was the daughter of King Prabhakaravardhana of Thanesar and the sister of Rajyavardhana and Harsha. She was married to Grahavarman, the Maukhari king of Kannauj. In 605–606 her husband was killed and she was imprisoned; she escaped into the Vindhya forests, where, the court poet Bana says, Harsha found her as she was about to throw herself into a fire. She stayed at her brother's side, and Xuanzang's biography shows her listening to Buddhist debate at his court decades later.",
+ "story": [
+  {
+   "heading": "A royal marriage",
+   "when": "c. 600–605",
+   "text": [
+    "Rajyashri was the youngest child of [[person:prabhakaravardhana|Prabhakaravardhana]] and Queen Yashomati. Nearly all we know of her early life comes from the Harshacharita, a life of Harsha written by his court poet [[person:banabhatta|Banabhatta]]. Bana describes her wedding to Grahavarman of Kannauj at length.",
+    "The marriage joined the two strongest families of the western Ganga plain. It also made them a target. The kings of Malava and Gauda, rivals of the Maukharis, seem to have worked together against them."
+   ]
+  },
+  {
+   "heading": "Prison and flight",
+   "when": "605–606",
+   "text": [
+    "Soon after her father's death, the king of Malava attacked Kannauj, killed Grahavarman and threw Rajyashri into prison, in iron fetters, Bana says. Her elder brother [[person:rajyavardhana|Rajyavardhana]] marched to free her and defeated the Malava army, but was then killed by Shashanka of Gauda.",
+    "In the confusion Rajyashri escaped and fled into the forests of the Vindhya hills. [[person:harsha|Harsha]] left his army and searched for her himself. With the help of forest chiefs and a Buddhist monk named Divakaramitra, he found her, Bana says, at the very moment she was about to throw herself into a fire. Here Bana's book ends, and the scene cannot be checked against any other source. Read more in [[event:harsha-comes-to-power|Harsha comes to power]]."
+   ]
+  },
+  {
+   "heading": "At her brother's court",
+   "when": "606–643",
+   "text": [
+    "Rajyashri remained close to Harsha. Some historians think he first governed Kannauj on her behalf, as the widow of its last Maukhari king; others think this goes beyond the evidence.",
+    "Almost forty years later she appears once more. The biography of the Chinese pilgrim Xuanzang says that she was learned in the teaching of a Buddhist school, the Sammitiya, and that she sat behind Harsha to listen when Xuanzang set out his views at the king's court, around 643. Nothing is recorded of her later life or her death."
+   ]
+  }
+ ],
+ "legacy": [
+  "Bana's account of her rescue became one of the best-known scenes of early Indian history, and she is one of the few women of her time whose life can be followed at all."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Bana's Harshacharita, written at Harsha's court to praise him, is the only source for her marriage, capture and escape. Xuanzang's biography mentions her at Harsha's court around 643."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Harsha first ruled Kannauj in her name, and how much of Bana's dramatic rescue is literary invention."
+  }
+ ],
+ "related": [
+  "harsha",
+  "rajyavardhana",
+  "banabhatta"
+ ],
+ "sources": [
+  {
+   "title": "E. B. Cowell and F. W. Thomas (translators), The Harsa-carita of Bana (Royal Asiatic Society, 1897)",
+   "url": "https://openlibrary.org/search?q=Harsa-carita+of+Bana+Cowell+Thomas",
+   "unverified": true
+  },
+  {
+   "title": "D. Devahuti, Harsha: A Political Study (Oxford, 1970)",
+   "url": "https://openlibrary.org/search?q=Harsha+A+Political+Study+Devahuti",
+   "unverified": true
+  },
+  {
+   "title": "Harsha (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Harsha",
+   "unverified": true
+  }
+ ]
+}
