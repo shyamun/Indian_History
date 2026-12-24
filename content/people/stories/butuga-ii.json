@@ -1,0 +1,82 @@
+{
+ "id": "butuga-ii",
+ "name": "Butuga II",
+ "names": {
+  "hi": "बूतुग द्वितीय",
+  "kn": "ಎರಡನೇ ಬೂತುಗ",
+  "ta": "இரண்டாம் பூதுகன்",
+  "te": "రెండవ బూతుగుడు",
+  "ml": "ബൂതുഗൻ രണ്ടാമൻ"
+ },
+ "tagline": "Western Ganga king of southern Karnataka who took his throne with Rashtrakuta help and killed the Chola crown prince at Takkolam",
+ "life": "died c. 961",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "banavasi",
+  "manyakheta",
+  "kanchipuram"
+ ],
+ "summary": "Butuga II ruled Gangavadi, the southern part of today's Karnataka, in the middle of the tenth century. He was a younger son of the Western Ganga house who won the throne from his elder brother with the help of the Rashtrakutas, and he married into their royal family. In 949 he fought beside the Rashtrakuta king Krishna III at Takkolam, where an inscription says he killed the Chola crown prince. Most of what we know about him comes from a few inscriptions.",
+ "story": [
+  {
+   "heading": "A throne won with help",
+   "when": "c. 938",
+   "text": [
+    "The Western Gangas and the Rashtrakutas had often been enemies. Butuga, a younger prince, chose to work with them instead. Inscriptions say that he married Revakanimmadi, a daughter of the Rashtrakuta king Amoghavarsha III, so that [[person:krishna-iii|Krishna III]] became his brother-in-law. With Rashtrakuta support he overthrew his elder brother, Rachamalla III, around 938, and ruled [[dynasty:kadambas-and-gangas|the Ganga kingdom]] as the Rashtrakutas' leading ally."
+   ]
+  },
+  {
+   "heading": "Takkolam",
+   "when": "949",
+   "text": [
+    "In the late 940s Krishna III marched south-east into the Chola lands, and Butuga's Ganga troops went with him. At [[event:battle-of-takkolam|Takkolam]], near today's Arakkonam, the two armies met a Chola force led by the crown prince [[person:rajaditya|Rajaditya]]. A stone inscription found at Atakur, in Mandya district, dated 949–950, says that Butuga shot Rajaditya while the prince sat on his war elephant, and so won the battle for Krishna. Chola records agree that Rajaditya died on the elephant's back.",
+    "As a reward, the inscription says, Krishna gave Butuga the region of Banavasi and other lands. Butuga in turn rewarded his own follower [[person:manalera|Manalera]] with land. For about twenty years after the battle the Rashtrakutas held the country around Kanchipuram."
+   ]
+  },
+  {
+   "heading": "Patron and scholar",
+   "when": "c. 938–961",
+   "text": [
+    "Ganga records describe Butuga as a follower of the Jain faith who supported Jain temples. They also praise him as a learned man: one says he defeated a Buddhist in debate, another calls him a poet. Such praise is the usual language of royal inscriptions and cannot be checked. He seems to have died around 961, and his son Marasimha II kept the alliance with the Rashtrakutas."
+   ]
+  }
+ ],
+ "legacy": [
+  "His alliance with the Rashtrakutas made the Western Gangas, for a generation, a power whose troops decided battles far from home."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Atakur inscription in Old Kannada, dated 949–950, which tells of Takkolam and its rewards, and other Ganga and Rashtrakuta inscriptions and copper plates."
+  },
+  {
+   "label": "debated",
+   "text": "The record is thin. The exact years of his reign, and how his brother lost the throne, are known only in outline, and the praise of his learning comes from his own family's records."
+  }
+ ],
+ "related": [
+  "krishna-iii",
+  "rajaditya",
+  "manalera"
+ ],
+ "sources": [
+  {
+   "title": "R. Narasimhachar and J. F. Fleet, 'The Ganga Prince Butuga II', Journal of the Royal Asiatic Society (1909)",
+   "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/ganga-prince-butuga-ii/D0D9B958BF5B191F074B8366433AB8C7",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (library search, Open Library)",
+   "url": "https://openlibrary.org/search?q=Nilakanta+Sastri+A+History+of+South+India",
+   "unverified": true
+  },
+  {
+   "title": "Butuga II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Butuga_II",
+   "unverified": true
+  }
+ ]
+}

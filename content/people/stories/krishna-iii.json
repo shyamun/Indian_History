@@ -1,0 +1,88 @@
+{
+ "id": "krishna-iii",
+ "name": "Krishna III",
+ "names": {
+  "hi": "कृष्ण तृतीय",
+  "kn": "ಮೂರನೇ ಕೃಷ್ಣ",
+  "ta": "மூன்றாம் கிருஷ்ணன்",
+  "te": "మూడవ కృష్ణుడు",
+  "ml": "കൃഷ്ണൻ മൂന്നാമൻ"
+ },
+ "tagline": "Last great Rashtrakuta king, who defeated the Cholas at Takkolam and held the land around Kanchipuram",
+ "life": "r. c. 939–967",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "manyakheta",
+  "kanchipuram",
+  "banavasi"
+ ],
+ "summary": "Krishna III, also called Kannara, became Rashtrakuta king around 939, after years of disputed successions, and set out to restore his family's power. With his brother-in-law Butuga II, whom he helped to the Ganga throne, he defeated the Cholas at Takkolam in 949 and held the country around Kanchipuram for nearly twenty years. He was a patron of Kannada and Jain writers. Within a few years of his death, his dynasty fell.",
+ "story": [
+  {
+   "heading": "Restoring the kingdom",
+   "when": "c. 939–949",
+   "text": [
+    "In the 930s the [[dynasty:rashtrakutas|Rashtrakuta]] kingdom of Manyakheta, the strongest power of the Deccan since the 750s, had gone through quarrels over the throne. Krishna, who became king around 939, was an energetic soldier. To the south, in Gangavadi, he backed his brother-in-law [[person:butuga-ii|Butuga II]], who took the Western Ganga throne from his own brother with Rashtrakuta help. Butuga became his closest ally.",
+    "No source says why he then turned on the Cholas. Historians suggest the wealth of their lands, old quarrels, the safety of his Ganga ally's border, or plain ambition."
+   ]
+  },
+  {
+   "heading": "Takkolam and after",
+   "when": "949–c. 967",
+   "text": [
+    "In 949 his army and Butuga's met the Chola army of the crown prince [[person:rajaditya|Rajaditya]] at [[event:battle-of-takkolam|Takkolam]], near today's Arakkonam. Rajaditya was killed on his elephant and the Cholas broke. Krishna rewarded Butuga with Banavasi and other lands.",
+    "He then occupied Tondaimandalam, the land around Kanchipuram. Tamil inscriptions dated in his reign-years are found across it, and in them he is called 'Kannara who took Kanchi and Thanjavur'. The first claim is borne out by his inscriptions; most historians doubt the second. His Karhad copper plates of 959 were issued from his camp at Melpadi, in the north of today's Tamil Nadu. His court said that he set up a pillar of victory at Rameshvaram; whether he marched so far is uncertain."
+   ]
+  },
+  {
+   "heading": "Poets and the fall",
+   "when": "940s–973",
+   "text": [
+    "Krishna gave the Kannada Jain poet Ponna, author of the Shantipurana, the title Ubhayakavichakravarti, 'emperor among poets in two languages'. The Apabhramsha poet Pushpadanta wrote at Manyakheta under the patronage of his minister Bharata.",
+    "He died around 967. Five years later, in 972, the Paramara king Siyaka of Malwa sacked Manyakheta, and in 973 [[person:tailapa-ii|Tailapa II]] overthrew the last Rashtrakuta king. The Cholas moved back into Tondaimandalam."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave the Rashtrakutas their last great victories, but the kingdom he restored lasted only a few years after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Atakur inscription of 949–950, his Karhad plates of 959, and Tamil inscriptions dated in his reign across the Kanchipuram region."
+  },
+  {
+   "label": "tradition",
+   "text": "His court's claim to a pillar of victory at Rameshvaram, and the boasts of his title."
+  },
+  {
+   "label": "debated",
+   "text": "Why he invaded, and whether he ever held Thanjavur or reached Rameshvaram."
+  }
+ ],
+ "related": [
+  "butuga-ii",
+  "rajaditya",
+  "tailapa-ii"
+ ],
+ "sources": [
+  {
+   "title": "A. S. Altekar, The Rashtrakutas and Their Times (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Altekar+Rashtrakutas+and+their+times",
+   "unverified": true
+  },
+  {
+   "title": "Rashtrakuta dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Rashtrakuta-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Krishna III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Krishna_III",
+   "unverified": true
+  }
+ ]
+}

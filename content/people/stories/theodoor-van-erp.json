@@ -1,0 +1,77 @@
+{
+ "id": "theodoor-van-erp",
+ "name": "Theodoor van Erp",
+ "names": {
+  "hi": "थियोडोर वान एर्प",
+  "kn": "ಥಿಯೋಡೋರ್ ವ್ಯಾನ್ ಎರ್ಪ್",
+  "ta": "தியோடோர் வான் எர்ப்",
+  "te": "థియోడోర్ వాన్ ఎర్ప్",
+  "ml": "തിയോഡോർ വാൻ എർപ്"
+ },
+ "tagline": "Dutch army engineer who led the first large restoration of Borobudur in Java, 1907–1911",
+ "life": "1874–1958",
+ "regions": [
+  "seasia"
+ ],
+ "places": [
+  "nalanda"
+ ],
+ "summary": "Theodoor van Erp was an engineer in the Dutch colonial army who led the first large restoration of Borobudur, the great Buddhist monument of Central Java, between 1907 and 1911. Borobudur was built around 800 by the Shailendra kings, who had close ties with the Buddhist monasteries of Bengal and Bihar. Van Erp rebuilt its round upper terraces and stupas and made the monument safe to visit, and later wrote its architectural description.",
+ "story": [
+  {
+   "heading": "Soldier and engineer",
+   "when": "1874–1906",
+   "text": [
+    "He was born on 26 March 1874 on the island of Ambon, the son of an officer of the colonial army, and was sent to the Netherlands as a small child. He trained at the Royal Military Academy and in 1896 went to the Dutch East Indies as a lieutenant of engineers. He served in the Aceh war and was later posted to Magelang in Central Java, near Borobudur. In 1900 he became one of the three members of a commission formed to study the monument, and in 1902–1903 he also worked on temples at Prambanan."
+   ]
+  },
+  {
+   "heading": "Borobudur",
+   "when": "1907–1911",
+   "text": [
+    "[[event:borobudur|Borobudur]] had been cleared in the nineteenth century, but its upper levels were collapsing. Van Erp's restoration, in two phases from 1907 to 1911, rebuilt the round terraces and their stupas. He found stones thought to belong to the spire on the main stupa and set them up, but because the reconstruction was doubtful they were taken down; they are now in a museum at the site. His work saved the upper levels, but water seeping through the hill went on weakening the structure, which led to the much larger restoration of 1975–1982.",
+    "The monument he repaired is one of the clearest signs of the links between Java and India. It was built by the Shailendra kings, probably finished under [[person:samaratunga|Samaratunga]], and the same family produced [[person:balaputradeva|Balaputradeva]], who built a monastery at Nalanda."
+   ]
+  },
+  {
+   "heading": "Later life",
+   "when": "1911–1958",
+   "text": [
+    "He commanded the fortress town of Hellevoetsluis in the Netherlands during the First World War and then retired, to write up his work in Java. With the archaeologist N. J. Krom he published a large description of Borobudur, his part on its architecture appearing in 1931. In March 1945 a mistaken British air raid on The Hague destroyed his house and most of his papers and photographs. In 1951 the University of Amsterdam gave him an honorary doctorate. He died in 1958."
+   ]
+  }
+ ],
+ "legacy": [
+  "His records were the starting point for the restoration by Indonesia and UNESCO in the 1970s, and the monument he saved is now a World Heritage Site."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His architectural description of Borobudur, written with N. J. Krom, the reports of the Dutch archaeological service, and an account of his life by his grandson published by Indonesia's Borobudur Conservation Office in 2011."
+  },
+  {
+   "label": "debated",
+   "text": "How faithful some of his reconstructions were, above all the spire of the main stupa, which was taken down again."
+  }
+ ],
+ "related": [
+  "samaratunga",
+  "balaputradeva",
+  "kumaraghosha"
+ ],
+ "sources": [
+  {
+   "title": "Kisah Theo van Erp (detik.com, in Indonesian)",
+   "url": "https://www.detik.com/jateng/budaya/d-6161743/kisah-theo-van-erp-rumah-hancur-dibom-usai-restorasi-borobudur"
+  },
+  {
+   "title": "UI archaeology professor weighs in on Borobudur's chattra restoration (The Jakarta Post, 2018)",
+   "url": "https://www.thejakartapost.com/travel/2018/01/19/ui-archaeology-professor-weighs-in-on-borobudurs-chattra-restoration"
+  },
+  {
+   "title": "Borobudur Temple Compounds (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/592",
+   "unverified": true
+  }
+ ]
+}

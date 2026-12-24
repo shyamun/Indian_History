@@ -1,0 +1,87 @@
+{
+ "id": "dantidurga",
+ "name": "Dantidurga",
+ "names": {
+  "hi": "दंतिदुर्ग",
+  "kn": "ದಂತಿದುರ್ಗ",
+  "ta": "தந்திதுர்க்கர்",
+  "te": "దంతిదుర్గుడు",
+  "ml": "ദന്തിദുർഗൻ"
+ },
+ "tagline": "Rashtrakuta chief who overthrew his Chalukya overlords around 753 and founded one of the great Deccan dynasties",
+ "life": "died c. 756",
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "places": [
+  "ellora",
+  "ujjain",
+  "kolhapur"
+ ],
+ "summary": "Dantidurga was a chief of the Rashtrakuta family who served the Chalukyas of Badami and then replaced them. A copper-plate grant of 753 records that he defeated the Chalukya army with a small force, and he took the full titles of an emperor. He campaigned in Malwa and Gujarat, made a marriage alliance with the Pallavas of Kanchi, and left an inscription at Ellora. He died around 756 without a son, and his uncle completed the conquest he had begun.",
+ "story": [
+  {
+   "heading": "A chief of the Chalukyas",
+   "when": "c. 735–750",
+   "text": [
+    "The [[dynasty:rashtrakutas|Rashtrakutas]] were one of many families of officials and chiefs who held land under the Chalukya kings. Dantidurga's family seems to have been based in the northern Deccan, in today's Maharashtra; his father Indra and grandfather Govinda are named in later grants, but little else is known of them. Some historians think Dantidurga fought for the Chalukya king [[person:vikramaditya-ii|Vikramaditya II]] against the Pallavas or against Arab raiders in Gujarat.",
+    "During the 740s he built up his own power. Rashtrakuta records say he defeated kings in Malwa, Kosala, Kalinga and Lata, southern Gujarat. Not all of these need mean lasting conquest. An inscription in the Dashavatara cave (Cave 15) at Ellora, carved in his time, records his visit and lists his achievements."
+   ]
+  },
+  {
+   "heading": "Ujjain and Samangad",
+   "when": "c. 750–753",
+   "text": [
+    "The Sanjan plates of 871, written more than a century later, say that he performed the hiranyagarbha ceremony at Ujjain, passing through a golden vessel to be reborn as a king, with the king of the Gurjaras and others as his doorkeepers. This may be exaggerated, but a ceremony in the great city of Malwa would have announced him as a king of the first rank.",
+    "His own Samangad grant, found in Kolhapur district and dated 753, says that with a small force he defeated the army of Karnataka, the Chalukya army that had beaten the kings of the south and Shri Harsha. Where this happened is not recorded. The Chalukya king [[person:kirtivarman-ii|Kirtivarman II]] was not killed, but Dantidurga now ruled the northern part of his kingdom as an independent king. Read [[event:rise-of-the-rashtrakutas|the rise of the Rashtrakutas]]."
+   ]
+  },
+  {
+   "heading": "Alliance and death",
+   "when": "c. 753–756",
+   "text": [
+    "He also led an army towards Kanchipuram, and the result seems to have been an agreement. Inscriptions suggest that the Pallava king Nandivarman II married a Rashtrakuta princess named Reva, often said to be Dantidurga's daughter. Dantidurga died around 756, apparently without a son. His uncle [[person:krishna-i|Krishna I]] became king and finished off the Chalukya kingdom."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began Rashtrakuta rule, which lasted more than two hundred years, and his link with Ellora was the start of the dynasty's work there; some scholars think the Kailasa temple was first planned in his time."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His Samangad copper-plate grant of 753 and his inscription in the Dashavatara cave at Ellora, together with the family history in later Rashtrakuta grants."
+  },
+  {
+   "label": "tradition",
+   "text": "The claim in the Sanjan plates of 871 that he performed the hiranyagarbha at Ujjain with rival kings as doorkeepers."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign, how real his conquests outside the Deccan were, and whether Reva was his daughter."
+  }
+ ],
+ "related": [
+  "krishna-i",
+  "kirtivarman-ii",
+  "vikramaditya-ii"
+ ],
+ "sources": [
+  {
+   "title": "Rashtrakuta dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Rashtrakuta-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "A. S. Altekar, The Rashtrakutas and Their Times (1934)",
+   "url": "https://openlibrary.org/search?q=Rashtrakutas+and+their+times+Altekar",
+   "unverified": true
+  },
+  {
+   "title": "Dantidurga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dantidurga",
+   "unverified": true
+  }
+ ]
+}

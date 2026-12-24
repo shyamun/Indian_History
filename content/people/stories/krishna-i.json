@@ -1,0 +1,81 @@
+{
+ "id": "krishna-i",
+ "name": "Krishna I",
+ "names": {
+  "hi": "कृष्ण प्रथम",
+  "kn": "ಒಂದನೇ ಕೃಷ್ಣ",
+  "ta": "முதலாம் கிருஷ்ணன்",
+  "te": "మొదటి కృష్ణుడు",
+  "ml": "കൃഷ്ണൻ ഒന്നാമൻ"
+ },
+ "tagline": "Rashtrakuta king who finished off the Chalukyas of Badami and is named as the maker of the Kailasa temple at Ellora",
+ "life": "died c. 774",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "ellora",
+  "badami"
+ ],
+ "summary": "Krishna I was the uncle of Dantidurga and became Rashtrakuta king when his nephew died around 756. He defeated the last Chalukya king of Badami, fought the Gangas of southern Karnataka and the Eastern Chalukyas of Vengi, and made the Rashtrakutas masters of the western Deccan. A grant of 812 credits him with a Shiva temple at Ellora so wonderful that the gods wondered who had made it, and most historians take this to be the Kailasa temple.",
+ "story": [
+  {
+   "heading": "The uncle who took over",
+   "when": "c. 756–760",
+   "text": [
+    "[[person:dantidurga|Dantidurga]] died around 756, apparently without a son, and his uncle Krishna became king. A grant of 812 hints that he first had to deal with another claimant, perhaps a member of the family. He then defeated [[person:kirtivarman-ii|Kirtivarman II]] in a final campaign, around 757–760, and the Chalukyas of Badami disappear as rulers. Most of their chiefs and officials transferred their loyalty to the new king."
+   ]
+  },
+  {
+   "heading": "Wars south and east",
+   "when": "c. 760s–774",
+   "text": [
+    "Krishna fought the Western Gangas of southern Karnataka, defeated their king Shripurusha and took part of their country. He sent his son Govinda against the Eastern Chalukyas of Vengi in today's Andhra. Records also say he defeated the Shilaharas of the southern Konkan. His titles included Akalavarsha and Shubhatunga.",
+    "He died around 774. His elder son Govinda II succeeded him and was soon replaced by his younger son Dhruva, whose son was [[person:govinda-iii|Govinda III]]."
+   ]
+  },
+  {
+   "heading": "The temple at Elapura",
+   "when": "c. 760s–780s",
+   "text": [
+    "A copper plate issued in 812 by [[person:karkaraja|Karkaraja]], a member of the family who governed Gujarat, says that Krishna had a temple of Shiva made on the hill at Elapura, the old name of Ellora. The gods passing overhead were amazed, the verse says, and even its architect asked how he had made it. Most historians accept that this is the [[event:kailasa-temple-ellora|Kailasa temple]], cut from a single mass of rock. It has no inscription of its own naming him, and some scholars think the work began under Dantidurga or went on under later kings."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned Dantidurga's revolt into a lasting kingdom, and the Kailasa temple linked with his name is the largest rock-cut temple in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Rashtrakuta grants of his own time and later, including the Baroda plates of Karkaraja (812), which describe his temple at Elapura, and the temple itself."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Kailasa was begun and finished in his reign, how he came to the throne, and how far his campaigns went beyond the Deccan."
+  }
+ ],
+ "related": [
+  "dantidurga",
+  "govinda-iii",
+  "karkaraja"
+ ],
+ "sources": [
+  {
+   "title": "Ellora Caves (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/243",
+   "unverified": true
+  },
+  {
+   "title": "A. S. Altekar, The Rashtrakutas and Their Times (1934)",
+   "url": "https://openlibrary.org/search?q=Rashtrakutas+and+their+times+Altekar",
+   "unverified": true
+  },
+  {
+   "title": "Krishna I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Krishna_I",
+   "unverified": true
+  }
+ ]
+}

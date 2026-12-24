@@ -1,0 +1,67 @@
+{
+ "id": "manalera",
+ "name": "Manalera",
+ "names": {
+  "hi": "मणलेर",
+  "kn": "ಮಣಲೇರ",
+  "ta": "மணலேரா",
+  "te": "మణలేర",
+  "ml": "മണലേരൻ"
+ },
+ "tagline": "Follower of the Ganga king Butuga II at Takkolam, remembered for a memorial stone to his hunting dog",
+ "life": "mid-10th century",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "kanchipuram"
+ ],
+ "summary": "Manalera was a warrior in the service of the Western Ganga king Butuga II, the ally of the Rashtrakuta king Krishna III. He fought beside Butuga at Takkolam in 949, where the Chola crown prince was killed, and was rewarded. He is known only from one stone, the Atakur inscription in Karnataka, which also tells how his hound Kali died fighting a wild boar.",
+ "story": [
+  {
+   "heading": "At Takkolam",
+   "when": "949",
+   "text": [
+    "The Atakur inscription, in Old Kannada and dated 949–950, records that [[person:butuga-ii|Butuga II]] killed the Chola prince [[person:rajaditya|Rajaditya]] at [[event:battle-of-takkolam|Takkolam]] and won the battle for [[person:krishna-iii|Krishna III]]. Krishna rewarded Butuga, and Butuga in turn rewarded Manalera, who had fought beside him. The stone praises him in the boastful style of such records as a fierce fighter. It says that he asked Butuga for Kali, a prized hunting hound of Butuga's, and was given it."
+   ]
+  },
+  {
+   "heading": "The hound Kali",
+   "when": "c. 949–950",
+   "text": [
+    "Later Manalera set Kali on a large boar on a hill west of the village of Belatur, in the Kelale district. The dog and the boar fought, and both died. Manalera set up the stone at Atakur, in today's Mandya district, in front of a temple of Shiva, with a carving of the hound and the boar, and gave land so that the memorial would be cared for. The stone warns that anyone who breaks the grant will carry the guilt of the hound's death.",
+    "Memorial stones for warriors are common in Karnataka, and a few are for animals. The Atakur stone was moved to the museum at Bengaluru more than a century ago."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through his dog's memorial, an ordinary warrior is one of the few named people on the winning side at Takkolam."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Atakur inscription is the only source that names Manalera. We know nothing of his birth, family, rank or later life."
+  }
+ ],
+ "related": [
+  "butuga-ii",
+  "krishna-iii",
+  "rajaditya"
+ ],
+ "sources": [
+  {
+   "title": "Atakur inscription of Krishna III and Butuga II, A.D. 949–50, Epigraphia Indica, vol. 6",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_06/032560/69"
+  },
+  {
+   "title": "Anirudh Kanisetti, 'A brave South Indian dog'",
+   "url": "https://www.anirudhkanisetti.com/post/a-brave-south-indian-dog"
+  },
+  {
+   "title": "Atakur inscription (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Atakur_inscription",
+   "unverified": true
+  }
+ ]
+}

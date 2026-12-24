@@ -1,0 +1,84 @@
+{
+ "id": "vijayalaya-chola",
+ "name": "Vijayalaya Chola",
+ "names": {
+  "hi": "विजयालय चोल",
+  "kn": "ವಿಜಯಾಲಯ ಚೋಳ",
+  "ta": "விஜயாலய சோழன்",
+  "te": "విజయాలయ చోళుడు",
+  "ml": "വിജയാലയ ചോളൻ"
+ },
+ "tagline": "Chola chief from Uraiyur who took Thanjavur around 848 and founded the line of the great Chola kings",
+ "life": "r. c. 848–871",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur"
+ ],
+ "summary": "Vijayalaya was a chief of the old Chola family, which had shrunk to a minor house near Uraiyur while the Pallavas and the Pandyas fought over the Tamil country. Around 848 he took Thanjavur, probably from the Muttaraiyar chiefs, and made it his capital. His son Aditya I and grandson Parantaka I built on this start, and within a century and a half the Cholas were the strongest power in South India. Of Vijayalaya himself, very little is known.",
+ "story": [
+  {
+   "heading": "A minor family",
+   "when": "before c. 848",
+   "text": [
+    "The Cholas were one of the three old ruling families of the Tamil country, named in Sangam poems and in the edicts of Ashoka. By the ninth century they had long been overshadowed. The Pallavas of Kanchipuram and the Pandyas of Madurai fought over the rich Kaveri delta, and the Cholas were local chiefs around Uraiyur, near today's Tiruchirappalli, probably subordinate to the Pallavas.",
+    "Almost nothing is known of Vijayalaya's life before he took Thanjavur. Later Chola copper plates give him a long line of ancestors reaching back to the sun, to the king Shibi and to Karikala, but these were composed more than a century after his time to give the dynasty an ancient pedigree."
+   ]
+  },
+  {
+   "heading": "Thanjavur",
+   "when": "c. 848–871",
+   "text": [
+    "The plates of his descendants, especially the larger Leiden plates of [[person:rajaraja-i|Rajaraja I]] and the Tiruvalangadu plates of [[person:rajendra-i|Rajendra I]], say that he seized the city of Tanjapuri 'as a tiger seizes its prey'; the tiger was the Chola emblem. They do not say from whom. Most historians conclude, from local inscriptions, that Thanjavur was held by the Muttaraiyars, chiefs who sided sometimes with the Pandyas and sometimes with the Pallavas. Whether Vijayalaya acted as a Pallava ally or on his own is not known. The date, about 848 or 850, is worked out backwards from reign-years in later inscriptions. Read [[event:vijayalaya-takes-thanjavur|Vijayalaya takes Thanjavur]].",
+    "He made Thanjavur his seat and, the plates say, set up a shrine there to Nisumbhasudani, a fierce form of the goddess Durga. He took the title Parakesari. From his time Chola kings alternated the titles Parakesari and Rajakesari from one generation to the next, which helps historians sort their many inscriptions. Only a few inscriptions of his own reign survive, and they say little about his wars or his government."
+   ]
+  },
+  {
+   "heading": "After him",
+   "when": "c. 871 onwards",
+   "text": [
+    "Around 871 his son [[person:aditya-i|Aditya I]] succeeded him. Aditya fought on the winning Pallava side at Tirupurambiyam in the 880s and then took the Pallava lands around Kanchipuram. Thanjavur remained the main Chola capital for nearly two centuries. A popular modern story, made famous by the Tamil novel Ponniyin Selvan, has the old Vijayalaya carried into battle at Tirupurambiyam; no inscription says so."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began the rise of the Cholas from a small chiefdom in the Kaveri delta. A small stone temple at Narttamalai near Pudukkottai bears his name, though it may first have been built by a Muttaraiyar chief."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A few stone inscriptions of his reign, dated by reign-years; the copper plates of later Chola kings; and Muttaraiyar inscriptions of the region."
+  },
+  {
+   "label": "tradition",
+   "text": "The long ancient genealogy in later Chola plates, the link between today's Nisumbhasudani temple in Thanjavur and his shrine, and the modern story of the aged king at Tirupurambiyam."
+  },
+  {
+   "label": "debated",
+   "text": "From whom he took Thanjavur, the exact year, and whether he was then a vassal of the Pallavas."
+  }
+ ],
+ "related": [
+  "aditya-i",
+  "parantaka-i",
+  "nandivarman-iii"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "Chola dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Chola-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Vijayalaya Chola (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vijayalaya_Chola",
+   "unverified": true
+  }
+ ]
+}

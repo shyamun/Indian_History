@@ -1,0 +1,85 @@
+{
+ "id": "mahinda-v",
+ "name": "Mahinda V",
+ "names": {
+  "hi": "महिंद पंचम",
+  "kn": "ಐದನೇ ಮಹಿಂದ",
+  "ta": "ஐந்தாம் மகிந்தன்",
+  "te": "ఐదవ మహింద",
+  "ml": "മഹിന്ദൻ അഞ്ചാമൻ"
+ },
+ "tagline": "Last king of Sri Lanka to rule from Anuradhapura, whose capital fell to the Cholas and who died a captive in the Chola country",
+ "life": "died c. 1029",
+ "regions": [
+  "lanka",
+  "south"
+ ],
+ "places": [
+  "anuradhapura",
+  "polonnaruwa"
+ ],
+ "summary": "Mahinda V was the last king of Sri Lanka to rule from Anuradhapura. Around 993, after a revolt of his own soldiers had driven him south, a Chola army sent by Rajaraja I sacked the old capital and took the north of the island. He held out in the south for more than twenty years, until the forces of Rajendra I captured him around 1017 and carried him to the Chola country, where he died. Almost all we know of him comes from the Sri Lankan chronicle and from Chola inscriptions.",
+ "story": [
+  {
+   "heading": "A troubled reign",
+   "when": "c. 982–993",
+   "text": [
+    "He was the son of King Mahinda IV and succeeded his brother Sena V around 982. The chronicle, the Culavamsa, presents him as a weak king who could not pay his army. It says that his unpaid soldiers, many of them mercenaries from Kerala, besieged the palace, and that the king escaped to Rohana, in the south-east of the island."
+   ]
+  },
+  {
+   "heading": "The Chola conquest",
+   "when": "c. 993–1017",
+   "text": [
+    "The Sri Lankan kings had long been allies of the Pandyas, the Cholas' rivals. Around 993 an army of [[person:rajaraja-i|Rajaraja I]] crossed to the island, sacked Anuradhapura, capital for more than a thousand years, and made the north a Chola province ruled from Polonnaruwa. The chronicle describes the looting of the city and its monasteries. Read [[event:rajaraja-becomes-king|how Rajaraja built his power]].",
+    "Mahinda held out in Rohana. Around 1017 [[person:rajendra-i|Rajendra I]] completed the conquest. The Culavamsa says the Chola troops captured the king alive, with his queen, his jewels and his regalia, and took them to the Chola country, where Mahinda died some twelve years later. Rajendra's own inscriptions boast of taking the crowns of the king and queen of Lanka, and the Pandya crown jewels that had been kept on the island."
+   ]
+  },
+  {
+   "heading": "After him",
+   "when": "1017–1070",
+   "text": [
+    "His son, known as Vikramabahu, kept up resistance in Rohana. Chola rule in the north lasted until [[event:vijayabahu-ends-chola-rule-in-lanka|Vijayabahu I drove the Cholas out in 1070]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "With him the Anuradhapura period ended; the kings who followed made Polonnaruwa their capital."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Chola inscriptions of Rajaraja I and Rajendra I that list the conquest of Lanka, and remains of Chola rule at Polonnaruwa."
+  },
+  {
+   "label": "tradition",
+   "text": "The Culavamsa, the Buddhist chronicle of Sri Lanka, written down later, which gives the story of the mutiny, his flight and his capture. Its picture of him as a weak king is the chronicler's judgement."
+  },
+  {
+   "label": "debated",
+   "text": "The years of his reign are worked out from the chronicle's count of regnal years and are approximate."
+  }
+ ],
+ "related": [
+  "rajaraja-i",
+  "rajendra-i",
+  "vijayabahu-i"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (trans.), Culavamsa, being the more recent part of the Mahavamsa (library search, Open Library)",
+   "url": "https://openlibrary.org/search?q=Culavamsa+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "King Mahinda V (Amazing Lanka)",
+   "url": "https://amazinglanka.com/wp/mahinda-v/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "kumaraghosha",
+ "name": "Kumaraghosha",
+ "names": {
+  "hi": "कुमारघोष",
+  "kn": "ಕುಮಾರಘೋಷ",
+  "ta": "குமாரகோஷர்",
+  "te": "కుమారఘోషుడు",
+  "ml": "കുമാരഘോഷൻ"
+ },
+ "tagline": "Buddhist teacher from Bengal who consecrated an image of Manjushri for a Shailendra king of Java in 782",
+ "life": "8th century",
+ "regions": [
+  "seasia",
+  "east"
+ ],
+ "places": [
+  "paharpur"
+ ],
+ "summary": "Kumaraghosha was a Buddhist teacher from Bengal who is known from a single inscription in Java. The Kelurak inscription of 782 says that this guru from Gaudidvipa, the land of Gauda, consecrated an image of the bodhisattva Manjushri for a Shailendra king. He is one of the earliest named people who link the Buddhist centres of eastern India with Java, a few years before [[event:borobudur|Borobudur]] was begun.",
+ "story": [
+  {
+   "heading": "From Gauda to Java",
+   "when": "782",
+   "text": [
+    "The inscription was found at Kelurak, a village a short way north of Prambanan in Central Java, and is now in the National Museum of Indonesia in Jakarta. It is dated in the Shaka year 704, which is 782. It names a king Indra, whose formal name was Sri Sanggramadhananjaya, of the Shailendra family, the Mahayana Buddhist kings of Central Java.",
+    "The inscription calls Kumaraghosha a guru from Gaudidvipa, which means Bengal. It says that he consecrated an image of Manjushri, the bodhisattva of wisdom. It describes Manjushri as holding within him the three jewels of Buddhism, the Buddha, the teaching and the community of monks, and also Brahma, Vishnu and Maheshvara, a sign of the tantric Buddhism of the time. The stone is badly damaged, so only its main points can be read.",
+    "This was the time when the [[event:gopala-and-the-palas|Pala kingdom]] was rising in Bengal. Nothing is known of Kumaraghosha's life before he came to Java or after the ceremony."
+   ]
+  },
+  {
+   "heading": "Which temple?",
+   "when": "782 onwards",
+   "text": [
+    "Scholars disagree about which building the inscription describes. Some link it with Candi Lumbung, near where the stone was found; others with the much larger Candi Sewu nearby. Some art historians compare the plan of Sewu with the great monastery of Somapura at Paharpur in Bengal, and suggest that teachers such as Kumaraghosha carried such ideas to Java. This cannot be proved from the inscription itself."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name is early evidence that monks travelled from Bengal to the courts of Java, part of the Buddhist world that later brought the Shailendra king [[person:balaputradeva|Balaputradeva]] to build a monastery at Nalanda."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One inscription, the Kelurak inscription of 782, which is damaged in places. It is the only record of Kumaraghosha."
+  },
+  {
+   "label": "debated",
+   "text": "Which temple the inscription refers to, whether king Indra is the same as the Shailendra king Dharanindra or as Panangkaran, and how far Kumaraghosha brought ideas of art and building from Bengal."
+  }
+ ],
+ "related": [
+  "balaputradeva",
+  "samaratunga",
+  "gopala"
+ ],
+ "sources": [
+  {
+   "title": "Lesley S. Pullen, 'Re-Interpretation of Mañjuśrī in Central and East Java', Humaniora 33, no. 2 (2021)",
+   "url": "https://journal.ugm.ac.id/jurnal-humaniora/article/download/66294/31826"
+  },
+  {
+   "title": "Kelurak inscription (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kelurak_inscription",
+   "unverified": true
+  },
+  {
+   "title": "Borobudur Temple Compounds (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/592",
+   "unverified": true
+  }
+ ]
+}

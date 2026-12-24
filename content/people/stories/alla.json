@@ -1,0 +1,70 @@
+{
+ "id": "alla",
+ "name": "Alla",
+ "names": {
+  "hi": "अल्ल",
+  "kn": "ಅಲ್ಲ",
+  "ta": "அல்லர்",
+  "te": "అల్ల",
+  "ml": "അല്ലൻ"
+ },
+ "tagline": "Officer who held Gwalior fort for the Pratihara king Mihira Bhoja and cut a small Vishnu temple out of its rock",
+ "life": "active 875–876",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "gwalior"
+ ],
+ "summary": "Alla was an officer of the Gurjara-Pratihara kings who served as guardian of the fort of Gwalior in the 870s. Two inscriptions in the small rock-cut Chaturbhuj temple, dated 875 and 876, tell us almost all we know of him. They record that he had the temple cut from the rock and named it after his father, and they list gifts that the townspeople made to his temples. One of them contains one of the oldest dated zeros written as a digit in India.",
+ "story": [
+  {
+   "heading": "A family of officers",
+   "when": "before 875",
+   "text": [
+    "The longer of the two inscriptions gives Alla's family. His grandfather Nagarabhatta, of the Varjara family, had come from Anandapura in Lata, which the editor of the inscription identified with Vadnagar in Gujarat. His father Vaillabhatta served the Pratihara king Ramadeva as warden of the frontier. Alla followed his father in that office.",
+    "Later the king called Adivaraha, a title of [[person:mihira-bhoja|Mihira Bhoja]], made him guardian of Gopadri, the old name of the hill of Gwalior. The second inscription calls him the kottapala, keeper of the fort, of Gopagiri, under 'Bhojadeva'."
+   ]
+  },
+  {
+   "heading": "The temple and the zero",
+   "when": "875–876",
+   "text": [
+    "The short inscription on the temple's lintel, of the year 932 of the Vikrama era (about 875), says that Alla had the Vishnu temple cut out of the rock. The second inscription, of 876, calls it the temple of Vaillabhattasvamin, after his father, and says that Alla also built a temple of the Nine Durgas nearby.",
+    "It then lists what the people of the town gave to the two temples: land for a flower garden, two fields, oil each month from the guild of oil-pressers and garlands from the guild of garland-makers. The garden plot is measured as 270 hastas long, and the number is written with a small circle for zero. Read more in [[event:mihira-bhoja|Mihira Bhoja and the Pratiharas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His small temple at Gwalior is visited today mainly for its inscription, one of the oldest dated examples in India of zero written as a digit."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Two Sanskrit inscriptions in the Chaturbhuj temple at Gwalior fort, dated 875 and 876, published in Epigraphia Indica. They are the only record of Alla; nothing is known of his life beyond what they say, not even when he was born or died."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Gwalior zero is the oldest in India. It is often called that, but older examples are known in Southeast Asia, and scholars argue about older Indian manuscripts and copper plates."
+  }
+ ],
+ "related": [
+  "mihira-bhoja",
+  "mahendrapala-i"
+ ],
+ "sources": [
+  {
+   "title": "E. Hultzsch, 'The two inscriptions of Vaillabhatta-svamin temple at Gwalior', Epigraphia Indica, vol. 1",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_01/032555/177"
+  },
+  {
+   "title": "Gwalior Fort inscription of VS 932 (Siddham, the Asian inscription database)",
+   "url": "https://siddham.network/inscription/inig932-gwalior-fort-inscription-of-vs-932/"
+  },
+  {
+   "title": "Chaturbhuj Temple, Gwalior (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chaturbhuj_Temple,_Gwalior",
+   "unverified": true
+  }
+ ]
+}

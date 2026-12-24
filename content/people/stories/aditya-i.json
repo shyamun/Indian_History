@@ -1,0 +1,79 @@
+{
+ "id": "aditya-i",
+ "name": "Aditya I",
+ "names": {
+  "hi": "आदित्य प्रथम",
+  "kn": "ಒಂದನೇ ಆದಿತ್ಯ",
+  "ta": "முதலாம் ஆதித்தன்",
+  "te": "మొదటి ఆదిత్యుడు",
+  "ml": "ആദിത്യൻ ഒന്നാമൻ"
+ },
+ "tagline": "Second king of the Chola line of Thanjavur, who overthrew the Pallavas and made a chiefdom into a kingdom",
+ "life": "r. c. 871–907",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur",
+  "kanchipuram"
+ ],
+ "summary": "Aditya I was the son of Vijayalaya, the chief who had taken Thanjavur. He fought on the Pallava side at Tirupurambiyam in the 880s, then turned on his Pallava overlord, defeated him and took the land around Kanchipuram. By the end of his reign the Cholas ruled most of the Tamil plain north of the Pandya country. Later Chola records remember him as a builder of stone temples to Shiva along the Kaveri.",
+ "story": [
+  {
+   "heading": "Ally of the Pallavas",
+   "when": "c. 871–880s",
+   "text": [
+    "Aditya succeeded his father [[person:vijayalaya-chola|Vijayalaya]] around 871. He took the title Rajakesari; Chola kings alternated it with Parakesari from one generation to the next. At first the small Chola state of the Kaveri delta stood under the [[dynasty:pallavas|Pallavas]] of Kanchipuram.",
+    "In the 880s the Pallava king Aparajita, with the Western Ganga king Prithvipati I and with Chola support, defeated the Pandya king [[person:varaguna-ii|Varaguna II]] at Tirupurambiyam near Kumbakonam. The Pandyas were weakened for a generation, and the Cholas gained land in the delta."
+   ]
+  },
+  {
+   "heading": "The end of the Pallavas",
+   "when": "c. 890s–907",
+   "text": [
+    "Aditya then turned on his ally. Chola copper plates say that he defeated Aparajita, who was riding an elephant. The Pallava royal house came to an end, and by about 900 the Cholas held Tondaimandalam, the country around Kanchipuram, as well as the delta. Aditya also took Kongu, in the west of today's Tamil Nadu.",
+    "Later Chola records say that he built many stone temples to Shiva along both banks of the Kaveri.",
+    "He died around 907, near Kalahasti in today's Andhra Pradesh. Later records call him the king who died at Tondaimanarrur, and his son [[person:parantaka-i|Parantaka I]], who succeeded him, is said to have built a memorial temple there. Read more in [[event:vijayalaya-takes-thanjavur|Vijayalaya takes Thanjavur]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned the Chola family of Thanjavur from a vassal of the Pallavas into the leading power of the northern and central Tamil country, the base on which later Chola kings built an empire."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Stone inscriptions dated in his reign-years, the Tillaisthanam inscription, and later Chola copper plates such as the Tiruvalangadu plates and the larger Leiden plates."
+  },
+  {
+   "label": "tradition",
+   "text": "The praise of the later copper plates, written more than a century after him, including the picture of Aparajita's defeat on his elephant."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates, and the date of Tirupurambiyam, are worked out from reign-years and differ by some years between historians."
+  }
+ ],
+ "related": [
+  "vijayalaya-chola",
+  "parantaka-i",
+  "varaguna-ii"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "Chola dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Chola-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Aditya I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aditya_I",
+   "unverified": true
+  }
+ ]
+}

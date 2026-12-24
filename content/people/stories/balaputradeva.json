@@ -1,0 +1,75 @@
+{
+ "id": "balaputradeva",
+ "name": "Balaputradeva",
+ "names": {
+  "hi": "बालपुत्रदेव",
+  "kn": "ಬಾಲಪುತ್ರದೇವ",
+  "ta": "பாலபுத்திரதேவர்",
+  "te": "బాలపుత్రదేవుడు",
+  "ml": "ബാലപുത്രദേവൻ"
+ },
+ "tagline": "Shailendra king of Suvarnadvipa who built a monastery at Nalanda, 9th century",
+ "life": "9th century",
+ "regions": [
+  "seasia",
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "nalanda",
+  "rajgir"
+ ],
+ "summary": "Balaputradeva was a king of Suvarnadvipa, the 'golden land' across the sea, usually understood here as Sumatra, and he traced his family to the Shailendra kings of Java. He is known in India from a single copper plate of the Pala king Devapala, found at Nalanda. It records that he built a monastery at Nalanda and asked Devapala to support it, and that Devapala gave five villages. Almost everything else said about him is reconstruction.",
+ "story": [
+  {
+   "heading": "The Nalanda plate",
+   "when": "9th century",
+   "text": [
+    "The plate was issued by [[person:devapala|Devapala]] from his camp at Mudgagiri, today's Munger. Its verses give Balaputra's family. His grandfather was a Shailendra king of Yavabhumi (Java), called Viravairimathana, 'destroyer of enemy heroes'. His father was Samaragravira, and his mother Tara was the daughter of a king of the lunar line whose name is read as Dharmasetu or Varmasetu. Balaputra himself is called the ruler of Suvarnadvipa.",
+    "The plate says that his mind was drawn to the virtues of Nalanda, and that he built a monastery there for monks from all directions. Through a messenger he asked Devapala for help. Devapala granted five villages in the districts of Rajagriha (Rajgir) and Gaya, free of tax. The income was to pay for offerings, for the monks' food, robes, bedding and medicine, for copying Buddhist texts and for repairs. The plate is dated in Devapala's regnal year 35 by its latest editors, and 39 by earlier ones."
+   ]
+  },
+  {
+   "heading": "Who was he?",
+   "when": "9th century",
+   "text": [
+    "Historians have tried to fit Balaputra into the history of Southeast Asia. Many think he was a member of the Shailendra family in Java, perhaps a son of [[person:samaratunga|Samaratunga]], who lost a struggle for power there and moved to Srivijaya in Sumatra. This is plausible but not certain. The Nalanda plate names his father as Samaragravira, and whether that was another name for Samaratunga is debated.",
+    "What is clear is that a king across the sea knew Nalanda well enough to build there, and that the Pala king was willing to support his gift. The links ran both ways: in 782 a teacher from Bengal, [[person:kumaraghosha|Kumaraghosha]], had consecrated an image for a Shailendra king in Java."
+   ]
+  }
+ ],
+ "legacy": [
+  "His gift is one of the clearest records of kings from Southeast Asia supporting the great monastery in Bihar. Read [[event:nalanda-founded|the story of Nalanda]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One document: the Nalanda copper plate of Devapala. It is the only record in India that names him, and it gives his family and his gift but no events of his reign."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was Samaratunga's son, whether he left Java after a struggle for power, and when exactly he lived. These rest on reading the Nalanda plate together with inscriptions in Java and Sumatra."
+  }
+ ],
+ "related": [
+  "devapala",
+  "samaratunga",
+  "kumaraghosha"
+ ],
+ "sources": [
+  {
+   "title": "Nalanda plate of Devapāla, year 35: text and translation (DHARMA project, Dharmalekha)",
+   "url": "https://dharmalekha.info/texts/INSBengalCharters00104"
+  },
+  {
+   "title": "Epigraphia Indica, volume 17 (Archaeological Survey of India): the Nalanda copper plate of Devapaladeva",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_17/032571/341",
+   "unverified": true
+  },
+  {
+   "title": "George Coedès, The Indianized States of Southeast Asia (East-West Center Press, 1968)",
+   "url": "https://openlibrary.org/search?q=The+Indianized+States+of+Southeast+Asia+Coedes",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "parantaka-i",
+ "name": "Parantaka I",
+ "names": {
+  "hi": "परांतक प्रथम",
+  "kn": "ಒಂದನೇ ಪರಾಂತಕ",
+  "ta": "முதலாம் பராந்தகன்",
+  "te": "మొదటి పరాంతకుడు",
+  "ml": "പരാന്തകൻ ഒന്നാമൻ"
+ },
+ "tagline": "Chola king who took Madurai and fought Sri Lankan armies, and lost his heir and his northern lands at Takkolam",
+ "life": "r. 907–955",
+ "regions": [
+  "south",
+  "lanka"
+ ],
+ "places": [
+  "thanjavur",
+  "madurai",
+  "kanchipuram"
+ ],
+ "summary": "Parantaka I ruled the Cholas for nearly fifty years. He took Madurai from the Pandyas, defeated the Sri Lankan army that came to help them, and took the title 'he who took Madurai'. Inscriptions of his reign at Uttaramerur describe in detail how a village assembly was chosen. Late in his reign the Rashtrakutas defeated his army at Takkolam and killed his eldest son, and the Cholas lost the land around Kanchipuram.",
+ "story": [
+  {
+   "heading": "Madurai and Lanka",
+   "when": "907–c. 920",
+   "text": [
+    "Parantaka succeeded his father [[person:aditya-i|Aditya I]] in 907. Early in his reign, around 910, he attacked the [[dynasty:pandyas|Pandyas]], took Madurai and took the title Maduraikonda. The Pandya king had the help of an army sent by the king of Sri Lanka, and Parantaka defeated it too. The Pandya king fled to the island. Parantaka later sent his own forces into Sri Lanka, whose kings had helped his enemy.",
+    "In the north he fought the Banas and the Vaidumbas, local families on the border between the Tamil plain and the Deccan, and Chola records claim victories over the Rashtrakutas as well. By the 940s the Cholas ruled most of the Tamil plain, from the Palar river to the southern Pandya country."
+   ]
+  },
+  {
+   "heading": "Temples and villages",
+   "when": "910s–940s",
+   "text": [
+    "Parantaka gave rich gifts to the Nataraja temple at Chidambaram, which became closely linked with the Chola house. Later records say that he covered its roof with gold.",
+    "Two inscriptions of his reign, of about 919 and 921, on the walls of a temple at Uttaramerur, near Kanchipuram, set out how the village assembly was to be chosen. Names were written on palm leaves and drawn from a pot, and men who had failed to give accounts or had taken bribes could not stand. They are among the most detailed records of village government in early India."
+   ]
+  },
+  {
+   "heading": "Takkolam",
+   "when": "949–955",
+   "text": [
+    "Parantaka expected an attack from the Deccan and placed his eldest son, [[person:rajaditya|Rajaditya]], with an army in the northern borderland. In 949 the Rashtrakuta king [[person:krishna-iii|Krishna III]] and his Ganga ally came south. At [[event:battle-of-takkolam|Takkolam]] Rajaditya was killed on his elephant and the Chola army broke. The Rashtrakutas took the country around Kanchipuram.",
+    "The Cholas kept Thanjavur and the delta. Parantaka died in 955, old and without his heir. His younger sons and grandsons, Gandaraditya, Arinjaya and Sundara Chola, ruled in quick succession."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made the Cholas masters of almost the whole Tamil plain, and the records of his reign at Uttaramerur are still read for what they show about village self-government."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His many stone inscriptions, including those at Uttaramerur, the Atakur inscription and other records of Takkolam, and later Chola copper plates. Sri Lanka's chronicle, the Culavamsa, gives the island's side of the wars."
+  },
+  {
+   "label": "tradition",
+   "text": "The golden roof of the Chidambaram temple is known from later praise, not from a record of his own time."
+  },
+  {
+   "label": "debated",
+   "text": "How far his armies really went in Sri Lanka, and how heavy a blow Takkolam was to the Chola state."
+  }
+ ],
+ "related": [
+  "aditya-i",
+  "rajaditya",
+  "krishna-iii"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "Noboru Karashima (ed.), A Concise History of South India (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Karashima+Concise+History+of+South+India",
+   "unverified": true
+  },
+  {
+   "title": "Parantaka I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Parantaka_I",
+   "unverified": true
+  }
+ ]
+}

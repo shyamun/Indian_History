@@ -1,0 +1,79 @@
+{
+ "id": "gopala",
+ "name": "Gopala",
+ "names": {
+  "hi": "गोपाल",
+  "kn": "ಗೋಪಾಲ",
+  "ta": "கோபாலர்",
+  "te": "గోపాలుడు",
+  "ml": "ഗോപാലൻ"
+ },
+ "tagline": "Chief from Bengal who was made king around 750 to end a time of disorder, and founded the Pala dynasty",
+ "life": "reigned c. 750–770",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "paharpur",
+  "nalanda"
+ ],
+ "summary": "Gopala founded the [[dynasty:palas-and-senas|Pala dynasty]], which ruled Bengal and Bihar for about four hundred years. Around 750, after a century of wars and invasions, a copper plate of his son says that he was made king to end matsyanyaya, 'the rule of the fish', in which the big swallow the small. He brought much of Bengal, and perhaps Magadha, under one rule. No inscription of his own survives, so what we know of him comes from his descendants and from much later tradition.",
+ "story": [
+  {
+   "heading": "The rule of the fish",
+   "when": "c. 750",
+   "text": [
+    "After the death of Shashanka of Gauda in the 630s, no single power held Bengal for long. Armies from Kannauj, Kashmir and elsewhere claimed victories there, and smaller local kings ruled pieces of the land. Gopala came from a family about which little is known. His son's grant names his grandfather Dayitavishnu and his father Vapyata. A later poem calls Varendra, north Bengal, the 'fatherland' of the Palas, so many historians think he began as a chief there.",
+    "The key words come from the Khalimpur copper plate of his son [[person:dharmapala|Dharmapala]]. It says that, to end the rule of the fish, the prakriti made Gopala take the hand of Lakshmi, the goddess of royal fortune: they made him king. The word prakriti can mean the people, or the leading men of the state, such as chiefs and ministers. So the verse may describe an agreement among powerful chiefs rather than a wide popular choice. It was written a generation later by a court poet. Read [[event:gopala-and-the-palas|how Gopala became king]]."
+   ]
+  },
+  {
+   "heading": "Building a kingdom",
+   "when": "c. 750–770",
+   "text": [
+    "Very little is known of his reign, which probably lasted about twenty years. Later Pala grants say that he conquered the earth as far as the sea, which probably means that he brought much of Bengal under his control. By his death his kingdom seems to have covered Varendra and parts of central Bengal, and perhaps Magadha in today's Bihar.",
+    "Like his successors, he was a Buddhist. The Tibetan historian [[person:taranatha|Taranatha]], writing in 1608, credits him with founding the monastery of Odantapuri near today's Bihar Sharif; other traditions give it to later Pala kings. Taranatha also tells a legend: each king the people chose was killed at night by a naga queen, until Gopala, armed with a club, killed her and became king for life. It is a legend, but it shows that Gopala was long remembered as a chosen king, not a conqueror."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded the dynasty whose kings built Vikramashila and Somapura, fought for Kannauj, and made eastern India the main source of Buddhist teaching for Tibet."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Khalimpur copper plate of his son Dharmapala, written a generation after his accession, and the family history repeated in later Pala grants. No inscription of Gopala himself has been found."
+  },
+  {
+   "label": "tradition",
+   "text": "Taranatha's history of Buddhism in India (1608), more than eight centuries later, with the legend of the naga queen and the founding of Odantapuri."
+  },
+  {
+   "label": "debated",
+   "text": "Who the prakriti who chose him were, where his family came from, and the exact dates of his reign, placed by most historians around 750 and by some in the 750s or 760s."
+  }
+ ],
+ "related": [
+  "dharmapala",
+  "devapala",
+  "taranatha"
+ ],
+ "sources": [
+  {
+   "title": "Pala dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Pala-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar (ed.), The History of Bengal, vol. 1 (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=History+of+Bengal+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Gopala (Pala king) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gopala_(Pala_king)",
+   "unverified": true
+  }
+ ]
+}

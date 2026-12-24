@@ -1,0 +1,79 @@
+{
+ "id": "atisha-dipankara-shrijnana",
+ "name": "Atisha Dipankara Shrijnana",
+ "names": {
+  "hi": "अतीश दीपंकर श्रीज्ञान",
+  "kn": "ಅತೀಶ ದೀಪಂಕರ ಶ್ರೀಜ್ಞಾನ",
+  "ta": "அதீசர் தீபங்கர ஸ்ரீஞானர்",
+  "te": "అతీశ దీపంకర శ్రీజ్ఞానుడు",
+  "ml": "അതിശ ദീപങ്കര ശ്രീജ്ഞാനൻ"
+ },
+ "tagline": "Bengali Buddhist teacher of Vikramashila who went to Tibet in old age and helped revive Buddhism there",
+ "life": "982–1054",
+ "regions": [
+  "east",
+  "tibetchina",
+  "seasia"
+ ],
+ "places": [
+  "vikramashila",
+  "dhaka"
+ ],
+ "summary": "Atisha Dipankara Shrijnana was a Buddhist monk from Bengal who taught at Vikramashila, one of the great monasteries supported by the Pala kings. Tibetan accounts say he spent years studying in Suvarnadvipa, across the sea in today's Indonesia. Around 1040 he accepted an invitation from the kings of western Tibet and spent his last thirteen years or so there. His short text on the stages of the path to awakening, and the school his disciples founded, shaped Tibetan Buddhism for centuries.",
+ "story": [
+  {
+   "heading": "Bengal and the sea",
+   "when": "982–c. 1040",
+   "text": [
+    "He was born in 982, in Bengal. A tradition kept in Bangladesh places his birth at Vajrayogini, in Bikrampur near Dhaka, and gives his birth name as Chandragarbha. He studied with many teachers and was ordained a monk under the name Dipankara Shrijnana.",
+    "Tibetan biographies say he then sailed to Suvarnadvipa, usually taken to be Sumatra, and studied there for about twelve years with a teacher called Dharmakirti, before coming home. This fits other signs of close ties between Bengal and the Buddhist courts of Southeast Asia; see [[event:borobudur|Borobudur]]. Back in India he became a senior teacher at Vikramashila. Read about [[event:gopala-and-the-palas|the Palas and their monasteries]]."
+   ]
+  },
+  {
+   "heading": "Tibet",
+   "when": "c. 1040–1054",
+   "text": [
+    "In western Tibet the rulers of Guge and Purang wanted to restore Buddhism after a long period of decline, and sent the translator Nagtso Tsultrim Gyalwa to Vikramashila to invite him. He left around 1040, when he was nearly sixty, and reached western Tibet in the early 1040s. There he wrote the Bodhipathapradipa, the 'Lamp for the Path to Awakening', a short guide that set the teachings in order from the first steps to the highest.",
+    "He meant to return to India, but stayed. He travelled to central Tibet with his disciple Dromtönpa, taught and translated, and died at Nyethang, near Lhasa, in 1054. Dromtönpa then founded the monastery of Reting, and the Kadam school that grew from Atisha's teaching was later absorbed into the Geluk and other schools."
+   ]
+  }
+ ],
+ "legacy": [
+  "Tibetans honour him as one of the teachers who brought Buddhism back to their country. In 1978 relics said to be his were brought to Dhaka and placed in the Dharmarajika monastery, and Bangladesh remembers him as one of the great scholars of Bengal."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own writings, preserved in Tibetan translation, and the records of the Tibetan translators who worked with him."
+  },
+  {
+   "label": "tradition",
+   "text": "Tibetan biographies written by his followers, which tell of his royal birth, his voyage to Suvarnadvipa and his journey to Tibet, and Bengali traditions about his birthplace."
+  },
+  {
+   "label": "debated",
+   "text": "Sources differ by a year or two on the dates of his journey and his death, and on his birthplace."
+  }
+ ],
+ "related": [
+  "taranatha",
+  "dharmapala",
+  "mahipala-i"
+ ],
+ "sources": [
+  {
+   "title": "Dipankar Srijnan, Atish (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Dipankar_Srijnan,_Atish"
+  },
+  {
+   "title": "Atisha (The Treasury of Lives)",
+   "url": "https://treasuryoflives.org/biographies/view/Atisha/TBRC_P3379",
+   "unverified": true
+  },
+  {
+   "title": "Alaka Chattopadhyaya, Atisa and Tibet (library search, Open Library)",
+   "url": "https://openlibrary.org/search?q=Atisa+and+Tibet+Chattopadhyaya",
+   "unverified": true
+  }
+ ]
+}
