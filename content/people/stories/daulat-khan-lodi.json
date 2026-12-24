@@ -1,0 +1,85 @@
+{
+ "id": "daulat-khan-lodi",
+ "name": "Daulat Khan Lodi",
+ "names": {
+  "hi": "दौलत ख़ाँ लोदी",
+  "kn": "ದೌಲತ್ ಖಾನ್ ಲೋದಿ",
+  "ta": "தௌலத் கான் லோடி",
+  "te": "దౌలత్ ఖాన్ లోడీ",
+  "ml": "ദൗലത്ത് ഖാൻ ലോദി"
+ },
+ "tagline": "Afghan governor of the Punjab who, by Babur's account, invited him into India and then turned against him",
+ "life": "died 1526",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore",
+  "kabul"
+ ],
+ "summary": "Daulat Khan Lodi was an Afghan noble who governed the Punjab from Lahore for many years under the Lodi sultans of Delhi. When Sultan Ibrahim Lodi began to punish powerful nobles, Daulat Khan feared for himself. By Babur's own account, he sent word to Kabul inviting Babur into India. He then turned against Babur, and in the end submitted to him and died a prisoner, a few months before the battle of Panipat.",
+ "story": [
+  {
+   "heading": "Governor of the Punjab",
+   "when": "before 1523",
+   "text": [
+    "Daulat Khan belonged to the Lodi clan of Afghans, the clan of the ruling sultans. For many years he held the Punjab, with its capital at Lahore, first under Sultan [[person:sikandar-lodi|Sikandar Lodi]] and then under his son Ibrahim. It was one of the richest and most important provinces of the sultanate, and it guarded the road from Kabul to Delhi.",
+    "Sikh tradition remembers him in another way. According to the stories of Guru Nanak's life, the young [[person:guru-nanak|Nanak]] worked for a time in the storehouse of the governor Daulat Khan Lodi at Sultanpur, in the Punjab, before he set out on his travels."
+   ]
+  },
+  {
+   "heading": "Fear of the sultan",
+   "when": "1517–1524",
+   "text": [
+    "[[person:ibrahim-lodi|Ibrahim Lodi]] became sultan in 1517 and tried to make the Afghan nobles obey him more strictly. He imprisoned or put to death several of them. Daulat Khan, who had grown used to ruling the Punjab almost on his own, feared that he would be next.",
+    "According to [[person:babur|Babur]]'s memoirs, Daulat Khan and Alam Khan, Ibrahim's uncle who wanted the throne, both invited him to come to India. Babur took Lahore in 1524. But Daulat Khan had hoped for more than Babur was willing to give, and he soon turned against him. Babur went back to Kabul to gather a larger army."
+   ]
+  },
+  {
+   "heading": "Submission and death",
+   "when": "1525–1526",
+   "text": [
+    "Babur returned in the winter of 1525. Daulat Khan shut himself up in his fort at Malot, in the Punjab hills, and was besieged. He submitted, and Babur describes the scene in his memoirs with some contempt. Daulat Khan died soon after, while still in Babur's hands. A few months later, in April 1526, Babur defeated Ibrahim at the [[event:first-battle-of-panipat|first battle of Panipat]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as one of the discontented nobles whose quarrel with their own sultan opened the way for Babur and the Mughal empire."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Babur's memoirs, the Baburnama, are the main source for his dealings with Babur, and they tell the story from Babur's side. Later Persian and Afghan histories of the sixteenth century add the Lodi side."
+  },
+  {
+   "label": "tradition",
+   "text": "The link with Guru Nanak at Sultanpur comes from the janamsakhis, the traditional stories of Nanak's life, written down after his time."
+  },
+  {
+   "label": "debated",
+   "text": "How far Daulat Khan really meant to invite Babur as a conqueror, rather than as an ally against Ibrahim, is told only by Babur and cannot be checked."
+  }
+ ],
+ "related": [
+  "babur",
+  "ibrahim-lodi",
+  "guru-nanak"
+ ],
+ "sources": [
+  {
+   "title": "The Babur-nama in English, translated by Annette S. Beveridge (1922)",
+   "url": "https://openlibrary.org/search?q=Babur-nama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part Two (1999)",
+   "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals+Satish+Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Daulat Khan Lodi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Daulat_Khan_Lodi",
+   "unverified": true
+  }
+ ]
+}

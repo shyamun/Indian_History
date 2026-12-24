@@ -1,0 +1,75 @@
+{
+ "id": "ustad-ahmad-lahori",
+ "name": "Ustad Ahmad Lahori",
+ "names": {
+  "hi": "उस्ताद अहमद लाहौरी",
+  "kn": "ಉಸ್ತಾದ್ ಅಹ್ಮದ್ ಲಾಹೋರಿ",
+  "ta": "உஸ்தாத் அகமது லாஹோரி",
+  "te": "ఉస్తాద్ అహ్మద్ లాహోరీ",
+  "ml": "ഉസ്താദ് അഹമ്മദ് ലാഹോരി"
+ },
+ "tagline": "Shah Jahan's chief architect, credited with the Taj Mahal and named in an official chronicle as a planner of the Red Fort in Delhi",
+ "life": "died 1649",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "agra",
+  "delhi",
+  "lahore"
+ ],
+ "summary": "Ustad Ahmad Lahori was an architect and engineer in the service of the Mughal emperor Shah Jahan. An official chronicle names him, with Ustad Hamid, as one of the chief architects who planned the Red Fort at Delhi. His son's poems, written a few years after his death, say that he also built the tomb of Mumtaz Mahal, and most historians accept that he had a leading part in the Taj Mahal. Almost nothing else is known of his life.",
+ "story": [
+  {
+   "heading": "The architect of the king",
+   "when": "before 1632–1649",
+   "text": [
+    "As his name suggests, he was probably from Lahore; he was also called Ahmad Mimar, 'Ahmad the architect'. Historians estimate that he was born in the 1570s, but no record gives the date. No writings of his own survive. His son Lutfullah wrote that he had studied Euclid's geometry and Ptolemy's astronomy, and that [[person:shah-jahan|Shah Jahan]] gave him the title Nadir al-Asr, 'Wonder of the Age'.",
+    "In 1639 Shah Jahan began a new fortified palace at Delhi, the Red Fort, at the heart of his new city of Shahjahanabad. An official chronicle of the reign names 'Ustad Ahmad and Ustad Hamid' as the expert engineers and chief architects who drew up its plan. The court moved there in 1648. He died in 1649, a date given by two verse chronograms in his son's book."
+   ]
+  },
+  {
+   "heading": "The Taj Mahal question",
+   "when": "1632–1643",
+   "text": [
+    "The court histories of Shah Jahan's reign describe the building of the tomb of [[person:mumtaz-mahal|Mumtaz Mahal]], but they name only two officials, Mir Abdul Karim and Makramat Khan, as supervisors, and say that the emperor himself reviewed the designs. They do not name an architect. The link to Ustad Ahmad comes from the Diwan-i Muhandis, a book of poems by his son Lutfullah, written probably soon after 1656, which says that his father built the tomb of Mumtaz Mahal before the fort at Delhi. Read [[event:taj-mahal|the story of the Taj Mahal]].",
+    "His sons carried on the work. Ataullah, the eldest, is named in an inscription as the architect of the Bibi ka Maqbara at Aurangabad and translated a Sanskrit work on algebra into Persian; Lutfullah was an engineer and poet; Nur Allah was a calligrapher who signed the inscription on Delhi's Jama Masjid."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the builder of the Taj Mahal and the Red Fort, two of the best-known buildings in India, though his part in the Taj rests on family testimony rather than the court record."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "An official chronicle that names him as a planner of the Red Fort at Delhi; his son Lutfullah's Diwan-i Muhandis and an inscription of 1659 at Mandu that calls him Shah Jahan's architect."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he designed the Taj Mahal. The court histories name no architect, and the case for him, though widely accepted, rests mainly on his son's book; historians W. E. Begley and Z. A. Desai called it largely circumstantial."
+  }
+ ],
+ "related": [
+  "shah-jahan",
+  "amanat-khan",
+  "mumtaz-mahal"
+ ],
+ "sources": [
+  {
+   "title": "Ustad Ahmad Lahori (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ustad_Ahmad_Lahori"
+  },
+  {
+   "title": "W. E. Begley and Z. A. Desai, Taj Mahal: The Illumined Tomb (1989)",
+   "url": "https://openlibrary.org/search?q=Taj+Mahal+The+Illumined+Tomb",
+   "unverified": true
+  },
+  {
+   "title": "Ustad Ahmad Lahauri (Smarthistory)",
+   "url": "https://smarthistory.org/artist/ustad-ahmad-lahauri",
+   "unverified": true
+  }
+ ]
+}

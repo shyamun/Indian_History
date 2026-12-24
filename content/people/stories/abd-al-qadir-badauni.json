@@ -1,0 +1,81 @@
+{
+ "id": "abd-al-qadir-badauni",
+ "name": "Abd al-Qadir Badauni",
+ "names": {
+  "hi": "अब्दुल क़ादिर बदायूँनी",
+  "kn": "ಅಬ್ದುಲ್ ಖಾದಿರ್ ಬದಾಯೂನಿ",
+  "ta": "அப்துல் காதிர் பதாயூனி",
+  "te": "అబ్దుల్ ఖాదిర్ బదాయూనీ",
+  "ml": "അബ്ദുൽ ഖാദിർ ബദായൂനി"
+ },
+ "tagline": "Scholar at Akbar's court who translated the Ramayana into Persian and secretly wrote a sharply critical history of the reign",
+ "life": "1540–c. 1615",
+ "regions": [
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "agra",
+  "fatehpursikri",
+  "haldighati"
+ ],
+ "summary": "Abd al-Qadir Badauni was a learned Sunni scholar who joined [[person:akbar|Akbar]]'s court in 1574. He served as a court imam and, at the emperor's order, translated Sanskrit works into Persian, including the whole of the Ramayana. He fought on the Mughal side at Haldighati in 1576 and described the battle. His history, the Muntakhab al-Tawarikh, which he kept secret, is one of the main sources for Akbar's reign and is openly critical of the emperor's religious policies.",
+ "story": [
+  {
+   "heading": "A scholar from Badaun",
+   "when": "1540–1574",
+   "text": [
+    "Badauni was born in August 1540 at Toda, in today's Rajasthan, He took his name from Badaun, the town in the Ganga plain where he later lived. He studied at Sambhal and then at Agra, where his teachers included Shaikh Mubarak, the father of Abul Fazl and Faizi. For some years he served a Mughal noble, Husain Khan, as a religious and legal officer."
+   ]
+  },
+  {
+   "heading": "At Akbar's court",
+   "when": "1574–1590s",
+   "text": [
+    "In 1574 Badauni was presented to Akbar, who was impressed by his learning and made him one of the court's seven imams. He joined the campaign against [[person:rana-pratap|Rana Pratap]] of Mewar and fought at the [[event:battle-of-haldighati|battle of Haldighati]] in June 1576. His account is the work of an eyewitness. He gives small numbers for both armies, describes the first Mughal lines running back, and notes that in the crowded fighting it was hard to tell the Rajputs of the two sides apart.",
+    "Akbar used him as a translator. Badauni took part in the Persian version of the Mahabharata, the Razmnama, and translated the Ramayana on his own between 1584 and 1589, as well as a collection of the Singhasan Battisi tales. He also attended and described the debates on religion that Akbar held at Fatehpur Sikri. A strict Sunni, he came to dislike the emperor's openness to other faiths and the influence of Abul Fazl, and he lost Akbar's favour."
+   ]
+  },
+  {
+   "heading": "The secret history",
+   "when": "1590–c. 1615",
+   "text": [
+    "From about 1590 Badauni wrote the Muntakhab al-Tawarikh ('Selections from the histories'). It runs from the early Muslim rulers of India to the fortieth year of Akbar's reign, with a third part of short lives of scholars and poets. Because it criticised Akbar's religious policies, he kept it hidden, and it became known only after his death. Elsewhere in it he reports grim details of earlier events, such as the tower of heads after the [[event:second-battle-of-panipat|second battle of Panipat]]. He died probably around 1615, and his grave is said to be near Badaun."
+   ]
+  }
+ ],
+ "legacy": [
+  "His history gives a view of Akbar's court from the inside that the official Akbarnama does not, and historians use the two side by side. His Persian Ramayana helped bring the epic to readers at the Mughal court."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own writings, above all the Muntakhab al-Tawarikh and his translations, and the official histories of Akbar's reign."
+  },
+  {
+   "label": "debated",
+   "text": "How far his strong religious views colour his picture of Akbar, and the year of his death, which sources place anywhere between about 1591 and 1615."
+  }
+ ],
+ "related": [
+  "akbar",
+  "rana-pratap",
+  "man-singh"
+ ],
+ "sources": [
+  {
+   "title": "\"Badāʾūnī, ʿAbd-al-Qāder\", Encyclopaedia Iranica",
+   "url": "https://www.iranicaonline.org/articles/badauni-abd-al-qader-b"
+  },
+  {
+   "title": "Akbar (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Akbar",
+   "unverified": true
+  },
+  {
+   "title": "Abd al-Qadir Badayuni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Badauni",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "gaga-bhatt",
+ "name": "Gaga Bhatt",
+ "names": {
+  "hi": "गागा भट्ट",
+  "kn": "ಗಾಗಾ ಭಟ್ಟ",
+  "ta": "காகா பட்",
+  "te": "గాగా భట్",
+  "ml": "ഗാഗാ ഭട്ട്"
+ },
+ "tagline": "Varanasi scholar of Hindu law who declared Shivaji a Kshatriya and crowned him at Raigad",
+ "life": "active c. 1640–1674",
+ "regions": [
+  "ganga",
+  "deccan"
+ ],
+ "places": [
+  "raigad"
+ ],
+ "summary": "Gaga Bhatt, whose given name was Vishweshwar Bhatt, was one of the best-known scholars of Hindu law and ritual in seventeenth-century Varanasi. His family had come from Paithan in Maharashtra. In 1674 he accepted a family tree that made Shivaji a Kshatriya, and on 6 June he performed Shivaji's coronation at Raigad. He also wrote on Mimamsa, the school of Vedic interpretation.",
+ "story": [
+  {
+   "heading": "A family of scholars",
+   "when": "1600s",
+   "text": [
+    "Gaga Bhatt belonged to the Bhatta family of Varanasi, a brahmin family that had moved there from Paithan on the Godavari. His great-grandfather Narayan Bhatt and his uncle Kamalakar Bhatt, author of the Nirnayasindhu, were famous writers on dharmashastra, the texts of Hindu law. His father, Dinakar Bhatt, also wrote on law. Gaga Bhatt's own surviving work includes the Bhattachintamani, on Mimamsa.",
+    "Scholars of this kind were asked to settle questions of caste status and ritual. A later account says that a council of pandits led by him at Shivaji's court ruled on the status of the Shenvi community of the Konkan."
+   ]
+  },
+  {
+   "heading": "The coronation",
+   "when": "1674",
+   "text": [
+    "By 1673 [[person:shivaji|Shivaji]] ruled a large territory but was not a crowned king. Some brahmins held that the Bhonsles were not Kshatriyas and so could not receive the Vedic consecration. Shivaji's ministers turned to Gaga Bhatt. After studying a genealogy that traced the Bhonsles to the Sisodia Rajputs of Mewar, he declared Shivaji a Kshatriya.",
+    "Shivaji was first invested with the sacred thread. Then, on 6 June 1674, Gaga Bhatt performed the rites at which Shivaji was anointed and seated on the throne. Read [[event:coronation-of-shivaji|the coronation of Shivaji]]. He is believed to have written a text on the ceremony. Nothing certain is known of his later life."
+   ]
+  }
+ ],
+ "legacy": [
+  "His ruling gave the new [[dynasty:marathas|Maratha]] kingdom the stamp of the most respected scholars of the day, and the Kshatriya claim became part of how the Bhonsle kings presented themselves."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Sanskrit writings and those of his family, and Marathi and English records of the coronation of 1674."
+  },
+  {
+   "label": "tradition",
+   "text": "The bakhars, later Marathi chronicles, add stories about his journey to Raigad and the gifts he received; these cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "Many historians think the Sisodia genealogy was prepared for the occasion. Whether the surviving text on the coronation rite is his is also uncertain."
+  }
+ ],
+ "related": [
+  "shivaji",
+  "jijabai",
+  "henry-oxenden"
+ ],
+ "sources": [
+  {
+   "title": "James W. Laine, Shivaji: Hindu King in Islamic India (Oxford, 2003)",
+   "url": "https://openlibrary.org/search?q=Shivaji+Hindu+King+in+Islamic+India+Laine",
+   "unverified": true
+  },
+  {
+   "title": "The Shennvi Jati Dharmanirnnay (The Navhind Times)",
+   "url": "https://navhindtimes.in/the-shennvi-jati-dharmanirnnay"
+  },
+  {
+   "title": "Gaga Bhatt (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gaga_Bhatt",
+   "unverified": true
+  }
+ ]
+}

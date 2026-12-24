@@ -1,0 +1,94 @@
+{
+ "id": "gulbadan-begum",
+ "name": "Gulbadan Begum",
+ "names": {
+  "hi": "गुलबदन बेगम",
+  "kn": "ಗುಲ್‌ಬದನ್ ಬೇಗಮ್",
+  "ta": "குல்பதன் பேகம்",
+  "te": "గుల్బదన్ బేగం",
+  "ml": "ഗുൽബദൻ ബീഗം"
+ },
+ "tagline": "Babur's daughter, who wrote a memoir of the first Mughal family and led a pilgrimage of royal women to Mecca",
+ "life": "c. 1523–1603",
+ "regions": [
+  "northwest",
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "kabul",
+  "agra",
+  "surat"
+ ],
+ "summary": "Gulbadan Begum was a daughter of Babur, the first Mughal emperor, and a half-sister of Humayun. She lived through the whole early history of the dynasty, from Babur's conquest to the height of Akbar's reign. Late in life, at Akbar's request, she wrote down her memories of the family in a book now called the Humayun-nama. It is one of the very few histories of its time written by a woman, and it shows the empire from inside the household.",
+ "story": [
+  {
+   "heading": "Babur's daughter",
+   "when": "c. 1523–1540",
+   "text": [
+    "Gulbadan, whose name means 'rose body', was born in Kabul in about 1523. Her mother was Dildar Begum, one of [[person:babur|Babur]]'s wives, and her full brother was Hindal. When she was about two, she was taken to be brought up by Maham Begum, the mother of [[person:humayun|Humayun]]. In 1529, aged about six, she travelled with the women of the family from Kabul to Agra, three years after her father had won north India.",
+    "She was still a child when Babur died in 1530. Her book later told the family story of how Babur had walked around the sick Humayun's bed and offered his own life for his son's. Historians treat this as a family tradition."
+   ]
+  },
+  {
+   "heading": "Years of exile",
+   "when": "1540–1557",
+   "text": [
+    "When Sher Shah drove Humayun out of India in 1540, the family scattered. Gulbadan, by then married to a Chaghatai noble named Khizr Khwaja Khan, went to Kabul. For the next fifteen years the household lived through the struggle between Humayun and his brothers, especially [[person:kamran-mirza|Kamran]], who held Kabul. Her book is one of our sources for the escape of Humayun across the Ganga at Chausa with the help of a water-carrier. See [[event:sher-shah-suri|Sher Shah's rise]].",
+    "After Humayun won back Delhi and his son Akbar defeated Hemu in 1556, the women of the family came back to India. Gulbadan lived the rest of her life at Akbar's court."
+   ]
+  },
+  {
+   "heading": "Pilgrimage and memoir",
+   "when": "1575–1603",
+   "text": [
+    "In 1575 she led a group of royal women, among them Akbar's wife Salima Sultan Begum, on the pilgrimage to Mecca. They sailed from Surat, stayed in Arabia for several years and returned to India in 1582. It was a rare journey for women of a royal household.",
+    "In the late 1580s [[person:akbar|Akbar]] asked those who remembered Babur and Humayun to write down what they knew, for the official history his minister Abul Fazl was writing. Gulbadan wrote in plain Persian about births, marriages, quarrels, journeys, feasts and grief. Only one copy of her book survives, and it breaks off before the end of Humayun's story. She died in 1603, aged about eighty. Abul Fazl writes that Akbar helped to carry her bier."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her Humayun-nama gives a woman's view of the first Mughals, full of names of wives, sisters and servants who are missing from the official histories."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her own Humayun-nama, which survives in a single incomplete manuscript in the British Library. It was translated into English by Annette Beveridge in 1902."
+  },
+  {
+   "label": "evidence",
+   "text": "Akbar's official history, the Akbarnama of Abul Fazl, which mentions her pilgrimage and her death."
+  },
+  {
+   "label": "tradition",
+   "text": "Family stories she recorded, such as Babur offering his life for Humayun's, are reported as she heard them and cannot be checked."
+  }
+ ],
+ "related": [
+  "babur",
+  "humayun",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Gulbadan Begum, The History of Humayun (Humayun-nama), translated by Annette S. Beveridge (1902)",
+   "url": "https://openlibrary.org/search?q=History+of+Humayun+Gulbadan+Begum+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Ruby Lal, Vagabond Princess: The Great Adventures of Gulbadan (2024)",
+   "url": "https://openlibrary.org/search?q=Vagabond+Princess+Gulbadan+Ruby+Lal",
+   "unverified": true
+  },
+  {
+   "title": "Ira Mukhoty, Daughters of the Sun: Empresses, Queens and Begums of the Mughal Empire (2018)",
+   "url": "https://openlibrary.org/search?q=Daughters+of+the+Sun+Mukhoty",
+   "unverified": true
+  },
+  {
+   "title": "Gulbadan Begum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gulbadan_Begum",
+   "unverified": true
+  }
+ ]
+}

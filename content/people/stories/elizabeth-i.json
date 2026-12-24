@@ -1,0 +1,79 @@
+{
+ "id": "elizabeth-i",
+ "name": "Elizabeth I",
+ "names": {
+  "hi": "एलिज़ाबेथ प्रथम",
+  "kn": "ಒಂದನೆಯ ಎಲಿಜಬೆತ್",
+  "ta": "முதலாம் எலிசபெத்",
+  "te": "ఎలిజబెత్ I",
+  "ml": "എലിസബത്ത് ഒന്നാമൻ"
+ },
+ "tagline": "Queen of England who never saw India, but whose charter of 1600 created the East India Company",
+ "life": "1533–1603",
+ "regions": [
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "surat",
+  "fatehpursikri"
+ ],
+ "summary": "Elizabeth I ruled England from 1558 to 1603. She never went to Asia and had no power there, but two acts of hers mark the start of England's long story in India. In the 1580s she sent letters to the Mughal emperor Akbar with English merchants, and on 31 December 1600 she granted the charter that created the East India Company. She died in 1603, five years before the Company's first ship reached an Indian port.",
+ "story": [
+  {
+   "heading": "A queen far from India",
+   "when": "1533–1599",
+   "text": [
+    "She was born in 1533, the daughter of King Henry VIII, and became queen in 1558. Her England was a small, mainly farming country on the edge of Europe. Spain and Portugal, which were joined under one king from 1580, controlled the sea routes to Asia, and English sailors attacked their ships.",
+    "In 1583 the merchants John Newbery and Ralph Fitch set out overland for India carrying letters from the queen for [[person:akbar|Akbar]]. Fitch reached the Mughal court at Fatehpur Sikri and later wrote an account of his travels, which raised interest in London. It is not known whether the letters ever reached the emperor, and no grant of trade came from them. After the defeat of the Spanish Armada in 1588, the long sea route round Africa began to look possible for English ships."
+   ]
+  },
+  {
+   "heading": "The charter",
+   "when": "1599–1603",
+   "text": [
+    "In September 1599 a group of London merchants pledged money for a voyage to the East and asked the queen for a charter. On 31 December 1600 she signed it. It created 'the Governor and Company of Merchants of London trading into the East Indies' and gave its members, for fifteen years, the sole right among English subjects to trade east of the Cape of Good Hope. Its first governor was [[person:sir-thomas-smythe|Sir Thomas Smythe]]. Read [[event:east-india-company-chartered|the story of the charter]].",
+    "In England a royal charter was the usual way to give a company legal life and a monopoly. It meant nothing in India: no Asian ruler had agreed to it, and the Company could trade there only with the permission of rulers such as the Mughal emperor. The first fleet sailed in 1601 for the pepper ports of Sumatra and Java, not for India.",
+    "Elizabeth died in March 1603. The Company's ship Hector, under [[person:william-hawkins|William Hawkins]], reached Surat only in 1608, in the reign of her successor James I."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her charter of 1600 is the legal starting point of the East India Company, which grew over 150 years from a trading body into a power that ruled much of the subcontinent. She herself had no part in that later history."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The text of the charter of 1600 and the Company's early records, now in the India Office Records at the British Library, and the letters carried by Newbery and Fitch, printed by Richard Hakluyt in 1599–1600."
+  },
+  {
+   "label": "debated",
+   "text": "How much the queen herself cared about Asian trade, as against her merchants and ministers, and whether her letters to Akbar were ever delivered."
+  }
+ ],
+ "related": [
+  "sir-thomas-smythe",
+  "akbar",
+  "william-hawkins"
+ ],
+ "sources": [
+  {
+   "title": "Elizabeth I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_I",
+   "unverified": true
+  },
+  {
+   "title": "Eastern Encounters, chapter 1 (Royal Collection Trust)",
+   "url": "https://rct.uk/collection/themes/publications/eastern-encounters/chapter-1"
+  },
+  {
+   "title": "Akbar at Fatehpur Sikri (History Today)",
+   "url": "https://www.historytoday.com/node/47411"
+  },
+  {
+   "title": "John Keay, The Honourable Company (1991)",
+   "url": "https://openlibrary.org/search?q=The+Honourable+Company+Keay",
+   "unverified": true
+  }
+ ]
+}

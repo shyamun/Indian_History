@@ -1,0 +1,80 @@
+{
+ "id": "tirumala-deva-raya",
+ "name": "Tirumala Deva Raya",
+ "names": {
+  "hi": "तिरुमल देव राय",
+  "kn": "ತಿರುಮಲ ದೇವರಾಯ",
+  "ta": "திருமலை தேவராயர்",
+  "te": "తిరుమల దేవరాయలు",
+  "ml": "തിരുമല ദേവരായർ"
+ },
+ "tagline": "Brother of Rama Raya who escaped Talikota, saved the Vijayanagara court and founded the Aravidu dynasty",
+ "life": "died after 1572",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "hampi",
+  "talikota"
+ ],
+ "summary": "Tirumala Deva Raya was a younger brother of Aliya Rama Raya and, like him, a son-in-law of Krishnadevaraya. He commanded a wing of the Vijayanagara army at Talikota in 1565 and escaped the defeat. He carried the treasury, the royal family and King Sadashiva Raya to the fortress of Penukonda, and around 1570 made himself king there, founding the Aravidu dynasty, the last dynasty of [[dynasty:vijayanagara|Vijayanagara]].",
+ "story": [
+  {
+   "heading": "Escape from Talikota",
+   "when": "1565",
+   "text": [
+    "Tirumala and his brothers [[person:aliya-rama-raya|Rama Raya]] and Venkatadri held the real power at Vijayanagara in the reign of the young king Sadashiva Raya. He married a daughter of [[person:krishnadevaraya|Krishnadevaraya]]. At the [[event:battle-of-talikota|battle of Talikota]] in January 1565 he commanded one wing of the army. When Rama Raya was captured and killed, the army broke; Venkatadri is said to have been killed or lost, but Tirumala escaped.",
+    "He did not try to defend the capital. He gathered the treasury, the royal family and Sadashiva Raya and left for Penukonda, in today's Andhra Pradesh. The Portuguese writer Diogo do Couto later said that the treasure filled more than five hundred elephant loads, which may be an exaggeration. The great city, left almost without defence, was sacked in the following months."
+   ]
+  },
+  {
+   "heading": "King at Penukonda",
+   "when": "c. 1565–1572",
+   "text": [
+    "At first Tirumala ruled in Sadashiva's name. Around 1570 Sadashiva died, and Tirumala took the throne himself, the first crowned king of the Aravidu family. He faced attacks from Bijapur, and the Nayaka governors of the far south grew more independent in these years.",
+    "Later accounts say that he gave three of his sons charge of the three main parts of the kingdom: Sriranga at Penukonda for the Telugu country, Rama at Srirangapatna for the Kannada country, and Venkata at Chandragiri for the Tamil country. Around 1572 he gave up the throne to Sriranga. Some accounts say he lived on in religious retirement for several more years."
+   ]
+  }
+ ],
+ "legacy": [
+  "The dynasty he founded kept Vijayanagara alive for about eighty years after Talikota, ruling from Penukonda, Chandragiri and Vellore, until Bijapur and Golconda took its last lands in the 1640s."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions of the Aravidu kings, Persian histories of the Deccan sultanates, and Portuguese accounts such as Diogo do Couto's."
+  },
+  {
+   "label": "debated",
+   "text": "The record of his reign is thin. The dates of his coronation, of Sadashiva's death and of his own death, and the exact division of the kingdom among his sons, vary between sources; how Sadashiva died is not known."
+  }
+ ],
+ "related": [
+  "aliya-rama-raya",
+  "krishnadevaraya",
+  "ali-adil-shah-i"
+ ],
+ "sources": [
+  {
+   "title": "Battle of Talikota (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battle-of-Talikota",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+Burton+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire (Vijayanagar) (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/ebooks/3310",
+   "unverified": true
+  },
+  {
+   "title": "Tirumala Deva Raya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tirumala_Deva_Raya",
+   "unverified": true
+  }
+ ]
+}

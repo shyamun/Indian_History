@@ -1,0 +1,75 @@
+{
+ "id": "ustad-ali-quli",
+ "name": "Ustad Ali Quli",
+ "names": {
+  "hi": "उस्ताद अली क़ुली",
+  "kn": "ಉಸ್ತಾದ್ ಅಲಿ ಕುಲಿ",
+  "ta": "உஸ்தாத் அலி குலி",
+  "te": "ఉస్తాద్ అలీ కులీ",
+  "ml": "ഉസ്താദ് അലി ഖുലി"
+ },
+ "tagline": "Babur's master gunner, who commanded his cannon at Panipat and cast great guns at Agra",
+ "life": "active 1520s",
+ "regions": [
+  "ganga",
+  "centralasia"
+ ],
+ "places": [
+  "panipat",
+  "agra"
+ ],
+ "summary": "Ustad Ali Quli was the master gunner of Babur, the founder of the Mughal empire. 'Ustad' means master. He commanded Babur's cannon behind the line of carts at Panipat in 1526 and again at Khanwa in 1527, and he cast large guns for Babur at Agra. Almost all we know of him comes from Babur's own memoirs.",
+ "story": [
+  {
+   "heading": "Babur's gunner",
+   "when": "1526–1527",
+   "text": [
+    "Firearms were already known in India before Babur came, but Babur brought trained gunners and matchlock men with him from Kabul. Ali Quli was the senior of them. At the [[event:first-battle-of-panipat|first battle of Panipat]] in April 1526, Babur tied about 700 carts together into a barrier. Behind them stood the matchlock men and the cannon of his gunners, Ustad Ali Quli and Mustafa. Babur writes that he learned this arrangement from the Ottomans.",
+    "The guns were slow to load and fired only a few times, but their noise and smoke frightened the elephants of [[person:ibrahim-lodi|Ibrahim Lodi]]'s army. A year later, at Khanwa, [[person:babur|Babur]] used the same arrangement of carts and guns against Rana Sanga of Mewar, with Ali Quli again in charge of guns."
+   ]
+  },
+  {
+   "heading": "The great guns of Agra",
+   "when": "after 1526",
+   "text": [
+    "Babur mentions Ali Quli often. He describes watching him cast a very large gun at Agra. Part of the casting went wrong, and the master gunner was in despair; Babur says he comforted him and rewarded him. When the gun was finished and fired, Babur noted how far it carried. He also records a rivalry between Ali Quli and the other gunner, Mustafa.",
+    "After Babur's memoirs end, Ali Quli disappears from the record. We do not know where he came from, when he was born or when he died."
+   ]
+  }
+ ],
+ "legacy": [
+  "He stands for the gunners whose cannon helped Babur win, though historians stress that Babur's choice of ground and his horse archers mattered as much as the guns."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Babur's memoirs, the Baburnama, are almost our only source. They tell us what he did in Babur's service in the 1520s, and nothing about his origins or his later life."
+  },
+  {
+   "label": "debated",
+   "text": "How much Babur's guns decided Panipat. Some writers call it the first gunpowder battle in India; others point out that cannon were already used in Gujarat, the Deccan and Vijayanagara before 1526."
+  }
+ ],
+ "related": [
+  "babur",
+  "ibrahim-lodi",
+  "humayun"
+ ],
+ "sources": [
+  {
+   "title": "The Babur-nama in English, translated by Annette S. Beveridge (1922)",
+   "url": "https://openlibrary.org/search?q=Babur-nama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Iqtidar Alam Khan, Gunpowder and Firearms: Warfare in Medieval India (2004)",
+   "url": "https://openlibrary.org/search?q=Gunpowder+and+Firearms+Warfare+in+Medieval+India",
+   "unverified": true
+  },
+  {
+   "title": "Ustad Ali Quli (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ustad_Ali_Quli",
+   "unverified": true
+  }
+ ]
+}

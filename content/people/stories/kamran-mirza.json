@@ -1,0 +1,87 @@
+{
+ "id": "kamran-mirza",
+ "name": "Kamran Mirza",
+ "names": {
+  "hi": "कामरान मिर्ज़ा",
+  "kn": "ಕಾಮ್ರಾನ್ ಮಿರ್ಜಾ",
+  "ta": "காம்ரான் மிர்சா",
+  "te": "కామ్రాన్ మీర్జా",
+  "ml": "കമ്രാൻ മിർസ"
+ },
+ "tagline": "Son of Babur who held Kabul and the Punjab, and was Humayun's rival for twenty years",
+ "life": "c. 1509–1557",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "kabul",
+  "lahore",
+  "kandahar"
+ ],
+ "summary": "Kamran Mirza was a son of Babur and a younger half-brother of the emperor Humayun. He held Kandahar, Kabul and for a time the Punjab, the lands that linked the new Mughal kingdom in India with its homeland in Afghanistan. He would not join Humayun fully against Sher Shah, and after 1540 he fought Humayun for Kabul for many years. In 1553 Humayun had him blinded, and he died in Arabia four years later.",
+ "story": [
+  {
+   "heading": "A share of the kingdom",
+   "when": "c. 1509–1539",
+   "text": [
+    "Kamran was born in about 1509, a son of [[person:babur|Babur]] and Gulrukh Begum. Under his father he governed Kandahar. When Babur died in 1530, [[person:humayun|Humayun]] became emperor and, following Timurid custom, gave lands to his brothers. Kamran kept Kabul and Kandahar, and soon took the Punjab as well. Humayun accepted this.",
+    "So Kamran held the road to the soldiers and horses of the northwest, while Humayun held the newer lands of the Ganga plain. In Lahore, a garden pavilion by the river Ravi is known as Kamran's Baradari, and tradition links it with him. He also wrote poetry in Persian and Turki."
+   ]
+  },
+  {
+   "heading": "Brother and rival",
+   "when": "1539–1553",
+   "text": [
+    "When Sher Shah threatened the Mughals, the brothers met at Agra but could not agree. Kamran went back to Lahore and took many of his troops with him. After Humayun's defeat at Kannauj in 1540 Kamran would not stand and fight, and kept Kabul for himself. See [[event:sher-shah-suri|Sher Shah's rise]].",
+    "Humayun's infant son Akbar fell into the hands of the family in Kabul while his parents were in Iran. When Humayun came back with Persian help, he took Kandahar and then Kabul in 1545. Kamran retook Kabul more than once. During one siege, Mughal writers say, the child Akbar was placed on the walls where his father's guns were firing; the story is told by writers loyal to Akbar.",
+    "Kamran was defeated again and again, and sought help from the Sur Afghans in India and from the Gakkhar chiefs of the Punjab hills. In 1553 the Gakkhar chief handed him over to Humayun."
+   ]
+  },
+  {
+   "heading": "Blinding and death",
+   "when": "1553–1557",
+   "text": [
+    "Many of Humayun's nobles urged him to put Kamran to death. Humayun instead had him blinded. His sister [[person:gulbadan-begum|Gulbadan Begum]]'s memoir breaks off around this time. Kamran was allowed to go on pilgrimage to Mecca, and he died in Arabia in 1557."
+   ]
+  }
+ ],
+ "legacy": [
+  "His long quarrel with Humayun shows how Timurid custom, which gave every prince a share, kept the early Mughal state divided; Akbar later kept power far more firmly in his own hands."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Gulbadan Begum's Humayun-nama, the memoir of Jauhar, Humayun's ewer-bearer, and Abul Fazl's Akbarnama, all written by people on Humayun's side."
+  },
+  {
+   "label": "tradition",
+   "text": "The link between Kamran and the Baradari in Lahore, and some stories of the sieges of Kabul, come from later tradition or from writers hostile to him."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Kamran was simply disloyal, as the Mughal histories say, or a prince defending the share his father's custom gave him."
+  }
+ ],
+ "related": [
+  "humayun",
+  "babur",
+  "gulbadan-begum"
+ ],
+ "sources": [
+  {
+   "title": "Gulbadan Begum, The History of Humayun (Humayun-nama), translated by Annette S. Beveridge (1902)",
+   "url": "https://openlibrary.org/search?q=History+of+Humayun+Gulbadan+Begum+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "John F. Richards, The Mughal Empire (The New Cambridge History of India, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Mughal+Empire+Richards",
+   "unverified": true
+  },
+  {
+   "title": "Kamran Mirza (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kamran_Mirza",
+   "unverified": true
+  }
+ ]
+}

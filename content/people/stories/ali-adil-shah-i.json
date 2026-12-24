@@ -1,0 +1,83 @@
+{
+ "id": "ali-adil-shah-i",
+ "name": "Ali Adil Shah I",
+ "names": {
+  "hi": "अली आदिलशाह प्रथम",
+  "kn": "ಒಂದನೇ ಅಲಿ ಆದಿಲ್ ಶಾ",
+  "ta": "முதலாம் அலி ஆதில் ஷா",
+  "te": "మొదటి అలీ ఆదిల్ షా",
+  "ml": "അലി ആദിൽ ഷാ ഒന്നാമൻ"
+ },
+ "tagline": "Sultan of Bijapur who joined the alliance that defeated Vijayanagara at Talikota",
+ "life": "died 1580; r. 1558–1580",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "bijapur",
+  "talikota"
+ ],
+ "summary": "Ali Adil Shah I was the fifth sultan of Bijapur, one of the Deccan sultanates. At first he was an ally of Aliya Rama Raya of Vijayanagara, but he turned against him and helped to form the alliance of four sultans that defeated Vijayanagara at Talikota in 1565. In the years after, Bijapur expanded south into Karnataka. He built the walls of Bijapur and began its great mosque, and his wife Chand Bibi became one of the best-known women of the Deccan.",
+ "story": [
+  {
+   "heading": "Ally of Vijayanagara",
+   "when": "1558–1563",
+   "text": [
+    "Ali was the son of Ibrahim Adil Shah I and became sultan of Bijapur in 1558. The Adil Shahs were one of the five [[dynasty:deccan-sultans|Deccan sultanates]] that grew out of the Bahmani kingdom. They were rivals of one another as much as of Vijayanagara, and they fought often over the rich Raichur doab between the Krishna and Tungabhadra rivers.",
+    "In his first years Ali sided with [[person:aliya-rama-raya|Aliya Rama Raya]], the regent who held real power at Vijayanagara. Their armies, with Golconda's, invaded the sultanate of Ahmadnagar in the early 1560s. Persian writers later complained that the Vijayanagara troops caused great destruction there."
+   ]
+  },
+  {
+   "heading": "Talikota",
+   "when": "1564–1565",
+   "text": [
+    "Then the sultans made peace with one another. Ali made an alliance with [[person:hussain-nizam-shah-i|Hussain Nizam Shah I]] of Ahmadnagar, sealed by marriages: he married Hussain's daughter [[person:chand-bibi|Chand Bibi]], and the disputed town of Sholapur was given as part of the settlement. Golconda and Bidar joined them.",
+    "According to the historian Firishta, who wrote at Bijapur about forty years later, the war began when Ali sent an envoy to Rama Raya asking for the return of land, including Raichur and Mudgal, and Rama Raya refused. Other accounts tell it differently. In January 1565 the allied armies defeated Vijayanagara near the Krishna, Rama Raya was killed and the capital at Hampi was sacked. Read [[event:battle-of-talikota|the battle of Talikota]]."
+   ]
+  },
+  {
+   "heading": "Bijapur grows",
+   "when": "1565–1580",
+   "text": [
+    "Bijapur gained most from the victory in the long run. Ali's armies pushed south into Karnataka in the following years. In 1570–1571 he besieged the Portuguese at Goa, in a league with Ahmadnagar, but could not take it.",
+    "At home, work on the walls of Bijapur and on its Jami Masjid is linked with his reign. He was killed in 1580. Because he had no son, his young nephew [[person:ibrahim-adil-shah-ii|Ibrahim Adil Shah II]] became sultan, and Chand Bibi governed for a time for the boy."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him Bijapur became the strongest of the Deccan sultanates, the base from which his successors ruled much of Karnataka until the Mughal conquest of 1686."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Firishta's history, written at Bijapur in the early 1600s, other Persian chronicles of the Deccan, Portuguese records of the siege of Goa, and buildings and inscriptions at Bijapur."
+  },
+  {
+   "label": "debated",
+   "text": "Why the alliance against Vijayanagara formed, and how far religion mattered in it. Many historians today see Talikota more as a war of shifting alliances among Deccan states than as a war of faiths."
+  }
+ ],
+ "related": [
+  "chand-bibi",
+  "aliya-rama-raya",
+  "ibrahim-adil-shah-ii"
+ ],
+ "sources": [
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761 (Cambridge, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+Eaton",
+   "unverified": true
+  },
+  {
+   "title": "Battle of Talikota (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battle-of-Talikota",
+   "unverified": true
+  },
+  {
+   "title": "Ali Adil Shah I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ali_Adil_Shah_I",
+   "unverified": true
+  }
+ ]
+}

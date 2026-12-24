@@ -1,0 +1,76 @@
+{
+ "id": "mir-jumla",
+ "name": "Mir Jumla",
+ "names": {
+  "hi": "मीर जुमला",
+  "kn": "ಮೀರ್ ಜುಮ್ಲಾ",
+  "ta": "மீர் ஜும்லா",
+  "te": "మీర్ జుమ్లా",
+  "ml": "മീർ ജുംല"
+ },
+ "tagline": "Iranian-born diamond merchant who became Golconda's chief minister, then Aurangzeb's general and governor of Bengal, and invaded Assam",
+ "life": "c. 1591–1663",
+ "regions": [
+  "deccan",
+  "east",
+  "northeast"
+ ],
+ "places": [
+  "golconda",
+  "dhaka",
+  "guwahati"
+ ],
+ "summary": "Mir Jumla, born Mir Muhammad Said in Iran, made a fortune trading diamonds in the Golconda kingdom and rose to be its chief minister and general. In 1656 he went over to the Mughals and became one of Aurangzeb's most trusted commanders. As governor of Bengal he invaded Assam in 1662, took the Ahom capital and forced a harsh treaty on the Ahoms. He died on the way back in March 1663, and the treaty he made led to the war that ended at Saraighat.",
+ "story": [
+  {
+   "heading": "Diamonds and Golconda",
+   "when": "c. 1591–1656",
+   "text": [
+    "He was born about 1591 in Iran, the son of a poor oil merchant, and came to the Deccan as a clerk to a diamond merchant. In the Golconda kingdom he built up his own trade in diamonds and in shipping, and the sultan Abdullah Qutb Shah took him into service in 1637. As Golconda's chief minister and general he led campaigns in the Carnatic to the south, taking forts such as Udayagiri and, in 1650, Gandikota, with the help of European gunners. He became one of the richest men in India, and traded with jewellers such as [[person:jean-baptiste-tavernier|Jean-Baptiste Tavernier]].",
+    "His power alarmed the sultan, and he turned to [[person:aurangzeb|Aurangzeb]], then Mughal viceroy of the Deccan. In 1656 he joined the Mughals, and [[person:shah-jahan|Shah Jahan]] made him diwan, the chief finance minister of the empire. Writers of the time say he presented the emperor with a great diamond; some later writers identify it with the Koh-i-Noor, but this is uncertain."
+   ]
+  },
+  {
+   "heading": "Aurangzeb's general",
+   "when": "1657–1663",
+   "text": [
+    "In the war of succession among Shah Jahan's sons he backed Aurangzeb. In January 1659 he fought for him at Khajwa against Prince Shah Shuja, then pursued Shuja into Bengal; by the time he reached Dhaka in May 1660 Shuja had fled to Arakan. Aurangzeb made him governor of Bengal, and he made Dhaka the capital again.",
+    "In 1661 he occupied Cooch Behar, and early in 1662 he invaded Assam with a large army and a river fleet. He took Guwahati and, on 17 March 1662, the Ahom capital Garhgaon, near today's Sivasagar. But the monsoon, floods, disease and Ahom attacks wore down his army. By the Treaty of Ghilajharighat in January 1663 the Ahoms gave up western Assam and promised a large payment. Ahom accounts also accuse his troops of plundering temples and royal graves. He fell ill and died on 30 March 1663, on his way back to Bengal. Read [[event:battle-of-saraighat|the story of Saraighat]], the war that followed under [[person:chakradhwaj-singha|Chakradhwaj Singha]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was one of the most able soldiers and administrators of his age, a merchant who became a minister and a general in two kingdoms.",
+  "His Assam campaign showed both the reach and the limits of Mughal power: it won a treaty but no lasting hold on the Brahmaputra valley."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories, especially the eyewitness account of his Assam campaign by Shihabuddin Talish, the Ahom buranjis, and the writings of European travellers such as Tavernier and Bernier."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the diamond he gave Shah Jahan was the Koh-i-Noor, and the exact date and place of his death on the march back from Assam."
+  }
+ ],
+ "related": [
+  "aurangzeb",
+  "shah-jahan",
+  "chakradhwaj-singha"
+ ],
+ "sources": [
+  {
+   "title": "Mir Jumla II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mir_Jumla_II"
+  },
+  {
+   "title": "The Ahom–Mughal Conflict (Vivekananda International Foundation)",
+   "url": "https://www.vifindia.org/sites/default/files/The-Ahom-Mughal-Conflict.pdf"
+  },
+  {
+   "title": "Jagadish Narayan Sarkar, The Life of Mir Jumla (1951)",
+   "url": "https://openlibrary.org/search?q=The+Life+of+Mir+Jumla",
+   "unverified": true
+  }
+ ]
+}

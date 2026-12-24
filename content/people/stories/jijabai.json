@@ -1,0 +1,87 @@
+{
+ "id": "jijabai",
+ "name": "Jijabai",
+ "names": {
+  "hi": "जीजाबाई",
+  "kn": "ಜೀಜಾಬಾಯಿ",
+  "ta": "ஜீஜாபாய்",
+  "te": "జీజాబాయి",
+  "ml": "ജീജാബായി"
+ },
+ "tagline": "Mother of Shivaji, who brought him up at Pune and lived to see him crowned",
+ "life": "c. 1598–1674",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "pune",
+  "raigad"
+ ],
+ "summary": "Jijabai, daughter of the Maratha noble Lakhuji Jadhav of Sindkhed, was the wife of Shahaji Bhonsle and the mother of Shivaji. While her husband served the Deccan sultans far away in the south, she brought Shivaji up on the family lands around Pune. Maratha tradition gives her a central place in forming his ideals. She saw him crowned at Raigad in June 1674 and died about eleven days later.",
+ "story": [
+  {
+   "heading": "Daughter of Sindkhed",
+   "when": "c. 1598–1630",
+   "text": [
+    "Tradition gives her birth as 12 January 1598, at Sindkhed in the north of today's Maharashtra. Her father, Lakhuji Jadhav, was one of the most powerful Maratha nobles in the service of the sultans of Ahmadnagar. She was married young to Shahaji, son of Maloji Bhonsle, another Maratha commander of the same court. In 1629, records say, Lakhuji and some of his sons were killed at the sultan's court.",
+    "Her son [[person:shivaji|Shivaji]] was born at the hill fort of Shivneri, near Junnar. The date now officially used in Maharashtra is 19 February 1630; another tradition gives 1627. She also had an elder son, Sambhaji, who grew up with his father."
+   ]
+  },
+  {
+   "heading": "Pune",
+   "when": "1630s–1650s",
+   "text": [
+    "Shahaji went on to serve the sultans of Bijapur and spent most of his life in the south, around Bengaluru. Jijabai and the young Shivaji lived on his estate at Pune, which was run by the steward Dadaji Konddev. Here Shivaji grew up among the farmers of the Maval hills, who became his first soldiers.",
+    "Maratha chronicles and ballads say that Jijabai told her son the stories of the Ramayana and the Mahabharata, and that she shaped his wish to found a kingdom of his own. These accounts were written after his rise, and it is hard to know how much of them is memory and how much is later praise. But it is clear that she was the parent who was with him in his youth."
+   ]
+  },
+  {
+   "heading": "Mother of a king",
+   "when": "1660s–1674",
+   "text": [
+    "When Shivaji went to [[person:aurangzeb|Aurangzeb]]'s court at Agra in 1666, Maratha accounts say that Jijabai watched over his lands with the ministers until he escaped and came home. She also brought up her grandson [[person:sambhaji|Sambhaji]], whose mother had died when he was a small child.",
+    "She lived to see the [[event:coronation-of-shivaji|coronation at Raigad]] on 6 June 1674. On 17 June she died at Pachad, a village at the foot of the fort. Some advisers took her death as a bad omen, and a second coronation was held that September. Her memorial stands at Pachad."
+   ]
+  }
+ ],
+ "legacy": [
+  "Remembered in Maharashtra as Rajmata Jijau, the mother who raised the founder of the [[dynasty:marathas|Maratha]] kingdom. Her birth anniversary is marked every January at Sindkhed Raja, and schools, parks and an engineering institute in Mumbai bear her name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Few documents of the time mention her: Marathi chronologies such as the Jedhe Shakavali give the date of her death, and letters and grants of the Bhonsle family refer to her."
+  },
+  {
+   "label": "tradition",
+   "text": "Her role in shaping Shivaji's ideals comes mostly from the bakhars, later Marathi chronicles, and from ballads, which add many stories and speeches."
+  },
+  {
+   "label": "debated",
+   "text": "Her year of birth, and how far the image of her as Shivaji's guide was built up after his rise."
+  }
+ ],
+ "related": [
+  "shivaji",
+  "sambhaji",
+  "gaga-bhatt"
+ ],
+ "sources": [
+  {
+   "title": "James W. Laine, Shivaji: Hindu King in Islamic India (Oxford, 2003)",
+   "url": "https://openlibrary.org/search?q=Shivaji+Hindu+King+in+Islamic+India+Laine",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, Shivaji and His Times (1919)",
+   "url": "https://openlibrary.org/search?q=Shivaji+and+His+Times+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Jijabai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jijabai",
+   "unverified": true
+  }
+ ]
+}

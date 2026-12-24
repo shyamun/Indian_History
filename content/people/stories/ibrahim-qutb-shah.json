@@ -1,0 +1,76 @@
+{
+ "id": "ibrahim-qutb-shah",
+ "name": "Ibrahim Qutb Shah",
+ "names": {
+  "hi": "इब्राहिम क़ुतुबशाह",
+  "kn": "ಇಬ್ರಾಹಿಂ ಕುತುಬ್ ಶಾ",
+  "ta": "இப்ராஹிம் குதுப் ஷா",
+  "te": "ఇబ్రహీం కుతుబ్ షా",
+  "ml": "ഇബ്രാഹിം കുത്തബ് ഷാ"
+ },
+ "tagline": "Sultan of Golconda who grew up in exile at Vijayanagara, fought against it at Talikota, and patronised Telugu poets",
+ "life": "1530–1580",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "golconda",
+  "hyderabad",
+  "hampi"
+ ],
+ "summary": "Ibrahim Qutb Shah was the son of Sultan Quli, founder of the Golconda sultanate. After his father's murder in 1543 he fled to Vijayanagara and lived there for about seven years as a guest of Rama Raya. He returned to take the throne in 1550 and ruled for thirty years. He joined the alliance that defeated Vijayanagara at Talikota in 1565, and Telugu poets at his court remembered him as Malki Bharama.",
+ "story": [
+  {
+   "heading": "Exile at Vijayanagara",
+   "when": "1530–1550",
+   "text": [
+    "Ibrahim was born in 1530, a son of Sultan Quli Qutb Shah, who had made Golconda an independent kingdom after the Bahmani state broke up. In 1543 Sultan Quli was murdered, and Ibrahim's brother Jamshid took the throne. Ibrahim fled south to [[dynasty:vijayanagara|Vijayanagara]], where [[person:aliya-rama-raya|Rama Raya]] gave him shelter. He spent about seven years there and came to know its court well.",
+    "Jamshid died in 1550, and after a short period of confusion Ibrahim returned and was crowned sultan of Golconda in July 1550."
+   ]
+  },
+  {
+   "heading": "Sultan of Golconda",
+   "when": "1550–1580",
+   "text": [
+    "Like the other sultans of the Deccan, Ibrahim changed sides more than once in the wars of the region. In the end he joined the alliance of Ahmadnagar, Bijapur and Bidar against his former host, and fought at the [[event:battle-of-talikota|battle of Talikota]] in 1565, where Rama Raya was killed. Records also say he married a daughter of [[person:hussain-nizam-shah-i|Hussain Nizam Shah I]] of Ahmadnagar. After the battle Golconda, like Bijapur, pushed into lands that had belonged to Vijayanagara.",
+    "He strengthened the walls of Golconda fort. The Hussain Sagar lake, later a landmark of Hyderabad, was built in his reign, and he laid out the Ibrahim Bagh garden. His son and successor, Muhammad Quli Qutb Shah, founded the city of Hyderabad about ten years after his death.",
+    "Ibrahim's court used Persian, but he also patronised Telugu literature. Poets such as Addanki Gangadhara and Kandukuri Rudrakavi wrote under his patronage, and in Telugu he was called Malki Bharama. He died in June 1580."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign shows how closely the Deccan's courts were tied: a sultan who grew up at a Hindu court, fought against it, and made Telugu poetry part of the life of his own."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories of the Qutb Shahi kings and of the Deccan, including Firishta; inscriptions at Golconda; and Telugu poems dedicated to him or written at his court."
+  },
+  {
+   "label": "debated",
+   "text": "His exact role and changes of side in the wars before Talikota, which the Persian chroniclers tell differently."
+  }
+ ],
+ "related": [
+  "aliya-rama-raya",
+  "hussain-nizam-shah-i",
+  "ali-adil-shah-i"
+ ],
+ "sources": [
+  {
+   "title": "Manu S. Pillai, Rebel Sultans: The Deccan from Khilji to Shivaji (2018)",
+   "url": "https://openlibrary.org/search?q=Rebel+Sultans+Pillai",
+   "unverified": true
+  },
+  {
+   "title": "Battle of Talikota (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battle-of-Talikota",
+   "unverified": true
+  },
+  {
+   "title": "Ibrahim Quli Qutb Shah Wali (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_Quli_Qutb_Shah_Wali",
+   "unverified": true
+  }
+ ]
+}

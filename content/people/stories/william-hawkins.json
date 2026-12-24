@@ -1,0 +1,74 @@
+{
+ "id": "william-hawkins",
+ "name": "William Hawkins",
+ "names": {
+  "hi": "विलियम हॉकिंस",
+  "kn": "ವಿಲಿಯಂ ಹಾಕಿನ್ಸ್",
+  "ta": "வில்லியம் ஹாக்கின்ஸ்",
+  "te": "విలియం హాకిన్స్",
+  "ml": "വില്യം ഹോക്കിൻസ്"
+ },
+ "tagline": "Sea captain who brought the first East India Company ship to an Indian port and spent two years at Jahangir's court",
+ "life": "died 1613",
+ "regions": [
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "surat",
+  "agra"
+ ],
+ "summary": "William Hawkins commanded the Hector, the first East India Company ship to reach an Indian port, at Surat in August 1608. He went on to Agra and spent more than two years at the court of the Mughal emperor Jahangir, who gave him a rank and found him a wife. But he could not win a lasting grant to trade, and he left in 1611. He died at sea on the way home in 1613.",
+ "story": [
+  {
+   "heading": "From Surat to Agra",
+   "when": "1607–1609",
+   "text": [
+    "He came from a well-known family of English seamen; the admiral John Hawkins was his uncle. His date of birth is not known. In April 1607 he sailed from England in command of the Hector, and on 24 August 1608 he reached Surat, the main Mughal port on the west coast.",
+    "The Portuguese, who were strong at sea nearby, and some of Surat's officials opposed the English. Hawkins decided to go to the emperor himself, and in 1609 he reached [[person:jahangir|Jahangir]]'s court at Agra. Read [[event:east-india-company-chartered|the story of the Company's first years]]."
+   ]
+  },
+  {
+   "heading": "At Jahangir's court",
+   "when": "1609–1613",
+   "text": [
+    "Hawkins spoke Turkish, which helped him at court, and Jahangir received him warmly. He made Hawkins a mansabdar, a holder of Mughal rank, with a rank of 400 horse and an income to go with it. Jahangir also asked him to marry, and Hawkins married Mariam, the daughter of an Armenian Christian. A title he received is usually given as 'Inglis Khan', the English Khan.",
+    "None of this brought what the Company wanted. The Portuguese at court worked against him, Surat's officials did not want to anger them, and in 1610 he fell out of favour over a dispute about indigo. He could not get permission to set up an English trading house. In November 1611 he left Agra and returned to Surat, and soon afterwards he left India with an English fleet. The grant came only in 1613, after English ships beat the Portuguese at Swally near Surat.",
+    "Hawkins sailed home from Southeast Asia in 1613 but died on board ship that autumn, before reaching England. Mariam later married another English captain, Gabriel Towerson."
+   ]
+  }
+ ],
+ "legacy": [
+  "He opened the first direct contact between the East India Company and the Mughal court, and his account of Jahangir's court and wealth was one of the first that English readers had."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Hawkins's own account of his years in India, printed by Samuel Purchas in 1625 and later edited by Clements Markham and William Foster, and the Company's early letters."
+  },
+  {
+   "label": "debated",
+   "text": "How much his failure was due to Portuguese opposition and Mughal court politics, and how much to his own handling of the court. Some details of his stay are known only from his own account."
+  }
+ ],
+ "related": [
+  "jahangir",
+  "sir-thomas-roe",
+  "sir-thomas-smythe"
+ ],
+ "sources": [
+  {
+   "title": "William Hawkins (fl. c. 1600) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/William_Hawkins_(fl._c._1600)"
+  },
+  {
+   "title": "Hawkins, William (Who Was Who in Indology)",
+   "url": "https://whowaswho-indology.info/2883/hawkins-william/"
+  },
+  {
+   "title": "Captain William Hawkins, his relations of the occurrents in India (Hakluyt Society, Cambridge)",
+   "url": "https://www.cambridge.org/core/books/hawkins-voyages-during-the-reigns-of-henry-viii-queen-elizabeth-and-james-i/captain-william-hawkins-his-relations-of-the-occurrents-which-happened-in-the-time-of-his-residence-in-india-in-the-country-of-the-great-mogol/BC9DC479BEA846EA04CD0800E9CDCC22",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "hussain-nizam-shah-i",
+ "name": "Hussain Nizam Shah I",
+ "names": {
+  "hi": "हुसैन निज़ामशाह प्रथम",
+  "kn": "ಒಂದನೇ ಹುಸೇನ್ ನಿಜಾಮ್ ಶಾ",
+  "ta": "முதலாம் ஹுசைன் நிஜாம் ஷா",
+  "te": "మొదటి హుస్సేన్ నిజాం షా",
+  "ml": "ഹുസൈൻ നിസാം ഷാ ഒന്നാമൻ"
+ },
+ "tagline": "Sultan of Ahmadnagar who led the alliance that defeated Vijayanagara at Talikota in 1565",
+ "life": "died 1565",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "ahmednagar",
+  "talikota"
+ ],
+ "summary": "Hussain Nizam Shah I ruled the sultanate of Ahmadnagar, one of the five [[dynasty:deccan-sultans|Deccan sultanates]], from 1553 until his death in 1565. His kingdom suffered from invasions by Vijayanagara and its allies, and in 1564 he made peace with his old enemy Bijapur, giving his daughter Chand Bibi in marriage to its sultan. At Talikota in January 1565 he held the allied centre and ordered the execution of Rama Raya. He died only a few months later.",
+ "story": [
+  {
+   "heading": "A young sultan among rivals",
+   "when": "1553–1563",
+   "text": [
+    "Hussain was the son of Burhan Nizam Shah I and came to the throne as a young man when his father died in 1553. His capital, Ahmadnagar, lay in the northwestern Deccan. Like the other sultans who had inherited the lands of the old Bahmani kingdom, he fought his neighbours often, above all Bijapur, and the border forts between them changed hands many times.",
+    "In the early 1560s [[person:aliya-rama-raya|Rama Raya]] of Vijayanagara, allied with Bijapur and Golconda, invaded Ahmadnagar. Persian writers describe great destruction in his lands and insults to the sultan. These events made him one of the sultans most eager to strike back."
+   ]
+  },
+  {
+   "heading": "The alliance and Talikota",
+   "when": "1564–1565",
+   "text": [
+    "In 1564 Hussain and [[person:ali-adil-shah-i|Ali Adil Shah I]] of Bijapur, long enemies, sealed an alliance with marriages. Hussain's daughter [[person:chand-bibi|Chand Bibi]] married Ali Adil Shah, and the disputed town of Sholapur was part of the settlement. Golconda and Bidar joined them. Ibrahim Qutb Shah of Golconda is also recorded as married to one of Hussain's daughters.",
+    "At the [[event:battle-of-talikota|battle of Talikota]] on 23 January 1565 Hussain commanded the allied centre. Firishta writes that he placed a strong force of artillery in front of his lines, under a gunner named Rumi Khan. When Rama Raya was captured and brought to him, Hussain had him beheaded at once and his head raised on a spear, and the Vijayanagara army broke."
+   ]
+  },
+  {
+   "heading": "Death and memory",
+   "when": "1565",
+   "text": [
+    "Hussain died at Ahmadnagar in June 1565, about five months after the battle. His widow, Khunza Humayun, governed for a time for their young son, Murtaza Nizam Shah I. A Persian poem in praise of Hussain and his queen, the Tarif-i Husain Shahi, was made at his court around this time. Its paintings, among the earliest known from the Deccan, show the Talikota campaign, and the manuscript is now kept at the Bharata Itihasa Samshodhaka Mandala in Pune."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the victor of Talikota, the battle that ended Vijayanagara's greatness, and as the father of Chand Bibi, who later defended Ahmadnagar against the Mughals."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories written at the Deccan courts, especially Firishta's, and the illustrated Tarif-i Husain Shahi made at Ahmadnagar around 1565."
+  },
+  {
+   "label": "debated",
+   "text": "Details of the battle, including how much his artillery decided it, come mainly from Firishta, who wrote about forty years later at Bijapur."
+  }
+ ],
+ "related": [
+  "aliya-rama-raya",
+  "chand-bibi",
+  "ali-adil-shah-i"
+ ],
+ "sources": [
+  {
+   "title": "Battle of Talikota (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battle-of-Talikota",
+   "unverified": true
+  },
+  {
+   "title": "Manu S. Pillai, Rebel Sultans: The Deccan from Khilji to Shivaji (2018)",
+   "url": "https://openlibrary.org/search?q=Rebel+Sultans+Pillai",
+   "unverified": true
+  },
+  {
+   "title": "Hussain Nizam Shah I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hussain_Nizam_Shah_I",
+   "unverified": true
+  },
+  {
+   "title": "Tarif-i Husain Shahi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tarif-i_Husain_Shahi",
+   "unverified": true
+  }
+ ]
+}

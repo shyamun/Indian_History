@@ -1,0 +1,82 @@
+{
+ "id": "jean-baptiste-tavernier",
+ "name": "Jean-Baptiste Tavernier",
+ "names": {
+  "hi": "ज़्याँ-बैप्टिस्ट टैवर्नियर",
+  "kn": "ಜೀನ್-ಬ್ಯಾಪ್ಟಿಸ್ಟ್ ತವರ್ನಿಯೇ",
+  "ta": "ஜான்-பாப்டிஸ்ட் டவர்னியர்",
+  "te": "జాన్-బాప్తిస్త్ టావెర్నియర్",
+  "ml": "ഷാൻ-ബാപ്റ്റിസ്റ്റ് ടവേർണിയേ"
+ },
+ "tagline": "French jeweller who travelled six times to the East, traded in Golconda diamonds and described Mughal India",
+ "life": "1605–1689",
+ "regions": [
+  "ganga",
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "agra",
+  "golconda",
+  "surat"
+ ],
+ "summary": "Jean-Baptiste Tavernier was a French jeweller who made six long journeys to Iran and India between 1630 and 1668. He visited Agra while the Taj Mahal was being built, went to the diamond mines of Golconda, sold jewels to Mughal nobles and to the emperor Aurangzeb, and was shown the imperial treasury. His book of travels, published in 1676, is a much-used source, though some of his figures and stories cannot be checked.",
+ "story": [
+  {
+   "heading": "A jeweller on the road",
+   "when": "1605–1655",
+   "text": [
+    "He was born in Paris in 1605 into a Protestant family. His first journey, from 1630 to 1633, took him through Constantinople to Iran.",
+    "On his second journey, from 1638 to 1643, he reached India. He visited the court of [[person:shah-jahan|Shah Jahan]] at Agra and made his first trip to the diamond mines in the Golconda kingdom, the world's main source of diamonds at the time. Later journeys took him to Surat, Golconda and the Mughal cities again. He traded with great nobles, among them [[person:mir-jumla|Mir Jumla]], who had made his own fortune in diamonds."
+   ]
+  },
+  {
+   "heading": "The Taj and the treasury",
+   "when": "1640s–1668",
+   "text": [
+    "Tavernier wrote that 20,000 men worked on the Taj Mahal for twenty-two years. These figures are often repeated but cannot be checked. He also said that Shah Jahan had planned a second tomb across the river; most historians think this is a legend. Read [[event:taj-mahal|the story of the Taj Mahal]].",
+    "His fifth and sixth journeys, from 1657 to 1668, were in India alone. After he sold [[person:aurangzeb|Aurangzeb]] a fine pearl, he was allowed to see the imperial jewels, and he described them in detail, including a great rose-cut diamond that is usually identified as the Great Mogul diamond, and the Peacock Throne."
+   ]
+  },
+  {
+   "heading": "Baron of Aubonne",
+   "when": "1668–1689",
+   "text": [
+    "In 1668 he sold Louis XIV of France a large blue diamond from India, with many other stones, and received a title of nobility. The stone, later recut, is believed to survive as the Hope diamond. In 1676 he published his Six Voyages. As a Protestant he left France after Louis XIV withdrew the toleration of Protestants in 1685, and he died in Moscow in 1689, aged about 84."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Travels are one of the main European accounts of Mughal India and the diamond trade of the Deccan, read with care because he sometimes repeated hearsay as fact."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own book, Les Six Voyages (1676), translated into English by Valentine Ball as Travels in India, and French records of his sale of jewels to Louis XIV."
+  },
+  {
+   "label": "debated",
+   "text": "How reliable his numbers and stories are, such as the size of the Taj workforce and the 'black Taj', and which surviving diamonds match the stones he described."
+  }
+ ],
+ "related": [
+  "shah-jahan",
+  "aurangzeb",
+  "mir-jumla"
+ ],
+ "sources": [
+  {
+   "title": "Jean-Baptiste Tavernier (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Tavernier"
+  },
+  {
+   "title": "Art N Soul: A French Jeweller in India (Sahapedia)",
+   "url": "https://www.sahapedia.org/art-n-soul-french-jeweller-india"
+  },
+  {
+   "title": "Tavernier, Travels in India, tr. Valentine Ball (archive.org)",
+   "url": "https://archive.org/download/travelsinindia00tave/travelsinindia00tave.pdf",
+   "unverified": true
+  }
+ ]
+}

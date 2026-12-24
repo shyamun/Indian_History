@@ -1,0 +1,80 @@
+{
+ "id": "mumtaz-mahal",
+ "name": "Mumtaz Mahal",
+ "names": {
+  "hi": "मुमताज़ महल",
+  "kn": "ಮುಮ್ತಾಜ್ ಮಹಲ್",
+  "ta": "மும்தாஜ் மகால்",
+  "te": "ముంతాజ్ మహల్",
+  "ml": "മുംതാസ് മഹൽ"
+ },
+ "tagline": "Mughal empress, wife of Shah Jahan, for whom the Taj Mahal was built",
+ "life": "1593–1631",
+ "regions": [
+  "ganga",
+  "deccan"
+ ],
+ "places": [
+  "agra"
+ ],
+ "summary": "Mumtaz Mahal, born Arjumand Banu Begum, was the daughter of the Mughal noble Asaf Khan and the niece of Empress Nur Jahan. She married Prince Khurram, the future Shah Jahan, in 1612 and was his constant companion, travelling with him even during his rebellion against his father. She died at Burhanpur in 1631 after giving birth to their fourteenth child, and Shah Jahan built the Taj Mahal at Agra as her tomb.",
+ "story": [
+  {
+   "heading": "A family close to the throne",
+   "when": "1593–1612",
+   "text": [
+    "Arjumand Banu Begum was born at Agra in April 1593, into a Persian family that had risen high in Mughal service. Her grandfather, Mirza Ghiyas Beg, became a minister of [[person:jahangir|Jahangir]], and her aunt married Jahangir and became Empress [[person:nur-jahan|Nur Jahan]]. Her father, Asaf Khan, was one of the most powerful nobles of the court.",
+    "She was betrothed to Prince Khurram in 1607 and married him in 1612. She is remembered by her title, Mumtaz Mahal, often explained as 'the chosen one of the palace'."
+   ]
+  },
+  {
+   "heading": "The prince's companion",
+   "when": "1612–1631",
+   "text": [
+    "Court histories describe her as Khurram's closest companion. She travelled with him on campaigns and through the years of his rebellion against his father in the 1620s, when the prince moved across the Deccan and as far east as Bengal. When he became emperor as [[person:shah-jahan|Shah Jahan]] in 1628 she became empress, and reports say he entrusted her with the imperial seal.",
+    "The court histories say she bore him fourteen children, of whom seven survived infancy. Among them were Jahanara, Dara Shikoh, Shah Shuja, Roshanara and [[person:aurangzeb|Aurangzeb]], whose struggle for the throne would later end Shah Jahan's reign."
+   ]
+  },
+  {
+   "heading": "Death and the tomb",
+   "when": "1631–1632",
+   "text": [
+    "In 1631 Shah Jahan was at Burhanpur, directing a war in the Deccan, and Mumtaz Mahal was with him. She died there on 17 June 1631 after giving birth to a daughter. Court historians record that the emperor mourned deeply. She was first buried in a garden at Burhanpur; in December 1631 her body was sent to Agra, and in early 1632 it was buried again on the bank of the Yamuna, where [[event:taj-mahal|the Taj Mahal]] was built over her grave."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is known to the world through the Taj Mahal, where her cenotaph lies at the exact centre of the main chamber, with Shah Jahan's beside it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court histories of Jahangir's and Shah Jahan's reigns, such as Abdul Hamid Lahori's Padshahnama, which record her marriage, children, death and burial; the Taj Mahal itself."
+  },
+  {
+   "label": "debated",
+   "text": "Beyond what the court histories say, little is known of her own views or role in government, and stories of her political influence are hard to check."
+  }
+ ],
+ "related": [
+  "shah-jahan",
+  "nur-jahan",
+  "aurangzeb"
+ ],
+ "sources": [
+  {
+   "title": "Mumtaz Mahal (Taj Mahal, official website)",
+   "url": "https://tajmahal.gov.in/the-cause-of-the-taj.aspx"
+  },
+  {
+   "title": "Diana and Michael Preston, A Teardrop on the Cheek of Time: The Story of the Taj Mahal (2007)",
+   "url": "https://openlibrary.org/search?q=A+Teardrop+on+the+Cheek+of+Time",
+   "unverified": true
+  },
+  {
+   "title": "Mumtaz Mahal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mumtaz_Mahal",
+   "unverified": true
+  }
+ ]
+}

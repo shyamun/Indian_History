@@ -1,0 +1,84 @@
+{
+ "id": "man-singh",
+ "name": "Man Singh",
+ "names": {
+  "hi": "मान सिंह",
+  "kn": "ಮಾನ್ ಸಿಂಗ್",
+  "ta": "மான் சிங்",
+  "te": "మాన్ సింగ్",
+  "ml": "മാൻ സിംഗ്"
+ },
+ "tagline": "Kachhwaha prince of Amber who became one of Akbar's greatest generals and governors",
+ "life": "1550–1614",
+ "regions": [
+  "west",
+  "ganga",
+  "east",
+  "northwest"
+ ],
+ "places": [
+  "haldighati",
+  "kabul",
+  "agra"
+ ],
+ "summary": "Man Singh was a prince, and from 1589 the raja, of Amber, the Kachhwaha kingdom near today's Jaipur. He entered [[person:akbar|Akbar]]'s service as a boy and rose to be one of the highest nobles of the [[dynasty:mughals|Mughal]] empire. He commanded the Mughal army at Haldighati in 1576, governed Kabul, Bihar and Bengal, and built temples and palaces. He died in the Deccan in 1614, in the reign of Jahangir.",
+ "story": [
+  {
+   "heading": "A Rajput at the Mughal court",
+   "when": "1550–1576",
+   "text": [
+    "Man Singh was born at Amber in December 1550, the son of Bhagwant Das and grandson of Raja Bharmal. In 1562 Bharmal gave his daughter in marriage to Akbar, and the Kachhwahas became the empire's closest Rajput allies. Man Singh joined Akbar's service at about the age of twelve.",
+    "In 1572–1573 he was one of the envoys sent to ask [[person:rana-pratap|Rana Pratap]] of Mewar to accept Mughal rule. When Pratap refused, Akbar chose Man Singh to lead the army that fought him at the [[event:battle-of-haldighati|battle of Haldighati]] in June 1576. The Mughals held the field but Pratap escaped, and Akbar kept Man Singh away from court for a time."
+   ]
+  },
+  {
+   "heading": "General and governor",
+   "when": "1580s–1605",
+   "text": [
+    "Man Singh served on almost every frontier. He was governor of Kabul in the mid-1580s, then of Bihar from 1587, and he led the campaign that brought Odisha into the empire in 1590–1592. In 1589 he succeeded his father as raja of Amber. From 1595 he governed Bengal for most of the next ten years, fought Afghan chiefs and local rulers there, and founded a new capital, Akbarnagar, at Rajmahal on the Ganga. In 1605 he became a commander of 7,000, the highest rank given to anyone outside the imperial family.",
+    "He was also a great builder. He commissioned the red sandstone temple of Govind Dev at Vrindavan, built at Varanasi, and added to the palace at Amber."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1605–1614",
+   "text": [
+    "His sister had married Akbar's son Salim, and in the struggle over the succession in 1605 Man Singh favoured her son, his nephew Khusrau. Salim nevertheless became emperor as [[person:jahangir|Jahangir]], and Man Singh kept his place, though with less influence. He was sent to the Deccan and died at Ellichpur in July 1614."
+   ]
+  }
+ ],
+ "legacy": [
+  "To many he is a symbol of the Rajput–Mughal partnership that held Akbar's empire together; some later writers, recalling Haldighati, judged him harshly for fighting against Pratap. Later tradition counted him among the 'nine jewels' of Akbar's court."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Abul Fazl's Akbarnama and other Mughal histories, Jahangir's memoirs, inscriptions on his buildings, and the records of the Amber (Jaipur) state."
+  },
+  {
+   "label": "debated",
+   "text": "How his role at Haldighati should be judged, and how much of the Amber palace was built in his time."
+  }
+ ],
+ "related": [
+  "akbar",
+  "rana-pratap",
+  "jahangir"
+ ],
+ "sources": [
+  {
+   "title": "Rima Hooja, The Emperor's General: The Life and Times of Raja Man Singh of Amber (Speaking Tiger, 2025), reviewed in Asian Review of Books",
+   "url": "https://asianreviewofbooks.com/the-emperors-general-the-life-and-times-of-raja-man-singh-of-amber-by-rima-hooja/"
+  },
+  {
+   "title": "Akbar (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Akbar",
+   "unverified": true
+  },
+  {
+   "title": "Man Singh I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Man_Singh_I",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "jhala-man",
+ "name": "Jhala Man",
+ "names": {
+  "hi": "झाला मान",
+  "kn": "ಝಾಲಾ ಮಾನ್",
+  "ta": "ஜாலா மான்",
+  "te": "ఝాలా మాన్",
+  "ml": "ഝാലാ മാൻ"
+ },
+ "tagline": "Chief of Mewar who, by tradition, took Rana Pratap's royal insignia at Haldighati and died in his place",
+ "life": "died 1576",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "haldighati"
+ ],
+ "summary": "Jhala Man, also called Jhala Manna or Bida Jhala, was a chief of the Jhala clan in the service of the Sisodia rulers of Mewar. He fought for Rana Pratap at Haldighati in June 1576. Mewar tradition says that when the Rana was wounded, Jhala Man took the royal parasol and insignia so that the Mughal troops would attack him instead, and that he was killed while Pratap escaped.",
+ "story": [
+  {
+   "heading": "A chief of Mewar",
+   "when": "before 1576",
+   "text": [
+    "The Jhalas were a Rajput clan, and one branch of them held lands as chiefs under the Sisodia rulers of Mewar. Mewar's family histories make Jhala Man the head of the house of Bari Sadri. Little else about his life before 1576 is recorded."
+   ]
+  },
+  {
+   "heading": "The parasol at Haldighati",
+   "when": "June 1576",
+   "text": [
+    "At the [[event:battle-of-haldighati|battle of Haldighati]] he fought in the army of [[person:rana-pratap|Rana Pratap]] against the Mughal force led by [[person:man-singh|Man Singh]]. In the fighting Pratap was wounded. According to Mewar tradition, Jhala Man then took the Rana's royal parasol and insignia, the signs by which the enemy knew where the king was. The Mughal troops turned on him, and he was killed, while Pratap left the field and went back into the hills.",
+    "The same kind of story is told of an earlier Jhala chief, Ajja, at the battle of Khanwa in 1527, where he is said to have taken the place of the wounded Rana Sanga. Such stories show how Mewar wished to remember the loyalty of its nobles."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured in Mewar's histories and in the songs of Rajasthan as the noble who saved the Rana's life."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The record is thin. The story of the parasol comes from Mewar tradition, bardic poems and later chronicles, and from James Tod's retelling of them in the 1820s–1830s."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Jhala Man and Bida Jhala were one man or two, and how far the details of his sacrifice can be trusted, since the story comes mainly from sources written long after the battle."
+  }
+ ],
+ "related": [
+  "rana-pratap",
+  "man-singh",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Gopinath Sharma, Mewar and the Mughal Emperors (1954)",
+   "url": "https://openlibrary.org/search?q=Mewar+and+the+Mughal+Emperors",
+   "unverified": true
+  },
+  {
+   "title": "Rima Hooja, A History of Rajasthan (Rupa, 2006)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Rajasthan+Hooja",
+   "unverified": true
+  },
+  {
+   "title": "Battle of Haldighati (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Haldighati",
+   "unverified": true
+  }
+ ]
+}
