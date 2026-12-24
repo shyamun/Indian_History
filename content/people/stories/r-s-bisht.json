@@ -1,0 +1,80 @@
+{
+ "id": "r-s-bisht",
+ "name": "R. S. Bisht",
+ "names": {
+  "hi": "आर. एस. बिष्ट",
+  "kn": "ಆರ್. ಎಸ್. ಬಿಷ್ಟ್",
+  "ta": "ஆர். எஸ். பிஷ்ட்",
+  "te": "ఆర్. ఎస్. బిష్ట్",
+  "ml": "ആർ. എസ്. ബിഷ്ത്"
+ },
+ "tagline": "Indian archaeologist who led the excavation of the Harappan city of Dholavira in Kutch for fifteen years",
+ "life": "born 1944",
+ "regions": [
+  "west",
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "dholavira"
+ ],
+ "summary": "R. S. Bisht (Ravindra Singh Bisht) is an Indian archaeologist who led the Archaeological Survey of India's excavations at Dholavira in Kutch from 1989–90 to 2004–05. His work uncovered the city's rock-cut reservoirs, its plan in three parts and a large signboard of Indus signs, and traced its rise, decline, abandonment and reoccupation. Earlier he had dug the Harappan town of Banawali in Haryana. He was awarded the Padma Shri in 2013, and Dholavira became a UNESCO World Heritage Site in 2021.",
+ "story": [
+  {
+   "heading": "Punjab, Haryana and Kashmir",
+   "when": "1944–1989",
+   "text": [
+    "He was born on 2 January 1944 at Bhimtal, in what is now Uttarakhand. He took a master's degree at Lucknow University in 1965 and a diploma at the Survey's school of archaeology in 1967. In 1969 he joined the archaeology department of Punjab, and later moved to Haryana's. There he excavated Banawali in Hisar district, a walled Harappan town, and he also dug at Semthan in Kashmir and at Sanghol in Punjab. From 1986 to 1997 he taught at the Institute of Archaeology in New Delhi."
+   ]
+  },
+  {
+   "heading": "Dholavira",
+   "when": "1989–2005",
+   "text": [
+    "Dholavira lies on Khadir island in the salt desert of the Rann of Kutch. Bisht led its excavation from the season of 1989–90 for fifteen years. The digs showed a city in three parts, with a walled citadel, a middle town and a lower town, and great reservoirs cut into the rock to store scarce water. At its north gate lay a signboard of ten large Indus signs. Read more in [[event:indus-cities|the story of the Indus cities]].",
+    "According to Bisht, the city went through a period of decline, was deserted for a time, and was later reoccupied by people who built simpler houses and no longer used the old plan. Read about [[event:decline-of-indus-cities|the decline of the Indus cities]]. He set out the results in a PhD thesis at Kumaon University in 2002 and in the Survey's report on the excavations, published in 2015."
+   ]
+  },
+  {
+   "heading": "Later years",
+   "when": "2004–2023",
+   "text": [
+    "He retired in January 2004 as Joint Director General of the Archaeological Survey of India, after 35 years of service. He has served on advisory bodies for archaeology, and in 2013 he received the Padma Shri. In December 2023 he became a guest professor of archaeological sciences at IIT Gandhinagar."
+   ]
+  }
+ ],
+ "legacy": [
+  "His excavation made Dholavira one of the best-known Harappan cities and led to its listing as a World Heritage Site in 2021.",
+  "His account of Dholavira's phases is one of the clearest records of how a Harappan city declined and was later lived in again."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His excavation report and articles on Dholavira and Banawali, the records of the Archaeological Survey of India, the Padma awards list and his IIT Gandhinagar profile."
+  },
+  {
+   "label": "debated",
+   "text": "Some of his readings, such as the uses of particular structures at Dholavira, are argued over by other archaeologists, as is common for Harappan sites."
+  }
+ ],
+ "related": [
+  "gregory-l-possehl",
+  "daya-ram-sahni",
+  "rakhal-das-banerji"
+ ],
+ "sources": [
+  {
+   "title": "Prof. R. S. Bisht, Guest Professor (IIT Gandhinagar)",
+   "url": "https://www.iitgn.ac.in/faculty/guestprof/r_s_bisht"
+  },
+  {
+   "title": "R. S. Bisht, Excavations at Dholavira 1989–90 to 2004–05 (Archaeological Survey of India, 2015)",
+   "url": "https://ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Dholavira-Bisht2015.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Ravindra Singh Bisht (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ravindra_Singh_Bisht"
+  }
+ ]
+}

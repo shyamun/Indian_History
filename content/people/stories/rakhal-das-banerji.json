@@ -1,0 +1,91 @@
+{
+ "id": "rakhal-das-banerji",
+ "name": "Rakhal Das Banerji",
+ "names": {
+  "hi": "राखालदास बनर्जी",
+  "kn": "ರಾಖಾಲ್ ದಾಸ್ ಬ್ಯಾನರ್ಜಿ",
+  "ta": "ராக்கால் தாஸ் பானர்ஜி",
+  "te": "రాఖాల్ దాస్ బెనర్జీ",
+  "ml": "രാഖാൽദാസ് ബാനർജി"
+ },
+ "tagline": "Bengali archaeologist who first saw that Mohenjo-daro was far older than its Buddhist stupa, and a historian and novelist of Bengal and Odisha",
+ "life": "1885–1930",
+ "regions": [
+  "northwest",
+  "east"
+ ],
+ "places": [
+  "murshidabad",
+  "calcutta",
+  "paharpur"
+ ],
+ "summary": "Rakhal Das Banerji (R. D. Banerji) was an officer of the Archaeological Survey of India who dug at Mohenjo-daro in Sindh in 1922–23. Beneath a Buddhist stupa he found much older layers, with seals like those from Harappa, and he was among the first to see that they belonged to a lost civilisation. He was also a scholar of inscriptions and coins, a historian of Bengal and Odisha, and a writer of historical novels in Bengali. He died at 45, and his own report on Mohenjo-daro was not published in his lifetime.",
+ "story": [
+  {
+   "heading": "From Berhampore to the Survey",
+   "when": "1885–1917",
+   "text": [
+    "He was born on 12 April 1885 at Berhampore in Murshidabad district, Bengal. He studied history at Presidency College in Calcutta and took a master's degree at Calcutta University. In 1910 he became an assistant in the archaeology section of the Indian Museum in Calcutta, and in 1911 he joined the Archaeological Survey of India.",
+    "His early work was on old scripts, coins and inscriptions. He wrote a history of Bengal in Bengali, Bangalar Itihas (1914–1917), and a study of the origin of the Bengali script (1919). In 1917 he became Superintending Archaeologist of the Survey's Western Circle, based at Pune, which then covered Sindh."
+   ]
+  },
+  {
+   "heading": "Mohenjo-daro",
+   "when": "1919–1924",
+   "text": [
+    "Records say he first visited Mohenjo-daro in 1919, as the second Survey officer sent to look at the mound. He came back to dig in the season of 1922–23. He was studying the Kushan-period Buddhist stupa on top of the mound when he found older layers beneath it, with flint blades and seals like those found at Harappa, where [[person:daya-ram-sahni|Daya Ram Sahni]] had been digging since 1921. In a letter of 1923 he told his chief that the remains were very ancient.",
+    "In 1924 [[person:john-marshall|John Marshall]], head of the Survey, announced to the world that Harappa and Mohenjo-daro belonged to a forgotten civilisation. Read [[event:indus-cities|the story of the Indus cities]]. Marshall's announcement did not name Banerji or Sahni. In his large report of 1931 Marshall credited Banerji with recognising the great age of Mohenjo-daro, but Banerji's own report stayed unpublished; it appeared in print only decades later."
+   ]
+  },
+  {
+   "heading": "Bengal, Odisha and Banaras",
+   "when": "1924–1930",
+   "text": [
+    "In 1924 he moved to the Eastern Circle in Calcutta and took part in the excavation of the great Buddhist monastery at Paharpur, in what is now Bangladesh. He took voluntary retirement in 1926. Accounts of why differ: some point to disputes over his expenses, and one says he was pushed out on charges about a missing artefact that his admirers call false.",
+    "In 1928 he became Manindra Chandra Nandy Professor of Ancient Indian History at Banaras Hindu University. With K. P. Jayaswal he edited the [[event:kharavela-hathigumpha|Hathigumpha inscription of Kharavela]], and he wrote a two-volume History of Orissa and The Age of the Imperial Guptas, the last of these published after his death. He also wrote Bengali historical novels, among them Shashanka and Dharmapala, named after the kings [[person:shashanka|Shashanka]] and [[person:dharmapala|Dharmapala]]. He died in Calcutta in May 1930."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered, above all in Bengal, as the Indian archaeologist who first saw the great age of Mohenjo-daro, and his name has become part of the debate about how much credit Indian officers of the Survey received.",
+  "His books on the Palas, the Guptas, Odisha and Bengali script, and his novels, carried ancient Indian history to Bengali readers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Survey of India records and reports, Marshall's Mohenjo-daro report of 1931, Banerji's letters and his long-unpublished report, and his own books and articles."
+  },
+  {
+   "label": "debated",
+   "text": "How much credit he deserves for the discovery of the Indus civilisation compared with Marshall and Sahni, and why he left the Survey in 1926. Writers in Bengal tend to stress his role; older British accounts gave it less weight."
+  },
+  {
+   "label": "evidence",
+   "text": "Sources disagree on small details, such as the exact day of his death in May 1930."
+  }
+ ],
+ "related": [
+  "daya-ram-sahni",
+  "john-marshall",
+  "kharavela"
+ ],
+ "sources": [
+  {
+   "title": "Bandyopadhyay, Rakhaldas (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Bandyopadhyay,_Rakhaldas"
+  },
+  {
+   "title": "Rakhal Das Banerji: The Bengali explorer who changed history (The Daily Star)",
+   "url": "https://online91.thedailystar.net/slow-reads/focus/news/rakhal-das-banerji-the-bengali-explorer-who-changed-history-4185291"
+  },
+  {
+   "title": "R. D. Banerji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/R._D._Banerji"
+  },
+  {
+   "title": "John Marshall (ed.), Mohenjo-daro and the Indus Civilization (1931)",
+   "url": "https://openlibrary.org/search?q=Mohenjo-daro+and+the+Indus+Civilization+Marshall",
+   "unverified": true
+  }
+ ]
+}

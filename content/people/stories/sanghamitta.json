@@ -1,0 +1,87 @@
+{
+ "id": "sanghamitta",
+ "name": "Sanghamitta",
+ "names": {
+  "hi": "संघमित्रा",
+  "kn": "ಸಂಘಮಿತ್ತೆ",
+  "ta": "சங்கமித்திரை",
+  "te": "సంఘమిత్ర",
+  "ml": "സംഘമിത്ര"
+ },
+ "tagline": "Buddhist nun who, in Sri Lankan tradition, was Ashoka's daughter and brought the Bodhi tree and the order of nuns to Sri Lanka",
+ "life": "3rd century BCE",
+ "regions": [
+  "ganga",
+  "central",
+  "lanka"
+ ],
+ "places": [
+  "pataliputra",
+  "bodhgaya",
+  "anuradhapura"
+ ],
+ "summary": "Sanghamitta is remembered in Sri Lanka as the nun who founded the island's order of nuns and brought it a branch of the Bodhi tree, under which the Buddha had gained enlightenment. The Sri Lankan chronicles make her the daughter of [[person:ashoka|Ashoka]] and Devi of Vidisha, and the sister of the monk Mahinda. A tree honoured at Anuradhapura today, the Jaya Sri Maha Bodhi, is believed to have grown from that branch. No inscription names her.",
+ "story": [
+  {
+   "heading": "A princess becomes a nun",
+   "when": "3rd century BCE",
+   "text": [
+    "The Dipavamsa and the Mahavamsa say that she was born to Ashoka and [[person:devi-of-vidisha|Devi]] of Vidisha, and that she had married and had a son before she joined the order. When Ashoka wished to give a son and a daughter to the sangha, they say, she was ordained as a nun at eighteen, on the same day that her brother [[person:mahinda|Mahinda]] became a monk."
+   ]
+  },
+  {
+   "heading": "The Bodhi tree comes to Lanka",
+   "when": "c. 247–245 BCE",
+   "text": [
+    "After Mahinda had converted King [[person:devanampiya-tissa|Devanampiya Tissa]], the chronicles say, women of the royal family, led by a queen named Anula, wished to become nuns. A monk could not ordain them, so Mahinda asked that his sister be sent. Read about [[event:third-buddhist-council|the missions from Pataliputra]].",
+    "In the chronicles Ashoka had a branch cut from the Bodhi tree at Bodh Gaya and placed in a golden vessel. Sanghamitta sailed with it and eleven other nuns, landing at a port in the north of the island, and the king carried it to Anuradhapura, where it was planted in the royal park. She then ordained the queen and her companions."
+   ]
+  },
+  {
+   "heading": "Her last years",
+   "when": "later 3rd century BCE",
+   "text": [
+    "She lived on at Anuradhapura in a nunnery built for her. The chronicles say she died there in old age, during the reign of Uttiya, Devanampiya Tissa's successor."
+   ]
+  }
+ ],
+ "legacy": [
+  "The order of nuns she is said to have founded flourished in Sri Lanka for over a thousand years, and was later carried from the island to China. Sri Lankan Buddhists mark her arrival at the full moon of December, Unduvap Poya, also called Sanghamitta Day."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything about her comes from the Sri Lankan chronicles, written six or seven centuries later by monks of the Mahavihara. Neither Ashoka's inscriptions nor the North Indian legends of Ashoka name her."
+  },
+  {
+   "label": "evidence",
+   "text": "The Jaya Sri Maha Bodhi at Anuradhapura has been honoured for many centuries, and the chronicles record its care from early times. That it grew from a branch of the Bodh Gaya tree is a matter of belief that cannot be tested from the records."
+  },
+  {
+   "label": "debated",
+   "text": "Whether she and Mahinda were Ashoka's children, and how much of the story is history."
+  }
+ ],
+ "related": [
+  "mahinda",
+  "ashoka",
+  "devanampiya-tissa"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (trans.), The Mahavamsa or the Great Chronicle of Ceylon (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "Sacred City of Anuradhapura (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/200",
+   "unverified": true
+  },
+  {
+   "title": "Sanghamitta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sanghamitta",
+   "unverified": true
+  }
+ ]
+}

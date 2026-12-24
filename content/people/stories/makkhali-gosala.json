@@ -1,0 +1,85 @@
+{
+ "id": "makkhali-gosala",
+ "name": "Makkhali Gosala",
+ "names": {
+  "hi": "मक्खलि गोसाल",
+  "kn": "ಮಕ್ಖಲಿ ಗೋಸಾಲ",
+  "ta": "மக்கலி கோசாலர்",
+  "te": "మక్ఖలి గోసాలుడు",
+  "ml": "മക്ഖലി ഗോസാലൻ"
+ },
+ "tagline": "Wandering ascetic who led the Ajivikas and taught that everything is fixed by fate",
+ "life": "5th century BCE (dates debated)",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "nalanda",
+  "rajgir"
+ ],
+ "summary": "Makkhali Gosala was one of the famous wandering teachers of the Buddha's time and the leader of the Ajivikas, an order of naked ascetics. He taught that everything that happens is fixed by destiny. None of his own words survive: we know him only from the books of his rivals, the Buddhists and Jains, who disliked him. Yet his order lasted for well over a thousand years and won the gifts of Mauryan kings.",
+ "story": [
+  {
+   "heading": "Companion and rival of Mahavira",
+   "when": "5th century BCE",
+   "text": [
+    "Jain texts, chiefly the Bhagavati Sutra, give the fullest account. They say he was the son of a wandering picture-showman and was born in a cowshed, gosala, which gave him his name. He met [[person:mahavira|Mahavira]] at Nalanda, near Rajagriha, and travelled with him for about six years before they parted.",
+    "The same texts say that years later he claimed to be a Jina himself, quarrelled with Mahavira at Shravasti, and died there a few days later, about sixteen years before Mahavira. The Jain account is hostile and portrays him as a false teacher; it cannot be checked against any Ajivika source."
+   ]
+  },
+  {
+   "heading": "Everything is fixed",
+   "when": "5th century BCE",
+   "text": [
+    "A Buddhist sermon says that King [[person:ajatashatru|Ajatashatru]] of Magadha once asked him what reward a monk's life brings. In the answer it gives him, human effort changes nothing: all beings, wise and foolish, pass through a fixed number of lives over vast ages and then reach the end of suffering, as a ball of thread thrown down unwinds to its end. The word for this destiny was niyati.",
+    "[[person:the-buddha|The Buddha]], according to his own followers, called this one of the most harmful of all views, because it denied that a person's choices matter."
+   ]
+  },
+  {
+   "heading": "The Ajivikas after him",
+   "when": "4th century BCE onwards",
+   "text": [
+    "His order outlived him by many centuries. Buddhist legend says that [[person:bindusara|Bindusara]], the second Mauryan king, favoured the Ajivikas. Firmer evidence comes from the Barabar hills near Gaya, where inscriptions record that Ashoka gave polished rock-cut caves to Ajivika ascetics, and from the nearby Nagarjuni hills, where his grandson Dasharatha did the same. Ajivikas are still mentioned in Tamil inscriptions of south India until about the fourteenth century, after which they disappear."
+   ]
+  }
+ ],
+ "legacy": [
+  "His teaching of destiny was the sharpest challenge of its time to the Buddhist and Jain belief that one's own actions shape one's future, and his followers were patrons and rivals of both faiths for centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Jain texts, especially the Bhagavati Sutra, and Buddhist texts such as the sermon on the fruits of the monk's life. Both were written by his rivals and passed on for centuries before being written down."
+  },
+  {
+   "label": "evidence",
+   "text": "The cave inscriptions of Ashoka at Barabar and of Dasharatha at Nagarjuni, and Ashoka's edict naming the Ajivikas among the sects his officers looked after, prove that the order existed and had royal support."
+  },
+  {
+   "label": "debated",
+   "text": "What he really taught, since no Ajivika text survives, and how much of the hostile life story in Jain texts is true."
+  }
+ ],
+ "related": [
+  "mahavira",
+  "ajatashatru",
+  "ashoka"
+ ],
+ "sources": [
+  {
+   "title": "Makkhali Gosala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Makkhali_Gosala",
+   "unverified": true
+  },
+  {
+   "title": "A. L. Basham, History and Doctrines of the Ajivikas (Luzac, 1951)",
+   "url": "https://openlibrary.org/search?q=History+and+Doctrines+of+the+Ajivikas+Basham",
+   "unverified": true
+  },
+  {
+   "title": "Johannes Bronkhorst, Greater Magadha: Studies in the Culture of Early India (Brill, 2007)",
+   "url": "https://openlibrary.org/search?q=Greater+Magadha+Bronkhorst",
+   "unverified": true
+  }
+ ]
+}

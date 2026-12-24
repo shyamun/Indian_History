@@ -1,0 +1,76 @@
+{
+ "id": "scylax-of-caryanda",
+ "name": "Scylax of Caryanda",
+ "names": {
+  "hi": "कैरियांडा के स्काइलैक्स",
+  "kn": "ಕ್ಯಾರಿಯಾಂಡದ ಸ್ಕೈಲ್ಯಾಕ್ಸ್",
+  "ta": "கரியாந்தாவின் ஸ்கைலாக்ஸ்",
+  "te": "కార్యాండాకు చెందిన స్కైలాక్స్",
+  "ml": "കാര്യാൻഡയിലെ സ്കൈലാക്സ്"
+ },
+ "tagline": "Greek sea captain from Caria who sailed down the Indus to the sea for the Persian king Darius",
+ "life": "late 6th century BCE",
+ "regions": [
+  "northwest",
+  "iran"
+ ],
+ "places": [
+  "peshawar",
+  "phy_arabian"
+ ],
+ "summary": "Scylax was a sea captain from Caryanda, a small town in Caria in south-western Anatolia, who served the Persian king [[person:darius-i|Darius I]]. The Greek historian [[person:herodotus|Herodotus]] says Darius sent him to find out where the Indus met the sea, and that he sailed down the river and then along the coasts to Egypt, arriving in the thirtieth month. His voyage, probably around 519–516 BCE, gave the Greek world some of its first reports of India. Almost everything known about him rests on one passage of Herodotus and a few scraps quoted by later writers.",
+ "story": [
+  {
+   "heading": "Down the Indus",
+   "when": "c. 519–516 BCE",
+   "text": [
+    "Herodotus, writing about seventy years later, tells the story in a few lines (Histories 4.44). Darius wanted to know where the Indus reached the sea, and sent ships with men he trusted, among them Scylax. They set out from a city called Caspatyrus in the land of Pactyike, sailed down the river to the sea, then turned west along the coast, and in the thirtieth month reached the place in Egypt from which, Herodotus says, Phoenicians had once set out to sail round Africa. After this, he says, Darius conquered the Indians and made use of the sea.",
+    "No other source names Caspatyrus, and where it lay is not known; most scholars place it in Gandhara, somewhere on the Kabul river or the upper Indus. The exact route along the coasts of Sindh, Makran and Arabia is lost. The voyage fits the record of Darius's own inscriptions, which add Hindush, the land of the Indus, to his lands soon afterwards; read [[event:persian-rule-in-indus-lands|the story of Persian rule in the Indus lands]]."
+   ]
+  },
+  {
+   "heading": "Reports of India",
+   "when": "late 6th–5th century BCE",
+   "text": [
+    "Scylax seems to have written an account of what he saw, but it is lost. Later writers quote only a few lines. Aristotle says that Scylax reported kings in India who were so far above their subjects that it made sense for them alone to rule, without taking turns. Later Greek writers credit him with tales of marvellous peoples: men with feet so large they used them as sunshades, men with huge ears and one-eyed men. Such tales were common in Greek writing about distant lands, and these quotations come from much later authors.",
+    "Hecataeus of Miletus, writing soon after the voyage, names a city of the Gandharans called Kaspapyros. Scholars think he took it from Scylax. A description of the coasts of the Mediterranean and Black Sea, written in the fourth century BCE, was later passed off under Scylax's name, but it is not his work."
+   ]
+  }
+ ],
+ "legacy": [
+  "His is the first recorded Greek voyage down the Indus and along the coasts of the Arabian Sea, nearly two centuries before Alexander's admiral Nearchus sailed much of the same coast."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Herodotus's short account, written about seventy years after the voyage, and a few lines from Scylax's lost book quoted by Aristotle and later writers."
+  },
+  {
+   "label": "tradition",
+   "text": "The tales of marvellous peoples credited to him come from much later authors, some of them writing more than a thousand years after him, and cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "Where Caspatyrus was, the date and route of the voyage, and whether Scylax really sailed all the way round Arabia to Egypt."
+  }
+ ],
+ "related": [
+  "darius-i",
+  "herodotus"
+ ],
+ "sources": [
+  {
+   "title": "Scylax of Caryanda (Livius.org)",
+   "url": "https://livius.org/articles/person/scylax-of-caryanda"
+  },
+  {
+   "title": "Skylax of Karyanda (709), Brill's New Jacoby (University of Göttingen copy)",
+   "url": "https://www.uni-goettingen.de/de/document/download/9f79b7c98ec0b974ce474452da5cf12a.pdf/709SkylaxKaryandaBNJ.pdf"
+  },
+  {
+   "title": "Herodotus, The Histories, book 4 (Perseus Digital Library)",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=44",
+   "unverified": true
+  }
+ ]
+}

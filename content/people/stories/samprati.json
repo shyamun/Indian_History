@@ -1,0 +1,85 @@
+{
+ "id": "samprati",
+ "name": "Samprati",
+ "names": {
+  "hi": "संप्रति",
+  "kn": "ಸಂಪ್ರತಿ",
+  "ta": "சம்பிரதி",
+  "te": "సంప్రతి",
+  "ml": "സമ്പ്രതി"
+ },
+ "tagline": "Grandson of Ashoka whom Jain tradition remembers as a great patron of Jainism",
+ "life": "late 3rd century BCE",
+ "regions": [
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "ujjain",
+  "pataliputra"
+ ],
+ "summary": "Samprati was a grandson of the Mauryan emperor Ashoka and, in Jain tradition, the son of the blinded prince Kunala. Jain writers remember him as a king who ruled from Ujjain, became a Jain lay follower under the monk Suhastin, and spread the faith far and wide. The Buddhist Ashokavadana calls him Sampadi and makes him Ashoka's heir, and some Puranas list him among the later Mauryas. No inscription of his is known.",
+ "story": [
+  {
+   "heading": "Heir of a blinded prince",
+   "when": "late 3rd century BCE",
+   "text": [
+    "Jain stories say that [[person:kunala|Kunala]], blinded through a stepmother's trick, sang before [[person:ashoka|Ashoka]] and asked for the kingdom for his young son. Ashoka granted it, and Samprati was made ruler of Ujjain in Malwa.",
+    "The Buddhist Ashokavadana also knows him, as Sampadi, the prince who was heir when Ashoka was old. In its telling, the ministers acted in his name to stop the old king from giving away the treasury to the Buddhist monks."
+   ]
+  },
+  {
+   "heading": "A Jain king",
+   "when": "late 3rd century BCE",
+   "text": [
+    "In Jain texts, Samprati met the monk Suhastin at Ujjain and took the vows of a Jain layman. One story says that in a past life he had been a poor man fed by Suhastin's monks. As king, the texts say, he honoured Jain images, held festivals, built shrines and sent his men to prepare distant lands so that Jain monks could travel and teach there. Many old Jain temples in western India are credited to him by local tradition, though none can be dated to his time.",
+    "Jain writers saw him as their own Ashoka: a Mauryan king who used royal power for his faith, as Ashoka had done for Buddhism."
+   ]
+  },
+  {
+   "heading": "Where did he rule?",
+   "when": "after c. 232 BCE",
+   "text": [
+    "After Ashoka [[event:death-of-ashoka|died in about 232 BCE]], the king lists disagree. Another grandson, [[person:dasharatha|Dasharatha]], is certain from his cave inscriptions in Bihar. Some historians think the empire was split, with Dasharatha in the east and Samprati in the west at Ujjain; others think they ruled one after the other. The evidence does not settle it."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is one of the most honoured kings in Jain memory, and his story shows the Mauryan family as patrons of more than one faith."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "His life as a Jain king comes from Jain texts such as the commentaries on the monastic rules and Hemachandra's Parishishtaparvan (12th century), written many centuries later. Numbers of temples given in some of them are not believable."
+  },
+  {
+   "label": "evidence",
+   "text": "No inscription or coin of Samprati is known. His name appears in some Puranic king lists and, as Sampadi, in the Ashokavadana."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he ruled the whole empire or only the west, and in what order he and Dasharatha came."
+  }
+ ],
+ "related": [
+  "kunala",
+  "ashoka",
+  "dasharatha"
+ ],
+ "sources": [
+  {
+   "title": "Jain Journal, April 1972, page on Samprati, Kunala and Arya Suhasti (jainqq.org)",
+   "url": "https://jainqq.org/pagetext/Jain_Journal_1972_04/520026/44"
+  },
+  {
+   "title": "Hemacandra, The Lives of the Jain Elders, trans. R. C. C. Fynes (Oxford World's Classics, 1998)",
+   "url": "https://openlibrary.org/search?q=Lives+of+the+Jain+Elders+Hemacandra+Fynes",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  }
+ ]
+}

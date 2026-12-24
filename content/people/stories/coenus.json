@@ -1,0 +1,83 @@
+{
+ "id": "coenus",
+ "name": "Coenus",
+ "names": {
+  "hi": "कोइनस",
+  "kn": "ಕೊಯೆನಸ್",
+  "ta": "கொய்னஸ்",
+  "te": "కోయినస్",
+  "ml": "കൊയ്നസ്"
+ },
+ "tagline": "Macedonian general who led the decisive cavalry move against Porus and spoke for Alexander's tired army at the Beas",
+ "life": "died 326 BCE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hydaspes"
+ ],
+ "summary": "Coenus was one of Alexander's senior officers, a nobleman from upper Macedonia. On the Jhelum in 326 BCE he led the cavalry that swung round behind Porus's horsemen and helped win the battle. A few months later, at the Beas, he spoke for the soldiers who refused to march further east. He died of illness soon after the army turned back.",
+ "story": [
+  {
+   "heading": "An officer of Alexander",
+   "when": "before 326 BCE",
+   "text": [
+    "Greek writers say Coenus, son of Polemocrates, came from Elimeia in upper Macedonia and was a son-in-law of Parmenion, Alexander's leading general. He commanded a battalion of the Macedonian infantry in the great battles against Persia and later led troops in the hard fighting in Bactria and Sogdiana."
+   ]
+  },
+  {
+   "heading": "On the Jhelum",
+   "when": "326 BCE",
+   "text": [
+    "In the battle against [[person:porus|Porus]], [[person:alexander-of-macedon|Alexander]] did not attack the elephants head-on. According to Arrian, he struck one wing of Porus's cavalry himself and sent Coenus with a cavalry force around the other side to come at them from behind. Attacked from two sides, Porus's horsemen fell back on their own elephants, and the battle turned. Read [[event:alexander-and-porus|the story of the battle]]."
+   ]
+  },
+  {
+   "heading": "At the Beas",
+   "when": "summer 326 BCE",
+   "text": [
+    "When the army reached the Beas, the soldiers had been marching and fighting for about eight years and had come through weeks of monsoon rain. They refused to go on towards the Ganga. Arrian says Coenus stood up in the council and told Alexander that the men wanted to see their homes and families again, and that a king should know when to stop. Alexander was angry, waited three days, and then turned back.",
+    "Arrian adds that Coenus fell ill and died soon afterwards, near the Jhelum, and that Alexander gave him a splendid funeral. The words of his speech, as Arrian gives them, were probably written by the historian; that someone spoke for the army, and that it was Coenus, is reported by more than one writer."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Indian history as the man who voiced the army's refusal at the Beas, the moment that kept Alexander from the Ganga plain."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Arrian and Curtius, writing centuries later from lost memoirs of Alexander's officers."
+  },
+  {
+   "label": "tradition",
+   "text": "The speech at the Beas is a literary version, not a record of his exact words."
+  },
+  {
+   "label": "debated",
+   "text": "Why the army refused: exhaustion and the rains, fear of the Nanda army, or the wish to go home with what it had already won."
+  }
+ ],
+ "related": [
+  "alexander-of-macedon",
+  "porus",
+  "seleucus-i-nicator"
+ ],
+ "sources": [
+  {
+   "title": "Arrian, The Campaigns of Alexander, tr. Aubrey de Sélincourt (Penguin Classics)",
+   "url": "https://openlibrary.org/search?q=Arrian+Campaigns+of+Alexander",
+   "unverified": true
+  },
+  {
+   "title": "A. B. Bosworth, Conquest and Empire: The Reign of Alexander the Great (1988)",
+   "url": "https://openlibrary.org/search?q=Bosworth+Conquest+and+Empire",
+   "unverified": true
+  },
+  {
+   "title": "Coenus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Coenus_(general)",
+   "unverified": true
+  }
+ ]
+}

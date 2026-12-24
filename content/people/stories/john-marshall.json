@@ -1,0 +1,83 @@
+{
+ "id": "john-marshall",
+ "name": "John Marshall",
+ "names": {
+  "hi": "जॉन मार्शल",
+  "kn": "ಜಾನ್ ಮಾರ್ಷಲ್",
+  "ta": "ஜான் மார்ஷல்",
+  "te": "జాన్ మార్షల్",
+  "ml": "ജോൺ മാർഷൽ"
+ },
+ "tagline": "Director-General of the Archaeological Survey of India, 1902–1928, who announced the Indus civilisation to the world",
+ "life": "1876–1958",
+ "regions": [
+  "northwest",
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "mohenjodaro",
+  "taxila",
+  "sanchi"
+ ],
+ "summary": "John Marshall was a young English archaeologist when Lord Curzon made him head of the Archaeological Survey of India in 1902. Over the next quarter century he rebuilt the Survey, protected and repaired monuments, and excavated Taxila for more than twenty years. In 1924 he told the world that the finds at Harappa and Mohenjo-daro belonged to a forgotten civilisation as old as Egypt and Mesopotamia. He also brought Indian archaeologists such as Daya Ram Sahni and R. D. Banerji into the Survey's work.",
+ "story": [
+  {
+   "heading": "Curzon's choice",
+   "when": "1876–1902",
+   "text": [
+    "He was born at Chester in England on 19 March 1876, studied classics at Cambridge and dug in Greece and Crete with the British School at Athens. In 1902 [[person:lord-curzon|Lord Curzon]], the viceroy, who cared greatly about India's monuments, revived the Archaeological Survey and appointed Marshall, then twenty-six, as its Director-General."
+   ]
+  },
+  {
+   "heading": "Saving monuments",
+   "when": "1902–1928",
+   "text": [
+    "Under the Ancient Monuments Preservation Act of 1904, the Survey began to protect and repair temples, stupas, mosques and forts across India. Marshall set rules for conservation that favoured repair over rebuilding. He had the great stupa at Sanchi restored and its gateways set right, and later wrote, with Alfred Foucher, The Monuments of Sanchi (1940). From 1913 to 1934 he excavated Taxila, the city where [[person:alexander-of-macedon|Alexander]] had been welcomed, and published the results in three volumes in 1951. He was knighted in 1914."
+   ]
+  },
+  {
+   "heading": "A lost civilisation",
+   "when": "1924–1931",
+   "text": [
+    "In 1921 [[person:daya-ram-sahni|Daya Ram Sahni]] dug at Harappa, and in 1922 [[person:rakhal-das-banerji|R. D. Banerji]] found similar seals at Mohenjo-daro. Marshall compared the finds and, on 20 September 1924, announced in the Illustrated London News that they belonged to an unknown civilisation far older than had been thought. He then led large excavations at Mohenjo-daro and in 1931 published Mohenjo-daro and the Indus Civilization. Read [[event:indus-cities|the story of the Indus cities]].",
+    "Some of his readings have not lasted. He called a seated figure on a few seals a 'proto-Shiva', an idea many scholars now find uncertain, and his digging methods were criticised by later archaeologists such as Mortimer Wheeler. He retired as Director-General in 1928 and died at Guildford in England on 17 August 1958."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made the Archaeological Survey a lasting institution, and his announcement of 1924 pushed the start of India's city history back by some two thousand years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His excavation reports and books, the Survey's annual reports, and his article in the Illustrated London News of 1924."
+  },
+  {
+   "label": "debated",
+   "text": "His interpretations of Indus religion and his excavation methods, which later archaeologists improved on."
+  }
+ ],
+ "related": [
+  "daya-ram-sahni",
+  "rakhal-das-banerji",
+  "lord-curzon"
+ ],
+ "sources": [
+  {
+   "title": "Sir John Marshall (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/John-Hubert-Marshall",
+   "unverified": true
+  },
+  {
+   "title": "John Marshall, Mohenjo-daro and the Indus Civilization (1931)",
+   "url": "https://archive.org/search?query=Mohenjo-daro+and+the+Indus+Civilization+Marshall",
+   "unverified": true
+  },
+  {
+   "title": "Nayanjot Lahiri, Finding Forgotten Cities: How the Indus Civilization Was Discovered (2005)",
+   "url": "https://openlibrary.org/search?q=Finding+Forgotten+Cities+Lahiri",
+   "unverified": true
+  }
+ ]
+}

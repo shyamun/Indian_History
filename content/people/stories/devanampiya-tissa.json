@@ -1,0 +1,84 @@
+{
+ "id": "devanampiya-tissa",
+ "name": "Devanampiya Tissa",
+ "names": {
+  "hi": "देवानंपिय तिस्स",
+  "kn": "ದೇವಾನಂಪಿಯ ತಿಸ್ಸ",
+  "ta": "தேவநம்பிய தீசன்",
+  "te": "దేవానాంపియ తిస్స",
+  "ml": "ദേവാനാംപിയ തിസ്സ"
+ },
+ "tagline": "King of Anuradhapura who, the Sri Lankan chronicles say, became a Buddhist through Ashoka's son Mahinda",
+ "life": "r. c. 247–207 BCE",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "anuradhapura"
+ ],
+ "summary": "Devanampiya Tissa ruled at Anuradhapura in Sri Lanka in the 3rd century BCE, at the same time as the Mauryan emperor Ashoka. The Sri Lankan chronicles make him a friend of Ashoka and the first Buddhist king of the island, converted by Ashoka's son Mahinda. They say he founded the Mahavihara monastery and planted a cutting of the Bodhi tree that is still honoured at Anuradhapura. Almost all we know of him comes from these chronicles, written down some six or seven centuries later.",
+ "story": [
+  {
+   "heading": "A friend across the sea",
+   "when": "c. 247 BCE",
+   "text": [
+    "The Dipavamsa and the Mahavamsa, the chronicles of Sri Lanka, say that Tissa was a son of King Mutasiva and came to the throne at Anuradhapura. Even before he became a Buddhist, they say, he sent envoys with gifts to [[person:ashoka|Ashoka]] at Pataliputra. Ashoka sent back the things needed for a royal consecration and a message urging him to take refuge in the Buddha. Tissa was then consecrated a second time.",
+    "He was known by the title Devanampiya, 'beloved of the gods'. This is the same title that Ashoka uses for himself in his edicts, and it suggests that the island court looked to the Mauryan court as a model."
+   ]
+  },
+  {
+   "heading": "Mahinda at Mihintale",
+   "when": "c. 247 BCE",
+   "text": [
+    "The chronicles tie his story to the [[event:third-buddhist-council|council at Pataliputra]], which, they say, sent teachers to many lands. [[person:mahinda|Mahinda]] led the mission to Lanka. He is said to have flown through the air and landed on the hill of Mihintale near Anuradhapura, where the king was out hunting. Mahinda tested him with a riddle about mango trees, then taught him, and the king and his court became Buddhists. Sri Lankans mark this meeting every year at the Poson festival.",
+    "The king gave a royal park at Anuradhapura to the monks, and there the Mahavihara, the 'great monastery', was founded. It became the centre of the Theravada tradition on the island, and its monks later wrote the chronicles that tell his story."
+   ]
+  },
+  {
+   "heading": "The Bodhi tree",
+   "when": "c. 247–207 BCE",
+   "text": [
+    "The chronicles say that Ashoka's daughter [[person:sanghamitta|Sanghamitta]] came from India with a cutting of the Bodhi tree of Bodh Gaya, under which the Buddha was enlightened. The king planted it at Anuradhapura, and women of the court were ordained as nuns. The tree at the Mahavihara site is believed by Buddhists to be the same one. The chronicles give Tissa a reign of forty years and say that his brother Uttiya followed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sri Lankan Buddhists remember him as the king under whom the Buddha's teaching came to the island, and the founding of the Mahavihara shaped the religion of Sri Lanka and, through it, of much of Southeast Asia."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "His conversion, his friendship with Ashoka, the flight of Mahinda and the coming of the Bodhi tree are told by the Dipavamsa and the Mahavamsa, composed at the Mahavihara in about the 4th and 5th centuries CE. The miracles in them are religious storytelling."
+  },
+  {
+   "label": "evidence",
+   "text": "Ashoka's own edicts name Tambapamni (Sri Lanka) among the lands his messages reached, but they do not name Tissa or Mahinda. The reign dates are worked out from the chronicles and are approximate."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the chronicles' account is history and how much was shaped later to give the Mahavihara a royal and Mauryan beginning."
+  }
+ ],
+ "related": [
+  "mahinda",
+  "sanghamitta",
+  "ashoka"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (trans.), The Mahavamsa or the Great Chronicle of Ceylon (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (1981; revised 2005)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  },
+  {
+   "title": "Devanampiya Tissa of Anuradhapura (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Devanampiya_Tissa_of_Anuradhapura",
+   "unverified": true
+  }
+ ]
+}

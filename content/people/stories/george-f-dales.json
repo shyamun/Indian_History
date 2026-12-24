@@ -1,0 +1,84 @@
+{
+ "id": "george-f-dales",
+ "name": "George F. Dales",
+ "names": {
+  "hi": "जॉर्ज एफ़. डेल्स",
+  "kn": "ಜಾರ್ಜ್ ಎಫ್. ಡೇಲ್ಸ್",
+  "ta": "ஜார்ஜ் எஃப். டேல்ஸ்",
+  "te": "జార్జ్ ఎఫ్. డేల్స్",
+  "ml": "ജോർജ് എഫ്. ഡെയ്ൽസ്"
+ },
+ "tagline": "American archaeologist who showed that the \"massacre\" at Mohenjo-daro never happened, and who restarted digging at Harappa",
+ "life": "1927–1992",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "mohenjodaro",
+  "harappa"
+ ],
+ "summary": "George F. Dales was an American archaeologist who worked on the Indus civilisation in Pakistan for some thirty years. In 1964 he showed that the skeletons once taken as victims of an invaders' massacre at Mohenjo-daro came from different times, and that there was no evidence of a final battle. He dug at Mohenjo-daro, at the coastal site of Balakot and, from 1986, at Harappa, where he founded a project that still continues.",
+ "story": [
+  {
+   "heading": "From Ohio to the Indus",
+   "when": "1927–1964",
+   "text": [
+    "He was born in Akron, Ohio, on 13 August 1927 and served in the United States Marine Corps in China after the Second World War. He studied classics at the University of Akron and took a doctorate in Near Eastern archaeology at the University of Pennsylvania in 1960. He worked in Iraq and Iran, taught in Toronto, and in 1963 returned to the University Museum in Pennsylvania, where he turned to the Indus civilisation."
+   ]
+  },
+  {
+   "heading": "The mythical massacre",
+   "when": "1964–1972",
+   "text": [
+    "In the 1940s [[person:mortimer-wheeler|Mortimer Wheeler]] had suggested that Aryan invaders destroyed Mohenjo-daro, pointing to groups of skeletons found in its streets and houses. In 1964 Dales published 'The Mythical Massacre at Mohenjo-daro'. He went back to the excavators' own records. He counted about 37 skeletons from the Indus period, found in several places and at different levels, many of them in later debris. None lay in a layer of destruction, there was no sign of burning across the city and no sign of a last stand in the citadel. He concluded that the massacre had no basis in the evidence.",
+    "Instead he looked to nature and to people's use of the land: floods, a rising water table and salty soil, made worse by overgrazing and cutting of forests, with people slowly moving south-east towards Gujarat. In 1965 he led new excavations at Mohenjo-daro. Read more in [[event:decline-of-indus-cities|the decline of the Indus cities]]."
+   ]
+  },
+  {
+   "heading": "Balakot and Harappa",
+   "when": "1972–1992",
+   "text": [
+    "In 1972 he became professor of South Asian archaeology at the University of California, Berkeley. In the 1970s he dug at Balakot, near the coast west of Karachi, where shell-working was one of the finds. In 1986, with Jonathan Mark Kenoyer, he began the Harappa Archaeological Research Project, the first large excavation at Harappa in decades. He died in Berkeley on 18 April 1992, and the project went on under his colleagues."
+   ]
+  }
+ ],
+ "legacy": [
+  "His 1964 article is the main reason most archaeologists set aside the idea that invaders destroyed the Indus cities.",
+  "The Harappa project he started trained many Pakistani and foreign students and has run for decades."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own articles and excavation reports, university records, and the obituary and career notes collected by historians of Indology."
+  },
+  {
+   "label": "debated",
+   "text": "Why the Indus cities declined is still argued; Dales favoured floods and environmental change, and later scholars add a weakening monsoon, shifting rivers and the loss of trade."
+  }
+ ],
+ "related": [
+  "mortimer-wheeler",
+  "gregory-l-possehl",
+  "rakhal-das-banerji"
+ ],
+ "sources": [
+  {
+   "title": "George F. Dales, The Mythical Massacre at Mohenjo-Daro (Expedition, Penn Museum, 1964)",
+   "url": "https://www.penn.museum/sites/expedition/the-mythical-massacre-at-mohenjo-daro/"
+  },
+  {
+   "title": "Dales, George Franklin, Jr (Who Was Who in Indology)",
+   "url": "https://whowaswho-indology.info/1456/dales-george-franklin-jr/"
+  },
+  {
+   "title": "Shell Working at Ancient Balakot, Pakistan (Expedition, Penn Museum)",
+   "url": "https://www.penn.museum/sites/expedition/shell-working-at-ancient-balakot-pakistan/",
+   "unverified": true
+  },
+  {
+   "title": "George F. Dales (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/George_F._Dales",
+   "unverified": true
+  }
+ ]
+}

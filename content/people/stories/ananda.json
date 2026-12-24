@@ -1,0 +1,81 @@
+{
+ "id": "ananda",
+ "name": "Ananda",
+ "names": {
+  "hi": "आनंद",
+  "kn": "ಆನಂದ",
+  "ta": "ஆனந்தர்",
+  "te": "ఆనందుడు",
+  "ml": "ആനന്ദൻ"
+ },
+ "tagline": "The Buddha's cousin and attendant, remembered as the monk who heard and remembered his teachings",
+ "life": "5th century BCE (dates debated)",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "vaishali",
+  "kushinagar",
+  "rajgir"
+ ],
+ "summary": "Ananda was a cousin of the Buddha who became a monk and, for the last twenty-five years or so of the Buddha's life, his personal attendant. Buddhist tradition remembers him for his memory: he is said to have heard more of the Buddha's sermons than anyone else, and to have recited them at the first council after the Buddha's death. He also spoke up for the ordination of women. Everything we know of him comes from Buddhist texts written down centuries later.",
+ "story": [
+  {
+   "heading": "A Shakya cousin",
+   "when": "5th century BCE",
+   "text": [
+    "According to Buddhist texts, Ananda was a son of a younger brother of the Buddha's father, and so belonged to the Shakya clan of Kapilavastu. He left home with several other young Shakyas, among them Devadatta and Anuruddha, and the barber Upali, and joined the order of monks that [[person:the-buddha|the Buddha]] had founded."
+   ]
+  },
+  {
+   "heading": "The attendant",
+   "when": "5th century BCE",
+   "text": [
+    "The commentaries say that when the Buddha was about fifty-five he asked for a permanent attendant, and Ananda was chosen. He looked after the Buddha's daily needs, received visitors and was present at a great many of his talks. The Buddha is said to have named him foremost among the monks in learning and in memory.",
+    "Tradition also makes him a friend to women. When the Buddha's aunt [[person:mahapajapati-gotami|Mahapajapati Gotami]] came to Vaishali with a group of Shakya women and asked to be ordained, it was Ananda who pressed her case, and the Buddha agreed. Read [[event:buddha-and-mahavira|the story of the Buddha and Mahavira]]."
+   ]
+  },
+  {
+   "heading": "The last journey and the council",
+   "when": "c. the Buddha's death and after",
+   "text": [
+    "The account of the Buddha's last journey shows Ananda at his side all the way from Rajagriha to Kushinagar. There the Buddha told him not to grieve, since everything that comes to be must pass away, and told the monks to rely on the teaching itself rather than on any leader.",
+    "Buddhist tradition says that soon afterwards some five hundred senior monks met at Rajagriha to agree on what the Buddha had taught. Ananda, who had not yet reached full awakening, is said to have attained it the night before. At the council he recited the sermons, which is why so many begin 'Thus have I heard'. The same account says some monks criticised him for faults, among them his support for the ordination of women. A later legend says that he died in the middle of the Ganga, so that both banks could share his ashes."
+   ]
+  }
+ ],
+ "legacy": [
+  "Buddhists remember him as the guardian of the Buddha's words. The collections of sermons in the Pali canon and its parallels in other languages are traditionally said to go back to his recitation."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Buddhist texts: the Pali canon, especially the account of the Buddha's last journey and the monastic rules that describe the first council, and their commentaries. All were passed on by memory and written down centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether a council at Rajagriha took place as described, and how much of the canon goes back to the Buddha's own words. There is no inscription or other outside evidence about Ananda himself."
+  }
+ ],
+ "related": [
+  "the-buddha",
+  "mahapajapati-gotami"
+ ],
+ "sources": [
+  {
+   "title": "Ananda (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C4%80nanda",
+   "unverified": true
+  },
+  {
+   "title": "Nyanaponika Thera and Hellmuth Hecker, Great Disciples of the Buddha (Wisdom, 1997)",
+   "url": "https://openlibrary.org/search?q=Great+Disciples+of+the+Buddha+Nyanaponika+Hecker",
+   "unverified": true
+  },
+  {
+   "title": "Maurice Walshe (translator), The Long Discourses of the Buddha: Digha Nikaya (Wisdom, 1995)",
+   "url": "https://openlibrary.org/search?q=Long+Discourses+of+the+Buddha+Walshe",
+   "unverified": true
+  }
+ ]
+}

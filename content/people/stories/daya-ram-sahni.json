@@ -1,0 +1,80 @@
+{
+ "id": "daya-ram-sahni",
+ "name": "Daya Ram Sahni",
+ "names": {
+  "hi": "दयाराम साहनी",
+  "kn": "ದಯಾರಾಮ್ ಸಾಹ್ನಿ",
+  "ta": "தயா ராம் சாஹ்னி",
+  "te": "దయారాం సాహ్ని",
+  "ml": "ദയാറാം സാഹ്നി"
+ },
+ "tagline": "Archaeologist who excavated Harappa in 1921 and became the first Indian head of the Archaeological Survey of India",
+ "life": "1879–1939",
+ "regions": [
+  "northwest",
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "harappa",
+  "sarnath"
+ ],
+ "summary": "Daya Ram Sahni was a Sanskrit scholar from Punjab who joined the Archaeological Survey of India in 1903. In the winter of 1920–21 he excavated at Harappa, work that, together with R. D. Banerji's at Mohenjo-daro, revealed the Indus civilisation. He also dug at Sarnath and many other sites. In 1931 he became the Survey's first Indian Director-General.",
+ "story": [
+  {
+   "heading": "A Sanskrit scholar joins the Survey",
+   "when": "1879–1917",
+   "text": [
+    "He was born on 16 December 1879 at Bhera in the Shahpur district of Punjab. At Punjab University in Lahore he won a gold medal in Sanskrit and came first in the master's examination of 1903. That year he won the Archaeological Survey's first Sanskrit scholarship and joined it, working first under the scholar J. Ph. Vogel and with [[person:john-marshall|John Marshall]].",
+    "Over the next years he dug at Kasia and Rajgir, excavated Saheth-Maheth, the ancient Shravasti, and worked in the Kashmir state's archaeology department, where he excavated temples at Avantipur. From 1917 he excavated at Sarnath, where the Buddha gave his first sermon, and catalogued its ruins."
+   ]
+  },
+  {
+   "heading": "Harappa",
+   "when": "1917–1931",
+   "text": [
+    "In February 1917, as head of the Survey's Northern Circle, he spent three days at Harappa, the mound in Punjab where seals had been picked up decades earlier. In January 1921 he began to excavate there. He found seals, pottery and brick buildings, and within two years [[person:rakhal-das-banerji|R. D. Banerji]] had found the same kind of seals at Mohenjo-daro, far to the south. Marshall announced the discovery in 1924. Sahni returned to Harappa in 1923–25 and again in 1930–31. Read [[event:indus-cities|the story of the Indus cities]]."
+   ]
+  },
+  {
+   "heading": "First Indian head of the Survey",
+   "when": "1931–1939",
+   "text": [
+    "He became deputy head of the Survey in 1925 and, in July 1931, its Director-General, the first Indian in the post. He retired in 1935 and became director of archaeology for Jaipur state, where he excavated at Bairat (Viratnagar) and other sites. He died at Rohtak on 7 March 1939."
+   ]
+  }
+ ],
+ "legacy": [
+  "His dig at Harappa began the excavation of the Indus civilisation, and his rise to the top of the Survey opened the way for Indian archaeologists to lead the study of India's past."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Archaeological Survey's annual reports, his own excavation reports, and modern histories of the discovery such as Nayanjot Lahiri's."
+  },
+  {
+   "label": "debated",
+   "text": "How credit for the Indus discovery should be shared between Sahni, Banerji and Marshall."
+  }
+ ],
+ "related": [
+  "john-marshall",
+  "rakhal-das-banerji",
+  "mortimer-wheeler"
+ ],
+ "sources": [
+  {
+   "title": "Daya Ram Sahni (Harappa.com)",
+   "url": "https://www.harappa.com/content/daya-ram-sahni"
+  },
+  {
+   "title": "Daya Ram Sahni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Daya_Ram_Sahni"
+  },
+  {
+   "title": "Nayanjot Lahiri, Finding Forgotten Cities: How the Indus Civilization Was Discovered (2005)",
+   "url": "https://openlibrary.org/search?q=Finding+Forgotten+Cities+Lahiri",
+   "unverified": true
+  }
+ ]
+}

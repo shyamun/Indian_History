@@ -1,0 +1,87 @@
+{
+ "id": "kunala",
+ "name": "Kunala",
+ "names": {
+  "hi": "कुणाल",
+  "kn": "ಕುಣಾಲ",
+  "ta": "குணாலன்",
+  "te": "కుణాలుడు",
+  "ml": "കുണാലൻ"
+ },
+ "tagline": "Son of Ashoka who, in Buddhist and Jain stories, was blinded through a queen's plot",
+ "life": "3rd century BCE",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "taxila",
+  "pataliputra",
+  "ujjain"
+ ],
+ "summary": "Kunala is remembered as a son of the Mauryan emperor Ashoka. Buddhist and Jain stories tell how he was blinded through a forged royal order, and Jain tradition makes him the father of King Samprati. Some Puranas list a Kunala among the kings who followed Ashoka. He is not named in any inscription, so his story rests on tradition.",
+ "story": [
+  {
+   "heading": "The prince with beautiful eyes",
+   "when": "3rd century BCE",
+   "text": [
+    "The Ashokavadana, a Buddhist text written down in Sanskrit centuries after Ashoka, says the prince was named after the kunala, a Himalayan bird with lovely eyes. His wife is called Kanchanamala. In this telling, Tishyarakshita, a younger queen of [[person:ashoka|Ashoka]], fell in love with him. When he refused her, she turned against him.",
+    "The king sent Kunala to Taxila to deal with a revolt. The queen, the story says, sent a forged order sealed with the king's seal while he slept, telling the officials of Taxila to put out the prince's eyes. They did not want to, but Kunala insisted that his father's order be obeyed."
+   ]
+  },
+  {
+   "heading": "The singer at the palace",
+   "when": "3rd century BCE",
+   "text": [
+    "Blind, he wandered with his wife and earned a living by singing. At last they reached Pataliputra, and the king heard his son's voice from the palace and knew it. When Ashoka learned the truth, the text says, he punished the queen. The story ends with Kunala asking for mercy for her, a lesson in Buddhist patience.",
+    "Jain writers tell it differently. In their version Kunala was a young prince at Ujjain, and the king wrote that he should begin his studies. A stepmother added one small mark that changed the word to 'let him be blinded', and Kunala blinded himself in obedience. Later he sang before the king and asked for the kingdom for his son, [[person:samprati|Samprati]]."
+   ]
+  },
+  {
+   "heading": "A place of pilgrimage",
+   "when": "7th century CE",
+   "text": [
+    "The Chinese pilgrim [[person:xuanzang|Xuanzang]], who visited the northwest in the 7th century, wrote of a stupa near Taxila said to mark the place where Kunala lost his eyes, and of blind pilgrims who prayed there. Archaeologists later gave the name Kunala Stupa to a ruined stupa at Taxila."
+   ]
+  }
+ ],
+ "legacy": [
+  "His story became one of the best-known tales of the Mauryan court, told in Buddhist and Jain literature and later in plays and poems, and it shows how later writers remembered Ashoka's last years as a time of sorrow."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The blinding, the singing and the punishment of the queen come from the Ashokavadana and from Jain texts such as Hemachandra's Parishishtaparvan, all written long after the events. The two traditions disagree on where and how it happened."
+  },
+  {
+   "label": "evidence",
+   "text": "No inscription or coin names Kunala. Some Puranas list a Kunala after Ashoka, but the king lists differ from one text to another."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Kunala ever ruled, and whether the Kunala of the Puranas is the blinded prince of the stories. Read [[event:death-of-ashoka|what happened after Ashoka's death]]."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "samprati",
+  "xuanzang"
+ ],
+ "sources": [
+  {
+   "title": "John S. Strong, The Legend of King Aśoka: A Study and Translation of the Aśokāvadāna (Princeton University Press, 1983)",
+   "url": "https://openlibrary.org/search?q=The+Legend+of+King+Asoka+Strong",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Kunala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kunala",
+   "unverified": true
+  }
+ ]
+}

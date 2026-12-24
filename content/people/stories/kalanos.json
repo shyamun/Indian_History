@@ -1,0 +1,84 @@
+{
+ "id": "kalanos",
+ "name": "Kalanos",
+ "names": {
+  "hi": "कलानोस",
+  "kn": "ಕಲಾನೋಸ್",
+  "ta": "கலானோஸ்",
+  "te": "కలనోస్",
+  "ml": "കലാനോസ്"
+ },
+ "tagline": "Indian ascetic of Taxila who travelled with Alexander's army and chose to die on a pyre in Persia",
+ "life": "died c. 323 BCE",
+ "regions": [
+  "northwest",
+  "iran"
+ ],
+ "places": [
+  "taxila"
+ ],
+ "summary": "Kalanos was one of the ascetics whom Alexander's companions met near Taxila in 326 BCE. Unlike the others, he agreed to go with the army, and he travelled with it down the Indus and into Persia. When he fell ill there, Greek writers say, he chose to die on a funeral pyre in front of the whole army. He is known only from Greek writers, and his Indian name is not certain.",
+ "story": [
+  {
+   "heading": "The naked philosophers",
+   "when": "326 BCE",
+   "text": [
+    "When [[person:alexander-of-macedon|Alexander]] was at Taxila, as the guest of [[person:ambhi|Ambhi]], he heard of holy men who lived outside the city. The Greeks called them gymnosophists, 'naked philosophers'. Greek writers say Alexander sent his officer Onesicritus to talk to them. They describe men who sat in the sun on hot stones, ate little and taught that the body should be mastered. Their leader, called Dandamis or Mandanis, refused to come to the king.",
+    "Kalanos was willing to go. Plutarch says his real name was Sphines, and that the Greeks called him Kalanos because he greeted people with a word that sounded like 'kale'. Scholars have suggested Indian words behind both names, but none is proven. Which tradition he belonged to is also unknown."
+   ]
+  },
+  {
+   "heading": "With the army",
+   "when": "326–323 BCE",
+   "text": [
+    "He travelled with the army down the Indus and through the Gedrosian desert into Persia. Greek writers tell stories of his talks with Alexander. In one, he threw a dry hide on the ground and stood on each edge in turn, showing that it rose wherever he did not stand; only when he stood in the middle did it lie flat. The lesson, they say, was that a king should hold the centre of his empire and not wander at its edges."
+   ]
+  },
+  {
+   "heading": "The pyre",
+   "when": "c. 323 BCE",
+   "text": [
+    "In Persia he fell ill, for the first time in his life according to the stories. Rather than live as an invalid, he asked for a pyre to be built. Greek writers say he was carried to it, garlanded, gave away his gifts, and lay still as the flames rose, while the army watched and the trumpets sounded. Some add that he told Alexander he would meet him again in Babylon, where the king died soon after. This last detail is very likely a later legend."
+   ]
+  }
+ ],
+ "legacy": [
+  "His death was one of the most retold scenes of Alexander's campaign, and it shaped the Greek and Roman picture of Indian ascetics for centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only Greek and Roman writers, among them Arrian, Plutarch, Strabo and Diodorus, using lost accounts by Alexander's officers, some of whom saw him."
+  },
+  {
+   "label": "tradition",
+   "text": "His conversations and the prophecy about Babylon are stories told to make a point; they cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "His Indian name, his school of thought, and where in Persia he died; the writers differ."
+  }
+ ],
+ "related": [
+  "alexander-of-macedon",
+  "ambhi",
+  "porus"
+ ],
+ "sources": [
+  {
+   "title": "Plutarch, Life of Alexander (Loeb Classical Library, via LacusCurtius)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/7.html",
+   "unverified": true
+  },
+  {
+   "title": "Richard Stoneman, The Greek Experience of India: From Alexander to the Indo-Greeks (Princeton, 2019)",
+   "url": "https://openlibrary.org/search?q=Stoneman+Greek+Experience+of+India",
+   "unverified": true
+  },
+  {
+   "title": "Calanus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Calanus",
+   "unverified": true
+  }
+ ]
+}

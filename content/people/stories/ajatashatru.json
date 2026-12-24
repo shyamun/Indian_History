@@ -1,0 +1,87 @@
+{
+ "id": "ajatashatru",
+ "name": "Ajatashatru",
+ "names": {
+  "hi": "अजातशत्रु",
+  "kn": "ಅಜಾತಶತ್ರು",
+  "ta": "அஜாதசத்ரு",
+  "te": "అజాతశత్రువు",
+  "ml": "അജാതശത്രു"
+ },
+ "tagline": "King of Magadha who fought Kosala and the Vajjis and built the fort that became Pataliputra",
+ "life": "5th century BCE (traditional dates c. 492–460 BCE)",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "rajgir",
+  "pataliputra",
+  "vaishali"
+ ],
+ "summary": "Ajatashatru, 'he whose enemy is not yet born', was the son of Bimbisara and king of Magadha from its hill-ringed capital, Rajagriha. Buddhist texts say he took the throne by imprisoning his father. He fought Kosala over Kashi and then the Vajji confederacy north of the Ganga, and built a fort at Pataligrama that later grew into Pataliputra. Buddhist and Jain texts both tell his story, and they often disagree.",
+ "story": [
+  {
+   "heading": "A son against his father",
+   "when": "c. 492 BCE (traditional)",
+   "text": [
+    "He was the son of [[person:bimbisara|Bimbisara]], the king who first made Magadha strong. Pali texts call him Vedehiputta, 'son of the lady of Videha'; Jain texts call him Kunika and name his mother as Chellana, a Licchavi princess.",
+    "Buddhist texts say that the Buddha's ambitious cousin Devadatta urged him to seize power, and that he imprisoned his father, who starved to death in prison. Jain texts say that Bimbisara took his own life in prison. Both stories were written down long afterwards, and both may have been shaped by each faith's wish to claim the great king of their region."
+   ]
+  },
+  {
+   "heading": "Wars with Kosala and the Vajjis",
+   "when": "5th century BCE",
+   "text": [
+    "As king he fought [[person:prasenajit|Prasenajit]] of Kosala over Kashi, the land around Varanasi. Buddhist texts say the war went back and forth and ended when Prasenajit gave him his daughter in marriage.",
+    "He then turned on the Vajjis, the league of clans led by the Licchavis of Vaishali. According to the Buddhist account of the Buddha's last journey, he sent his minister Vassakara to ask the Buddha whether he could defeat them; the Buddha replied that the Vajjis would not decline so long as they met often and in harmony. To prepare for the war Ajatashatru built a fort at Pataligrama, where the Son meets the Ganga. Jain texts say he used new weapons: a machine that hurled great stones and a chariot fitted with swinging maces. In the end Magadha won. Read [[event:mahajanapadas|the story of the sixteen realms]]."
+   ]
+  },
+  {
+   "heading": "The king and the Buddha",
+   "when": "5th century BCE",
+   "text": [
+    "A famous Buddhist sermon tells how Ajatashatru, troubled in mind, went to six famous teachers and then to [[person:the-buddha|the Buddha]], asked what visible reward a monk's life brings, and at the end confessed that he had killed his father. After the Buddha's death, the texts say, he claimed a share of the ashes and built a stupa over them at Rajagriha. Later Buddhist tradition adds that he supported the first council of monks held there.",
+    "The Sri Lankan chronicles say he was in turn killed by his son [[person:udayin|Udayin]], who is remembered for moving the capital to Pataliputra. The Puranas give different lists of kings, and his dates are uncertain."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned Magadha from one strong kingdom among many into the master of the middle Ganga plain, and his fort at Pataligrama became Pataliputra, the capital of the Mauryas and the Guptas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Buddhist texts of the Pali canon, especially the sermons on the fruits of the monk's life and on the Buddha's last journey, and the Jain canon. Both were passed on by memory and written down centuries later."
+  },
+  {
+   "label": "evidence",
+   "text": "A carved relief on the stupa railing at Bharhut, made in the 2nd century BCE, is labelled with his name and shows him paying homage to the Buddha, which shows how he was remembered by then."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, which depend on the disputed date of the Buddha's death, and whether he really killed his father."
+  }
+ ],
+ "related": [
+  "bimbisara",
+  "the-buddha",
+  "udayin"
+ ],
+ "sources": [
+  {
+   "title": "Ajatashatru (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ajatashatru",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Maurice Walshe (translator), The Long Discourses of the Buddha: Digha Nikaya (Wisdom, 1995)",
+   "url": "https://openlibrary.org/search?q=Long+Discourses+of+the+Buddha+Walshe",
+   "unverified": true
+  }
+ ]
+}

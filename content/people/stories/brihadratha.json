@@ -1,0 +1,73 @@
+{
+ "id": "brihadratha",
+ "name": "Brihadratha",
+ "names": {
+  "hi": "बृहद्रथ",
+  "kn": "ಬೃಹದ್ರಥ",
+  "ta": "பிருகத்ரதன்",
+  "te": "బృహద్రథుడు",
+  "ml": "ബൃഹദ്രഥൻ"
+ },
+ "tagline": "The last king of the Maurya dynasty, killed by his own general",
+ "life": "died c. 185 BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Brihadratha was the last king of the Maurya dynasty, which Chandragupta had founded about 137 years before. By his time the empire had shrunk to Magadha and the middle Ganga plain. Around 185 BCE his army commander, Pushyamitra, killed him during a review of the troops and founded the Shunga dynasty. Beyond his name, his short reign and the manner of his death, almost nothing is known of him.",
+ "story": [
+  {
+   "heading": "A shrunken empire",
+   "when": "c. 192–185 BCE",
+   "text": [
+    "After [[person:ashoka|Ashoka]] died, the Mauryan empire broke apart over some fifty years. Greek kings from Bactria took the northwest, Kalinga became independent and new powers rose in the Deccan. The Puranas name Brihadratha as the last of the line and give him a reign of about seven years.",
+    "What he ruled was the old core: Magadha with its capital at Pataliputra, and perhaps Malwa. In this smaller kingdom the commander of the army, the senapati, was one of the most powerful men. That post was held by [[person:pushyamitra-shunga|Pushyamitra]]."
+   ]
+  },
+  {
+   "heading": "Death at the review",
+   "when": "c. 185 BCE",
+   "text": [
+    "The only account of his death comes from the Harshacharita of [[person:banabhatta|Banabhatta]], written in the 7th century CE, more than eight hundred years later. In a list of kings who died through carelessness, Bana says the general killed his master Brihadratha, whom he calls weak in keeping his vows, after having the whole army paraded before him on the pretext of a review. The Puranas agree that Pushyamitra would uproot Brihadratha and rule.",
+    "With his death the Maurya dynasty ends. Read [[event:end-of-the-mauryas|the story of the end of the Mauryas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His death is used by historians to mark the end of the first great empire of the subcontinent and the start of a long age of many kingdoms."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Puranas give his name, his place as the last Maurya and a reign of about seven years. Banabhatta's Harshacharita, written eight centuries later, is the only account of how he died; most historians accept its outline."
+  },
+  {
+   "label": "evidence",
+   "text": "No inscription or coin can be firmly linked to him. The date of about 185 BCE is worked out from the Puranas' total of 137 years for the dynasty, not read in any record of the time."
+  }
+ ],
+ "related": [
+  "pushyamitra-shunga",
+  "banabhatta",
+  "ashoka"
+ ],
+ "sources": [
+  {
+   "title": "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Brihadratha Maurya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Brihadratha_Maurya",
+   "unverified": true
+  }
+ ]
+}
