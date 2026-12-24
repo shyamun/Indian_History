@@ -1,0 +1,74 @@
+{
+ "id": "ishvarasena",
+ "name": "Ishvarasena",
+ "names": {
+  "hi": "ईश्वरसेन",
+  "kn": "ಈಶ್ವರಸೇನ",
+  "ta": "ஈஸ்வரசேனன்",
+  "te": "ఈశ్వరసేనుడు",
+  "ml": "ഈശ്വരസേനൻ"
+ },
+ "tagline": "Abhira king of the western Deccan after the Satavahanas, known from one inscription in the Nashik caves",
+ "life": "3rd century CE",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "nashik"
+ ],
+ "summary": "Ishvarasena was a king of the Abhiras who ruled the region of Nashik in the third century CE, after the [[dynasty:satavahanas|Satavahana]] kingdom broke up. Almost all we know of him comes from one inscription in the Buddhist caves at Nashik, dated in the ninth year of his reign. It names his parents and records a gift by a Shaka woman to provide medicine for sick monks. Many historians think the era of 248–249 CE, later called the Kalachuri-Chedi era, began with him, but this is debated.",
+ "story": [
+  {
+   "heading": "The inscription in Cave 10",
+   "when": "c. 3rd century CE",
+   "text": [
+    "On the wall of Cave 10 at the Pandu Lena caves near Nashik, an inscription is dated in the ninth year of king Ishvarasena, the Abhira, son of the Abhira Shivadatta and of Madhari. Its right side is worn, and only part of it can be read. Unlike Satavahana records, it gives the date by season, fortnight and day.",
+    "The gift it records was made by a lay Buddhist woman, the upasika Vishnudatta. She was a Shaka, daughter of the Shaka Agnivarman, wife of an accountant named Rebhila and mother of another accountant, Vishvavarman. She placed money with guilds, evidently of the nearby town of Govardhana: 1,000 karshapanas with the potters, 2,000 with the makers of water machines, and more with other guilds, among them the oil-millers. The interest was to buy medicine for sick monks of the four quarters living in the monastery on the hill."
+   ]
+  },
+  {
+   "heading": "After the Satavahanas",
+   "when": "c. 225–300 CE",
+   "text": [
+    "The Abhiras took over the western Deccan when Satavahana power faded after [[person:yajna-shri-satakarni|Yajna Shri Satakarni]]. In the east, the Ikshvakus under [[person:vasishthiputra-chamtamula|Vasishthiputra Chamtamula]] rose at the same time. Read [[event:end-of-the-satavahanas|the story of the end of the Satavahanas]].",
+    "An era beginning in 248–249 CE was used for centuries in western and central India, and later by the Kalachuri kings. Some scholars, notably V. V. Mirashi, argued that it was founded by Ishvarasena; if so, his ninth year would be about 258 CE. Others doubt this link, and the date of his reign is uncertain. Nothing else is known of his wars, his capital or his death.",
+    "The inscription still tells us a good deal about his kingdom: Shakas lived there as ordinary townspeople and Buddhists, guilds acted as banks for religious gifts, and the old monasteries founded under the Satavahanas were still active."
+   ]
+  }
+ ],
+ "legacy": [
+  "His one inscription is a rare window on the Deccan between the Satavahanas and the Vakatakas, and may mark the start of an era used for a thousand years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A single inscription in Cave 10 at Nashik, dated in his ninth year. The record is thin: we know his parents' names but almost nothing of his reign."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he founded the era of 248–249 CE, and so when exactly he ruled."
+  }
+ ],
+ "related": [
+  "yajna-shri-satakarni",
+  "vasishthiputra-chamtamula",
+  "vindhyashakti"
+ ],
+ "sources": [
+  {
+   "title": "Nasik cave inscription of Isvarasena, year 9, from V. V. Mirashi, Inscriptions of the Kalachuri-Chedi Era (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/incriptionsoftheabhiras2.html"
+  },
+  {
+   "title": "V. V. Mirashi, Corpus Inscriptionum Indicarum volume 4: Inscriptions of the Kalachuri-Chedi Era (1955) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Kalachuri-Chedi+Mirashi",
+   "unverified": true
+  },
+  {
+   "title": "Abhira dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Abhira_dynasty",
+   "unverified": true
+  }
+ ]
+}

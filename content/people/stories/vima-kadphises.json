@@ -1,0 +1,85 @@
+{
+ "id": "vima-kadphises",
+ "name": "Vima Kadphises",
+ "names": {
+  "hi": "विम कडफ़िसेस",
+  "kn": "ವಿಮ ಕಡ್ಫಿಸಸ್",
+  "ta": "விம கட்பிசஸ்",
+  "te": "విమ కడ్ఫిసెస్",
+  "ml": "വിമ കാഡ്ഫിസസ്"
+ },
+ "tagline": "Kushan king who began the first large gold coinage in India and was the father of Kanishka",
+ "life": "late 1st–early 2nd century CE",
+ "regions": [
+  "northwest",
+  "centralasia",
+  "ganga"
+ ],
+ "places": [
+  "taxila",
+  "mathura",
+  "kabul"
+ ],
+ "summary": "Vima Kadphises was the third king of the [[dynasty:kushans|Kushans]], a people from Bactria who built an empire across the Hindu Kush. He ruled lands that reached from Bactria through Gandhara and the Punjab towards Mathura. He was the first Kushan king to strike gold coins, in several sizes, and most of them show a god with a trident and a bull, often taken to be Shiva. An inscription found in Afghanistan in 1993 shows that he was the father of the great king Kanishka.",
+ "story": [
+  {
+   "heading": "Third of his line",
+   "when": "late 1st–early 2nd century CE",
+   "text": [
+    "The Kushans were one of the five clans of the Yuezhi, who had settled in Bactria, in today's northern Afghanistan. [[person:kujula-kadphises|Kujula Kadphises]] united the clans and crossed into the Kabul valley and Gandhara. For a long time historians thought Vima Kadphises was Kujula's son. The Rabatak inscription, written in the Bactrian language and found in 1993, settled the order: Kujula was followed by [[person:vima-taktu|Vima Taktu]], then by Vima Kadphises, and then by his son [[person:kanishka|Kanishka]]. Read [[event:kanishka|the story of Kanishka]].",
+    "His dates are not certain. On one widely used reckoning, which places the start of Kanishka's reign in about 127 CE, he ruled from about 113 to 127 CE; other scholars place him somewhat earlier. An inscription in Kharoshthi script at Khalatse in Ladakh, and some administrative documents on birch bark, also give his name and titles."
+   ]
+  },
+  {
+   "heading": "Gold and copper",
+   "when": "early 2nd century CE",
+   "text": [
+    "Earlier rulers in the northwest had used silver and copper. Vima Kadphises reformed the money of his empire. He issued gold coins in four sizes and copper coins in three, and stopped the old silver coinage. The gold may have come partly from Roman coins that reached India through trade, though this is not certain. Large gold coins issued in this way suggest a rich state that controlled busy trade routes.",
+    "On his gold coins the king appears seated or standing in heavy Central Asian clothes; on the copper ones he stands sacrificing at a fire altar. On the other side stands a god with a trident and a bull. Later Kushan coins name this god Oesho. Many scholars see him as Shiva; others think he is an Iranian god of the wind who was shown like Shiva."
+   ]
+  },
+  {
+   "heading": "Lord of all the world",
+   "when": "early 2nd century CE",
+   "text": [
+    "His coins carry legends in Greek on one side and in Prakrit, in Kharoshthi script, on the other. The Prakrit legend calls him great king, king of kings, lord of all the world, and mahishvara. Some read mahishvara as 'devotee of Shiva'; others read it simply as 'great lord', a royal title. Either way, the coins show a ruler of Central Asian origin who used Indian gods and Indian words to speak to his subjects south of the Hindu Kush.",
+    "His son Kanishka took this empire further, to the Ganga plain, and became a famous patron of Buddhism. The coinage Vima Kadphises began remained the model for Kushan gold for generations."
+   ]
+  }
+ ],
+ "legacy": [
+  "His gold coinage set the standard that Kushan kings, and later the Guptas, followed in northern India.",
+  "His coins are among the earliest pictures of a god who may be Shiva."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His gold and copper coins, found from Central Asia to northern India; the Rabatak inscription, which names him as Kanishka's father; the Khalatse inscription in Ladakh; birch-bark documents in Kharoshthi."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates; whether the god on his coins is Shiva or an Iranian god; whether mahishvara is a religious or a royal title; and whether Roman gold was melted for his coins."
+  }
+ ],
+ "related": [
+  "kujula-kadphises",
+  "vima-taktu",
+  "kanishka"
+ ],
+ "sources": [
+  {
+   "title": "Kadphises, Vima (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/kadphises-vima/"
+  },
+  {
+   "title": "Vima Kadphises (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vima_Kadphises",
+   "unverified": true
+  },
+  {
+   "title": "John M. Rosenfield, The Dynastic Arts of the Kushans (University of California Press, 1967)",
+   "url": "https://openlibrary.org/search?q=The+Dynastic+Arts+of+the+Kushans+Rosenfield",
+   "unverified": true
+  }
+ ]
+}

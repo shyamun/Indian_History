@@ -1,0 +1,87 @@
+{
+ "id": "yajna-shri-satakarni",
+ "name": "Yajna Shri Satakarni",
+ "names": {
+  "hi": "यज्ञश्री सातकर्णि",
+  "kn": "ಯಜ್ಞಶ್ರೀ ಶಾತಕರ್ಣಿ",
+  "ta": "யஞ்ஞஸ்ரீ சதகர்ணி",
+  "te": "యజ్ఞశ్రీ శాతకర్ణి",
+  "ml": "യജ്ഞശ്രീ ശാതകർണി"
+ },
+ "tagline": "The last great Satavahana king, whose records reach from the caves of Maharashtra to Andhra",
+ "life": "late 2nd century CE",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "nashik",
+  "bombay",
+  "paithan"
+ ],
+ "summary": "Gautamiputra Yajna Shri Satakarni ruled the [[dynasty:satavahanas|Satavahana]] kingdom of the Deccan in the late second century CE. He was the last king of the dynasty whose records are found on both sides of the peninsula, at Nashik and Kanheri in the west and in Andhra in the east. He seems to have won back western lands from the Shaka Kshatrapas, and some of his coins show a ship with two masts. After him the kingdom weakened and broke up.",
+ "story": [
+  {
+   "heading": "Winning back the west",
+   "when": "late 2nd century CE",
+   "text": [
+    "In the middle of the second century the Satavahanas had lost much of their western territory to [[person:rudradaman-i|Rudradaman I]], the Shaka ruler of Ujjain. Yajna Shri's inscriptions show that the region of Nashik and the coast near Mumbai were Satavahana again in his time, so he, or a king just before him, must have recovered them.",
+    "In Cave 20 at Nashik, an inscription of his seventh year says that a cave begun by an ascetic was finished by the wife of a great general named Bhavagopa. Two inscriptions at the Kanheri caves near Mumbai are also dated in his reign. Other records of his reign come from Andhra, near the eastern coast. His exact dates are not known; historians place his reign at different points between about 150 and 200 CE. The Matsya Purana gives him a reign of 29 years."
+   ]
+  },
+  {
+   "heading": "Ships and trade",
+   "when": "late 2nd century CE",
+   "text": [
+    "Most Satavahana coins were made of lead, copper and potin. Some of Yajna Shri's coins show a ship with two masts. Many historians read this as a sign of the importance of sea trade along the eastern coast, where ships sailed to Sri Lanka and Southeast Asia, though it is not clear whether the ships were merchant ships or a royal fleet."
+   ]
+  },
+  {
+   "heading": "The last of the great kings",
+   "when": "c. 200 CE",
+   "text": [
+    "Later Buddhist tradition says the philosopher [[person:nagarjuna|Nagarjuna]] wrote a letter of advice to a Satavahana king who was his friend. Some scholars have suggested that this king was Yajna Shri, but no record names him, and this remains a guess.",
+    "After him the records thin out. A few later kings, such as Vijaya, Chandra Shri and Pulumavi, are known mostly from coins, and seem to have ruled smaller areas. By about 225 CE the kingdom had broken into smaller states, among them the Abhiras around Nashik and the Ikshvakus in the Krishna valley. Read [[event:end-of-the-satavahanas|the story of the end of the Satavahanas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the last Satavahana to hold the Deccan from sea to sea. The states that followed him kept many Satavahana ways, from Prakrit inscriptions to gifts for Buddhist monasteries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions of his reign at Nashik (Cave 20) and Kanheri, and in Andhra; his coins, including those with a two-masted ship."
+  },
+  {
+   "label": "tradition",
+   "text": "The Puranic king lists, which give him 29 years; the idea that he was the king to whom Nagarjuna wrote is a modern guess built on Buddhist tradition."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, how he was related to the kings before him, and how he recovered the western lands."
+  }
+ ],
+ "related": [
+  "gautamiputra-satakarni",
+  "vasishthiputra-satakarni",
+  "ishvarasena"
+ ],
+ "sources": [
+  {
+   "title": "Yajna Sri Satakarni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yajna_Sri_Satakarni",
+   "unverified": true
+  },
+  {
+   "title": "Himanshu Prabha Ray, Monastery and Guild: Commerce under the Sātavāhanas (Oxford University Press, 1986)",
+   "url": "https://openlibrary.org/search?q=Monastery+and+Guild+Commerce+under+the+Satavahanas",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

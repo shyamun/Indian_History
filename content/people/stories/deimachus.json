@@ -1,0 +1,73 @@
+{
+ "id": "deimachus",
+ "name": "Deimachus",
+ "names": {
+  "hi": "डाइमेकस",
+  "kn": "ಡೈಮಾಕಸ್",
+  "ta": "டெய்மாக்கஸ்",
+  "te": "డెయిమాకస్",
+  "ml": "ഡെയ്മാക്കസ്"
+ },
+ "tagline": "Greek envoy of the Seleucid king Antiochus I at the court of Bindusara, early 3rd century BCE",
+ "life": "early 3rd century BCE",
+ "regions": [
+  "ganga",
+  "iran"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Deimachus was a Greek ambassador sent by the Seleucid king Antiochus I to [[person:bindusara|Bindusara]], the second Maurya emperor, early in the third century BCE. Like [[person:megasthenes|Megasthenes]] before him, he wrote an account of India. It is lost, and almost all we know of him comes from a few lines in the Greek geographer Strabo, who thought him a liar.",
+ "story": [
+  {
+   "heading": "Envoy to Amitrochates",
+   "when": "early 3rd century BCE",
+   "text": [
+    "Strabo, writing about three centuries later, says Deimachus was sent to Allitrochades, son of Sandrocottus, that is, to Bindusara, son of Chandragupta. Other Greek writers call the same king Amitrochates, probably from the Sanskrit amitraghata, 'slayer of enemies'. The embassy shows that the friendship made by the [[event:treaty-with-seleucus|treaty with Seleucus]] went on into the next generation.",
+    "A story told by Athenaeus, from about the same years, says Bindusara asked Antiochus for sweet wine, dried figs and a philosopher, and was told that Greeks did not sell philosophers. Deimachus is not named in that story."
+   ]
+  },
+  {
+   "heading": "A book of tall tales",
+   "when": "early 3rd century BCE",
+   "text": [
+    "Strabo puts Deimachus with Megasthenes as the writers who told of men who slept in their ears, men without mouths and men without noses, and calls Deimachus the worse liar of the two. He also argues with the astronomer Hipparchus, who had trusted some of Deimachus's statements about where India lay on the globe. Nothing else of his writing survives."
+   ]
+  }
+ ],
+ "legacy": [
+  "His mission is one of the few records of Bindusara's reign, and a sign that the Maurya and Seleucid courts stayed in touch."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only a few passages in Strabo's Geography, which name him, his mission to Bindusara and his book, and criticise it. No other record of his visit survives."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly when he went to India, and whether he was the same man as a writer called Daimachus of Plataea."
+  }
+ ],
+ "related": [
+  "bindusara",
+  "megasthenes",
+  "seleucus-i-nicator"
+ ],
+ "sources": [
+  {
+   "title": "Strabo, Geography, Book 2, translated by H. L. Jones (Loeb Classical Library)",
+   "url": "https://openlibrary.org/search?q=Strabo+Geography+Jones",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Deimachus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Deimachus",
+   "unverified": true
+  }
+ ]
+}

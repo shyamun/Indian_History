@@ -1,0 +1,74 @@
+{
+ "id": "suvishakha",
+ "name": "Suvishakha",
+ "names": {
+  "hi": "सुविशाख",
+  "kn": "ಸುವಿಶಾಖ",
+  "ta": "சுவிசாகர்",
+  "te": "సువిశాఖుడు",
+  "ml": "സുവിശാഖൻ"
+ },
+ "tagline": "Rudradaman's Pahlava governor of Gujarat and Saurashtra, who rebuilt the Sudarshana dam at Girnar",
+ "life": "fl. c. 150 CE",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "girnar",
+  "ujjain"
+ ],
+ "summary": "Suvishakha was a minister of the Shaka king Rudradaman I, posted to govern Anarta and Surashtra, mainland Gujarat and the Saurashtra peninsula. When a storm broke the dam of the Sudarshana lake below Girnar around 150 CE, he carried out the rebuilding. We know him from a single source, Rudradaman's own inscription on the Girnar rock, which praises him in a few lines.",
+ "story": [
+  {
+   "heading": "A Pahlava in Shaka service",
+   "when": "2nd century CE",
+   "text": [
+    "The inscription calls him Suvishakha, son of Kulaipa, and a Pahlava, that is, a man of Parthian descent. The Parthians came from Iran, and some of their families had ruled in the northwest of the subcontinent in the first century CE. Suvishakha served a king of another people of Central Asian origin, [[person:rudradaman-i|Rudradaman I]] of the [[dynasty:shakas|Western Kshatrapas]], whose capital was Ujjain.",
+    "The inscription uses the word amatya, minister, for him, and says the king had appointed him to protect the whole of Anarta and Surashtra. So he was the king's man in the west, far from the capital. His father's name, Kulaipa, is not Indian, while his own is a Sanskrit name, a mix seen in Rudradaman's own family too."
+   ]
+  },
+  {
+   "heading": "The dam",
+   "when": "c. 150 CE",
+   "text": [
+    "In the year 72 of the era the Kshatrapas used, about 150 CE, a great storm and flood tore a wide breach in the dam of the Sudarshana lake. The lake had been built some four and a half centuries earlier, under the Mauryas. According to the inscription, the king's counsellors and officers advised against repairing it, because the damage was too great. Suvishakha carried out the work, and the new dam was made much stronger than the old one. The king paid for it from his own treasury, without extra taxes or forced labour. Read [[event:rudradaman-girnar-inscription|the story of the inscription]].",
+    "The inscription praises Suvishakha in the usual language of such records. It says he won the affection of the people of town and country by his fair dealing, and that he was able, patient, steady, free from pride, upright and could not be bribed. It adds that he increased the merit, fame and glory of his master. These are words of praise in a royal record, not an independent judgement, but they show what a good governor was expected to be."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name survives only because the work he did was carved on the same rock as Ashoka's edicts. He is one of the earliest provincial governors in India whose name and origin are both known."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Rudradaman's Junagadh (Girnar) rock inscription of year 72, about 150 CE, is the only source that names him. Nothing else is known of his life, family or later career."
+  },
+  {
+   "label": "debated",
+   "text": "How far the praise of his character, and the story of the counsellors who opposed the repair, describe real events rather than the conventions of a royal prashasti."
+  }
+ ],
+ "related": [
+  "rudradaman-i",
+  "chashtana",
+  "vasishthiputra-satakarni"
+ ],
+ "sources": [
+  {
+   "title": "Junagadh rock inscription of Rudradaman, edited and translated by F. Kielhorn, Epigraphia Indica volume 8 (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Epigraphia+Indica+volume+8",
+   "unverified": true
+  },
+  {
+   "title": "D. C. Sircar, Select Inscriptions Bearing on Indian History and Civilization, volume 1 (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Sircar+Select+Inscriptions+Bearing+on+Indian+History+and+Civilization",
+   "unverified": true
+  },
+  {
+   "title": "Rudradaman I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rudradaman_I",
+   "unverified": true
+  }
+ ]
+}

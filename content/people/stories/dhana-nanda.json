@@ -1,0 +1,85 @@
+{
+ "id": "dhana-nanda",
+ "name": "Dhana Nanda",
+ "names": {
+  "hi": "धननंद",
+  "kn": "ಧನನಂದ",
+  "ta": "தன நந்தர்",
+  "te": "ధననందుడు",
+  "ml": "ധനനന്ദൻ"
+ },
+ "tagline": "Last Nanda king of Magadha, remembered for his wealth and overthrown by Chandragupta Maurya around 322 BCE",
+ "life": "ruled until c. 322 BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Dhana Nanda is the name Buddhist texts give to the last king of the Nanda dynasty, who ruled Magadha from Pataliputra in the late fourth century BCE. Greek writers who came with Alexander heard of a king on the Ganga, whom they call Agrammes or Xandrames, with a huge army and a people who disliked him; most historians take him to be the same man. Around 322 BCE he was overthrown by Chandragupta Maurya, guided, tradition says, by Chanakya. No inscription or coin of his own is known, and everything about him comes from people who told the story of his fall.",
+ "story": [
+  {
+   "heading": "The king beyond the Beas",
+   "when": "c. 326 BCE",
+   "text": [
+    "The Puranas, Sanskrit texts with lists of kings, say the dynasty was founded by [[person:mahapadma-nanda|Mahapadma Nanda]] and that nine Nandas ruled in all, but they do not name the last one. Buddhist tradition from Sri Lanka tells the family story differently: nine brothers ruled one after another, and the youngest was Dhana Nanda, 'Nanda of wealth'.",
+    "In 326 BCE, when [[event:alexander-and-porus|Alexander]] reached the Beas river, a local ruler told him of a great kingdom on the Ganga. Greek and Roman writers report its army as 200,000 foot soldiers, 20,000 horsemen, 2,000 chariots and thousands of elephants. The Roman writer Curtius adds that the king was of low birth and hated by his people, and that his father had been a barber who won the queen's favour and killed the old king. The report of this army was one reason Alexander's tired soldiers refused to go on."
+   ]
+  },
+  {
+   "heading": "Wealth and hatred",
+   "when": "late 4th century BCE",
+   "text": [
+    "Indian traditions agree on his riches. A Sri Lankan commentary says he piled up a huge treasure and hid it in the bed of the Ganga, and a poem in the old Tamil collection Akananuru speaks of the Nanda treasure sunk in the Ganga at Pataliputra. Later stories say he was hated for heavy taxes.",
+    "The best-known story says that he insulted the Brahmin [[person:chanakya|Chanakya]], who had taken the seat of honour at his court, and that Chanakya swore to destroy the dynasty. These tales were told by people who celebrated his fall, and they may be unfair to him."
+   ]
+  },
+  {
+   "heading": "The fall",
+   "when": "c. 322 BCE",
+   "text": [
+    "No account from the time describes how he lost his throne. The Puranas say only that Kautilya would uproot the nine Nandas and make Chandragupta king. A Buddhist text, the Milindapanha, speaks of a great battle between Chandagutta and the Nanda general Bhaddasala. By about 322 BCE [[person:chandragupta-maurya|Chandragupta Maurya]] held Pataliputra.",
+    "What became of Dhana Nanda is not known. A Jain version, written down by Hemachandra in the 12th century, says Chanakya let him leave the city with what he could carry on one chariot, and that his daughter chose to marry Chandragupta. Other versions have him killed. None of these can be checked."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name became a byword for a rich but unloved king, and his fall opened the way for the Maurya empire, the first state to rule most of the subcontinent."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "No inscription or coin of his own is known. Greek and Roman writers (Diodorus, Curtius, Plutarch) report what Alexander heard about the kingdom on the Ganga."
+  },
+  {
+   "label": "tradition",
+   "text": "The name Dhana Nanda and the stories of his treasure, his insult to Chanakya and his fall come from Buddhist, Jain and Brahmanical texts written centuries later, and from a Tamil poem."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Greek Agrammes or Xandrames was Dhana Nanda or an earlier Nanda, how many Nandas ruled and for how long, and the exact date of his fall."
+  }
+ ],
+ "related": [
+  "chandragupta-maurya",
+  "chanakya",
+  "mahapadma-nanda"
+ ],
+ "sources": [
+  {
+   "title": "Nanda dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Nanda-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Dhana Nanda (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dhana_Nanda",
+   "unverified": true
+  }
+ ]
+}

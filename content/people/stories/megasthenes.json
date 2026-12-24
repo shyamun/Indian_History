@@ -1,0 +1,84 @@
+{
+ "id": "megasthenes",
+ "name": "Megasthenes",
+ "names": {
+  "hi": "मेगस्थनीज़",
+  "kn": "ಮೆಗಸ್ತನೀಸ್",
+  "ta": "மெகஸ்தனிஸ்",
+  "te": "మెగస్తనీస్",
+  "ml": "മെഗസ്തനീസ്"
+ },
+ "tagline": "Greek envoy of Seleucus at the court of Chandragupta Maurya, whose lost Indica was the main Greek account of India for centuries",
+ "life": "fl. c. 300 BCE",
+ "regions": [
+  "ganga",
+  "northwest",
+  "iran"
+ ],
+ "places": [
+  "pataliputra",
+  "kandahar"
+ ],
+ "summary": "Megasthenes was a Greek who served Seleucus I and went as his envoy to [[person:chandragupta-maurya|Chandragupta Maurya]] around 300 BCE, after the [[event:treaty-with-seleucus|treaty between the two kings]]. He wrote a book, the Indica, about Pataliputra, the king's court, the army and Indian society. The book is lost, but long passages survive in later writers such as Strabo, Arrian and Diodorus. It mixes what he saw with hearsay and Greek ideas, yet it is the only description of the Maurya capital by someone who saw it.",
+ "story": [
+  {
+   "heading": "From Arachosia to Pataliputra",
+   "when": "c. 300 BCE",
+   "text": [
+    "Little is known of his life. The historian Arrian, writing in the 2nd century CE, says Megasthenes lived with Sibyrtius, the governor of Arachosia, the region around Kandahar, and often visited Sandracottus, king of the Indians. After the treaty of about 303 BCE, [[person:seleucus-i-nicator|Seleucus]] sent him as ambassador to Chandragupta's court.",
+    "He says he went to Palibothra, as the Greeks called Pataliputra. He also describes the king's camp, where, he says, the thefts reported among 400,000 men came to very little each day. Historians do not agree on when he went, how many times, or how long he stayed."
+   ]
+  },
+  {
+   "heading": "The Indica",
+   "when": "c. 300 BCE",
+   "text": [
+    "He described Pataliputra as a long city between the Ganga and the Son, guarded by a wooden wall with 570 towers and 64 gates. Excavations at Kumrahar and Bulandi Bagh in Patna have found heavy timber walls and a pillared hall that fit his account. He wrote of boards of officials who looked after crafts, foreigners, births and deaths, trade and taxes, of officials who measured land and watched over irrigation, and of a king who was closely guarded.",
+    "He divided Indian society into seven groups: philosophers, farmers, herders and hunters, craftsmen and traders, soldiers, overseers, and royal advisers. Farmers, he said, were left in peace even when armies fought nearby. He wrote of two kinds of philosophers, Brachmanes and Sarmanes, whom most scholars take to be brahmins and shramanas. He also passed on reports from far away: a southern kingdom, Pandaia, ruled by a queen, and the island of Taprobane, Sri Lanka."
+   ]
+  },
+  {
+   "heading": "Hearsay and errors",
+   "when": "c. 300 BCE",
+   "text": [
+    "Not everything he wrote was right. He said that Indians did not know writing, though Nearchus, an officer of Alexander, had already seen Indians write letters on cloth. He said they kept no slaves, and he repeated tales of gold-digging ants and of peoples without mouths. He also saw Indian gods through Greek eyes: he wrote that the people around Methora, Mathura, worshipped Heracles, whom many scholars take to be Krishna.",
+    "The geographer Strabo called him and the later envoy [[person:deimachus|Deimachus]] liars, but Greek and Roman writers still drew on him for centuries."
+   ]
+  }
+ ],
+ "legacy": [
+  "His book remained the main Greek source on India for centuries, and historians still use it, alongside the Arthashastra, inscriptions and archaeology, to picture the Maurya state."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "No copy of the Indica survives. It is known from quotations and summaries in Strabo, Diodorus, Arrian, Pliny and others, collected in the 19th century and translated into English by J. W. McCrindle in 1877. Excavations at Patna support his description of the wooden wall."
+  },
+  {
+   "label": "debated",
+   "text": "How much he saw himself and how much came from hearsay or Greek ideas; when, and for how long, he was in India; and how far his seven groups match the Indian varnas and jatis."
+  }
+ ],
+ "related": [
+  "chandragupta-maurya",
+  "seleucus-i-nicator",
+  "deimachus"
+ ],
+ "sources": [
+  {
+   "title": "Megasthenes (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Megasthenes",
+   "unverified": true
+  },
+  {
+   "title": "J. W. McCrindle, Ancient India as Described by Megasthenes and Arrian (1877)",
+   "url": "https://openlibrary.org/search?q=Ancient+India+as+Described+by+Megasthenes+and+Arrian",
+   "unverified": true
+  },
+  {
+   "title": "Megasthenes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Megasthenes",
+   "unverified": true
+  }
+ ]
+}

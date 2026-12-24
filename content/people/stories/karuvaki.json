@@ -1,0 +1,77 @@
+{
+ "id": "karuvaki",
+ "name": "Karuvaki (Kaluvaki)",
+ "names": {
+  "hi": "कारुवाकी (कालुवाकी)",
+  "kn": "ಕಾರುವಾಕಿ (ಕಾಲುವಾಕಿ)",
+  "ta": "காருவாகி (காலுவாகி)",
+  "te": "కారువాకి (కాలువాకి)",
+  "ml": "കാരുവാകി (കാലുവാകി)"
+ },
+ "tagline": "Second queen of Ashoka and mother of Prince Tivara, the only wife of Ashoka named in his own inscriptions",
+ "life": "3rd century BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "prayagraj",
+  "pataliputra"
+ ],
+ "summary": "Karuvaki is the only wife of the emperor [[person:ashoka|Ashoka]] whose name appears in his own inscriptions. A short order known as the Queen's Edict, carved on the pillar now in the fort at Prayagraj, calls her the second queen and the mother of Prince Tivara, and tells officials that the gifts she makes are to be recorded as hers. Nothing else is known of her life.",
+ "story": [
+  {
+   "heading": "The Queen's Edict",
+   "when": "3rd century BCE",
+   "text": [
+    "The edict is only a few lines long. In the king's name it tells the mahamatras, his high officials, that any gift made by the second queen, whether a mango grove, a garden, an almshouse or anything else, is to be counted as that queen's. It names her as Kaluvaki, the second queen, mother of Tivala; Karuvaki is the form many historians use. The edict is not dated.",
+    "Why the order was needed is not known. It shows at least that a queen could make gifts in her own name. Ashoka's Seventh Pillar Edict also speaks of officials who looked after the gifts of the queens and princes. Her son Tivara is the only son of Ashoka named in any inscription, and he does not appear in later king lists. Read about [[event:death-of-ashoka|Ashoka's last years]]."
+   ]
+  },
+  {
+   "heading": "The pillar and later stories",
+   "when": "later times",
+   "text": [
+    "The pillar was probably first set up at Kaushambi, an old city on the Yamuna, and moved to Allahabad later. Besides Ashoka's edicts, it carries the long inscription of the Gupta king Samudragupta and lines added for the Mughal emperor Jahangir.",
+    "The Buddhist legends about Ashoka, which tell of other queens, do not mention her. Modern films and television, such as the film Asoka of 2001, have made her a princess of Kalinga; there is no evidence for this."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is one of the earliest women in the subcontinent whose name survives in an inscription, and her edict shows a queen giving in her own name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One short inscription, the Queen's Edict on the pillar now at Prayagraj. It gives her name, her rank as second queen, her son's name and the order about her gifts. Nothing else written in Ashoka's time names her."
+  },
+  {
+   "label": "tradition",
+   "text": "No Buddhist chronicle or legend names her. Stories that make her a princess of Kalinga or tie her to the Kalinga war are modern fiction."
+  },
+  {
+   "label": "debated",
+   "text": "How best to spell her name, and whether 'second' means second in rank or second in order of marriage."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "devi-of-vidisha"
+ ],
+ "sources": [
+  {
+   "title": "E. Hultzsch, Inscriptions of Asoka, Corpus Inscriptionum Indicarum volume 1 (1925) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Hultzsch+Asoka",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Karuvaki (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Karuvaki",
+   "unverified": true
+  }
+ ]
+}

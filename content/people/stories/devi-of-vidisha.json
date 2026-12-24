@@ -1,0 +1,79 @@
+{
+ "id": "devi-of-vidisha",
+ "name": "Devi of Vidisha",
+ "names": {
+  "hi": "विदिशा की देवी",
+  "kn": "ವಿದಿಶೆಯ ದೇವಿ",
+  "ta": "விதிசாவின் தேவி",
+  "te": "విదిశకు చెందిన దేవి",
+  "ml": "വിദിശയിലെ ദേവി"
+ },
+ "tagline": "Merchant's daughter of Vidisha who, in Sri Lankan tradition, married the young Ashoka and was the mother of Mahinda and Sanghamitta",
+ "life": "3rd century BCE",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "vidisha",
+  "sanchi",
+  "ujjain"
+ ],
+ "summary": "Devi is known only from the Buddhist chronicles of Sri Lanka, which say that the young prince [[person:ashoka|Ashoka]] married her at Vidisha, in central India, on his way to govern Ujjain. She was the daughter of a merchant, and she became the mother of [[person:mahinda|Mahinda]] and [[person:sanghamitta|Sanghamitta]], who in the same tradition took Buddhism to Sri Lanka. Ashoka's own inscriptions never mention her, and nothing about her can be checked.",
+ "story": [
+  {
+   "heading": "The prince at Vidisha",
+   "when": "before c. 273 BCE",
+   "text": [
+    "The Dipavamsa and the Mahavamsa, chronicles written in Sri Lanka many centuries later, say that Bindusara made his son Ashoka governor of Avanti, with its capital at Ujjain. On the way, at Vidisha, a trading town on the Betwa river, Ashoka married Devi, a merchant's daughter. She bore him a son, Mahinda, and a daughter, Sanghamitta. Her name simply means 'queen' or 'lady', so it may be a title rather than a name.",
+    "When Ashoka went to Pataliputra to take the throne, the chronicles say, Devi stayed behind at Vidisha. They give no reason. A later commentary on the Mahavamsa says her family came from the Shakyas, the Buddha's own clan."
+   ]
+  },
+  {
+   "heading": "The mother of the missionaries",
+   "when": "c. 250 BCE",
+   "text": [
+    "Both her children became Buddhist monastics, a monk and a nun. The Mahavamsa says that before Mahinda set out for Sri Lanka, he went to Vidisha to see his mother, who welcomed him and lodged him in a monastery she had built on a hill near the town, called Vedisagiri. Read about [[event:third-buddhist-council|the council and the missions]] that followed.",
+    "Some modern writers have suggested that her monastery stood at or near Sanchi, the hill a few kilometres from Vidisha where a great stupa was later built. The chronicles do not say so, and no inscription there names her."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sri Lankan Buddhists remember her as the mother of the two people who brought Buddhism to the island, and her story ties Vidisha and Sanchi to that mission."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything about her comes from the Sri Lankan Pali chronicles, the Dipavamsa and the Mahavamsa, written roughly six to eight centuries after Ashoka by monks telling the history of their order, and from a later commentary on the Mahavamsa."
+  },
+  {
+   "label": "evidence",
+   "text": "Ashoka's inscriptions name neither her nor Mahinda. Relic caskets found near Sanchi name monks of one of the missions, which links the region to them, but not to her."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Mahinda and Sanghamitta were Ashoka's children at all: some North Indian sources and the Chinese traveller Xuanzang make Mahinda his brother."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "mahinda",
+  "sanghamitta"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (translator), The Mahavamsa or the Great Chronicle of Ceylon (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Devi (wife of Ashoka) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Devi_(wife_of_Ashoka)",
+   "unverified": true
+  }
+ ]
+}
