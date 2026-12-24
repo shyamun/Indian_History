@@ -1,0 +1,80 @@
+{
+ "id": "gesu-daraz",
+ "name": "Gesu Daraz (Bande Nawaz)",
+ "names": {
+  "hi": "गेसू दराज़ (बंदा नवाज़)",
+  "kn": "ಗೆಸು ದರಾಜ್ (ಬಂದೇ ನವಾಜ್)",
+  "ta": "கேசு தராஸ் (பந்தே நவாஸ்)",
+  "te": "గేసూ దరాజ్ (బందే నవాజ్)",
+  "ml": "ഗേസു ദറാസ് (ബന്ദേ നവാസ്)"
+ },
+ "tagline": "Chishti Sufi master of Delhi who settled at Gulbarga in his old age; his shrine, Bande Nawaz, is still one of the Deccan's great places of pilgrimage",
+ "life": "1321–1422",
+ "regions": [
+  "deccan",
+  "ganga"
+ ],
+ "places": [
+  "gulbarga",
+  "delhi",
+  "devagiri"
+ ],
+ "summary": "Sayyid Muhammad Husaini, called Gesu Daraz ('long locks'), was born in Delhi in 1321 and spent most of his long life there as a disciple and then a successor of the Chishti master Nasir al-Din Chiragh-i Dehli. When Timur's army came near Delhi in 1398, he left for the Deccan, and in 1400 he settled at Gulbarga, the Bahmani capital. He fell out with Sultan Firuz Shah Bahmani but was honoured by his brother Ahmad Shah. He died in 1422, aged about a hundred, and his shrine is visited by people of every faith.",
+ "story": [
+  {
+   "heading": "A Sufi of Delhi",
+   "when": "1321–1398",
+   "text": [
+    "He was born in Delhi on 30 July 1321, into a family of sayyids whose ancestors had come from Herat. In 1327, when [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]] made Daulatabad a second capital, his father took him south, and the family came back to Delhi about eight years later.",
+    "In 1336, as a young man, he became a disciple of Nasir al-Din Mahmud, known as Chiragh-i Dehli ('the lamp of Delhi'), the leading Chishti teacher after [[person:nizamuddin-auliya|Nizamuddin Auliya]]. His teacher is said to have given him the name Gesu Daraz. After his master's death in 1356 he remained in Delhi as one of his successors, teaching and writing in Persian for more than forty years."
+   ]
+  },
+  {
+   "heading": "To the Deccan",
+   "when": "1398–1422",
+   "text": [
+    "In late 1398, when [[event:timur-sacks-delhi|Timur's army approached Delhi]], he left the city, then nearly eighty, and went back to Daulatabad. He accepted an invitation from [[person:firuz-shah-bahmani|Firuz Shah Bahmani]] and arrived at Gulbarga in 1400.",
+    "The sultan welcomed him at first, but they soon drifted apart. Reports say they disagreed over questions of mystical teaching, and around 1407 the saint was told to move his hospice away from the palace. In 1415 he refused to bless the sultan's son as heir. Tradition says he had foretold that Firuz's brother Ahmad would be king. When Ahmad Shah took the throne in 1422, he honoured the saint, and after Gesu Daraz died on 1 November 1422, Ahmad built the great shrine over his tomb.",
+    "In his Gulbarga years he finished several books in Persian, on mystical love and on the works of earlier Sufis, and his letters were collected by a follower. He brought the Chishti tradition of Delhi into the heart of the [[event:bahmani-sultanate-founded|Bahmani Sultanate]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His shrine at Gulbarga (Kalaburagi), known as the dargah of Khwaja Bande Nawaz, holds a yearly urs that draws very large crowds of Muslims, Hindus and others from across the Deccan."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Persian writings and collected letters, and the dated works listed by modern scholars; Bahmani histories describe his dealings with the sultans."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his miracles and of his prophecy that Ahmad Shah would be king come from later hagiographies and from Firishta's history, written around 1600."
+  },
+  {
+   "label": "debated",
+   "text": "Some later writers credited him with early works in Dakhni, the Deccan's form of Hindavi; many scholars doubt this."
+  }
+ ],
+ "related": [
+  "nizamuddin-auliya",
+  "firuz-shah-bahmani",
+  "muhammad-bin-tughlaq"
+ ],
+ "sources": [
+  {
+   "title": "Gisu Daraz (Encyclopaedia Iranica)",
+   "url": "https://iranicaonline.org/articles/gisu-daraz"
+  },
+  {
+   "title": "Richard M. Eaton, 'Muhammad Gisu Daraz (1321–1422): Muslim piety and state authority', in A Social History of the Deccan, 1300–1761 (Cambridge, 2005)",
+   "url": "https://cambridge.org/core/books/social-history-of-the-deccan-13001761/muhammad-gisu-daraz-13211422-muslim-piety-and-state-authority/DFB1283A663CDBB71D6E1DC71ACF39E2",
+   "unverified": true
+  },
+  {
+   "title": "Bande Nawaz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bande_Nawaz",
+   "unverified": true
+  }
+ ]
+}

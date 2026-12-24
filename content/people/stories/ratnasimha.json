@@ -1,0 +1,92 @@
+{
+ "id": "ratnasimha",
+ "name": "Ratnasimha (Ratan Singh)",
+ "names": {
+  "hi": "रत्नसिंह (रतन सिंह)",
+  "kn": "ರತ್ನಸಿಂಹ (ರತನ್ ಸಿಂಗ್)",
+  "ta": "ரத்னசிம்மன் (ரத்தன் சிங்)",
+  "te": "రత్నసింహ (రతన్ సింగ్)",
+  "ml": "രത്നസിംഹൻ (രത്തൻ സിംഗ്)"
+ },
+ "tagline": "Last ruler of the Rawal line of the Guhilas at Chittor, who lost the fort to Alauddin Khalji in 1303 and became Ratansen in the Padmini legend",
+ "life": "ruled c. 1302–1303",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "chittorgarh",
+  "delhi"
+ ],
+ "summary": "Ratnasimha (Ratan Singh) was the ruler of Chittor, the great hill fort of Mewar, when Sultan Alauddin Khalji of Delhi besieged it in 1303. He had come to the throne only a year or so before. After a siege of about eight months the fort fell on 26 August 1303. What became of him is not clear, and more than two centuries later a poet turned him into Ratansen, husband of Queen Padmini.",
+ "story": [
+  {
+   "heading": "A new ruler at Chittor",
+   "when": "c. 1302",
+   "text": [
+    "Ratnasimha belonged to the Rawal branch of the Guhila family, which had long ruled Mewar. He was the son of Rawal Samarasimha and succeeded him around 1302. An inscription at a temple at Dariba, dated to about that year, records a gift made in his reign and gives him the title Maharajakula. A few of his coins have also been found. Beyond this, almost nothing is known of his short rule.",
+    "Chittor stood on a long, steep hill above the plains of southern Rajasthan, on the roads between Delhi, Malwa and Gujarat. That made it a prize for any ruler who wanted to control western India."
+   ]
+  },
+  {
+   "heading": "The siege",
+   "when": "January–August 1303",
+   "text": [
+    "[[person:alauddin-khalji|Alauddin Khalji]] had taken Gujarat in 1299 and the fort of Ranthambore in 1301. At the end of January 1303 he marched on Chittor. The poet [[person:amir-khusrau|Amir Khusrau]] went with him and later described the campaign. He says two attempts to storm the fort failed, and that the attackers then battered the walls with stone-throwing engines through the rainy season. No account written in Mewar at the time survives, so we know little about the defenders. Read [[event:siege-of-chittor-1303|the story of the siege]]."
+   ]
+  },
+  {
+   "heading": "Spared or slain?",
+   "when": "1303",
+   "text": [
+    "Khusrau writes that when the fort fell, the Rai of Chittor came out, surrendered and was spared with his family, and that the sultan then ordered a massacre of the people of the area. His figure of thirty thousand dead is a court poet's boast rather than a count. Alauddin gave the fort to his young son Khizr Khan and renamed it Khizrabad.",
+    "Mewar's own records tell a different story. An inscription of 1460 at Kumbhalgarh says that Ratnasimha \"departed\" and that Lakshmasimha, of another branch of the family, died fighting with his sons. Historians disagree on whether \"departed\" means flight or death. A seventeenth-century chronicle says Ratnasimha died in battle. Within a few decades Hammir of the Sisodia branch took Chittor back."
+   ]
+  },
+  {
+   "heading": "Ratansen of the poem",
+   "when": "1540 onwards",
+   "text": [
+    "In 1540 [[person:malik-muhammad-jayasi|Malik Muhammad Jayasi]] finished his Awadhi poem Padmavat, in which Ratansen of Chittor wins the princess Padmavati of Simhala and Alauddin besieges the fort to take her. The story spread through bardic poems and later chronicles, and James Tod's Annals presented it as history in the nineteenth century. The sources of 1303 do not mention Padmini, so her story is told here as tradition."
+   ]
+  }
+ ],
+ "legacy": [
+  "Little is known of Ratnasimha himself, but as Ratansen of the Padmavat he became one of the best-known kings of Rajasthan in poems, plays and films."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Amir Khusrau's Khaza'in al-Futuh, written by an eyewitness at the sultan's side; the Dariba temple inscription of about 1302; a few coins; the Kumbhalgarh inscription of 1460."
+  },
+  {
+   "label": "tradition",
+   "text": "Jayasi's Padmavat and the Rajasthani bardic tales and chronicles that followed it."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he surrendered and survived, fled, or died defending the fort."
+  }
+ ],
+ "related": [
+  "alauddin-khalji",
+  "amir-khusrau",
+  "malik-muhammad-jayasi"
+ ],
+ "sources": [
+  {
+   "title": "Ratnasimha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ratnasimha",
+   "unverified": true
+  },
+  {
+   "title": "Kishori Saran Lal, History of the Khaljis (1950)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Khaljis+Lal",
+   "unverified": true
+  },
+  {
+   "title": "Ramya Sreenivasan, The Many Lives of a Rajput Queen: Heroic Pasts in India c. 1500–1900 (University of Washington Press, 2007)",
+   "url": "https://openlibrary.org/search?q=The+Many+Lives+of+a+Rajput+Queen",
+   "unverified": true
+  }
+ ]
+}

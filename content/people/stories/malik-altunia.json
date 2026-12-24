@@ -1,0 +1,81 @@
+{
+ "id": "malik-altunia",
+ "name": "Malik Altunia",
+ "names": {
+  "hi": "मलिक अल्तूनिया",
+  "kn": "ಮಲಿಕ್ ಅಲ್ತೂನಿಯಾ",
+  "ta": "மாலிக் அல்தூனியா",
+  "te": "మలిక్ అల్తూనియా",
+  "ml": "മാലിക് അൽത്തൂനിയ"
+ },
+ "tagline": "Governor of Tabarhindh who rebelled against Razia, took her prisoner, then married her and died fighting for her",
+ "life": "died 1240",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Malik Ikhtiyar-ud-din Altunia was a Turkish noble of the early Delhi Sultanate and governor of Tabarhindh, today's Bathinda in Punjab. In 1240 he rebelled against Sultan Razia and took her prisoner. When the nobles in Delhi crowned her half-brother and left him out, he changed sides, married her and marched on Delhi to restore her. They were defeated, and both were killed near Kaithal in October 1240.",
+ "story": [
+  {
+   "heading": "A Turkish noble",
+   "when": "before 1240",
+   "text": [
+    "Like many of the great men of the early sultanate, Altunia is said to have been one of the Turkish slave-officers raised by [[person:iltutmish|Iltutmish]]. Such officers were given iqtas, provinces whose revenue paid for their troops. By the reign of [[person:razia-sultan|Razia]] he held Tabarhindh, a fort on the road from the north-west to Delhi.",
+    "Many Turkish nobles resented Razia, who ruled openly, chose her own officers and favoured men such as the Abyssinian [[person:jamal-ud-din-yaqut|Jamal-ud-din Yaqut]]."
+   ]
+  },
+  {
+   "heading": "Rebel",
+   "when": "1240",
+   "text": [
+    "In 1240 Altunia rose against her, with the secret support of nobles in Delhi. Razia marched against him with Yaqut at her side. On the way the nobles in her own army turned against her. Yaqut was killed, and Razia was taken prisoner and handed over to Altunia, who kept her at Tabarhindh."
+   ]
+  },
+  {
+   "heading": "Husband and ally",
+   "when": "1240",
+   "text": [
+    "In Delhi the nobles placed Razia's half-brother, Muiz-ud-din Bahram Shah, on the throne and shared out the high offices. Altunia, who had hoped for a share of power, was left out. He changed sides: he married Razia, and together they raised an army and marched on Delhi to restore her.",
+    "Bahram Shah's forces defeated them. They fled, and in October 1240 both were killed near Kaithal, in today's Haryana. Minhaj-us-Siraj, who was in Delhi, writes that their own troops had deserted them; later writers tell different stories about who killed them and how. Read [[event:razia-sultan|the story of Razia Sultan]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the man who first brought Razia down and then died trying to put her back on the throne. The old fort of Bathinda is traditionally said to be where she was held."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tabaqat-i Nasiri of Minhaj-us-Siraj, written in Delhi about twenty years later by a man who served at Razia's court."
+  },
+  {
+   "label": "tradition",
+   "text": "Later storytellers and films turned the marriage into a love story, and some say he and Razia had known each other since youth. The earliest account presents it as a political alliance between two people who had both lost out in Delhi."
+  }
+ ],
+ "related": [
+  "razia-sultan",
+  "jamal-ud-din-yaqut",
+  "iltutmish"
+ ],
+ "sources": [
+  {
+   "title": "Minhaj-us-Siraj, Tabaqat-i Nasiri, translated by H. G. Raverty (1881)",
+   "url": "https://openlibrary.org/works/OL36917869W",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Malik Altunia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Malik_Altunia",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "kumara-kampana",
+ "name": "Kumara Kampana",
+ "names": {
+  "hi": "कुमार कंपन",
+  "kn": "ಕುಮಾರ ಕಂಪಣ",
+  "ta": "குமார கம்பணர்",
+  "te": "కుమార కంపణ",
+  "ml": "കുമാര കമ്പണൻ"
+ },
+ "tagline": "Vijayanagara prince who led his father Bukka I's armies into the Tamil country and broke the Madurai Sultanate",
+ "life": "14th century",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "madurai",
+  "kanchipuram",
+  "hampi"
+ ],
+ "summary": "Kumara Kampana was a son of Bukka I, the second ruler of Vijayanagara. He led the kingdom's armies south, defeated the Sambuvaraya rulers of the country around Kanchipuram, and then attacked the sultanate of Madurai. His campaigns brought the Tamil country under Vijayanagara. Most of what we know of him comes from the Sanskrit poem written by his queen Gangadevi, and the dates of his wars are uncertain.",
+ "story": [
+  {
+   "heading": "A prince of the new kingdom",
+   "when": "1350s–1360s",
+   "text": [
+    "Kampana was a son of [[person:bukka-i|Bukka I]], who succeeded his brother Harihara I around 1356. By then the [[dynasty:vijayanagara|Vijayanagara]] kingdom held the old Hoysala lands of southern Karnataka. To the south-east lay the northern Tamil country, ruled from near Kanchipuram by the Sambuvaraya family, and beyond it the sultanate of Madurai, set up around 1335 by Delhi's governor there.",
+    "He is often called Kumara ('prince') Kampana, or Kampana II, to tell him apart from his uncle Kampana, one of the five Sangama brothers named in the Sringeri inscription of 1346."
+   ]
+  },
+  {
+   "heading": "Kanchipuram",
+   "when": "c. 1362",
+   "text": [
+    "Kampana's first great campaign was against the Sambuvarayas. He defeated them and took over their kingdom; many historians place this around 1362. Temple records link his campaigns with the return of the image of the god Ranganatha to the temple at Srirangam, which had been taken away for safety during the wars. This is usually dated to about 1371."
+   ]
+  },
+  {
+   "heading": "The march on Madurai",
+   "when": "c. 1370–1378",
+   "text": [
+    "Kampana then turned against the Madurai Sultanate, which had been weakened by quarrels among its rulers. In the poem of his queen [[person:gangadevi|Gangadevi]], a goddess urges him to free the land, and he kills the sultan in single combat and reopens the temples. Read [[event:founding-of-vijayanagara|the founding of Vijayanagara]].",
+    "The dates are not agreed. Many historians place Kampana's victory at Madurai around 1370–71, while the end of the sultanate is often dated 1378, when Vijayanagara took Madurai for good. Either way, after Kampana's wars the southern Tamil country was ruled by Vijayanagara governors, and Delhi's rule in the far south, which had begun with [[event:malik-kafur-in-the-south|Malik Kafur's raids]], was over."
+   ]
+  }
+ ],
+ "legacy": [
+  "His campaigns made Vijayanagara the power of the whole south, from Karnataka to the Tamil country, a reach its later kings kept for two centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Gangadevi's Madhuravijayam, written by his own queen; Vijayanagara and temple inscriptions; coins of the Madurai sultans."
+  },
+  {
+   "label": "tradition",
+   "text": "Later temple histories, such as those of Srirangam, which tell of the return of temple images after his wars."
+  },
+  {
+   "label": "debated",
+   "text": "The dates of his victory at Madurai and of the end of the sultanate, and how far Gangadevi's poem can be taken as history."
+  }
+ ],
+ "related": [
+  "gangadevi",
+  "bukka-i",
+  "harihara-i"
+ ],
+ "sources": [
+  {
+   "title": "Kampana's invasion of Madurai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kampana%27s_invasion_of_Madurai",
+   "unverified": true
+  },
+  {
+   "title": "Madurai Sultanate (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Madurai_Sultanate",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  }
+ ]
+}

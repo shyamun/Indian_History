@@ -1,0 +1,84 @@
+{
+ "id": "vidyaranya",
+ "name": "Vidyaranya",
+ "names": {
+  "hi": "विद्यारण्य",
+  "kn": "ವಿದ್ಯಾರಣ್ಯ",
+  "ta": "வித்யாரண்யர்",
+  "te": "విద్యారణ్యుడు",
+  "ml": "വിദ്യാരണ്യൻ"
+ },
+ "tagline": "Advaita scholar and head of the Sringeri matha, whom legend makes the guide of Vijayanagara's founders",
+ "life": "died c. 1386",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "hampi"
+ ],
+ "summary": "Vidyaranya was a scholar and ascetic of the fourteenth century who headed the Sringeri matha, a monastery of the Advaita Vedanta tradition in the Western Ghats. Several works are attributed to him, among them the Panchadashi, still a standard introduction to Advaita. Later legend made him the sage who guided Harihara and Bukka and chose the site of Vijayanagara. Records show that the Sangama kings honoured Sringeri, but how large his own part in the founding was is debated.",
+ "story": [
+  {
+   "heading": "The scholar",
+   "when": "14th century",
+   "text": [
+    "Sringeri tradition says he was born around 1296 and calls him the elder brother of Bharati Tirtha, his predecessor at the matha. He is usually identified with Madhava, a learned man of the Vijayanagara court, and tradition makes this Madhava the brother of [[person:sayana|Sayana]], the great commentator on the Vedas. Some historians think that two or more men called Madhava have been merged into one.",
+    "The Panchadashi, in fifteen chapters, explains Advaita Vedanta, the teaching that the self and ultimate reality are one, and it is still widely read. The Jivanmuktiviveka, written around 1380, discusses how a person can be free while still living, and adds yogic practice to the path of knowledge. Other works, such as a survey of Indian schools of thought called the Sarvadarshana-sangraha, are attributed to him or to Madhava, but these attributions are disputed."
+   ]
+  },
+  {
+   "heading": "Head of Sringeri",
+   "when": "c. 1374–1386",
+   "text": [
+    "Inscriptions show that the early Sangama rulers gave land and gifts to the Sringeri matha, and in 1346 the five founding brothers met there to celebrate their conquests. Vidyaranya himself first appears in a genuine inscription in 1375. By then he seems to have succeeded Bharati Tirtha, who died around 1374, as head of the matha. He is thought to have died around 1386, and he is still counted among the great teachers in Sringeri's line."
+   ]
+  },
+  {
+   "heading": "The guide of the founders",
+   "when": "1336, by tradition",
+   "text": [
+    "The best-known story of [[event:founding-of-vijayanagara|the founding of Vijayanagara]] gives him a central role. In it he guides [[person:harihara-and-bukka|Harihara and Bukka]], helps them return to their old faith after their service to the Delhi sultan, and blesses the new kingdom. When the brothers saw a hare turn and chase their hunting dogs beside the Tungabhadra, he read it as a sign that the land made even the weak brave, and the capital was built there.",
+    "Historians such as Hermann Kulke have argued that this story was shaped mainly in the 1500s and later, when the Sringeri matha had good reason to present itself as the founders' guide, and several scholars conclude that he took no part in the founding. Others think a link with the early kings is likely, even if the legend grew in the telling. No record from the 1330s names him, so the question cannot be settled."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Panchadashi made him one of the most widely read teachers of Advaita, and the legend of the hare tied the memory of Vijayanagara to Sringeri."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions of the Sangama kings recording gifts to Sringeri, with a first genuine mention of Vidyaranya in 1375, and the works that carry his name."
+  },
+  {
+   "label": "tradition",
+   "text": "His role in the founding, his birth around 1296 and his kinship with Sayana and Bharati Tirtha, told in later chronicles and in accounts of the Sringeri matha."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was the same man as Madhava of the Vijayanagara court, which works are really his, and whether he had any part in the founding of Vijayanagara."
+  }
+ ],
+ "related": [
+  "harihara-and-bukka",
+  "sayana",
+  "bukka-i"
+ ],
+ "sources": [
+  {
+   "title": "Vidyaranya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vidyaranya"
+  },
+  {
+   "title": "Hermann Kulke, \"Maharajas, Mahants and Historians: Reflections on the Historiography of Early Vijayanagara and Sringeri\", in A. L. Dallapiccola (ed.), Vijayanagara: City and Empire (1985)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+City+and+Empire+Dallapiccola",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  }
+ ]
+}

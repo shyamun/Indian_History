@@ -1,0 +1,86 @@
+{
+ "id": "prataparudra",
+ "name": "Prataparudra",
+ "names": {
+  "hi": "प्रतापरुद्र",
+  "kn": "ಪ್ರತಾಪರುದ್ರ",
+  "ta": "பிரதாபருத்திரன்",
+  "te": "ప్రతాపరుద్రుడు",
+  "ml": "പ്രതാപരുദ്രൻ"
+ },
+ "tagline": "Last Kakatiya king of Warangal, who paid tribute to Delhi, broke with it, and died a prisoner in 1323",
+ "life": "died 1323",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "warangal",
+  "delhi"
+ ],
+ "summary": "Prataparudra was the grandson of Queen Rudrama Devi and the last king of the Kakatiya dynasty, which ruled the Telugu country from Warangal. In 1310 he submitted to Malik Kafur and handed over a vast treasure, but he later stopped paying tribute. In 1323 an army led by the future Muhammad bin Tughlaq took Warangal, and Prataparudra died on the way to Delhi as a captive. His fall ended the kingdom, but not his place in Telugu memory.",
+ "story": [
+  {
+   "heading": "Heir of Rudrama Devi",
+   "when": "1289–1309",
+   "text": [
+    "He was the son of Mummadamma, a daughter of [[person:rudrama-devi|Rudrama Devi]], who brought him up as her heir. An inscription shows that he was king by November 1289. Early records call him Kumara-Rudra.",
+    "He spent his first years bringing back chiefs who had broken away under his grandmother and fighting his neighbours, the Yadavas of Devagiri, the Pandyas and the rulers of Nellore. In 1303 an army sent by Alauddin Khalji against Warangal turned back with heavy losses. Why is debated: the Delhi historian Barani blames the rains, while a later Telugu chronicle speaks of a Kakatiya victory."
+   ]
+  },
+  {
+   "heading": "Tribute to Delhi",
+   "when": "1309–1318",
+   "text": [
+    "In late 1309 [[person:malik-kafur|Malik Kafur]] besieged Warangal, with its rings of earth and stone walls. After some weeks the outer defences were breached, and early in 1310 Prataparudra agreed to submit. He gave up a great treasure, with elephants and horses, and promised yearly tribute. A later tradition links the Koh-i-Noor diamond to this treasure, but no source of the time says so. Read [[event:malik-kafur-in-the-south|Malik Kafur's campaigns in the south]].",
+    "The tribute did not last. In 1318 another army from Delhi came and forced him to pay again and give up some districts."
+   ]
+  },
+  {
+   "heading": "The fall of Warangal",
+   "when": "1323",
+   "text": [
+    "In 1323 Sultan Ghiyath-ud-din Tughlaq sent his son Ulugh Khan, later [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]], against Warangal. A first siege failed when a false rumour of the sultan's death caused a revolt in the army. A few months later Ulugh Khan returned, and this time Prataparudra surrendered. He was sent to Delhi as a prisoner but died on the way.",
+    "How he died is not certain. A Delhi court historian says only that he died on the road. An inscription of 1330 set up by the Telugu chief Prolaya Nayaka says he died on the banks of the Narmada, and a later inscription says he went to the gods by his own wish. Some historians read these as meaning that he took his own life. The Kakatiya kingdom ended, and within about a dozen years local chiefs drove Delhi's garrison out of Warangal."
+   ]
+  }
+ ],
+ "legacy": [
+  "Later Telugu writers and chiefs remembered him as the last king of a Telugu-speaking kingdom, and many families traced their standing to service under him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Kakatiya inscriptions, the Vilasa grant of Prolaya Nayaka (1330), Amir Khusrau's Khaza'in al-Futuh, and the Persian histories of Barani and Isami."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Telugu chronicles and stories about his reign and the fall of Warangal."
+  },
+  {
+   "label": "debated",
+   "text": "What happened to the Delhi army in 1303, and whether he died by his own hand."
+  }
+ ],
+ "related": [
+  "rudrama-devi",
+  "malik-kafur",
+  "muhammad-bin-tughlaq"
+ ],
+ "sources": [
+  {
+   "title": "Prataparudra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prataparudra",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761: Eight Indian Lives (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+Eaton",
+   "unverified": true
+  },
+  {
+   "title": "Cynthia Talbot, Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra (Oxford University Press, 2001)",
+   "url": "https://openlibrary.org/search?q=Precolonial+India+in+Practice+Talbot",
+   "unverified": true
+  }
+ ]
+}

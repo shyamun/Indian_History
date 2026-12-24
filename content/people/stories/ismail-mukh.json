@@ -1,0 +1,85 @@
+{
+ "id": "ismail-mukh",
+ "name": "Ismail Mukh",
+ "names": {
+  "hi": "इस्माइल मुख",
+  "kn": "ಇಸ್ಮಾಯಿಲ್ ಮುಖ್",
+  "ta": "இஸ்மாயில் முக்",
+  "te": "ఇస్మాయిల్ ముఖ్",
+  "ml": "ഇസ്മായിൽ മുഖ്"
+ },
+ "tagline": "Afghan officer of the Delhi Sultanate in the Deccan who led the revolt of 1345 and made way for the first Bahmani sultan",
+ "life": "14th century",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "devagiri",
+  "gulbarga"
+ ],
+ "summary": "Ismail Mukh was an Afghan officer of the Delhi Sultanate in the Deccan. In 1345, when the commanders there rebelled against Sultan Muhammad bin Tughlaq, they chose him as their leader and proclaimed him sultan at Daulatabad, with the title Nasir-ud-din Ismail Shah. Two years later, after his fellow rebel Hasan had defeated the royal army, he stepped aside. Hasan became Alauddin Hasan Bahman Shah, founder of the Bahmani Sultanate.",
+ "story": [
+  {
+   "heading": "Commanders of a hundred",
+   "when": "before 1345",
+   "text": [
+    "Around 1327 [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]] made Devagiri, renamed Daulatabad, a second capital, and many officials, soldiers and scholars moved there from Delhi. In the western Deccan the sultan relied on officers called 'commanders of a hundred', who collected revenue and kept order in groups of villages. Many were Afghans, Turks and other soldiers from the north. Ismail Mukh was one of these northern officers.",
+    "In the 1340s the sultan tried to tighten his grip on such men. After harsh treatment of officers elsewhere, those of the Deccan feared for their lives."
+   ]
+  },
+  {
+   "heading": "Sultan at Daulatabad",
+   "when": "1345–1346",
+   "text": [
+    "In 1345 the sultan summoned the Deccan commanders. Fearing punishment, they rebelled on the way, turned back, and seized the fort of Daulatabad and its treasury. They chose Ismail Mukh as their leader and proclaimed him sultan as Nasir-ud-din Ismail Shah. Some accounts place this a little later. Among the rebels was Hasan, who was given the title Zafar Khan.",
+    "Muhammad bin Tughlaq marched south himself, beat the rebels in the field and besieged Daulatabad. Some rebels held out in the fort, while Hasan gathered forces near Gulbarga. Then a revolt in Gujarat drew the sultan away, and he never came back to the Deccan."
+   ]
+  },
+  {
+   "heading": "Stepping aside",
+   "when": "1347",
+   "text": [
+    "In 1347 Hasan defeated the remaining royal army near Bidar, and the siege of Daulatabad was lifted. Ismail Mukh was older and had less support among the soldiers, and he agreed to give way; one account says he pointed to his age. On 3 August 1347 Hasan was proclaimed sultan as [[person:alauddin-hasan-bahman-shah|Alauddin Hasan Bahman Shah]]. Read [[event:bahmani-sultanate-founded|the founding of the Bahmani Sultanate]].",
+    "The sources say little about Ismail's life after this. His short reign is remembered mainly as the first step in the Deccan's break from Delhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "His revolt began the break that took the Deccan out of Delhi's empire for good and led to the Bahmani Sultanate and, later, the five [[dynasty:deccan-sultans|Deccan sultanates]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Ziauddin Barani's Tarikh-i Firoz Shahi and Isami's Futuh-us-Salatin, written in the fourteenth century; Isami wrote at the Bahmani court."
+  },
+  {
+   "label": "tradition",
+   "text": "Firishta's history of about 1600, written more than two centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year he was proclaimed, and how much real power he held beside Hasan."
+  }
+ ],
+ "related": [
+  "alauddin-hasan-bahman-shah",
+  "muhammad-bin-tughlaq"
+ ],
+ "sources": [
+  {
+   "title": "Rebellion of Ismail Mukh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rebellion_of_Ismail_Mukh",
+   "unverified": true
+  },
+  {
+   "title": "H. K. Sherwani, The Bahmanis of the Deccan (1953)",
+   "url": "https://openlibrary.org/search?q=The+Bahmanis+of+the+Deccan+Sherwani",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761: Eight Indian Lives (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+Eaton",
+   "unverified": true
+  }
+ ]
+}

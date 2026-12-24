@@ -1,0 +1,81 @@
+{
+ "id": "mallu-iqbal-khan",
+ "name": "Mallu Iqbal Khan",
+ "names": {
+  "hi": "मल्लू इक़बाल ख़ाँ",
+  "kn": "ಮಲ್ಲು ಇಕ್ಬಾಲ್ ಖಾನ್",
+  "ta": "மல்லு இக்பால் கான்",
+  "te": "మల్లూ ఇక్బాల్ ఖాన్",
+  "ml": "മല്ലു ഇഖ്ബാൽ ഖാൻ"
+ },
+ "tagline": "Noble who ran the government of the last Tughlaq sultan, led Delhi's army against Timur and later held the ruined capital",
+ "life": "died 1405",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Mallu Iqbal Khan was the most powerful noble in Delhi in the last years of the Tughlaq sultanate. He ran the government of Sultan Nasir-ud-din Mahmud Shah, and with him led the army that Timur defeated outside Delhi in December 1398. After Timur left, he drove out the rival sultan Nusrat Shah and controlled what was left of the capital. He was killed in 1405 fighting Khizr Khan, Timur's governor in the Punjab.",
+ "story": [
+  {
+   "heading": "Power behind the throne",
+   "when": "1394–1398",
+   "text": [
+    "Mallu was, reports say, a former slave, which was a common path to high office in the Delhi Sultanate. After [[person:firuz-shah-tughlaq|Firuz Shah Tughlaq]] died in 1388 his heirs fought for the throne, and by 1394 there were two sultans: [[person:nasir-ud-din-mahmud-shah-tughlaq|Mahmud Shah]] in Old Delhi and his cousin Nusrat Shah at Firozabad, a few kilometres away. Mallu Iqbal became the strongest noble on Mahmud's side and the real head of his government.",
+    "His brother Sarang Khan governed Dipalpur in the Punjab and drove Khizr Khan out of Multan. The rivalry between these two families of the Punjab would decide Mallu's fate."
+   ]
+  },
+  {
+   "heading": "Against Timur",
+   "when": "1398",
+   "text": [
+    "When [[person:timur|Timur]] reached Delhi in December 1398, Mallu Iqbal and the sultan led their army, with its war elephants, out of the city. On 17 December Timur's cavalry broke it. Both men fled the same night, Mallu Iqbal to Baran, today's Bulandshahr. Delhi was then sacked. Read [[event:timur-sacks-delhi|Timur sacks Delhi]]."
+   ]
+  },
+  {
+   "heading": "Master of a ruined city",
+   "when": "1399–1405",
+   "text": [
+    "After Timur left, Mallu Iqbal came back, drove Nusrat Shah out and took control of Delhi, where famine and disease followed the sack. In 1401 Mahmud Shah returned, but Mallu Iqbal kept the power, and the sultan soon set up a separate court at Kannauj. Beyond the country around Delhi, the governors of Gujarat, Malwa and Jaunpur were now acting as rulers in their own right.",
+    "In November 1405 he fought [[person:khizr-khan-sayyid|Khizr Khan]], whom Timur had left in charge of Multan, and was defeated and killed. Mahmud Shah then returned to the capital, and nine years later Khizr Khan took Delhi for himself."
+   ]
+  }
+ ],
+ "legacy": [
+  "For seven years after Timur's raid he was the real power in Delhi, and his death cleared the way for Khizr Khan and the Sayyid dynasty."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tarikh-i Mubarakshahi of Yahya Sirhindi, written in Delhi in the 1430s for the Sayyid sultans, the heirs of the man who killed him; and the Timurid histories, which describe the battle of 1398."
+  },
+  {
+   "label": "debated",
+   "text": "His early life and origins are known only in outline, and the sources say little about how he governed Delhi after 1399."
+  }
+ ],
+ "related": [
+  "nasir-ud-din-mahmud-shah-tughlaq",
+  "khizr-khan-sayyid",
+  "timur"
+ ],
+ "sources": [
+  {
+   "title": "Stanley Lane-Poole, \"Disintegration: Provincial Dynasties, 1388–1451\", in A. V. Williams Jackson (ed.), History of India, vol. 3",
+   "url": "https://ibiblio.org/britishraj/Jackson3/chapter07.html",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Political+and+Military+History+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Sayyid dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty",
+   "unverified": true
+  }
+ ]
+}

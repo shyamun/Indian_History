@@ -1,0 +1,74 @@
+{
+ "id": "king-manuel-i",
+ "name": "King Manuel I",
+ "names": {
+  "hi": "राजा मानुएल प्रथम",
+  "kn": "ಅರಸ ಮೊದಲನೇ ಮ್ಯಾನುಯೆಲ್",
+  "ta": "அரசர் முதலாம் மனுவேல்",
+  "te": "రాజు మొదటి మాన్యుయెల్",
+  "ml": "മാനുവൽ ഒന്നാമൻ രാജാവ്"
+ },
+ "tagline": "King of Portugal (1495–1521) who sent Vasco da Gama to India and built a Portuguese sea empire on the coasts of the Indian Ocean",
+ "life": "1469–1521",
+ "regions": [
+  "south",
+  "west"
+ ],
+ "places": [
+  "calicut",
+  "goa"
+ ],
+ "summary": "Manuel I, called 'the Fortunate', became king of Portugal in 1495 and two years later sent Vasco da Gama to find a sea route to India. When the first voyage came back with spices, he sent larger, armed fleets every year. Under him the Portuguese built forts on the Malabar coast, took Goa in 1510 and tried to control the Indian Ocean trade by force. He never came to India himself, but his decisions shaped the coasts of India for a century.",
+ "story": [
+  {
+   "heading": "The fortunate king",
+   "when": "1469–1499",
+   "text": [
+    "He was born on 31 May 1469 and became king on 25 October 1495, after his cousin João II died without a legitimate heir; this unexpected inheritance is said to explain his name. Portugal had been exploring the African coast for decades, and in 1488 Bartolomeu Dias had rounded its southern tip. In 1497 Manuel sent [[person:vasco-da-gama|Vasco da Gama]] to go on to India.",
+    "Da Gama reached [[event:vasco-da-gama-at-calicut|Calicut]] in May 1498 and returned in 1499 with a small cargo of pepper and other spices that was worth far more than the cost of the voyage. Manuel took the title 'Lord of the conquest, navigation and commerce of Ethiopia, Arabia, Persia and India', a title that described a hope rather than a fact."
+   ]
+  },
+  {
+   "heading": "Fleets and forts",
+   "when": "1500–1521",
+   "text": [
+    "In 1500 he sent thirteen ships under Pedro Álvares Cabral, who touched the coast of Brazil on the way, fought at Calicut and made an alliance with Kochi, the Zamorin's rival. In 1502 da Gama went again with an armed fleet. Manuel then sent officials to stay in the east as viceroys and governors. Francisco de Almeida defeated the fleets of Gujarat, Mamluk Egypt and Calicut off Diu in 1509, and [[person:afonso-de-albuquerque|Afonso de Albuquerque]] took Goa from the Bijapur sultanate in 1510, and then Malacca and Hormuz.",
+    "His aim was trade, not land. Asian ships were to carry Portuguese passes, the cartazes, or risk capture. Animals from India reached Lisbon in his reign, among them a rhinoceros sent by the sultan of Gujarat, and he sent an elephant and the rhinoceros on as gifts to the Pope. Wealth from the spice trade paid for richly carved churches and palaces in Portugal, in what is called the Manueline style. He died on 13 December 1521."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began the European presence on India's western coast that lasted, at Goa, until 1961, and the use of armed fleets to claim the Indian Ocean that later European companies copied."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His letters and royal orders, the journal of da Gama's first voyage, and Portuguese chronicles of the 1500s such as those of João de Barros."
+  },
+  {
+   "label": "debated",
+   "text": "How much his fleets changed Indian Ocean trade; many historians stress that most of it stayed in Asian hands."
+  }
+ ],
+ "related": [
+  "vasco-da-gama",
+  "afonso-de-albuquerque",
+  "mahmud-begada"
+ ],
+ "sources": [
+  {
+   "title": "Manuel I (1469–1521) (Encyclopedia.com, from Europe, 1450 to 1789)",
+   "url": "https://www.encyclopedia.com/people/history/spanish-and-portuguese-history-biographies/manuel-i-portugal"
+  },
+  {
+   "title": "Sanjay Subrahmanyam, The Portuguese Empire in Asia, 1500–1700 (1993)",
+   "url": "https://openlibrary.org/search?q=The+Portuguese+Empire+in+Asia+Subrahmanyam",
+   "unverified": true
+  },
+  {
+   "title": "Manuel I of Portugal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Manuel_I_of_Portugal",
+   "unverified": true
+  }
+ ]
+}

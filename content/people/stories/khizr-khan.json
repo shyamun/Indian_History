@@ -1,0 +1,87 @@
+{
+ "id": "khizr-khan",
+ "name": "Khizr Khan",
+ "names": {
+  "hi": "ख़िज़्र ख़ान",
+  "kn": "ಖಿಜ್ರ್ ಖಾನ್",
+  "ta": "கிசர் கான்",
+  "te": "ఖిజర్ ఖాన్",
+  "ml": "ഖിസ്ർ ഖാൻ"
+ },
+ "tagline": "Eldest son and once heir of Alauddin Khalji, given Chittor in 1303, then blinded and killed in the struggle after his father's death",
+ "life": "died c. 1318",
+ "regions": [
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "delhi",
+  "chittorgarh",
+  "gwalior"
+ ],
+ "summary": "Khizr Khan was the eldest son of Sultan Alauddin Khalji of Delhi. As a boy he was given the fort of Chittor after its fall in 1303, and it was renamed Khizrabad after him. He was named his father's heir, and his marriage to Deval Devi, a princess of Gujarat, became the subject of a long poem by Amir Khusrau. He fell from favour in Alauddin's last illness, was blinded after his father's death in 1316, and was killed about two years later on his brother's orders.",
+ "story": [
+  {
+   "heading": "Prince of Khizrabad",
+   "when": "1303",
+   "text": [
+    "He was the son of [[person:alauddin-khalji|Alauddin Khalji]] by his wife Mahru, the sister of the noble Alp Khan. In 1303, after a siege of about eight months, Alauddin took Chittor, the hill fort of Mewar. He gave it to Khizr Khan, who was then still a boy, and renamed it Khizrabad; officers ran the territory in his name. Local tradition credits him with the stone bridge over the Gambhiri river below the fort, though its date is debated. Within a few decades Mewar's rulers took Chittor back. Read [[event:siege-of-chittor-1303|the siege of Chittor]]."
+   ]
+  },
+  {
+   "heading": "Heir and bridegroom",
+   "when": "after 1303",
+   "text": [
+    "Alauddin named Khizr Khan his heir. He was married first to a daughter of Alp Khan, and later to Deval Devi, the daughter of Karna, the last Vaghela king of Gujarat, who had been captured in the Deccan and brought to Delhi. [[person:amir-khusrau|Amir Khusrau]] told their story in a long Persian poem, known as Duval Rani Khizr Khan, which in its final form ends with the prince's death."
+   ]
+  },
+  {
+   "heading": "Fall",
+   "when": "1315–c. 1318",
+   "text": [
+    "In his last years Alauddin was ill, and his general [[person:malik-kafur|Malik Kafur]] gained great power. The historian Barani, writing a few decades later, blames Kafur for turning the sultan against his own family. Alp Khan was killed, and Khizr Khan was sent away to Amroha and, after a brief return to court, imprisoned in the fort of Gwalior.",
+    "Alauddin died in January 1316. Kafur, ruling in the name of a young prince, sent men to Gwalior to blind Khizr Khan and his brother Shadi Khan. Within weeks Kafur himself was killed, and another son of Alauddin, Qutb-ud-din Mubarak Shah, became sultan. In about 1318 Mubarak Shah had his blinded brothers killed at Gwalior.",
+    "He should not be confused with [[person:khizr-khan-sayyid|Khizr Khan]], the governor of Multan who took Delhi in 1414 and founded the Sayyid dynasty."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name survives at Chittor, in the old name Khizrabad and the bridge that tradition gives him, and in Khusrau's poem, which made his marriage to Deval Devi one of the best-known love stories of the Delhi court."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Amir Khusrau's writings, composed at the court, and Ziauddin Barani's Tarikh-i Firoz Shahi, written in the 1350s, which tells of the struggle after Alauddin's death."
+  },
+  {
+   "label": "tradition",
+   "text": "The bridge below Chittor, and many details of the romance with Deval Devi, which come from Khusrau's poem and later retellings."
+  },
+  {
+   "label": "debated",
+   "text": "How far Khusrau's court poem reflects real events, and how much of the blame Barani puts on Malik Kafur is fair."
+  }
+ ],
+ "related": [
+  "alauddin-khalji",
+  "malik-kafur",
+  "amir-khusrau"
+ ],
+ "sources": [
+  {
+   "title": "Kishori Saran Lal, History of the Khaljis, A.D. 1290–1320 (1950)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Khaljis+Lal",
+   "unverified": true
+  },
+  {
+   "title": "Ziauddin Barani, Tarikh-i Firoz Shahi, extracts in H. M. Elliot and J. Dowson, The History of India as Told by Its Own Historians, volume 3 (1871)",
+   "url": "https://openlibrary.org/search?q=History+of+India+as+told+by+its+own+historians+Elliot+Dowson",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Peter+Jackson",
+   "unverified": true
+  }
+ ]
+}

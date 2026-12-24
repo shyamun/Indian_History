@@ -1,0 +1,80 @@
+{
+ "id": "suteuphaa",
+ "name": "Suteuphaa",
+ "names": {
+  "hi": "सुतेउफा",
+  "kn": "ಸುತೇವುಫಾ",
+  "ta": "சுதேவுபா",
+  "te": "సుతేఉఫా",
+  "ml": "സുതെവ്ഫാ"
+ },
+ "tagline": "Son of Sukaphaa and second Ahom king, who held together and widened the young kingdom in the upper Brahmaputra valley",
+ "life": "died 1281",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "sivasagar"
+ ],
+ "summary": "Suteuphaa was the son of Sukaphaa and the second king of the Ahoms, ruling from 1268 to 1281 by the chronicles' reckoning. Little is known of him beyond what the buranjis record. They say he kept up ties with his father's Tai homeland, took land from the Kacharis near the Dikhow river, and fought an unsuccessful war in the east. His son Subinphaa succeeded him.",
+ "story": [
+  {
+   "heading": "Heir at Charaideo",
+   "when": "1268",
+   "text": [
+    "He was the eldest son of [[person:sukaphaa|Sukaphaa]], and when his father died in 1268 the chief nobles placed him on the throne. The state he took over was still small. It held only part of the upper valley, but it had a ruling family, a capital at Charaideo, a set of officers and allied peoples such as the Morans and Borahis. Read [[event:ahom-kingdom-founded|the founding of the Ahom kingdom]].",
+    "The buranjis say that he sent word of his accession to his father's brother, who ruled in the old Tai homeland, and received gifts in return, among them caps of gold and silver and two bows."
+   ]
+  },
+  {
+   "heading": "The Kacharis and the cock-crow",
+   "when": "1268–1281",
+   "text": [
+    "Suteuphaa carried on his father's slow growth. The buranjis tell how he took a tract near the Dikhow river from the Kacharis. In the story, the Ahoms challenged the Kacharis to dig a channel to the river in a single night. Ahom soldiers hidden in the forest made the cocks crow early; the Kacharis thought morning had come and gave up, and the Ahoms took the land.",
+    "It is a tale of cunning of a kind common in chronicles, and it cannot be checked. But it shows the young [[dynasty:ahoms|Ahom]] state pressing on its larger neighbours."
+   ]
+  },
+  {
+   "heading": "A war in the east",
+   "when": "1268–1281",
+   "text": [
+    "Some buranjis add that the Naras of Mungkang, a Tai people hard pressed by the king of Burma, asked him for help. He is said to have asked for their king's daughter in marriage in return and been refused. His first army was beaten, and the Borgohain he sent next made terms instead of fighting; the Borgohain was imprisoned and later pardoned. Some Ahom historians doubt that this war belongs to his reign.",
+    "Suteuphaa died in 1281, and his eldest son, Subinphaa, became king."
+   ]
+  }
+ ],
+ "legacy": [
+  "He held together and slowly widened the small state his father had founded, so that it passed to his son. The line that followed ruled the Brahmaputra valley for more than five centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything we know of him comes from the buranjis, the Ahom court chronicles, which were written down or copied long after his time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the war with the Naras of Mungkang happened in his reign, and how far the early dates of the chronicles can be trusted."
+  }
+ ],
+ "related": [
+  "sukaphaa",
+  "suhungmung"
+ ],
+ "sources": [
+  {
+   "title": "Edward Gait, A History of Assam (1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "S. L. Baruah, A Comprehensive History of Assam (Munshiram Manoharlal, 1985)",
+   "url": "https://openlibrary.org/search?q=A+Comprehensive+History+of+Assam+Baruah",
+   "unverified": true
+  },
+  {
+   "title": "Suteuphaa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Suteuphaa",
+   "unverified": true
+  }
+ ]
+}

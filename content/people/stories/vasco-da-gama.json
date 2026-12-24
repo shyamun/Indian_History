@@ -1,0 +1,80 @@
+{
+ "id": "vasco-da-gama",
+ "name": "Vasco da Gama",
+ "names": {
+  "hi": "वास्को द गामा",
+  "kn": "ವಾಸ್ಕೊ ಡ ಗಾಮ",
+  "ta": "வாஸ்கோ ட காமா",
+  "te": "వాస్కో డ గామా",
+  "ml": "വാസ്കോ ഡ ഗാമ"
+ },
+ "tagline": "Portuguese commander who reached Calicut by sea in 1498, returned with an armed fleet in 1502 and died at Kochi as viceroy in 1524",
+ "life": "c. 1469–1524",
+ "regions": [
+  "south",
+  "west"
+ ],
+ "places": [
+  "calicut",
+  "goa"
+ ],
+ "summary": "Vasco da Gama led the first European fleet known to sail from Europe round Africa to India. He anchored near Calicut in May 1498, met the Zamorin and left after three tense months with a small cargo of spices. On his second voyage, in 1502, he used force: he burned a ship of pilgrims and bombarded Calicut. He came back as viceroy in 1524 and died at Kochi that December.",
+ "story": [
+  {
+   "heading": "The first voyage",
+   "when": "1497–1499",
+   "text": [
+    "He was born around 1469 in Sines, on the Portuguese coast. [[person:king-manuel-i|King Manuel I]] chose him to lead four ships, which left Lisbon on 8 July 1497, rounded the Cape of Good Hope and reached Malindi in East Africa. There he found a pilot who knew the way across the Arabian Sea; an early account calls him a Muslim from Gujarat.",
+    "On 20 May 1498 the ships anchored near Calicut, the great pepper port ruled by the Zamorin. The Zamorin received him, but his officials laughed at the poor presents and wanted customs paid like any merchant. The Portuguese blamed Muslim traders for turning the court against them; the Zamorin's men saw strangers with little to sell. Da Gama left at the end of August with spices and several Malabar men on board, and many of his sailors died on the way home. Read [[event:vasco-da-gama-at-calicut|the story of the voyage]]."
+   ]
+  },
+  {
+   "heading": "The second voyage",
+   "when": "1502–1503",
+   "text": [
+    "In 1502 he returned with a strong armed fleet and the title of admiral. Off the Malabar coast he captured a ship carrying pilgrims home from Mecca and burned it with most of the people on board. He bombarded Calicut and made agreements with its rivals at Kochi and Kannur. This voyage, more than the first, set the pattern of Portuguese force at sea, which the [[dynasty:cheras-and-zamorins|Zamorins]] and their admirals resisted for a century."
+   ]
+  },
+  {
+   "heading": "Viceroy",
+   "when": "1524",
+   "text": [
+    "He was made Count of Vidigueira and in 1524 was sent back to India as viceroy, to put the Portuguese possessions in order. He fell ill soon after arriving and died at Kochi in December 1524. He was buried in the church now called St Francis Church, and his remains were taken to Portugal in 1539."
+   ]
+  }
+ ],
+ "legacy": [
+  "His voyage opened the direct sea route between Europe and India. In India he is remembered both as a navigator and for the violence of his second voyage."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Roteiro, a journal kept by a member of the first voyage, letters of King Manuel, and Portuguese chronicles; the Tuhfat al-Mujahidin of Zainuddin Makhdum gives a Malabar view."
+  },
+  {
+   "label": "debated",
+   "text": "Who the pilot from Malindi was, and whether Calicut's merchants or da Gama's own conduct caused the distrust of 1498."
+  }
+ ],
+ "related": [
+  "king-manuel-i",
+  "afonso-de-albuquerque"
+ ],
+ "sources": [
+  {
+   "title": "Vasco da Gama (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Vasco-da-Gama",
+   "unverified": true
+  },
+  {
+   "title": "Sanjay Subrahmanyam, The Career and Legend of Vasco da Gama (Cambridge, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Career+and+Legend+of+Vasco+da+Gama",
+   "unverified": true
+  },
+  {
+   "title": "E. G. Ravenstein (translator), A Journal of the First Voyage of Vasco da Gama, 1497–1499 (Hakluyt Society, 1898)",
+   "url": "https://openlibrary.org/search?q=Journal+of+the+First+Voyage+of+Vasco+da+Gama",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "ballala-iii",
+ "name": "Ballala III",
+ "names": {
+  "hi": "बल्लाल तृतीय",
+  "kn": "ಮೂರನೇ ಬಲ್ಲಾಳ",
+  "ta": "மூன்றாம் வல்லாளன்",
+  "te": "మూడవ బల్లాలుడు",
+  "ml": "ബല്ലാല മൂന്നാമൻ"
+ },
+ "tagline": "The last strong Hoysala king, who outlasted Delhi's invasions for three decades and died fighting the sultan of Madurai",
+ "life": "died c. 1343",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "dwarasamudra",
+  "madurai"
+ ],
+ "summary": "Ballala III ruled the Hoysala kingdom of Karnataka from Dwarasamudra (Halebidu) for half a century, from 1292. In 1311 he submitted to Malik Kafur, the general of Delhi, but kept his throne. As Delhi conquered the other kingdoms of the south, he fought on from bases further south. He was killed in battle against the sultan of Madurai in 1342 or 1343, and his lands soon passed to the founders of Vijayanagara.",
+ "story": [
+  {
+   "heading": "King at Dwarasamudra",
+   "when": "1292–1310",
+   "text": [
+    "Ballala III came to the throne of the [[dynasty:hoysalas|Hoysalas]] in 1292, succeeding Narasimha III. Records show him bringing the northern and southern parts of the Hoysala lands back under one ruler, and fighting his neighbours: the Yadavas of Devagiri to the north and the Pandyas of Madurai to the south-east.",
+    "Around 1310 the Pandya kingdom was split by a war between two brothers, and Ballala marched south to take advantage of it. He was there when news came that an army from Delhi was coming."
+   ]
+  },
+  {
+   "heading": "Malik Kafur",
+   "when": "1310–1311",
+   "text": [
+    "[[person:malik-kafur|Malik Kafur]], general of Alauddin Khalji, had already forced Devagiri and Warangal to pay tribute. Ballala hurried home but could not meet Kafur's army in the field. In February 1311 he submitted, handed over treasure and agreed to pay tribute. Amir Khusrau says the temples of Dwarasamudra were plundered. Records say Ballala also sent his son to Delhi, who came back in 1313. Read [[event:malik-kafur-in-the-south|Malik Kafur's campaigns in the south]]."
+   ]
+  },
+  {
+   "heading": "Fighting on",
+   "when": "1311–1343",
+   "text": [
+    "Delhi soon moved from raids to conquest. It ended the Yadava kingdom in 1317 and the Kakatiya kingdom in 1323. Around 1327 the armies of [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]] destroyed the small kingdom of Kampili on the Tungabhadra, and records say they plundered Dwarasamudra a second time. Ballala survived by moving between bases in southern Karnataka and the Tamil country, among them Tiruvannamalai.",
+    "When Delhi's governor at Madurai declared himself an independent sultan around 1335, that sultanate became Ballala's main enemy. In 1342 or 1343 he fought its sultan at Kannanur. Reports say that when victory seemed close he was captured and put to death. [[person:ibn-battuta|Ibn Battuta]], who was in the south in those years, also wrote of his death.",
+    "His son ruled only briefly. The Hoysala lands then passed, almost without a fight, to the Sangama brothers who had founded Vijayanagara. Some historians think the brothers had served Ballala as commanders on his northern frontier; others disagree."
+   ]
+  }
+ ],
+ "legacy": [
+  "For three decades he kept a southern kingdom alive between Delhi and Madurai, and his lands became the core of the new Vijayanagara state."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Hoysala inscriptions in Kannada and Sanskrit, Amir Khusrau's account of Kafur's campaign, later Persian histories, and Ibn Battuta's travels."
+  },
+  {
+   "label": "debated",
+   "text": "The exact date of his death, and whether Harihara and Bukka, the founders of Vijayanagara, began as his officers."
+  }
+ ],
+ "related": [
+  "malik-kafur",
+  "harihara-i",
+  "prataparudra"
+ ],
+ "sources": [
+  {
+   "title": "Veera Ballala III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Veera_Ballala_III",
+   "unverified": true
+  },
+  {
+   "title": "J. Duncan M. Derrett, The Hoysalas: A Medieval Indian Royal Family (Oxford University Press, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Hoysalas+Derrett",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}
