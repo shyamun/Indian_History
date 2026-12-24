@@ -1,0 +1,80 @@
+{
+ "id": "naikidevi",
+ "name": "Naikidevi",
+ "names": {
+  "hi": "नायकीदेवी",
+  "kn": "ನಾಯಕಿದೇವಿ",
+  "ta": "நாயகிதேவி",
+  "te": "నాయికాదేవి",
+  "ml": "നായികിദേവി"
+ },
+ "tagline": "Queen mother of Gujarat who, by a later Jain tradition, led the army that defeated Muhammad of Ghor in 1178",
+ "life": "active 1170s",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "mountabu",
+  "goa"
+ ],
+ "summary": "Naikidevi was the mother of the Chaulukya boy king Mularaja II of Gujarat. The Jain writer Merutunga, writing in 1305, says she was a daughter of the Kadamba king Paramardi of Goa, that she governed for her young son, and that she led the army that defeated Muhammad of Ghor near Mount Abu in 1178, with the boy on her lap. The victory itself is well recorded, but the story of her own part comes from this later work and cannot be checked.",
+ "story": [
+  {
+   "heading": "A princess from Goa",
+   "when": "before 1178",
+   "text": [
+    "According to Merutunga's Prabandhachintamani, Naikidevi was the daughter of Paramardi, a king of the Kadamba family that ruled Goa on the western coast of the Deccan. She married the Chaulukya prince Ajayapala, who became king of Gujarat in 1172. If Merutunga is right, the marriage is a sign of the ties between the royal houses of Gujarat and the western Deccan.",
+    "Ajayapala was killed around 1175, and their young son became king as [[person:mularaja-ii|Mularaja II]]. Merutunga says that Naikidevi took charge of the government for him."
+   ]
+  },
+  {
+   "heading": "The battle",
+   "when": "1178",
+   "text": [
+    "In 1178 [[person:muhammad-of-ghor|Muhammad of Ghor]] marched across the desert to attack Gujarat. The Chaulukya army and its allied chiefs, among them the Chahamana prince [[person:kirtipala|Kirtipala]], met him at Kasahrada, at the foot of Mount Abu, and defeated him. Read [[event:battle-of-kasahrada|the story of the battle]].",
+    "Merutunga tells it as Naikidevi's victory. In his account she went to war with her son on her lap and led the army at a place he calls Gadararaghatta, and an unseasonal rain helped her troops. The other records of the battle credit the boy king and the chiefs who fought for him. Historians therefore treat Merutunga's details as tradition. The story may keep a real memory of a queen mother who held the kingdom together in a dangerous year, but it cannot be checked.",
+    "Mularaja II died later in 1178, and his younger brother Bhima II became king. The sources do not say what became of Naikidevi after that."
+   ]
+  }
+ ],
+ "legacy": [
+  "In modern Gujarat she is remembered as a warrior queen, and writers, plays and films have retold Merutunga's story of the queen who rode to battle with her son."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Merutunga's Prabandhachintamani, written in 1305, more than a century after the battle, is the source for her family, her regency and her part in the fighting."
+  },
+  {
+   "label": "evidence",
+   "text": "Gujarat's victory over Muhammad of Ghor in 1178 is recorded on both sides: by the Persian historian Minhaj-us-Siraj, by Gujarati Sanskrit writers of the thirteenth century, and in an inscription of the Chahamanas of Jalor."
+  },
+  {
+   "label": "debated",
+   "text": "How far Naikidevi herself led the army, and how much of Merutunga's story is history and how much legend."
+  }
+ ],
+ "related": [
+  "mularaja-ii",
+  "kirtipala",
+  "muhammad-of-ghor"
+ ],
+ "sources": [
+  {
+   "title": "Merutunga, Prabandhacintamani, translated by C. H. Tawney (1901)",
+   "url": "https://openlibrary.org/search?q=Prabandhacintamani+Tawney",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Majumdar, Chaulukyas of Gujarat (1956)",
+   "url": "https://openlibrary.org/search?q=Chaulukyas+of+Gujarat+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Battle of Kasahrada (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kasahrada",
+   "unverified": true
+  }
+ ]
+}

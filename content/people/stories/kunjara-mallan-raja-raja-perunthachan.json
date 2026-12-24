@@ -1,0 +1,77 @@
+{
+ "id": "kunjara-mallan-raja-raja-perunthachan",
+ "name": "Kunjara Mallan Raja Raja Perunthachan",
+ "names": {
+  "hi": "कुंजर मल्लन राजराज पेरुंतच्चन",
+  "kn": "ಕುಂಜರ ಮಲ್ಲನ್ ರಾಜರಾಜ ಪೆರುಂತಚ್ಚನ್",
+  "ta": "குஞ்சர மல்லன் இராஜராஜப் பெருந்தச்சன்",
+  "te": "కుంజర మల్లన్ రాజరాజ పెరుంతచ్చన్",
+  "ml": "കുഞ്ചരമല്ലൻ രാജരാജ പെരുന്തച്ചൻ"
+ },
+ "tagline": "Master builder named in the inscriptions of the great Chola temple at Thanjavur",
+ "life": "active c. 1003–1010",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur"
+ ],
+ "summary": "Kunjara Mallan Raja Raja Perunthachan is the name that an inscription on the Brihadishvara temple at Thanjavur gives to its master builder. The temple, finished around 1010 for the Chola king Rajaraja I, was the tallest in India when it was built. Nothing else is known about his life. But it is rare for the name of a builder to survive from this period at all.",
+ "story": [
+  {
+   "heading": "A name on the wall",
+   "when": "c. 1003–1010",
+   "text": [
+    "Around 1003–1004 [[person:rajaraja-i|Rajaraja I]] began a huge granite temple to Shiva at his capital, Thanjavur. It was finished about six or seven years later, in his twenty-fifth year, and named Rajarajeshvaram. Its tower rises about 60 metres over the sanctum. Read [[event:brihadishvara-temple|the story of the temple]].",
+    "An inscription on the temple names the master builder as Kunjara Mallan Raja Raja Perunthachan, with other chief craftsmen beside him. 'Perunthachan' means a master carpenter or architect. 'Raja Raja' in his name was probably a title taken from the king's own name, as many officers of the time were given. Rajaraja had the names of hundreds of people who served the temple cut on its walls, and the naming of its builder fits that wish to record the people who made and ran it."
+   ]
+  },
+  {
+   "heading": "What his work tells us",
+   "when": "c. 1003–1010",
+   "text": [
+    "We do not know where he came from, how he trained, or what else he built. We do not know how the work was divided between him, the other master craftsmen and the many stonecutters and sculptors who worked with them. Stories about how the great stones were raised, such as a long earthen ramp from a nearby village, are tradition, not records.",
+    "The building itself is the best evidence of his skill. Its plan, its tall pyramid tower and its carving became a model. [[person:rajendra-i|Rajendra I]], Rajaraja's son, built a temple on the same lines at his new capital, Gangaikonda Cholapuram, a generation later."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name, cut in stone in a royal temple, is a rare record of an Indian architect from this period, and a reminder that the great buildings credited to kings were the work of skilled makers too."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A single Tamil inscription on the Thanjavur temple, published with the other temple inscriptions in South Indian Inscriptions, volume 2, which records his name and title. That is all the written record says about him."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the design was his own, and how the work was shared among the master craftsmen; the inscription does not say."
+  },
+  {
+   "label": "tradition",
+   "text": "He is not the same person as the Perunthachan of Kerala legend, a master carpenter of folk stories, though the title is the same."
+  }
+ ],
+ "related": [
+  "rajaraja-i",
+  "rajendra-i",
+  "kundavai"
+ ],
+ "sources": [
+  {
+   "title": "Great Living Chola Temples (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/250/",
+   "unverified": true
+  },
+  {
+   "title": "E. Hultzsch (editor), South Indian Inscriptions, volume 2: Tamil Inscriptions of Rajaraja, Rajendra-Chola and others in the Rajarajesvara Temple at Tanjavur (1891–1913)",
+   "url": "https://openlibrary.org/search?q=South+Indian+Inscriptions+Hultzsch+volume+2",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras, 1935; second edition 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

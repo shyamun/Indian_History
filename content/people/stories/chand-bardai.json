@@ -1,0 +1,87 @@
+{
+ "id": "chand-bardai",
+ "name": "Chand Bardai",
+ "names": {
+  "hi": "चंद बरदाई",
+  "kn": "ಚಂದ್ ಬರದಾಯಿ",
+  "ta": "சந்த் பர்தாய்",
+  "te": "చంద్ బర్దాయి",
+  "ml": "ചന്ദ് ബർദായി"
+ },
+ "tagline": "Court poet of Prithviraj Chauhan by tradition, to whom the long Hindi poem Prithviraj Raso is credited",
+ "life": "12th century, by tradition",
+ "regions": [
+  "west",
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "ajmer",
+  "delhi",
+  "lahore"
+ ],
+ "summary": "Chand Bardai is remembered as the court poet and close friend of [[person:prithviraj-chauhan|Prithviraj Chauhan]], king of Ajmer and Delhi, and as the author of the Prithviraj Raso, a long heroic poem about him. Almost all we know of Chand comes from that poem. The Raso as it survives is much later than Prithviraj: its oldest known manuscript is dated 1610, and many scholars date the text to the 1500s. Historians do not use it for the events of Prithviraj's life, but it shaped how he has been remembered for centuries.",
+ "story": [
+  {
+   "heading": "The poet of the tradition",
+   "when": "12th century, by tradition",
+   "text": [
+    "In the Raso, Chand is a bard who rides with Prithviraj in all his battles, his companion and adviser as well as his poet. Later tradition says he came from Lahore. No record from Prithviraj's own time clearly names him."
+   ]
+  },
+  {
+   "heading": "The story he tells",
+   "when": "set in the 1170s–1190s",
+   "text": [
+    "The Raso tells Prithviraj's life as an epic of love and war. It describes how he carried off Samyogita, daughter of Jayachandra of Kannauj, and how he fought Muhammad of Ghor many times. At the end Prithviraj is taken prisoner to Ghazni and blinded. Chand follows him there, and at a display of archery he tells his blind master in verse where the sultan sits; Prithviraj kills the sultan with an arrow aimed by sound, and then poet and king die too. The last part is said to have been finished by Chand's son Jalha.",
+    "This ending is legend. The Persian histories and the records of the time show that Prithviraj was killed in 1192, after the [[event:battles-of-tarain|second battle of Tarain]], and that [[person:muhammad-of-ghor|Muhammad of Ghor]] lived until 1206 and died near the Jhelum river."
+   ]
+  },
+  {
+   "heading": "When was the Raso written?",
+   "when": "16th–18th centuries",
+   "text": [
+    "The poem survives in about 170 manuscripts and in four main versions of very different length. The shortest is the oldest in its language. The longest, made for the rulers of Mewar around 1703, runs to more than 16,000 stanzas and adds much about the Mewar royal family. Its language is mostly Brajbhasha, a literary form of Hindi, with Rajasthani features.",
+    "Most modern scholars, among them Cynthia Talbot, date the text to the 1500s, around the time of Akbar. Others, especially in Rajasthan, argue that an older core goes back to the 1100s or 1200s. They point to a few verses about Prithviraj and Jayachandra in Jain story collections of 1300–1500, three of which also appear in the longer Raso, as a sign that poems about him in the older language existed early. Whether a poet named Chand stood behind them cannot be shown."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Raso made Prithviraj the romantic hero of the bardic poetry of Rajasthan, and its story of the blind king's arrow is still widely told. Chand's name became a byword for the loyal court poet, and the poem is often counted among the earliest works of Hindi literature."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Prithviraj Raso itself is the source for nearly everything said about Chand: his friendship with Prithviraj, his journey to Ghazni and his death."
+  },
+  {
+   "label": "evidence",
+   "text": "The manuscripts of the Raso, the oldest dated 1610; and the Persian histories and records of Prithviraj's time, which do not support its story of his end."
+  },
+  {
+   "label": "debated",
+   "text": "When the Raso was first composed, how much of it is old, and whether Chand was a real poet of Prithviraj's court."
+  }
+ ],
+ "related": [
+  "prithviraj-chauhan",
+  "muhammad-of-ghor",
+  "govindaraja"
+ ],
+ "sources": [
+  {
+   "title": "Cynthia Talbot, The Last Hindu Emperor: Prithviraj Chauhan and the Indian Past, 1200–2000 (2016)",
+   "url": "https://openlibrary.org/search?q=The+Last+Hindu+Emperor+Talbot",
+   "unverified": true
+  },
+  {
+   "title": "Sambodhi, vol. 7 (1978), on verses about Prithviraj in the Puratana-prabandha-sangraha",
+   "url": "https://jainqq.org/pagetext/Sambodhi_1978_Vol_07/520757/85"
+  },
+  {
+   "title": "Prithviraj Raso (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prithviraj_Raso",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "rajyapala",
+ "name": "Rajyapala",
+ "names": {
+  "hi": "राज्यपाल",
+  "kn": "ರಾಜ್ಯಪಾಲ",
+  "ta": "ராஜ்யபாலர்",
+  "te": "రాజ్యపాలుడు",
+  "ml": "രാജ്യപാലൻ"
+ },
+ "tagline": "Pratihara king of Kannauj who left his city to Mahmud of Ghazni in 1018 and was killed by his neighbours",
+ "life": "died c. 1019",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "kannauj"
+ ],
+ "summary": "Rajyapala was one of the last kings of the Pratihara dynasty, which had once ruled much of north India from Kannauj. When Mahmud of Ghazni's army reached Kannauj in 1018, he left the city without a fight, and it was sacked. His neighbours, led by the Chandela king Vidyadhara, saw this as a betrayal and attacked him, and he was killed. Almost everything we know about him comes from his enemies' writers and from one later inscription.",
+ "story": [
+  {
+   "heading": "Heir to a faded empire",
+   "when": "before 1018",
+   "text": [
+    "Two centuries earlier, kings of the [[dynasty:pratiharas|Pratihara]] family such as [[person:mihira-bhoja|Mihira Bhoja]] had made Kannauj the greatest city of north India, the prize that Pratiharas, Palas and Rashtrakutas fought over. By Rajyapala's time the Pratiharas were much weaker. Families who had once served them, such as the Chandelas of Bundelkhand, had become kings in their own right.",
+    "We do not know when Rajyapala came to the throne or how large his kingdom still was. No inscription of his own is known."
+   ]
+  },
+  {
+   "heading": "Mahmud at Kannauj",
+   "when": "1018",
+   "text": [
+    "In 1018–19 [[person:mahmud-of-ghazni|Mahmud of Ghazni]] led his largest expedition into the Ganga plain. His army took Baran and Mahaban, plundered Mathura and went on to Kannauj. Rajyapala abandoned the city without a fight, and it was sacked. Mahmud's historian al-Utbi describes many temples and great wealth there. Read [[event:mahmud-of-ghazni-raids|the story of the raids]].",
+    "Why he did not fight is not known. He may have judged that his army could not stand against Mahmud's. Some later Arab and Persian writers say that he also accepted Mahmud's terms, which would help to explain how angry his neighbours were."
+   ]
+  },
+  {
+   "heading": "Killed by his neighbours",
+   "when": "c. 1019",
+   "text": [
+    "The Chandela king Vidyadhara organised an attack on Rajyapala, and Rajyapala was killed. A later inscription from Dubkund, set up by a family of chiefs called the Kachchhapaghatas, says that their ancestor Arjuna, who served Vidyadhara, killed Rajyapala in battle. Mahmud came back in 1019 to fight the Chandelas; many historians think he meant to punish them for killing a king who had made terms with him.",
+    "A few more Pratihara kings are known from inscriptions after him, but they ruled only a small territory, and within a few decades the dynasty disappears from the record. Al-Biruni, writing about 1030, says that Kannauj lay largely in ruins and that the king had moved his seat to a town called Bari, east of the Ganga."
+   ]
+  }
+ ],
+ "legacy": [
+  "His flight marked the end of Kannauj as the capital of a great empire. The city later passed to the Gahadavala dynasty."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Al-Utbi's history of Mahmud, written at Mahmud's court around 1020; al-Biruni's book on India; and the Dubkund inscription of the Kachchhapaghatas, which names Rajyapala."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Persian and Arab histories, written long after the events, which add details about his dealings with Mahmud."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he simply fled or also made terms with Mahmud, and who exactly led the attack that killed him."
+  }
+ ],
+ "related": [
+  "mahmud-of-ghazni",
+  "mihira-bhoja",
+  "al-utbi"
+ ],
+ "sources": [
+  {
+   "title": "Ghaznavid invasions of Kannauj (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ghaznavid_invasions_of_Kannauj",
+   "unverified": true
+  },
+  {
+   "title": "Gulabchandra Chaudhary, Political History of Northern India from Jain Sources (Sohanlal Jaindharma Pracharak Samiti, Amritsar)",
+   "url": "https://jainqq.org/pagetext/Political_History_of_Northern_India/001744/108"
+  },
+  {
+   "title": "C. E. Bosworth, The Ghaznavids (Edinburgh University Press, 1963)",
+   "url": "https://openlibrary.org/search?q=The+Ghaznavids+Bosworth",
+   "unverified": true
+  },
+  {
+   "title": "Edward C. Sachau (translator), Alberuni's India (Trübner, 1888)",
+   "url": "https://openlibrary.org/search?q=Alberuni%27s+India+Sachau",
+   "unverified": true
+  }
+ ]
+}

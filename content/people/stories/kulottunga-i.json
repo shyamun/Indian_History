@@ -1,0 +1,84 @@
+{
+ "id": "kulottunga-i",
+ "name": "Kulottunga I",
+ "names": {
+  "hi": "कुलोत्तुंग प्रथम",
+  "kn": "ಒಂದನೇ ಕುಲೋತ್ತುಂಗ",
+  "ta": "முதலாம் குலோத்துங்கன்",
+  "te": "మొదటి కులోత్తుంగుడు",
+  "ml": "കുലോത്തുംഗൻ ഒന്നാമൻ"
+ },
+ "tagline": "Eastern Chalukya prince of Vengi who became Chola king in 1070 and ruled for half a century",
+ "life": "died c. 1122",
+ "regions": [
+  "south",
+  "east",
+  "deccan",
+  "seasia"
+ ],
+ "places": [
+  "gangaikonda",
+  "nagapattinam"
+ ],
+ "summary": "Kulottunga I was born a prince of the Eastern Chalukyas of Vengi, in coastal Andhra, and was a grandson of the Chola king Rajendra I through his mother. In 1070, after the Chola king was killed, he took the Chola throne and joined the two families. He ruled for about fifty years, abolished tolls, held the Deccan frontier and fought wars in Kalinga, but lost Sri Lanka early in his reign.",
+ "story": [
+  {
+   "heading": "Two royal houses",
+   "when": "before 1070",
+   "text": [
+    "His father was Rajaraja Narendra, king of Vengi, and his mother a daughter of [[person:rajendra-i|Rajendra I]]. The marriage was part of an alliance that began under [[person:rajaraja-i|Rajaraja I]], who married his own daughter Kundavai into the Vengi family. The prince's birth name was Rajendra."
+   ]
+  },
+  {
+   "heading": "Taking the Chola throne",
+   "when": "1070",
+   "text": [
+    "In 1070 the Chola king [[person:virarajendra|Virarajendra]] died, and his son Adhirajendra was killed within months in a revolt whose details are unclear. The Vengi prince then became king and took the name Kulottunga. Some historians have seen him as a usurper; others, such as Nilakanta Sastri, rejected the idea that he seized the throne by murder or invasion.",
+    "In these months of confusion [[person:vijayabahu-i|Vijayabahu I]] took Polonnaruwa, and [[event:vijayabahu-ends-chola-rule-in-lanka|Chola rule in Sri Lanka ended]]. Kulottunga's inscriptions say little about this loss."
+   ]
+  },
+  {
+   "heading": "Half a century of rule",
+   "when": "1070–c. 1122",
+   "text": [
+    "He fought the Western Chalukya king [[person:vikramaditya-vi|Vikramaditya VI]], and afterwards the Tungabhadra river stayed the frontier between them. He put Vengi under Chola control, with his sons as viceroys. Inscriptions praise him as the king who abolished tolls, and they record a large survey of land for tax.",
+    "Overseas, envoys from Kadaram in Southeast Asia asked him to confirm a gift to a Buddhist monastery at Nagapattinam, recorded on the smaller Leiden plates. Chinese records note an embassy from the Chola country in 1077, which historians often link to him. Late in his reign his general Karunakara Tondaiman led a campaign into Kalinga, celebrated in the Tamil war poem Kalingattupparani. He died around 1122 and was followed by his son Vikrama Chola."
+   ]
+  }
+ ],
+ "legacy": [
+  "He united the Chola and Eastern Chalukya lines, and his long reign gave the Chola heartland stability even as the empire shrank at its edges."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His Tamil inscriptions and copper plates, including the smaller Leiden plates, Chinese records of embassies, and the Kalingattupparani."
+  },
+  {
+   "label": "debated",
+   "text": "How he came to the throne in 1070, whether the Chinese envoy of 1077 was his, and how old he was when he died."
+  }
+ ],
+ "related": [
+  "virarajendra",
+  "vijayabahu-i",
+  "rajendra-i"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (University of Madras, 1955)",
+   "url": "https://archive.org/search?query=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, A History of India (Blackwell, 1998)",
+   "url": "https://openlibrary.org/search?q=Burton+Stein+A+History+of+India",
+   "unverified": true
+  },
+  {
+   "title": "Kulothunga I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kulothunga_I",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "kundavai",
+ "name": "Kundavai",
+ "names": {
+  "hi": "कुंदवै",
+  "kn": "ಕುಂದವೈ",
+  "ta": "குந்தவை",
+  "te": "కుందవై",
+  "ml": "കുന്ദവൈ"
+ },
+ "tagline": "Chola princess, elder sister of Rajaraja I, who built temples for Shiva, Vishnu and the Jinas and founded a hospital",
+ "life": "active c. 1000–1020",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur"
+ ],
+ "summary": "Kundavai was the daughter of the Chola king Sundara Chola and the elder sister of Rajaraja I. Inscriptions show her as one of the richest and most active patrons of her time: she built a Vishnu temple, a Shiva temple and a Jain temple in one town, founded a hospital at Thanjavur in her father's name, and gave gold and jewels to her brother's great temple. She was still making gifts in the reign of her nephew Rajendra I. Later tradition, and a famous modern novel, made her a wise and powerful figure behind the throne.",
+ "story": [
+  {
+   "heading": "A daughter of Sundara Chola",
+   "when": "c. 960s–985",
+   "text": [
+    "Kundavai was the daughter of Sundara Chola (Parantaka II) and his queen Vanavan Mahadevi. Her brothers were Aditya II, who was murdered around 969, and Arunmozhi, who became king in 985 as [[person:rajaraja-i|Rajaraja I]]. Inscriptions call her the king's elder sister, akkan in Tamil. Read [[event:rajaraja-becomes-king|how Rajaraja became king]].",
+    "She married Vallavaraiyan Vandiyadevan, a chief who served the Chola king. Inscriptions give his name, but tell us little more about him. She should not be confused with Rajaraja's daughter, also called Kundavai, who married the Eastern Chalukya prince Vimaladitya of Vengi."
+   ]
+  },
+  {
+   "heading": "Temples for three faiths",
+   "when": "c. 1006–1019",
+   "text": [
+    "In a town then called Rajarajapuram, today Dadapuram in the Villupuram district of Tamil Nadu, she built three temples: Kundavai Vinnagar for Vishnu, Iravikula Manikka Isvaram for Shiva, and the Kundavai Jinalaya for the Jain Tirthankaras. Inscriptions of Rajaraja's twenty-first year, about 1006, record her gifts of gold, silver and pearls to all three. Others record lamps, and an order that the temple dancers take part in a festival of Vishnu.",
+    "She also had tanks dug for irrigation near Brahmadesam in the north of the Tamil country, one named after herself and one after her father. At Thanjavur she founded a hospital named after her father, and gave it land for its upkeep."
+   ]
+  },
+  {
+   "heading": "Gifts to the great temple",
+   "when": "c. 1010–1019",
+   "text": [
+    "When Rajaraja completed his temple at Thanjavur, he ordered his officials to engrave on stone everything that he, his elder sister, his queens and others had given to it. Kundavai's gifts are recorded on the walls of [[event:brihadishvara-temple|the Brihadishvara temple]]. Among them were metal images of her parents.",
+    "She outlived her brother. Records from the third and seventh years of [[person:rajendra-i|Rajendra I]], about 1015 and 1019, still show her making gifts and endowments. When she died is not recorded."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her inscriptions are among the best evidence that royal women of the Chola court held wealth of their own and used it to build, in a court that supported Shaivas, Vaishnavas and Jains at the same time.",
+  "Kalki Krishnamurthy's Tamil novel Ponniyin Selvan, published in the 1950s, made her a clever princess at the centre of court politics, and films based on it have made her widely known. That picture is fiction built around a real woman."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Tamil inscriptions at Dadapuram, at Thanjavur and elsewhere, which record her temples, her hospital, her tanks and her gifts, with regnal years."
+  },
+  {
+   "label": "tradition",
+   "text": "Later stories, and the modern novel, which say she helped raise Rajaraja and his son Rajendra and guided her brother's rule. The inscriptions show her wealth and piety, but not how much she shaped his decisions."
+  }
+ ],
+ "related": [
+  "rajaraja-i",
+  "rajendra-i",
+  "uttama-chola"
+ ],
+ "sources": [
+  {
+   "title": "S. R. Balasubrahmanyam, Middle Chola Temples: Rajaraja I to Kulottunga I (1977), section on the temples of Dadapuram (Wisdom Library)",
+   "url": "https://www.wisdomlib.org/hinduism/book/middle-chola-temples/d/doc210474.html"
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras, 1935; second edition 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Kundavai Pirattiyar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kundavai_Pir%C4%81ttiy%C4%81r",
+   "unverified": true
+  }
+ ]
+}

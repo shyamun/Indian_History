@@ -1,0 +1,92 @@
+{
+ "id": "jayapala",
+ "name": "Jayapala",
+ "names": {
+  "hi": "जयपाल",
+  "kn": "ಜಯಪಾಲ",
+  "ta": "ஜயபாலர்",
+  "te": "జయపాలుడు",
+  "ml": "ജയപാലൻ"
+ },
+ "tagline": "Hindu Shahi king of the Kabul valley and the Indus who fought the first Turkish rulers of Ghazni and lost",
+ "life": "died c. 1002",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hund",
+  "peshawar",
+  "kabul"
+ ],
+ "summary": "Jayapala ruled the Hindu Shahi kingdom, which held the passes between Afghanistan and the Punjab, in the last decades of the tenth century. He fought Sabuktigin of Ghazni in the 980s and 990s and lost the lands west of the Khyber, including Kabul. In 1001 Sabuktigin's son Mahmud defeated and captured him near Peshawar. According to Mahmud's historian al-Utbi, he was released for a ransom, handed the throne to his son Anandapala and ended his life on a pyre.",
+ "story": [
+  {
+   "heading": "King on the frontier",
+   "when": "late 900s",
+   "text": [
+    "The Hindu Shahis had ruled the Kabul valley and Gandhara since the ninth century. By Jayapala's time their capital was Udabhandapura, today's Hund, on the Indus. His kingdom stretched across the passes that led from the mountains of Afghanistan down to the Punjab plains, so whoever ruled Ghazni to the west had to deal with him.",
+    "We know little about his early years or when he came to the throne. Most of what we know comes from the historians of his enemies, who wrote about him only when he fought them."
+   ]
+  },
+  {
+   "heading": "Wars with Sabuktigin",
+   "when": "980s–990s",
+   "text": [
+    "In the 980s the Turkish ruler Sabuktigin of Ghazni began to press east. Jayapala marched against him. Ghaznavid writers say that a first campaign ended in a peace, with a payment and the handing over of some forts, and that Jayapala then broke the terms. Later battles went against the Shahis. They lost the land west of the Khyber, including Kabul and Laghman, and the frontier moved towards Peshawar.",
+    "Much later Persian writers, such as Firishta in the sixteenth century, say that other Indian kings sent troops to help him. Historians treat this claim with caution, because the earlier sources do not make it."
+   ]
+  },
+  {
+   "heading": "The battle near Peshawar",
+   "when": "1001–1002",
+   "text": [
+    "Sabuktigin's son [[person:mahmud-of-ghazni|Mahmud]] became ruler of Ghazni in 998. On 27 November 1001 he met Jayapala near Peshawar, in [[event:mahmud-of-ghazni-raids|the first great battle of his raids into India]]. Al-Utbi, writing about twenty years later, describes Jayapala's army with many elephants and Mahmud's complete victory. Jayapala was captured together with members of his family, and then released on payment of a ransom.",
+    "According to al-Utbi, Jayapala, shamed by the defeat, handed the kingdom to his son [[person:anandapala|Anandapala]] and burned himself on a funeral pyre. This story is told by the victor's historian, but it is generally accepted. Later writers tell the story of his release in different ways, and they do not agree on the size of the ransom."
+   ]
+  }
+ ],
+ "legacy": [
+  "His defeat in 1001 opened the way for Mahmud's raids. His son Anandapala and grandson [[person:trilochanapala|Trilochanapala]] fought on for another twenty years before the Shahi kingdom came to an end and the Punjab became a Ghaznavid province."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Al-Utbi's Arabic history of Sabuktigin and Mahmud, finished around 1021, is the main source for his wars. It was written by a courtier of his enemy."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Persian histories, written centuries afterwards, add details such as a league of Indian kings who sent him help."
+  },
+  {
+   "label": "debated",
+   "text": "The exact dates and course of his battles with Sabuktigin, and the details of his release and death."
+  }
+ ],
+ "related": [
+  "mahmud-of-ghazni",
+  "anandapala",
+  "trilochanapala"
+ ],
+ "sources": [
+  {
+   "title": "Jayapala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jayapala",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Sahis (PhD thesis, Australian National University, 1976)",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/11229/1/Rehman_A_1976.pdf",
+   "unverified": true
+  },
+  {
+   "title": "James Reynolds (translator), The Kitab-i-Yamini of al-Utbi (1858)",
+   "url": "https://openlibrary.org/search?q=Kitab-i-Yamini+Reynolds",
+   "unverified": true
+  },
+  {
+   "title": "C. E. Bosworth, The Ghaznavids (Edinburgh University Press, 1963)",
+   "url": "https://openlibrary.org/search?q=The+Ghaznavids+Bosworth",
+   "unverified": true
+  }
+ ]
+}

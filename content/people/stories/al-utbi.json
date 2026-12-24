@@ -1,0 +1,87 @@
+{
+ "id": "al-utbi",
+ "name": "Al-Utbi",
+ "names": {
+  "hi": "अल-उत्बी",
+  "kn": "ಅಲ್-ಉತ್ಬಿ",
+  "ta": "அல்-உத்பி",
+  "te": "అల్-ఉత్బీ",
+  "ml": "അൽ-ഉത്ബി"
+ },
+ "tagline": "Secretary at the court of Ghazni whose Arabic history of Mahmud is the main contemporary account of his raids into India",
+ "life": "c. 961–c. 1036",
+ "regions": [
+  "iran",
+  "northwest"
+ ],
+ "places": [
+  "ghazni"
+ ],
+ "summary": "Al-Utbi, in full Abu Nasr Muhammad ibn Abd al-Jabbar al-Utbi, was a secretary and writer, born in Rayy in Iran, who served the Ghaznavid rulers Sabuktigin and Mahmud. Around 1021 he finished the Kitab al-Yamini, an Arabic history of their reigns written in ornate rhymed prose. It is the main contemporary account of Mahmud's raids into India up to about 1020, from the defeat of Jayapala to the sack of Mathura and Kannauj. It was written to praise Mahmud, and historians read it with care.",
+ "story": [
+  {
+   "heading": "A secretary's career",
+   "when": "c. 961–1000",
+   "text": [
+    "He was born in Rayy, near modern Tehran, around 961, into a family of officials; an uncle served the Samanid rulers of Khurasan. He worked as a secretary for several masters, including the Ziyarid ruler Qabus, and in the postal and intelligence service. He then entered the service of Sabuktigin of Ghazni. In 999 [[person:mahmud-of-ghazni|Mahmud]] sent him as an envoy to the ruler of Gharchistan, in the hills of northern Afghanistan.",
+    "Later, after plots by a governor, he lost his post and spent the rest of his life in retirement. He is thought to have died around 1036, though some give a later date."
+   ]
+  },
+  {
+   "heading": "The Book of Yamin",
+   "when": "c. 1021",
+   "text": [
+    "His history is named after Mahmud's title Yamin al-Dawla, 'right hand of the state'. It covers Sabuktigin's rise and Mahmud's reign up to about 1020, and the fall of the Samanids. It is written in the elaborate Arabic prose admired at the time, full of rhyme and wordplay.",
+    "For India it is the earliest detailed account of [[event:mahmud-of-ghazni-raids|Mahmud's raids]]. Al-Utbi says that Mahmud resolved to lead a campaign into India every year. He describes [[person:jayapala|Jayapala]]'s army with its elephants at the battle near Peshawar in 1001, and tells that Jayapala ended his life on a pyre after his defeat. He describes the temples of Mathura as magnificent buildings of stone and the flight of the Pratihara king [[person:rajyapala|Rajyapala]] from Kannauj in 1018."
+   ]
+  },
+  {
+   "heading": "How far to trust him",
+   "when": "written c. 1021",
+   "text": [
+    "Al-Utbi did not go on the campaigns himself. He knew the court and its officials well, but he did not know Indian languages, and his geography of India is often confused. His dates are not always precise. He gives very large figures for the wealth and the captives taken, which historians treat with caution, and he wrote as a panegyrist, to glorify his patron as a warrior of the faith.",
+    "Even so, later historians of Mahmud built on his book. In the early thirteenth century it was translated into Persian by Jurbadhqani, and in 1858 James Reynolds translated that Persian version into English."
+   ]
+  }
+ ],
+ "legacy": [
+  "Much of what is known, and argued about, concerning Mahmud's raids goes back to his book. His scholar contemporary [[person:al-biruni|al-Biruni]] gave a very different picture of India, written from study rather than from the court's point of view."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own book, the Kitab al-Yamini, and mentions of him by other writers of his time, such as the anthologist al-Thaalibi."
+  },
+  {
+   "label": "debated",
+   "text": "The year of his death, and how far his figures and his picture of Mahmud's motives can be trusted."
+  }
+ ],
+ "related": [
+  "mahmud-of-ghazni",
+  "jayapala",
+  "al-biruni"
+ ],
+ "sources": [
+  {
+   "title": "Muhammad ibn Abd al-Jabbar al-Utbi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Abd_al-Jabbar_al-Utbi",
+   "unverified": true
+  },
+  {
+   "title": "James Reynolds (translator), The Kitab-i-Yamini of al-Utbi (1858)",
+   "url": "https://openlibrary.org/search?q=Kitab-i-Yamini+Reynolds",
+   "unverified": true
+  },
+  {
+   "title": "C. E. Bosworth, The Ghaznavids (Edinburgh University Press, 1963)",
+   "url": "https://openlibrary.org/search?q=The+Ghaznavids+Bosworth",
+   "unverified": true
+  },
+  {
+   "title": "H. M. Elliot and John Dowson, The History of India as Told by Its Own Historians, volume 2 (1869)",
+   "url": "https://openlibrary.org/search?q=History+of+India+as+Told+by+Its+Own+Historians+Elliot+Dowson",
+   "unverified": true
+  }
+ ]
+}

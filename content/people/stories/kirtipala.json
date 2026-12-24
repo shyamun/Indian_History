@@ -1,0 +1,83 @@
+{
+ "id": "kirtipala",
+ "name": "Kirtipala",
+ "names": {
+  "hi": "कीर्तिपाल",
+  "kn": "ಕೀರ್ತಿಪಾಲ",
+  "ta": "கீர்த்திபாலர்",
+  "te": "కీర్తిపాలుడు",
+  "ml": "കീർത്തിപാലൻ"
+ },
+ "tagline": "Chahamana prince of Nadol who took the fort of Jalor, founded a new branch of his family there, and fought the Turks at Kasahrada in 1178",
+ "life": "active c. 1160–1182",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "mountabu"
+ ],
+ "summary": "Kirtipala was a younger son of Alhana, the Chahamana (Chauhan) ruler of Naddula, today's Nadol in Rajasthan. He held a small estate under his father and brother, then took the hill fort of Jalor from a Paramara chief and made it his seat, founding the branch later called the Sonigaras. An inscription set up by his descendants says he defeated the Turks at Kasahrada, the battle near Mount Abu in which Gujarat's army turned back Muhammad of Ghor in 1178.",
+ "story": [
+  {
+   "heading": "A younger son",
+   "when": "c. 1160–1176",
+   "text": [
+    "Kirtipala was one of three sons of Alhana, who ruled the Chahamana kingdom of Naddula (Nadol) in the hills of south-western Rajasthan. The Chahamanas of Naddula were a branch of the same [[dynasty:rajputs|Rajput]] family as the kings of Ajmer, the house of [[person:prithviraj-chauhan|Prithviraj Chauhan]], and they usually owed loyalty to the Chaulukya kings of Gujarat.",
+    "A copper-plate grant of about 1160 shows that Kirtipala then held twelve villages as his own estate. He seems to have helped his father, and then his elder brother Kelhana, who became king of Naddula, to govern."
+   ]
+  },
+  {
+   "heading": "Kasahrada",
+   "when": "1178",
+   "text": [
+    "In 1178 [[person:muhammad-of-ghor|Muhammad of Ghor]] crossed the desert to attack Gujarat. The Chaulukya king, the boy [[person:mularaja-ii|Mularaja II]], gathered an army with the help of the chiefs around Mount Abu, and it defeated the invaders at a place the inscriptions call Kasahrada, at the foot of the mountain. Read [[event:battle-of-kasahrada|the story of the battle]].",
+    "Kirtipala's part is known from one inscription, found on Sundha hill near Jalor and set up by his descendants several generations later. Among the deeds of the family it says that he pierced a prince named Asala of Kiratakupa (Kiradu) with arrows and defeated the army of the Turushkas, the Turks, at Kasahrada. Historians take this to mean that he fought in the Chaulukya army in 1178. The inscription is a family's praise of its founder, so it does not tell us how large his part really was."
+   ]
+  },
+  {
+   "heading": "Lord of Jalor",
+   "when": "c. 1176–1182",
+   "text": [
+    "Kirtipala then left Naddula. He took Javalipura, today's Jalor, with its hill fort, from the Paramara chief Kuntapala, and made it his seat. The Sundha inscription says that he took up residence at Javalipura. Inscriptions dated about 1176 and about 1182 suggest that the move came between those years.",
+    "He died before his elder brother Kelhana, who ruled Naddula until about 1192. The inscriptions say that his daughter Rudaladevi built two temples of Shiva at Jalor, and that his son Samarasimha built walls on the fort hill, which they call Kanakachala, the golden hill. From another name of the hill, Suvarnagiri, the family came to be called the Sonigaras."
+   ]
+  }
+ ],
+ "legacy": [
+  "His line ruled Jalor for more than a century. The last of them, Kanhadadeva, died defending the fort against the army of [[person:alauddin-khalji|Alauddin Khalji]] in about 1311."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A copper-plate grant of about 1160 that shows him holding twelve villages, and inscriptions at Nadol and Jalor that date his brother's reign and his son's."
+  },
+  {
+   "label": "evidence",
+   "text": "The Sundha hill inscription of his descendants, the only record of his fight at Kasahrada. It was written long after the battle, to praise the family."
+  },
+  {
+   "label": "debated",
+   "text": "Where exactly Kasahrada was, and how large a part Kirtipala and the other chiefs of the Abu region played beside the royal army of Gujarat."
+  }
+ ],
+ "related": [
+  "mularaja-ii",
+  "naikidevi",
+  "prithviraj-chauhan"
+ ],
+ "sources": [
+  {
+   "title": "Gulab Chandra Choudhary, Political History of Northern India from Jain Sources (1963), on the Chahamanas of Jalor",
+   "url": "https://jainqq.org/pagetext/Political_History_of_Northern_India/001744/190"
+  },
+  {
+   "title": "E. Hultzsch and Sten Konow (eds), Epigraphia Indica, vol. 9: The Chahamanas of Naddula",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_09/032563/102"
+  },
+  {
+   "title": "Dasharatha Sharma, Early Chauhan Dynasties (1959)",
+   "url": "https://openlibrary.org/search?q=Early+Chauhan+Dynasties+Dasharatha+Sharma",
+   "unverified": true
+  }
+ ]
+}
