@@ -1,0 +1,88 @@
+{
+ "id": "harishena-vakataka",
+ "name": "Harishena Vakataka",
+ "names": {
+  "hi": "हरिषेण वाकाटक",
+  "kn": "ಹರಿಷೇಣ ವಾಕಾಟಕ",
+  "ta": "ஹரிசேன வாகாடகன்",
+  "te": "హరిషేణ వాకాటక",
+  "ml": "ഹരിഷേണ വാകാടകൻ"
+ },
+ "tagline": "Last great Vakataka king, in whose reign most of the painted caves of Ajanta were made",
+ "life": "r. c. 460–478",
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "places": [
+  "ajanta"
+ ],
+ "summary": "Harishena belonged to the western branch of the Vakatakas, which ruled from Vatsagulma, today's Washim in Vidarbha. In his reign, in the late fifth century, his minister, a vassal king and wealthy monks paid for most of the great painted caves at Ajanta. An inscription there credits him with power over much of the Deccan and central India. Soon after his death the Vakataka state broke up and the work at Ajanta stopped.",
+ "story": [
+  {
+   "heading": "The western branch",
+   "when": "c. 460",
+   "text": [
+    "After the death of [[person:pravarasena-i|Pravarasena I]], the [[dynasty:vakatakas|Vakataka]] lands were divided. One line ruled near Nagpur and Ramtek; another, founded by his son Sarvasena, ruled from Vatsagulma. Harishena, son of Devasena, was the last known king of this western line. He came to the throne around 460, while the Guptas in the north were fighting the Hunas; see [[event:skandagupta-and-the-hunas|Skandagupta and the Hunas]]."
+   ]
+  },
+  {
+   "heading": "Ajanta",
+   "when": "c. 460–478",
+   "text": [
+    "In the valley of the Waghora, Buddhist monks had cut a few halls centuries earlier. In Harishena's time some two dozen more were begun. An inscription in Cave 16 was set up by his minister Varahadeva, who paid for that cave. It praises Harishena as lord of Kuntala, Avanti, Kalinga, Kosala, Trikuta, Lata and Andhra, a list that may be more boast than fact. An inscription in Cave 17 was left by a local prince who ruled under him.",
+    "The walls show the Buddha's earlier lives among palaces, markets and ships. The art historian Walter Spink argued that nearly all this work was done in about twenty years, during Harishena's reign; other scholars think it took longer."
+   ]
+  },
+  {
+   "heading": "Sudden end",
+   "when": "c. 478–500",
+   "text": [
+    "After Harishena the records stop. Work at Ajanta broke off, in places in mid-stroke. A story in Dandin's Sanskrit Dashakumaracharita tells of a foolish young king of Vidarbha ruined by flatterers, and some historians read it as a memory of the Vakatakas' fall. New powers, among them the Vishnukundins, the Kalachuris and later the [[dynasty:chalukyas|Chalukyas]], shared the land."
+   ]
+  }
+ ],
+ "legacy": [
+  "The caves made under his rule hold the finest surviving paintings of ancient India; Ajanta is a UNESCO World Heritage Site."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The inscriptions in Caves 16 and 17 at Ajanta, Vakataka copper plates and the caves themselves."
+  },
+  {
+   "label": "tradition",
+   "text": "Dandin's tale of a ruined king of Vidarbha, which may or may not echo the end of his dynasty."
+  },
+  {
+   "label": "debated",
+   "text": "How far his power really reached, and whether all the late caves at Ajanta belong to his few years."
+  }
+ ],
+ "related": [
+  "pravarasena-ii",
+  "prabhavatigupta"
+ ],
+ "sources": [
+  {
+   "title": "Ajanta Caves (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/242/",
+   "unverified": true
+  },
+  {
+   "title": "Walter M. Spink, Ajanta: History and Development, vol. 1 (Brill, 2005)",
+   "url": "https://openlibrary.org/search?q=Ajanta+History+and+Development+Spink",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The Vākāṭakas: An Essay in Hindu Iconology (Egbert Forsten, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Vakatakas+An+Essay+in+Hindu+Iconology+Bakker",
+   "unverified": true
+  },
+  {
+   "title": "Harishena (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harishena",
+   "unverified": true
+  }
+ ]
+}

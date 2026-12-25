@@ -1,0 +1,75 @@
+{
+ "id": "yuvarajadeva-i",
+ "name": "Yuvarajadeva I",
+ "names": {
+  "hi": "युवराजदेव प्रथम",
+  "kn": "ಒಂದನೆಯ ಯುವರಾಜದೇವ",
+  "ta": "முதலாம் யுவராஜதேவன்",
+  "te": "మొదటి యువరాజదేవుడు",
+  "ml": "യുവരാജദേവൻ ഒന്നാമൻ"
+ },
+ "tagline": "Kalachuri king of Tripuri, also called Keyuravarsha, at whose court Rajashekhara staged his play Viddhashalabhanjika",
+ "life": "ruled c. 915–945",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur"
+ ],
+ "summary": "Yuvarajadeva I, also called Keyuravarsha, ruled the Chedi country from Tripuri in the first half of the tenth century, while the Pratihara and Rashtrakuta empires were weakening. His family's records give him imperial titles and say his armies raided far and wide. He is best remembered as a patron: the poet Rajashekhara staged a play at his court, and he gave rich gifts to Shaiva teachers and monasteries.",
+ "story": [
+  {
+   "heading": "Raids and kingmaking",
+   "when": "c. 915–940",
+   "text": [
+    "His dates come from a marriage. His daughter Kundakadevi married the Rashtrakuta prince Baddiga, who ruled as Amoghavarsha III around 935–939, so Yuvarajadeva probably ruled about 915–945. Later Kalachuri records, above all an inscription at Bilhari, praise the valour of his armies and give him titles such as Chakravartin, emperor, and Trikalingadhipati, lord of the three Kalingas. Mirashi thought his raids added to the troubles of the Pratihara king Mahipala, whose kingdom [[person:indra-iii|Indra III]] had already invaded.",
+    "Mirashi also read Rajashekhara's play, whose hero restores a dethroned king, as a memory of Yuvarajadeva helping Baddiga to the Rashtrakuta throne around 935. The friendship did not last. Copper plates of Baddiga's son [[person:krishna-iii|Krishna III]] say that as crown prince he defeated Sahasrarjuna, an elderly relative of his mother and his wife. Several historians identify this Sahasrarjuna with Yuvarajadeva."
+   ]
+  },
+  {
+   "heading": "Poet, monks and temples",
+   "when": "c. 915–945",
+   "text": [
+    "The playwright Rajashekhara had worked for the [[dynasty:pratiharas|Pratihara]] kings at Kannauj. At Tripuri he wrote his Sanskrit play Viddhashalabhanjika, which was staged before Yuvarajadeva; its hero bears a name that recalls the king's own title, Keyuravarsha.",
+    "His chief queen, Nohala, of the Chaulukya family, built a Shiva temple named after her. Later records say the king endowed a Shaiva monastery at Gurgi and gave his teacher Sadbhavashambhu three lakh villages, a figure that is hard to take literally. Mirashi identified the round, roofless temple of the sixty-four yoginis at Bheraghat, near Tripuri, with a 'Golaki Matha' built by him; not all historians accept this."
+   ]
+  }
+ ],
+ "legacy": [
+  "His court made Tripuri a place of Sanskrit drama and Shaiva learning, part of the [[dynasty:kalachuris-of-tripuri|Kalachuri]] heritage that still stands around Jabalpur."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Bilhari inscription and other later Kalachuri records, Rashtrakuta copper plates naming his daughter, and Rajashekhara's play itself."
+  },
+  {
+   "label": "debated",
+   "text": "How far the play reflects real events, whether he was the Sahasrarjuna whom Krishna III defeated, and who built the yogini temple at Bheraghat."
+  }
+ ],
+ "related": [
+  "kokalla-i",
+  "krishna-iii",
+  "indra-iii"
+ ],
+ "sources": [
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Yuvarajadeva I (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri12.html"
+  },
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Yuvarajadeva I and the Rashtrakutas (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri15.html"
+  },
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Yuvarajadeva I's religious works (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri18.html"
+  },
+  {
+   "title": "V. V. Mirashi, Inscriptions of the Kalachuri-Chedi Era (Corpus Inscriptionum Indicarum IV, 1955)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Kalachuri-Chedi+Era+Mirashi",
+   "unverified": true
+  }
+ ]
+}

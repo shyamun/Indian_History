@@ -1,0 +1,74 @@
+{
+ "id": "shiladitya-vii",
+ "name": "Shiladitya VII",
+ "names": {
+  "hi": "शीलादित्य सप्तम",
+  "kn": "ಏಳನೆಯ ಶೀಲಾದಿತ್ಯ",
+  "ta": "ஏழாம் சீலாதித்தன்",
+  "te": "ఏడో శీలాదిత్యుడు",
+  "ml": "ശീലാദിത്യൻ ഏഴാമൻ"
+ },
+ "tagline": "Last known Maitraka king of Valabhi, known from a single copper-plate grant of 766",
+ "life": "r. c. 766–776",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "valabhi"
+ ],
+ "summary": "Shiladitya VII is the last king of the Maitraka house of Valabhi whose record survives. A single copper-plate grant, dated in 766, shows him still using the titles of an emperor. Within about ten years Valabhi seems to have fallen, though how it happened is not clear.",
+ "story": [
+  {
+   "heading": "The last grant",
+   "when": "766",
+   "text": [
+    "The grant was found at Alina in central Gujarat. It is dated in the year 447 of the era the [[dynasty:maitrakas-of-valabhi|Maitrakas]] used, which corresponds to 766–767. It calls the king paramabhattaraka, maharajadhiraja and parameshvara, the titles of a supreme ruler, and gives him the name Dhruvabhata. It records the gift of a village called Mahilabali, in the district of Khetaka, today's Kheda, to a Brahmin named Bhatta Akhandalamitra, to support his daily sacrifices.",
+    "The grant shows that two centuries after [[person:dhruvasena-ii|Dhruvasena II]] the family still held central Gujarat and still made gifts in the old way. It is the latest record of the dynasty that we have."
+   ]
+  },
+  {
+   "heading": "The end of Valabhi",
+   "when": "c. 766–776",
+   "text": [
+    "In the eighth century raiders from the Arab-ruled province of Sindh, set up after [[event:arab-conquest-of-sindh|the conquest of 712]], reached Gujarat more than once. Valabhi probably fell around 776, but no record says who took it or how. Jain stories written much later tell of the city's destruction."
+   ]
+  }
+ ],
+ "legacy": [
+  "With him the line that the general Bhatarka founded about three hundred years earlier passes out of the record."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A single copper-plate grant from Alina, published by J. F. Fleet. Almost nothing else is known of him."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Jain stories of the destruction of Valabhi."
+  },
+  {
+   "label": "debated",
+   "text": "How and when Valabhi fell, and even his number: some historians count him as Shiladitya VI."
+  }
+ ],
+ "related": [
+  "dhruvasena-ii",
+  "bhatarka"
+ ],
+ "sources": [
+  {
+   "title": "Alina copper plates of Shiladitya VII, year 447 (text and translation after Fleet, Jatland)",
+   "url": "https://static.jatland.com/home/Alina"
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and their Successors, Corpus Inscriptionum Indicarum volume 3 (1888)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Early+Gupta+Kings+and+their+Successors+Fleet",
+   "unverified": true
+  },
+  {
+   "title": "Krishnakumari J. Virji, Ancient History of Saurashtra (1955)",
+   "url": "https://openlibrary.org/search?q=Ancient+History+of+Saurashtra+Virji",
+   "unverified": true
+  }
+ ]
+}

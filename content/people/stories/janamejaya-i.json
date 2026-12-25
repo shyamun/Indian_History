@@ -1,0 +1,77 @@
+{
+ "id": "janamejaya-i",
+ "name": "Janamejaya I",
+ "names": {
+  "hi": "जनमेजय प्रथम",
+  "kn": "ಒಂದನೆಯ ಜನಮೇಜಯ",
+  "ta": "முதலாம் ஜனமேஜயன்",
+  "te": "మొదటి జనమేజయుడు",
+  "ml": "ജനമേജയൻ ഒന്നാമൻ"
+ },
+ "tagline": "First great king of the Somavamshis of Odisha, who made himself master of South Kosala in the late 9th century",
+ "life": "ruled c. 882–922",
+ "regions": [
+  "east",
+  "central"
+ ],
+ "places": [
+  "cuttack"
+ ],
+ "summary": "Janamejaya I, whose throne name was Mahabhavagupta, built the power of the [[dynasty:somavamshis-of-odisha|Somavamshis]], the kings of the 'moon line', in South Kosala, the upper Mahanadi valley of today's western Odisha and Chhattisgarh. His copper-plate grants show him moving between royal camps and, late in his reign, issuing grants from near Cuttack on the coast. His family later remembered him as the king who struck down a ruler of the Odra country.",
+ "story": [
+  {
+   "heading": "Master of South Kosala",
+   "when": "c. 882–922",
+   "text": [
+    "Little is known of how Janamejaya came to power. His copper-plate grants, about a dozen of which survive, are the main record of his reign. In them he gives villages to Brahmins and uses grand titles, including 'lord of Trikalinga'. They were issued from victorious camps, among them Suvarnapura, today's Sonepur on the Mahanadi.",
+    "Grants from his 31st year were issued from Kataka, which historians identify with Chaudwar near Cuttack. This suggests that by the end of his reign his reach had come down the river towards the coast, the land of the Bhauma-Kara kings."
+   ]
+  },
+  {
+   "heading": "Neighbours on the coast",
+   "when": "late 9th century",
+   "text": [
+    "A later inscription of his family, at the Brahmeshvara temple in Bhubaneswar, praises him as the slayer of a king of Odra. Historians do not agree who this king was. Some think he was a Bhauma-Kara ruler of the coast; others think Odra here means a small district and the king was a local chief.",
+    "Historians also connect him with the Bhauma-Kara house by marriage: a daughter of his is thought to have married the Bhauma king Shubhakara IV and later ruled the coast herself. This link rests on a reading of the records and is not certain. His son [[person:yayati-i|Yayati I]] carried the family's power further down the Mahanadi."
+   ]
+  }
+ ],
+ "legacy": [
+  "He laid the base on which his successors joined the hill country of Kosala to the coast of Utkala, the union under which Bhubaneswar became a city of temples."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own copper-plate grants and the much later Brahmeshvara temple inscription of his descendants. These are formal documents that record gifts and praise; they say little about events."
+  },
+  {
+   "label": "debated",
+   "text": "Who the king of Odra was, how far his rule reached on the coast, and the exact years of his reign, which are worked out by counting back from later kings."
+  }
+ ],
+ "related": [
+  "yayati-i",
+  "yayati-ii",
+  "udyotakeshari"
+ ],
+ "sources": [
+  {
+   "title": "Somavamshi dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Somavamshi_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "The Somavamsis (History of Odisha)",
+   "url": "https://historyofodisha.in/?p=3332"
+  },
+  {
+   "title": "Brahmeśvara temple inscription of the time of Uddyotakeśarin, year 18, ed. Amandine Wattelier-Bricout (DHARMA project)",
+   "url": "https://erc-dharma.github.io/tfb-somavamsin-epigraphy/workflow-output/html/DHARMA_INSSomavamsin00030.html"
+  },
+  {
+   "title": "Ajay Mitra Shastri, Inscriptions of the Śarabhapurīyas, Pāṇḍuvaṁśins and Somavaṁśins (1995)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Sarabhapuriyas+Panduvamsins+and+Somavamsins",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "bhima-shahi",
+ "name": "Bhima Shahi",
+ "names": {
+  "hi": "भीम शाही",
+  "kn": "ಭೀಮ ಶಾಹಿ",
+  "ta": "பீம ஷாஹி",
+  "te": "భీమ షాహీ",
+  "ml": "ഭീമ ഷാഹി"
+ },
+ "tagline": "Hindu Shahi king of the 10th century, known from his coins, and grandfather of Queen Didda of Kashmir",
+ "life": "mid-10th century",
+ "regions": [
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "hund",
+  "kabul"
+ ],
+ "summary": "Bhima, called Bhimadeva on his coins, was a king of the [[dynasty:shahis|Hindu Shahis]] in the middle of the 10th century, before [[person:jayapala|Jayapala]]. His silver and copper coins are among the few Shahi coins that historians can give to a named king with confidence. Through his daughter, who married into the hill house of Lohara, he was the grandfather of [[person:didda|Didda]], who ruled Kashmir.",
+ "story": [
+  {
+   "heading": "Coins and a title",
+   "when": "mid-10th century",
+   "text": [
+    "Bhima's silver coins show the Shahi bull on one side and a horseman with a lance on the other, with the legend Shri Bhimadeva; his copper coins show an elephant and a lion. They are found mainly in the Kabul region. An inscription from Dewai, in today's northern Pakistan, gives him the high titles 'great king of kings, supreme lord'. A slab from Hund, set up in the reign of Jayapala, praises a king Bhima for his terrible valour.",
+    "Historians have tried to fix his dates from these clues and from the wars at Ghazni, where Turkish soldiers of the Samanid state made a base in the 960s. One careful study, by Abdur Rehman, places the end of his reign around 964–965 and thinks he briefly took Ghazni; other scholars give him a longer reign. These dates remain uncertain."
+   ]
+  },
+  {
+   "heading": "Grandfather of a queen",
+   "when": "10th century",
+   "text": [
+    "The Kashmiri chronicler [[person:kalhana|Kalhana]] tells that Bhima's daughter married Simharaja, lord of Lohara, and that their daughter Didda married King Kshemagupta of Kashmir. Didda later ruled the valley for about half a century. Kalhana also says that Bhima built a richly endowed temple of Vishnu in Kashmir, called Bhimakeshava; Aurel Stein linked its remains to a shrine at Bumzu near Martand."
+   ]
+  }
+ ],
+ "legacy": [
+  "His family tie with Kashmir lasted: Didda's Lohara kin sent troops to help the last Shahi kings against Mahmud of Ghazni."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins and a few inscriptions, which name him but tell almost no events."
+  },
+  {
+   "label": "tradition",
+   "text": "Kalhana's chronicle, written in the 1140s, for his family ties and his temple in Kashmir."
+  },
+  {
+   "label": "debated",
+   "text": "The dates and length of his reign, and whether he ever held Ghazni."
+  }
+ ],
+ "related": [
+  "didda",
+  "jayapala",
+  "kallar"
+ ],
+ "sources": [
+  {
+   "title": "Bhimadeva of Hindushahi (Jatland Wiki, drawing on Rehman 1976)",
+   "url": "https://static.jatland.com/home/Bhimadeva_of_Hindushahi"
+  },
+  {
+   "title": "Hindu Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindu_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Sahis (PhD thesis, Australian National University, 1976)",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/11229/1/Rehman_A_1976.pdf",
+   "unverified": true
+  },
+  {
+   "title": "M. A. Stein (translator), Kalhaṇa's Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr (1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana+Rajatarangini+Stein",
+   "unverified": true
+  }
+ ]
+}

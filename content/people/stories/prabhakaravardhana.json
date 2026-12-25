@@ -1,0 +1,85 @@
+{
+ "id": "prabhakaravardhana",
+ "name": "Prabhakaravardhana",
+ "names": {
+  "hi": "प्रभाकरवर्धन",
+  "kn": "ಪ್ರಭಾಕರವರ್ಧನ",
+  "ta": "பிரபாகரவர்தனன்",
+  "te": "ప్రభాకరవర్ధనుడు",
+  "ml": "പ്രഭാകരവർധനൻ"
+ },
+ "tagline": "King of Thanesar who made the Pushyabhuti family powerful and was the father of Harsha",
+ "life": "r. c. 580–605",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "thanesar"
+ ],
+ "summary": "Prabhakaravardhana ruled Thanesar, north of Delhi, in the late sixth century. He was the first of the Pushyabhutis to call himself maharajadhiraja, 'great king of kings', and he built his power by fighting the Hunas and other neighbours. He married his daughter Rajyashri to the Maukhari king of Kannauj. His death around 605 opened the crisis that brought his younger son Harsha to the throne.",
+ "story": [
+  {
+   "heading": "A family of Thanesar",
+   "when": "c. 580",
+   "text": [
+    "The copper plates of his son Harsha list the family: three kings with the modest title maharaja, and then Prabhakaravardhana, the first with the imperial title. The same plates call him a devoted worshipper of the sun. His father was Adityavardhana, and his mother, Mahasenagupta, seems to have come from the family known as the Later Guptas. His queen was Yashomati; their children were [[person:rajyavardhana|Rajyavardhana]], [[person:harsha|Harsha]] and [[person:rajyashri|Rajyashri]]."
+   ]
+  },
+  {
+   "heading": "A lion to the Huna deer",
+   "when": "c. 580–605",
+   "text": [
+    "Our fullest picture comes from [[person:banabhatta|Banabhatta]], his son's court poet. Bana calls him 'a lion to the Huna deer', a fever to the king of Sindh, a trouble to the sleep of the Gurjaras and an axe to the creeper of Malava's glory. These are poetic phrases, and historians read them as border wars rather than conquests. Still, they show a king fighting on many fronts, against the Hunas in the northwest above all.",
+    "He married Rajyashri to Grahavarman, the Maukhari king of Kannauj. The marriage joined Thanesar to the older and richer kingdom on the Ganga."
+   ]
+  },
+  {
+   "heading": "Last days",
+   "when": "c. 605",
+   "text": [
+    "Around 605, Bana writes, the king sent Rajyavardhana with an army against the Hunas in the north, and Harsha followed part of the way. News came that their father was gravely ill, and Harsha hurried home. Bana describes the king's last days at length, and says that Queen Yashomati chose to die by fire before him.",
+    "Soon after his death the king of Malava killed Grahavarman, and Rajyavardhana was killed in the war that followed. Read [[event:harsha-comes-to-power|how Harsha came to power]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He left his sons a kingdom strong enough to compete for the north, and the marriage with Kannauj that later gave Harsha his capital."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates and seals of his son Harsha, which give his name, title and religion."
+  },
+  {
+   "label": "tradition",
+   "text": "Banabhatta's Harshacharita, written at his son's court. It is our main source for his wars and his death, and it is a work of praise."
+  },
+  {
+   "label": "debated",
+   "text": "How far his wars really reached; Bana's list of defeated neighbours is poetry, not a record."
+  }
+ ],
+ "related": [
+  "harsha",
+  "rajyavardhana",
+  "rajyashri"
+ ],
+ "sources": [
+  {
+   "title": "Pushyabhuti dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "D. Devahuti, Harsha: A Political Study (Clarendon Press, 1970)",
+   "url": "https://openlibrary.org/search?q=Harsha+A+Political+Study+Devahuti",
+   "unverified": true
+  },
+  {
+   "title": "Bana, The Harsa-carita, translated by E. B. Cowell and F. W. Thomas (1897)",
+   "url": "https://openlibrary.org/search?q=Harsa-carita+Cowell+Thomas",
+   "unverified": true
+  }
+ ]
+}

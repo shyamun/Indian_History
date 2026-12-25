@@ -1,0 +1,85 @@
+{
+ "id": "ramapala",
+ "name": "Ramapala",
+ "names": {
+  "hi": "रामपाल",
+  "kn": "ರಾಮಪಾಲ",
+  "ta": "ராமபாலன்",
+  "te": "రామపాలుడు",
+  "ml": "രാമപാലൻ"
+ },
+ "tagline": "Pala king who won back north Bengal from the Kaivarta rebels with the help of fourteen local lords",
+ "life": "r. c. 1077–1130",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "paharpur",
+  "gaur"
+ ],
+ "summary": "Ramapala was the last strong king of the Pala dynasty. In his elder brother's reign a Kaivarta chief named Divya had seized Varendra, the Pala homeland in north Bengal. Ramapala came to the throne late in life, gathered the support of local lords and won Varendra back, then built a new capital called Ramavati. A poem written in his family's time, the Ramacharita, tells his story and that of the god Rama in the same verses.",
+ "story": [
+  {
+   "heading": "A lost homeland",
+   "when": "c. 1070–1080",
+   "text": [
+    "Ramapala was the youngest of three brothers who all became king. In the reign of the eldest, Mahipala II, the Kaivarta chief Divya, from a community of boatmen and farmers, rose in Varendra, the land of north Bengal where the great monastery of Somapura stood. Mahipala II was killed, and Divya and his successors Rudoka and Bhima ruled Varendra. The Ramacharita says that Mahipala II had put his younger brothers in prison, fearing them.",
+    "Ramapala came to the throne after his brother Surapala, when he was already old. A granite pillar standing in a tank at Dibar in north Bengal is linked by local tradition to Divya's family."
+   ]
+  },
+  {
+   "heading": "Winning it back",
+   "when": "c. 1080s",
+   "text": [
+    "The Ramacharita describes how Ramapala went from chief to chief, offering land and wealth, until fourteen samantas, local lords, had joined him. Their armies crossed the Ganga, defeated Bhima and took back Varendra. One of the lords who helped may have been Vijayaraja, a man some historians identify with [[person:vijayasena|Vijayasena]], later founder of Sena power. Read [[event:gopala-and-the-palas|the story of the Palas]].",
+    "Ramapala then founded a new capital, Ramavati, which stayed the Pala capital until Madanapala's time. Its exact site is not known."
+   ]
+  },
+  {
+   "heading": "Later years",
+   "when": "to c. 1130",
+   "text": [
+    "Records credit him with wins in Kamarupa, some success in Odisha and holding off the Gahadavala kings of the Ganga plain. In old age he left the work of government to his son or sons. He reigned about forty-two years. After him the [[dynasty:palas-and-senas|Palas]] declined quickly, and the Senas took Bengal."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Ramacharita of Sandhyakara Nandi is one of the few early Indian works that tell a king's life in detail, and our main account of the Kaivarta revolt, one of the best-known risings against a ruling house in early medieval India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Pala copper plates and inscriptions, and the Ramacharita, written by a poet whose father served the Pala court."
+  },
+  {
+   "label": "tradition",
+   "text": "The Dibar pillar's link with the Kaivarta rulers is local tradition."
+  },
+  {
+   "label": "debated",
+   "text": "How to see the revolt: as a rising of the Kaivarta community, or as a rebellion by Divya, a royal officer, against a weak king. His dates also differ by several years between books (some give about 1082–1124)."
+  }
+ ],
+ "related": [
+  "mahipala-i",
+  "vijayasena",
+  "gopala"
+ ],
+ "sources": [
+  {
+   "title": "Ramapala (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Ramapala"
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Ramapala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ramapala",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "indra-iii",
+ "name": "Indra III",
+ "names": {
+  "hi": "इंद्र तृतीय",
+  "kn": "ಇಂದ್ರ III",
+  "ta": "மூன்றாம் இந்திரன்",
+  "te": "మూడవ ఇంద్రుడు",
+  "ml": "മൂന്നാം ഇന്ദ്രൻ"
+ },
+ "tagline": "Rashtrakuta king who marched north and sacked Kannauj, the Pratihara capital, around 916",
+ "life": "ruled c. 914–929",
+ "regions": [
+  "deccan",
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "manyakheta",
+  "kannauj"
+ ],
+ "summary": "Indra III, also called Nityavarsha, was a grandson of [[person:krishna-ii|Krishna II]] who became Rashtrakuta king at Manyakheta around 914. Soon after, he led an army north across the Narmada and the Yamuna and sacked Kannauj, the capital of the Pratiharas, whose king Mahipala fled. It was the deepest Rashtrakuta strike into the north. After his death around 929 his sons quarrelled, and the empire began to weaken.",
+ "story": [
+  {
+   "heading": "A grandson on the throne",
+   "when": "c. 914–915",
+   "text": [
+    "His father, Jagattunga, died before Krishna II, so the throne passed to the grandson. His mother came from the Kalachuri family of Chedi in central India. Copper plates found in Gujarat, dated 915, record his coronation festival at Kurundaka, at which he made gifts of villages to Brahmins and temples."
+   ]
+  },
+  {
+   "heading": "The sack of Kannauj",
+   "when": "c. 916",
+   "text": [
+    "Then he went north. A copper plate of his son Govinda IV, issued in 930 and found at Cambay, says that Indra's horses crossed the deep Yamuna and laid waste the enemy city of Mahodaya, as Kannauj was then called. The Pratihara king Mahipala fled. The Kannada poet Pampa, writing in 941, says that his patron's father, Narasimha, a Chalukya chief who served the Rashtrakutas, chased Mahipala and watered his horses in the Ganga.",
+    "Mahipala later won back his capital, but the [[dynasty:pratiharas|Pratiharas]] never fully recovered. Read about their great age in [[event:mihira-bhoja|Mihira Bhoja]].",
+    "In these years the Arab traveller al-Masudi was on India's west coast. He wrote that the greatest king of India was the Balhara, lord of the city of Mankir, the Arab name for Manyakheta."
+   ]
+  },
+  {
+   "heading": "After him",
+   "when": "c. 929–936",
+   "text": [
+    "He died around 929. His elder son, Amoghavarsha II, ruled for only about a year, and the younger, Govinda IV, lost the support of the nobles. In 936 they gave the throne to Govinda's uncle Amoghavarsha III, the father of [[person:krishna-iii|Krishna III]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His raid on Kannauj was the high point of the Rashtrakutas' wars in the north and began the slow decline of the Pratiharas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coronation grants of 915, the Cambay plates of his son Govinda IV (930), Pampa's Kannada epic Vikramarjuna Vijaya (941), and the account of al-Masudi."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year of the sack, 915 or 916 or a little later, and how much of the credit belongs to his Chalukya ally Narasimha."
+  }
+ ],
+ "related": [
+  "krishna-ii",
+  "krishna-iii",
+  "mahendrapala-i"
+ ],
+ "sources": [
+  {
+   "title": "A. S. Altekar, The Rāshṭrakūṭas and Their Times (Oriental Book Agency, 1934)",
+   "url": "https://openlibrary.org/search?q=The+Rashtrakutas+and+Their+Times+Altekar",
+   "unverified": true
+  },
+  {
+   "title": "Rashtrakuta dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Rashtrakuta-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Indra III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indra_III",
+   "unverified": true
+  }
+ ]
+}

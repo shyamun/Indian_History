@@ -1,0 +1,90 @@
+{
+ "id": "lakshmanasena",
+ "name": "Lakshmanasena",
+ "names": {
+  "hi": "लक्ष्मणसेन",
+  "kn": "ಲಕ್ಷ್ಮಣಸೇನ",
+  "ta": "லட்சுமணசேனன்",
+  "te": "లక్ష్మణసేనుడు",
+  "ml": "ലക്ഷ്മണസേനൻ"
+ },
+ "tagline": "Last great Sena king of Bengal, patron of Jayadeva's court of poets, who fled when Bakhtiyar Khalji rode into Nadia",
+ "life": "died c. 1206",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "krishnanagar",
+  "gaur",
+  "dhaka"
+ ],
+ "summary": "Lakshmanasena, son of [[person:ballalasena|Ballalasena]], ruled Bengal at the end of the twelfth century. His court was one of the great centres of Sanskrit poetry; Jayadeva, author of the Gita Govinda, belonged to his world. In about 1204 the Turkish commander [[person:muhammad-bin-bakhtiyar-khalji|Muhammad bin Bakhtiyar Khalji]] surprised him at Nadia, and he withdrew to eastern Bengal, where he and his sons kept ruling for some years.",
+ "story": [
+  {
+   "heading": "Prince and king",
+   "when": "c. 1160s–1200",
+   "text": [
+    "His own family's records say that as a prince he fought the kings of Gauda and of Kashi (Varanasi) and campaigned towards Kamarupa and Kalinga. He was the first Sena king to call himself Gaudeshvara, lord of Gauda. Unlike his Shaiva father and grandfather, he was a devoted Vaishnava. He completed his father's book of omens, the Adbhutasagara. The name Lakhnauti, later used for the city at Gaur, is often explained as Lakshmanavati, the town of Lakshmana."
+   ]
+  },
+  {
+   "heading": "A court of poets",
+   "when": "c. 1179–1206",
+   "text": [
+    "His chief minister and judge, Halayudha, wrote a Sanskrit handbook of ritual. Dhoyi wrote the Pavanaduta, a messenger poem, and in 1206 Shridharadasa put together an anthology of Sanskrit verse, the Saduktikarnamrita. Jayadeva's Gita Govinda, the love songs of Krishna and Radha, names the poets Umapatidhara, Sharana, Govardhana and Dhoyi beside its author; later tradition made these five the jewels of Lakshmanasena's court."
+   ]
+  },
+  {
+   "heading": "Nadia",
+   "when": "c. 1204–1206",
+   "text": [
+    "By then Turkish armies had taken much of the Ganga plain. [[person:minhaj-us-siraj|Minhaj-us-Siraj]], who wrote in Delhi about forty years later, tells how Bakhtiyar reached Nadia with only eighteen horsemen, who were taken for horse dealers, and how the old king fled by a back door while at his meal. Minhaj also calls him a great Rae and praises his generosity, and he tells legends about his birth and long reign that do not fit the inscriptions. Read [[event:delhi-sultanate-begins|how the Delhi Sultanate began]].",
+    "Lakshmanasena's inscriptions show that he still ruled south-eastern Bengal, around Vikramapura near today's Dhaka. He died around 1206. His sons Vishvarupasena and Keshavasena ruled there after him, and Minhaj says his descendants still held Vanga in the 1240s."
+   ]
+  }
+ ],
+ "legacy": [
+  "The poetry of his time, above all the Gita Govinda, spread across India and shaped the worship of Krishna for centuries. Read [[dynasty:palas-and-senas|the story of the Palas and the Senas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates of the king and his sons, dated books such as the Saduktikarnamrita, and the Tabaqat-i Nasiri of Minhaj-us-Siraj."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the flight from Nadia comes from Minhaj alone, who heard it decades later. The court of five jewels and the link between Lakhnauti and his name are tradition."
+  },
+  {
+   "label": "debated",
+   "text": "The date of the raid on Nadia (between about 1202 and 1205) and how much of Bengal he still ruled after it."
+  }
+ ],
+ "related": [
+  "muhammad-bin-bakhtiyar-khalji",
+  "minhaj-us-siraj",
+  "ballalasena"
+ ],
+ "sources": [
+  {
+   "title": "Sena Dynasty (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Barbara Stoler Miller (translator), Love Song of the Dark Lord: Jayadeva's Gitagovinda (Columbia University Press, 1977)",
+   "url": "https://openlibrary.org/search?q=Love+Song+of+the+Dark+Lord+Gitagovinda",
+   "unverified": true
+  },
+  {
+   "title": "Lakshmana Sena (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lakshmana_Sena",
+   "unverified": true
+  }
+ ]
+}

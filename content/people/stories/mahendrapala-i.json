@@ -1,0 +1,83 @@
+{
+ "id": "mahendrapala-i",
+ "name": "Mahendrapala I",
+ "names": {
+  "hi": "महेंद्रपाल प्रथम",
+  "kn": "ಮಹೇಂದ್ರಪಾಲ I",
+  "ta": "முதலாம் மகேந்திரபாலன்",
+  "te": "మొదటి మహేంద్రపాలుడు",
+  "ml": "ഒന്നാം മഹേന്ദ്രപാലൻ"
+ },
+ "tagline": "Gurjara-Pratihara king of Kannauj, c. 885–910, who kept his father's empire whole and was the pupil of the poet Rajashekhara",
+ "life": "r. c. 885–910",
+ "regions": [
+  "ganga",
+  "west",
+  "central"
+ ],
+ "places": [
+  "kannauj"
+ ],
+ "summary": "Mahendrapala I was the son of Mihira Bhoja and ruled the Gurjara-Pratihara empire from Kannauj for about twenty-five years. Records of his reign are found from Haryana to Saurashtra, and the poet Rajashekhara, who called him his pupil, made his court famous. How far east he ruled is now an open question, because some inscriptions once read as his may belong to a Pala king of the same name. After him the empire began to break.",
+ "story": [
+  {
+   "heading": "Heir to an empire",
+   "when": "c. 885",
+   "text": [
+    "He succeeded his father [[person:mihira-bhoja|Mihira Bhoja]] around 885. His records also call him Mahendrayudha, and Rajashekhara gives him the names Nirbhayaraja, the fearless king, and Raghukula-tilaka, the ornament of Raghu's line, which tied the family to Rama. He ruled from Kannauj, then often called Mahodaya."
+   ]
+  },
+  {
+   "heading": "How far his name reached",
+   "when": "c. 885–910",
+   "text": [
+    "At Pehowa in Haryana a long praise-poem of a local family names him as the ruling king. It tells how three brothers of that family, Gogga, Purnaraja and Devaraja, built a temple of Vishnu there with three shrines. In Saurashtra, grants of local Chalukya chiefs name him as their overlord. In the north-west, an unclear verse of the Kashmir chronicle Rajatarangini may mean that the Kashmir king Shankaravarman took some land in Punjab that Bhoja had held.",
+    "In the east, several inscriptions from Bihar and northern Bengal name a king Mahendrapala, and for a long time historians read them as his. That is why he is often said to have held Magadha and the edge of Bengal. A copper plate found at Jagjivanpur in West Bengal later showed that there was also a Pala king called Mahendrapala, who ruled in the 850s, and some historians now give some or all of those eastern records to him."
+   ]
+  },
+  {
+   "heading": "A court of poets",
+   "when": "c. 885–910",
+   "text": [
+    "The poet and critic Rajashekhara called Mahendrapala his pupil. He wrote the Kavyamimamsa, a guide for poets, and the Karpuramanjari, a play written entirely in Prakrit, and he praised the splendour of Kannauj. After Mahendrapala died, his sons Bhoja II and Mahipala seem to have fought over the throne. Mahipala won, and around 916 the Rashtrakuta king [[person:indra-iii|Indra III]] sacked Kannauj."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign was the last generation in which the Pratihara empire stood at full strength. Read [[event:mihira-bhoja|the story of Mihira Bhoja]] for the empire he inherited."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Pehowa praise-poem, grants of vassal chiefs in Saurashtra, and the works of Rajashekhara, which tell us more about the court than about the king."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the inscriptions from Bihar and Bengal are his or the Pala Mahendrapala's, what the Rajatarangini verse means, and how the struggle between his sons went."
+  }
+ ],
+ "related": [
+  "mihira-bhoja",
+  "indra-iii",
+  "nagabhata-ii"
+ ],
+ "sources": [
+  {
+   "title": "Epigraphia Indica, volume 1: the Pehowa praśasti of the reign of Mahendrapala",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_01/032555/276"
+  },
+  {
+   "title": "Jagjivanpur (Banglapedia): the copper plate of the Pala king Mahendrapala",
+   "url": "https://en.banglapedia.org/index.php/Jagjivanpur"
+  },
+  {
+   "title": "B. N. Puri, The History of the Gurjara-Pratihāras (Hind Kitabs, 1957)",
+   "url": "https://openlibrary.org/search?q=The+History+of+the+Gurjara-Pratiharas+Puri",
+   "unverified": true
+  },
+  {
+   "title": "Mahendrapala I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahenderpal_I"
+  }
+ ]
+}

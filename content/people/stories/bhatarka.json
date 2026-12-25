@@ -1,0 +1,72 @@
+{
+ "id": "bhatarka",
+ "name": "Bhatarka",
+ "names": {
+  "hi": "भटार्क",
+  "kn": "ಭಟಾರ್ಕ",
+  "ta": "பட்டார்க்கன்",
+  "te": "భటార్కుడు",
+  "ml": "ഭടാർക്കൻ"
+ },
+ "tagline": "Gupta-era general in Saurashtra whose sons founded the Maitraka kingdom of Valabhi, late 400s",
+ "life": "r. c. 475–493",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "valabhi",
+  "girnar"
+ ],
+ "summary": "Bhatarka was a senapati, a military commander, in Saurashtra in the late fifth century, when the power of the Guptas was fading. His sons and grandsons became kings at Valabhi, and they always named him first in their copper-plate grants. No record of his own survives, and his dates are estimates.",
+ "story": [
+  {
+   "heading": "A general between empires",
+   "when": "c. 457–493",
+   "text": [
+    "The [[dynasty:guptas|Guptas]] had governed Saurashtra through officers of their own. The last Gupta record there, on the rock at Girnar near Junagadh, belongs to the reign of [[person:skandagupta|Skandagupta]] and dates to about 457. The first dated grant of Bhatarka's family comes about forty-five years later. Historians fit Bhatarka and his eldest son into that gap.",
+    "His descendants' grants call him only senapati, never king, and praise the glory he won in battle. The same opening lines name the Maitrakas. Most historians take this as the name of his own clan, which is why the family is called the Maitrakas; a few have read it as the name of enemies he defeated."
+   ]
+  },
+  {
+   "heading": "The founder on every seal",
+   "when": "after c. 493",
+   "text": [
+    "His sons ruled one after another. Dharasena I was still a senapati. Dronasimha was the first to call himself maharaja, and his grants say a paramount lord installed him, perhaps a Gupta emperor. The earliest dated grant of the family is his, of about 502. Another son was [[person:dhruvasena-i|Dhruvasena I]].",
+    "The seals fixed to the family's copper plates show a seated bull, the mount of Shiva, with the founder's name written below it as Bhatakka. For three centuries every grant of the [[dynasty:maitrakas-of-valabhi|Maitrakas of Valabhi]] carried his name."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded the house that ruled western India from Valabhi for about three hundred years, though he never called himself king."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Very little: only the opening lines of his descendants' grants and the name on their seals. No inscription or coin of his own is known."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Maitraka was his clan's name or his enemies', whether he broke away from the Guptas or served them to the end, and his dates."
+  }
+ ],
+ "related": [
+  "dhruvasena-i",
+  "skandagupta",
+  "shiladitya-i"
+ ],
+ "sources": [
+  {
+   "title": "H. G. Shastri, Chronology of Gujarat: the Maitraka grants, their era and seal",
+   "url": "https://jainqq.org/pagetext/Chronology_of_Gujarat/006799/299"
+  },
+  {
+   "title": "H. G. Shastri, Chronology of Gujarat: the earliest Maitraka date",
+   "url": "https://www.jainqq.org/pagetext/Chronology_of_Gujarat/006799/210"
+  },
+  {
+   "title": "Krishnakumari J. Virji, Ancient History of Saurashtra (1955)",
+   "url": "https://openlibrary.org/search?q=Ancient+History+of+Saurashtra+Virji",
+   "unverified": true
+  }
+ ]
+}

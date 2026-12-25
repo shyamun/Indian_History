@@ -1,0 +1,76 @@
+{
+ "id": "rudradeva-kakatiya",
+ "name": "Rudradeva Kakatiya",
+ "names": {
+  "hi": "रुद्रदेव काकतीय",
+  "kn": "ರುದ್ರದೇವ ಕಾಕತೀಯ",
+  "ta": "ருத்ரதேவ காகதீயன்",
+  "te": "రుద్రదేవ కాకతీయ",
+  "ml": "രുദ്രദേവ കാകതീയൻ"
+ },
+ "tagline": "Kakatiya chief of Hanamkonda who became a king in his own right and built the Thousand Pillar temple",
+ "life": "r. c. 1158–1195",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "warangal"
+ ],
+ "summary": "Rudradeva, also called Prataparudra I, was the Kakatiya ruler under whom his family stopped serving the Chalukyas of Kalyani and ruled as kings. His inscription of 1163 at Hanamkonda is the first to present him as a sovereign, and in the same year he built the Thousand Pillar temple there. He pushed his borders out on several sides and died fighting the Yadavas of Devagiri in 1195.",
+ "story": [
+  {
+   "heading": "From vassal to king",
+   "when": "c. 1158–1163",
+   "text": [
+    "Rudradeva was a son of the Kakatiya chief Prola II. His family had long been local lords around Hanamkonda in Telangana, serving the [[dynasty:chalukyas|Chalukyas of Kalyani]]. By the middle of the twelfth century the Chalukya empire was weakening, and its vassals were taking power for themselves.",
+    "An inscription of 1163 at Hanamkonda describes Rudradeva as a ruler in his own right, and historians usually date the independence of the [[dynasty:kakatiyas|Kakatiyas]] from it. In the same year, records say, he built the Rudreshvara temple at Hanamkonda, known today as the Thousand Pillar temple. It has three shrines, for Shiva, Vishnu and Surya, the sun god, joined to one hall."
+   ]
+  },
+  {
+   "heading": "Wars and death",
+   "when": "c. 1163–1195",
+   "text": [
+    "His records claim wins over neighbouring chiefs: to the north towards the Godavari, to the south against the Telugu Chola lords, and to the east against the chiefs of Velanadu, whose weakness let him reach Srisailam and Tripurantakam. A Sanskrit work on statecraft, the Nitisara, is credited to him.",
+    "In the west his kingdom bordered the rising Yadavas of Devagiri. Rudradeva died fighting the Yadava king Jaitugi in 1195. His brother Mahadeva succeeded him and was killed in the same war a few years later. Mahadeva's son was [[person:ganapatideva|Ganapatideva]], who would make the kingdom the strongest in the eastern Deccan."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Thousand Pillar temple still stands in Hanamkonda and is one of the best-known Kakatiya buildings; its carved pillars and star-shaped plan set the pattern for later temples of the dynasty."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A handful of inscriptions, above all the Hanamkonda record of 1163, and the temple itself. They give his wars from his own side only."
+  },
+  {
+   "label": "debated",
+   "text": "When the Kakatiyas really became independent. Some books give the credit to his father Prola II, others to Rudradeva's inscription of 1163; his start date of about 1158 is also approximate."
+  }
+ ],
+ "related": [
+  "ganapatideva",
+  "rudrama-devi",
+  "prataparudra"
+ ],
+ "sources": [
+  {
+   "title": "The Kakatiyas, king list (The History Files)",
+   "url": "https://www.historyfiles.co.uk/KingListsFarEast/IndiaKakatiyas.htm"
+  },
+  {
+   "title": "Thousand Pillar Temple, Warangal (Incredible India, Ministry of Tourism)",
+   "url": "https://incredibleindia.gov.in/en/telangana/warangal/thousand-pillar-temple"
+  },
+  {
+   "title": "Cynthia Talbot, Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra (Oxford University Press, 2001)",
+   "url": "https://openlibrary.org/search?q=Precolonial+India+in+Practice+Talbot",
+   "unverified": true
+  },
+  {
+   "title": "Rudradeva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rudradeva",
+   "unverified": true
+  }
+ ]
+}

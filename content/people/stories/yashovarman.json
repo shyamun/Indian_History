@@ -1,0 +1,86 @@
+{
+ "id": "yashovarman",
+ "name": "Yashovarman",
+ "names": {
+  "hi": "यशोवर्मन",
+  "kn": "ಯಶೋವರ್ಮನ್",
+  "ta": "யசோவர்மன்",
+  "te": "యశోవర్మ",
+  "ml": "യശോവർമൻ"
+ },
+ "tagline": "King of Kannauj in the early eighth century, praised by the poet Vakpati and defeated by Lalitaditya of Kashmir",
+ "life": "r. c. 725–740",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "kannauj",
+  "nalanda"
+ ],
+ "summary": "Yashovarman ruled Kannauj in the first half of the eighth century, about eighty years after Harsha's death. Nobody knows for certain where his family came from. His court poet Vakpati praised him in a Prakrit poem, the Gaudavaho, and a later chronicle places the playwright Bhavabhuti at his court. Probably in the 730s, Lalitaditya of Kashmir defeated him.",
+ "story": [
+  {
+   "heading": "A king from nowhere",
+   "when": "c. 725",
+   "text": [
+    "After [[person:harsha|Harsha]] died in 647 without an heir, the records of Kannauj go almost silent. Yashovarman is the next king of the city we know much about. His origins are not recorded. Some historians have linked him to the Maukharis, the old kings of Kannauj, but no inscription says so.",
+    "He should not be confused with the Chandela king of the same name, who built the Lakshmana temple at Khajuraho in the tenth century."
+   ]
+  },
+  {
+   "heading": "The killing of the lord of Gauda",
+   "when": "c. 725–735",
+   "text": [
+    "Vakpati's Gaudavaho, 'the killing of the lord of Gauda', is a long court poem in Prakrit. It tells of a great march in which Yashovarman goes east, kills a king of Gauda, in Bengal, and then tours the south and west. Historians treat its list of conquests with care, because such poems follow fixed patterns. But it fits the picture of outside kings raiding Bengal in the years before the Palas; see [[event:gopala-and-the-palas|the rise of the Palas]].",
+    "An inscription found at [[event:nalanda-founded|Nalanda]], from his reign, records a gift by the son of one of his officers and describes the rows of monasteries rising like clouds. Chinese records mention an embassy from a king of central India to the Tang court in 731, and many historians take that king to be Yashovarman."
+   ]
+  },
+  {
+   "heading": "Defeat by Kashmir",
+   "when": "c. 733–740",
+   "text": [
+    "The Kashmiri chronicler [[person:kalhana|Kalhana]], writing four centuries later, says that [[person:lalitaditya-muktapida|Lalitaditya Muktapida]] of Kashmir made war on him. A peace was nearly agreed, Kalhana says, but Lalitaditya's minister objected that Yashovarman's name stood before his master's in the treaty, and the fighting went on. Yashovarman lost. His poets, Vakpati and Bhavabhuti, then sang for Kashmir. How and when Yashovarman's own reign ended is not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign shows that Kannauj was still the prize of the north. After him the Pratiharas, the Palas and the Rashtrakutas fought over it for two centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "An inscription of his reign from Nalanda, and Chinese records of an embassy in 731, if that king was Yashovarman. The record is thin."
+  },
+  {
+   "label": "tradition",
+   "text": "Vakpati's Gaudavaho, a praise poem, and Kalhana's Rajatarangini (1148–50), written about four hundred years later."
+  },
+  {
+   "label": "debated",
+   "text": "Where his family came from, how far his conquests really went, and the exact years of his reign."
+  }
+ ],
+ "related": [
+  "lalitaditya-muktapida",
+  "harsha",
+  "kalhana"
+ ],
+ "sources": [
+  {
+   "title": "Yashovarman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yashovarman",
+   "unverified": true
+  },
+  {
+   "title": "Rama Shankar Tripathi, History of Kanauj to the Moslem Conquest (1937)",
+   "url": "https://openlibrary.org/search?q=History+of+Kanauj+Tripathi",
+   "unverified": true
+  },
+  {
+   "title": "Kalhana, Rajatarangini, translated by M. A. Stein (1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana+Rajatarangini+Stein",
+   "unverified": true
+  }
+ ]
+}

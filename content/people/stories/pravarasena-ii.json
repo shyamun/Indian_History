@@ -1,0 +1,82 @@
+{
+ "id": "pravarasena-ii",
+ "name": "Pravarasena II",
+ "names": {
+  "hi": "प्रवरसेन द्वितीय",
+  "kn": "ಪ್ರವರಸೇನ II",
+  "ta": "இரண்டாம் பிரவரசேனன்",
+  "te": "రెండవ ప్రవరసేనుడు",
+  "ml": "രണ്ടാം പ്രവരസേനൻ"
+ },
+ "tagline": "Vakataka king, son of the Gupta princess Prabhavatigupta, remembered as a poet and founder of Pravarapura",
+ "life": "r. c. 410–440",
+ "regions": [
+  "central",
+  "deccan"
+ ],
+ "places": [
+  "nagpur"
+ ],
+ "summary": "Pravarasena II was the son of the Vakataka king Rudrasena II and the Gupta princess Prabhavatigupta. He grew up while his mother ruled as regent, and then reigned for many years over Vidarbha, the country around Nagpur. More of his copper-plate grants survive than of any other Vakataka king, and he moved his court to a new city, Pravarapura. Tradition makes him the author of the Setubandha, a Prakrit poem on Rama's bridge to Lanka.",
+ "story": [
+  {
+   "heading": "The regent's son",
+   "when": "c. 390–410",
+   "text": [
+    "His father, [[person:rudrasena-ii|Rudrasena II]], died around 390, and his mother [[person:prabhavatigupta|Prabhavatigupta]], daughter of [[person:chandragupta-ii|Chandragupta II]], governed for her young sons. The eldest, Divakarasena, seems to have died young. Her records then name a king Damodarasena. Many historians think he is Pravarasena II under an earlier name; others think they were two brothers. A grant of Pravarasena's nineteenth year still names his mother."
+   ]
+  },
+  {
+   "heading": "Grants and a new capital",
+   "when": "c. 410–440",
+   "text": [
+    "His copper plates give land to Brahmins, with careful boundaries and rights. They call him a devotee of Shiva, while his mother's grants had named Vishnu. His early grants were issued from the old seat near Ramtek, his later ones from Pravarapura, the city he founded. Excavations at Mansar, near Ramtek, have uncovered a large temple and palace complex of this time, and many scholars identify it with Pravarapura."
+   ]
+  },
+  {
+   "heading": "The poet king",
+   "text": [
+    "The Setubandha, also called Ravanavaho, tells in Prakrit verse how Rama's army built the bridge to Lanka. It carries Pravarasena's name. Banabhatta, in the seventh century, praised Pravarasena's fame as crossing the ocean on his 'bridge'. A later tradition says that [[person:kalidasa|Kalidasa]] wrote or polished the poem for him; most scholars treat this as legend."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him the main Vakataka line was at its most settled, and the Setubandha became a model of Prakrit court poetry."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His copper-plate grants, his mother's grants and the excavations at Mansar."
+  },
+  {
+   "label": "tradition",
+   "text": "His authorship of the Setubandha is accepted by most scholars; the story of Kalidasa's help is legend."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he and Damodarasena were one person, the exact years of his reign, and whether Pravarapura was at Mansar or elsewhere."
+  }
+ ],
+ "related": [
+  "prabhavatigupta",
+  "rudrasena-ii",
+  "harishena-vakataka"
+ ],
+ "sources": [
+  {
+   "title": "Hans T. Bakker, The Vākāṭakas: An Essay in Hindu Iconology (Egbert Forsten, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Vakatakas+An+Essay+in+Hindu+Iconology+Bakker",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker (ed.), The Vakataka Heritage: Indian Culture at the Crossroads (Egbert Forsten, 2004)",
+   "url": "https://openlibrary.org/search?q=The+Vakataka+Heritage+Bakker",
+   "unverified": true
+  },
+  {
+   "title": "Pravarasena II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pravarasena_II",
+   "unverified": true
+  }
+ ]
+}

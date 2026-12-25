@@ -1,0 +1,84 @@
+{
+ "id": "simhavishnu",
+ "name": "Simhavishnu",
+ "names": {
+  "hi": "सिंहविष्णु",
+  "kn": "ಸಿಂಹವಿಷ್ಣು",
+  "ta": "சிம்மவிஷ்ணு",
+  "te": "సింహవిష్ణువు",
+  "ml": "സിംഹവിഷ്ണു"
+ },
+ "tagline": "Pallava king of Kanchi in the late sixth century who pushed his rule south to the Kaveri",
+ "life": "r. c. 575–600",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "kanchipuram",
+  "mamallapuram"
+ ],
+ "summary": "Simhavishnu ruled the Pallava kingdom from Kanchi at the end of the sixth century. Copper plates of his descendants say he took the Chola country on the Kaveri and defeated a string of southern kings, the Kalabhras among them. He began a line of strong kings, his son Mahendravarman I and grandson Narasimhavarman I. A carved portrait at Mamallapuram is often taken to show him with two queens.",
+ "story": [
+  {
+   "heading": "After a dark century",
+   "when": "c. 575",
+   "text": [
+    "Pallava history before him is mostly a list of names in copper plates, and historians argue about their order. Simhavishnu, son of a king Simhavarman, is the first Pallava whose deeds are remembered clearly. Later records give him the title Avanisimha, 'lion of the earth'.",
+    "In the same years the Pandya king [[person:kadungon|Kadungon]] rose against the Kalabhras in the far south. The two royal houses seem to have grown at about the same time."
+   ]
+  },
+  {
+   "heading": "To the Kaveri",
+   "when": "c. 575–600",
+   "text": [
+    "Copper plates issued by later Pallava kings, in the eighth and ninth centuries, say that Simhavishnu seized the land of the Cholas, watered by the Kaveri. They also list kings he defeated, among them the [[dynasty:kalabhras|Kalabhras]], the Pandyas and the king of Simhala, Sri Lanka. These claims were written long after his death and are surely inflated. But most historians accept that he made the [[dynasty:pallavas|Pallavas]] the leading power between the Krishna and the Kaveri."
+   ]
+  },
+  {
+   "heading": "Portrait and poet",
+   "text": [
+    "In the Adivaraha cave at Mamallapuram, a panel shows a seated king with two standing queens. Its label names 'Simhavinna Pottadhiraja'. Many scholars read this as a portrait of Simhavishnu; others link it to later kings. A matching panel nearby is often taken to show his son [[person:mahendravarman-i|Mahendravarman I]].",
+    "A Sanskrit prose work by Dandin, written about a century later, says that the poet Bharavi came to Simhavishnu's court. This is a tradition and cannot be checked."
+   ]
+  }
+ ],
+ "legacy": [
+  "His conquests gave his son and grandson the land and wealth with which they fought the Chalukyas and began building in stone."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates of later Pallava kings, which describe him, and the labelled portrait at Mamallapuram, if it is his."
+  },
+  {
+   "label": "tradition",
+   "text": "Dandin's story that Bharavi visited his court."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates, how much of the later boasts is true, and whom the Mamallapuram portrait shows."
+  }
+ ],
+ "related": [
+  "mahendravarman-i",
+  "narasimhavarman-i",
+  "kadungon"
+ ],
+ "sources": [
+  {
+   "title": "Mamallapuram – The Workshop of the Pallavas, part II (Puratattva)",
+   "url": "https://puratattva.in/mahabalipuram-the-workshop-of-pallavas-part-ii/",
+   "unverified": true
+  },
+  {
+   "title": "Simhavishnu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Simhavishnu",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

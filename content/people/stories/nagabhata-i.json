@@ -1,0 +1,84 @@
+{
+ "id": "nagabhata-i",
+ "name": "Nagabhata I",
+ "names": {
+  "hi": "नागभट प्रथम",
+  "kn": "ನಾಗಭಟ I",
+  "ta": "முதலாம் நாகபட்டன்",
+  "te": "మొదటి నాగభటుడు",
+  "ml": "ഒന്നാം നാഗഭടൻ"
+ },
+ "tagline": "Gurjara-Pratihara king of the 730s–750s who helped turn back Arab raids from Sindh and founded his family's power",
+ "life": "r. c. 730–760",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "ujjain"
+ ],
+ "summary": "Nagabhata I is the first king of the Gurjara-Pratihara family whose deeds were remembered. He probably ruled Avanti, the country around Ujjain in Malwa, from about 730. In those years armies from Arab-ruled Sindh raided Gujarat, Rajasthan and Malwa, and his family's later praise-poem says he destroyed them. Almost everything we know about him comes from that one poem and a few lines in the records of others.",
+ "story": [
+  {
+   "heading": "A frontier under attack",
+   "when": "c. 712–740",
+   "text": [
+    "After [[event:arab-conquest-of-sindh|the Arab conquest of Sindh in 712]], the governors of the new province sent raids further east. The ninth-century Arab historian al-Baladhuri lists places attacked in the time of the governor Junayd, and Ujjain is among them, but he records no lasting conquest there. Historians read this as a raid that failed.",
+    "Several Indian kings fought these raids separately. In southern Gujarat a Chalukya prince, Avanijanashraya Pulakeshin, defeated a raiding army at Navsari around 739. In Malwa and Rajasthan the defender was Nagabhata."
+   ]
+  },
+  {
+   "heading": "What his family remembered",
+   "when": "c. 730–750",
+   "text": [
+    "About a century later his descendant [[person:mihira-bhoja|Mihira Bhoja]] set up a long Sanskrit praise-poem at Gwalior. It traces the family back to Lakshmana, who stood guard at Rama's door, and names Nagabhata first among its kings. It praises him for crushing the great armies of a mleccha, or foreign, king, which historians usually take to mean the Arab forces of Sindh. The poem is family praise, but it agrees with what the Arab writers suggest."
+   ]
+  },
+  {
+   "heading": "Rivals and heirs",
+   "when": "c. 740–760",
+   "text": [
+    "The Rashtrakutas of the Deccan were rising at the same time. Their records, written more than a century later, claim that at Ujjain their king [[person:dantidurga|Dantidurga]] made the king of the Gurjaras serve as his doorkeeper. Many historians think this means that Dantidurga humbled Nagabhata in a raid, and that the claim plays on the family's name, pratihara, which means doorkeeper.",
+    "A grant of 756 from Hansot, near Bharuch, names an overlord called Nagavaloka. Many historians identify him with Nagabhata; if they are right, he recovered and his power reached the Gujarat coast. The Gwalior poem says he was followed by his brother's sons, Kakustha and then Devaraja. Devaraja's son was [[person:vatsaraja|Vatsaraja]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His line came to overshadow the other Pratihara families. A century after him his descendants ruled the north from Kannauj and still counted him as the first of their kings. Read about [[dynasty:pratiharas|the Gurjara-Pratiharas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record is thin: the Gwalior praise-poem of his descendant's reign, a line in al-Baladhuri about the raid on Ujjain, the boasts of Rashtrakuta records, and perhaps the Hansot grant of 756. None of his own inscriptions is known."
+  },
+  {
+   "label": "debated",
+   "text": "Where the family began, at Ujjain in Malwa or at Jalor in Rajasthan; whether Nagavaloka of the Hansot grant was Nagabhata; and his dates, which are worked out backwards from his successors."
+  },
+  {
+   "label": "tradition",
+   "text": "The family's descent from Lakshmana, the doorkeeper of Rama, is the family's own story, not history."
+  }
+ ],
+ "related": [
+  "vatsaraja",
+  "mihira-bhoja",
+  "dantidurga"
+ ],
+ "sources": [
+  {
+   "title": "Nagabhata I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nagabhata_I"
+  },
+  {
+   "title": "B. N. Puri, The History of the Gurjara-Pratihāras (Hind Kitabs, 1957)",
+   "url": "https://openlibrary.org/search?q=The+History+of+the+Gurjara-Pratiharas+Puri",
+   "unverified": true
+  },
+  {
+   "title": "André Wink, Al-Hind: The Making of the Indo-Islamic World, volume 1 (Brill, 1990)",
+   "url": "https://openlibrary.org/search?q=Al-Hind+Making+of+the+Indo-Islamic+World+Wink",
+   "unverified": true
+  }
+ ]
+}

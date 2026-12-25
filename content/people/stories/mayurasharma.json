@@ -1,0 +1,83 @@
+{
+ "id": "mayurasharma",
+ "name": "Mayurasharma",
+ "names": {
+  "hi": "मयूरशर्मा",
+  "kn": "ಮಯೂರಶರ್ಮ",
+  "ta": "மயூரசர்மன்",
+  "te": "మయూరశర్మ",
+  "ml": "മയൂരശർമൻ"
+ },
+ "tagline": "Brahmin student who, his family's inscription says, took up the sword after an insult at Kanchi and founded the Kadamba kingdom of Banavasi",
+ "life": "ruled c. 345–365",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "banavasi",
+  "kanchipuram"
+ ],
+ "summary": "Mayurasharma founded the Kadamba kingdom at Banavasi in the mid-fourth century, one of the first states rooted in the Kannada country. His story is told in the Talagunda pillar inscription, set up by his descendants about a century later. It tells of a Brahmin scholar who was insulted at the Pallava capital, Kanchi, swore to become a warrior and won a kingdom. Beyond that inscription, very little about him is certain.",
+ "story": [
+  {
+   "heading": "A family of scholars",
+   "when": "c. 345",
+   "text": [
+    "The Talagunda inscription says that his family were Brahmins devoted to the Vedas, and that a kadamba tree grew beside their house; they tended it, and took their name from it. Mayurasharma, whose name means peacock, went with his teacher Virasharma to Kanchi, the capital of the [[dynasty:pallavas|Pallavas]], to finish his studies."
+   ]
+  },
+  {
+   "heading": "The insult and the sword",
+   "when": "c. 345–365",
+   "text": [
+    "There, the inscription says, a fierce quarrel with a Pallava horseman left him angry and ashamed. He decided that a Brahmin's learning counted for little without power, and took up the sword \"to conquer the world\". He beat the Pallava frontier guards and held out in the forest near a place the poem calls Shriparvata, taking tribute from the kings around. The Pallavas could not defeat him, so they made him a chief and gave him land reaching inland from the western sea.",
+    "Banavasi had been the seat of the Chutus, one of the families that rose [[event:end-of-the-satavahanas|after the Satavahanas]]. The Kadambas took it over. Mayurasharma's descendants changed the ending of the family name from sharma, used by Brahmins, to varma, used by warriors."
+   ]
+  },
+  {
+   "heading": "What else is told",
+   "text": [
+    "A worn inscription on a rock at Chandravalli, near Chitradurga, has been read as his, listing victories over many peoples, but its reading and date are disputed. Kadamba records written centuries later give him a birth from the god Shiva and say that he brought Brahmins from Ahichchhatra in the north. These are family legends. Some historians link his rise to the blow the Pallavas suffered during [[event:samudragupta-campaigns|Samudragupta's march into the south]], but no record connects the two."
+   ]
+  }
+ ],
+ "legacy": [
+  "The family he founded set up the Halmidi inscription, the oldest long text in Kannada. His story was retold in Devudu Narasimha Shastri's novel Mayura and in a popular Kannada film of 1975, and Karnataka holds a Kadamba festival at Banavasi."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Talagunda pillar inscription, a Sanskrit poem set up under his descendant Shantivarma about a century after his time. It is a family's own account of its founder."
+  },
+  {
+   "label": "tradition",
+   "text": "His divine birth and the Brahmins brought from the north come from much later Kadamba records."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, whether the Chandravalli inscription is his, and whether Samudragupta's campaign helped his rise."
+  }
+ ],
+ "related": [
+  "kakusthavarma",
+  "samudragupta",
+  "vishnugopa-of-kanchi"
+ ],
+ "sources": [
+  {
+   "title": "George M. Moraes, The Kadamba Kula: A History of Ancient and Mediaeval Karnataka (B. X. Furtado, 1931)",
+   "url": "https://openlibrary.org/search?q=The+Kadamba+Kula+Moraes",
+   "unverified": true
+  },
+  {
+   "title": "Kadamba dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Kadamba-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Mayurasharma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mayurasharma",
+   "unverified": true
+  }
+ ]
+}

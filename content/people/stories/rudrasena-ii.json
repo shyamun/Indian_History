@@ -1,0 +1,73 @@
+{
+ "id": "rudrasena-ii",
+ "name": "Rudrasena II",
+ "names": {
+  "hi": "रुद्रसेन द्वितीय",
+  "kn": "ರುದ್ರಸೇನ II",
+  "ta": "இரண்டாம் ருத்ரசேனன்",
+  "te": "రెండవ రుద్రసేనుడు",
+  "ml": "രണ്ടാം രുദ്രസേനൻ"
+ },
+ "tagline": "Vakataka king whose marriage to a daughter of Chandragupta II tied the Deccan to the Gupta court",
+ "life": "died c. 390",
+ "regions": [
+  "central",
+  "deccan"
+ ],
+ "places": [
+  "nagpur"
+ ],
+ "summary": "Rudrasena II ruled the main branch of the Vakatakas in Vidarbha for only about five years, until around 390. He is remembered mainly for his marriage to Prabhavatigupta, daughter of the Gupta king Chandragupta II. After his early death she governed for their young sons. Almost everything we know about him comes from her records and those of his sons.",
+ "story": [
+  {
+   "heading": "A Gupta marriage",
+   "when": "c. 380–385",
+   "text": [
+    "He was the son of Prithvisena I and a great-great-grandson of [[person:pravarasena-i|Pravarasena I]]. His bride was [[person:prabhavatigupta|Prabhavatigupta]], daughter of [[person:chandragupta-ii|Chandragupta II]]. Many historians think the Gupta king wanted a friend on his southern flank while he fought the Western Satraps, though no source says so directly; read [[event:chandragupta-ii-and-the-satraps|the Gupta conquest of the west]].",
+    "The family's records say that Rudrasena owed his fortune to Chakrapani, a name of Vishnu, while his forefathers had worshipped Shiva. Some historians see his wife's Gupta family behind the change."
+   ]
+  },
+  {
+   "heading": "A short reign",
+   "when": "c. 385–390",
+   "text": [
+    "He died around 390, leaving young sons, Divakarasena, Damodarasena and Pravarasena. His seat was probably Nandivardhana, near Ramtek by Nagpur, from where his widow later issued grants. Prabhavatigupta ruled in their name for at least thirteen years, and her grants give her father's Gupta family tree instead of his. One son reigned later as [[person:pravarasena-ii|Pravarasena II]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His marriage bound the Vakatakas to the Guptas for a generation, and his widow's regency is one of the best-recorded reigns of a queen in early India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates of his widow and of his son Pravarasena II, which name him. None of his own records is known, and the record is very thin."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign, and why the Guptas sought the marriage."
+  }
+ ],
+ "related": [
+  "prabhavatigupta",
+  "chandragupta-ii",
+  "pravarasena-ii"
+ ],
+ "sources": [
+  {
+   "title": "Hans T. Bakker, The Vākāṭakas: An Essay in Hindu Iconology (Egbert Forsten, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Vakatakas+An+Essay+in+Hindu+Iconology+Bakker",
+   "unverified": true
+  },
+  {
+   "title": "Vakataka dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vakataka_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar and A. S. Altekar (eds.), The Vakataka-Gupta Age (1946)",
+   "url": "https://openlibrary.org/search?q=The+Vakataka-Gupta+Age+Majumdar+Altekar",
+   "unverified": true
+  }
+ ]
+}

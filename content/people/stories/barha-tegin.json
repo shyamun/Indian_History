@@ -1,0 +1,77 @@
+{
+ "id": "barha-tegin",
+ "name": "Barha Tegin",
+ "names": {
+  "hi": "बरहा तेगिन",
+  "kn": "ಬರ್ಹಾ ತೆಗಿನ್",
+  "ta": "பர்ஹா தெகின்",
+  "te": "బర్హా తెగిన్",
+  "ml": "ബർഹ തെഗിൻ"
+ },
+ "tagline": "First king of the Turk Shahis of Kabul, known almost only from a legend that al-Biruni wrote down",
+ "life": "ruled from c. 665",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "kabul"
+ ],
+ "summary": "Barha Tegin is the name tradition gives to the first of the Turk Shahis, the Turkish kings who ruled Kabul and Gandhara from about 665. Almost all we know of him comes from a story that the scholar [[person:al-biruni|al-Biruni]] heard more than 350 years later. It tells how he hid in a cave and came out as a king sent by fate. His family held the passes into India for about a century and a half.",
+ "story": [
+  {
+   "heading": "A king from a cave",
+   "when": "c. 665",
+   "text": [
+    "Writing around 1030, al-Biruni said that the kings of Kabul had once been Turks, said to be of Tibetan origin. The first of them, Barhatakin, came into the country and went into a cave at Kabul that could be entered only by creeping on hands and knees. After some days he crept out in front of the people, who looked on him as a newborn wonder. He wore Turkish dress: a short tunic open in front, a high hat, boots and weapons. People honoured him as one born to rule, and he brought the land under his power as Shahiya, king, of Kabul.",
+    "Al-Biruni had been told that the family tree of these kings was written on silk and kept in the fort of Nagarkot, in the hills of today's Himachal Pradesh. He wanted to see it but could not. So even he had only stories, not a list of kings."
+   ]
+  },
+  {
+   "heading": "The new kingdom",
+   "when": "c. 665–700",
+   "text": [
+    "Other sources show the setting, though none names Barha Tegin for certain. Coins and Chinese records of the Tang court show Turkish rulers south of the Hindu Kush, in lands where [[dynasty:hunas|Huna]] kings had ruled before; Tegin is a Turkish title for a prince. Arab histories say that an army from Sistan took Kabul in the 660s and was soon driven out again by the king of Kabul. Many historians think the Turk Shahis took power in this unsettled time, which is why their rise is usually put at about 665.",
+    "His successors were Buddhists and friends of Tang China. For about 150 years they held off the Arab governors of Sistan, by war or by tribute, until the last of them, [[person:lagaturman|Lagaturman]], lost his throne to his own minister."
+   ]
+  }
+ ],
+ "legacy": [
+  "His legend, of a king who comes up out of the earth, is how the Turk Shahis were remembered in the lands they ruled, and it is the only reason his name survives."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "His name and his story come from a single passage of al-Biruni, written around 1030, more than three centuries after his time, from what al-Biruni was told."
+  },
+  {
+   "label": "evidence",
+   "text": "Coins, Chinese court records and Arab histories show Turkish kings at Kabul and in Gandhara from the later seventh century, but they do not confirm the details of the legend."
+  },
+  {
+   "label": "debated",
+   "text": "The date of the founding, where the family came from, and whether Barha Tegin was a real king or a name given to the founder in legend."
+  }
+ ],
+ "related": [
+  "lagaturman",
+  "kallar",
+  "al-biruni"
+ ],
+ "sources": [
+  {
+   "title": "Alberuni's India, translated by Edward C. Sachau (Kegan Paul, 1888), chapter on the kings of Kabul",
+   "url": "https://openlibrary.org/search?q=Alberuni%27s+India+Sachau",
+   "unverified": true
+  },
+  {
+   "title": "Turk Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Turk_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Śāhis (Quaid-i-Azam University, 1979)",
+   "url": "https://openlibrary.org/search?q=The+Last+Two+Dynasties+of+the+Sahis+Abdur+Rehman",
+   "unverified": true
+  }
+ ]
+}

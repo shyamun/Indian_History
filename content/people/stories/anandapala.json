@@ -1,0 +1,87 @@
+{
+ "id": "anandapala",
+ "name": "Anandapala",
+ "names": {
+  "hi": "आनंदपाल",
+  "kn": "ಆನಂದಪಾಲ",
+  "ta": "ஆனந்தபாலன்",
+  "te": "ఆనందపాలుడు",
+  "ml": "ആനന്ദപാലൻ"
+ },
+ "tagline": "Hindu Shahi king, son of Jayapala, who fought Mahmud of Ghazni and was beaten twice",
+ "life": "died c. 1010",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hund",
+  "multan"
+ ],
+ "summary": "Anandapala took the throne of the [[dynasty:shahis|Hindu Shahis]] in 1001 or 1002, after his father [[person:jayapala|Jayapala]] was defeated by [[person:mahmud-of-ghazni|Mahmud of Ghazni]] and ended his life. He tried to block Mahmud's march to Multan in 1006 and fought him again in 1008, and lost both times. Al-Biruni, a scholar at Mahmud's court, preserved a letter in which he offered Mahmud help against other enemies.",
+ "story": [
+  {
+   "heading": "A king after a defeat",
+   "when": "1001–1006",
+   "text": [
+    "Anandapala inherited a kingdom that had lost its army and much of its prestige in the battle near Peshawar in 1001. In 1006 Mahmud set out against Multan, whose ruler he counted a heretic. Anandapala refused to let the Ghaznavid army cross his land and was defeated; Multan submitted. Read the story of [[event:mahmud-of-ghazni-raids|Mahmud's raids]]."
+   ]
+  },
+  {
+   "heading": "The battle of 1008",
+   "when": "1008",
+   "text": [
+    "In 1008 Anandapala gathered a large army and met Mahmud again in the borderlands near the Indus. The Persian historian Firishta, writing six centuries later, says that the kings of Ujjain, Gwalior, Kalinjar, Kannauj, Delhi and Ajmer sent troops to help him. Earlier sources do not mention this league, and many historians doubt it. Mahmud won, and soon after plundered the temple treasures of Nagarkot (Kangra)."
+   ]
+  },
+  {
+   "heading": "A letter and an end",
+   "when": "c. 1006–1010",
+   "text": [
+    "Al-Biruni writes that Anandapala's enmity towards the Muslims grew after his son was taken prisoner. Yet he also preserves a letter in which Anandapala, hearing that Turks had invaded Mahmud's lands, offered to come to his help with 5,000 horsemen, 10,000 foot soldiers and 100 elephants: he had been beaten by Mahmud and did not want to see him beaten by anyone else. Later in his reign he seems to have made peace and paid tribute. His death is not recorded; historians place it around 1010. His son [[person:trilochanapala|Trilochanapala]] followed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He held what was left of the Shahi kingdom together for about a decade after his father's fall, but could not stop Mahmud's armies from passing into the Punjab."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Al-Utbi's history of Mahmud, written within twenty years, and al-Biruni's book on India, which keeps his letter."
+  },
+  {
+   "label": "tradition",
+   "text": "Firishta's much later history, which adds the league of Indian kings in 1008."
+  },
+  {
+   "label": "debated",
+   "text": "Whether other kings really sent him troops, where his capital was after 1001, and when he died."
+  }
+ ],
+ "related": [
+  "jayapala",
+  "trilochanapala",
+  "mahmud-of-ghazni"
+ ],
+ "sources": [
+  {
+   "title": "H. M. Elliot and J. Dowson, The History of India as Told by Its Own Historians, vol. II (1869), Note A: The Hindu kings of Kabul",
+   "url": "https://www.jatland.com/home/The_history_of_India_:_as_told_by_its_own_historians._Volume_II/Note_A.%E2%80%94_The_Hindu_kings_of_Kabul"
+  },
+  {
+   "title": "C. E. Bosworth, The Ghaznavids (Edinburgh University Press, 1963)",
+   "url": "https://openlibrary.org/search?q=The+Ghaznavids+Bosworth",
+   "unverified": true
+  },
+  {
+   "title": "Hindu Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindu_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Sahis (PhD thesis, Australian National University, 1976)",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/11229/1/Rehman_A_1976.pdf",
+   "unverified": true
+  }
+ ]
+}

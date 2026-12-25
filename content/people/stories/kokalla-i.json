@@ -1,0 +1,75 @@
+{
+ "id": "kokalla-i",
+ "name": "Kokalla I",
+ "names": {
+  "hi": "कोक्कल प्रथम",
+  "kn": "ಒಂದನೆಯ ಕೊಕ್ಕಲ",
+  "ta": "முதலாம் கோக்கல்லன்",
+  "te": "మొదటి కొక్కలుడు",
+  "ml": "കൊക്കല്ലൻ ഒന്നാമൻ"
+ },
+ "tagline": "Early king of the Kalachuris of Tripuri, remembered as a protector of greater kings to the north and south",
+ "life": "ruled c. 850–890",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur"
+ ],
+ "summary": "Kokalla I ruled the Chedi country around Tripuri, near today's Jabalpur, in the second half of the ninth century. No inscription of his own survives; his descendants' records remember him as a king who kept greater kings on their thrones. He married a Chandela princess, and his daughter became the chief queen of the Rashtrakuta king Krishna II, which tied the Kalachuris to the Deccan for a century.",
+ "story": [
+  {
+   "heading": "Pillars of fame",
+   "when": "c. 850–890",
+   "text": [
+    "He was probably the son of Lakshmanaraja I, the first Kalachuri king of Tripuri known from a dated record, of 841–42. Kokalla is known only from later records of his family: a stone inscription at Bilhari, and copper plates issued in 1042 by his descendant [[person:lakshmi-karna|Lakshmi-Karna]]. The Bilhari inscription says he set up two pillars of his fame, Krishnaraja in the south and Bhojadeva in the north. Karna's plates say that his hand gave freedom from fear to Bhoja, to Vallabharaja and to Shri-Harsha, lord of Chitrakuta.",
+    "V. V. Mirashi, who edited the Kalachuri inscriptions, read these lines as meaning that Kokalla helped these kings to hold their thrones. Vallabharaja is the Rashtrakuta [[person:krishna-ii|Krishna II]]. Bhoja is usually taken to be the Pratihara emperor [[person:mihira-bhoja|Mihira Bhoja]], though some scholars think of a later Bhoja; Harsha may be the Chandela king of that name or a prince of another family."
+   ]
+  },
+  {
+   "heading": "A family of marriages",
+   "when": "c. 870–890",
+   "text": [
+    "Kokalla married Nattadevi, a Chandela princess. Rashtrakuta copper plates say that his daughter married Krishna II, became his chief queen and bore him a son, Jagattunga. When Krishna fought the Eastern Chalukya king Vijayaditya III in the 880s, the Kalachuris were drawn in: Kokalla's son Shankaragana, also called Sankila, fought on Krishna's side, and another son, Arjuna, later helped Jagattunga with an army. Shankaragana became king after Kokalla. Later Kalachuri kings went on marrying into the Rashtrakuta house, as [[person:yuvarajadeva-i|Yuvarajadeva I]] did."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began the habit of marriage alliances that made the Kalachuris of Tripuri kin to the great houses of the Deccan and the north."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Later Kalachuri records, chiefly the Bilhari inscription and Karna's Banaras plates of 1042, and Rashtrakuta plates that name his daughter. His dates are worked out from these; the record is thin."
+  },
+  {
+   "label": "debated",
+   "text": "What his 'pillars of fame' meant in practice, and which Bhoja and which Harsha the records mean."
+  }
+ ],
+ "related": [
+  "krishna-ii",
+  "mihira-bhoja",
+  "yuvarajadeva-i"
+ ],
+ "sources": [
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Kokalla I (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri6.html"
+  },
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Kokalla I and his sons (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri7.html"
+  },
+  {
+   "title": "V. V. Mirashi, Inscriptions of the Kalachuri-Chedi Era (Corpus Inscriptionum Indicarum IV, 1955)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Kalachuri-Chedi+Era+Mirashi",
+   "unverified": true
+  },
+  {
+   "title": "Kalachuris of Tripuri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalachuris_of_Tripuri",
+   "unverified": true
+  }
+ ]
+}

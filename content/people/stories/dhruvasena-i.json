@@ -1,0 +1,80 @@
+{
+ "id": "dhruvasena-i",
+ "name": "Dhruvasena I",
+ "names": {
+  "hi": "ध्रुवसेन प्रथम",
+  "kn": "ಒಂದನೆಯ ಧ್ರುವಸೇನ",
+  "ta": "முதலாம் துருவசேனன்",
+  "te": "మొదటి ధ్రువసేనుడు",
+  "ml": "ധ്രുവസേനൻ ഒന്നാമൻ"
+ },
+ "tagline": "Maitraka king of Valabhi in the early 500s, son of the founder Bhatarka, who gave land to Brahmins and to a Buddhist monastery",
+ "life": "r. c. 519–549",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "valabhi"
+ ],
+ "summary": "Dhruvasena I was a son of Bhatarka, the general who founded the Maitraka house, and the third of the brothers to rule at Valabhi. His copper-plate grants show a maharaja who still used the titles of a great vassal and officer. He gave land to Brahmins and to a Buddhist monastery founded by his niece Dudda. A Jain tradition links a king Dhruvasena with the first public reading of a holy text.",
+ "story": [
+  {
+   "heading": "The third brother",
+   "when": "c. 519–549",
+   "text": [
+    "His father [[person:bhatarka|Bhatarka]] had been a senapati, a commander. His elder brothers ruled before him: Dharasena I as senapati and Dronasimha as the first maharaja. Dhruvasena ruled for about thirty years. A good number of his grants survive, dated in the Gupta era, which later in Gujarat was called the Valabhi era.",
+    "The grants call him maharaja, but also give him titles of a great vassal and high officer. Historians read this as a sign that the family still acknowledged an overlord, probably the fading [[dynasty:guptas|Guptas]], even while it ruled Saurashtra on its own."
+   ]
+  },
+  {
+   "heading": "Gifts to Brahmins and monks",
+   "when": "c. 519–549",
+   "text": [
+    "Like later kings of the [[dynasty:maitrakas-of-valabhi|Maitraka]] house, he gave villages to Brahmins and to Buddhists alike. One of his grants supports the Dudda vihara, a monastery at Valabhi founded by his niece Dudda. It became one of the best known of the city's many monasteries, which [[person:xuanzang|Xuanzang]] counted a century later."
+   ]
+  },
+  {
+   "heading": "A Jain memory",
+   "text": [
+    "Jain tradition, recorded in commentaries on the Kalpa Sutra, says that this text was first read aloud in public before King Dhruvasena of Anandapura, to console him after the death of his son. Anandapura is usually identified with Vadnagar in north Gujarat. Many writers take this king to be Dhruvasena I, but the commentators themselves gave different dates, and which Dhruvasena is meant is not settled."
+   ]
+  }
+ ],
+ "legacy": [
+  "His grants are among the earliest and fullest records of the Maitraka kingdom, and they show the pattern of royal gifts to both Brahmins and Buddhist monasteries that made Valabhi a city of learning."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His copper-plate grants, which give his titles, his family and his gifts."
+  },
+  {
+   "label": "tradition",
+   "text": "The Jain story of the reading of the Kalpa Sutra before a king Dhruvasena of Anandapura."
+  },
+  {
+   "label": "debated",
+   "text": "Whom he acknowledged as overlord, and whether the Jain story is about him."
+  }
+ ],
+ "related": [
+  "bhatarka",
+  "shiladitya-i",
+  "dhruvasena-ii"
+ ],
+ "sources": [
+  {
+   "title": "Hermann Jacobi (trans.), Jaina Sutras, part 1 (Sacred Books of the East 22, 1884): note on the reading of the Kalpa Sutra before Dhruvasena",
+   "url": "https://jainqq.org/pagetext/Jaina_Sutras_01_Acharang_Sutra_and_Kalpa_Sutra/011059/335"
+  },
+  {
+   "title": "The Maitrakas: The Learned Rulers of Saurashtra (Live History India)",
+   "url": "https://www.livehistoryindia.com/story/people/the-maitrakas"
+  },
+  {
+   "title": "Krishnakumari J. Virji, Ancient History of Saurashtra (1955)",
+   "url": "https://openlibrary.org/search?q=Ancient+History+of+Saurashtra+Virji",
+   "unverified": true
+  }
+ ]
+}

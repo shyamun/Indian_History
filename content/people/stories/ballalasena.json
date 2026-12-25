@@ -1,0 +1,74 @@
+{
+ "id": "ballalasena",
+ "name": "Ballalasena",
+ "names": {
+  "hi": "बल्लालसेन",
+  "kn": "ಬಲ್ಲಾಳಸೇನ",
+  "ta": "வல்லாளசேனன்",
+  "te": "బల్లాలసేనుడు",
+  "ml": "ബല്ലാലസേനൻ"
+ },
+ "tagline": "Scholar-king of the Sena dynasty who wrote books on gifts and omens, and whom later tradition credits with Bengal's kulin ranks",
+ "life": "r. c. 1160–1179",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "krishnanagar"
+ ],
+ "summary": "Ballalasena, son of [[person:vijayasena|Vijayasena]], ruled Bengal for about eighteen years. He is remembered less for wars than for learning: he wrote a Sanskrit book on religious gifts, the Danasagara, and began another on omens, the Adbhutasagara. Later Bengali family histories credit him with creating the kulin system of ranks among Brahmins and other castes, but no record from his own time mentions it.",
+ "story": [
+  {
+   "heading": "King and scholar",
+   "when": "c. 1160–1179",
+   "text": [
+    "He came to the throne of the [[dynasty:palas-and-senas|Senas]] around 1160. Only two short records of his reign have been found, the Naihati copper plate and an inscription on an image at Sanokhar, and neither boasts of a victory. The Adbhutasagara says that he conquered Mithila while his father was alive and fought a king of Gauda, usually identified with the Pala ruler Govindapala, whose hold on Magadha ended around this time.",
+    "He married Ramadevi, a Chalukya princess, a sign that the Senas kept ties with the Deccan from which their ancestors had come. Like his father he worshipped Shiva. He finished the Danasagara in 1168 and began the Adbhutasagara the next year. In old age, the Adbhutasagara says, he handed the government to his son [[person:lakshmanasena|Lakshmanasena]] and went with his queen to live on the bank of the Ganga near Triveni, leaving the book for his son to finish."
+   ]
+  },
+  {
+   "heading": "The kulin story",
+   "when": "later tradition",
+   "text": [
+    "Genealogy books called kulagranthas, written five or six centuries later, say that Ballalasena graded Bengal's Brahmin and Kayastha families by merit and named the best kulin. The system later led to rigid marriage rules and, in the nineteenth century, to kulin men taking many wives. Historians point out that these books contradict each other and that no Sena inscription mentions kulinism. Its defenders may have tied it to a famous king to give it weight. A mound near Nabadwip in Nadia, called Ballal Dhipi, also carries his name by local tradition."
+   ]
+  }
+ ],
+ "legacy": [
+  "His books are among the few works of Sanskrit learning that can be firmly dated to a Bengal king, and his name is still attached, rightly or not, to the old caste ranks of Bengal."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Two short inscriptions and his own books, which give the dates 1168 and 1169."
+  },
+  {
+   "label": "tradition",
+   "text": "The kulin reforms come from genealogy books written five or six centuries after him."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he had anything to do with kulinism, and whether he really conquered Mithila."
+  }
+ ],
+ "related": [
+  "vijayasena",
+  "lakshmanasena"
+ ],
+ "sources": [
+  {
+   "title": "Vallalasena (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Vallalasena"
+  },
+  {
+   "title": "Sena Dynasty (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  }
+ ]
+}

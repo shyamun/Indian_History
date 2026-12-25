@@ -1,0 +1,86 @@
+{
+ "id": "trilochanapala",
+ "name": "Trilochanapala",
+ "names": {
+  "hi": "त्रिलोचनपाल",
+  "kn": "ತ್ರಿಲೋಚನಪಾಲ",
+  "ta": "திரிலோசனபாலன்",
+  "te": "త్రిలోచనపాలుడు",
+  "ml": "ത്രിലോചനപാലൻ"
+ },
+ "tagline": "Last fighting king of the Hindu Shahis, who resisted Mahmud of Ghazni from one fort to the next until he was killed",
+ "life": "died c. 1021",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore"
+ ],
+ "summary": "Trilochanapala, son of [[person:anandapala|Anandapala]], ruled what was left of the [[dynasty:shahis|Hindu Shahi]] kingdom in the Salt Range and the Punjab from about 1010. Driven from his fortress of Nandana, he fought on with help from Kashmir and then from the hills further east. Al-Biruni records that he was killed in 1021 or 1022, and with him the Shahi kingdom, in effect, came to an end.",
+ "story": [
+  {
+   "heading": "Nandana and the Kashmiri army",
+   "when": "1013–1015",
+   "text": [
+    "Trilochanapala tried to hold the Salt Range, the hills between the Indus and the Jhelum. In 1013–14 [[person:mahmud-of-ghazni|Mahmud of Ghazni]] took Nandana, the Shahis' fortress there. The Kashmiri chronicler [[person:kalhana|Kalhana]] tells how a Kashmiri army under the general Tunga came to help Trilochanapala and was defeated by 'Hammira', his name for Mahmud. Kalhana, who admired the Shahis, mourns their fall."
+   ]
+  },
+  {
+   "heading": "Fighting on in the east",
+   "when": "1015–1021",
+   "text": [
+    "Pushed out of the west, Trilochanapala carried on from the foothills further east. Ghaznavid historians tell of a battle in 1019, during Mahmud's raid towards Kannauj, at a river they call the Rahib, where his forces were beaten again. Some historians think he then sought the help of the Chandela king Vidyadhara. Al-Biruni gives his death in the Islamic year 412, that is 1021 or 1022; one later account says he was killed by his own soldiers, but this is not certain. Read the story of [[event:mahmud-of-ghazni-raids|Mahmud's raids]]."
+   ]
+  },
+  {
+   "heading": "The end of the line",
+   "when": "1021–1026",
+   "text": [
+    "Al-Biruni also writes that Trilochanapala, unlike his father, was well disposed towards the Muslims. His son Bhimapala, the last of the line, died around 1026. By then the Punjab was a Ghaznavid province, with Lahore as its main city."
+   ]
+  }
+ ],
+ "legacy": [
+  "His long retreat marks the end of the kingdom that had guarded the passes for two centuries; after him the Punjab was ruled from Ghazni."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Al-Utbi's history of Mahmud, al-Biruni's book on India, and Kalhana's chronicle of Kashmir."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Persian and Arabic historians, who add details such as how he died."
+  },
+  {
+   "label": "debated",
+   "text": "Where the battle of 1019 was fought, whether the Chandelas helped him, and the manner of his death."
+  }
+ ],
+ "related": [
+  "anandapala",
+  "jayapala",
+  "mahmud-of-ghazni"
+ ],
+ "sources": [
+  {
+   "title": "H. M. Elliot and J. Dowson, The History of India as Told by Its Own Historians, vol. II (1869), Note A: The Hindu kings of Kabul",
+   "url": "https://www.jatland.com/home/The_history_of_India_:_as_told_by_its_own_historians._Volume_II/Note_A.%E2%80%94_The_Hindu_kings_of_Kabul"
+  },
+  {
+   "title": "C. E. Bosworth, The Ghaznavids (Edinburgh University Press, 1963)",
+   "url": "https://openlibrary.org/search?q=The+Ghaznavids+Bosworth",
+   "unverified": true
+  },
+  {
+   "title": "Hindu Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindu_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Sahis (PhD thesis, Australian National University, 1976)",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/11229/1/Rehman_A_1976.pdf",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "gangeyadeva",
+ "name": "Gangeyadeva",
+ "names": {
+  "hi": "गांगेयदेव",
+  "kn": "ಗಾಂಗೇಯದೇವ",
+  "ta": "காங்கேயதேவன்",
+  "te": "గాంగేయదేవుడు",
+  "ml": "ഗാംഗേയദേവൻ"
+ },
+ "tagline": "Kalachuri king who carried his rule to Prayag and Varanasi and struck gold coins of the goddess Lakshmi",
+ "life": "died 1041",
+ "regions": [
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "jabalpur",
+  "prayagraj"
+ ],
+ "summary": "Gangeyadeva made the Kalachuris of Tripuri a power in the Ganga valley. Breaking free of the Chandelas, he held Prayag and for a time Varanasi, took the title Vikramaditya, and fought the Paramaras, the Chalukyas and the kings of Odisha. His gold, silver and copper coins with the seated goddess Lakshmi became a model across north India. He died at Prayag in 1041.",
+ "story": [
+  {
+   "heading": "Between strong neighbours",
+   "when": "c. 1015–1027",
+   "text": [
+    "He was the son of Kokalla II and came to power under the shadow of the Chandelas of Bundelkhand. Records of the Chalukya king Jayasimha II say that an alliance of Gangeya, [[person:bhoja|Bhoja]] of Malwa and the Chola [[person:rajendra-i|Rajendra I]] was beaten on the Godavari. Bhoja later turned on Gangeya: Paramara inscriptions, and the opening verse of a play written later at the Paramara court, celebrate 'the defeat of Gangeya'.",
+    "A Kalachuri inscription at Rewa says that he defeated the king of Utkala and set up his own arm as a pillar of victory on the shore of the eastern sea, and that the king of South Kosala, probably the Somavamshi [[person:yayati-ii|Yayati II]], was also beaten."
+   ]
+  },
+  {
+   "heading": "Prayag and Varanasi",
+   "when": "c. 1027–1041",
+   "text": [
+    "After about 1027 he pushed into the Doab and made Prayag his second home. The scholar al-Biruni, writing around 1030, names him as ruler of Dahala, with its capital at Tiauri, that is Tripuri. The Ghaznavid historian Baihaqi says that in 1033 Ahmad Niyaltigin, governor of Punjab, raided Varanasi, a city of 'Gang', plundered it from morning to midday and left in haste. By 1037 Gangeya's records call him Maharajadhiraja and Parameshvara, titles of an emperor, and his grandson's grants say he took the title Vikramaditya. His son Karna led an army into Magadha against the Pala king.",
+    "He died at Prayag in January 1041; his family's records say that a hundred of his wives died on his pyre. A year later his son [[person:lakshmi-karna|Lakshmi-Karna]] performed his first death rite there and gave land to Brahmins in his memory."
+   ]
+  }
+ ],
+ "legacy": [
+  "His coins, with the goddess Lakshmi seated cross-legged on one side and his name on the other, were trusted so widely that later kings copied the design, among them [[person:muhammad-of-ghor|Muhammad of Ghor]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Kalachuri inscriptions such as the Piawan rock inscription of 1037–38 and Karna's Banaras plates, his coins, the records of his enemies, and the Persian works of al-Biruni and Baihaqi."
+  },
+  {
+   "label": "debated",
+   "text": "How far his claimed conquests were real, such as raids as far as the Kangra valley, and how long he held Varanasi."
+  }
+ ],
+ "related": [
+  "lakshmi-karna",
+  "bhoja",
+  "rajendra-i"
+ ],
+ "sources": [
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Gangeyadeva's wars (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri25.html"
+  },
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Gangeyadeva in the Ganga valley (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri26.html"
+  },
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Gangeyadeva's death and coins (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri27.html"
+  },
+  {
+   "title": "V. V. Mirashi, Inscriptions of the Kalachuri-Chedi Era (Corpus Inscriptionum Indicarum IV, 1955)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Kalachuri-Chedi+Era+Mirashi",
+   "unverified": true
+  }
+ ]
+}

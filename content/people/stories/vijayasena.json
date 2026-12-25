@@ -1,0 +1,71 @@
+{
+ "id": "vijayasena",
+ "name": "Vijayasena",
+ "names": {
+  "hi": "विजयसेन",
+  "kn": "ವಿಜಯಸೇನ",
+  "ta": "விஜயசேனன்",
+  "te": "విజయసేనుడు",
+  "ml": "വിജയസേനൻ"
+ },
+ "tagline": "Sena king of Karnata descent who pushed out the last Palas and made Bengal one kingdom under his family",
+ "life": "r. c. 1097–1160",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "dhaka"
+ ],
+ "summary": "Vijayasena turned the Senas, a family whose ancestors had come to Bengal from Karnata in the Deccan, from local lords in western Bengal into rulers of all Bengal. Over a reign of about sixty years he pushed out the Pala king Madanapala, ended the rule of the Varmans in the south-east and fought kings of Mithila, Kamarupa and Kalinga. His great inscription at Deopara praises his victories and a temple he built.",
+ "story": [
+  {
+   "heading": "A lord in Radha",
+   "when": "c. 1097–1120s",
+   "text": [
+    "His father Hemantasena held a small domain in Radha, western Bengal, under the [[dynasty:palas-and-senas|Palas]]. Vijayasena may be the Vijayaraja of Nidravali named among the lords who helped [[person:ramapala|Ramapala]] win back north Bengal. He married Vilasadevi, a princess of the Sura family of Radha, and the marriage helped him build his power there. He was also a friend of the Odisha king [[person:anantavarman-chodaganga|Anantavarman Chodaganga]], a later text says."
+   ]
+  },
+  {
+   "heading": "Master of Bengal",
+   "when": "c. 1120s–1160",
+   "text": [
+    "As the Palas weakened he took more and more. He drove the Varmans out of Vanga, in the south-east, and a copper plate of his was issued from Vikramapura, their old seat near today's Dhaka. He forced the Pala king Madanapala out of north Bengal, probably after 1152. The Deopara inscription also claims victories over Nanya, the king of Mithila, over the king of Kamarupa and others, and says his fleet sailed up the Ganga.",
+    "He was a devotee of Shiva. The Deopara inscription, written by the poet Umapatidhara, says that he built a great temple of Pradyumneshvara, near today's Rajshahi. His son [[person:ballalasena|Ballalasena]] succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made Bengal, for the first time in a century, a single kingdom under a single house, which his son and grandson ruled until the Turkish conquest."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Deopara inscription and the Barrackpur copper plate. Like all royal praise-poems, Deopara may make some victories larger than they were."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he is the Vijayaraja of Ramapala's allies, and the exact years of his conquests."
+  }
+ ],
+ "related": [
+  "ramapala",
+  "ballalasena",
+  "anantavarman-chodaganga"
+ ],
+ "sources": [
+  {
+   "title": "Vijayasena (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Vijayasena"
+  },
+  {
+   "title": "Sena Dynasty (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "chavundaraya",
+ "name": "Chavundaraya",
+ "names": {
+  "hi": "चावुंडराय",
+  "kn": "ಚಾವುಂಡರಾಯ",
+  "ta": "சாவுண்டராயர்",
+  "te": "చావుండరాయుడు",
+  "ml": "ചാവുണ്ഡരായൻ"
+ },
+ "tagline": "Jain minister and general of the Western Ganga kings who had the Gommateshvara statue at Shravanabelagola carved and wrote an early Kannada prose work",
+ "life": "active c. 975–990",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "shravanabelagola"
+ ],
+ "summary": "Chavundaraya, also written Chamundaraya, was minister and commander of the Western Ganga kings Marasimha II and Rachamalla IV in southern Karnataka. A devout Jain, he had a granite hill at Shravanabelagola carved into the giant standing figure of Bahubali known as Gommateshvara, about 17.5 metres high, around 981. He also wrote the Chavundaraya Purana, finished in 978, one of the oldest surviving works of Kannada prose.",
+ "story": [
+  {
+   "heading": "A general of the Gangas",
+   "when": "c. 960s–975",
+   "text": [
+    "He served [[dynasty:kadambas-and-gangas|the Ganga kings]] of Talakad at a time when they were the closest allies of the [[dynasty:rashtrakutas|Rashtrakutas]]. His first master, Marasimha II, was a son of [[person:butuga-ii|Butuga II]], who had fought beside [[person:krishna-iii|Krishna III]] at [[event:battle-of-takkolam|Takkolam]]. Inscriptions at Shravanabelagola list battles Chavundaraya won for his kings and the titles he took, such as Samara-dhurandhara, leader in war, and Vira-martanda, sun among heroes.",
+    "Around 975 Marasimha gave up the throne and, records say, fasted to death in the Jain way at Bankapura. Chavundaraya went on as minister to Rachamalla IV."
+   ]
+  },
+  {
+   "heading": "A book and a statue",
+   "when": "978–c. 983",
+   "text": [
+    "In 978 he finished his Purana, the lives of the sixty-three great figures of Jain tradition, told in Kannada prose. His teacher was the monk Ajitasena, and the scholar Nemichandra wrote his Prakrit work Gommatasara for him. Gommata seems to have been Chavundaraya's own pet name.",
+    "On Vindhyagiri hill above Shravanabelagola he then had the living rock carved into Bahubali, son of the first Jain teacher, standing in meditation for so long that vines climb up his legs. It is usually dated to about 981. Short lines cut at its feet name Chavundaraya as the one who had it made. A temple on the hill opposite, Chandragiri, also carries his name.",
+    "Later stories say that his mother, Kalaladevi, longed to see an image of Bahubali, and that at the first bathing of the statue the milk would not flow down until a poor old woman poured her small pot over it. These are legends told at the site, not records of his time."
+   ]
+  }
+ ],
+ "legacy": [
+  "Gommateshvara became one of the best-known Jain monuments in India. Every twelve years or so hundreds of thousands come to watch it bathed in milk, saffron and flowers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions at Shravanabelagola, including the lines at the statue's feet, and his own Purana, which is dated 978."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories of his mother's wish and of the old woman with the pot of milk."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year the statue was finished, and whether the name Gommata came from Chavundaraya or was an older name for Bahubali."
+  }
+ ],
+ "related": [
+  "butuga-ii",
+  "krishna-iii",
+  "durvinita"
+ ],
+ "sources": [
+  {
+   "title": "Shravanabelagola (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/place/Shravanabelagola",
+   "unverified": true
+  },
+  {
+   "title": "B. Lewis Rice, Epigraphia Carnatica, Volume II: Inscriptions at Sravana Belgola (1889)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+at+Sravana+Belgola+Rice",
+   "unverified": true
+  },
+  {
+   "title": "Chavundaraya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chavundaraya",
+   "unverified": true
+  }
+ ]
+}

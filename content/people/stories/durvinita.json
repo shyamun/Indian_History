@@ -1,0 +1,75 @@
+{
+ "id": "durvinita",
+ "name": "Durvinita",
+ "names": {
+  "hi": "दुर्विनीत",
+  "kn": "ದುರ್ವಿನೀತ",
+  "ta": "துர்வினீதன்",
+  "te": "దుర్వినీతుడు",
+  "ml": "ദുർവിനീതൻ"
+ },
+ "tagline": "Western Ganga king of Talakad whose records, and later tradition, also make him a writer",
+ "life": "ruled c. 495–555",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "srirangapatna"
+ ],
+ "summary": "Durvinita was the best known of the early Western Ganga kings, who ruled from Talakad on the Kaveri. His copper plates say he fought for his throne, won battles that are usually taken to be against the Pallavas, and widened the kingdom. They and later writers also make him an author: a commentator on the poet Bharavi and the maker of a Sanskrit version of the old story collection, the Brihatkatha. None of his writing survives, and his dates are argued over.",
+ "story": [
+  {
+   "heading": "Winning the throne",
+   "when": "c. 495",
+   "text": [
+    "He was a son of King Avinita of [[dynasty:kadambas-and-gangas|the Ganga line]]. Many historians read the Ganga records to mean that his father favoured another son and that Durvinita had to take the throne by force. His plates claim victories at Andari, Alattur, Porulare and Pennagara, usually taken to be battles with the [[dynasty:pallavas|Pallavas]]. He also seems to have joined the small neighbouring kingdom of Punnata, in the Kapini valley, to his own."
+   ]
+  },
+  {
+   "heading": "A king who wrote",
+   "text": [
+    "His records say that he wrote a commentary on the fifteenth canto of Bharavi's poem Kiratarjuniya, and a Sanskrit version of the Brihatkatha, Gunadhya's great collection of stories, which was written in a Prakrit called Paishachi and is now lost. The Kavirajamarga, the oldest surviving Kannada book, written in the ninth century at the court of [[person:amoghavarsha-i|Amoghavarsha I]], names a Durvinita among the masters of early Kannada prose.",
+    "Later tradition adds more. A Sanskrit prose work, the Avantisundari, says that Bharavi himself stayed for a while at Durvinita's court, and Jain tradition makes the grammarian Pujyapada his teacher."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as one of the first royal authors of the Kannada country, though no line of his work has come down to us."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper-plate grants of the Ganga kings and the mention in the Kavirajamarga."
+  },
+  {
+   "label": "debated",
+   "text": "Some early Ganga copper plates are later forgeries, so historians disagree about which records to trust and about his dates, which range from the late fifth to the late sixth century."
+  },
+  {
+   "label": "tradition",
+   "text": "Bharavi's stay at his court and Pujyapada as his teacher come from later literature and Jain tradition."
+  }
+ ],
+ "related": [
+  "butuga-ii",
+  "chavundaraya",
+  "amoghavarsha-i"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=Nilakanta+Sastri+A+History+of+South+India",
+   "unverified": true
+  },
+  {
+   "title": "M. V. Krishna Rao, The Gangas of Talkad (B. G. Paul, 1936)",
+   "url": "https://openlibrary.org/search?q=The+Gangas+of+Talkad+Krishna+Rao",
+   "unverified": true
+  },
+  {
+   "title": "Durvinita (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Durvinita",
+   "unverified": true
+  }
+ ]
+}
