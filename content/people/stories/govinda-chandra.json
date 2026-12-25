@@ -59,8 +59,20 @@
   "david-scott"
  ],
  "sources": [
-  null,
-  null,
-  null
+  {
+   "title": "History of Cachar District (Cachar district administration, Government of Assam)",
+   "url": "https://cachar.assam.gov.in/history",
+   "unverified": true
+  },
+  {
+   "title": "The rise and fall of glorious Cachari kingdom (The Sangai Express, May 2019)",
+   "url": "https://www.thesangaiexpress.com/Encyc/2019/5/23/Contd-from-previous-issueThe-Cacharis-were-therefore-compelled-to-be-satisfied-with-North-Cachar-Hills-and-Cachar-plains-as-their-sole-possession-After-the-arrival-of-Cacharis-in-the-Barak-Valley-.html",
+   "unverified": true
+  },
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  }
  ]
 }
