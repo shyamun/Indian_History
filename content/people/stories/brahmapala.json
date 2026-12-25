@@ -1,0 +1,71 @@
+{
+ "id": "brahmapala",
+ "name": "Brahmapala",
+ "names": {
+  "hi": "ब्रह्मपाल",
+  "kn": "ಬ್ರಹ್ಮಪಾಲ",
+  "ta": "பிரம்மபாலன்",
+  "te": "బ్రహ్మపాలుడు",
+  "ml": "ബ്രഹ്മപാലൻ"
+ },
+ "tagline": "Founder of the Pala dynasty of Kamarupa, chosen king, his son's grant says, when the old royal line died out",
+ "life": "c. 990",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "guwahati"
+ ],
+ "summary": "Brahmapala founded the third dynasty to rule Kamarupa, the Palas of the Brahmaputra valley, who were a different family from the Palas of Bengal. His son Ratnapala's copper-plate grant says that when the last king of the line of Salastambha died without an heir, the people chose Brahmapala as king, since he too came from the family of Naraka. No record of his own survives, and even his date is uncertain.",
+ "story": [
+  {
+   "heading": "A king chosen",
+   "when": "c. 900–990",
+   "text": [
+    "The second dynasty of Kamarupa, the house of Salastambha to which [[person:harjaravarman|Harjaravarman]] belonged, ended with a king named Tyagasimha, who left no son. According to the Bargaon copper plate of Brahmapala's son Ratnapala, the people then chose Brahmapala to rule and to continue the line of Naraka.",
+    "A similar story is told of [[person:gopala|Gopala]], who founded the Pala dynasty of Bengal. Historians read such claims with care: the choice may have been made by leading men rather than by the people at large, or the words may cover a powerful chief's rise to the throne. Read about [[dynasty:kings-of-kamarupa|the kings of Kamarupa and Koch Bihar]]."
+   ]
+  },
+  {
+   "heading": "His family",
+   "when": "c. 1000–1100",
+   "text": [
+    "Brahmapala's son Ratnapala issued grants from a fortified city called Durjaya, which historians place near today's Guwahati. The grants of his descendant Indrapala continue the family tree. The family ruled until about 1100, when invasions from Bengal broke the kingdom up."
+   ]
+  }
+ ],
+ "legacy": [
+  "His dynasty ruled Kamarupa for about two centuries and was its last strong line of kings before the kingdom broke up."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only the grants of his son Ratnapala and his descendant Indrapala. They give his name, his election and his place in the family tree, and nothing about his deeds."
+  },
+  {
+   "label": "debated",
+   "text": "His date. The script of Ratnapala's grants led the scholar Hoernle to date them to about 1010–1050, which puts Brahmapala near the end of the tenth century; others, counting forward from the Salastambha kings, place him about 900."
+  }
+ ],
+ "related": [
+  "harjaravarman",
+  "gopala",
+  "bhaskaravarman"
+ ],
+ "sources": [
+  {
+   "title": "Dr. Priyatosh Banerjee, on the kings of Kamarupa (ibiblio)",
+   "url": "https://www.ibiblio.org/radha/p_a029.htm"
+  },
+  {
+   "title": "Pala dynasty (Kamarupa) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+   "unverified": true
+  },
+  {
+   "title": "Nayanjot Lahiri, Pre-Ahom Assam: Studies in the Inscriptions of Assam between the Fifth and the Thirteenth Centuries AD (Munshiram Manoharlal, 1991)",
+   "url": "https://openlibrary.org/search?q=Pre-Ahom+Assam+Nayanjot+Lahiri",
+   "unverified": true
+  }
+ ]
+}

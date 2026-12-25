@@ -1,0 +1,77 @@
+{
+ "id": "rama-kulasekhara",
+ "name": "Rama Kulasekhara",
+ "names": {
+  "hi": "राम कुलशेखर",
+  "kn": "ರಾಮ ಕುಲಶೇಖರ",
+  "ta": "ராம குலசேகரன்",
+  "te": "రామ కులశేఖర",
+  "ml": "രാമ കുലശേഖരൻ"
+ },
+ "tagline": "The last Chera Perumal of Kerala, who fought the Cholas and moved his court to Kollam",
+ "life": "ruled c. 1089–c. 1124",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "muziris"
+ ],
+ "summary": "Rama Kulasekhara, whose personal name was Rama and whose crowning title was Kulasekhara, came to the throne of the Chera kingdom of Kerala around 1089. His reign was taken up by wars with the Cholas and the Pandyas, and in its last part Kollam became a second seat of his court. After him no Perumal ruled from Mahodayapuram, and Kerala broke into many small kingdoms. Kerala's legend of the last Cheraman Perumal, who divided his land and left, is sometimes linked to him, but that link is uncertain.",
+ "story": [
+  {
+   "heading": "Wars in the south",
+   "when": "c. 1089–1122",
+   "text": [
+    "His inscriptions are found from Panthalayani Kollam in the north to Kollam in the south. In 1099 he and four Brahmin ministers issued orders from Kodungallur. Around 1097 the southern part of Kerala, with Venad and the old Ay country, fell under the control of the [[dynasty:cholas|Cholas]] of [[person:kulottunga-i|Kulottunga I]], whose campaign was probably led by his generals.",
+    "A few years later a battle at Poonthura near Vizhinjam, fought by a chief named Mana Vikrama and his Nayar soldiers, helped the Cheras win Kollam back. But a new campaign under Vikrama Chola, probably led by a Pandya king, again defeated the Cheras; a Chola inscription at Thanjavur speaks of \"the flight of the Chera king\". An inscription of 1122 in the Thanjavur country, dated in Vikrama Chola's reign, still mentions him."
+   ]
+  },
+  {
+   "heading": "Kollam and the end of the Perumals",
+   "when": "c. 1100–1124",
+   "text": [
+    "In 1102, at a council in Kollam with Mana Vikrama, he made a public atonement for wrongs done to Brahmins, as the inscription there records. Kollam became his second headquarters, and marriage ties with its old ruling family helped keep Venad loyal. Tradition says the last Chera king moved his capital from Mahodayapuram to Kollam and, through a Venad princess, became the ancestor of the later kings of Venad, from whom the rulers of Travancore descended. A Vira Kerala who ruled Kollam soon after may have been his son.",
+    "Kerala's best-known legend says that the last Cheraman Perumal divided his kingdom among his kinsmen and chiefs and vanished; a popular version says he became a Muslim and sailed for Mecca. Later kings of Kerala used this story to show that their rule came from him. Whether it has anything to do with Rama Kulasekhara is not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "With him the kingdom of the [[dynasty:cheras-and-zamorins|Perumals]] ended, and Kerala entered centuries of small kingdoms, among them Venad and the land of the Zamorins of Calicut."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own inscriptions, at Kollam, Kodungallur, Panthalayani Kollam and other temples, and Chola and Pandya inscriptions of the wars."
+  },
+  {
+   "label": "tradition",
+   "text": "The move to Kollam, the Venad marriage and the departure of the last Cheraman Perumal for Mecca come from later Kerala tradition."
+  },
+  {
+   "label": "debated",
+   "text": "How many Chola campaigns reached Kerala in his time, and whether the legend of the last Perumal is about him at all."
+  }
+ ],
+ "related": [
+  "bhaskara-ravi",
+  "kulottunga-i",
+  "sthanu-ravi"
+ ],
+ "sources": [
+  {
+   "title": "Rama Kulasekhara (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rama_Kulasekhara",
+   "unverified": true
+  },
+  {
+   "title": "M. G. S. Narayanan, Perumals of Kerala (CosmoBooks, 2013)",
+   "url": "https://openlibrary.org/search?q=Perumals+of+Kerala+Narayanan",
+   "unverified": true
+  },
+  {
+   "title": "A. Sreedhara Menon, A Survey of Kerala History (Sahitya Pravarthaka, 1967)",
+   "url": "https://openlibrary.org/search?q=A+Survey+of+Kerala+History+Sreedhara+Menon",
+   "unverified": true
+  }
+ ]
+}

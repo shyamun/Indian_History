@@ -1,0 +1,77 @@
+{
+ "id": "ahmad-shah-i",
+ "name": "Ahmad Shah I",
+ "names": {
+  "hi": "अहमद शाह प्रथम",
+  "kn": "ಅಹ್ಮದ್ ಶಾ I",
+  "ta": "முதலாம் அகமது ஷா",
+  "te": "మొదటి అహ్మద్ షా",
+  "ml": "ഒന്നാം അഹ്മദ് ഷാ"
+ },
+ "tagline": "Sultan of Gujarat, 1411–1442, who founded Ahmedabad on the Sabarmati and fought Malwa for thirty years",
+ "life": "died 1442",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "ahmedabad"
+ ],
+ "summary": "Ahmad Shah I was the grandson of Zafar Khan, the Delhi governor who had made himself sultan of Gujarat as Muzaffar Shah. He came to the throne in 1411 and in the same year founded a new capital on the east bank of the Sabarmati, which became Ahmedabad. He spent much of his reign at war with the sultans of Malwa and with the Rajput chiefs of Gujarat's hills and Saurashtra. The city he founded, with his mosque and tomb at its heart, is today a World Heritage site.",
+ "story": [
+  {
+   "heading": "A new capital",
+   "when": "1411",
+   "text": [
+    "After [[event:timur-sacks-delhi|Timur's sack of Delhi]] in 1398, Delhi's governor in Gujarat, Zafar Khan, stopped obeying the capital and in 1407 took the title of sultan as Muzaffar Shah. His grandson Ahmad succeeded him in 1411 and soon had to put down a revolt by his uncles.",
+    "That year Ahmad Shah laid out a walled city beside the old town of Asawal on the Sabarmati, with the Bhadra fort by the river as its first building. Gujarati tradition says that four men named Ahmad, the sultan, the Sufi Shaikh Ahmad Khattu of Sarkhej and two others, took part in its founding. The Jama Masjid, finished in 1424, stands across the royal square from the fort's gates, and its pillars and carving draw on the skills of Gujarat's temple builders."
+   ]
+  },
+  {
+   "heading": "Wars with Malwa and the hills",
+   "when": "1411–1442",
+   "text": [
+    "His great rival was [[person:hoshang-shah|Hoshang Shah]] of Malwa, who backed Ahmad's enemies in Gujarat. Ahmad marched into Malwa several times and in the early 1420s besieged Hoshang in Mandu, without taking it. He fought the Rajput chiefs of Idar, Champaner and Saurashtra and made them pay tribute, and built the town of Ahmadnagar, now Himmatnagar, to watch the Idar country. Late in his reign he fought the Bahmani sultans over the ports of the northern Konkan near Mahim.",
+    "The Persian chronicles of Gujarat praise him as a warrior for Islam, and tell of temples pulled down on his campaigns. Yet Hindu and Jain merchants and bankers settled in his new city and grew rich in its trade, and the gated streets they lived in, the pols, still shape the old city. He died in 1442 and lies in a domed tomb near his mosque. Read more about [[dynasty:sultans-of-the-regions|the sultans of Gujarat]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Ahmedabad grew into one of the great trading and textile cities of India. In 2017 its walled city became India's first city on UNESCO's World Heritage list."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His mosque, tomb and other buildings in Ahmedabad with their inscriptions, his coins, and Persian histories of Gujarat such as the Mirat-i Sikandari, written in 1611."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the four Ahmads, and other legends of the city's founding."
+  },
+  {
+   "label": "debated",
+   "text": "How to weigh the chroniclers' boasts of holy war against the evidence that Hindu and Jain merchants and many local chiefs worked with the sultans."
+  }
+ ],
+ "related": [
+  "hoshang-shah",
+  "mahmud-begada",
+  "bahadur-shah-of-gujarat"
+ ],
+ "sources": [
+  {
+   "title": "Historic City of Ahmedabad (UNESCO World Heritage Centre, Urban Heritage Atlas)",
+   "url": "https://whc.unesco.org/en/urban-heritage-atlas/ahmedabad"
+  },
+  {
+   "title": "Samira Sheikh, Forging a Region: Sultans, Traders, and Pilgrims in Gujarat, 1200–1500 (Oxford University Press, 2010)",
+   "url": "https://openlibrary.org/search?q=Forging+a+Region+Samira+Sheikh",
+   "unverified": true
+  },
+  {
+   "title": "Ahmad Shah I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_I",
+   "unverified": true
+  }
+ ]
+}

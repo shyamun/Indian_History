@@ -1,0 +1,82 @@
+{
+ "id": "shah-mir",
+ "name": "Shah Mir",
+ "names": {
+  "hi": "शाह मीर",
+  "kn": "ಶಾ ಮೀರ್",
+  "ta": "ஷா மீர்",
+  "te": "షా మీర్",
+  "ml": "ഷാ മീർ"
+ },
+ "tagline": "Soldier from beyond the valley who rose at the Kashmir court and became its first sultan, founding a line that ruled for two centuries",
+ "life": "died 1342",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Shah Mir came to Kashmir in about 1313 and served its last Hindu kings and the convert Rinchana. In 1339 he defeated Queen Kota Rani and made himself king as Sultan Shamsuddin, the first Muslim ruler of the valley from a dynasty that lasted. He ruled for only about three years, but his family held the throne until 1561. His story is known mainly from the Sanskrit chronicle of Jonaraja and later Persian histories.",
+ "story": [
+  {
+   "heading": "A newcomer at court",
+   "when": "c. 1313–1323",
+   "text": [
+    "Jonaraja, who continued [[person:kalhana|Kalhana]]'s chronicle in the fifteenth century, says that Shah Mir came to Kashmir with his family in the reign of King Suhadeva, who gave him land. Where he came from is not certain: later Kashmiri chronicles say from Swat, and Jonaraja gives him a family tree going back to Arjuna of the Mahabharata.",
+    "In 1320 a raider from Central Asia, called Dulucha in the chronicle, ravaged the valley and Suhadeva fled. Rinchana, a prince from Ladakh, seized power, married Kota Rani, daughter of the commander Ramachandra, and became a Muslim. Shah Mir was among his chief men, and when Rinchana died in about 1323 he is said to have left his young son and his queen in Shah Mir's care."
+   ]
+  },
+  {
+   "heading": "The fall of Kota Rani",
+   "when": "1323–1339",
+   "text": [
+    "Kota Rani then married Udayanadeva, Suhadeva's brother, and in practice governed for him. Shah Mir's power grew, and many of the nobles and damaras, the rural lords, came over to him. When Udayanadeva died in 1338 the queen ruled alone and moved her court to Andarkot, away from Shah Mir's base. He besieged her there and her men deserted. By one account she gave in, accepted his offer of marriage and was imprisoned with her two sons until they died; other accounts say she killed herself rather than accept him."
+   ]
+  },
+  {
+   "heading": "Sultan Shamsuddin",
+   "when": "1339–1342",
+   "text": [
+    "In 1339 Shah Mir took the throne as Sultan Shamsuddin. He reigned for about three years before his death in 1342. His sons Jamshed and Alauddin followed him, and among his descendants were the temple-breaker Sikandar and the tolerant [[person:zain-ul-abidin|Zain-ul-Abidin]]. See [[dynasty:kings-of-kashmir|the kings and sultans of Kashmir]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Shah Mir dynasty ruled Kashmir for over two hundred years, until the Chaks took the throne in 1561. Under it the valley slowly became mostly Muslim, while Sanskrit chronicles, like Jonaraja's, were still written at court."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Jonaraja's Rajatarangini, written about 120 years after Shah Mir's death at the court of his descendant Zain-ul-Abidin, and Persian histories of the sixteenth century and later."
+  },
+  {
+   "label": "tradition",
+   "text": "The details of Kota Rani's end differ between the chronicles; the story of her suicide comes from later accounts."
+  },
+  {
+   "label": "debated",
+   "text": "Where Shah Mir came from, whether Swat, the hills near Kashmir or further away, and of what people."
+  }
+ ],
+ "related": [
+  "zain-ul-abidin",
+  "kalhana",
+  "yusuf-shah-chak"
+ ],
+ "sources": [
+  {
+   "title": "Mohibbul Hasan, Kashmir under the Sultans (Iran Society, 1959)",
+   "url": "https://openlibrary.org/search?q=Kashmir+under+the+Sultans+Mohibbul+Hasan",
+   "unverified": true
+  },
+  {
+   "title": "J. C. Dutt (translator), Kings of Kashmira: Rajatarangini of Jonaraja (1898)",
+   "url": "https://openlibrary.org/search?q=Kings+of+Kashmira+Dutt",
+   "unverified": true
+  },
+  {
+   "title": "Shah Mir (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Shah_Mir"
+  }
+ ]
+}

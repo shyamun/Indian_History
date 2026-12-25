@@ -1,0 +1,76 @@
+{
+ "id": "pushyavarman",
+ "name": "Pushyavarman",
+ "names": {
+  "hi": "पुष्यवर्मन",
+  "kn": "ಪುಷ್ಯವರ್ಮನ್",
+  "ta": "புஷ்யவர்மன்",
+  "te": "పుష్యవర్మ",
+  "ml": "പുഷ്യവർമൻ"
+ },
+ "tagline": "First king named in the family tree of the Varman kings of Kamarupa, in the fourth century",
+ "life": "c. 350",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "guwahati"
+ ],
+ "summary": "Pushyavarman is the first name in the family tree of the Varman kings of Kamarupa, the kingdom of the lower Brahmaputra valley. No record of his own survives. We know him only from copper plates issued nearly three hundred years later by his descendant Bhaskaravarman, which list about a dozen generations of kings back to him. Counting back from Bhaskaravarman, historians place him around 350, in the time of Samudragupta.",
+ "story": [
+  {
+   "heading": "The first name in the plates",
+   "when": "c. 350",
+   "text": [
+    "When [[person:bhaskaravarman|Bhaskaravarman]] gave land to Brahmins in the seventh century, his copper plates, found at Doobi and Nidhanpur, set out his ancestry. They begin with the legendary Naraka and his son Bhagadatta, whose line, they say, ruled for thousands of years. After it came Pushyavarman, the first king of the house that historians call the Varmans, and then his son Samudravarman and their descendants down to Bhaskaravarman.",
+    "The plates praise Pushyavarman in the usual words of court poetry. They tell us nothing about his wars, his capital or his buildings. Read about [[dynasty:kings-of-kamarupa|the kings of Kamarupa and Koch Bihar]]."
+   ]
+  },
+  {
+   "heading": "Kamarupa and the Guptas",
+   "when": "c. 350–375",
+   "text": [
+    "[[person:samudragupta|Samudragupta]]'s inscription on the Allahabad pillar names Kamarupa among the frontier kingdoms whose rulers paid him tribute and came to his court. It does not name the king. If the reckoning is right, he may have been Pushyavarman or one of his first successors. Some historians point out that Pushyavarman's son was called Samudravarman and that the son's queen was Dattadevi, the same names as Samudragupta and his queen, and see in this a sign of Gupta influence; others think too much is read into names. Read about [[event:samudragupta-campaigns|Samudragupta's campaigns]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Varman kings who counted from him ruled Kamarupa for about three hundred years, until Bhaskaravarman's death around 650."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only the family tree in Bhaskaravarman's Doobi and Nidhanpur copper plates, written about three centuries after his time. No inscription or coin of his own is known."
+  },
+  {
+   "label": "debated",
+   "text": "His date, which is worked out by allowing about twenty to twenty-five years for each generation, and whether he or a successor was the king of Kamarupa in Samudragupta's list."
+  },
+  {
+   "label": "tradition",
+   "text": "The descent of his house from Naraka and Bhagadatta is a legend of the dynasty."
+  }
+ ],
+ "related": [
+  "bhaskaravarman",
+  "samudragupta",
+  "harjaravarman"
+ ],
+ "sources": [
+  {
+   "title": "Varman dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Varman_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Nayanjot Lahiri, Pre-Ahom Assam: Studies in the Inscriptions of Assam between the Fifth and the Thirteenth Centuries AD (Munshiram Manoharlal, 1991)",
+   "url": "https://openlibrary.org/search?q=Pre-Ahom+Assam+Nayanjot+Lahiri",
+   "unverified": true
+  },
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  }
+ ]
+}

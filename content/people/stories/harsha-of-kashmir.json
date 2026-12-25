@@ -1,0 +1,79 @@
+{
+ "id": "harsha-of-kashmir",
+ "name": "Harsha of Kashmir",
+ "names": {
+  "hi": "कश्मीर के हर्ष",
+  "kn": "ಕಾಶ್ಮೀರದ ಹರ್ಷ",
+  "ta": "காஷ்மீரின் ஹர்ஷன்",
+  "te": "కాశ్మీర్ హర్షుడు",
+  "ml": "കശ്മീരിലെ ഹർഷൻ"
+ },
+ "tagline": "Lohara king of Kashmir, 1089–1101: poet, musician and patron who melted down temple images and was killed in a rebellion",
+ "life": "died 1101",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Harsha ruled Kashmir from 1089 to 1101, the most gifted and the most destructive king of the Lohara line. He was a poet and singer who drew learned men to his court, but to pay for it he stripped temples of their gold and silver images. Famine, plague and rebellion filled his last years, and he was hunted down and killed in 1101. We know him through Kalhana, whose father served him as a minister.",
+ "story": [
+  {
+   "heading": "A prince in revolt",
+   "when": "before 1089",
+   "text": [
+    "Harsha was the son of King Kalasha of the Lohara dynasty, the line that descended from the family of Queen [[person:didda|Didda]]. [[person:kalhana|Kalhana]] says he plotted against his own father and was kept a prisoner. When Kalasha died in 1089 the throne went to Harsha's brother Utkarsha, but within weeks Harsha's supporters freed him and he became king."
+   ]
+  },
+  {
+   "heading": "The brilliant court",
+   "when": "1089–1095",
+   "text": [
+    "Kalhana describes him as handsome, generous and learned, a poet in several languages and a skilled musician who composed songs. Poets and scholars were rewarded richly. He loved the fashions of the Deccan and, Kalhana says, brought in the dress and the style of coins of the Karnata country. Coins in his name survive."
+   ]
+  },
+  {
+   "heading": "Robbing the gods",
+   "when": "c. 1095–1101",
+   "text": [
+    "The court cost more than the valley could pay. Harsha raised new taxes and appointed an officer with the title devotpatana-nayaka, 'prefect for the overthrow of the gods'. Images of gold and silver were taken from temples across Kashmir and melted down; Kalhana says only a few famous ones were spared. He also turned on the damaras, the rural lords with their own forts, and ordered many killed.",
+    "Floods, famine and plague followed. His cousins Uchchala and Sussala, also of the Lohara family, rose against him with the damaras behind them. His son Bhoja was killed, his army fell apart, and in 1101 Harsha, hiding in a poor man's hut near the capital, was found and killed. Uchchala became king. See [[dynasty:kings-of-kashmir|the kings of Kashmir]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kalhana, whose father Champaka had been Harsha's minister, wrote of him with both admiration and horror, and made his reign a lesson in how talent without restraint ruins a kingdom."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The seventh book of Kalhana's Rajatarangini, written in 1148–1149, less than fifty years after Harsha's death, partly from the memories of men who had served him; and Harsha's coins."
+  },
+  {
+   "label": "debated",
+   "text": "How far Kalhana's picture is shaped by his family's experience at court. Historians also disagree whether the stripping of temples was simple greed or a desperate answer to an empty treasury."
+  }
+ ],
+ "related": [
+  "kalhana",
+  "didda",
+  "lalitaditya-muktapida"
+ ],
+ "sources": [
+  {
+   "title": "M. A. Stein (translator), Kalhaṇa's Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr (Constable, 1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana's+Rajatarangini+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Ranjit Sitaram Pandit (translator), Rajatarangini: The Saga of the Kings of Kasmir (Indian Press, 1935)",
+   "url": "https://openlibrary.org/search?q=Rajatarangini+Saga+of+the+Kings+of+Kasmir+Pandit",
+   "unverified": true
+  },
+  {
+   "title": "Harsha of Kashmir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harsha_of_Kashmir",
+   "unverified": true
+  }
+ ]
+}

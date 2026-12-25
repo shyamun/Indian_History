@@ -1,0 +1,87 @@
+{
+ "id": "mahmud-begada",
+ "name": "Mahmud Begada",
+ "names": {
+  "hi": "महमूद बेगड़ा",
+  "kn": "ಮಹಮೂದ್ ಬೇಗಡಾ",
+  "ta": "மஹ்மூத் பேகடா",
+  "te": "మహమూద్ బేగడా",
+  "ml": "മഹ്മൂദ് ബെഗഡ"
+ },
+ "tagline": "Sultan of Gujarat for more than fifty years, 1458–1511, who took Junagadh and Champaner and whose fleet fought the Portuguese",
+ "life": "died 1511",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "ahmedabad",
+  "girnar"
+ ],
+ "summary": "Mahmud Begada, grandson of Ahmad Shah I, came to the throne of Gujarat as a boy in 1458 and ruled for more than half a century. He took the hill fortresses of Junagadh in Saurashtra and Champaner in the east, and made Champaner a new capital. In his last years Portuguese ships entered the Arabian Sea, and his fleet, with ships from Egypt, won at Chaul in 1508 and lost off Diu in 1509. Portuguese and Italian travellers made him a figure of legend.",
+ "story": [
+  {
+   "heading": "The boy sultan",
+   "when": "1458–1469",
+   "text": [
+    "Mahmud was a grandson of [[person:ahmad-shah-i|Ahmad Shah I]]. He came to the throne in 1458, at about thirteen, after the nobles deposed an uncle who had reigned only a few days, and soon put down a plot by some of those nobles. His name Begada is explained in different ways: some say it means the taker of two forts, others that it comes from a word for his long moustache, curved like a bull's horns."
+   ]
+  },
+  {
+   "heading": "Two forts",
+   "when": "1469–1484",
+   "text": [
+    "His first great prize was Junagadh, below the holy mountain of Girnar, whose Chudasama king, Ra Mandalik, held out against several campaigns. Around 1470 he gave up the fort and, the chronicles say, became a Muslim. Mahmud built a new town, Mustafabad, nearby. In 1473 he led a raid to Dwarka on the coast against sea raiders.",
+    "In 1482 he besieged Champaner, the fortress on Pavagadh hill held by its Chauhan king. It fell in 1484 after a long siege, and its king was killed. Mahmud rebuilt the town at the foot of the hill as his capital, with a great Jami Masjid that later mosque builders copied. It remained the capital until 1536. In Ahmedabad he finished the Bhadra fort and gave the city its walls."
+   ]
+  },
+  {
+   "heading": "A new enemy at sea",
+   "when": "1500–1511",
+   "text": [
+    "Gujarat's ports, Cambay and Diu, were the hub of Arabian Sea trade, and after [[event:vasco-da-gama-at-calicut|Vasco da Gama reached Calicut]] the Portuguese tried to control it. Mahmud's governor of Diu, Malik Ayaz, joined a fleet sent by the Mamluk sultan of Egypt and beat the Portuguese at Chaul in 1508. In February 1509 the Portuguese viceroy destroyed the combined fleet off Diu. Mahmud died in 1511. Read more about [[dynasty:sultans-of-the-regions|the sultans of Gujarat]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Champaner's ruins at the foot of Pavagadh are a World Heritage site, one of the few cities of the sultans left almost untouched."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Buildings and inscriptions at Champaner and Ahmedabad, his coins, Persian histories of Gujarat such as the Mirat-i Sikandari, and Portuguese records of the wars at sea."
+  },
+  {
+   "label": "tradition",
+   "text": "Travellers such as Ludovico di Varthema and Duarte Barbosa told stories of his huge appetite and of a body so full of poison that a fly that landed on him died; these are tales, not records."
+  },
+  {
+   "label": "debated",
+   "text": "The meaning of the name Begada."
+  }
+ ],
+ "related": [
+  "ahmad-shah-i",
+  "bahadur-shah-of-gujarat",
+  "king-manuel-i"
+ ],
+ "sources": [
+  {
+   "title": "Champaner-Pavagadh Archaeological Park (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1101/"
+  },
+  {
+   "title": "Historic City of Ahmedabad (UNESCO World Heritage Centre, Urban Heritage Atlas)",
+   "url": "https://whc.unesco.org/en/urban-heritage-atlas/ahmedabad"
+  },
+  {
+   "title": "Samira Sheikh, Forging a Region: Sultans, Traders, and Pilgrims in Gujarat, 1200–1500 (Oxford University Press, 2010)",
+   "url": "https://openlibrary.org/search?q=Forging+a+Region+Samira+Sheikh",
+   "unverified": true
+  },
+  {
+   "title": "Mahmud Begada (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_Begada",
+   "unverified": true
+  }
+ ]
+}

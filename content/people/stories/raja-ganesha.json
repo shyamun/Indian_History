@@ -1,0 +1,75 @@
+{
+ "id": "raja-ganesha",
+ "name": "Raja Ganesha",
+ "names": {
+  "hi": "राजा गणेश",
+  "kn": "ರಾಜಾ ಗಣೇಶ",
+  "ta": "ராஜா கணேசர்",
+  "te": "రాజా గణేశ",
+  "ml": "രാജ ഗണേശൻ"
+ },
+ "tagline": "Hindu landholder of north Bengal who took power from the Ilyas Shahi sultans around 1414, and whose son ruled as Sultan Jalaluddin",
+ "life": "died 1418",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "gaur"
+ ],
+ "summary": "Raja Ganesha was a Hindu landholder from Bhaturia in north Bengal who rose to power at the court of the Ilyas Shahi sultans at Pandua. Around 1414 he pushed the last of them aside and took control of Bengal. The chronicles say a Sufi leader called in the sultan of Jaunpur against him, and that he saved his rule by having his young son become a Muslim and take the throne as Jalaluddin Muhammad Shah. Much of his story comes from later writers and is uncertain.",
+ "story": [
+  {
+   "heading": "The man behind the throne",
+   "when": "c. 1410–1414",
+   "text": [
+    "Persian writers call him Kans. Bengal's historians describe him as the holder of estates at Bhaturia and in the Dinajpur country, who became powerful at the court of Pandua near the end of Ghiyasuddin Azam Shah's reign. Under the weak sultans who followed, he is said to have made and unmade rulers, and by about 1414 he had removed the last of them, Alauddin Firuz Shah, and held power himself. The line of [[person:shamsuddin-ilyas-shah|Ilyas Shah]] was broken for about twenty years."
+   ]
+  },
+  {
+   "heading": "The saint, Jaunpur and the son",
+   "when": "c. 1414–1418",
+   "text": [
+    "The story told by the chronicles and by letters of the Sufis is this. Muslim scholars at Pandua complained that Ganesha ill-treated them, and the Sufi Nur Qutb Alam wrote to [[person:ibrahim-shah-sharqi|Ibrahim Shah Sharqi]] of Jaunpur, who marched into Bengal. Ganesha submitted to the saint, who asked him to become a Muslim. He would not, but offered his son Jadu instead. Jadu converted and was made sultan as Jalaluddin Muhammad Shah, and the Jaunpur army went home.",
+    "Afterwards, the chronicles say, Ganesha set his son aside and ruled again, until he died in 1418, perhaps killed, and Jalaluddin took the throne for good. Jalaluddin ruled until about 1433 and was followed by his own son. In the 1430s the Ilyas Shahi family came back. Read more about [[dynasty:sultans-of-the-regions|the sultans of Bengal]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His rise shows how powerful Hindu landholders had become inside the Bengal sultanate, and his son ruled Bengal as a Muslim sultan for some fifteen years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The main story comes from Persian histories written long afterwards, such as Firishta's around 1600 and the Riyaz-us-Salatin of the 1780s, and from letters of Sufi leaders of the time, which see events from the saints' side."
+  },
+  {
+   "label": "evidence",
+   "text": "Coins struck in Bengal in about 1416–1418 in the names of Danujamardanadeva and Mahendradeva, with Bengali script, and the coins of Jalaluddin Muhammad Shah."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Danujamardana was Ganesha himself, and Mahendra his son before he converted, or other rulers altogether; and whether the quarrel with the Sufis was about faith or a struggle for power at court."
+  }
+ ],
+ "related": [
+  "shamsuddin-ilyas-shah",
+  "ibrahim-shah-sharqi",
+  "alauddin-husain-shah"
+ ],
+ "sources": [
+  {
+   "title": "Raja Ganesha (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Raja_Ganesha"
+  },
+  {
+   "title": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204–1760 (University of California Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+Islam+and+the+Bengal+Frontier",
+   "unverified": true
+  },
+  {
+   "title": "Raja Ganesha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raja_Ganesha",
+   "unverified": true
+  }
+ ]
+}

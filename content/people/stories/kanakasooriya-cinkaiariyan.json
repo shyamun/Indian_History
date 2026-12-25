@@ -1,0 +1,64 @@
+{
+ "id": "kanakasooriya-cinkaiariyan",
+ "name": "Kanakasooriya Cinkaiariyan",
+ "names": {
+  "hi": "कनकसूरिय सिंकैआरियन",
+  "kn": "ಕನಕಸೂರಿಯ ಸಿಂಗೈಆರಿಯನ್",
+  "ta": "கனகசூரிய சிங்கையாரியன்",
+  "te": "కనకసూరియ సింగైఆరియన్",
+  "ml": "കനകസൂര്യ ചിങ്കൈയാരിയൻ"
+ },
+ "tagline": "Aryachakravarti king of Jaffna who lost his kingdom to Kotte around 1450 and won it back in 1467",
+ "life": "died 1478",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "jaffna"
+ ],
+ "summary": "Kanakasooriya Cinkaiariyan was king of Jaffna in the 15th century, of the Aryachakravarti line. Around 1450 an army from Kotte under Sapumal Kumaraya took his kingdom, and he fled with his two sons to Madurai in south India. In 1467, when Sapumal went south to fight for the throne of Kotte, he came back with hired soldiers and retook Jaffna. He ruled until his death, given as 1478, and his son followed him.",
+ "story": [
+  {
+   "heading": "Loss and return",
+   "when": "1440–1478",
+   "text": [
+    "He succeeded his father, Gunaveera Cinkaiariyan, as king of the [[dynasty:jaffna-kingdom|Jaffna kingdom]], in 1440 by the usual reckoning. In his time Parakramabahu VI of Kotte was uniting the rest of the island. Kotte's forces first brought the Vanni chiefs, who paid tribute to Jaffna, under their control, and then, around 1450, [[person:sapumal-kumaraya|Sapumal Kumaraya]] took Jaffna itself. Kanakasooriya was the first king of his line to lose the whole kingdom. He escaped with his family to Madurai.",
+    "Sapumal ruled Jaffna for about seventeen years. When Parakramabahu VI died in 1467, Sapumal left for the south. Kanakasooriya and his sons then came back from Madurai with mercenaries and took Jaffna back. One of his sons succeeded him. Under him and his successors Jaffna stayed independent until the Portuguese wars of the next century; read about [[person:cankili-i|Cankili I]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His return restored the Aryachakravarti line, which ruled Jaffna for another century and a half."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The record is thin. Almost all we know comes from the Yalpana Vaipava Malai, a Tamil chronicle written about three hundred years later, and from Sinhala chronicles of Kotte that tell the story from the other side."
+  },
+  {
+   "label": "debated",
+   "text": "The years of his reign, and the dates of the conquest and of his return, differ between accounts."
+  }
+ ],
+ "related": [
+  "sapumal-kumaraya",
+  "cankili-i"
+ ],
+ "sources": [
+  {
+   "title": "S. Pathmanathan, The Kingdom of Jaffna (1978)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Jaffna+Pathmanathan",
+   "unverified": true
+  },
+  {
+   "title": "Jaffna kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jaffna_kingdom",
+   "unverified": true
+  },
+  {
+   "title": "Kanakasooriya Cinkaiariyan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kanakasooriya_Cinkaiariyan",
+   "unverified": true
+  }
+ ]
+}

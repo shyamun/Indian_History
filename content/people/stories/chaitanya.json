@@ -1,0 +1,79 @@
+{
+ "id": "chaitanya",
+ "name": "Chaitanya",
+ "names": {
+  "hi": "चैतन्य",
+  "kn": "ಚೈತನ್ಯ",
+  "ta": "சைதன்யர்",
+  "te": "చైతన్యుడు",
+  "ml": "ചൈതന്യൻ"
+ },
+ "tagline": "Bengali scholar turned ascetic who led crowds singing Krishna's names, in Nabadwip and at Puri",
+ "life": "1486–1534",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "puri",
+  "mathura"
+ ],
+ "summary": "Chaitanya, born Vishvambhar Mishra in Nabadwip in Bengal, was a brilliant young scholar who returned from a pilgrimage to Gaya utterly changed. He led bands of devotees singing and dancing the names of Krishna through the streets, then became an ascetic and spent most of his last two decades at Puri. He wrote almost nothing, but his followers, who saw him as Krishna and Radha in one body, built the tradition called Gaudiya Vaishnavism, which spread from Bengal to Vrindavan, Manipur and, in the twentieth century, around the world.",
+ "story": [
+  {
+   "heading": "Nimai the scholar",
+   "when": "1486–1509",
+   "text": [
+    "He was born in February 1486 in Nabadwip, a centre of Sanskrit learning in Bengal, the son of a Brahmin scholar. Known as Nimai, he became a teacher of grammar and logic and was famous for winning debates. In 1508 he went to Gaya to perform rites for his dead father, and there he took initiation from an ascetic, Ishvara Puri. He came home weeping and singing of Krishna.",
+    "Back in Nabadwip he led kirtan, group singing of God's names to drums and cymbals, which went on through the night and out into the streets. The biographies tell that when the town's qazi tried to stop it, Chaitanya led a great procession to his house and the qazi gave way. Bengal was then ruled by [[person:alauddin-husain-shah|Alauddin Husain Shah]], and two of his Hindu ministers, the brothers later known as Rupa and Sanatana, became Chaitanya's disciples."
+   ]
+  },
+  {
+   "heading": "The ascetic of Puri",
+   "when": "1510–1534",
+   "text": [
+    "In 1510 he took the vows of an ascetic and the name Krishna Chaitanya, and went to Puri, to the temple of Jagannath. He travelled through south India for about two years and later walked to Vrindavan, near Mathura, the land of Krishna's childhood. He sent Rupa, Sanatana and others there to find the places of Krishna's stories and to write the theology of the movement.",
+    "At Puri the Gajapati king [[person:prataparudra-gajapati|Prataparudra]] became his follower. In his last years, the biographies say, he lived in a state of rapture, longing for Krishna as Radha did. He died at Puri in 1534. How he died is not known; legends say he merged into an image of Jagannath or walked into the sea."
+   ]
+  }
+ ],
+ "legacy": [
+  "His followers carried his way of devotion far beyond Bengal: in the eighteenth century [[person:pamheiba|Pamheiba]] of Manipur was initiated in his tradition, and in 1966 the International Society for Krishna Consciousness, founded in New York, took the chanting of Krishna's names to the whole world."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Biographies written by his followers, among them the Sanskrit account of Murari Gupta, who knew him, and the Bengali Chaitanya Bhagavata of Vrindavan Das; eight Sanskrit verses are credited to him."
+  },
+  {
+   "label": "tradition",
+   "text": "The fullest life, Krishnadasa Kaviraja's Chaitanya Charitamrita, was written in Vrindavan decades after his death, and its miracle stories are told as faith."
+  },
+  {
+   "label": "debated",
+   "text": "The circumstances of his death, and the date of the Chaitanya Charitamrita."
+  }
+ ],
+ "related": [
+  "prataparudra-gajapati",
+  "alauddin-husain-shah",
+  "pamheiba"
+ ],
+ "sources": [
+  {
+   "title": "Chaitanya Mahaprabhu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu",
+   "unverified": true
+  },
+  {
+   "title": "Edward C. Dimock and Tony K. Stewart (trans.), Caitanya Caritamrta of Krsnadasa Kaviraja (Harvard Oriental Series, 1999)",
+   "url": "https://openlibrary.org/search?q=Caitanya+Caritamrta+Dimock+Stewart",
+   "unverified": true
+  },
+  {
+   "title": "Tony K. Stewart, The Final Word: The Caitanya Caritamrta and the Grammar of Religious Tradition (Oxford, 2010)",
+   "url": "https://openlibrary.org/search?q=The+Final+Word+Caitanya+Caritamrta+Stewart",
+   "unverified": true
+  }
+ ]
+}

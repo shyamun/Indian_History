@@ -1,0 +1,77 @@
+{
+ "id": "karaikkal-ammaiyar",
+ "name": "Karaikkal Ammaiyar",
+ "names": {
+  "hi": "कारैक्काल अम्मैयार",
+  "kn": "ಕಾರೈಕ್ಕಾಲ್ ಅಮ್ಮೈಯಾರ್",
+  "ta": "காரைக்கால் அம்மையார்",
+  "te": "కారైక్కాల్ అమ్మైయార్",
+  "ml": "കാരൈക്കാൽ അമ്മൈയാർ"
+ },
+ "tagline": "Merchant's wife of Karaikal who asked Shiva to take away her beauty, and one of the first Tamil poets of devotion",
+ "life": "6th century",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "nagapattinam"
+ ],
+ "summary": "Karaikkal Ammaiyar, 'the mother of Karaikal', is one of three women among the sixty-three Nayanars, the Tamil saints of Shiva, and probably the earliest of them all. Her poems are among the oldest Tamil hymns of personal devotion, and among the first to describe Shiva dancing in the cremation ground. Tradition says she was a merchant's wife whose husband fled in fear of her holiness, and who asked to be made into a skeletal ghoul so that she could serve Shiva alone. All we know of her life comes from that legend.",
+ "story": [
+  {
+   "heading": "The mangoes",
+   "when": "6th century",
+   "text": [
+    "The Periya Puranam, written about six hundred years later, says she was born Punithavati, the daughter of a merchant of Karaikal on the coast, and married a merchant named Paramadattan. One day he sent home two mangoes. She gave one to a hungry devotee of Shiva. When her husband asked for the second, she prayed, and a mango appeared in her hand.",
+    "Afraid of a wife who could work wonders, the husband sailed away, settled in the Pandya country and married again. When her family took her to him, he fell at her feet and called her a goddess. She then asked Shiva to take away the flesh and beauty she had kept for her husband and give her the body of a pey, a ghoul of the burning grounds."
+   ]
+  },
+  {
+   "heading": "The ghoul who sang",
+   "when": "6th century",
+   "text": [
+    "The legend says she went to Mount Kailash walking on her hands, so as not to tread on holy ground, and that Shiva greeted her as 'Mother'. He sent her to Tiruvalangadu, west of today's Chennai, to sing forever at his feet while he dances.",
+    "Her works are the Arputa Tiruvantati, a chain of 101 verses, a shorter garland of twenty verses, and two hymns on Shiva's dance at Tiruvalangadu. She describes herself as a gaunt ghoul with bulging veins among the jackals and corpses, watching the god dance with joy. Later sculptors, especially in [[dynasty:cholas|Chola]] bronzes, show her that way: a skeletal woman seated with cymbals."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her poems are in the eleventh book of the Tirumurai, the Tamil Shaiva canon, and she stands at the start of the line of Tamil saints that includes [[person:appar|Appar]]. Karaikal still holds a mango festival in her memory each year. See [[dynasty:bhakti-saints|the bhakti saints]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her poems survive in the Tirumurai. They show a woman poet who chose a frightening image of herself, but they give no dates or events."
+  },
+  {
+   "label": "tradition",
+   "text": "Her name, her marriage, the mangoes, the journey to Kailash and her death at Tiruvalangadu come from the Periya Puranam of the twelfth century."
+  },
+  {
+   "label": "debated",
+   "text": "Her date: most scholars place her in the sixth century, some earlier, on the evidence of her language and verse forms."
+  }
+ ],
+ "related": [
+  "appar",
+  "andal",
+  "akka-mahadevi"
+ ],
+ "sources": [
+  {
+   "title": "Elaine Craddock, Siva's Demon Devotee: Kāraikkāl Ammaiyār (State University of New York Press, 2010)",
+   "url": "https://openlibrary.org/search?q=Siva's+Demon+Devotee+Craddock",
+   "unverified": true
+  },
+  {
+   "title": "Indira Viswanathan Peterson, Poems to Śiva: The Hymns of the Tamil Saints (Princeton University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Poems+to+Siva+Peterson",
+   "unverified": true
+  },
+  {
+   "title": "Karaikkal Ammaiyar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Karaikkal_Ammaiyar",
+   "unverified": true
+  }
+ ]
+}

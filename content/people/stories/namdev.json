@@ -1,0 +1,77 @@
+{
+ "id": "namdev",
+ "name": "Namdev",
+ "names": {
+  "hi": "नामदेव",
+  "kn": "ನಾಮದೇವ",
+  "ta": "நாம்தேவ்",
+  "te": "నామ్‌దేవ్",
+  "ml": "നാംദേവ്"
+ },
+ "tagline": "Tailor-poet of Pandharpur whose Marathi songs began the Varkari tradition and whose Hindi hymns are in the Sikh scripture",
+ "life": "c. 1270–1350",
+ "regions": [
+  "deccan",
+  "northwest"
+ ],
+ "places": [
+  "amritsar"
+ ],
+ "summary": "Namdev was a tailor of Maharashtra who sang to Vithoba, the god of Pandharpur, in the language of ordinary people. With Jnaneshwar he is remembered as a founder of the Varkari tradition, whose pilgrims still walk to Pandharpur every year. Tradition says he later lived for many years in the Punjab, and about sixty of his hymns were placed in the Sikh scripture. Almost everything about his life comes from songs and traditions written down long after him.",
+ "story": [
+  {
+   "heading": "The tailor and the god",
+   "when": "c. 1270–1300",
+   "text": [
+    "By tradition Namdev was born in about 1270 in the village of Narsi in Maharashtra, into a family of tailors, a caste low in the eyes of the Brahmins. His family were devotees of Vithoba, or Vitthal, at Pandharpur, and the stories say that as a boy he offered food to the image and wept until the god ate it.",
+    "The traditions tell that Namdev at first thought himself the god's favourite, until older saints mocked his pride. They say he then took as his teacher Visoba Khechar, and that he travelled with the young [[person:jnaneshwar|Jnaneshwar]] and his brothers and sister to holy places across India. Whether the two men really met cannot be proved, but the Varkari tradition has always paired them."
+   ]
+  },
+  {
+   "heading": "Songs for everyone",
+   "when": "c. 1300–1350",
+   "text": [
+    "Namdev sang in abhangs, short Marathi verses meant to be sung together. More than two thousand are credited to him, though not all can be his. They praise the name of God, mock empty ritual and say that a tailor's love counts as much as a priest's learning. Around him gathered people of many castes: the maid and poet Janabai, who worked in his household, the potter Gora and the Mahar [[person:chokhamela|Chokhamela]], who was not allowed inside the temple. A tradition says that when Chokhamela died, Namdev carried his bones to Pandharpur and buried them at the temple door.",
+    "Tradition also says that Namdev went north and lived for more than twenty years at Ghuman, in today's Gurdaspur district of the Punjab, where a shrine to him stands. He sang there in a Hindi mixed with Punjabi. He is said to have died in about 1350; one tradition places his death at Pandharpur, where the first step of the Vitthal temple is named after him, and another at Ghuman. See [[dynasty:bhakti-saints|the bhakti saints]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "When [[person:guru-arjan|Guru Arjan]] compiled the Sikh scripture in 1604, he included sixty-one hymns under Namdev's name, beside those of [[person:kabir|Kabir]] and other saints, so Namdev is honoured in Maharashtra and in the Punjab alike. Tailor communities in many parts of India claim him as their own saint."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His hymns in the Guru Granth Sahib were fixed in writing in 1604, about two and a half centuries after his death. Marathi manuscripts of his abhangs are later still."
+  },
+  {
+   "label": "tradition",
+   "text": "His birth, his teacher, his journeys with Jnaneshwar, his years in the Punjab and the place of his death all come from Varkari and Sikh traditions."
+  },
+  {
+   "label": "debated",
+   "text": "Which of the songs under his name are really his, and whether the Marathi Namdev and the Namdev of the Punjab hymns were one man or whose songs were joined under one famous name."
+  }
+ ],
+ "related": [
+  "jnaneshwar",
+  "chokhamela",
+  "kabir"
+ ],
+ "sources": [
+  {
+   "title": "Namdev (1270–1350), The Encyclopaedia of Sikhism (Punjabi University, Patiala)",
+   "url": "https://eos.learnpunjabi.org/NAMDEV%20(1270-1350).html"
+  },
+  {
+   "title": "Christian Lee Novetzke, Religion and Public Memory: A Cultural History of Saint Namdev in India (Columbia University Press, 2008)",
+   "url": "https://openlibrary.org/search?q=Religion+and+Public+Memory+Namdev+Novetzke",
+   "unverified": true
+  },
+  {
+   "title": "Winand M. Callewaert and Mukund Lath, The Hindi Songs of Namdev (Peeters, 1989)",
+   "url": "https://openlibrary.org/search?q=The+Hindi+Songs+of+Namdev",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "biswa-singha",
+ "name": "Biswa Singha",
+ "names": {
+  "hi": "विश्व सिंह",
+  "kn": "ವಿಶ್ವ ಸಿಂಹ",
+  "ta": "விஸ்வ சிங்கா",
+  "te": "బిశ్వ సింఘ",
+  "ml": "ബിശ്വ സിംഹൻ"
+ },
+ "tagline": "Koch chief who united the Mech and Koch clans and founded the Koch kingdom of western Assam and north Bengal",
+ "life": "reigned c. 1515–1540",
+ "regions": [
+  "northeast",
+  "east"
+ ],
+ "places": [
+  "guwahati"
+ ],
+ "summary": "Biswa Singha, born Bisu, founded the Koch kingdom in the lands west of the Ahoms, where the old kingdoms of Kamarupa and Kamata had broken up. The family chronicles say he was the son of a Mech headman from the Chikna hills and a Koch mother, that he defeated the local landlords called Bhuyans, and that he was crowned around 1515. Brahmin priests gave him a Hindu name and a divine father, and he sent his sons to study Sanskrit in Benares. His son Naranarayan made the kingdom the strongest in the valley.",
+ "story": [
+  {
+   "heading": "From Bisu to Biswa Singha",
+   "when": "c. 1500–1515",
+   "text": [
+    "At the end of the fifteenth century the sultan of Bengal overran the kingdom of Kamata in the west of the Brahmaputra valley. Local landlords, the Bhuyans, drove out the Bengal garrisons but formed no kingdom. According to the family chronicles, Bisu was the son of Hariya Mandal, head of twelve Mech families in the Chikna hills, in today's Kokrajhar district, and of Hira, a Koch woman. He gathered the Mech, Koch and other clans and beat the Bhuyan chiefs one by one; one, a story says, he caught off guard during the Bihu festival. He was crowned around 1515.",
+    "Read about [[dynasty:kings-of-kamarupa|the kings of Kamarupa and Koch Bihar]]."
+   ]
+  },
+  {
+   "heading": "A Hindu king",
+   "when": "c. 1515–1540",
+   "text": [
+    "Brahmin priests declared him a son of Shiva, and he took the name Biswa Singha; his family later called themselves Rajbanshi. He moved his capital from the hills down to the plains and invited priests from Kanauj, Mithila, Benares and Puri. He sent his sons Malladev and Sukladhvaj to study with a scholar named Brahmananda in Benares. They became [[person:naranarayan|Naranarayan]] and his famous general Chilarai."
+   ]
+  },
+  {
+   "heading": "Between Bengal and the Ahoms",
+   "when": "1530s–1540",
+   "text": [
+    "The Ahom chronicles record that around 1537 he failed in an attack on the Ahom kingdom of [[person:suhungmung|Suhungmung]], visited the Ahom court and agreed to send yearly tribute. He died around 1540; the chronicles disagree on the cause. Malladev came home from Benares, drove out a half-brother who had claimed the throne, and ruled as Naranarayan."
+   ]
+  }
+ ],
+ "legacy": [
+  "The kingdom he founded lasted, in its western half, as Cooch Behar until it joined India in 1949."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Most of his life comes from family chronicles such as the Darrang Raj Vamsavali, written in later centuries, which mix history with legend, including his birth as a son of Shiva."
+  },
+  {
+   "label": "evidence",
+   "text": "Ahom chronicles confirm the rise of Koch power in his time, but the years of his coronation and death are approximate."
+  }
+ ],
+ "related": [
+  "naranarayan",
+  "suhungmung",
+  "shankardev"
+ ],
+ "sources": [
+  {
+   "title": "Biswa Singha (Wikipedia, via Wikiwand)",
+   "url": "https://wikiwand.com/en/Biswa_Singha"
+  },
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "S. L. Baruah, A Comprehensive History of Assam (Munshiram Manoharlal, 1985)",
+   "url": "https://openlibrary.org/search?q=A+Comprehensive+History+of+Assam+Baruah",
+   "unverified": true
+  }
+ ]
+}

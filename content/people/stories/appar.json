@@ -1,0 +1,83 @@
+{
+ "id": "appar",
+ "name": "Appar (Tirunavukkarasar)",
+ "names": {
+  "hi": "अप्पर (तिरुनावुक्करसर)",
+  "kn": "ಅಪ್ಪರ್ (ತಿರುನಾವುಕ್ಕರಸರ್)",
+  "ta": "அப்பர் (திருநாவுக்கரசர்)",
+  "te": "అప్పర్ (తిరునావుక్కరసర్)",
+  "ml": "അപ്പർ (തിരുനാവുക്കരശർ)"
+ },
+ "tagline": "Jain monk who returned to Shiva, sang hymns of the Tevaram and, tradition says, won over the Pallava king Mahendravarman",
+ "life": "7th century",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "kanchipuram"
+ ],
+ "summary": "Appar, whose temple name is Tirunavukkarasar, 'king of speech', was one of the Nayanars, the Tamil poet-saints of Shiva. Tradition says he spent his youth as a Jain monk, came back to Shiva after a terrible illness, survived the punishments of a Pallava king and then converted him. About three hundred of his hymns survive and form three books of the Tevaram. He travelled from temple to temple, and the shrines he sang of are still honoured.",
+ "story": [
+  {
+   "heading": "Dharmasena the Jain",
+   "when": "early 7th century",
+   "text": [
+    "According to the Periya Puranam, a life of the Shaiva saints written in the twelfth century, he was born Marulnikkiyar at Tiruvamur, in a landowning Vellala family. After his parents died he left home and became a Jain monk under the name Dharmasena, at the Jain centre of Pataliputra, today's Tiruppadirippuliyur near Cuddalore.",
+    "His elder sister Tilakavati stayed true to Shiva. The story says that he was struck by a pain in the stomach that no Jain remedy could cure, went to her at Tiruvadigai, and was healed in Shiva's temple there as he sang his first hymn."
+   ]
+  },
+  {
+   "heading": "The king and the saint",
+   "when": "early 7th century",
+   "text": [
+    "The Jains, the tradition says, complained to the Pallava king, who is usually identified as [[person:mahendravarman-i|Mahendravarman I]] of Kanchipuram. The king had him shut in a lime kiln, given poison, thrown before an elephant and cast into the sea tied to a stone; each time he was saved, and the stone floated. In the end the king himself turned to Shiva. Historians often point to a verse in Mahendravarman's cave at Tiruchirappalli that seems to speak of the king turning back from another path to Shiva. See [[dynasty:pallavas|the Pallavas]]."
+   ]
+  },
+  {
+   "heading": "Walking from temple to temple",
+   "when": "7th century",
+   "text": [
+    "For the rest of his long life he walked from shrine to shrine in the Kaveri delta and beyond, singing and clearing grass from temple courtyards with a small hoe, which became his emblem. He met the boy-saint Sambandar, who called him Appar, 'father'. One hymn declares that, as Shiva's servant, he is subject to no one and fears neither death nor hell. Tradition says he died at Tiruppugalur at the age of eighty-one."
+   ]
+  }
+ ],
+ "legacy": [
+  "His hymns form books four to six of the Tirumurai, the Tamil Shaiva canon, and are still sung by temple singers called oduvars. With Sambandar and Sundarar he is one of the three poets of the Tevaram. See [[dynasty:bhakti-saints|the bhakti saints]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own hymns, which name the temples he visited, and the inscriptions of Mahendravarman I."
+  },
+  {
+   "label": "tradition",
+   "text": "His Jain years, his healing and his ordeals come from the Periya Puranam, written some five hundred years after him."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the persecuting king was Mahendravarman I, and how far the story of Jain hostility reflects his time rather than the later rivalry of the two faiths."
+  }
+ ],
+ "related": [
+  "mahendravarman-i",
+  "karaikkal-ammaiyar",
+  "andal"
+ ],
+ "sources": [
+  {
+   "title": "Indira Viswanathan Peterson, Poems to Śiva: The Hymns of the Tamil Saints (Princeton University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Poems+to+Siva+Peterson",
+   "unverified": true
+  },
+  {
+   "title": "Kamil V. Zvelebil, Tamil Literature (Otto Harrassowitz, 1974)",
+   "url": "https://openlibrary.org/search?q=Zvelebil+Tamil+Literature",
+   "unverified": true
+  },
+  {
+   "title": "Appar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Appar",
+   "unverified": true
+  }
+ ]
+}

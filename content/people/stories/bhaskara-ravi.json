@@ -1,0 +1,75 @@
+{
+ "id": "bhaskara-ravi",
+ "name": "Bhaskara Ravi",
+ "names": {
+  "hi": "भास्कर रवि",
+  "kn": "ಭಾಸ್ಕರ ರವಿ",
+  "ta": "பாஸ்கர ரவி",
+  "te": "భాస్కర రవి",
+  "ml": "ഭാസ്കര രവി"
+ },
+ "tagline": "Chera king of Kerala whose copper plates of about 1000 gave the Jewish merchant Joseph Rabban seventy-two privileges",
+ "life": "ruled c. 962–1021",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "muziris"
+ ],
+ "summary": "Bhaskara Ravi Manukuladitya ruled the Chera kingdom of Kerala from about 962 to 1021, by the reckoning of most historians. He is best known for copper plates of about 1000 that give a Jewish merchant, Joseph Rabban, rights and honours for himself and his heirs \"as long as the sun and moon endure\". His long reign fell in the years when the Chola kings of the Tamil country began to attack Kerala.",
+ "story": [
+  {
+   "heading": "The Jewish plates",
+   "when": "c. 1000",
+   "text": [
+    "The plates were issued while the king stayed at Muyirikkode, near the old port of Muziris. They give Joseph Rabban, a leading merchant of Kodungallur, the headship of the anjuvannam, a guild of merchants from West Asia, with tolls on boats and carts, freedom from duties and weighing fees, and marks of honour: the day lamp, the palanquin, the umbrella, the kettledrum and trumpet, \"and the rest of the seventy-two privileges\". Five chiefs of Kerala's districts and a commander of the eastern forces were witnesses.",
+    "The plates are dated in the king's \"thirty-sixth year opposite the second year\", which is why historians place them about 1000. The Jews of Kochi had their own older traditional dates. The plates are still kept in the Paradesi Synagogue at Mattancherry in Kochi."
+   ]
+  },
+  {
+   "heading": "The Chola threat",
+   "when": "c. 990s–1021",
+   "text": [
+    "In these years [[person:rajaraja-i|Rajaraja I]] made the [[dynasty:cholas|Cholas]] the strongest power in the south. His inscriptions say he destroyed the Chera fleet at Kandalur Salai on the Kerala coast, and Chola attacks on Kerala began around the end of the 10th century. Some historians think the grant to Joseph Rabban may have rewarded help, in money or men, at a time of war, but the plates do not say so."
+   ]
+  }
+ ],
+ "legacy": [
+  "The plates are the founding charter of the Jews of Kerala, one of the oldest Jewish communities in Asia, and a reminder of the Perumals' open coast."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Jewish copper plates and other inscriptions in his name; Chola inscriptions for the wars."
+  },
+  {
+   "label": "tradition",
+   "text": "Cochin Jewish tradition gives the plates a much earlier date and remembers Joseph Rabban as a ruler of Shingly (Kodungallur)."
+  },
+  {
+   "label": "debated",
+   "text": "The exact date of the plates, and whether all the records in his name belong to one king; some older historians counted more than one Bhaskara Ravi."
+  }
+ ],
+ "related": [
+  "sthanu-ravi",
+  "rajaraja-i",
+  "rama-kulasekhara"
+ ],
+ "sources": [
+  {
+   "title": "Prime Minister's Office: PM's gifts to PM Benjamin Netanyahu (on the Cochin Jewish copper plates)",
+   "url": "https://www.pmindia.gov.in/en/news_updates/pms-gifts-to-pm-benjamin-netanyahu/"
+  },
+  {
+   "title": "Jewish copper plates of Cochin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jewish_copper_plates_of_Cochin",
+   "unverified": true
+  },
+  {
+   "title": "M. G. S. Narayanan, Perumals of Kerala (CosmoBooks, 2013)",
+   "url": "https://openlibrary.org/search?q=Perumals+of+Kerala+Narayanan",
+   "unverified": true
+  }
+ ]
+}

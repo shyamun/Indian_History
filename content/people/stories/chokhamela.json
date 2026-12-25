@@ -1,0 +1,83 @@
+{
+ "id": "chokhamela",
+ "name": "Chokhamela",
+ "names": {
+  "hi": "चोखामेला",
+  "kn": "ಚೋಖಾಮೇಳ",
+  "ta": "சொக்காமேளா",
+  "te": "చోఖామేళా",
+  "ml": "ചോഖാമേള"
+ },
+ "tagline": "Mahar poet-saint of Mangalvedha, near Pandharpur, who sang to Vithoba from outside the temple door",
+ "life": "died c. 1338, by tradition",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "sholapur"
+ ],
+ "summary": "Chokhamela was a Mahar, a man of a caste treated as untouchable, who lived at Mangalvedha near Pandharpur in the fourteenth century. A follower of Namdev, he sang abhangas to Vithoba that ask why God made him impure and why he must stand outside the temple. His wife, sister, brother-in-law and son also composed songs. Tradition says he died when a wall he was forced to help build fell on him, and his samadhi lies at the foot of the steps of the Pandharpur temple.",
+ "story": [
+  {
+   "heading": "The Mahar of Mangalvedha",
+   "when": "14th century",
+   "text": [
+    "Tradition places his birth at Mehuna Raja in Vidarbha and his life at Mangalvedha, a few hours' walk from Pandharpur. As a Mahar he did the village's lowest work, such as carrying away dead animals and guarding boundaries, and he was not allowed inside the temple of Vithoba. He became a follower of [[person:namdev|Namdev]], the tailor-saint, in the circle of devotees around [[person:jnaneshwar|Jnaneshwar]]. Read [[dynasty:bhakti-saints|the story of the bhakti saints]].",
+    "His family made songs too: his wife Soyrabai, his sister Nirmala, her husband Banka and his son Karmamela. Together they are the first known family of Dalit poets in Marathi."
+   ]
+  },
+  {
+   "heading": "Songs from the threshold",
+   "text": [
+    "About three hundred abhangas carry his name. In them he praises Vithoba and the company of saints, but he also asks hard questions: why God gave him a low birth, how anything can be impure when God is in everything, why the priests keep him out. Some songs accept his lot humbly; others protest it. Legends tell that Vithoba came out to eat with him, and that the priests beat Chokhamela when they found God's necklace on him.",
+    "Tradition says he died in about 1338 when a wall being built at Mangalvedha collapsed on the Mahars working on it. Namdev, the story goes, found his bones among the dead because they murmured Vithoba's name, and buried them at the foot of the temple steps in Pandharpur, where pilgrims still pass his samadhi."
+   ]
+  },
+  {
+   "heading": "Read again",
+   "when": "20th century",
+   "text": [
+    "Modern Dalit thinkers read him in two ways. [[person:b-r-ambedkar|B. R. Ambedkar]] dedicated his book The Untouchables (1948) to the memory of Nandanar, Ravidas and Chokhamela. Some Dalit writers have criticised the humility of his songs; others hear in them the first protest. Read [[dynasty:dalit-movement|the story of the Dalit movement]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His questions, put to God from outside the temple door, are among the oldest written words of an untouchable in any Indian language."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The abhangas credited to him and his family, preserved by singing in the Varkari tradition and in later manuscripts; his samadhi at Pandharpur."
+  },
+  {
+   "label": "tradition",
+   "text": "His birthplace, the date and manner of his death, and the miracles come from songs and saints' lives written much later. The record of his life is thin."
+  },
+  {
+   "label": "debated",
+   "text": "Which songs are really his, and whether his poems should be read as acceptance of caste or protest against it."
+  }
+ ],
+ "related": [
+  "namdev",
+  "jnaneshwar",
+  "b-r-ambedkar"
+ ],
+ "sources": [
+  {
+   "title": "Chokhamela (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chokhamela",
+   "unverified": true
+  },
+  {
+   "title": "Rohini Mokashi-Punekar (trans.), On the Threshold: Songs of Chokhamela (2005)",
+   "url": "https://openlibrary.org/search?q=On+the+Threshold+Songs+of+Chokhamela",
+   "unverified": true
+  },
+  {
+   "title": "Eleanor Zelliot and Rohini Mokashi-Punekar (eds.), Untouchable Saints: An Indian Phenomenon (Manohar, 2005)",
+   "url": "https://openlibrary.org/search?q=Untouchable+Saints+An+Indian+Phenomenon+Zelliot",
+   "unverified": true
+  }
+ ]
+}

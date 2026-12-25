@@ -1,0 +1,77 @@
+{
+ "id": "sangram-shah",
+ "name": "Sangram Shah",
+ "names": {
+  "hi": "संग्राम शाह",
+  "kn": "ಸಂಗ್ರಾಮ್ ಶಾ",
+  "ta": "சங்கிராம் ஷா",
+  "te": "సంగ్రామ్ షా",
+  "ml": "സംഗ്രാം ഷാ"
+ },
+ "tagline": "Gond king of Garha who, as tradition says, ruled fifty-two forts, and was father-in-law of Rani Durgavati",
+ "life": "early 16th century",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur"
+ ],
+ "summary": "Sangram Shah, born Aman Das, was the most powerful of the early Gond kings of Garha, near today's Jabalpur. Abul Fazl says that he seized the throne by killing his own father, and the family's tradition says that he went on to rule fifty-two forts. He married his eldest son, Dalpat Shah, to the Chandela princess Durgavati. Almost everything about him comes from one Mughal history, one later inscription and family tradition.",
+ "story": [
+  {
+   "heading": "A violent rise",
+   "when": "early 16th century",
+   "text": [
+    "Abul Fazl, Akbar's historian, tells the story of his youth. Aman Das was the elder son of Arjun Das, ruler of Garha. His father confined him for bad behaviour; he escaped and served Birsingh Deo, the Baghela raja of Rewa, who treated him as a son. Then, while Birsingh Deo was away serving Sikandar Lodi at Delhi, Aman Das came home, killed his father and made himself king. Birsingh Deo marched on Garha but forgave him when he showed remorse.",
+    "Abul Fazl also says that Aman Das later helped Bahadur Shah, sultan of Gujarat, take the fort of Raisen, which happened in 1532, and received from him the title Sangram Shah."
+   ]
+  },
+  {
+   "heading": "Fifty-two forts",
+   "when": "early 16th century",
+   "text": [
+    "Under him the [[dynasty:gonds-of-garha|Gond kingdom of Garha]] grew across the upper Narmada valley. Family tradition says that he held fifty-two forts, and an inscription of 1667 at Ramnagar near Mandla, which lists the kings of the line, praises him as a terror to his enemies. Later writers credit him with Sanskrit learning and with patronage of poets.",
+    "He made an alliance with the Chandela rulers of Mahoba and Kalinjar to the north by marrying his son Dalpat Shah to [[person:rani-durgavati|Durgavati]]. Dalpat Shah succeeded him but died young, and Durgavati ruled for her son [[person:vir-narayan|Vir Narayan]] until the Mughal conquest of 1564."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the king who made Garha a large regional power, and the fifty-two forts became the kingdom's lasting image."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record is thin: Abul Fazl's Akbarnama, written decades after his death at the court of the Mughals who later conquered Garha, and the Ramnagar inscription of 1667."
+  },
+  {
+   "label": "tradition",
+   "text": "The fifty-two forts, the size of his kingdom and the years of his reign come from family and local tradition."
+  },
+  {
+   "label": "debated",
+   "text": "His dates are uncertain, and modern books give different years for the start and end of his reign."
+  }
+ ],
+ "related": [
+  "rani-durgavati",
+  "vir-narayan",
+  "shankar-shah-raghunath-shah"
+ ],
+ "sources": [
+  {
+   "title": "Abu'l-Fazl, The Akbarnama, translated by H. Beveridge (1897–1921)",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Sangram Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sangram_Shah",
+   "unverified": true
+  },
+  {
+   "title": "Garha Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Garha_Kingdom",
+   "unverified": true
+  }
+ ]
+}

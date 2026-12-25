@@ -1,0 +1,79 @@
+{
+ "id": "manavikrama",
+ "name": "Manavikrama",
+ "names": {
+  "hi": "मानविक्रम",
+  "kn": "ಮಾನವಿಕ್ರಮ",
+  "ta": "மானவிக்கிரமன்",
+  "te": "మానవిక్రమ",
+  "ml": "മാനവിക്രമൻ"
+ },
+ "tagline": "The Zamorin of Calicut who received Vasco da Gama in 1498 and refused the Portuguese special rights",
+ "life": "ruling in 1498",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "calicut"
+ ],
+ "summary": "In May 1498 the Zamorin, the king of the port of Calicut, received [[person:vasco-da-gama|Vasco da Gama]], the first European known to reach India by sea round Africa. The app's list of the Zamorins names him Manavikrama, a name used by several kings of the family, but the records of the time give only his title. He treated the Portuguese as one more group of traders: they were welcome to buy and sell, but had to pay customs like everyone else. When they asked for more, the long conflict between Calicut and Portugal began.",
+ "story": [
+  {
+   "heading": "A king of an open port",
+   "when": "before 1498",
+   "text": [
+    "The Zamorins (Samoothiri) of the Eradi family ruled Calicut, the leading pepper port of the Malabar coast. Their wealth came from trade, and they kept the port open to Mappila Muslims, Arab and Persian merchants, Gujaratis, Chettis and others. Pepper, ginger and other spices went from Calicut to the Red Sea and on to Europe."
+   ]
+  },
+  {
+   "heading": "Meeting da Gama",
+   "when": "May–August 1498",
+   "text": [
+    "Da Gama's ships anchored near Calicut on 20 May 1498. The Zamorin, who was away from the city, came back to receive him. The Portuguese journal of the voyage says he lay on a couch chewing betel while da Gama spoke of a powerful king who wanted friendship and trade. The next day the Zamorin's officials laughed at the presents: striped cloth, hats, coral, washbasins, a little sugar, oil and honey. A king's gift, they said, should be gold.",
+    "The Portuguese were allowed a small store on shore, but their goods sold badly. When da Gama asked to leave an agent behind, the Zamorin asked for customs duty, as all merchants paid. Both sides took hostages, and da Gama sailed at the end of August with a small cargo and several Malabar men on board. The Portuguese blamed the Muslim merchants for turning the king against them; the king's men, for their part, saw strangers with little to sell and no credit. Read [[event:vasco-da-gama-at-calicut|the story of da Gama's arrival]]."
+   ]
+  },
+  {
+   "heading": "Cannon at Calicut",
+   "when": "1500–1502",
+   "text": [
+    "Portugal came back in force. In 1500 a fleet under Pedro Álvares Cabral fought at Calicut and bombarded the city, then went to Kochi, whose ruler was the Zamorin's rival. In 1502 da Gama returned with an armed fleet. The [[dynasty:cheras-and-zamorins|Zamorins]] and their admirals, the Kunjali Marakkars, fought the Portuguese at sea for the next century."
+   ]
+  }
+ ],
+ "legacy": [
+  "His refusal to give one group of foreigners special rights in an open market marks the moment when the Indian Ocean trade met European guns."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Roteiro, the anonymous journal of da Gama's first voyage, and later Portuguese chronicles; Malayalam palace records and Arabic works from Malabar for the Calicut side."
+  },
+  {
+   "label": "debated",
+   "text": "His personal name. The Portuguese and Malabar records call him only by his title, and historians are not sure that the Zamorin of 1498 was called Manavikrama."
+  }
+ ],
+ "related": [
+  "vasco-da-gama",
+  "manaveda",
+  "afonso-de-albuquerque"
+ ],
+ "sources": [
+  {
+   "title": "A Journal of the First Voyage of Vasco da Gama, 1497–1499, translated by E. G. Ravenstein (Hakluyt Society, 1898)",
+   "url": "https://openlibrary.org/search?q=Journal+of+the+First+Voyage+of+Vasco+da+Gama+Ravenstein",
+   "unverified": true
+  },
+  {
+   "title": "Sebastian R. Prange, \"The Pagan King Replies: An Indian Perspective on the Portuguese Arrival in India\", Itinerario 41 (2017)",
+   "url": "https://www.cambridge.org/core/product/1ED539544CB9F19550CBC77E85D6B6FD",
+   "unverified": true
+  },
+  {
+   "title": "K. V. Krishna Ayyar, The Zamorins of Calicut (1938)",
+   "url": "https://openlibrary.org/search?q=The+Zamorins+of+Calicut+Krishna+Ayyar",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "harjaravarman",
+ "name": "Harjaravarman",
+ "names": {
+  "hi": "हर्जरवर्मन",
+  "kn": "ಹರ್ಜರವರ್ಮನ್",
+  "ta": "ஹர்ஜரவர்மன்",
+  "te": "హర్జరవర్మ",
+  "ml": "ഹർജരവർമൻ"
+ },
+ "tagline": "King of Kamarupa in the early ninth century, of the line of Salastambha, known from a rock inscription at Tezpur",
+ "life": "reigned c. 815–832",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "guwahati"
+ ],
+ "summary": "Harjaravarman ruled Kamarupa, in today's Assam, in the early ninth century. He belonged to the second dynasty of the kingdom, founded by a chief named Salastambha, whom later records call a lord of the Mlechchhas. A rock inscription of his reign on the bank of the Brahmaputra near Tezpur is dated to 829–830, and a copper plate found at Hayunthal names his mother and his queen. Beyond these records little is known of his reign.",
+ "story": [
+  {
+   "heading": "The second house",
+   "when": "c. 650–815",
+   "text": [
+    "After [[person:bhaskaravarman|Bhaskaravarman]] died around 650, apparently without an heir, a chief named Salastambha took power in Kamarupa. Inscriptions of the later Pala kings of Kamarupa call him lord of the Mlechchhas, outsiders to the Brahmin order. Some historians think his family came from the Bodo-speaking Mech peoples. His descendants used Sanskrit titles, gave land to Brahmins and, like the kings before them, traced their line to the legendary Naraka.",
+    "Their capital is usually read as Haruppeshvara, though scholars have argued over the reading, and is placed at or near today's Tezpur on the Brahmaputra. Read about [[dynasty:kings-of-kamarupa|the kings of Kamarupa and Koch Bihar]]."
+   ]
+  },
+  {
+   "heading": "Harjaravarman's records",
+   "when": "c. 815–832",
+   "text": [
+    "Harjaravarman was the son of a king named Pralambha and his queen Jivadevi. His best-known record is cut on a boulder by the river about two kilometres from Tezpur. It is dated in the year 510 of the Gupta era, 829–830 CE, and is a royal order warning fishermen not to cross into a marked stretch of water. A copper plate of his found at Hayunthal records a grant of land and names his mother and his queen.",
+    "His son Vanamalavarman, whose own grants were found at Tezpur, ruled after him. Later the line died out, and a new king, [[person:brahmapala|Brahmapala]], was chosen in its place."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Tezpur rock inscription is one of the few dated records of early Assam, and it fixes the time of his dynasty."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tezpur rock inscription, dated 829–830, his Hayunthal copper plate, and the grants of his son Vanamalavarman."
+  },
+  {
+   "label": "debated",
+   "text": "The origin of the Salastambha family and the meaning of the name Mlechchha, the exact reading of the capital's name, and the length of his reign, which is approximate."
+  }
+ ],
+ "related": [
+  "bhaskaravarman",
+  "brahmapala",
+  "pushyavarman"
+ ],
+ "sources": [
+  {
+   "title": "Tezpur rock inscription (Archaeological Survey of India, Guwahati Circle)",
+   "url": "https://www.asiguwahaticircle.gov.in/rock%20inscription.html"
+  },
+  {
+   "title": "Epigraphia Indica, vol. 29 (1951–52), notes on the inscriptions of the kings of Pragjyotisha (whatisindia.com reproduction)",
+   "url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol29_1951-52/chaudhury6.html"
+  },
+  {
+   "title": "Nayanjot Lahiri, Pre-Ahom Assam: Studies in the Inscriptions of Assam between the Fifth and the Thirteenth Centuries AD (Munshiram Manoharlal, 1991)",
+   "url": "https://openlibrary.org/search?q=Pre-Ahom+Assam+Nayanjot+Lahiri",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "avantivarman",
+ "name": "Avantivarman",
+ "names": {
+  "hi": "अवंतिवर्मन",
+  "kn": "ಅವಂತಿವರ್ಮನ್",
+  "ta": "அவந்திவர்மன்",
+  "te": "అవంతివర్మ",
+  "ml": "അവന്തിവർമൻ"
+ },
+ "tagline": "King of Kashmir who chose peace over conquest, paid for Suyya's flood works and gathered poets and critics at his court",
+ "life": "reigned c. 855–883",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "avantipora",
+  "srinagar"
+ ],
+ "summary": "Avantivarman was the first king of the Utpala dynasty of Kashmir, which took power after the Karkota line of Lalitaditya ran out. In Kalhana's chronicle he fights no foreign wars and spends the kingdom's wealth at home: on temples, on a new town called Avantipura, and on the flood works of Suyya, which made rice cheap. Poets and thinkers worked at his court, among them the critic Anandavardhana. The ruins of his temples at Avantipora, south-east of Srinagar, still stand.",
+ "story": [
+  {
+   "heading": "A new house",
+   "when": "c. 855",
+   "text": [
+    "Kalhana's Rajatarangini, written about 1150, tells that the later Karkota kings who followed [[person:lalitaditya-muktapida|Lalitaditya]] lost control of their nobles and their treasury. Avantivarman, a grandson of Utpala in Kalhana's account, came to the throne around 855. He first had to clear the kingdom of rivals, and he was served loyally by his minister Shura, who built temples of his own and founded a town named after himself.",
+    "Read about [[dynasty:kings-of-kashmir|the kings and sultans of Kashmir]]."
+   ]
+  },
+  {
+   "heading": "Water and rice",
+   "when": "c. 855–883",
+   "text": [
+    "Floods often ruined the harvest in the valley. Kalhana says that even after a good harvest a khari of rice cost about 200 dinnaras. The king gave money to [[person:suyya|Suyya]], a man of humble birth who claimed he could cure the floods. Suyya cleared rocks from the Vitasta, now the Jhelum, built embankments and cut new channels, and swampy land was farmed again. Kalhana says the price of rice fell to about 36 dinnaras."
+   ]
+  },
+  {
+   "heading": "Temples, poets and a quiet end",
+   "when": "c. 855–883",
+   "text": [
+    "At Avantipura, on the Vitasta, the king set up two temples: Avantisvamin, for Vishnu, and Avantishvara, for Shiva. Kalhana names the poets who flourished at his court: Muktakana, Shivasvamin, Anandavardhana and Ratnakara. Anandavardhana's Dhvanyaloka, on dhvani, or suggestion, in poetry, became one of the most important books of Indian literary criticism, and Ratnakara's long poem Haravijaya tells of a victory of Shiva.",
+    "In 883, Kalhana writes, the king fell gravely ill and withdrew to the shrine of Tripureshvara. There he showed his devotion to Vishnu and died listening to the Bhagavad Gita."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kashmir's chronicle remembers his reign as a time of peace and cheap rice, and the ruined temples of Avantipora are among the best-known monuments of early Kashmir."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The ruins of the two temples at Avantipora, and the surviving works of Anandavardhana and Ratnakara, who name or belong to his time."
+  },
+  {
+   "label": "tradition",
+   "text": "Almost everything about his reign, including his wars, his ministers and his death, comes from Kalhana, writing about 265 years later from older chronicles that are now lost."
+  }
+ ],
+ "related": [
+  "suyya",
+  "kalhana",
+  "lalitaditya-muktapida"
+ ],
+ "sources": [
+  {
+   "title": "Avantivarman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Avantivarman",
+   "unverified": true
+  },
+  {
+   "title": "M. A. Stein (translator), Kalhaṇa's Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr (Constable, 1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana%27s+Rajatarangini+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Rajatarangini of Kalhana, Book V (English translation, Jatland Wiki)",
+   "url": "https://static.jatland.com/home/Rajatarangini_of_Kalhana:Kings_of_Kashmira/Book_V"
+  }
+ ]
+}

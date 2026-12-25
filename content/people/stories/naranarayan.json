@@ -1,0 +1,95 @@
+{
+ "id": "naranarayan",
+ "name": "Naranarayan",
+ "names": {
+  "hi": "नरनारायण",
+  "kn": "ನರನಾರಾಯಣ",
+  "ta": "நரநாராயணன்",
+  "te": "నరనారాయణ",
+  "ml": "നരനാരായണൻ"
+ },
+ "tagline": "Koch king who, with his brother Chilarai, made the Koch kingdom the strongest power of the Brahmaputra valley, rebuilt Kamakhya and sheltered Shankardev",
+ "life": "reigned 1540–1587",
+ "regions": [
+  "northeast",
+  "east"
+ ],
+ "places": [
+  "guwahati"
+ ],
+ "summary": "Naranarayan, born Malladev, son of Biswa Singha, ruled the Koch kingdom for nearly half a century. His brother and general Chilarai defeated the Ahoms and many smaller kingdoms in the 1560s. The king rebuilt the temple of Kamakhya near Guwahati in 1565, struck the silver coins called narayani, and gave shelter and support to scholars and to the saint Shankardev. In 1581 he divided his kingdom with his nephew, and it was never united again.",
+ "story": [
+  {
+   "heading": "Two brothers from Benares",
+   "when": "1540–1562",
+   "text": [
+    "He and his brother Sukladhvaj had been sent by their father, [[person:biswa-singha|Biswa Singha]], to study Sanskrit in Benares. When Biswa Singha died around 1540 they came home, drove out a half-brother, Nara Singha, and Malladev took the throne as Naranarayan; Narayan became the title of the kings after him. He made Sukladhvaj heir and commander of the army. Sukladhvaj is remembered as Chilarai, the kite king, for the speed with which he struck. Another brother, Gohain Kamal, built a long road along the foothills, still called the Gohain Kamal Ali."
+   ]
+  },
+  {
+   "heading": "The wars of Chilarai",
+   "when": "1562–c. 1570",
+   "text": [
+    "In 1562 Chilarai led an army up the valley against the [[dynasty:ahoms|Ahoms]], and in 1563 the Koch took the Ahom capital and forced a peace. He then made the Kachari, Manipuri and Jaintia rulers submit and raided further south, though the chronicles may claim more than happened. The advance stopped when the Koch met the Afghan sultan of Bengal, Sulaiman Karrani; Koch tradition says Chilarai was for a time a prisoner in Bengal.",
+    "In 1565 the brothers rebuilt the temple of the goddess Kamakhya on Nilachal hill, which lay in ruins. Carved figures of the king and his brother are still in the temple, and the dynasty's chronicle describes its dedication."
+   ]
+  },
+  {
+   "heading": "Scholars and a saint",
+   "when": "1540s–1587",
+   "text": [
+    "Naranarayan brought Brahmin priests to his court and employed scholars to put the Puranas, the Bhagavad Gita and the Mahabharata into Assamese, and to write on grammar, arithmetic and astronomy. He struck silver coins, the narayani, that strongly influenced later coinage in the region.",
+    "The saint [[person:shankardev|Shankardev]], who had left the Ahom country after quarrels with Brahmins and the Ahom court, found shelter in Koch lands, with Chilarai as his protector. He came to Naranarayan's court and died at Cooch Behar in 1568."
+   ]
+  },
+  {
+   "heading": "A kingdom divided",
+   "when": "1581–1587",
+   "text": [
+    "Chilarai's son Raghudev rebelled, the chronicles say, after the king had a son of his own. In 1581 Naranarayan gave him the eastern part of the kingdom, later called Koch Hajo, to rule under his overlordship. When Naranarayan died in 1587, his son Lakshminarayan kept only the west, Cooch Behar, and Raghudev ruled the east as his own. Their quarrels soon drew in the Mughals and the Ahoms."
+   ]
+  }
+ ],
+ "legacy": [
+  "Much of the Kamakhya temple that pilgrims visit today goes back to the rebuilding by him and Chilarai in 1565.",
+  "His court's translations and the patronage given to Shankardev helped make Assamese a language of literature."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, the Kamakhya temple and its carved figures, Ahom chronicles, and Persian histories of Bengal and the Mughals."
+  },
+  {
+   "label": "tradition",
+   "text": "The Koch family chronicles, such as the Darrang Raj Vamsavali, give most of the details of his wars and of Chilarai's capture, and may exaggerate."
+  },
+  {
+   "label": "debated",
+   "text": "How far south and east Chilarai's conquests really reached, and some dates of the reign."
+  }
+ ],
+ "related": [
+  "biswa-singha",
+  "shankardev"
+ ],
+ "sources": [
+  {
+   "title": "Nara Narayan (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Nara_Narayan"
+  },
+  {
+   "title": "Kamakhya: the present temple (hindubooks.org)",
+   "url": "https://hindubooks.org/temples/assam/kamakhya/page18.htm"
+  },
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "S. L. Baruah, A Comprehensive History of Assam (Munshiram Manoharlal, 1985)",
+   "url": "https://openlibrary.org/search?q=A+Comprehensive+History+of+Assam+Baruah",
+   "unverified": true
+  }
+ ]
+}

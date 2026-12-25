@@ -1,0 +1,83 @@
+{
+ "id": "manaveda",
+ "name": "Manaveda",
+ "names": {
+  "hi": "मानवेद",
+  "kn": "ಮಾನವೇದ",
+  "ta": "மானவேதன்",
+  "te": "మానవేద",
+  "ml": "മാനവേദൻ"
+ },
+ "tagline": "Zamorin prince of Calicut and Sanskrit poet whose Krishnagiti gave Kerala the temple dance-drama Krishnattam",
+ "life": "1585–1658",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "calicut",
+  "guruvayur"
+ ],
+ "summary": "Manaveda was a member of the Zamorin royal family of Calicut who became Zamorin in his old age. He is remembered as a Sanskrit poet and a devotee of Krishna at Guruvayur. His Krishnagiti, written in the 1650s, is the text of Krishnattam (Krishnanattam), a cycle of eight dance-dramas on the life of Krishna that the Guruvayur temple still performs. He died in 1658.",
+ "story": [
+  {
+   "heading": "Poet of the Zamorin's house",
+   "when": "1585–1650s",
+   "text": [
+    "He was born in 1585 into the family of the [[dynasty:cheras-and-zamorins|Zamorins]], where the throne passed to the eldest man of the family. Little is known of his early life. Two of his works survive, both in Sanskrit: the Purvabharata Champu, finished in 1643, and the Krishnagiti, completed about ten years later. His other writings are believed to have been lost when the Zamorin's palace burned during [[person:hyder-ali|Hyder Ali]]'s invasion in 1766."
+   ]
+  },
+  {
+   "heading": "Krishnattam",
+   "when": "1650s",
+   "text": [
+    "The Krishnagiti tells the story of Krishna from the 10th and 11th books of the Bhagavata Purana in eight plays, from his birth to his return to heaven. Performed as Krishnattam, with masks, costumes and music, it is played on eight nights, with the play of the birth repeated on a ninth. The Guruvayur Sri Krishna temple has long been its patron and keeps the only school and troupe for it.",
+    "Tradition tells how it began. Manaveda longed to see Krishna, and the saint Vilvamangalam told him that he might see the god at dawn, playing as a child under an elanji tree in the temple, but must not touch him. When Manaveda ran forward to embrace the child, the god vanished, leaving a peacock feather, which is said to be worn in the crown of Krishna in the play. Another story says that when the ruler of Kottarakkara asked for the troupe and was refused, he composed Ramanattam in reply, the form from which Kathakali grew."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1650s–1658",
+   "text": [
+    "He ruled as Zamorin only briefly, at the end of a long life. He died at Thrissur in 1658 and was cremated at Guruvayur, where a statue of him now stands."
+   ]
+  }
+ ],
+ "legacy": [
+  "Krishnattam is still performed as an offering at Guruvayur, and it shaped the costume and stagecraft of later Kerala theatre."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His two surviving Sanskrit works and the dates they give, and the unbroken performing tradition at Guruvayur."
+  },
+  {
+   "label": "tradition",
+   "text": "The vision at Guruvayur, the peacock feather and the quarrel with Kottarakkara that is said to have produced Ramanattam."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign as Zamorin are given differently in different accounts."
+  }
+ ],
+ "related": [
+  "manavikrama",
+  "hyder-ali",
+  "nilakantha-somayaji"
+ ],
+ "sources": [
+  {
+   "title": "Krishnanattom, temple art (Kerala Tourism, Government of Kerala)",
+   "url": "https://www.keralatourism.org/artforms/krishnanattom-temple-art/18/"
+  },
+  {
+   "title": "Manaveda (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Manaveda",
+   "unverified": true
+  },
+  {
+   "title": "K. V. Krishna Ayyar, The Zamorins of Calicut (1938)",
+   "url": "https://openlibrary.org/search?q=The+Zamorins+of+Calicut+Krishna+Ayyar",
+   "unverified": true
+  }
+ ]
+}

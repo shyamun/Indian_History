@@ -1,0 +1,78 @@
+{
+ "id": "firuz-shah-bahmani",
+ "name": "Firuz Shah Bahmani",
+ "names": {
+  "hi": "फ़िरोज़ शाह बहमनी",
+  "kn": "ಫಿರೋಜ್ ಶಾ ಬಹಮನಿ",
+  "ta": "ஃபிரோஸ் ஷா பாமினி",
+  "te": "ఫిరోజ్ షా బహమనీ",
+  "ml": "ഫിറൂസ് ഷാ ബഹ്മനി"
+ },
+ "tagline": "Bahmani sultan of Gulbarga, a learned man and builder, who fought Vijayanagara and, chroniclers say, married its king's daughter",
+ "life": "died 1422",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "gulbarga"
+ ],
+ "summary": "Taj-ud-din Firuz Shah, a grandson of the founder of the Bahmani Sultanate, took the throne at Gulbarga in 1397 and ruled for 25 years. The chronicler Firishta describes him as a scholar who studied the sciences, wrote poetry and gave high offices to Hindus. He built a new city, Firuzabad, on the Bhima river and fought Vijayanagara more than once. A heavy defeat late in his reign weakened him, and in 1422 he gave up the throne to his brother Ahmad and died soon after.",
+ "story": [
+  {
+   "heading": "A coup and a crown",
+   "when": "1397",
+   "text": [
+    "The [[event:bahmani-sultanate-founded|Bahmani Sultanate]] had been founded in 1347 by [[person:alauddin-hasan-bahman-shah|Alauddin Hasan Bahman Shah]]. Fifty years later its court was in turmoil: in 1397 a young sultan was blinded by a powerful noble, who set up a puppet in his place. Firuz and his brother Ahmad, grandsons of the founder, overthrew them, and Firuz was crowned at Gulbarga in November 1397."
+   ]
+  },
+  {
+   "heading": "Scholar and builder",
+   "text": [
+    "Firishta, who wrote about two centuries later using older works, says Firuz studied law, the commentaries on the Quran, botany, geometry and logic, wrote verse and copied books in a fine hand. He says the sultan's household included women from many lands and that he could speak to each in her own language. Firishta also says Firuz gave many offices to Hindus, Brahmins above all. Firuz built Firuzabad on the Bhima south of Gulbarga, whose walls and mosque still stand in ruins, and began an observatory near Daulatabad that was left unfinished.",
+    "When [[event:timur-sacks-delhi|Timur sacked Delhi]] in 1398, scholars and Sufis came south. Firuz invited the Chishti master [[person:gesu-daraz|Gesu Daraz]], who reached Gulbarga in 1400. They later fell out, and the saint is said to have favoured Ahmad as the next king. Firishta also says Firuz sent an embassy to Timur, though this is known only from later writers."
+   ]
+  },
+  {
+   "heading": "Wars with Vijayanagara",
+   "when": "1398–1422",
+   "text": [
+    "Like every Bahmani ruler, Firuz fought [[dynasty:vijayanagara|Vijayanagara]] for the rich Raichur country between the Krishna and the Tungabhadra. Firishta tells of a war in 1406 with King Deva Raya I that ended with the Vijayanagara king giving his daughter to Firuz in marriage. In about 1420, at Pangal, the Bahmani army was badly beaten. Firuz, now old and ill, lost the support of the nobles. In September 1422 he handed the throne to his brother, who ruled as Ahmad Shah and soon moved the capital to Bidar. Firuz died within days; some accounts suggest he was killed."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign shows the Bahmani court at its most open to learning, and his marriage alliance with Vijayanagara, if Firishta is right, shows that the two rivals bargained as well as fought."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The ruins of Firuzabad, coins in his name, and buildings at Gulbarga."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of what we know of his character, his learning and his marriage comes from Firishta and other Persian histories written long after his death. The record is thin, and details such as the marriage story cannot be checked against Vijayanagara sources."
+  }
+ ],
+ "related": [
+  "alauddin-hasan-bahman-shah",
+  "gesu-daraz",
+  "timur"
+ ],
+ "sources": [
+  {
+   "title": "Taj ud-Din Firuz Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Taj_ud-Din_Firuz_Shah",
+   "unverified": true
+  },
+  {
+   "title": "H. K. Sherwani, The Bahmanis of the Deccan (1953)",
+   "url": "https://openlibrary.org/search?q=The+Bahmanis+of+the+Deccan+Sherwani",
+   "unverified": true
+  },
+  {
+   "title": "Muhammad Qasim Firishta, History of the Rise of the Mahomedan Power in India, translated by John Briggs (1829)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Rise+of+the+Mahomedan+Power+in+India+Briggs",
+   "unverified": true
+  }
+ ]
+}

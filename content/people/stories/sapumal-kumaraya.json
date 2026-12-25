@@ -1,0 +1,81 @@
+{
+ "id": "sapumal-kumaraya",
+ "name": "Sapumal Kumaraya",
+ "names": {
+  "hi": "सपुमल कुमारय",
+  "kn": "ಸಪುಮಲ್ ಕುಮಾರಯ",
+  "ta": "சப்புமல் குமாரயா",
+  "te": "సపుమల్ కుమారయ",
+  "ml": "സപുമൽ കുമാരയ"
+ },
+ "tagline": "Adopted son of Parakramabahu VI of Kotte, who conquered Jaffna and later ruled Kotte as Bhuvanekabahu VI",
+ "life": "15th century",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "jaffna",
+  "kotte"
+ ],
+ "summary": "Sapumal Kumaraya, called Chempaka Perumal in Tamil sources, was an adopted son of Parakramabahu VI of Kotte, the last king to rule the whole of Sri Lanka. Around 1450 he conquered the Tamil kingdom of Jaffna and held it for about seventeen years. After his adoptive father's death he went south, seized the throne of Kotte and ruled there as Bhuvanekabahu VI in the 1470s. Jaffna tradition credits him with building the temple of Murugan at Nallur.",
+ "story": [
+  {
+   "heading": "Prince of Kotte",
+   "when": "c. 1450–1467",
+   "text": [
+    "His origins are unclear. Sources make him the son of a chief from south India or from the island's own Tamil coast, and say that Parakramabahu VI adopted him. The king sent him north against [[person:kanakasooriya-cinkaiariyan|Kanakasooriya Cinkaiariyan]], king of [[dynasty:jaffna-kingdom|Jaffna]]. After a first campaign failed, a second one, around 1450, took the kingdom, and its king fled to south India.",
+    "Sapumal governed Jaffna from Nallur as a sub-king and struck coins in the old Setu style. A Sinhala poem of the time, the Kokila Sandesaya, celebrates his victory and describes the road from the south to Nallur."
+   ]
+  },
+  {
+   "heading": "King of Kotte",
+   "when": "1467–1470s",
+   "text": [
+    "Parakramabahu VI died in 1467. Sapumal left for the south, and Kanakasooriya came back and retook Jaffna. At Kotte, the chronicle Rajavaliya says, Sapumal killed the new king, Jayabahu II, the old king's grandson, and took the throne. He ruled as Bhuvanekabahu VI for some years in the 1470s and faced a serious rebellion. His son succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Jaffna tradition links him with the founding of the Murugan temple at Nallur, though some accounts give it to an earlier founder of a similar name. The present temple is a later rebuilding."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Coins struck in Jaffna in his time, the Kokila Sandesaya and a few inscriptions of his reign at Kotte."
+  },
+  {
+   "label": "tradition",
+   "text": "The Rajavaliya and other Sinhala chronicles, the Tamil Yalpana Vaipava Malai, and Portuguese writers of the next century; his role at Nallur is temple tradition."
+  },
+  {
+   "label": "debated",
+   "text": "His birth and parentage, the exact year he took Jaffna (1447 or 1450 are both given) and the years of his reign at Kotte."
+  }
+ ],
+ "related": [
+  "kanakasooriya-cinkaiariyan",
+  "cankili-i"
+ ],
+ "sources": [
+  {
+   "title": "S. Pathmanathan, The Kingdom of Jaffna (1978)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Jaffna+Pathmanathan",
+   "unverified": true
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  },
+  {
+   "title": "Bhuvanaikabahu VI (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhuvanaikabahu_VI",
+   "unverified": true
+  },
+  {
+   "title": "Kotte conquest of the Jaffna kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kotte_conquest_of_the_Jaffna_kingdom",
+   "unverified": true
+  }
+ ]
+}
