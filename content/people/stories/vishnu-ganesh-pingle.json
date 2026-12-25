@@ -1,0 +1,78 @@
+{
+ "id": "vishnu-ganesh-pingle",
+ "name": "Vishnu Ganesh Pingle",
+ "names": {
+  "hi": "विष्णु गणेश पिंगले",
+  "kn": "ವಿಷ್ಣು ಗಣೇಶ ಪಿಂಗಳೆ",
+  "ta": "விஷ்ணு கணேஷ் பிங்ளே",
+  "te": "విష్ణు గణేశ్ పింగళే",
+  "ml": "വിഷ്ണു ഗണേശ് പിംഗ്ലെ"
+ },
+ "tagline": "Engineering student from near Pune who came home from America to bring soldiers into the Ghadar rising of 1915, and was hanged at Lahore",
+ "life": "1888–1915",
+ "regions": [
+  "west",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "pune",
+  "meerut",
+  "lahore"
+ ],
+ "summary": "Vishnu Ganesh Pingle was born near Pune and went to the United States to study engineering, where he joined the Ghadar Party of Indian migrants. He came back in 1914 and, with [[person:rash-behari-bose|Rash Behari Bose]], worked to bring Indian soldiers into a rising planned for February 1915. He was arrested in the Meerut cantonment carrying bombs, tried in the Lahore conspiracy case and hanged on 16 November 1915 with [[person:kartar-singh-sarabha|Kartar Singh Sarabha]] and five others.",
+ "story": [
+  {
+   "heading": "From Talegaon to Seattle",
+   "when": "1888–1914",
+   "text": [
+    "He was born on 2 January 1888 at Talegaon, near Pune. Accounts of his life say he was drawn to the nationalist movement while still at school. He went to the United States and studied engineering at the University of Washington in Seattle.",
+    "There he met the Bengali revolutionary Satyen Bhushan Sen and joined the Ghadar Party, founded in 1913 by Indian workers on the American west coast. When the First World War broke out, the party called its members home to start a revolution, and Pingle was among those who sailed."
+   ]
+  },
+  {
+   "heading": "The plan of February 1915",
+   "when": "1914–1915",
+   "text": [
+    "Back in India late in 1914, he became a link between Rash Behari Bose and the Ghadar men in Punjab, and helped make bombs. The plan was for Indian regiments from Punjab to Bengal to rise together on 21 February 1915. A police informer had joined the group, and when the date was moved forward to 19 February he passed it on. Regiments were disarmed and leaders arrested, and the rising collapsed.",
+    "In March 1915 Pingle was caught in the lines of a cavalry regiment in the Meerut cantonment, carrying bombs, while trying to win over soldiers there."
+   ]
+  },
+  {
+   "heading": "Lahore",
+   "when": "1915",
+   "text": [
+    "He was tried with dozens of others in the first Lahore conspiracy case, before a special tribunal. Many were sentenced to death or transportation. On 16 November 1915 he was hanged in Lahore Central Jail with Kartar Singh Sarabha, aged nineteen, and five others."
+   ]
+  }
+ ],
+ "legacy": [
+  "He came from Maharashtra, far from the Punjab that gave the Ghadar movement most of its members, and is remembered there as a martyr of 1915. He is counted among [[dynasty:revolutionaries|the revolutionaries]] who chose armed revolt."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The judgment and records of the Lahore conspiracy case, police reports of the arrests at Meerut, and Ghadar Party papers."
+  },
+  {
+   "label": "tradition",
+   "text": "Details of his school years and his time in America come mainly from later biographies and memorial writings."
+  }
+ ],
+ "related": [
+  "kartar-singh-sarabha",
+  "rash-behari-bose",
+  "sohan-singh-bhakna"
+ ],
+ "sources": [
+  {
+   "title": "Vishnu Pingle: The Unsung Hero from Maharashtra (Gokhale Institute of Politics and Economics)",
+   "url": "https://gipe.ac.in/vishnu-pingle-the-unsung-hero-from-maharashtra/"
+  },
+  {
+   "title": "Vishnu Ganesh Pingle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vishnu_Ganesh_Pingle",
+   "unverified": true
+  }
+ ]
+}

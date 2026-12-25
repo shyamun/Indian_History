@@ -1,0 +1,82 @@
+{
+ "id": "gurdit-singh",
+ "name": "Gurdit Singh",
+ "names": {
+  "hi": "गुरदित्त सिंह",
+  "kn": "ಗುರ್ದಿತ್ ಸಿಂಗ್",
+  "ta": "குர்தித் சிங்",
+  "te": "గుర్దిత్ సింగ్",
+  "ml": "ഗുർദിത് സിംഗ്"
+ },
+ "tagline": "Punjabi businessman in Malaya who chartered the Komagata Maru in 1914 to challenge Canada's laws against Indian migrants",
+ "life": "1860–1954",
+ "regions": [
+  "northwest",
+  "seasia"
+ ],
+ "places": [
+  "budgebudge",
+  "singapore",
+  "amritsar"
+ ],
+ "summary": "Gurdit Singh, from Sarhali in Amritsar district, made his money as a contractor and businessman in Malaya. In 1914 he chartered a Japanese ship, the Komagata Maru, to carry Punjabi migrants from Hong Kong to Vancouver and test Canada's laws that kept Indians out. The ship was turned back, and when it reached Budge Budge near Calcutta in September 1914, police fired on the passengers. He escaped, lived in hiding for seven years, gave himself up in 1921, and spent the rest of his life in the politics of Punjab.",
+ "story": [
+  {
+   "heading": "Malaya",
+   "when": "c. 1860–1913",
+   "text": [
+    "He was born in about 1860 at Sarhali, a village in Amritsar district; some sources give 1861. His father moved to Malaya after a failed monsoon, and in 1885 Gurdit Singh followed him there. He became a successful contractor and businessman, and came to know the many Punjabis who worked across the British colonies of the east."
+   ]
+  },
+  {
+   "heading": "The voyage of the Komagata Maru",
+   "when": "1914",
+   "text": [
+    "Canada's rules required immigrants to come by a 'continuous journey' from their home country, which no ship from India offered. To test the rule, Gurdit Singh formed a shipping company and chartered the Japanese steamer Komagata Maru. It left Hong Kong in April 1914 and picked up more passengers on the way, 376 in all, almost all Punjabis.",
+    "When it reached Vancouver on 23 May 1914, only a few people were allowed to land. The rest were kept on board for two months while a test case went through the courts, and lost. In July the ship was forced to sail back. On 29 September 1914 it reached Budge Budge, near Calcutta, where police tried to put the passengers on a train to Punjab. In the clash that followed, police fired, and about twenty passengers were killed. Many others were jailed."
+   ]
+  },
+  {
+   "heading": "In hiding and after",
+   "when": "1914–1954",
+   "text": [
+    "Gurdit Singh escaped in the confusion and lived underground for seven years. On 15 November 1921, the birth anniversary of Guru Nanak, he gave himself up at Nankana Sahib; reports say he did so on [[person:mahatma-gandhi|Gandhi]]'s advice. He was jailed, released in 1922, and soon arrested again for speeches at the Golden Temple and held for several years.",
+    "He later worked with the Akali movement and the [[dynasty:congress|Congress]], was arrested several more times in the early 1930s, and wrote an account of the voyage. He died in Amritsar on 24 July 1954."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Komagata Maru became a symbol of the racism Indian migrants faced across the empire, and fed the Ghadar movement's call for revolt. In 2016 the prime minister of Canada apologised in Parliament for the way the passengers were treated."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Canadian immigration and court records, the report of the British inquiry into the Budge Budge firing, newspapers in Canada and India, and Gurdit Singh's own account of the voyage."
+  },
+  {
+   "label": "debated",
+   "text": "How many people died at Budge Budge; the official figure and the passengers' accounts differ."
+  }
+ ],
+ "related": [
+  "sohan-singh-bhakna",
+  "lala-har-dayal",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Gurdit Singh, Baba (The Sikh Encyclopedia)",
+   "url": "https://www.thesikhencyclopedia.com/gurdit-singh-baba"
+  },
+  {
+   "title": "Komagata Maru (The Canadian Encyclopedia)",
+   "url": "https://www.thecanadianencyclopedia.ca/article/komagata-maru",
+   "unverified": true
+  },
+  {
+   "title": "Baba Gurdit Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Baba_Gurdit_Singh",
+   "unverified": true
+  }
+ ]
+}

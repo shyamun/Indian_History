@@ -1,0 +1,70 @@
+{
+ "id": "jhalkari-bai",
+ "name": "Jhalkari Bai",
+ "names": {
+  "hi": "झलकारी बाई",
+  "kn": "ಝಲ್ಕಾರಿ ಬಾಯಿ",
+  "ta": "ஜல்காரி பாய்",
+  "te": "ఝల్కారీ బాయి",
+  "ml": "ഝൽകാരി ബായ്"
+ },
+ "tagline": "Woman soldier of Jhansi who, by Bundelkhand tradition, dressed as Rani Lakshmibai to cover her escape in 1858",
+ "life": "1830–1858?",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jhansi"
+ ],
+ "summary": "Jhalkari Bai was a woman of the Kori community of Bundelkhand who, according to tradition, served in the women's wing of [[person:rani-lakshmibai|Rani Lakshmibai]]'s army at Jhansi. Because she looked very like the Rani, she is said to have dressed as her during the siege of 1858 and ridden out to mislead the British while the Rani escaped. Almost everything known about her comes from oral tradition and later writing rather than records of the time. In recent decades she has been honoured, especially by Dalit and Bahujan movements, as a heroine of 1857.",
+ "story": [
+  {
+   "heading": "A village girl in the Rani's army",
+   "when": "c. 1830–1857",
+   "text": [
+    "Tradition says she was born in 1830 in a village near Jhansi, lost her mother young and grew up doing the work of the house and the forest. Stories tell that she killed a tiger with an axe while gathering firewood. She is said to have married a soldier of the Jhansi army, and to have been taken by the Rani into the women's wing of her forces, where she learned to ride and fight."
+   ]
+  },
+  {
+   "heading": "The siege of Jhansi",
+   "when": "1858",
+   "text": [
+    "During the [[event:revolt-of-1857|revolt of 1857]] the Rani held Jhansi against the British, who besieged it in March and April 1858. In the tradition, when the fort was about to fall, Jhalkari Bai and some commanders persuaded the Rani to escape. Jhalkari then dressed as the Rani and went to the British camp, drawing their attention while the Rani rode away.",
+    "What happened to her next is told in different ways. Some accounts say she was killed; the Government of India's stamp text of 2001 says that she was forced to surrender and that British officers, impressed by her courage, set her free."
+   ]
+  }
+ ],
+ "legacy": [
+  "A postage stamp was issued in her name on 22 July 2001. She is remembered in Bundelkhand's songs and stories, and Dalit and Bahujan writers and parties have made her a symbol of the part played by people of the oppressed castes in 1857."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Her story comes almost entirely from the folk songs and stories of Bundelkhand and from writers of the twentieth century. British records of the siege do not clearly name her."
+  },
+  {
+   "label": "debated",
+   "text": "Her birth, her family, and whether she died at Jhansi or lived on, cannot be settled from the evidence."
+  }
+ ],
+ "related": [
+  "rani-lakshmibai",
+  "tatya-tope"
+ ],
+ "sources": [
+  {
+   "title": "Jhalkari Bai, commemorative stamp of 22 July 2001 (Indian Philatelics)",
+   "url": "https://indianphilatelics.com/stamps/commemorative-stamps/2000-2001/item/12814-jhalkari-bai-click-for-stamp-information.html"
+  },
+  {
+   "title": "Badri Narayan, Women Heroes and Dalit Assertion in North India (Sage, 2006)",
+   "url": "https://openlibrary.org/search?q=Women+Heroes+and+Dalit+Assertion+in+North+India",
+   "unverified": true
+  },
+  {
+   "title": "Jhalkari Bai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jhalkari_Bai",
+   "unverified": true
+  }
+ ]
+}

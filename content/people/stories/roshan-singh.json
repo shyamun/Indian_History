@@ -1,0 +1,76 @@
+{
+ "id": "roshan-singh",
+ "name": "Thakur Roshan Singh",
+ "names": {
+  "hi": "ठाकुर रोशन सिंह",
+  "kn": "ಠಾಕೂರ್ ರೋಷನ್ ಸಿಂಗ್",
+  "ta": "தாக்கூர் ரோஷன் சிங்",
+  "te": "ఠాకూర్ రోషన్ సింగ్",
+  "ml": "ഠാക്കൂർ റോഷൻ സിംഗ്"
+ },
+ "tagline": "Revolutionary from Shahjahanpur, hanged at Allahabad in the Kakori case of 1927",
+ "life": "1892–1927",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "shahjahanpur",
+  "prayagraj"
+ ],
+ "summary": "Thakur Roshan Singh came from a village in Shahjahanpur district and was first jailed during the non-cooperation movement. He then joined the Hindustan Republican Association and took part in its raids to raise money for arms. Tried in the Kakori case, he was sentenced to death and hanged at Allahabad on 19 December 1927, though accounts differ on whether he was at the train action itself.",
+ "story": [
+  {
+   "heading": "Non-cooperation and the HRA",
+   "when": "1892–1925",
+   "text": [
+    "He was born on 22 January 1892 in the village of Nabada in Shahjahanpur district of the United Provinces. During the non-cooperation movement of 1921–22 he was jailed in a case arising from a police firing at Bareilly, and held in Bareilly jail.",
+    "After his release he joined the Hindustan Republican Association, the group of [[person:ram-prasad-bismil|Ram Prasad Bismil]], who also came from Shahjahanpur. Read about the [[dynasty:revolutionaries|revolutionaries]]. The group raided houses and, on 9 August 1925, stopped a train at Kakori near Lucknow to take government money for arms."
+   ]
+  },
+  {
+   "heading": "Trial and death",
+   "when": "1925–1927",
+   "text": [
+    "He was arrested with dozens of others and tried in the Kakori case in Lucknow. Accounts based on the trial say that the charge that cost him his life was a killing during an earlier raid by the group at Bamrauli in December 1924. He was sentenced to death with Bismil, [[person:ashfaqulla-khan|Ashfaqulla Khan]] and [[person:rajendra-lahiri|Rajendra Lahiri]], and hanged in Naini jail at Allahabad on 19 December 1927."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Shahjahanpur, with Bismil and Ashfaqulla, as one of the martyrs of Kakori."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Kakori trial, jail records and newspapers of 1925–27."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was present at the Kakori train action: many accounts say he was not and was condemned for the Bamrauli killing, while some official commemorations name him among those who took the money from the train."
+  },
+  {
+   "label": "tradition",
+   "text": "Most details of his life come from Bismil's autobiography and later memorial writing; the record is thin."
+  }
+ ],
+ "related": [
+  "ram-prasad-bismil",
+  "ashfaqulla-khan",
+  "rajendra-lahiri"
+ ],
+ "sources": [
+  {
+   "title": "Roshan Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Roshan_Singh",
+   "unverified": true
+  },
+  {
+   "title": "New India Samachar, 16–31 December 2022, p. 58 (Press Information Bureau)",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2022/Dec/2nd/English/files/basic-html/page58.html"
+  },
+  {
+   "title": "Kakori martyrs were symbols of communal harmony in India's freedom struggle (The Wire)",
+   "url": "https://thewire.in/history/kakori-martyrs-were-symbols-of-communal-harmony-in-indias-freedom-struggle",
+   "unverified": true
+  }
+ ]
+}

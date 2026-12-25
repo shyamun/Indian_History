@@ -1,0 +1,77 @@
+{
+ "id": "rajkumar-shukla",
+ "name": "Rajkumar Shukla",
+ "names": {
+  "hi": "राजकुमार शुक्ल",
+  "kn": "ರಾಜಕುಮಾರ್ ಶುಕ್ಲಾ",
+  "ta": "ராஜ்குமார் சுக்லா",
+  "te": "రాజ్‌కుమార్ శుక్లా",
+  "ml": "രാജ്കുമാർ ശുക്ല"
+ },
+ "tagline": "Champaran cultivator who followed Gandhi from city to city until he came to see the indigo farmers in 1917",
+ "life": "1875–1929",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "champaran",
+  "lucknow"
+ ],
+ "summary": "Rajkumar Shukla was a cultivator from Champaran in north Bihar, where European planters forced tenants to grow indigo. He went to the Congress session at Lucknow in 1916 to find a leader who would help, and kept after Gandhi until Gandhi agreed to come. The inquiry that followed in 1917 was Gandhi's first satyagraha in India, and it led to a law that ended forced indigo growing. Shukla himself stayed in the background and died in 1929.",
+ "story": [
+  {
+   "heading": "The stain of indigo",
+   "when": "1875–1916",
+   "text": [
+    "He was born on 23 August 1875 at Murli Bharahwa, a village in the west of Champaran district. Under the tinkathia system there, tenants had to plant indigo for their landlords, the European planters, on three parts in twenty of their land, and they paid heavy dues when indigo became unprofitable. Gandhi later described Shukla as one of the farmers who had suffered under this system and was determined to end it."
+   ]
+  },
+  {
+   "heading": "Following Gandhi",
+   "when": "1916–1917",
+   "text": [
+    "In December 1916 Shukla went to the Lucknow session of the Congress and asked [[person:mahatma-gandhi|Gandhi]], newly back from South Africa, to come and see the indigo farmers for himself. Gandhi wrote in his Autobiography that he 'did not then know even the name' of Champaran. Shukla followed him to Cawnpore and to his ashram at Ahmedabad, and finally reached Calcutta before him and waited until Gandhi set out with him.",
+    "In April 1917 the two travelled to Patna and on to Champaran, Gandhi said, like ordinary villagers. Gandhi soon decided that he would have to lead the work himself, with the help of local lawyers such as Brajkishore Prasad and [[person:rajendra-prasad|Rajendra Prasad]], who took down the statements of thousands of farmers. When the district magistrate ordered Gandhi to leave, he refused and was ready to go to jail; the case was withdrawn."
+   ]
+  },
+  {
+   "heading": "After Champaran",
+   "when": "1917–1929",
+   "text": [
+    "The government set up an inquiry committee with Gandhi as a member, and the Champaran Agrarian Act of 1918 ended the tinkathia system. He died at Motihari on 20 May 1929. In 2000 India Post issued a stamp in his memory, and to mark the centenary of the satyagraha the Bihar government put up his statue at the Gandhi Sangrahalaya in Patna."
+   ]
+  }
+ ],
+ "legacy": [
+  "Without his persistence Gandhi might never have gone to Champaran, where he first tried out his methods in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Gandhi's Autobiography, which describes Shukla in detail, the statements of the Champaran farmers, the report of the inquiry committee and the Act of 1918."
+  },
+  {
+   "label": "tradition",
+   "text": "Little is recorded about Shukla's life outside 1916–1917; most of what we know comes from Gandhi's own account."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "rajendra-prasad"
+ ],
+ "sources": [
+  {
+   "title": "M. K. Gandhi, An Autobiography, Part V, chapter 12: The Stain of Indigo",
+   "url": "https://franpritchett.com/00litlinks/gandhi/part5/512chapter.html"
+  },
+  {
+   "title": "Raj Kumar Shukla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raj_Kumar_Shukla"
+  },
+  {
+   "title": "Jacques Pouchepadass, Champaran and Gandhi: Planters, Peasants and Gandhian Politics (Oxford, 1999)",
+   "url": "https://openlibrary.org/search?q=Pouchepadass+Champaran+and+Gandhi",
+   "unverified": true
+  }
+ ]
+}

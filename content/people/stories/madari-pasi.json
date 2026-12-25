@@ -1,0 +1,72 @@
+{
+ "id": "madari-pasi",
+ "name": "Madari Pasi",
+ "names": {
+  "hi": "मदारी पासी",
+  "kn": "ಮದಾರಿ ಪಾಸಿ",
+  "ta": "மதாரி பாசி",
+  "te": "మదారీ పాసీ",
+  "ml": "മദാരി പാസി"
+ },
+ "tagline": "Peasant leader of Awadh who led the Eka (unity) movement of 1921–22",
+ "life": "active 1921–1922",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "hardoi"
+ ],
+ "summary": "Madari Pasi was a peasant leader of Awadh who led the Eka, or unity, movement of 1921–22 in Hardoi and the districts around it. He came from the Pasi community, which the British had listed as a \"criminal tribe\". Under him peasants swore oaths to stand together against illegal rents and forced labour. Little is recorded of his life outside these years.",
+ "story": [
+  {
+   "heading": "Oaths of unity",
+   "when": "1921–1922",
+   "text": [
+    "In Awadh, great landholders called taluqdars often took rents above those written in the records, and demanded forced labour and other dues. From 1920 peasant associations, led among others by [[person:baba-ramchandra|Baba Ramchandra]], had begun to resist.",
+    "At the end of 1921, in the Hardoi, Bahraich and Sitapur districts, peasants began meeting to swear an oath of eka. They promised to pay only the recorded rent, and to pay it on time, to refuse forced labour and illegal dues, and to stand by each other. The movement began under the influence of the Congress and the Khilafat leaders, but it soon went its own way. Madari Pasi became its best-known leader, and lower castes and small landholders joined it."
+   ]
+  },
+  {
+   "heading": "An outlaw to the government",
+   "when": "1922 and after",
+   "text": [
+    "Unlike the [[dynasty:congress|Congress]], Madari did not insist on non-violence, and the government treated him as a dangerous outlaw. Police action and arrests broke up the Eka meetings by about the middle of 1922.",
+    "Accounts differ on what happened to Madari himself. Some say he was arrested in 1922; others say he escaped capture for years and was caught only in 1931. He is remembered in the region as a leader of the lower castes and the rural poor, and writers on peasant and Dalit history have recently brought his story back into view."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Eka movement showed how far peasant protest could go beyond the plans of the national leaders, and Madari Pasi is remembered as one of the few low-caste leaders of that time whose name survives."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government reports and newspapers of 1921–22 describe the Eka meetings and the hunt for Madari, but they were written by his opponents."
+  },
+  {
+   "label": "debated",
+   "text": "The record of his own life is thin. His birth, the date of his arrest (1922 or 1931) and his later life are uncertain, and local memory fills some of the gaps."
+  }
+ ],
+ "related": [
+  "baba-ramchandra",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Remembering Madari Pasi: The Uncelebrated Peasant Leader of the Eka Movement (The Wire, 2020)",
+   "url": "https://thewire.in/history/madari-pasi-peasant-leader-eka-movement-british-colonial-rule",
+   "unverified": true
+  },
+  {
+   "title": "Kapil Kumar, Peasants in Revolt: Tenants, Landlords, Congress and the Raj in Oudh, 1886–1922 (Manohar, 1984)",
+   "url": "https://openlibrary.org/search?q=Peasants+in+Revolt+Kapil+Kumar",
+   "unverified": true
+  },
+  {
+   "title": "Eka Movement (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eka_Movement",
+   "unverified": true
+  }
+ ]
+}

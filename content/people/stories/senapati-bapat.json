@@ -1,0 +1,79 @@
+{
+ "id": "senapati-bapat",
+ "name": "Senapati Bapat",
+ "names": {
+  "hi": "सेनापति बापट",
+  "kn": "ಸೇನಾಪತಿ ಬಾಪಟ್",
+  "ta": "சேனாபதி பாபட்",
+  "te": "సేనాపతి బాపట్",
+  "ml": "സേനാപതി ബാപ്പട്ട്"
+ },
+ "tagline": "Revolutionary who brought a bomb manual to India and then led peasants against the Mulshi dam, earning the title 'Senapati'",
+ "life": "1880–1967",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "pune",
+  "ahmednagar"
+ ],
+ "summary": "Pandurang Mahadev Bapat went to Britain to study engineering and came back a revolutionary, carrying a manual for making bombs. After years in hiding and in prison he turned to Gandhi's methods and from 1921 led the peasants of Mulshi, near Pune, against a dam that would drown their fields. The dam was built, but the struggle gave him the name 'Senapati', commander, and is often called India's first organised fight against displacement by a dam.",
+ "story": [
+  {
+   "heading": "Edinburgh, Paris and a manual",
+   "when": "1880–1915",
+   "text": [
+    "He was born on 12 November 1880 at Parner in Ahmednagar district. He studied at the Deccan College in Pune and in 1904 went to Edinburgh on a scholarship to study engineering. Reports say he lost the scholarship in 1907 for his speeches against British rule and his links with India House in London, the hostel where [[person:vinayak-damodar-savarkar|Vinayak Savarkar]] gathered young revolutionaries.",
+    "Accounts say he then went to Paris and learned to make explosives from Russian revolutionaries. A manual on bomb-making reached India in 1908 and was passed to revolutionaries in Bengal, and Bapat was hunted in connection with it. He lived in hiding for some years, was arrested in 1912 and was free again by 1915. He then worked with the circle of [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] in Pune."
+   ]
+  },
+  {
+   "heading": "Mulshi",
+   "when": "1921–1931",
+   "text": [
+    "After Tilak's death in 1920 he turned to Gandhi's non-violent methods. In 1921 the Tata company was building a dam for hydro-electric power on the Mula river at Mulshi, west of Pune, which would flood the lands of many villages. Bapat led the peasants in a satyagraha and, reports say, held up the work for about a year.",
+    "The Bombay government then made it easier for the company to acquire the land with compensation. Many landowners accepted, but the tenants who farmed the land had little to gain, and they went on protesting with Bapat. The struggle lasted about three years. He was jailed for damaging the works, and reports say he was released only in 1931. The dam was built. The sociologist Ghanshyam Shah later called Mulshi the first recorded organised struggle against displacement."
+   ]
+  },
+  {
+   "heading": "Flag over Pune",
+   "when": "1931–1967",
+   "text": [
+    "He was jailed again for speaking at a meeting held by [[person:subhas-chandra-bose|Subhas Chandra Bose]]. On 15 August 1947 he raised the national flag over Pune. After independence he joined the campaigns for a Maharashtra state, for the freedom of Goa and over the border with Mysore. He died in Bombay on 28 November 1967."
+   ]
+  }
+ ],
+ "legacy": [
+  "Roads in Pune and Mumbai carry his name, and a memorial stands at the Mulshi site. His campaign is remembered as an early fight for the rights of people displaced by dams."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records of the revolutionary period and of Mulshi, newspapers of the time, and the later work of historians and social scientists on the satyagraha."
+  },
+  {
+   "label": "tradition",
+   "text": "Some details of his years abroad, such as learning to make bombs in Paris, come from later biographies and memoirs and are hard to check against records."
+  }
+ ],
+ "related": [
+  "vinayak-damodar-savarkar",
+  "bal-gangadhar-tilak",
+  "subhas-chandra-bose"
+ ],
+ "sources": [
+  {
+   "title": "Pandurang Mahadev Bapat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandurang_Mahadev_Bapat"
+  },
+  {
+   "title": "Senapati Bapat, the unsung compatriot of Gandhi and Bose (The Better India)",
+   "url": "https://thebetterindia.com/190700/senapati-bapat-forgotten-freedom-fighter-mulshi-satyagraha-indian-independence"
+  },
+  {
+   "title": "Ghanshyam Shah, Social Movements in India: A Review of Literature (Sage, 2004)",
+   "url": "https://openlibrary.org/search?q=Ghanshyam+Shah+Social+Movements+in+India",
+   "unverified": true
+  }
+ ]
+}

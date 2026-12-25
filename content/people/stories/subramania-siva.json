@@ -1,0 +1,73 @@
+{
+ "id": "subramania-siva",
+ "name": "Subramania Siva",
+ "names": {
+  "hi": "सुब्रमण्य शिवा",
+  "kn": "ಸುಬ್ರಮಣ್ಯ ಶಿವ",
+  "ta": "சுப்பிரமணிய சிவா",
+  "te": "సుబ్రహ్మణ్య శివ",
+  "ml": "സുബ്രഹ്മണ്യ ശിവ"
+ },
+ "tagline": "Tamil orator who stood with V. O. Chidambaram Pillai at Tuticorin in 1908 and kept speaking after prison left him with leprosy",
+ "life": "1884–1925",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "tuticorin",
+  "madurai"
+ ],
+ "summary": "Subramania Siva was a speaker and writer in Tamil who toured the south calling for swaraj and swadeshi. At Tuticorin in 1908 he stood with V. O. Chidambaram Pillai behind a strike at a British mill, and both were arrested. He caught leprosy in prison, and the government barred him from trains, but he went on writing, speaking and going to jail. He died in 1925 at Papparapatti, where he had planned a temple to Bharat Mata, Mother India.",
+ "story": [
+  {
+   "heading": "Swaraj in Tamil",
+   "when": "1884–1908",
+   "text": [
+    "He was born on 4 October 1884 at Batlagundu near Madurai, in a Tamil Brahmin family. Little is known of his youth. In the years after [[event:partition-of-bengal-and-swadeshi|the partition of Bengal]] he became known as a powerful speaker, who described freedom from British rule as a kind of spiritual liberation. He worked closely with [[person:v-o-chidambaram-pillai|V. O. Chidambaram Pillai]] and the poet [[person:subramania-bharati|Subramania Bharati]].",
+    "In February 1908 the workers of the British-owned Coral Mills at Tuticorin went on strike. Siva and Chidambaram Pillai supported them, and the strike won some of its demands. The two men also held meetings to celebrate the release of [[person:bipin-chandra-pal|Bipin Chandra Pal]]. On 12 March 1908 both were arrested. The next day crowds in Tirunelveli and Tuticorin attacked government offices, and the police fired."
+   ]
+  },
+  {
+   "heading": "Prison and after",
+   "when": "1908–1925",
+   "text": [
+    "He was convicted and kept in jail until 1912. There he caught leprosy. Because the disease was thought to spread easily, the authorities banned him from travelling by train, and he went from place to place on foot. He edited a Tamil journal, Jnanabhanu, and kept speaking. In all he went to prison four times between 1908 and 1922.",
+    "In his last years he tried to set up an ashram with a temple to Bharat Mata at Papparapatti, in today's Dharmapuri district, on land given for it. The plan never came to be. He died there on 23 July 1925, aged forty."
+   ]
+  }
+ ],
+ "legacy": [
+  "His samadhi at Papparapatti is a memorial, and the land given for his ashram is still used for public purposes."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court and police records of the Tirunelveli case of 1908, and his own writings."
+  },
+  {
+   "label": "tradition",
+   "text": "Beyond the events of 1908 the record of his life is thin. Much of what is told about his later years comes from Tamil biographies and local memory."
+  }
+ ],
+ "related": [
+  "v-o-chidambaram-pillai",
+  "subramania-bharati",
+  "bipin-chandra-pal"
+ ],
+ "sources": [
+  {
+   "title": "Eminent personalities, Dharmapuri district (Government of Tamil Nadu)",
+   "url": "https://dharmapuri.nic.in/eminent-personalities/"
+  },
+  {
+   "title": "Subramaniya Siva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Subramaniya_Siva",
+   "unverified": true
+  },
+  {
+   "title": "A. R. Venkatachalapathy, Swadeshi Steam: V. O. Chidambaram Pillai and the Battle against the British Maritime Empire (Penguin, 2023)",
+   "url": "https://openlibrary.org/search?q=Venkatachalapathy+Swadeshi+Steam",
+   "unverified": true
+  }
+ ]
+}

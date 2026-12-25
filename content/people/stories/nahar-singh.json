@@ -1,0 +1,65 @@
+{
+ "id": "nahar-singh",
+ "name": "Raja Nahar Singh",
+ "names": {
+  "hi": "राजा नाहर सिंह",
+  "kn": "ರಾಜಾ ನಾಹರ್ ಸಿಂಗ್",
+  "ta": "ராஜா நஹர் சிங்",
+  "te": "రాజా నాహర్ సింగ్",
+  "ml": "രാജാ നഹർ സിംഗ്"
+ },
+ "tagline": "Jat raja of Ballabhgarh near Delhi who sided with Bahadur Shah in 1857 and was hanged in Chandni Chowk",
+ "life": "1821–1858",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Nahar Singh was the Jat ruler of Ballabhgarh, a small state just south of Delhi. In 1857 he took the side of the Mughal emperor [[person:bahadur-shah-zafar|Bahadur Shah Zafar]], guarded the southern approaches to the city and sent men and supplies to the rebels. After the British retook Delhi he was arrested, tried and hanged in Chandni Chowk on 9 January 1858, and his state was annexed.",
+ "story": [
+  {
+   "heading": "Raja of Ballabhgarh",
+   "when": "1821–1857",
+   "text": [
+    "Accounts give his birth as 6 April 1821 at Ballabhgarh, son of Raja Ram Singh. Ballabhgarh was a small Jat principality on the road from Delhi to Mathura, which by his time existed under British protection."
+   ]
+  },
+  {
+   "heading": "The revolt and the rope",
+   "when": "1857–1858",
+   "text": [
+    "When the sepoys from Meerut reached Delhi in May 1857 and declared Bahadur Shah their emperor (see [[event:revolt-of-1857|the revolt of 1857]]), Nahar Singh sided with them. He held the country south and east of the city, kept the roads open and sent men and grain to Delhi through the summer.",
+    "The British stormed Delhi in September 1857. Nahar Singh was taken into custody; later accounts say he came to Delhi for talks and was seized. He was tried by the British and hanged in Chandni Chowk on 9 January 1858. His lands were confiscated and his state came to an end."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Haryana as a martyr of 1857. The cricket stadium at Faridabad is named after him, as is the metro station at Ballabhgarh."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British records of the siege of Delhi and of his trial and execution."
+  },
+  {
+   "label": "tradition",
+   "text": "Many details of his life, and of how he was captured, come from later local and family accounts and are hard to check."
+  }
+ ],
+ "related": [
+  "bahadur-shah-zafar",
+  "rao-tula-ram"
+ ],
+ "sources": [
+  {
+   "title": "Raja Nahar Singh (Historic India)",
+   "url": "https://historicindia.org/article/raja-nahar-singh"
+  },
+  {
+   "title": "Nahar Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nahar_Singh",
+   "unverified": true
+  }
+ ]
+}

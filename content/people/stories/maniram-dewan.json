@@ -1,0 +1,77 @@
+{
+ "id": "maniram-dewan",
+ "name": "Maniram Dewan",
+ "names": {
+  "hi": "मणिराम दीवान",
+  "kn": "ಮಣಿರಾಮ್ ದಿವಾನ್",
+  "ta": "மணிராம் திவான்",
+  "te": "మణిరామ్ దీవాన్",
+  "ml": "മണിറാം ദിവാൻ"
+ },
+ "tagline": "Assamese noble and one of the first Indian tea planters, hanged in 1858 for plotting to restore Ahom rule",
+ "life": "1806–1858",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "jorhat"
+ ],
+ "summary": "Maniram Dutta Barua, known as Maniram Dewan, came from a family that had served the Ahom kings. He worked for the British after they took Assam, helped bring Assam's tea to their notice, and became one of the first Indians to grow tea as a business. As British companies took over the tea trade and the land, he turned against them. In 1857 he plotted to put an Ahom prince back on the throne, and he was hanged at Jorhat on 26 February 1858.",
+ "story": [
+  {
+   "heading": "Between two worlds",
+   "when": "1806–1845",
+   "text": [
+    "He was born on 17 April 1806. His family had long held posts at the court of the [[dynasty:ahoms|Ahom]] kings, and fled to Bengal during the Burmese invasions of Assam. When the British took Assam by the [[event:treaty-of-yandabo|Treaty of Yandabo]] in 1826, he returned and took service with the Company. From 1833 to 1838 he was dewan (chief minister) to [[person:purandar-singha|Purandar Singha]], whom the British had made king of Upper Assam, until they removed him.",
+    "He knew of the wild tea plants of Upper Assam and helped bring them to British attention. When tea gardens were started, he became dewan of the estate at Nazira for the new Assam Company. He left in 1845."
+   ]
+  },
+  {
+   "heading": "Planter and petitioner",
+   "when": "1845–1857",
+   "text": [
+    "He then opened tea gardens of his own at Cinnamara near Jorhat and at Senglung, and is often called the first Indian tea planter. For a few years they did well, but British officials and companies, accounts say, made it hard for an Indian planter to hold land and labour. He came to argue that Assam had been better under its own kings, and sent petitions to the British asking for Ahom rule to be restored."
+   ]
+  },
+  {
+   "heading": "The plot of 1857",
+   "when": "1857–1858",
+   "text": [
+    "During the [[event:revolt-of-1857|revolt of 1857]] he was in Calcutta. He wrote to the young Ahom prince Kandarpeswar Singha and to sepoys in Assam, urging a rising to put the prince on the throne. One of his letters was intercepted. The prince was arrested, and Maniram was seized in Calcutta and brought back to Assam. He was convicted and hanged in public at Jorhat on 26 February 1858, together with Piyali Barua."
+   ]
+  }
+ ],
+ "legacy": [
+  "Folk songs in Assam lament his death, and he is honoured as the state's first martyr of the freedom struggle. His story ties together the end of the Ahom kingdom and the birth of Assam's tea industry."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British government records, his own petitions, and the papers of his trial and of the Assam Company."
+  },
+  {
+   "label": "tradition",
+   "text": "Assamese ballads and later biographies keep his memory and add details about his last days."
+  }
+ ],
+ "related": [
+  "purandar-singha",
+  "kunwar-singh"
+ ],
+ "sources": [
+  {
+   "title": "Maniram Dewan: India's First Tea Planter and a Martyr (Live History India)",
+   "url": "https://livehistoryindia.com/story/history-daily/maniram-dewan"
+  },
+  {
+   "title": "Remembering Maniram (The Sentinel, Assam)",
+   "url": "https://www.sentinelassam.com/editorial/remembering-maniram",
+   "unverified": true
+  },
+  {
+   "title": "Maniram Dewan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maniram_Dewan",
+   "unverified": true
+  }
+ ]
+}

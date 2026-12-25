@@ -1,0 +1,82 @@
+{
+ "id": "ubaidullah-sindhi",
+ "name": "Ubaidullah Sindhi",
+ "names": {
+  "hi": "उबैदुल्लाह सिंधी",
+  "kn": "ಉಬೈದುಲ್ಲಾ ಸಿಂಧಿ",
+  "ta": "உபைதுல்லா சிந்தி",
+  "te": "ఉబైదుల్లా సింధీ",
+  "ml": "ഉബൈദുള്ള സിന്ധി"
+ },
+ "tagline": "Sikh-born scholar of Deoband who went to Kabul for his teacher, served in the exile government there, and spent twenty-four years abroad",
+ "life": "1872–1944",
+ "regions": [
+  "northwest",
+  "centralasia"
+ ],
+ "places": [
+  "kabul",
+  "deoband"
+ ],
+ "summary": "Ubaidullah Sindhi was born into a Sikh family at Sialkot, became a Muslim as a boy and studied at Deoband under [[person:mahmud-hasan|Mahmud Hasan]]. In 1915 his teacher sent him to Kabul to seek Afghan help against the British; there he became home minister of the Provisional Government of India and wrote the 'silk letters'. He spent twenty-four years in exile, in Kabul, Moscow, Turkey and Mecca, and came back in 1939 with ideas joining Islam and social justice.",
+ "story": [
+  {
+   "heading": "From Sialkot to Deoband",
+   "when": "1872–1915",
+   "text": [
+    "He was born in 1872 at Sialkot, in Punjab, into a Sikh family. As a teenager, about 1887, he became a Muslim after reading Islamic books, and went to Sindh, where he studied under a Sufi teacher; from this time he was known as Sindhi. He then went to the Darul Uloom at Deoband and became a close student of Mahmud Hasan.",
+    "He taught in Sindh, and later worked at Deoband and in Delhi to train young Muslims in religious learning and politics. When the First World War began, Mahmud Hasan sent him to Afghanistan, in 1915, to seek the Amir's support for a rising against British rule."
+   ]
+  },
+  {
+   "heading": "Kabul and the silk letters",
+   "when": "1915–1922",
+   "text": [
+    "In Kabul he met the exiles who had come with a German and Turkish mission, [[person:mahendra-pratap|Mahendra Pratap]] and [[person:barkatullah|Barkatullah]]. On 1 December 1915 they declared a Provisional Government of India, in which he was home minister. In 1916 he wrote to Mahmud Hasan about their plans on pieces of yellow silk sewn into a coat; the letters were intercepted and reached the Punjab police, and his teacher was arrested in Mecca.",
+    "He stayed in Afghanistan about seven years. Reports say he also formed a committee there in the name of the Indian National Congress. As Afghanistan made peace with Britain, the exiles lost their welcome."
+   ]
+  },
+  {
+   "heading": "Moscow, Turkey, Mecca and home",
+   "when": "1922–1944",
+   "text": [
+    "In 1922 he went to Moscow and studied the working of the Soviet state. About a year later he reached Turkey, where in 1924 he published a draft constitution for a free India. He then lived for many years in Mecca, studying and teaching.",
+    "In 1939 the British allowed him to return to India. He wrote and spoke on his view that Islam and social justice went together, and argued that India's divisions of class, between landlord and peasant and between owner and worker, cut across religion. He died in August 1944."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered on both sides of the border as a scholar who joined religious learning to anti-colonial politics, and as one of the Indians who sought help abroad during the First World War."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British intelligence records, including the intercepted silk letters, records of the Kabul government, and his own writings and lectures published after his return."
+  },
+  {
+   "label": "debated",
+   "text": "How far his later ideas drew on Soviet socialism, and how they fit with Islamic thought, are argued over by scholars and by his followers."
+  }
+ ],
+ "related": [
+  "mahmud-hasan",
+  "mahendra-pratap",
+  "barkatullah"
+ ],
+ "sources": [
+  {
+   "title": "Remembering Maulana Ubaidullah Sindhi (1872–1944) (The Friday Times, 31 August 2018)",
+   "url": "https://thefridaytimes.com/31-Aug-2018/remembering-maulana-ubaidullah-sindhi-1872-1944"
+  },
+  {
+   "title": "Ubaidullah: the Maulana who saw socialism as guarantor of people's welfare (The Wire)",
+   "url": "https://thewire.in/history/ubaidullah-the-maulana-who-saw-socialism-as-guarantor-of-peoples-welfare",
+   "unverified": true
+  },
+  {
+   "title": "Ubaidullah Sindhi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ubaidullah_Sindhi",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "baba-ramchandra",
+ "name": "Baba Ramchandra",
+ "names": {
+  "hi": "बाबा रामचंद्र",
+  "kn": "ಬಾಬಾ ರಾಮಚಂದ್ರ",
+  "ta": "பாபா ராம்சந்திரா",
+  "te": "బాబా రామచంద్ర",
+  "ml": "ബാബാ രാമചന്ദ്ര"
+ },
+ "tagline": "Former indentured labourer in Fiji who became a wandering holy man and led the tenants of Awadh in 1920",
+ "life": "1875–1950",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pratapgarh",
+  "ayodhya"
+ ],
+ "summary": "Baba Ramchandra was a Brahmin from western India who went to Fiji as an indentured labourer, came back as a holy man and settled among the poor tenants of Awadh. Reciting the Ramayana in the villages, he spoke about high rents, forced labour and the power of the taluqdars, the great landlords. In 1920 he brought Jawaharlal Nehru to the villages of Pratapgarh and helped build the Oudh Kisan Sabha, with hundreds of branches. He was arrested several times and went on working among peasants until his death in 1950.",
+ "story": [
+  {
+   "heading": "Fiji",
+   "when": "1875–1917",
+   "text": [
+    "His name at birth is given as Shridhar Balwant. Accounts differ on where he was born, in Maharashtra or in Gwalior state, and on the year; 1875 is the date most often given, but some sources say 1864. In 1904 he left for Fiji as an indentured labourer, one of many thousands of Indians who went to work on its sugar plantations under contract.",
+    "Reports say that in Fiji he spoke up for the labourers, staged the Ram Lila among them and sent an article about their conditions to a newspaper in Calcutta. He left Fiji in 1916, came back to India and lived for a time as a sadhu at Ayodhya."
+   ]
+  },
+  {
+   "heading": "The Ramayana in the villages",
+   "when": "1917–1921",
+   "text": [
+    "Taking the name Baba Ramchandra, he wandered through the districts of Awadh with a copy of the Ramayana. He read from it and used its stories to speak about the tenants' sufferings: rents raised without limit, illegal dues, begar (unpaid labour) and eviction by the taluqdars. From about 1919 he organised tenants' meetings in Pratapgarh district.",
+    "In June 1920 he led a group of peasants to Allahabad to ask Congress leaders for help, and [[person:jawaharlal-nehru|Jawaharlal Nehru]] went with them to the villages. Nehru later wrote that the visit opened his eyes to the poverty of rural India. In late summer 1920 Ramchandra was arrested in Pratapgarh; reports say tens of thousands of peasants gathered to demand his release. By October 1920 the Oudh Kisan Sabha had been set up, headed by Nehru, Baba Ramchandra and a few others, and within a month it had more than 300 village branches."
+   ]
+  },
+  {
+   "heading": "After the movement",
+   "when": "1921–1950",
+   "text": [
+    "In early 1921 the movement spread and, in some places, turned to attacks on landlords' property and clashes with the police. [[person:mahatma-gandhi|Gandhi]] and the Congress urged the peasants not to stop paying rent or use force, and the government passed a law in 1921 that gave tenants a little more security. Ramchandra was arrested again. The movement split, and a more radical one, the Eka movement of [[person:madari-pasi|Madari Pasi]], grew in the north of Awadh. He went on working with peasant groups for the rest of his life and died in 1950."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed how the language of popular religion could carry a political message to villagers, and he drew Nehru and the Congress into the life of the countryside."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government reports on the agrarian unrest of 1920–21, newspapers, Nehru's own Autobiography, and the work of historians of the Awadh peasant movement."
+  },
+  {
+   "label": "debated",
+   "text": "His birthplace and year of birth are uncertain, and historians differ on how far the Congress helped or held back the Awadh movement."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "madari-pasi",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Nationalism in India, NCERT Class 10 history textbook (India and the Contemporary World II)",
+   "url": "https://sathee.iitk.ac.in/ncert-books/class-10/social-science/india-and-the-contemporary-world-2/chapter-02-nationalism-in-india"
+  },
+  {
+   "title": "Baba Ram Chandra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Baba_Ram_Chandra"
+  },
+  {
+   "title": "Kapil Kumar, Peasants in Revolt: Tenants, Landlords, Congress and the Raj in Oudh, 1886–1922 (Manohar, 1984)",
+   "url": "https://openlibrary.org/search?q=Kapil+Kumar+Peasants+in+Revolt",
+   "unverified": true
+  }
+ ]
+}

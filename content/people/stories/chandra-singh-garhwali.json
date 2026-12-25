@@ -1,0 +1,86 @@
+{
+ "id": "chandra-singh-garhwali",
+ "name": "Chandra Singh Garhwali",
+ "names": {
+  "hi": "चंद्र सिंह गढ़वाली",
+  "kn": "ಚಂದ್ರ ಸಿಂಗ್ ಗಢವಾಲಿ",
+  "ta": "சந்திர சிங் கர்வாலி",
+  "te": "చంద్ర సింగ్ గఢ్వాలీ",
+  "ml": "ചന്ദ്ര സിംഗ് ഗഢ്‌വാലി"
+ },
+ "tagline": "Havildar of the Garhwal Rifles who refused to fire on unarmed protesters at Peshawar in 1930",
+ "life": "1891–1979",
+ "regions": [
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "peshawar"
+ ],
+ "summary": "Chandra Singh Bhandari was a soldier from the Garhwal hills who served in the First World War. On 23 April 1930, at the Qissa Khwani Bazaar in Peshawar, he refused to order his men to fire on an unarmed crowd of Khudai Khidmatgar supporters. He was court-martialled and spent more than eleven years in prison, then joined the Quit India movement and later the communist movement in Garhwal.",
+ "story": [
+  {
+   "heading": "A soldier from Garhwal",
+   "when": "1891–1930",
+   "text": [
+    "He was born in December 1891 in a village in the Thalisain area of Garhwal, in the Himalayan foothills. He joined the army during the First World War and served overseas, and afterwards rose to the rank of havildar in the Royal Garhwal Rifles. By 1930 the battalion was stationed at Peshawar on the northwest frontier."
+   ]
+  },
+  {
+   "heading": "Qissa Khwani Bazaar",
+   "when": "April 1930",
+   "text": [
+    "During the [[event:salt-march|civil disobedience movement]], [[person:khan-abdul-ghaffar-khan|Khan Abdul Ghaffar Khan]]'s Khudai Khidmatgar, the 'Servants of God', drew large crowds of Pashtuns into non-violent protest. On 23 April 1930, after leaders were arrested, a crowd gathered in the Qissa Khwani Bazaar. Troops fired and many were killed; the number is disputed. When the Garhwali platoons were ordered to fire, Chandra Singh refused, saying that they would not shoot unarmed people, and his men lowered their rifles.",
+    "He and others of his battalion were court-martialled. Lawyers fought to save him from a death sentence, and he was given life imprisonment and lost his property. The case was raised in the British Parliament."
+   ]
+  },
+  {
+   "heading": "Prisoner and activist",
+   "when": "1930–1979",
+   "text": [
+    "He was moved between several jails and released in 1941, after more than eleven years. He spent time with [[person:mahatma-gandhi|Gandhi]] and joined the [[event:quit-india|Quit India movement]] in 1942, and was jailed again. After independence he worked with the Communist Party in Garhwal, settled near Kotdwar and in his last years worked on plans for the development of the hills. He died on 1 October 1979. In 1994 India Post issued a stamp in his honour, on the anniversary of the Peshawar refusal."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured in Uttarakhand as 'Veer' Chandra Singh Garhwali, and his refusal at Peshawar is remembered as a rare case of Indian soldiers refusing to fire on fellow Indians under British rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Army and court-martial records, the questions about the case in the British House of Commons in 1930, and newspaper reports from Peshawar."
+  },
+  {
+   "label": "tradition",
+   "text": "A biography by the writer Rahul Sankrityayan, drawn from his own account, is a main source for what was said on the day."
+  },
+  {
+   "label": "debated",
+   "text": "How many people were killed in Peshawar on 23 April 1930; official figures were much lower than those of the protesters."
+  }
+ ],
+ "related": [
+  "khan-abdul-ghaffar-khan",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Chandra Singh Garhwali (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chandra_Singh_Garhwali",
+   "unverified": true
+  },
+  {
+   "title": "Royal Garhwal Rifles (court-martial), House of Commons written answer, 30 July 1930 (Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/written_answers/1930/jul/30/royal-garhwal-rifles-court-martial"
+  },
+  {
+   "title": "Bharat Dogra, 'Chandra Singh Garhwali: the soldier who chose conscience over orders' (Countercurrents, October 2026)",
+   "url": "https://countercurrents.org/2026/10/chandra-singh-garhwali-the-soldier-who-chose-conscience-over-orders/"
+  },
+  {
+   "title": "Rahul Sankrityayan, Veer Chandra Singh Garhwali (Hindi)",
+   "url": "https://openlibrary.org/search?q=Rahul+Sankrityayan+Chandra+Singh+Garhwali",
+   "unverified": true
+  }
+ ]
+}
