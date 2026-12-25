@@ -1,0 +1,83 @@
+{
+ "id": "gurbaksh-singh-dhillon",
+ "name": "Gurbaksh Singh Dhillon",
+ "names": {
+  "hi": "गुरबख़्श सिंह ढिल्लों",
+  "kn": "ಗುರುಬಕ್ಷ್ ಸಿಂಗ್ ಧಿಲ್ಲೋನ್",
+  "ta": "குர்பக்ஷ் சிங் தில்லான்",
+  "te": "గుర్‌బక్ష్ సింగ్ ధిల్లాన్",
+  "ml": "ഗുർബക്ഷ് സിംഗ് ധില്ലൻ"
+ },
+ "tagline": "Punjabi officer of the Indian National Army, one of the three tried at the Red Fort in 1945",
+ "life": "1914–2006",
+ "regions": [
+  "northwest",
+  "seasia",
+  "central"
+ ],
+ "places": [
+  "delhi",
+  "shivpuri"
+ ],
+ "summary": "Gurbaksh Singh Dhillon was an officer of the British Indian army from Punjab who was taken prisoner by the Japanese in Malaya in 1942 and joined the Indian National Army. He fought with it in Burma in 1945. Later that year the British put him on trial at the Red Fort in Delhi with Shah Nawaz Khan and Prem Kumar Sahgal, and the trial turned the three into national heroes. He spent his long later life as a farmer in Madhya Pradesh.",
+ "story": [
+  {
+   "heading": "Soldier and prisoner",
+   "when": "1914–1945",
+   "text": [
+    "He was born in Punjab in 1914 and became an officer in a Punjab regiment of the Indian army. When the Japanese overran Malaya and Singapore early in 1942, he was among the tens of thousands of Indian soldiers taken prisoner.",
+    "He joined the first Indian National Army formed by [[person:mohan-singh|Mohan Singh]], and stayed on when [[person:subhas-chandra-bose|Subhas Chandra Bose]] revived it in 1943. In 1945, as the British and Indian armies drove the Japanese back through Burma, he commanded INA troops in the fighting there before he was captured. Read about [[dynasty:ina|the Indian National Army]]."
+   ]
+  },
+  {
+   "heading": "The Red Fort",
+   "when": "1945–1946",
+   "text": [
+    "In November 1945 the British opened the first INA trial in the Red Fort. The three accused, Dhillon, [[person:shah-nawaz-khan|Shah Nawaz Khan]] and [[person:prem-kumar-sahgal|Prem Kumar Sahgal]], were a Sikh, a Muslim and a Hindu, and so they became a symbol of national unity. They were charged with waging war against the King; reports of the trial say that the prosecution also accused them over the shooting of INA men who had tried to desert. The Congress lawyers led by [[person:bhulabhai-desai|Bhulabhai Desai]] argued that they had fought as soldiers of a free Indian government.",
+    "Crowds marched in the cities, shouting the slogan 'Lal Qila se aai awaaz, Sahgal Dhillon Shahnawaz'. The court found them guilty and sentenced them to transportation for life, but in January 1946 the commander-in-chief, Sir Claude Auchinleck, remitted the sentences and they were set free."
+   ]
+  },
+  {
+   "heading": "A farmer",
+   "when": "1946–2006",
+   "text": [
+    "After independence Dhillon did not go into politics. He settled on a farm near Shivpuri in Madhya Pradesh. In 1998 the government of India awarded him the Padma Bhushan, and in the same years he published his memoirs. He died in 2006, one of the last living members of the INA's leadership."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name, joined to Sahgal's and Shah Nawaz's in one slogan, stood for a moment when Indians of every faith rallied behind the same three soldiers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Red Fort trial, British intelligence files, newspapers of 1945–1946 and his own memoirs."
+  },
+  {
+   "label": "debated",
+   "text": "How freely prisoners of war chose to join the INA, and how much the trial hastened the end of British rule."
+  }
+ ],
+ "related": [
+  "shah-nawaz-khan",
+  "prem-kumar-sahgal",
+  "subhas-chandra-bose"
+ ],
+ "sources": [
+  {
+   "title": "Gurbaksh Singh Dhillon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gurbaksh_Singh_Dhillon",
+   "unverified": true
+  },
+  {
+   "title": "Gurbakhsh Singh Dhillon, From My Bones: Memoirs of Col. Gurbakhsh Singh Dhillon of the Indian National Army (Aryan Books, 1998)",
+   "url": "https://openlibrary.org/search?q=From+My+Bones+Dhillon",
+   "unverified": true
+  },
+  {
+   "title": "Peter Ward Fay, The Forgotten Army: India's Armed Struggle for Independence, 1942–1945 (University of Michigan Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Forgotten+Army+Fay",
+   "unverified": true
+  }
+ ]
+}

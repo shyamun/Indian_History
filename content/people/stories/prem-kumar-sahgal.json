@@ -1,0 +1,82 @@
+{
+ "id": "prem-kumar-sahgal",
+ "name": "Prem Kumar Sahgal",
+ "names": {
+  "hi": "प्रेम कुमार सहगल",
+  "kn": "ಪ್ರೇಮ್ ಕುಮಾರ್ ಸಹಗಲ್",
+  "ta": "பிரேம் குமார் சகல்",
+  "te": "ప్రేమ్ కుమార్ సెహగల్",
+  "ml": "പ്രേം കുമാർ സെഗാൾ"
+ },
+ "tagline": "Indian National Army officer and Subhas Bose's military secretary, tried at the Red Fort in 1945",
+ "life": "1917–1992",
+ "regions": [
+  "northwest",
+  "ganga",
+  "seasia"
+ ],
+ "places": [
+  "delhi",
+  "kanpur"
+ ],
+ "summary": "Prem Kumar Sahgal was an officer of the British Indian army captured by the Japanese when Singapore fell in 1942. He joined the Indian National Army, served as military secretary to Subhas Chandra Bose and fought in Burma. In 1945 he was one of the three officers tried at the Red Fort, a trial that set off protests across India. He married Lakshmi Swaminathan and lived quietly in Kanpur for the rest of his life.",
+ "story": [
+  {
+   "heading": "From Singapore to Burma",
+   "when": "1917–1945",
+   "text": [
+    "He was born in 1917 and became an officer in the Indian army before the Second World War. He was among the Indian soldiers who became prisoners of the Japanese when Singapore surrendered in February 1942.",
+    "He joined the [[dynasty:ina|Indian National Army]]. After [[person:subhas-chandra-bose|Subhas Chandra Bose]] took command in 1943, Sahgal worked as his military secretary. In 1945 he led INA troops against the British and Indian advance in Burma, until he was captured."
+   ]
+  },
+  {
+   "heading": "On trial",
+   "when": "1945–1946",
+   "text": [
+    "In November 1945 he faced a court martial in the Red Fort with [[person:shah-nawaz-khan|Shah Nawaz Khan]] and [[person:gurbaksh-singh-dhillon|Gurbaksh Singh Dhillon]], a Hindu beside a Muslim and a Sikh. They were charged with waging war against the King. The Congress, which had opposed Bose's alliance with Japan, defended them, and meetings and riots followed across the country. All three were found guilty and sentenced to transportation for life; in January 1946 the commander-in-chief remitted the sentences."
+   ]
+  },
+  {
+   "heading": "Kanpur",
+   "when": "1947–1992",
+   "text": [
+    "In March 1947 he married Dr Lakshmi Swaminathan, who had commanded the INA's women's regiment and was known from then on as [[person:lakshmi-sahgal|Lakshmi Sahgal]]. They made their home in Kanpur, where she ran a medical practice for decades. He stayed out of public life and died in 1992."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as one of the three names in the slogan 'Lal Qila se aai awaaz, Sahgal Dhillon Shahnawaz', which united Indians of all faiths in 1945."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Red Fort trial, British files on the INA and newspapers of the time."
+  },
+  {
+   "label": "evidence",
+   "text": "Less is written about his life after 1946 than about the trial; most of it comes from accounts of his wife's life."
+  }
+ ],
+ "related": [
+  "lakshmi-sahgal",
+  "gurbaksh-singh-dhillon",
+  "shah-nawaz-khan"
+ ],
+ "sources": [
+  {
+   "title": "Prem Sahgal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prem_Sahgal",
+   "unverified": true
+  },
+  {
+   "title": "Peter Ward Fay, The Forgotten Army: India's Armed Struggle for Independence, 1942–1945 (University of Michigan Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Forgotten+Army+Fay",
+   "unverified": true
+  },
+  {
+   "title": "Sugata Bose, His Majesty's Opponent: Subhas Chandra Bose and India's Struggle against Empire (Harvard University Press, 2011)",
+   "url": "https://openlibrary.org/search?q=His+Majesty%27s+Opponent+Sugata+Bose",
+   "unverified": true
+  }
+ ]
+}
