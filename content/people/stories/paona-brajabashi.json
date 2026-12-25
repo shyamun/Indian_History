@@ -1,0 +1,66 @@
+{
+ "id": "paona-brajabashi",
+ "name": "Paona Brajabashi",
+ "names": {
+  "hi": "पाओना ब्रजबासी",
+  "kn": "ಪಾವೋನಾ ಬ್ರಜಬಾಶಿ",
+  "ta": "பாவ்னா பிரஜபாசி",
+  "te": "పావోనా బ్రజబాషీ",
+  "ml": "പാവോന ബ്രജബാസി"
+ },
+ "tagline": "Major of the Manipur army who died leading the stand at Khongjom against British troops in April 1891",
+ "life": "1833–1891",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "imphal"
+ ],
+ "summary": "Paona Brajabashi was a veteran officer of the army of Manipur. When British columns invaded the kingdom in April 1891, he was called back from retirement to lead Manipuri soldiers against the column marching in from Tamu in the south-east. At Khongjom on 23 April his men fought to the last against far better armed troops. Tradition says he refused an offer of life if he changed sides, and he was killed; Manipur keeps 23 April as Khongjom Day.",
+ "story": [
+  {
+   "heading": "A soldier of the king",
+   "when": "1833–1890",
+   "text": [
+    "Most of what is told of his early life comes from Manipuri accounts printed in recent years. They say he was born Paonam Nawol Singh, trained in Manipur's martial arts as a boy and joined the king's army as a junior officer in 1856. After a campaign in the Chin hills, Maharaja Chandrakirti is said to have given him the title Subedar Paona Brajabashi. He retired in 1886 and was later given the rank of major."
+   ]
+  },
+  {
+   "heading": "Khongjom",
+   "when": "1891",
+   "text": [
+    "In March 1891 the British tried to arrest the prince [[person:tikendrajit-singh|Tikendrajit Singh]] at Imphal, and five British officers were killed. The British declared war and sent three columns into Manipur, from Kohima, from Silchar and from Tamu in Burma. Paona Brajabashi, with a force that recent accounts put at about three hundred men, met the southern column at Khongjom, about 35 kilometres from Imphal, where the British had mountain guns.",
+    "On 23 April 1891 the Manipuri soldiers held their ground until almost all had fallen. According to Manipuri tradition, a British officer offered Paona a post if he would change sides; he answered that death was better than treason, took off his protective gear and was killed. Four days later the British occupied Imphal, and the [[dynasty:manipur-tripura-dimasa|kingdom of Manipur]] lost its independence."
+   ]
+  },
+  {
+   "heading": "Remembered",
+   "when": "since 1891",
+   "text": [
+    "A war memorial now stands on Kheba Ching, the hill at Khongjom in Thoubal district, with a statue of Paona. Every 23 April the state government holds a ceremony there for Khongjom Day."
+   ]
+  }
+ ],
+ "legacy": [
+  "Khongjom has become Manipur's chief symbol of resistance in 1891, and Paona Brajabashi its best-known soldier."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British reports of the campaign of 1891 record the fighting at Khongjom; the Manipuri side's losses and leaders are known from Manipuri records."
+  },
+  {
+   "label": "tradition",
+   "text": "His early life, his refusal to change sides and the manner of his death come from Manipuri tradition and later writers. Even his birth year is given differently in different accounts."
+  }
+ ],
+ "related": [
+  "tikendrajit-singh",
+  "gambhir-singh"
+ ],
+ "sources": [
+  null,
+  null,
+  null
+ ]
+}

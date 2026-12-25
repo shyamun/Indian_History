@@ -1,0 +1,87 @@
+{
+ "id": "jai-singh-ii",
+ "name": "Jai Singh II",
+ "names": {
+  "hi": "जय सिंह द्वितीय",
+  "kn": "ಜೈಸಿಂಗ್ II",
+  "ta": "இரண்டாம் ஜெய் சிங்",
+  "te": "రెండవ జై సింగ్",
+  "ml": "രണ്ടാം ജയ് സിംഗ്"
+ },
+ "tagline": "Kachhwaha king of Amber who founded Jaipur and built five stone observatories",
+ "life": "1688–1743",
+ "regions": [
+  "west",
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "delhi",
+  "ujjain",
+  "mathura"
+ ],
+ "summary": "Jai Singh II, called Sawai Jai Singh, ruled the Kachhwaha kingdom of Amber from 1700 to 1743, served the late Mughal emperors as governor and general, and in 1727 founded the planned city of Jaipur. He was also the most serious astronomer among India's kings. He built great stone instruments at Delhi, Jaipur, Ujjain, Varanasi and Mathura, and named his tables of the stars after the emperor Muhammad Shah.",
+ "story": [
+  {
+   "heading": "A king among emperors",
+   "when": "1688–1724",
+   "text": [
+    "He was born on 3 November 1688 into the Kachhwaha family of Amber, whose rulers had long served the [[dynasty:mughals|Mughals]] as generals. His father died at the end of 1699 and he became raja at eleven. Tradition says that [[person:aurangzeb|Aurangzeb]] gave him the title Sawai, 'one and a quarter', meaning a man worth more than others of his rank.",
+    "After Aurangzeb's death in 1707 the new emperor, [[person:bahadur-shah-i|Bahadur Shah]], took Amber from him for a time. Jai Singh allied by marriage with Mewar and joined with Marwar to win it back. Under later emperors he was governor of Malwa three times between 1714 and 1737, when Maratha armies were pushing north into it."
+   ]
+  },
+  {
+   "heading": "Instruments of stone",
+   "when": "1720s–1743",
+   "text": [
+    "Jai Singh found that the brass instruments and tables of his day gave positions of the planets that did not match the sky. He decided that larger instruments built of masonry would be steadier and more exact. The first of his observatories, the Jantar Mantar, rose in Delhi in the 1720s, followed by others at Jaipur, Ujjain, Varanasi and Mathura. The great sundial at Jaipur, about twenty-seven metres high, shows local time to about two seconds.",
+    "He gathered scholars who worked in Sanskrit, Persian and Arabic. They read Ptolemy, translated Euclid into Sanskrit and studied the tables of Ulugh Beg of Samarkand. A mission he sent to Portugal brought back European tables, among them those of the French astronomer Philippe de La Hire, and his astronomers found that these too disagreed with their observations. The results went into the Zij-i Muhammad Shahi, named after the emperor [[person:muhammad-shah|Muhammad Shah]]."
+   ]
+  },
+  {
+   "heading": "Jaipur",
+   "when": "1727–1743",
+   "text": [
+    "In 1727 he laid the foundation of a new capital on the plain below Amber, planned with the architect Vidyadhar Bhattacharya on a grid of wide streets and blocks. Jaipur grew into a trading city and is today the capital of Rajasthan. He also revived old Vedic rites and performed the horse sacrifice, the Ashvamedha. He died on 21 September 1743 and was followed by his son Ishwari Singh."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Jaipur observatory, the best preserved of the five, became a UNESCO World Heritage Site in 2010, and its instruments can still be used as he designed them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The observatories themselves, the Zij-i Muhammad Shahi and other works of his astronomers, and the papers of the Jaipur court."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of how Aurangzeb gave him the title Sawai."
+  },
+  {
+   "label": "debated",
+   "text": "How up to date his European knowledge was: his circle did not take up the new astronomy of Copernicus and Kepler, and historians discuss why."
+  }
+ ],
+ "related": [
+  "muhammad-shah",
+  "aurangzeb",
+  "raja-ram-singh"
+ ],
+ "sources": [
+  {
+   "title": "The Jantar Mantar, Jaipur (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1338/"
+  },
+  {
+   "title": "Virendra Nath Sharma, Sawai Jai Singh and His Astronomy (Motilal Banarsidass, 1995)",
+   "url": "https://openlibrary.org/search?q=Sawai+Jai+Singh+and+His+Astronomy+Sharma",
+   "unverified": true
+  },
+  {
+   "title": "Jai Singh II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jai_Singh_II",
+   "unverified": true
+  }
+ ]
+}

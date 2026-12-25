@@ -1,0 +1,74 @@
+{
+ "id": "viswanatha-nayaka",
+ "name": "Viswanatha Nayaka",
+ "names": {
+  "hi": "विश्वनाथ नायक",
+  "kn": "ವಿಶ್ವನಾಥ ನಾಯಕ",
+  "ta": "விஸ்வநாத நாயக்கர்",
+  "te": "విశ్వనాథ నాయకుడు",
+  "ml": "വിശ്വനാഥ നായക്കർ"
+ },
+ "tagline": "Vijayanagara officer who became the first Nayaka ruler of Madurai and set up its seventy-two forts",
+ "life": "died c. 1564",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai",
+  "hampi"
+ ],
+ "summary": "Viswanatha was a Telugu officer of the Vijayanagara empire who was made governor of Madurai in about 1529 and founded the line of [[dynasty:nayakas|Nayaka rulers]] there. Tradition says he won the post by defeating his own father, who had rebelled. With his general and minister Ariyanatha he divided the country among seventy-two chiefs, each holding a fort and a bastion of Madurai's wall. Most of what is told about him comes from later chronicles.",
+ "story": [
+  {
+   "heading": "The son who arrested his father",
+   "when": "to 1529",
+   "text": [
+    "His father, Nagama Nayaka, was a general of [[person:krishnadevaraya|Krishnadevaraya]], the great king of [[dynasty:vijayanagara|Vijayanagara]]. The chronicles say Nagama was sent south to help the ruler of Madurai against an enemy, won, and then kept the country for himself. When the king asked who would bring the rebel in, Viswanatha offered to go. He defeated his father and brought him to court, and the king pardoned Nagama and gave Madurai to the son as a reward for his loyalty.",
+    "The story cannot be checked against records of the time, but historians generally accept that Viswanatha took charge at Madurai in about 1529."
+   ]
+  },
+  {
+   "heading": "Seventy-two forts",
+   "when": "1529–1564",
+   "text": [
+    "He came as the emperor's governor, not as a king. The far south was held by many local chiefs and warrior families. With his general Ariyanatha Mudaliar he set up what became the palaiyakkarar system: seventy-two chiefs, each given a territory and a fort, who collected revenue, kept order and brought soldiers when called. Each was also responsible for one of the seventy-two bastions of Madurai's wall. Two centuries later the British would spend years fighting the descendants of these chiefs, whom they called Poligars.",
+    "The chronicles also say that he obtained Tiruchirappalli from the ruler of Thanjavur in exchange for other land, and that he fought chiefs in the far south who still claimed the old Pandya name. He died in about 1564 and his son Krishnappa followed him, with Ariyanatha as minister."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Nayaka state he began ruled Madurai until 1736 and gave the Tamil country much of its temple art. His seventy-two palaiyams shaped the politics of the far south into British times."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The story of his father's rebellion and the details of the seventy-two forts come from later chronicles and family histories, many of them collected by Colin Mackenzie's surveyors around 1800."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year he took charge, and whether he was appointed by Krishnadevaraya or by his successor Achyuta Deva Raya, are not certain."
+  }
+ ],
+ "related": [
+  "krishnadevaraya",
+  "tirumala-nayaka",
+  "rani-mangammal"
+ ],
+ "sources": [
+  {
+   "title": "R. Sathyanatha Aiyar, History of the Nayaks of Madura (Oxford University Press, 1924)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Nayaks+of+Madura+Sathyanatha+Aiyar",
+   "unverified": true
+  },
+  {
+   "title": "Velcheru Narayana Rao, David Shulman and Sanjay Subrahmanyam, Symbols of Substance: Court and State in Nayaka Period Tamilnadu (Oxford University Press, 1992)",
+   "url": "https://openlibrary.org/search?q=Symbols+of+Substance+Nayaka+Period+Tamilnadu",
+   "unverified": true
+  },
+  {
+   "title": "Viswanatha Nayak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Viswanatha_Nayak",
+   "unverified": true
+  }
+ ]
+}

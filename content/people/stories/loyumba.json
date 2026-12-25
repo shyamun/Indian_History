@@ -1,0 +1,65 @@
+{
+ "id": "loyumba",
+ "name": "Loyumba",
+ "names": {
+  "hi": "लोयुम्बा",
+  "kn": "ಲೊಯುಂಬಾ",
+  "ta": "லோயும்பா",
+  "te": "లోయుంబ",
+  "ml": "ലോയുംബ"
+ },
+ "tagline": "Early Meitei king of Manipur, remembered for the Loyumba Shinyen, a written record of duties said to date from 1110",
+ "life": "ruled c. 1074–1112",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "imphal"
+ ],
+ "summary": "Loyumba (Loiyumba) was a king of the Meitei in the Manipur valley in the late eleventh and early twelfth centuries. Meitei tradition remembers him as the king who had the rules of the kingdom written down, in a text called the Loyumba Shinyen, dated to 1110. It set out the duties of families and groups of subjects to the king and the etiquette of the court. Almost nothing else about his life is known.",
+ "story": [
+  {
+   "heading": "The king who wrote down the rules",
+   "when": "c. 1074–1112",
+   "text": [
+    "The Cheitharol Kumbaba, the court chronicle of the [[dynasty:manipur-tripura-dimasa|Meitei kings]], places Loyumba's reign in the late eleventh and early twelfth centuries; some modern lists give his reign as ending in 1112, others in 1122. The chronicle's dates for this early period were written down much later and are not reliable to the year. The same chronicle runs on, king after king, to the time of [[person:pamheiba|Pamheiba]] in the eighteenth century and beyond.",
+    "Tradition says that in 1110 he had the customs of the kingdom set down in writing. The Loyumba Shinyen, as the text is called, gives each family or lineage a duty to the king: some, for example, were to weave cloth for the court, and it names the officers placed in charge of such work. It also records the etiquette of the royal household. Meitei writers sometimes call it Manipur's first written constitution. Some versions of the tradition say it built on older rules going back to an earlier king, Naophangba.",
+    "The text survives in later manuscripts written in the Meitei script, known as puyas. Many people in Manipur still regard it as a foundation of Meitei custom. The duties it lists are an early picture of the system of assigned service by which the Meitei kingdom was run for centuries afterwards."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Loyumba Shinyen is remembered in Manipur as a sign that the valley had written government long before the British came."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Loyumba is known only from the court chronicle and the puya that bears his name, both copied and revised long after his time. No inscription or coin of his reign is known."
+  },
+  {
+   "label": "debated",
+   "text": "How old the surviving text of the Loyumba Shinyen really is, and how much of it was added later, are questions for historians; the exact years of his reign are also uncertain."
+  }
+ ],
+ "related": [
+  "pamheiba",
+  "bhagyachandra"
+ ],
+ "sources": [
+  {
+   "title": "Loiyumpa Silyel (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Loiyumpa_Silyel",
+   "unverified": true
+  },
+  {
+   "title": "Saroj Nalini Arambam Parratt, The Court Chronicle of the Kings of Manipur: The Cheitharon Kumpapa (Routledge, 2005)",
+   "url": "https://openlibrary.org/search?q=The+Court+Chronicle+of+the+Kings+of+Manipur+Parratt",
+   "unverified": true
+  },
+  {
+   "title": "Gangmumei Kamei, History of Manipur: Pre-colonial Period (2015)",
+   "url": "https://openlibrary.org/search?q=History+of+Manipur+Pre-colonial+Period+Kamei",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "rani-meenakshi",
+ "name": "Rani Meenakshi",
+ "names": {
+  "hi": "रानी मीनाक्षी",
+  "kn": "ರಾಣಿ ಮೀನಾಕ್ಷಿ",
+  "ta": "ராணி மீனாட்சி",
+  "te": "రాణి మీనాక్షి",
+  "ml": "റാണി മീനാക്ഷി"
+ },
+ "tagline": "Last Nayaka queen of Madurai, who lost her kingdom to Chanda Sahib of Arcot in 1736",
+ "life": "died c. 1736",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Rani Meenakshi was the widow of the Madurai king Vijaya Ranga Chokkanatha and ruled after his death in 1731. A relative challenged her, and both sides called in the Nawab of Arcot's men. Chanda Sahib, who swore an oath to protect her, took her fortress instead, and the [[dynasty:nayakas|Nayaka]] kingdom of Madurai came to an end. She is said to have taken poison.",
+ "story": [
+  {
+   "heading": "A disputed throne",
+   "when": "1731–1734",
+   "text": [
+    "Her husband, Vijaya Ranga Chokkanatha, the grandson of [[person:rani-mangammal|Rani Mangammal]], died in 1731 without a son. Meenakshi became queen and adopted a boy of the royal family as heir. The boy's own father, Bangaru Tirumala, then claimed the throne for himself, and the nobles took sides."
+   ]
+  },
+  {
+   "heading": "The oath",
+   "when": "1734–1736",
+   "text": [
+    "In 1734 an army of the Nawab of Arcot, led by the Nawab's son Safdar Ali and his relative Chanda Sahib, came south to collect tribute. Bangaru Tirumala paid Safdar Ali to support him. Meenakshi turned to Chanda Sahib, who was left in the south, and paid him to back her instead. The story goes that he swore on the Quran to keep faith with her, and that the book he swore on was only a brick wrapped in cloth.",
+    "Chanda Sahib was let into the fort of Tiruchirappalli. In 1736 he took control of the kingdom and held the queen as his prisoner. Accounts say that Meenakshi took poison soon after. Chanda Sahib himself was captured by the [[dynasty:marathas|Marathas]] in 1741, and he died in the wars between the French and the English in 1752."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her fall ended two centuries of Nayaka rule in Madurai, which then became a prize in the wars of the Arcot nawabs, the Marathas and the European companies."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Jesuit letters and later records of the Arcot nawabs and the European companies give the outline of the war of 1734–1736."
+  },
+  {
+   "label": "tradition",
+   "text": "The oath on a brick, and the details of her death, come from later chronicles and cannot be checked. Even the year she died is given differently."
+  }
+ ],
+ "related": [
+  "rani-mangammal",
+  "tirumala-nayaka",
+  "viswanatha-nayaka"
+ ],
+ "sources": [
+  {
+   "title": "R. Sathyanatha Aiyar, History of the Nayaks of Madura (Oxford University Press, 1924)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Nayaks+of+Madura+Sathyanatha+Aiyar",
+   "unverified": true
+  },
+  {
+   "title": "Chronicles of the fall of Thanjavur, Madurai (DNA India)",
+   "url": "https://www.dnaindia.com/analysis/column-chronicles-of-the-fall-of-thanjavur-madurai-2602132",
+   "unverified": true
+  },
+  {
+   "title": "Madurai Nayak dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty",
+   "unverified": true
+  }
+ ]
+}

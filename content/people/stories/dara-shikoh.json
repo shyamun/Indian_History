@@ -1,0 +1,83 @@
+{
+ "id": "dara-shikoh",
+ "name": "Dara Shikoh",
+ "names": {
+  "hi": "दारा शिकोह",
+  "kn": "ದಾರಾ ಶಿಕೋ",
+  "ta": "தாரா ஷிகோ",
+  "te": "దారా షికోహ్",
+  "ml": "ദാരാ ഷിക്കോ"
+ },
+ "tagline": "Shah Jahan's eldest son, a Sufi scholar who brought the Upanishads into Persian and lost the throne to Aurangzeb",
+ "life": "1615–1659",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "ajmer",
+  "agra",
+  "delhi"
+ ],
+ "summary": "Dara Shikoh was the eldest son of the emperor Shah Jahan and his chosen heir. He was a Sufi who believed that Islam and the Hindu scriptures pointed to the same truth, and he had fifty Upanishads translated into Persian. When his father fell ill in 1657 his brothers rose against him. Aurangzeb defeated him and in 1659 had him condemned and put to death in Delhi.",
+ "story": [
+  {
+   "heading": "The favourite son",
+   "when": "1615–1653",
+   "text": [
+    "He was born on 20 March 1615 at Ajmer, the eldest son of [[person:shah-jahan|Shah Jahan]] and [[person:mumtaz-mahal|Mumtaz Mahal]]. His father kept him at court, gave him the highest rank among the princes and treated him as heir to the [[dynasty:mughals|Mughal]] throne. He was drawn to the Qadiri Sufis of Lahore, revered the saint Mian Mir and became a disciple of Mian Mir's follower Mulla Shah. He wrote books on the lives of Sufi saints. As a soldier he did less well: in 1653 he led a large army to win back Kandahar from Iran, and failed."
+   ]
+  },
+  {
+   "heading": "The meeting of two oceans",
+   "when": "1655–1657",
+   "text": [
+    "In 1655 he wrote the Majma ul-Bahrain, 'the meeting of the two oceans', which compares the terms of Sufism with those of Hindu thought and argues that they differ mostly in words. In 1657, with the help of pandits from Varanasi, he completed the Sirr-i Akbar, 'the great secret', a Persian translation of fifty Upanishads. He believed they were the hidden book spoken of in the Quran.",
+    "Around 1801 the French scholar Anquetil-Duperron put this Persian version into Latin, and through it the Upanishads first became widely read in Europe."
+   ]
+  },
+  {
+   "heading": "The war of the brothers",
+   "when": "1657–1659",
+   "text": [
+    "When Shah Jahan fell ill in 1657, Dara took charge at court. His brothers Shuja in Bengal, Murad in Gujarat and [[person:aurangzeb|Aurangzeb]] in the Deccan each moved to seize the throne. Aurangzeb and Murad beat an imperial army at Dharmat in April 1658 and Dara himself at Samugarh, near Agra, at the end of May. Dara fled to Lahore, then to Sindh and Gujarat, and in March 1659 was beaten again at Deorai near Ajmer. His wife Nadira Banu died during the flight, and an Afghan chief whom he trusted handed him over to Aurangzeb's men.",
+    "In Delhi he was paraded through the streets on a dirty elephant; the French doctor François Bernier, who saw it, wrote of the crowd's grief. A council of religious scholars condemned him for straying from Islam, and he was killed on 30 August 1659. He was buried in Humayun's tomb in Delhi, though which grave there is his is not certain."
+   ]
+  }
+ ],
+ "legacy": [
+  "Many remember him as the prince who might have carried on [[person:akbar|Akbar]]'s openness to all faiths; others think that picture too simple. His translation carried the Upanishads to Europe."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own books, the Mughal court histories, most written under Aurangzeb, and European eyewitnesses such as Bernier and Niccolao Manucci, who served in Dara's artillery."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he could have ruled well, and how far his religious views rather than politics decided his fate. Some historians warn that the contrast between an open Dara and a strict Aurangzeb was sharpened by later writers."
+  }
+ ],
+ "related": [
+  "shah-jahan",
+  "aurangzeb",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Supriya Gandhi, The Emperor Who Never Was: Dara Shukoh in Mughal India (Harvard University Press, 2020)",
+   "url": "https://openlibrary.org/search?q=The+Emperor+Who+Never+Was+Dara+Shukoh",
+   "unverified": true
+  },
+  {
+   "title": "François Bernier, Travels in the Mogul Empire, AD 1656–1668 (translated by Archibald Constable, 1891)",
+   "url": "https://openlibrary.org/search?q=Travels+in+the+Mogul+Empire+Bernier",
+   "unverified": true
+  },
+  {
+   "title": "Dara Shikoh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dara_Shikoh",
+   "unverified": true
+  }
+ ]
+}

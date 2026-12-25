@@ -1,0 +1,90 @@
+{
+ "id": "afonso-de-albuquerque",
+ "name": "Afonso de Albuquerque",
+ "names": {
+  "hi": "अफ़ोंसो दे अल्बुकर्क",
+  "kn": "ಅಫೊನ್ಸೊ ಡಿ ಅಲ್ಬುಕರ್ಕ್",
+  "ta": "அஃபோன்சோ டி அல்புகர்க்",
+  "te": "అఫోన్సో డి అల్బుకెర్క్",
+  "ml": "അഫോൺസോ ഡി അൽബുക്കർക്ക്"
+ },
+ "tagline": "Portuguese governor who took Goa in 1510 and built a chain of forts to control the trade of the Indian Ocean",
+ "life": "c. 1453–1515",
+ "regions": [
+  "west",
+  "south",
+  "iran",
+  "seasia"
+ ],
+ "places": [
+  "goa",
+  "calicut"
+ ],
+ "summary": "Afonso de Albuquerque was the Portuguese commander who turned a few trading voyages into a sea empire. As governor of Portuguese India from 1509 to 1515 he took Goa from the Bijapur sultanate, then Malacca and Hormuz, and tried to force all shipping in the western Indian Ocean to pass through Portuguese ports. Goa stayed Portuguese until 1961. He was a gifted and ruthless soldier, and his own letters record the killing that came with his conquests.",
+ "story": [
+  {
+   "heading": "First voyages",
+   "when": "c. 1453–1509",
+   "text": [
+    "He was born at Alhandra, near Lisbon, about 1453, into a family that served the Portuguese court. He was already about fifty when he first sailed to India in 1503, five years after [[event:vasco-da-gama-at-calicut|Vasco da Gama reached Calicut]]. At Kochi, whose ruler was the Zamorin of Calicut's rival and Portugal's ally, he built the first Portuguese fort in Asia.",
+    "In 1506 he sailed again. He built a fort on the island of Socotra to watch the mouth of the Red Sea, and in 1507 attacked Hormuz, the island that controlled the Persian Gulf, but his captains quarrelled with him and he had to leave it. [[person:king-manuel-i|King Manuel I]] had named him to succeed the viceroy Francisco de Almeida, but Almeida refused to hand over power and held him prisoner until November 1509."
+   ]
+  },
+  {
+   "heading": "Goa",
+   "when": "1510",
+   "text": [
+    "Early in 1510 an attack on Calicut failed and Albuquerque was wounded. He turned instead to Goa, a rich port of the [[dynasty:deccan-sultans|Bijapur sultanate]] and a centre of the trade in war horses from Arabia and Persia. Helped by Timoja, a local sea captain, he took it in March 1510. The Bijapur army drove him out in May. He came back and took it by storm in November. By his own account, his men then killed the Muslims of the city who had not fled.",
+    "He made Goa the capital of Portuguese India. He encouraged his soldiers to marry local women so that the city would have a settled population loyal to Portugal, and he is said to have forbidden sati there. He sent envoys to [[person:krishnadevaraya|Krishnadevaraya]] of Vijayanagara and sought to sell him the horses that now came through Goa."
+   ]
+  },
+  {
+   "heading": "Malacca, Aden and Hormuz",
+   "when": "1511–1515",
+   "text": [
+    "In 1511 he took Malacca, the port on the strait between the Indian Ocean and the South China Sea. In 1513 an attack on Aden, at the mouth of the Red Sea, failed. In 1515 he went back to Hormuz and this time took control of it. His plan was a ring of fortified ports from which Portuguese ships could make every merchant buy their pass, the cartaz, or be seized.",
+    "In Hormuz he fell ill. On the voyage back he learned that the king had replaced him with a rival, Lopo Soares de Albergaria. He died on his ship off Goa on 16 December 1515 and was buried in Goa."
+   ]
+  }
+ ],
+ "legacy": [
+  "Goa, which he took in 1510, was the capital of Portuguese India for four and a half centuries, until India took it in 1961; its churches, language and mixed families date from the colony he founded.",
+  "The Alphonso mango of the Konkan coast is commonly said to be named after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Hundreds of his own letters to the king survive, and his son published the Commentaries, a history of his deeds drawn from his papers, in 1557. Portuguese chroniclers such as João de Barros and Gaspar Correia also wrote about him."
+  },
+  {
+   "label": "debated",
+   "text": "Almost all the evidence is Portuguese and much of it written to praise him. Historians still argue how far his pass system really controlled Asian trade; many Asian ships seem to have carried on with or without it."
+  }
+ ],
+ "related": [
+  "king-manuel-i",
+  "vasco-da-gama",
+  "krishnadevaraya"
+ ],
+ "sources": [
+  {
+   "title": "Albuquerque, Afonso de (Encyclopedia.com, from the Encyclopedia of World Biography)",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/albuquerque-afonso-de"
+  },
+  {
+   "title": "Sanjay Subrahmanyam, The Portuguese Empire in Asia, 1500–1700 (Longman, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Portuguese+Empire+in+Asia+1500-1700+Subrahmanyam",
+   "unverified": true
+  },
+  {
+   "title": "The Commentaries of the Great Afonso Dalboquerque, translated by Walter de Gray Birch (Hakluyt Society, 1875–1884)",
+   "url": "https://openlibrary.org/search?q=Commentaries+of+the+Great+Afonso+Dalboquerque",
+   "unverified": true
+  },
+  {
+   "title": "Afonso de Albuquerque (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Afonso_de_Albuquerque",
+   "unverified": true
+  }
+ ]
+}

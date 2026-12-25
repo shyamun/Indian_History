@@ -1,0 +1,76 @@
+{
+ "id": "tshespal-namgyal",
+ "name": "Tshespal Namgyal",
+ "names": {
+  "hi": "त्सेस्पाल नामग्याल",
+  "kn": "ತ್ಸೆಸ್ಪಾಲ್ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "செஸ்பால் நம்கியால்",
+  "te": "త్సెస్పాల్ నామ్‌గ్యాల్",
+  "ml": "ത്സെസ്പാൽ നംഗ്യാൽ"
+ },
+ "tagline": "King of Ladakh when the Dogra general Zorawar Singh invaded in 1834, deposed and given the estate of Stok",
+ "life": "ruled 1802–1830s",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "leh",
+  "kargil"
+ ],
+ "summary": "Tshespal Namgyal (Tsepal Dondup Namgyal) came to the throne of Ladakh in 1802. In his time British travellers reached Leh, and Ladakh offered its allegiance to the East India Company, which declined it. In 1834 [[person:zorawar-singh|Zorawar Singh]], general of the Dogra raja [[person:gulab-singh|Gulab Singh]], invaded. Tshespal submitted and agreed to pay tribute, and after a rising he was deposed; his family kept the estate of Stok, where his descendants still live.",
+ "story": [
+  {
+   "heading": "A kingdom on the wool road",
+   "when": "1802–1834",
+   "text": [
+    "He succeeded his brother as king in 1802. Ladakh was still a trading kingdom, living on the caravans that carried goat wool from Tibet to the weavers of Kashmir. Between 1820 and 1822 the English traveller William Moorcroft and his companion George Trebeck stayed in Ladakh. Moorcroft passed on an offer of allegiance from the king to the British, which the East India Company did not accept. He also saw a war with Baltistan, and Trebeck one with Kullu. Inscriptions and songs of his reign name his queen and his minister, and a seal of the king survived with his descendants."
+   ]
+  },
+  {
+   "heading": "The Dogra invasion",
+   "when": "1834–1842",
+   "text": [
+    "Ladakh's neighbour Gulab Singh of Jammu ruled under the Sikh maharaja [[person:ranjit-singh|Ranjit Singh]]. In the summer of 1834 his general Zorawar Singh marched from Kishtwar into the Suru valley near today's Kargil. Ladakhi forces fought several battles there and lost; Ladakhi accounts say the minister who led them was killed. Shortly before the invasion, the king's son had been made regent. The king met Zorawar at Basgo and they went together to Leh. Tshespal paid a war indemnity and agreed to a yearly tribute, though the sources give different sums.",
+    "Ladakh soon rose against the Dogras. Zorawar came back, put down the revolt, deposed the old king and set up a minister, Ngorub Stanzin, in his place. More risings followed, and by 1842 Ladakh was part of the Dogra state, which became Jammu and Kashmir. Read about [[dynasty:dogras|the Dogras]]. The royal family was left the estate of Stok, near Leh."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the last Namgyal to rule Ladakh in more than name. The Stok palace, where his descendants live, is now partly a museum of the dynasty."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Moorcroft and Trebeck's travel account, Ladakhi inscriptions and songs, and Ladakhi, Dogra and Sikh accounts of the war collected by A. H. Francke and later historians."
+  },
+  {
+   "label": "debated",
+   "text": "The dates and order of events in 1834–1842, the size of the tribute, and when he died; some lists say he was briefly restored around 1839."
+  }
+ ],
+ "related": [
+  "zorawar-singh",
+  "gulab-singh",
+  "sengge-namgyal"
+ ],
+ "sources": [
+  {
+   "title": "C. L. Datta, Zorawar Singh (1786–1841), Encyclopaedia of Sikhism, Punjabi University Patiala",
+   "url": "https://eos.learnpunjabi.org/ZORAWAR%20SINGH%20(1786-1841).html"
+  },
+  {
+   "title": "A. H. Francke, Antiquities of Indian Tibet, vol. 2: The Chronicles of Ladakh (1926), Digital Silk Road edition, Toyo Bunko",
+   "url": "https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page/0143.html.en"
+  },
+  {
+   "title": "Luciano Petech, The Kingdom of Ladakh, c. 950–1842 A.D. (1977)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Ladakh+Petech",
+   "unverified": true
+  },
+  {
+   "title": "Namgyal dynasty of Ladakh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Namgyal_dynasty_of_Ladakh",
+   "unverified": true
+  }
+ ]
+}

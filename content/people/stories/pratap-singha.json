@@ -1,0 +1,78 @@
+{
+ "id": "pratap-singha",
+ "name": "Pratap Singha",
+ "names": {
+  "hi": "प्रताप सिंह",
+  "kn": "ಪ್ರತಾಪ ಸಿಂಹ",
+  "ta": "பிரதாப் சிங்கா",
+  "te": "ప్రతాప్ సింఘ",
+  "ml": "പ്രതാപ് സിംഹ"
+ },
+ "tagline": "The 'old king' of the Ahoms, who reorganised their state and fought their first wars with the Mughals",
+ "life": "died 1641",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "sivasagar",
+  "mangaldoi"
+ ],
+ "summary": "Pratap Singha, whose Ahom name was Susenghphaa, ruled the Ahom kingdom of the Brahmaputra valley from 1603 to 1641. He was already old when he came to the throne and is remembered as the Burha Raja, the old king. With his official Momai Tamuli he rebuilt the system by which men served the state, and created offices that lasted until the kingdom's end. In his reign the Mughals first reached the Ahom border, and a treaty of 1639 fixed the line between them.",
+ "story": [
+  {
+   "heading": "The old king's reforms",
+   "when": "1603–1630s",
+   "text": [
+    "He came to the throne of the [[dynasty:ahoms|Ahoms]] in 1603 and is better known by his Hindu name, Pratap Singha. The Ahom state ran on the paik system: grown men served the king in turn instead of paying taxes in money. From about 1609 Momai Tamuli, a man of humble birth whom the king raised to high office, reorganised it and set up new villages.",
+    "Pratap Singha created two new great offices. The Borbarua ran the government in upper Assam, and Momai Tamuli was the first to hold it. The Borphukan governed the western lands and commanded the army on the frontier. Momai Tamuli's son was [[person:lachit-borphukan|Lachit Borphukan]], who would later hold that office."
+   ]
+  },
+  {
+   "heading": "The Mughals arrive",
+   "when": "1615–1641",
+   "text": [
+    "Early in his reign the [[dynasty:mughals|Mughals]] took over the Koch kingdom to the west and became the Ahoms' neighbours. In 1615 a Mughal army invaded the valley and was destroyed. Pratap Singha gave shelter to Balinarayan, a brother of the defeated Koch king, and set him up as ruler of Darrang under Ahom protection. For more than twenty years the two sides fought along the river, with gains and losses on both sides.",
+    "In 1638 Momai Tamuli led the Ahoms at Duimunsila, and in 1639 he made a treaty with the Mughal commander Allah Yar Khan. It fixed the border at the Barnadi river on the north bank and at Asurar Ali on the south, leaving Guwahati to the Mughals. Pratap Singha died in 1641. The border held until [[person:mir-jumla|Mir Jumla]] invaded twenty years later."
+   ]
+  }
+ ],
+ "legacy": [
+  "The offices of Borbarua and Borphukan lasted until the kingdom ended in the 1820s, and the paik system as Momai Tamuli shaped it gave the Ahoms the soldiers and boatmen who later beat the Mughals at [[event:battle-of-saraighat|Saraighat]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The buranjis, the Ahom court chronicles, describe his reign in detail; Persian histories describe the Mughal side of the wars."
+  },
+  {
+   "label": "tradition",
+   "text": "Momai Tamuli's rise from poverty to power is told with much detail in popular tradition."
+  },
+  {
+   "label": "debated",
+   "text": "The Ahom and Mughal accounts of the wars of 1615–1639 often differ on who won and on numbers."
+  }
+ ],
+ "related": [
+  "lachit-borphukan",
+  "suhungmung",
+  "chakradhwaj-singha"
+ ],
+ "sources": [
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "Susenghphaa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Susenghphaa",
+   "unverified": true
+  },
+  {
+   "title": "Momai Tamuli Borborua (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Momai_Tamuli_Borborua",
+   "unverified": true
+  }
+ ]
+}

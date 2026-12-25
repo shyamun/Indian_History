@@ -1,0 +1,77 @@
+{
+ "id": "delek-namgyal",
+ "name": "Delek Namgyal",
+ "names": {
+  "hi": "देलेक नामग्याल",
+  "kn": "ದೆಲೆಕ್ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "டெலெக் நம்கியால்",
+  "te": "దెలెక్ నామ్‌గ్యాల్",
+  "ml": "ദെലെക് നംഗ്യാൽ"
+ },
+ "tagline": "King of Ladakh during the war of 1679–1684 with Tibet, who called in the Mughals and made the peace that fixed Ladakh's eastern border",
+ "life": "ruled c. 1675–1705",
+ "regions": [
+  "himalaya",
+  "tibetchina"
+ ],
+ "places": [
+  "leh"
+ ],
+ "summary": "Delek Namgyal was a grandson of [[person:sengge-namgyal|Sengge Namgyal]] and a king of Ladakh in the late seventeenth century. In 1679 an army sent by the government of the Fifth Dalai Lama, with Mongol horsemen, invaded Ladakh and besieged him at Basgo. He asked the Mughal governor of Kashmir for help, and a Mughal army drove the invaders back. The peace of Tingmosgang in 1684 fixed the border with Tibet near where it runs today.",
+ "story": [
+  {
+   "heading": "The war with Tibet",
+   "when": "1679–1683",
+   "text": [
+    "Ladakh's kings were patrons of the Drukpa order of Buddhism, which also ruled Bhutan, then at odds with the Dalai Lama's government in Lhasa. In 1679 Lhasa sent an army under the Mongol commander Galdan Tsewang into western Tibet and Ladakh. The Ladakhis were beaten, and the king held out in the hill fort of Basgo, and at Tingmosgang, for about three years.",
+    "He turned to the [[dynasty:mughals|Mughals]]. Their governor of Kashmir, Ibrahim Khan, with the approval of the emperor [[person:aurangzeb|Aurangzeb]], sent an army that defeated the Tibetan and Mongol force near Basgo and drove it back. The price was high. Ladakh agreed to pay tribute to the Mughals and gave Kashmir the sole right to buy its fine goat wool, the raw material of the Kashmir shawl. Kashmiri historians add that the king became a Muslim and that a mosque was built in Leh; the Ladakhi chronicle does not mention a conversion, and many in Ladakh dispute it."
+   ]
+  },
+  {
+   "heading": "The peace of Tingmosgang",
+   "when": "1684",
+   "text": [
+    "When the Mughal army left, the Tibetans returned. Peace was finally made through Mipham Wangpo, a Drukpa lama sent from Lhasa, and agreed at Tingmosgang in 1684. Its text is lost, and its terms are known from the Ladakhi chronicle and later accounts. Ladakh gave up Guge and the rest of western Tibet that Sengge Namgyal had won. The border was set at a stream near Demchok, close to where India's line runs today. Ladakh was to send a regular mission with gifts to Lhasa, and Lhasa a trade caravan to Leh. Ladakh's kings were now, loosely, under both Lhasa and Delhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "The peace of 1684 is still quoted in the border dispute between India and China, and the wool trade it shaped fed Kashmir's shawl industry for the next century and a half."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The royal chronicle of Ladakh, Tibetan records, and Mughal and Kashmiri histories."
+  },
+  {
+   "label": "debated",
+   "text": "His years as king: some historians make his father Deldan Namgyal king until about 1694, with Delek ruling beside him from about 1680. Also debated are the exact terms of the peace, and whether he converted to Islam."
+  }
+ ],
+ "related": [
+  "sengge-namgyal",
+  "aurangzeb",
+  "jamyang-namgyal"
+ ],
+ "sources": [
+  {
+   "title": "Prashant Mathawan, When Mughals fought the Mongols (LiveHistory India, 3 April 2019)",
+   "url": "https://livehistoryindia.com/story/eras/when-mughals-fought-the-mongols"
+  },
+  {
+   "title": "Zahiruddin Ahmad, 'New Light on the Tibet-Ladakh-Mughal War of 1679–84', East and West (1968)",
+   "url": "https://www.jstor.org/action/doBasicSearch?Query=New+Light+on+the+Tibet-Ladakh-Mughal+War",
+   "unverified": true
+  },
+  {
+   "title": "Luciano Petech, The Kingdom of Ladakh, c. 950–1842 A.D. (1977)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Ladakh+Petech",
+   "unverified": true
+  },
+  {
+   "title": "Tibet–Ladakh–Mughal war (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tibet%E2%80%93Ladakh%E2%80%93Mughal_war",
+   "unverified": true
+  }
+ ]
+}

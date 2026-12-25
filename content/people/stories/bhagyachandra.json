@@ -1,0 +1,72 @@
+{
+ "id": "bhagyachandra",
+ "name": "Bhagyachandra",
+ "names": {
+  "hi": "भाग्यचंद्र",
+  "kn": "ಭಾಗ್ಯಚಂದ್ರ",
+  "ta": "பாக்யசந்திரா",
+  "te": "భాగ్యచంద్ర",
+  "ml": "ഭാഗ്യചന്ദ്രൻ"
+ },
+ "tagline": "King of Manipur, c. 1763–1798, who won back his throne with Ahom help and, by tradition, created the Manipuri Ras Lila for the god Govindaji",
+ "life": "c. 1748–1798",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "imphal"
+ ],
+ "summary": "Bhagyachandra, also known as Ching-Thang Khomba and Jai Singh, was a grandson of the conqueror king Pamheiba. He lost the throne of Manipur to Burmese invasions and won it back in the late 1760s with an army sent by the Ahom king. A devoted Vaishnava, he set up the image of Govindaji and, by Manipuri tradition, shaped the Ras Lila dance, first performed in 1779 with his young daughter as Radha. He died at Murshidabad in Bengal in 1798, though some accounts say 1799.",
+ "story": [
+  {
+   "heading": "A throne lost",
+   "when": "c. 1748–1765",
+   "text": [
+    "He was born about 1748 at Moirangkhom in Imphal, a son of Shyamjai Khurailakpa and grandson of [[person:pamheiba|Pamheiba (Garib Niwaz)]], who had made Vaishnavism the faith of the Manipuri state. The court chronicle says he was crowned in 1759 and gives his reign in two spells, the second from 1763 to 1798.",
+    "These were years of Burmese invasion. In 1762 he made an agreement with the East India Company for military help, but the small British force got no further than Khaspur in Cachar and was recalled. After a further Burmese attack in the mid-1760s he fled to Cachar and then to the court of the Ahom king Rajeswar Singha."
+   ]
+  },
+  {
+   "heading": "Return with Ahom help",
+   "when": "1765–1768",
+   "text": [
+    "The [[dynasty:ahoms|Ahom]] king agreed to help. A first army sent in 1765 was worn down by the jungle, hunger and disease and was recalled. A second, in about 1767 or 1768 (sources differ), escorted him back, the ruler the Burmese had set up fled, and he was crowned again. In thanks he gave a daughter in marriage to the Ahom king, and he later sent help to the Ahoms during the Moamoria rebellion."
+   ]
+  },
+  {
+   "heading": "Govindaji and the Ras Lila",
+   "when": "1768–1798",
+   "text": [
+    "Manipuri tradition says that Krishna appeared to him in a dream and told him to carve an image from a jackfruit tree on the Kaina hill; this became the image of Govindaji. The same tradition credits him with shaping the Ras Lila, a dance drama of Krishna and the cowherd women. A study of Manipur's temples dates the first performance to 1779, at the palace of Langthabal, with his eight-year-old daughter, remembered as Bimbavati, playing Radha; another source gives a later year. Manipuri dance, which grew from this tradition, is today counted among India's classical dances.",
+    "He died at Murshidabad in Bengal. His sons, among them [[person:gambhir-singh|Gambhir Singh]], fought among themselves for the throne in the years that followed."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Ras Lila and the worship of Govindaji remain at the heart of Meitei Vaishnava life, and the Govindaji temple in Imphal is still the centre of the great Ras festivals."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Entries in the Manipuri court chronicle, the Cheitharol Kumbaba, Ahom chronicles of the two expeditions, and Company records of the agreement of 1762."
+  },
+  {
+   "label": "tradition",
+   "text": "The dream, the carving of Govindaji and the first Ras Lila come from Manipuri Vaishnava tradition."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign, of his restoration, of the first Ras Lila and of his death, on which sources disagree."
+  }
+ ],
+ "related": [
+  "pamheiba",
+  "gambhir-singh"
+ ],
+ "sources": [
+  null,
+  null,
+  null,
+  null
+ ]
+}

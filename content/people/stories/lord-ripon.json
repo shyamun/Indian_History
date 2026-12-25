@@ -1,0 +1,85 @@
+{
+ "id": "lord-ripon",
+ "name": "Lord Ripon",
+ "names": {
+  "hi": "लॉर्ड रिपन",
+  "kn": "ಲಾರ್ಡ್ ರಿಪನ್",
+  "ta": "ரிப்பன் பிரபு",
+  "te": "లార్డ్ రిప్పన్",
+  "ml": "റിപ്പൺ പ്രഭു"
+ },
+ "tagline": "Liberal viceroy of India, 1880–1884, who ended the Afghan war, freed the Indian-language press, began elected local boards and tried to let Indian judges try Europeans",
+ "life": "1827–1909",
+ "regions": [
+  "ganga",
+  "east",
+  "deccan",
+  "south",
+  "northwest"
+ ],
+ "places": [
+  "calcutta",
+  "simla"
+ ],
+ "summary": "George Robinson, Marquess of Ripon, was a British Liberal politician whom Gladstone sent to India as viceroy in 1880. He ended the second Afghan war, repealed Lord Lytton's Vernacular Press Act and in 1882 set out a plan for elected municipal and district boards. His attempt, through the Ilbert Bill, to let Indian judges try Europeans set off a storm among British residents and had to be watered down. Educated Indians saw him as a friend, and the lesson of the Ilbert Bill fed into the founding of the Congress in 1885.",
+ "story": [
+  {
+   "heading": "A Liberal for India",
+   "when": "1827–1880",
+   "text": [
+    "He was born in London in 1827, the year his father, Lord Goderich, was briefly prime minister. He served in several Liberal governments and in 1874 became a Roman Catholic, which caused a stir in Protestant Britain. When Gladstone's Liberals won the election of 1880, he was sent to India to replace [[person:lord-lytton|Lord Lytton]], whose policies the Liberals had attacked."
+   ]
+  },
+  {
+   "heading": "Peace and reform",
+   "when": "1880–1882",
+   "text": [
+    "His first task was Afghanistan. Britain recognised Abdur Rahman as amir and had withdrawn its troops by 1881. At home he undid some of Lytton's measures: the Vernacular Press Act was repealed in 1882.",
+    "On 18 May 1882 his government issued a resolution on local self-government. It asked the provinces to set up municipal and district boards with a majority of non-official members, elected where possible, and to let non-officials chair them. Ripon presented them as a school of political education for Indians. In the same years a first Factory Act limited the hours of child workers, an Education Commission under William Hunter looked into schooling, and the state of Mysore was handed back to its own ruler in 1881."
+   ]
+  },
+  {
+   "heading": "The Ilbert Bill and after",
+   "when": "1883–1909",
+   "text": [
+    "In 1883 his law member, Courtenay Ilbert, brought in a bill to let Indian judges in the districts try cases against Europeans, as British judges already could. European residents, especially planters and businessmen in Bengal, campaigned furiously against it, often in openly racist terms. The government gave way: the law of 1884 let a European tried by an Indian judge demand a jury at least half European.",
+    "Many educated Indians saw this as proof that British rule rested on racial privilege, and they noted how organised protest had forced a retreat. The lesson helped lead to the founding of the [[event:indian-national-congress-founded|Indian National Congress]] in 1885. When Ripon left India at the end of 1884, reports say large crowds gathered to see him off. Back in Britain he was First Lord of the Admiralty in 1886, Colonial Secretary from 1892 to 1895 and Lord Privy Seal from 1905 to 1908. He died in 1909."
+   ]
+  }
+ ],
+ "legacy": [
+  "India's municipal and district councils trace their beginnings to his resolution of 1882. Ripon College in Calcutta, founded by [[person:surendranath-banerjea|Surendranath Banerjea]], and the Ripon Building in Chennai carry his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The resolution of 1882, the acts of his government, the Hunter Commission's report, his official papers and the Indian and British newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "How much his reforms changed in practice. Officials kept firm control of most boards for decades, and some historians see Ripon's importance more in the hopes he raised than in what he achieved."
+  }
+ ],
+ "related": [
+  "lord-lytton",
+  "surendranath-banerjea",
+  "allan-octavian-hume"
+ ],
+ "sources": [
+  {
+   "title": "Ripon, George Frederick Samuel Robinson, 1st marquess of (Columbia Encyclopedia, via Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/ripon-george-frederick-samuel-robinson-1st-marquess",
+   "unverified": true
+  },
+  {
+   "title": "S. Gopal, The Viceroyalty of Lord Ripon, 1880–1884 (Oxford University Press, 1953)",
+   "url": "https://openlibrary.org/search?q=The+Viceroyalty+of+Lord+Ripon+Gopal",
+   "unverified": true
+  },
+  {
+   "title": "George Robinson, 1st Marquess of Ripon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/George_Robinson,_1st_Marquess_of_Ripon",
+   "unverified": true
+  }
+ ]
+}
