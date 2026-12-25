@@ -1,0 +1,77 @@
+{
+ "id": "benoy-badal-dinesh",
+ "name": "Benoy, Badal and Dinesh",
+ "names": {
+  "hi": "बिनय, बादल और दिनेश",
+  "kn": "ಬಿನಯ್, ಬಾದಲ್ ಮತ್ತು ದಿನೇಶ್",
+  "ta": "பினய், பாதல், தினேஷ்",
+  "te": "బినయ్, బాదల్, దినేశ్",
+  "ml": "ബിനോയ്, ബാദൽ, ദിനേശ്"
+ },
+ "tagline": "Three young men of the Bengal Volunteers who shot the inspector-general of prisons inside the Writers' Building in Calcutta in 1930",
+ "life": "1908–1931",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta",
+  "dhaka"
+ ],
+ "summary": "Benoy Basu, Badal Gupta and Dinesh Gupta were young members of the Bengal Volunteers, a revolutionary group with roots in Dhaka district. On 8 December 1930 they walked into the Writers' Building, the seat of the Bengal government in Calcutta, and shot dead the inspector-general of prisons, N. S. Simpson. Badal and Benoy died by their own hand; Dinesh survived his wounds and was hanged in July 1931. The square outside the building now carries their initials: B. B. D. Bagh.",
+ "story": [
+  {
+   "heading": "Three from Bikrampur",
+   "when": "1908–1930",
+   "text": [
+    "All three came from the Munshiganj (Bikrampur) area near Dhaka. Benoy Krishna Basu, born in 1908, was the eldest; he studied medicine in Dhaka but did not finish because of his political work. Dinesh Chandra Gupta, born in 1911, was a student at Dhaka College. Badal Gupta, whose real name was Sudhir, was born in 1912 and was drawn in by a schoolteacher in Bikrampur.",
+    "They belonged to the Bengal Volunteers. The group grew out of the volunteer corps that [[person:subhas-chandra-bose|Subhas Chandra Bose]] organised for the Congress session in Calcutta in 1928, and turned into a secret armed group, part of the wider movement of the [[dynasty:revolutionaries|revolutionaries]]. Benoy led its Dhaka unit, and Dinesh helped organise it in Midnapore.",
+    "On 29 August 1930 Benoy shot the inspector-general of police, Lowman, at the Medical School Hospital in Dhaka, where Lowman was visiting a sick officer. Lowman died and another officer was badly wounded. Benoy escaped to Calcutta."
+   ]
+  },
+  {
+   "heading": "The Writers' Building",
+   "when": "1930–1931",
+   "text": [
+    "Lieutenant Colonel N. S. Simpson, the inspector-general of prisons, was known among political prisoners for harsh treatment. On 8 December 1930 the three, dressed in European clothes, entered the Writers' Building and shot him dead in his office. A gunfight with the police followed in the corridors, and several other officials were wounded.",
+    "When they were cornered, Badal swallowed potassium cyanide and died on the spot. Benoy shot himself and died in hospital on 13 December. Dinesh was badly wounded but survived. He was tried, sentenced to death and hanged in Alipore jail on 7 July 1931, aged nineteen. While he waited for execution he wrote letters from his cell about his comrades and about sacrifice."
+   ]
+  }
+ ],
+ "legacy": [
+  "After independence Dalhousie Square in Calcutta, where the Writers' Building stands, was renamed B. B. D. Bagh after Benoy, Badal and Dinesh, so the heart of the state government still carries their names."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records, reports in Indian and British newspapers of December 1930 and July 1931, and Dinesh Gupta's letters from prison."
+  },
+  {
+   "label": "debated",
+   "text": "The British called such attacks terrorism and Indians call the three martyrs; historians describe what they did and how it was seen at the time on both sides."
+  }
+ ],
+ "related": [
+  "subhas-chandra-bose",
+  "surya-sen",
+  "bina-das"
+ ],
+ "sources": [
+  {
+   "title": "Benoy–Badal–Dinesh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Benoy%E2%80%93Badal%E2%80%93Dinesh",
+   "unverified": true
+  },
+  {
+   "title": "Basu, Benoy Krishna (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Basu,_Benoy_Krishna"
+  },
+  {
+   "title": "Gupta, Dinesh Chandra (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Gupta,_Dinesh_Chandra"
+  },
+  {
+   "title": "Gupta, Badal (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Gupta,_Badal"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "surya-sen",
+ "name": "Surya Sen",
+ "names": {
+  "hi": "सूर्य सेन",
+  "kn": "ಸೂರ್ಯ ಸೇನ್",
+  "ta": "சூர்யா சென்",
+  "te": "సూర్య సేన్",
+  "ml": "സൂര്യ സെൻ"
+ },
+ "tagline": "Chittagong schoolteacher, 'Masterda', who led the raid on the town's armouries in 1930 and was hanged in 1934",
+ "life": "1894–1934",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "chittagong"
+ ],
+ "summary": "Surya Sen was a schoolteacher in Chittagong, so his young followers called him 'Masterda'. On 18 April 1930 his Indian Republican Army seized the town's armouries and proclaimed a provisional government. After a battle on Jalalabad hill his group hid in the villages and kept fighting for nearly three years, with women such as Pritilata Waddedar and Kalpana Datta among them. He was caught in February 1933 and hanged on 12 January 1934.",
+ "story": [
+  {
+   "heading": "The teacher",
+   "when": "1894–1929",
+   "text": [
+    "He was born in 1894 at Noapara, in Raojan in Chittagong district. He studied in Chittagong and then at Berhampore College in Bengal, where, reports say, he first met revolutionary ideas around 1916. Back home he taught at the National School in Chittagong, which is how he got his nickname.",
+    "He worked in the Congress in Chittagong during the non-cooperation movement and was linked with the Jugantar group of revolutionaries. After a robbery of railway money he and his comrade Ambika Chakrabarti were arrested and held in jail; they were released around the end of 1928."
+   ]
+  },
+  {
+   "heading": "The armoury raid",
+   "when": "1930",
+   "text": [
+    "In 1930, the year of Gandhi's [[event:salt-march|salt march]], Surya Sen chose another path. On the night of 18 April about sixty-five young men of his Indian Republican Army struck at several places at once. They seized the police armoury and the armoury of the auxiliary force, cut the telegraph and railway lines, and proclaimed a provisional revolutionary government. But they could not find ammunition for the rifles they took.",
+    "On 22 April British troops caught up with them on Jalalabad hill outside the town. About a dozen of the young fighters were killed; Banglapedia gives fourteen. The rest scattered."
+   ]
+  },
+  {
+   "heading": "Years in hiding",
+   "when": "1930–1934",
+   "text": [
+    "For nearly three years Surya Sen moved from village to village, sheltered by local people. His group kept up attacks, and young women joined it. In June 1932 he narrowly escaped a police raid at Dhalghat. In September 1932 he sent [[person:pritilata-waddedar|Pritilata Waddedar]] to lead the attack on the European Club at Pahartali.",
+    "In February 1933 soldiers surrounded the house at Gairala, near Patiya, where he was hiding; a villager had told the police. He was tried with Tarakeswar Dastidar and [[person:kalpana-datta|Kalpana Datta]]. Both men were sentenced to death and Kalpana to transportation for life. Surya Sen was hanged in Chittagong jail on 12 January 1934. Reports say he was badly treated before his death."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Chittagong rising was the boldest armed challenge to British rule in Bengal, and 'Masterda' is honoured in both India and Bangladesh. Many of his surviving comrades later turned to communism in prison."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records of the armoury raid cases, police reports and newspapers of 1930–1934."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of the story of the years in hiding comes from memoirs written later by survivors such as Kalpana Datta, Ananta Singh and Ganesh Ghosh. Some details, such as the exact numbers killed and what he said before he died, differ between accounts."
+  }
+ ],
+ "related": [
+  "pritilata-waddedar",
+  "kalpana-datta",
+  "subhas-chandra-bose"
+ ],
+ "sources": [
+  {
+   "title": "Surya Sen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Surya_Sen",
+   "unverified": true
+  },
+  {
+   "title": "Surya Sen, Mastarda (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Surya_Sen,_Mastarda"
+  },
+  {
+   "title": "Surya Sen: Chittagong's 'Master Da' who led the raid that broke the armed might of British (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/surya-sen-chittagongs-master-da-who-led-the-raid-that-broke-the-armed-might-of-british/882011",
+   "unverified": true
+  }
+ ]
+}

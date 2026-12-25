@@ -1,0 +1,91 @@
+{
+ "id": "chithira-thirunal",
+ "name": "Chithira Thirunal",
+ "names": {
+  "hi": "चित्तिरा तिरुनाल",
+  "kn": "ಚಿತ್ತಿರ ತಿರುನಾಳ್",
+  "ta": "சித்திரைத் திருநாள்",
+  "te": "చిత్తిర తిరునాళ్",
+  "ml": "ചിത്തിര തിരുനാൾ"
+ },
+ "tagline": "Last Maharaja of Travancore, who opened its temples to all Hindus in 1936 and joined India in 1947",
+ "life": "1912–1991",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "trivandrum"
+ ],
+ "summary": "Chithira Thirunal Balarama Varma became king of Travancore at twelve in 1924 and took full powers in 1931. In 1936 his Temple Entry Proclamation opened every state temple to Hindus of all castes, the first such order in India. His reign also brought a university, state buses, a hydroelectric scheme and new industries, but his dewan, C. P. Ramaswami Iyer, suppressed demands for democracy. After a bid for independence in 1947 failed, Travancore joined India, and he served as Rajpramukh of Travancore-Cochin until 1956.",
+ "story": [
+  {
+   "heading": "The boy king",
+   "when": "1912–1931",
+   "text": [
+    "He was born on 7 November 1912, the son of Sethu Parvathi Bayi. When King Moolam Thirunal died in 1924 he became Maharaja at twelve, and his aunt [[person:sethu-lakshmi-bayi|Sethu Lakshmi Bayi]] ruled as regent. He received full powers on 6 November 1931."
+   ]
+  },
+  {
+   "heading": "The temple gate",
+   "when": "1931–1939",
+   "text": [
+    "On 12 November 1936, after the Vaikom and Guruvayur satyagrahas and years of campaigning, he issued the Temple Entry Proclamation. It opened all the temples controlled by the state to Hindus of every caste. It was advised by his dewan, C. P. Ramaswami Iyer, and was the first such order in any part of India. [[person:mahatma-gandhi|Gandhi]] visited Travancore in 1937 and called it a miracle of modern times.",
+    "In 1937 he founded the University of Travancore, today the University of Kerala. His government started a state bus service, built the Pallivasal hydroelectric project and set up new industries, and the historian A. Sreedhara Menon called him the father of Travancore's industrialisation."
+   ]
+  },
+  {
+   "heading": "Dewan, protest and union",
+   "when": "1938–1956",
+   "text": [
+    "The same government refused responsible government. In 1938 it banned the new Travancore State Congress and jailed its leaders, and [[person:akkamma-cheriyan|Akkamma Cheriyan]] led a great march to the palace. In October 1946 hundreds died when the army crushed a rising of coir workers and peasants at Punnapra and Vayalar; estimates vary greatly.",
+    "In June 1947 the dewan announced that Travancore would become independent when the British left. In July he was attacked and wounded, and left the state. The Maharaja agreed to join India before 15 August 1947. In 1949 Travancore merged with Cochin, and he became Rajpramukh, the governor-like head, of the new state of Travancore-Cochin until Kerala was formed in 1956."
+   ]
+  },
+  {
+   "heading": "Later years",
+   "when": "1956–1991",
+   "text": [
+    "He kept his title and a privy purse until [[person:indira-gandhi|Indira Gandhi]]'s government ended both in 1971. He gave much of his time to charitable trusts, and the Sree Chitra Tirunal Institute for Medical Sciences and Technology bears his name. He died on 20 July 1991 after a stroke."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered for the Temple Entry Proclamation and the institutions of modern Kerala that began under him; his critics also remember the repression of his dewan's years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The proclamation of 1936, government records, the papers of the integration of the princely states and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "How much the temple entry and the bid for independence in 1947 were the Maharaja's own decisions and how much those of his dewan."
+  }
+ ],
+ "related": [
+  "sethu-lakshmi-bayi",
+  "mahatma-gandhi",
+  "akkamma-cheriyan"
+ ],
+ "sources": [
+  {
+   "title": "Founder: Sree Chithira Thirunal Balarama Varma (University of Kerala)",
+   "url": "https://keralauniversity.ac.in/founder"
+  },
+  {
+   "title": "Chithira Thirunal Balarama Varma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chithira_Thirunal_Balarama_Varma",
+   "unverified": true
+  },
+  {
+   "title": "V. P. Menon, The Story of the Integration of the Indian States (Longmans, 1956)",
+   "url": "https://openlibrary.org/search?q=The+Story+of+the+Integration+of+the+Indian+States+Menon",
+   "unverified": true
+  },
+  {
+   "title": "Manu S. Pillai, The Ivory Throne: Chronicles of the House of Travancore (HarperCollins India, 2015)",
+   "url": "https://openlibrary.org/search?q=The+Ivory+Throne+Chronicles+of+the+House+of+Travancore",
+   "unverified": true
+  }
+ ]
+}

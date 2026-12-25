@@ -1,0 +1,80 @@
+{
+ "id": "ashfaqulla-khan",
+ "name": "Ashfaqulla Khan",
+ "names": {
+  "hi": "अशफ़ाक़उल्ला ख़ान",
+  "kn": "ಅಶ್ಫಾಕುಲ್ಲಾ ಖಾನ್",
+  "ta": "அஷ்ஃபாக்குல்லா கான்",
+  "te": "అష్ఫాఖుల్లా ఖాన్",
+  "ml": "അഷ്ഫാഖുള്ള ഖാൻ"
+ },
+ "tagline": "Urdu poet from Shahjahanpur who took part in the Kakori train action and was hanged at Faizabad",
+ "life": "1900–1927",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "shahjahanpur",
+  "faizabad"
+ ],
+ "summary": "Ashfaqulla Khan was a young Pathan from Shahjahanpur who wrote Urdu poetry and became the close friend of Ram Prasad Bismil. He joined the Hindustan Republican Association and took part in the Kakori train action of 9 August 1925. He hid for more than a year before he was caught in Delhi, and he was hanged at Faizabad on 19 December 1927, aged twenty-seven. He is remembered as a symbol of Hindus and Muslims fighting side by side.",
+ "story": [
+  {
+   "heading": "Shahjahanpur",
+   "when": "1900–1924",
+   "text": [
+    "He was born in Shahjahanpur on 22 October 1900, into a Pathan family. He wrote Urdu verse under the pen name Hasrat; some accounts also give Warsi. His eldest brother told him stories of a poet from the same town, [[person:ram-prasad-bismil|Ram Prasad Bismil]], who was already known to the police as a rebel.",
+    "When Gandhi called off the non-cooperation movement in 1922, many young men lost faith in peaceful protest. Ashfaqulla sought out Bismil. Reports say Bismil was at first unsure of him, but the two became the closest of friends."
+   ]
+  },
+  {
+   "heading": "Kakori",
+   "when": "1924–1926",
+   "text": [
+    "He joined the Hindustan Republican Association, founded in 1924. To pay for arms, the group stopped a train at Kakori near Lucknow on 9 August 1925 and took the government money it carried. A passenger was killed by a stray shot. Read about [[dynasty:revolutionaries|the revolutionaries]].",
+    "In the police sweep that followed, dozens were arrested, but Ashfaqulla escaped. He stayed in hiding for over a year. In 1926 he was betrayed in Delhi and arrested."
+   ]
+  },
+  {
+   "heading": "Faizabad",
+   "when": "1926–1927",
+   "text": [
+    "He was tried separately from the main group, in a further case, and sentenced to death. The freedom-struggle accounts say police officers tried to persuade him to turn against his Hindu comrades, and that he refused. Bismil, [[person:rajendra-lahiri|Rajendra Lahiri]] and [[person:roshan-singh|Roshan Singh]] were also sentenced to death. Ashfaqulla was hanged in Faizabad jail on 19 December 1927. A historian quoted by ThePrint says that days before his death he wrote an open letter to his countrymen."
+   ]
+  }
+ ],
+ "legacy": [
+  "The friendship of Bismil and Ashfaqulla, a Hindu and a Muslim who died on the same day, is one of the best-known stories of the freedom struggle. His grave is in Shahjahanpur."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Kakori trials, jail records and newspapers of 1925–27."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of what is told about his character and his last days comes from Bismil's autobiography, comrades' memoirs and family memory."
+  }
+ ],
+ "related": [
+  "ram-prasad-bismil",
+  "rajendra-lahiri",
+  "roshan-singh"
+ ],
+ "sources": [
+  {
+   "title": "Hanged at 27, Ashfaqulla Khan (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/hanged-at-27-ashfaqulla-khan-revolutionary-with-fire-in-his-belly/308954"
+  },
+  {
+   "title": "New India Samachar, 16–31 December 2022, p. 58 (Press Information Bureau)",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2022/Dec/2nd/English/files/basic-html/page58.html",
+   "unverified": true
+  },
+  {
+   "title": "Ashfaqulla Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ashfaqulla_Khan",
+   "unverified": true
+  }
+ ]
+}

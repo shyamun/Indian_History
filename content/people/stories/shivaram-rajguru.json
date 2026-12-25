@@ -1,0 +1,74 @@
+{
+ "id": "shivaram-rajguru",
+ "name": "Shivaram Rajguru",
+ "names": {
+  "hi": "शिवराम राजगुरु",
+  "kn": "ಶಿವರಾಮ್ ರಾಜಗುರು",
+  "ta": "சிவராம் ராஜகுரு",
+  "te": "శివరామ్ రాజ్‌గురు",
+  "ml": "ശിവറാം രാജ്ഗുരു"
+ },
+ "tagline": "Young marksman from near Pune who shot J. P. Saunders in Lahore and was hanged with Bhagat Singh and Sukhdev",
+ "life": "1908–1931",
+ "regions": [
+  "west",
+  "northwest"
+ ],
+ "places": [
+  "pune",
+  "lahore"
+ ],
+ "summary": "Shivaram Hari Rajguru grew up near Pune, studied Sanskrit in Benares and joined the secret Hindustan Socialist Republican Association. On 17 December 1928 he and Bhagat Singh shot the police officer J. P. Saunders in Lahore, a killing meant to avenge the death of Lala Lajpat Rai. He was arrested in Pune in 1929, tried in the Lahore conspiracy case and hanged on 23 March 1931, aged twenty-two. His home town of Khed is now called Rajgurunagar.",
+ "story": [
+  {
+   "heading": "From Khed to Benares",
+   "when": "1908–1928",
+   "text": [
+    "He was born on 24 August 1908 at Khed, in Pune district, to Hari Narayan and Parvati Bai, as an official government magazine records. As a young man he went to Benares (Varanasi) to study Sanskrit. There he met young men from the north who wanted to end British rule by force.",
+    "He joined the group that in 1928 became the Hindustan Socialist Republican Association, led by [[person:chandrashekhar-azad|Chandrashekhar Azad]]. Among his comrades he was known as a good shot. Read about [[dynasty:revolutionaries|the revolutionaries]]."
+   ]
+  },
+  {
+   "heading": "Lahore",
+   "when": "1928–1931",
+   "text": [
+    "In October 1928 the police beat [[person:lala-lajpat-rai|Lala Lajpat Rai]] during a protest in Lahore against the Simon Commission, and he died a few weeks later. The group decided to kill the police superintendent, James Scott, whom they blamed. On 17 December 1928 they shot his young assistant, J. P. Saunders, instead, as he left the police office. Accounts of the case say Rajguru fired the first shot and [[person:bhagat-singh|Bhagat Singh]] fired after him. An Indian head constable who chased them was shot dead by Azad.",
+    "Rajguru slipped away and went back to Maharashtra. He was arrested in Pune in 1929. He was tried with Bhagat Singh, [[person:sukhdev-thapar|Sukhdev]] and others in the Lahore conspiracy case, before a special tribunal set up by ordinance, and sentenced to death. The three were hanged in Lahore jail on the evening of 23 March 1931. Their bodies were cremated near Hussainiwala, on the Sutlej."
+   ]
+  }
+ ],
+ "legacy": [
+  "India marks 23 March as Martyrs' Day for Bhagat Singh, Sukhdev and Rajguru, and a memorial stands at Hussainiwala. His birthplace, Khed, was renamed Rajgurunagar after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Lahore conspiracy case, police reports and newspapers of 1928–31, and memoirs of surviving comrades."
+  },
+  {
+   "label": "tradition",
+   "text": "Much less is written about him than about Bhagat Singh. Stories of his boyhood and character come mostly from later memorial writing and from comrades' memoirs."
+  }
+ ],
+ "related": [
+  "bhagat-singh",
+  "sukhdev-thapar",
+  "chandrashekhar-azad"
+ ],
+ "sources": [
+  {
+   "title": "Shivaram Rajguru (New India Samachar, 16–31 August 2024, p. 38, Press Information Bureau)",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2024/Aug/2nd/English/files/basic-html/page38.html"
+  },
+  {
+   "title": "Shivaram Rajguru (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shivaram_Rajguru",
+   "unverified": true
+  },
+  {
+   "title": "Kama Maclean, A Revolutionary History of Interwar India (Hurst, 2015)",
+   "url": "https://openlibrary.org/search?q=A+Revolutionary+History+of+Interwar+India+Maclean",
+   "unverified": true
+  }
+ ]
+}

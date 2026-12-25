@@ -1,0 +1,75 @@
+{
+ "id": "madan-lal-dhingra",
+ "name": "Madan Lal Dhingra",
+ "names": {
+  "hi": "मदनलाल ढींगरा",
+  "kn": "ಮದನ್ ಲಾಲ್ ಧಿಂಗ್ರಾ",
+  "ta": "மதன்லால் திங்க்ரா",
+  "te": "మదన్ లాల్ ధింగ్రా",
+  "ml": "മദൻ ലാൽ ധിംഗ്ര"
+ },
+ "tagline": "Amritsar student in London who shot an India Office official in 1909 and was hanged at Pentonville",
+ "life": "1883–1909",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "amritsar"
+ ],
+ "summary": "Madan Lal Dhingra, a student from Amritsar, shot Sir William Curzon Wyllie, a senior official of the India Office, at a gathering in London on 1 July 1909. A Parsi doctor who stepped in was also killed. At his trial he refused to accept the court's authority and said he had acted for his country. He was hanged at Pentonville prison on 17 August 1909, aged about twenty-five.",
+ "story": [
+  {
+   "heading": "Amritsar to London",
+   "when": "1883–1909",
+   "text": [
+    "He was born in Amritsar in 1883, one of seven children of a civil surgeon. His family was well off and, records say, loyal to British rule; all the sons were sent to study abroad. Madan Lal left Amritsar in June 1906 and enrolled at University College London to study engineering.",
+    "In London he began to attend the weekly meetings at India House in Highgate, the hostel founded by [[person:shyamji-krishna-varma|Shyamji Krishna Varma]]. There [[person:vinayak-damodar-savarkar|V. D. Savarkar]] led a circle of young Indians who wanted to win freedom by force. Accounts say Dhingra practised with a pistol at a shooting range on Tottenham Court Road."
+   ]
+  },
+  {
+   "heading": "The Imperial Institute",
+   "when": "1909",
+   "text": [
+    "On the evening of 1 July 1909 the National Indian Association held a reception at the Imperial Institute in South Kensington. As the guests were leaving, Dhingra shot Curzon Wyllie at close range. Dr Cawas Lalcaca, a Parsi doctor who tried to stop him, was shot dead too. Dhingra was seized on the spot.",
+    "The killing shocked both British and Indian opinion. His father disowned him. Indians in London called a meeting to condemn the act; reports say Savarkar stood up there to oppose the resolution."
+   ]
+  },
+  {
+   "heading": "Trial and gallows",
+   "when": "1909–1976",
+   "text": [
+    "At the Old Bailey he had no lawyer. He said the court had no right to try him, and that his act was a patriotic one, in revenge for Indians killed under British rule. He was found guilty and sentenced to death, and hanged at Pentonville on 17 August 1909. The next day the Daily News printed a written statement of his that the police had kept back.",
+    "He was buried inside the prison. In 1976 his remains were found and brought back to India. He is counted among the [[dynasty:revolutionaries|revolutionaries]] of the freedom struggle."
+   ]
+  }
+ ],
+ "legacy": [
+  "Indian nationalists made him a martyr, while the killing led the British to watch Indian students in Britain far more closely; the India House circle broke up soon after."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The trial record, police files, his published statement and London newspapers of 1909."
+  },
+  {
+   "label": "debated",
+   "text": "How far Savarkar and India House directed him. The police suspected it, but it was never proved in court."
+  }
+ ],
+ "related": [
+  "vinayak-damodar-savarkar",
+  "shyamji-krishna-varma",
+  "v-v-s-aiyar"
+ ],
+ "sources": [
+  {
+   "title": "Madan Lal Dhingra (Making Britain, The Open University)",
+   "url": "https://university.open.ac.uk/research-projects/making-britain/content/madan-lal-dhingra"
+  },
+  {
+   "title": "Madan Lal Dhingra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Madan_Lal_Dhingra",
+   "unverified": true
+  }
+ ]
+}

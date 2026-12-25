@@ -1,0 +1,86 @@
+{
+ "id": "hari-singh",
+ "name": "Hari Singh",
+ "names": {
+  "hi": "हरि सिंह",
+  "kn": "ಹರಿ ಸಿಂಗ್",
+  "ta": "ஹரி சிங்",
+  "te": "హరి సింగ్",
+  "ml": "ഹരി സിങ്"
+ },
+ "tagline": "Last ruling Maharaja of Jammu and Kashmir, who signed the state's accession to India in October 1947",
+ "life": "1895–1961",
+ "regions": [
+  "himalaya",
+  "northwest"
+ ],
+ "places": [
+  "srinagar",
+  "bombay"
+ ],
+ "summary": "Hari Singh was the last Maharaja of Jammu and Kashmir, from 1925 to 1952. He brought in social reforms but kept power in his own hands and faced a growing movement led by [[person:sheikh-abdullah|Sheikh Abdullah]]. In 1947 he hoped to stay independent; after an invasion from Pakistan he signed the accession to India on 26 October. Two years later he left the state for good and died in Bombay.",
+ "story": [
+  {
+   "heading": "Heir and reformer",
+   "when": "1895–1930",
+   "text": [
+    "He was born in Jammu in September 1895, the son of Raja Amar Singh, brother of Maharaja [[person:pratap-singh|Pratap Singh]]. As a boy he was a page at the Delhi Durbar of 1903 and studied at Mayo College in Ajmer. In 1915 he became commander of the state's forces, and he succeeded his uncle in September 1925.",
+    "His government made primary education compulsory, banned child marriage and, in 1932, opened state temples, wells and schools to the lowest castes. In 1927 it defined who counted as a hereditary 'state subject', with the sole right to state jobs and to buy land; that rule survived in the Indian constitution's treatment of Jammu and Kashmir until 2019. At the first Round Table Conference in London in 1930 he spoke for an all-India federation."
+   ]
+  },
+  {
+   "heading": "Rulers and ruled",
+   "when": "1931–1946",
+   "text": [
+    "Most of his subjects were Muslims, and few of them had a share in jobs, land or power. On 13 July 1931 his police fired on a crowd outside the jail in Srinagar, killing more than twenty people. A commission he appointed, under B. J. Glancy, recommended reforms, and from the early 1930s a partly elected assembly, the Praja Sabha, could debate laws. But the Maharaja kept the final say. In 1946 Sheikh Abdullah's National Conference launched the Quit Kashmir movement against the dynasty; Abdullah was jailed and [[person:jawaharlal-nehru|Jawaharlal Nehru]] was held at the state's border when he tried to come to his defence."
+   ]
+  },
+  {
+   "heading": "Accession and exile",
+   "when": "1947–1961",
+   "text": [
+    "When British rule ended, he joined neither India nor Pakistan and signed a standstill agreement with Pakistan. That autumn there was revolt in Poonch, killing of Muslims in Jammu, and on 22 October an invasion by tribesmen from Pakistan that reached Muzaffarabad and moved towards Srinagar. He left Srinagar for Jammu, and on 26 October signed the Instrument of Accession to India. Indian troops were flown to Srinagar the next day, and war followed until the ceasefire of 1 January 1949. Read [[event:independence-and-partition|the story of independence and partition]].",
+    "Sheikh Abdullah, freed in 1947, now led the government, and the two men did not get on. In 1949, under pressure from Nehru and Vallabhbhai Patel, he made his son Karan Singh regent and on 20 June left for Bombay. In 1952 the state's assembly ended the monarchy. He never returned, and died in Bombay on 26 April 1961. As his will asked, his ashes were taken to Jammu and scattered in the state."
+   ]
+  }
+ ],
+ "legacy": [
+  "His signature on the Instrument of Accession is the basis of India's claim to Jammu and Kashmir, a question still unresolved between India and Pakistan. Read [[event:article-370|about 2019]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Instrument of Accession, state and British records, the Glancy Commission report, newspapers, and memoirs, including those of his son Karan Singh."
+  },
+  {
+   "label": "debated",
+   "text": "Why he delayed in 1947, and the exact timing and conditions of the accession: India holds it legal and complete, Pakistan disputes it, and some historians question whether it was signed before or after Indian troops landed. Memories of his rule in Jammu and in the valley differ sharply."
+  }
+ ],
+ "related": [
+  "sheikh-abdullah",
+  "pratap-singh",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Col Ajay K Raina, 'Maharaja Hari Singh' (Daily Excelsior, September 2026)",
+   "url": "https://www.dailyexcelsior.com/maharaja-hari-singh/"
+  },
+  {
+   "title": "Hari Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hari_Singh",
+   "unverified": true
+  },
+  {
+   "title": "Karan Singh, Heir Apparent: An Autobiography (Oxford University Press, 1982)",
+   "url": "https://openlibrary.org/search?q=Heir+Apparent+Karan+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Mridu Rai, Hindu Rulers, Muslim Subjects: Islam, Rights, and the History of Kashmir (Hurst, 2004)",
+   "url": "https://openlibrary.org/search?q=Hindu+Rulers+Muslim+Subjects+Mridu+Rai",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "ram-prasad-bismil",
+ "name": "Ram Prasad Bismil",
+ "names": {
+  "hi": "राम प्रसाद बिस्मिल",
+  "kn": "ರಾಮ್ ಪ್ರಸಾದ್ ಬಿಸ್ಮಿಲ್",
+  "ta": "ராம் பிரசாத் பிஸ்மில்",
+  "te": "రామ్ ప్రసాద్ బిస్మిల్",
+  "ml": "രാം പ്രസാദ് ബിസ്മിൽ"
+ },
+ "tagline": "Poet and revolutionary from Shahjahanpur who led the Kakori train action and wrote his life story in the shadow of the gallows",
+ "life": "1897–1927",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "shahjahanpur",
+  "lucknow"
+ ],
+ "summary": "Ram Prasad, who wrote poetry under the name Bismil, came from Shahjahanpur. He joined the Arya Samaj as a boy, took up the revolutionary cause in his teens and was one of the founders of the Hindustan Republican Association in 1924. He planned the Kakori train action of 1925, was tried in Lucknow and hanged at Gorakhpur on 19 December 1927. In his last months in jail he wrote an autobiography.",
+ "story": [
+  {
+   "heading": "Poet and rebel",
+   "when": "1897–1923",
+   "text": [
+    "He was born in Shahjahanpur on 11 June 1897. As a boy he came under the influence of the Arya Samaj, the Hindu reform movement, and its call for discipline and service. He took the pen name Bismil and wrote poems in Hindi and Urdu.",
+    "While still in his teens he joined a secret group led by the teacher Genda Lal Dixit, and was involved in the Mainpuri conspiracy case of 1918, when the group robbed houses to buy arms and printed banned leaflets. He escaped arrest and lived underground for some time, until a general amnesty after the First World War let him return home."
+   ]
+  },
+  {
+   "heading": "Kakori",
+   "when": "1924–1925",
+   "text": [
+    "In 1924 he, [[person:sachindranath-sanyal|Sachindranath Sanyal]] and others founded the Hindustan Republican Association, which wanted a federal republic won by armed revolution. Read about [[dynasty:revolutionaries|the revolutionaries]]. Short of money, the group raided houses, and then decided to rob the government directly.",
+    "On 9 August 1925 Bismil led about ten young men who stopped a train at Kakori near Lucknow and took the government money it carried. Among them was his friend [[person:ashfaqulla-khan|Ashfaqulla Khan]]. A passenger was killed by an accidental shot."
+   ]
+  },
+  {
+   "heading": "Trial and death",
+   "when": "1925–1927",
+   "text": [
+    "He was arrested at Shahjahanpur in September 1925, with dozens of others. The Kakori trial in Lucknow went on for many months. He, Ashfaqulla, [[person:rajendra-lahiri|Rajendra Lahiri]] and Roshan Singh were sentenced to death; others were sent to prison for long terms. Appeals for mercy were refused.",
+    "In Gorakhpur jail he wrote the story of his life, which was smuggled out and published after his death. He was hanged at Gorakhpur on 19 December 1927, aged thirty."
+   ]
+  }
+ ],
+ "legacy": [
+  "His poems, and the song 'Sarfaroshi ki tamanna', which he made famous though it was written by another poet, became anthems of young revolutionaries. His friendship with Ashfaqulla is remembered as a bond between Hindus and Muslims."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Mainpuri and Kakori cases, jail and newspaper records, and his own autobiography written in jail."
+  },
+  {
+   "label": "tradition",
+   "text": "Some details of his early life are known only from his autobiography, which was written in a condemned cell, to inspire readers."
+  }
+ ],
+ "related": [
+  "ashfaqulla-khan",
+  "sachindranath-sanyal",
+  "rajendra-lahiri"
+ ],
+ "sources": [
+  {
+   "title": "New India Samachar, 16–31 December 2022, p. 58 (Press Information Bureau)",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2022/Dec/2nd/English/files/basic-html/page58.html",
+   "unverified": true
+  },
+  {
+   "title": "Ram Prasad Bismil (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ram_Prasad_Bismil",
+   "unverified": true
+  },
+  {
+   "title": "Kama Maclean, A Revolutionary History of Interwar India (Hurst, 2015)",
+   "url": "https://openlibrary.org/search?q=A+Revolutionary+History+of+Interwar+India+Maclean",
+   "unverified": true
+  }
+ ]
+}

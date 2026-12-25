@@ -1,0 +1,79 @@
+{
+ "id": "gowri-parvati-bayi",
+ "name": "Gowri Parvati Bayi",
+ "names": {
+  "hi": "गौरी पार्वती बायी",
+  "kn": "ಗೌರಿ ಪಾರ್ವತಿ ಬಾಯಿ",
+  "ta": "கௌரி பார்வதி பாய்",
+  "te": "గౌరీ పార్వతీ బాయి",
+  "ml": "ഗൗരി പാർവതി ബായി"
+ },
+ "tagline": "Girl regent of Travancore whose order of 1817 made schooling a duty of the state",
+ "life": "1802–1853",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "trivandrum"
+ ],
+ "summary": "Gowri Parvati Bayi was only about thirteen when her elder sister, the queen Gowri Lakshmi Bayi, died and left her as regent for the infant king Swathi Thirunal. She governed Travancore from 1815 to 1829 with a series of dewans and the British Resident. Her rescript of 1817 said that the state should pay for the education of its people. She handed power to her nephew in 1829.",
+ "story": [
+  {
+   "heading": "Regent at thirteen",
+   "when": "1802–1817",
+   "text": [
+    "She was born in 1802, the younger sister of [[person:gowri-lakshmi-bayi|Gowri Lakshmi Bayi]]. When her sister died, she became regent of [[dynasty:travancore|Travancore]] for her nephew [[person:swathi-thirunal|Swathi Thirunal]], who was then a baby. In practice she ruled with the advice of the Resident, John Munro, and of her ministers. Several dewans came and went in her first years: one lasted only two months. From 1821 to 1830 the dewan was Venkata Rao."
+   ]
+  },
+  {
+   "heading": "The rescript of 1817",
+   "when": "1817",
+   "text": [
+    "In 1817 she issued a rescript, a royal order, which declared that the state should bear the whole cost of educating its people, so that none should fall behind for lack of learning. It provided for schools with teachers paid by the state. Until then, children learned in small village schools run by a single teacher, and many families could not afford them.",
+    "Such an order was rare anywhere at the time. It did not make every child literate at once, but it set a direction that later rulers, Christian missions and the reform movements of the lower castes all built on. By 1941 nearly half the people of Travancore could read."
+   ]
+  },
+  {
+   "heading": "Handing over",
+   "when": "1829–1853",
+   "text": [
+    "In 1829, when Swathi Thirunal turned sixteen, she gave up the regency. She lived on in the palace until her death in 1853, through the reign of Swathi Thirunal and into that of his younger brother."
+   ]
+  }
+ ],
+ "legacy": [
+  "The rescript of 1817 is still quoted in Kerala as the starting point of the state's long lead in literacy."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The text of the 1817 rescript and the state records summarised in the Travancore State Manual. Beyond the rescript, little is recorded of her own decisions."
+  },
+  {
+   "label": "debated",
+   "text": "How much of Kerala's lead in education is owed to rulers such as her, how much to the missions and how much to the pressure of the lower castes themselves."
+  }
+ ],
+ "related": [
+  "gowri-lakshmi-bayi",
+  "swathi-thirunal",
+  "sethu-lakshmi-bayi"
+ ],
+ "sources": [
+  {
+   "title": "Palm-leaf manuscripts, a Travancore maharani's decree and Kerala's reading story (ThePrint, November 2026)",
+   "url": "https://theprint.in/feature/palm-leaf-manuscripts-travancore-maharanis-decree-and-keralas-reading-story/3101056/",
+   "unverified": true
+  },
+  {
+   "title": "Gowri Parvati Bayi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gowri_Parvati_Bayi",
+   "unverified": true
+  },
+  {
+   "title": "V. Nagam Aiya, The Travancore State Manual (Travancore Government, 1906)",
+   "url": "https://openlibrary.org/search?q=Travancore+State+Manual+Nagam+Aiya",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "chandrashekhar-azad",
+ "name": "Chandrashekhar Azad",
+ "names": {
+  "hi": "चंद्रशेखर आज़ाद",
+  "kn": "ಚಂದ್ರಶೇಖರ್ ಆಜಾದ್",
+  "ta": "சந்திரசேகர் ஆசாத்",
+  "te": "చంద్రశేఖర్ ఆజాద్",
+  "ml": "ചന്ദ്രശേഖർ ആസാദ്"
+ },
+ "tagline": "'Azad', the free one: commander of the HSRA who escaped capture for years and died fighting the police in Allahabad in 1931",
+ "life": "1906–1931",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "prayagraj",
+  "lucknow"
+ ],
+ "summary": "Chandrashekhar Tiwari was born in central India and, by a well-known story, took the name 'Azad', free, when he was arrested as a boy in the non-cooperation movement. He joined the revolutionaries, took part in the Kakori train action of 1925 and escaped when most of his comrades were caught. As commander of the Hindustan Socialist Republican Association he worked with Bhagat Singh and planned many actions. Surrounded by police in Alfred Park in Allahabad on 27 February 1931, he fought and died there, aged twenty-four.",
+ "story": [
+  {
+   "heading": "The boy who called himself free",
+   "when": "1906–1922",
+   "text": [
+    "He was born Chandrashekhar Tiwari on 23 July 1906 at Bhavra in the princely state of Alirajpur, in what is now Madhya Pradesh. His mother hoped he would become a Sanskrit scholar, and he went to study in Benares.",
+    "In 1921, at about fifteen, he was arrested for taking part in the non-cooperation movement. The story goes that when the magistrate asked his name he said 'Azad', his father's name 'Swatantrata', freedom, and his home 'the prison'. He was flogged. The name stayed with him."
+   ]
+  },
+  {
+   "heading": "Kakori and the HSRA",
+   "when": "1922–1929",
+   "text": [
+    "When Gandhi called off the movement in 1922, he joined the Hindustan Republican Association of [[person:ram-prasad-bismil|Ram Prasad Bismil]] and others. On 9 August 1925 the group stopped a train at Kakori near Lucknow and took the government cash it carried. In the trial that followed, four men, among them Bismil and [[person:ashfaqulla-khan|Ashfaqulla Khan]], were hanged. Azad was never caught.",
+    "In September 1928 he and the young men from Punjab, led by [[person:bhagat-singh|Bhagat Singh]], rebuilt the group as the Hindustan Socialist Republican Association, and Azad became the commander of its army. On 17 December 1928, after the killing of the police officer Saunders in Lahore, Azad shot a head constable, Chanan Singh, who was chasing Bhagat Singh and Rajguru. In December 1929 the group set off a bomb under the train of the viceroy, [[person:lord-irwin|Lord Irwin]]; Irwin was unhurt. Azad was a master of disguise and kept moving from town to town."
+   ]
+  },
+  {
+   "heading": "Alfred Park",
+   "when": "1931",
+   "text": [
+    "By early 1931 most of his comrades were in jail or dead, and Bhagat Singh was under sentence of death. On 27 February 1931 Azad was meeting a comrade in Alfred Park in Allahabad when the police, acting on a tip-off, surrounded him. He fought back with his pistol and covered his comrade's escape. Then, according to most accounts, he shot himself with his last bullet, keeping his vow never to be taken alive. Other accounts say only that he was killed in the gunfight. He was twenty-four."
+   ]
+  }
+ ],
+ "legacy": [
+  "The park where he died is now Chandrashekhar Azad Park, and his pistol is kept in the Allahabad Museum. To many Indians his name has come to mean the refusal to submit."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records of the Kakori and Lahore cases, police reports, and newspaper accounts of his death."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of his first arrest and his answers to the magistrate is told in every life of Azad, but rests on later retelling; ThePrint calls it a legend."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he took his own life at the end or was shot by the police."
+  }
+ ],
+ "related": [
+  "bhagat-singh",
+  "ram-prasad-bismil",
+  "sukhdev-thapar"
+ ],
+ "sources": [
+  {
+   "title": "Chandra Shekhar Azad (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chandra_Shekhar_Azad",
+   "unverified": true
+  },
+  {
+   "title": "Chandrashekhar Azad, the freedom fighter who renounced non-violence (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/chandrashekhar-azad-the-freedom-fighter-who-renounced-non-violence/266349/"
+  },
+  {
+   "title": "Kama Maclean, A Revolutionary History of Interwar India (Hurst, 2015)",
+   "url": "https://openlibrary.org/search?q=A+Revolutionary+History+of+Interwar+India+Maclean",
+   "unverified": true
+  }
+ ]
+}

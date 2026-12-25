@@ -1,0 +1,79 @@
+{
+ "id": "lala-har-dayal",
+ "name": "Lala Har Dayal",
+ "names": {
+  "hi": "लाला हरदयाल",
+  "kn": "ಲಾಲಾ ಹರ್ ದಯಾಳ್",
+  "ta": "லாலா ஹர் தயாள்",
+  "te": "లాలా హర్ దయాళ్",
+  "ml": "ലാലാ ഹർദയാൽ"
+ },
+ "tagline": "Delhi scholar who gave up an Oxford scholarship, led the Ghadar movement in California and later wrote on Buddhism",
+ "life": "1884–1939",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Har Dayal was a brilliant student from Delhi who went to Oxford on a government scholarship and gave it up in 1907 in protest against British rule. In California he became the chief writer and organiser of the Ghadar movement among Indian migrants. Arrested in 1914, he fled to Europe and worked with Germany during the First World War. He later turned to scholarship, earned a doctorate in London on Buddhist thought, and died in Philadelphia in 1939.",
+ "story": [
+  {
+   "heading": "Oxford and after",
+   "when": "1884–1911",
+   "text": [
+    "He was born in Delhi in 1884. He studied at St Stephen's College and took a master's degree at Punjab University. In 1905 he went to St John's College, Oxford, on a government scholarship. The college records that he won prizes in Sanskrit and visited India House, the London base of [[person:shyamji-krishna-varma|Shyamji Krishna Varma]]. In 1907 he resigned the scholarship, saying he would not study under the British.",
+    "He went back to India in 1908, then left for Paris and travelled widely. In about 1911 he reached California and for a time taught Indian philosophy and Sanskrit at Stanford University."
+   ]
+  },
+  {
+   "heading": "Ghadar",
+   "when": "1913–1914",
+   "text": [
+    "Indian workers and farmers on the American west coast, most of them from Punjab, faced harsh racism. In 1913 they formed an association that became the Ghadar Party. [[person:sohan-singh-bhakna|Sohan Singh Bhakna]] was its president and Har Dayal its general secretary. From San Francisco he edited its weekly, Ghadr (revolt), which called openly for an armed rising in India. Read about [[dynasty:revolutionaries|the revolutionaries]].",
+    "In March 1914 the American authorities arrested him as an anarchist. Released on bail, he left the country for Switzerland and then Berlin. He worked with the Germans and the Indian committee in Berlin during the war, but grew disillusioned with them."
+   ]
+  },
+  {
+   "heading": "The scholar",
+   "when": "1918–1939",
+   "text": [
+    "He lived for some years in Sweden and moved to London in 1927. He earned a doctorate from the University of London; his thesis, The Bodhisattva Doctrine in Buddhist Sanskrit Literature, was published in 1932. He also wrote Hints for Self Culture and lectured widely. The British government finally allowed him to return to India, but he died in Philadelphia in March 1939 before he could."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the voice who turned scattered Punjabi workers in North America into a political movement. His later books show a mind that moved from revolution to philosophy."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "College records at Oxford, copies of the Ghadr paper, American and British intelligence files, and his own books."
+  },
+  {
+   "label": "debated",
+   "text": "How far he led the Ghadar movement and how far he was its spokesman, and how to read his turn away from revolution after the war."
+  }
+ ],
+ "related": [
+  "sohan-singh-bhakna",
+  "kartar-singh-sarabha",
+  "shyamji-krishna-varma"
+ ],
+ "sources": [
+  {
+   "title": "Har Dayal (St John's College, Oxford)",
+   "url": "https://www.sjc.ox.ac.uk/discover/about-college/st-johns-and-colonial-past/exhibition/har-dayal/"
+  },
+  {
+   "title": "Lala Har Dayal (Making Britain, The Open University)",
+   "url": "https://www5.open.ac.uk/research-projects/making-britain/content/lala-har-dayal",
+   "unverified": true
+  },
+  {
+   "title": "Har Dayal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Har_Dayal",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "swathi-thirunal",
+ "name": "Swathi Thirunal",
+ "names": {
+  "hi": "स्वाति तिरुनाल",
+  "kn": "ಸ್ವಾತಿ ತಿರುನಾಳ್",
+  "ta": "சுவாதித் திருநாள்",
+  "te": "స్వాతి తిరునాళ్",
+  "ml": "സ്വാതി തിരുനാൾ"
+ },
+ "tagline": "King of Travancore and composer of hundreds of songs in Carnatic and Hindustani music, who founded its first English school and an observatory",
+ "life": "1813–1846",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "trivandrum"
+ ],
+ "summary": "Swathi Thirunal Rama Varma was proclaimed king of Travancore as a baby in 1813 and took power at sixteen in 1829. He opened an English school, ordered the first census of the state and founded an observatory at Thiruvananthapuram in 1837. More than four hundred songs in Carnatic and Hindustani styles are credited to him, and his court drew musicians from across the south. His last years were clouded by quarrels with the British Resident, and he died at thirty-three.",
+ "story": [
+  {
+   "heading": "A king from birth",
+   "when": "1813–1829",
+   "text": [
+    "He was born on 16 April 1813, the son of the queen [[person:gowri-lakshmi-bayi|Gowri Lakshmi Bayi]], and was proclaimed king that July. Tradition says that he was declared heir even before he was born, and so he is called the king from the womb. After his mother's death his aunt [[person:gowri-parvati-bayi|Gowri Parvati Bayi]] ruled as regent. He learned many languages, among them Malayalam, Sanskrit, Tamil, Telugu, Marathi, Persian and English."
+   ]
+  },
+  {
+   "heading": "Schools, a census and the stars",
+   "when": "1829–1840",
+   "text": [
+    "He took power in 1829 at the age of sixteen. In 1834 he founded an English school at Thiruvananthapuram, which later grew into the Maharaja's College and is today University College. In 1836 the first census of the state was taken. He set up a government printing press, a public library and a library of manuscripts, and gave the state a code of laws and new courts.",
+    "In 1837 he founded an observatory at Thiruvananthapuram, with the English astronomer John Caldecott as its director. A Royal Society archivist notes that the idea came from the king himself, in a letter to the British commander, and that he wanted it to be a permanent scientific institution. It still stands, as part of the University of Kerala."
+   ]
+  },
+  {
+   "heading": "The composer king",
+   "when": "1829–1846",
+   "text": [
+    "Music filled his palace. Among the musicians at his court were members of the Thanjavur Quartet, four brothers who shaped the Bharatanatyam repertoire, and singers from the north. Over four hundred compositions are credited to him, in Sanskrit, Malayalam, Telugu, Hindustani and other languages, from devotional kritis to songs for dance. Many praise Padmanabha, the god to whom [[dynasty:travancore|the kingdom]] was dedicated.",
+    "In his last years the British Resident, General Cullen, gained more and more power over the state, and the king withdrew from affairs. He died in December 1846, at thirty-three, and was followed by his younger brother."
+   ]
+  }
+ ],
+ "legacy": [
+  "His songs were gathered, printed and sung again in the twentieth century and are now a standard part of Carnatic concerts and of dance. A college of music in Thiruvananthapuram bears his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "State records and the Travancore State Manual, Caldecott's reports on the observatory, and manuscripts of the songs kept in the palace."
+  },
+  {
+   "label": "tradition",
+   "text": "That he was proclaimed heir before his birth, and many stories of his life at court."
+  },
+  {
+   "label": "debated",
+   "text": "How many of the songs credited to him are his own. Some scholars argue that court musicians wrote or finished some of them; others accept the palace tradition."
+  }
+ ],
+ "related": [
+  "gowri-lakshmi-bayi",
+  "gowri-parvati-bayi",
+  "marthanda-varma"
+ ],
+ "sources": [
+  {
+   "title": "Hirra Ateeq, 'The Maharaja's Observatory' (Royal Society blog, 9 July 2024)",
+   "url": "https://royalsociety.org/blog/2024/07/maharaja-observatory"
+  },
+  {
+   "title": "Swathi Thirunal Rama Varma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Swathi_Thirunal_Rama_Varma",
+   "unverified": true
+  },
+  {
+   "title": "V. Nagam Aiya, The Travancore State Manual (Travancore Government, 1906)",
+   "url": "https://openlibrary.org/search?q=Travancore+State+Manual+Nagam+Aiya",
+   "unverified": true
+  }
+ ]
+}

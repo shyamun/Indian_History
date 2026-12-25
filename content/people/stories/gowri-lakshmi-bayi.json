@@ -1,0 +1,79 @@
+{
+ "id": "gowri-lakshmi-bayi",
+ "name": "Gowri Lakshmi Bayi",
+ "names": {
+  "hi": "गौरी लक्ष्मी बायी",
+  "kn": "ಗೌರಿ ಲಕ್ಷ್ಮೀ ಬಾಯಿ",
+  "ta": "கௌரி லட்சுமி பாய்",
+  "te": "గౌరీ లక్ష్మీ బాయి",
+  "ml": "ഗൗരി ലക്ഷ്മി ബായി"
+ },
+ "tagline": "Queen of Travancore who, with the Resident John Munro, rebuilt its government and banned the buying and selling of slaves",
+ "life": "1791–c. 1815",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "trivandrum"
+ ],
+ "summary": "Gowri Lakshmi Bayi became the ruler of Travancore at about twenty, when the king died in 1810 with no male heir. With the British Resident, Colonel John Munro, acting as her dewan, she reorganised the courts, police and revenue, and took the large temples under state control. In 1812 a royal proclamation banned the buying and selling of most slaves. She died young, soon after the birth of her second son.",
+ "story": [
+  {
+   "heading": "A disputed crown",
+   "when": "1791–1811",
+   "text": [
+    "She was born in 1791, a princess of [[dynasty:travancore|the house of Travancore]], where the crown passed through the women's line. When King Balarama Varma died in 1810, there was no prince of age, and a distant cousin also claimed the throne. The British Resident, John Munro, backed her claim, and she became Maharani.",
+    "The state was in debt and unsettled after the rising of the minister Velu Thampi against the British in 1809. In 1811 she asked Munro to remove the dewan, Ummini Thampi, and Munro himself took the post. Accounts say she trusted Munro like a brother but kept the final word."
+   ]
+  },
+  {
+   "heading": "A new government",
+   "when": "1811–1814",
+   "text": [
+    "In three years Munro's government took judicial powers away from local revenue officers and set up a court of appeal and district courts. It formed a police force, cleared corrupt officials out of the revenue department and paid off the state's debts to the Company. More than three hundred of the largest temples were brought under a state department, the Devaswom.",
+    "On 5 December 1812 a royal proclamation banned the purchase and sale of slaves and abolished the tax on them. It did not cover the agricultural slaves tied to the land, and slavery was fully abolished in Travancore only in 1855. Records also say that vaccination against smallpox began in the state in 1813, and that the royal family were vaccinated first to reassure the people."
+   ]
+  },
+  {
+   "heading": "Mother of a king",
+   "when": "1813–1815",
+   "text": [
+    "On 16 April 1813 she gave birth to a son, [[person:swathi-thirunal|Swathi Thirunal]], who was proclaimed king, and she ruled on as his regent. Her second son, the future Uthram Thirunal, was born in 1814. She died soon after, in 1814 or 1815 by different accounts, and her younger sister [[person:gowri-parvati-bayi|Gowri Parvati Bayi]] became regent."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her short reign gave Travancore the courts, offices and temple administration on which the later state was built, though much of the work was Munro's."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her proclamations, Munro's reports and the state records summarised in V. Nagam Aiya's Travancore State Manual (1906)."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the reform was hers and how much the British Resident's. The date of her death is given as 1814 in the state manual and 1815 elsewhere."
+  }
+ ],
+ "related": [
+  "swathi-thirunal",
+  "gowri-parvati-bayi",
+  "dharma-raja"
+ ],
+ "sources": [
+  {
+   "title": "On Gouri Lakshmi Bayi: excerpts from V. Nagam Aiya, The Travancore State Manual (swathithirunal.in)",
+   "url": "https://swathithirunal.in/?p=2862"
+  },
+  {
+   "title": "Gowri Lakshmi Bayi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gowri_Lakshmi_Bayi",
+   "unverified": true
+  },
+  {
+   "title": "Manu S. Pillai, The Ivory Throne: Chronicles of the House of Travancore (HarperCollins India, 2015)",
+   "url": "https://openlibrary.org/search?q=The+Ivory+Throne+Chronicles+of+the+House+of+Travancore",
+   "unverified": true
+  }
+ ]
+}

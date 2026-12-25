@@ -1,0 +1,84 @@
+{
+ "id": "raja-wodeyar-i",
+ "name": "Raja Wodeyar I",
+ "names": {
+  "hi": "राजा वोडेयार प्रथम",
+  "kn": "ರಾಜ ಒಡೆಯರ್ I",
+  "ta": "முதலாம் ராஜா உடையார்",
+  "te": "మొదటి రాజ ఒడెయార్",
+  "ml": "ഒന്നാം രാജ ഒഡയാർ"
+ },
+ "tagline": "Chief of Mysore who took Srirangapatna from Vijayanagara's governor in 1610 and held the first Mysore Dasara",
+ "life": "1552–1617",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "srirangapatna"
+ ],
+ "summary": "Raja Wodeyar I turned the small chiefdom of Mysore into a real kingdom. In 1610 he took the island fortress of Srirangapatna, the seat of [[dynasty:vijayanagara|Vijayanagara]]'s governor in the region, and made it his capital. There he celebrated the Dasara festival as the emperors had done, a tradition Mysore keeps to this day. A famous legend, the curse of Talakadu, is tied to his name.",
+ "story": [
+  {
+   "heading": "A chief under a fading empire",
+   "when": "1552–1610",
+   "text": [
+    "He was born in 1552, the son of a Mysore chief, and became chief himself in 1578. By then Vijayanagara had lost its capital at the [[event:battle-of-talikota|battle of Talikota]] in 1565 and its kings ruled from Penukonda and Chandragiri. The south was run by their governors and chiefs, each growing more independent. Srirangapatna, on an island in the Kaveri a few miles from Mysore, was the seat of the imperial governor for the region."
+   ]
+  },
+  {
+   "heading": "Srirangapatna and the Dasara",
+   "when": "1610–1617",
+   "text": [
+    "Early in 1610 the governor, an old and sick man called Tirumala or Srirangaraya, left Srirangapatna for Talakadu, and Raja Wodeyar occupied the fort. Mysore's own accounts say the emperor Venkatapati Raya accepted this. He moved his court there and that autumn held the Dasara, the ten-day festival that the Vijayanagara kings had celebrated at Hampi. By continuing it he presented himself as their heir. Tradition says his only surviving son died a day before the festival and he ordered it to go on.",
+    "He was a devotee of Vishnu and gave a jewelled crown to the temple at Melukote, still used there in a festival. He died in 1617, by tradition in that temple."
+   ]
+  },
+  {
+   "heading": "The curse of Talakadu",
+   "when": "",
+   "text": [
+    "The best known story about him is a legend. When he demanded jewels from the governor's wife, Alamelamma, she threw them into the Kaveri at Talakadu and drowned herself, cursing that Talakadu would turn to sand and the kings of Mysore would have no heirs. Talakadu is in fact half buried in sand, and the family did adopt many of its heirs, so the story is still told."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Mysore Dasara, with its procession and lit palace, traces its beginning to his festival of 1610 at Srirangapatna."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions and later Mysore court chronicles give his dates and the taking of Srirangapatna; historians accept 1610 as the year."
+  },
+  {
+   "label": "tradition",
+   "text": "How the fort changed hands, the death of his son before the Dasara and the curse of Alamelamma come from chronicles and popular legend. Scientists explain Talakadu's sand by the river and the land, not by a curse."
+  }
+ ],
+ "related": [
+  "yaduraya",
+  "kanthirava-narasaraja-i",
+  "tipu-sultan"
+ ],
+ "sources": [
+  {
+   "title": "Raja Wodeyar I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raja_Wodeyar_I",
+   "unverified": true
+  },
+  {
+   "title": "The Legend of Talkad (Open magazine)",
+   "url": "https://openthemagazine.com/art-culture/the-legend-of-talkad"
+  },
+  {
+   "title": "C. Hayavadana Rao, History of Mysore (1399–1799), 3 volumes (Government Press, Bangalore, 1943–1946)",
+   "url": "https://openlibrary.org/search?q=History+of+Mysore+Hayavadana+Rao",
+   "unverified": true
+  },
+  {
+   "title": "Caleb Simmons, Devotional Sovereignty: Kingship and Religion in India (Oxford University Press, 2020)",
+   "url": "https://openlibrary.org/search?q=Devotional+Sovereignty+Simmons",
+   "unverified": true
+  }
+ ]
+}

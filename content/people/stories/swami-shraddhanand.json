@@ -1,0 +1,84 @@
+{
+ "id": "swami-shraddhanand",
+ "name": "Swami Shraddhanand",
+ "names": {
+  "hi": "स्वामी श्रद्धानंद",
+  "kn": "ಸ್ವಾಮಿ ಶ್ರದ್ಧಾನಂದ",
+  "ta": "சுவாமி சிரத்தானந்தர்",
+  "te": "స్వామి శ్రద్ధానంద్",
+  "ml": "സ്വാമി ശ്രദ്ധാനന്ദ്"
+ },
+ "tagline": "Punjabi lawyer turned Arya Samaj leader who founded the Gurukul Kangri, led Delhi against the Rowlatt Act and was killed in 1926",
+ "life": "1856–1926",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Swami Shraddhanand, born Munshi Ram, was a lawyer from Punjab who became a leader of the Arya Samaj, the reform movement of [[person:dayananda-saraswati|Dayananda Saraswati]]. In 1902 he founded the Gurukul Kangri near Haridwar, a school that taught the Vedas and modern subjects in Hindi. In 1919 he led Delhi's protest against the Rowlatt Act and spoke from the pulpit of the Jama Masjid. In his last years he led the shuddhi campaign to bring converts back to Hinduism, which added to tensions between communities, and in 1926 he was shot dead in Delhi.",
+ "story": [
+  {
+   "heading": "Munshi Ram",
+   "when": "1856–1902",
+   "text": [
+    "He was born Munshi Ram in 1856 at Talwan, in the Jalandhar district of Punjab; his father was a police officer in British service. By his own later account, he had little faith as a young man, and hearing Dayananda speak at Bareilly, where his father was posted, changed him.",
+    "He studied law, practised at Jalandhar and became a leading member of the Arya Samaj in Punjab. In the 1890s the Samaj split. One side ran the Dayanand Anglo-Vedic College at Lahore, which taught English and modern subjects. The other, which Munshi Ram led, wanted an education rooted in the Vedas and in the old custom of pupils living with their teacher."
+   ]
+  },
+  {
+   "heading": "The Gurukul",
+   "when": "1902–1917",
+   "text": [
+    "In 1902 he opened the Gurukul at Kangri, a village on the Ganga near Haridwar. Boys lived there for many years, learned Sanskrit and the Vedas, and studied science and other subjects in Hindi. His students raised money for [[person:mahatma-gandhi|Gandhi]]'s struggle in South Africa, and Gandhi visited the Gurukul after returning to India in 1915. In 1917 Munshi Ram became a sannyasi and took the name Shraddhanand."
+   ]
+  },
+  {
+   "heading": "Delhi, 1919",
+   "when": "1919–1922",
+   "text": [
+    "When the Rowlatt Act let the government jail people without trial, Gandhi called for a day of strike. In Delhi it was held on 30 March 1919. Police and troops fired on crowds near the railway station, and Shraddhanand led a procession of Hindus and Muslims through the city; reports say he faced soldiers' bayonets. In April he was invited to speak from the pulpit of the Jama Masjid, a striking moment of unity. Read [[event:jallianwala-bagh|how these protests led to Jallianwala Bagh]].",
+    "He worked with the Congress for a time, but soon drifted away from it. He said it was doing too little against untouchability."
+   ]
+  },
+  {
+   "heading": "Shuddhi and death",
+   "when": "1923–1926",
+   "text": [
+    "From 1923 he led the shuddhi movement, which held ceremonies to bring people whose families had become Muslims back into Hinduism, among them the Malkana Rajputs of the Agra region. Muslim groups answered with campaigns of their own, and the rivalry added to the tensions of those years. His supporters saw shuddhi as opening Hinduism to all; his critics saw it as a cause of strife.",
+    "On 23 December 1926, while he was recovering from an illness at his home in Delhi, a man named Abdul Rashid came to see him and shot him dead. Rashid was tried and hanged."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Gurukul Kangri, now a university at Haridwar, carries on his school. He is remembered both for the unity of Delhi in 1919 and for the divisions of the shuddhi years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Newspapers and government reports of 1919, Arya Samaj and Congress records, the record of his killer's trial, and his own writings, including an autobiography in Hindi."
+  },
+  {
+   "label": "debated",
+   "text": "How to judge the shuddhi movement: as a reform that opened Hinduism to returning converts, or as a cause of conflict between communities. Historians give both views."
+  }
+ ],
+ "related": [
+  "dayananda-saraswati",
+  "mahatma-gandhi",
+  "lala-lajpat-rai"
+ ],
+ "sources": [
+  {
+   "title": "J. T. F. Jordens, Swami Shraddhananda: His Life and Causes (Oxford University Press, 1981)",
+   "url": "https://openlibrary.org/search?q=Swami+Shraddhananda+His+Life+and+Causes",
+   "unverified": true
+  },
+  {
+   "title": "Swami Shraddhanand (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Swami_Shraddhanand",
+   "unverified": true
+  }
+ ]
+}
