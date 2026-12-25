@@ -1,0 +1,90 @@
+{
+ "id": "devaraya-ii",
+ "name": "Devaraya II",
+ "names": {
+  "hi": "देवराय द्वितीय",
+  "kn": "ದೇವರಾಯ II",
+  "ta": "இரண்டாம் தேவராயர்",
+  "te": "రెండవ దేవరాయలు",
+  "ml": "രണ്ടാം ദേവരായർ"
+ },
+ "tagline": "Sangama king of Vijayanagara who hired Muslim horsemen, fought the Bahmanis and the Gajapatis, and ruled the city at its first height",
+ "life": "r. 1424–1446",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi"
+ ],
+ "summary": "Devaraya II was the strongest king of the first Vijayanagara family, the Sangamas. He fought the Bahmani sultans for the Raichur lands and the Gajapati kings of Odisha on the east coast, and, after hard defeats, filled his army with Muslim archers and horsemen. In his time the Persian envoy Abdur Razzaq found the capital unlike any city he knew, and poets in Kannada, Telugu and Sanskrit gathered at his court.",
+ "story": [
+  {
+   "heading": "A king of the Sangama family",
+   "when": "1424–1436",
+   "text": [
+    "He was a son of Vijaya Bukka, who ruled only briefly, and the grandson of Devaraya I. He came to the throne around 1424 in a [[dynasty:vijayanagara|state]] that his great-grandfathers had built ninety years before. Inscriptions give him the title Gajabetekara, 'hunter of elephants', which may mean that he liked to hunt them or that he beat enemies as strong as elephants.",
+    "His wars ran on two fronts. In the north the Bahmani sultans, who had moved their capital to Bidar, fought him for the rich land between the Krishna and the Tungabhadra. In the east he fought the kings of Odisha, the last Ganga king and then [[person:kapilendra|Kapilendra]], the founder of the Gajapatis, over the Andhra coast."
+   ]
+  },
+  {
+   "heading": "Horsemen for hire",
+   "when": "c. 1436–1443",
+   "text": [
+    "The Persian historian Firishta, writing more than a century later, says that after his defeats the king asked his nobles why the sultans won. They told him: better horses and better archers. So he took Muslim soldiers into his service, gave them land, and built them a mosque in the capital. Firishta adds that he set a Quran before his throne so that they could bow to him without breaking their faith. Whatever the details, Vijayanagara kept Muslim cavalry from then on.",
+    "In 1443 his own brother, the envoy [[person:abdur-razzaq|Abdur Razzaq]] reports, gave a feast, killed many nobles and wounded the king in the palace. Devaraya survived. The Bahmani sultan used the confusion to demand a large tribute, and war followed again. His commander Lakkanna led armies to Kerala, and the court claimed tribute from Quilon and even from Sri Lanka."
+   ]
+  },
+  {
+   "heading": "Poets and visitors",
+   "when": "1424–1446",
+   "text": [
+    "Several famous writers are linked to his court: the Kannada poets Kumara Vyasa, who retold the Mahabharata, and Chamarasa; his minister Lakkanna Dandesha; and the Telugu poet Srinatha. Romances in Kannada and a Sanskrit play are credited to the king himself. Abdur Razzaq described seven rings of walls, crowded bazaars and the nine-day Mahanavami festival. Devaraya died in May 1446. Under his son Mallikarjuna the kingdom began to lose ground."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made hired cavalry, Muslim and Hindu side by side, a lasting part of the Vijayanagara army, and his court was a meeting place of Kannada, Telugu and Sanskrit letters."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Dated inscriptions, the account of Abdur Razzaq, who was in the city in 1443, and the works of poets at his court."
+  },
+  {
+   "label": "tradition",
+   "text": "Firishta's story of the mosque and the Quran was written in Bijapur more than a hundred years later, for a sultan's court."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year he came to the throne (1423 or 1424), which forts were lost to the Bahmanis, and how real the claims of tribute from Sri Lanka were."
+  }
+ ],
+ "related": [
+  "abdur-razzaq",
+  "kapilendra",
+  "saluva-narasimha"
+ ],
+ "sources": [
+  {
+   "title": "Deva Raya II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Deva_Raya_II",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press, 1955)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  },
+  {
+   "title": "R. H. Major (editor), India in the Fifteenth Century (Hakluyt Society, 1857), with the narrative of Abdur Razzaq",
+   "url": "https://openlibrary.org/search?q=India+in+the+Fifteenth+Century+Major+Hakluyt",
+   "unverified": true
+  }
+ ]
+}

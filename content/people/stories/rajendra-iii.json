@@ -1,0 +1,74 @@
+{
+ "id": "rajendra-iii",
+ "name": "Rajendra III",
+ "names": {
+  "hi": "राजेंद्र तृतीय",
+  "kn": "ರಾಜೇಂದ್ರ III",
+  "ta": "மூன்றாம் ராஜேந்திரன்",
+  "te": "మూడవ రాజేంద్రుడు",
+  "ml": "മൂന്നാം രാജേന്ദ്രൻ"
+ },
+ "tagline": "The last Chola king, who fought to save a shrinking kingdom between the Pandyas and the Hoysalas until it disappeared in 1279",
+ "life": "died after 1279",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur",
+  "madurai",
+  "kanchipuram"
+ ],
+ "summary": "Rajendra III became co-ruler of the Cholas in 1246, beside Rajaraja III, and was the last king of the line. He tried to restore Chola power and claimed victories over the Pandyas, but his kingdom had already shrunk to the Kaveri delta. The Pandya king Jatavarman Sundara Pandya I made him a subordinate, and in 1279 Maravarman Kulasekhara defeated him. After that year no Chola king appears in the records.",
+ "story": [
+  {
+   "heading": "A kingdom between two powers",
+   "when": "1246–1251",
+   "text": [
+    "By the time he became co-ruler in 1246 the [[dynasty:cholas|Chola]] kingdom was weak. Lords such as the Kadava chief Kopperunjinga had grown powerful, and the Chola king Rajaraja III had once been rescued from such a chief's prison by the [[dynasty:hoysalas|Hoysalas]]. Kanchipuram had slipped out of Chola hands by about 1245. Rajendra's inscriptions claim that he took the crown of a Pandya king and that he let Rajaraja III wear two crowns, the Chola and the Pandya, for three years.",
+    "The Hoysalas, who had a base near Srirangam, switched sides and supported the Pandyas; Rajendra and the Hoysala king Someshvara each claimed victories over the other."
+   ]
+  },
+  {
+   "heading": "The end of the Cholas",
+   "when": "1251–1279",
+   "text": [
+    "In 1251 [[person:jatavarman-sundara-pandya-i|Jatavarman Sundara Pandya I]] came to the Pandya throne and soon dominated the south. His inscriptions say that Rajendra became his subordinate, and his armies took Kanchipuram. Rajendra later joined the Hoysala king Ramanatha against the Pandyas, but it did no good. In 1279 [[person:maravarman-kulasekhara|Maravarman Kulasekhara]] defeated them both. Rajendra's last known record is from the thirty-third year of his reign, 1279, and the Chola dynasty, which had ruled since Vijayalaya took Thanjavur, ends there."
+   ]
+  }
+ ],
+ "legacy": [
+  "With him ended a line of kings that had ruled from the Kaveri delta for more than four hundred years. The delta passed to the Pandyas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own inscriptions, which after 1261 are found only in the Chola heartland, and the inscriptions of the Pandya kings who defeated him."
+  },
+  {
+   "label": "debated",
+   "text": "How much of what his inscriptions claim against the Pandyas and Hoysalas really happened, and what became of him after 1279; no record tells how or when he died."
+  }
+ ],
+ "related": [
+  "jatavarman-sundara-pandya-i",
+  "maravarman-kulasekhara",
+  "kulottunga-iii"
+ ],
+ "sources": [
+  {
+   "title": "S. R. Balasubrahmanyam, Later Chola Temples (1979), chapter on Rajendra III (wisdomlib.org)",
+   "url": "https://www.wisdomlib.org/hinduism/book/later-chola-temples/d/doc212117.html",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (University of Madras, 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Rajendra III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rajendra_III",
+   "unverified": true
+  }
+ ]
+}

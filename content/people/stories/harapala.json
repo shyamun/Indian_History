@@ -1,0 +1,66 @@
+{
+ "id": "harapala",
+ "name": "Harapala",
+ "names": {
+  "hi": "हरपाल",
+  "kn": "ಹರಪಾಲ",
+  "ta": "ஹரபாலன்",
+  "te": "హరపాలుడు",
+  "ml": "ഹരപാലൻ"
+ },
+ "tagline": "Yadava prince who led the last rising of Devagiri against the Delhi Sultanate and was put to death",
+ "life": "died c. 1318",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "devagiri",
+  "delhi"
+ ],
+ "summary": "Harapala, or Harapaladeva, was the last member of the Yadava house to try to win back Devagiri from the Delhi Sultanate. After Alauddin Khalji's death in 1316 he rose in revolt and took control of the country around Devagiri. Within about a year Sultan Qutbuddin Mubarak Shah marched south, and Harapala was caught and killed. Devagiri then became a province of Delhi.",
+ "story": [
+  {
+   "heading": "The last rising",
+   "when": "1313–1318",
+   "text": [
+    "In 1313 [[person:malik-kafur|Malik Kafur]] killed Singhana III, the son of [[person:ramachandra-yadava|Ramachandra]], and ruled the western Deccan for Delhi. Harapala belonged to the royal family; most accounts call him Ramachandra's son-in-law. When [[person:alauddin-khalji|Alauddin Khalji]] died in 1316 and Delhi was thrown into confusion, he rebelled, drove out the sultan's officers and ruled from Devagiri.",
+    "In 1317 or 1318 the new sultan, Qutbuddin Mubarak Shah, led an army to the Deccan himself. Harapala was captured and put to death, and his body was hung at the gate of Devagiri. Persian accounts differ on how he died; the best-known says that he was flayed alive. Delhi governed Devagiri directly from then on, and about ten years later Muhammad bin Tughlaq made it his second capital, Daulatabad. Read [[dynasty:yadavas-of-devagiri|the story of the Yadavas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His rising was the end of the Yadava kingdom. The Deccan's next challenge to Delhi came from Delhi's own officers, who founded the [[event:bahmani-sultanate-founded|Bahmani Sultanate]] in 1347."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Almost everything comes from Persian histories written for Delhi, above all Barani's. No inscription of Harapala as king is known, so his own side of the story is lost."
+  },
+  {
+   "label": "debated",
+   "text": "How he was related to Ramachandra (son-in-law in most accounts, a cousin or another relative in others), the exact year of his death, 1317 or 1318, and the manner of it."
+  }
+ ],
+ "related": [
+  "ramachandra-yadava",
+  "malik-kafur",
+  "alauddin-khalji"
+ ],
+ "sources": [
+  {
+   "title": "Mubarak Shah: the regent to ruler (History Unravelled)",
+   "url": "https://historyunravelled.com/warriors/mubarak-shah--the-regent-to-ruler",
+   "unverified": true
+  },
+  {
+   "title": "The Yadavas of Devagiri, king list (The History Files)",
+   "url": "https://www.historyfiles.co.uk/KingListsFarEast/IndiaYadavas.htm",
+   "unverified": true
+  },
+  {
+   "title": "H. M. Elliot and John Dowson, The History of India as Told by Its Own Historians, vol. 3 (extracts from Barani)",
+   "url": "https://openlibrary.org/search?q=History+of+India+as+told+by+its+own+historians+Elliot+Dowson",
+   "unverified": true
+  }
+ ]
+}

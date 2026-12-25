@@ -1,0 +1,87 @@
+{
+ "id": "vishnuvardhana-hoysala",
+ "name": "Vishnuvardhana Hoysala",
+ "names": {
+  "hi": "विष्णुवर्धन होयसल",
+  "kn": "ವಿಷ್ಣುವರ್ಧನ ಹೊಯ್ಸಳ",
+  "ta": "விஷ்ணுவர்தன ஹொய்சாளன்",
+  "te": "విష్ణువర్ధన హొయసళ",
+  "ml": "വിഷ്ണുവർധന ഹൊയ്സളൻ"
+ },
+ "tagline": "Hoysala king who took Talakad from the Cholas, built the temple at Belur and turned a hill chiefdom into a kingdom",
+ "life": "died c. 1152",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "dwarasamudra",
+  "shravanabelagola"
+ ],
+ "summary": "Vishnuvardhana, first called Bittideva, ruled the Hoysala lands of southern Karnataka from about 1108 to about 1152. Around 1116 his armies took Talakad from the Cholas, and the next year the temple of Chennakeshava at Belur was consecrated. He pushed north against his overlords, the Chalukyas of Kalyani, but could not yet break free of them. Tradition says the teacher Ramanuja turned him from a Jain into a Vaishnava, while his queen and his chief general remained Jains.",
+ "story": [
+  {
+   "heading": "Lord of Talakad",
+   "when": "c. 1108–1117",
+   "text": [
+    "Bittideva was a younger brother of the Hoysala king Ballala I, and under him he governed part of Gangavadi, the old country of the Gangas in southern Karnataka. He became king around 1108. The Hoysalas were then vassals of the [[dynasty:chalukyas|Chalukyas of Kalyani]], and the [[dynasty:cholas|Cholas]] had held Talakad, the old Ganga capital on the Kaveri, for about a century.",
+    "Around 1116 his general Gangaraja defeated the Chola commander Adiyamma near Talakad, and the king took the title Talakadugonda, 'taker of Talakad'. Records say his armies then marched against the Nilgiri chiefs and further into the Tamil country. In 1117 the Chennakeshava temple at Belur, also called Vijayanarayana, was consecrated. Many historians read it as a monument to the victory. Work on the Hoysaleshvara temple at Halebidu began a few years later, around 1121."
+   ]
+  },
+  {
+   "heading": "Against the Chalukyas",
+   "when": "c. 1117–1152",
+   "text": [
+    "He then turned north. Inscriptions record fighting with Chalukya armies at Kannegala around 1118 and a victory at Hallur around 1120. But around 1122, near the Krishna, he was beaten by Achugi, a chief who served the Chalukya emperor [[person:vikramaditya-vi|Vikramaditya VI]], and he accepted Chalukya overlordship again. After Vikramaditya's death he took Hanagal, Bankapura and other towns of the northern Karnataka plain.",
+    "Historians usually place his death around 1152. Some argue it was earlier, because a record of about 1145 already calls his son Narasimha I king. His grandson [[person:veera-ballala-ii|Ballala II]] finished what he began and ruled as an independent king."
+   ]
+  },
+  {
+   "heading": "A Jain king and a Vaishnava teacher",
+   "text": [
+    "Bittideva was born into a Jain family. Tradition says that [[person:ramanuja|Ramanuja]], who had left the Tamil country, won him over to the worship of Vishnu and gave him the name Vishnuvardhana. Yet his queen Shantala, remembered as a fine dancer, stayed a Jain, and so did his general Gangaraja. Inscriptions at Shravanabelagola, the great Jain centre, record gifts by both. Both faiths kept their temples under his rule."
+   ]
+  }
+ ],
+ "legacy": [
+  "The temple at Belur, still in worship since 1117, began the Hoysala style of carving, and in 2023 it became part of a World Heritage site with Halebidu and Somanathapura."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Kannada inscriptions of the king and his officers, many of them at Belur and Shravanabelagola, and the temples themselves."
+  },
+  {
+   "label": "tradition",
+   "text": "His conversion by Ramanuja and the change of his name come from later Sri Vaishnava accounts of Ramanuja's life."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he really converted, since his family and generals stayed Jain and he kept supporting Jains, and whether he died around 1152 or some years earlier."
+  }
+ ],
+ "related": [
+  "ramanuja",
+  "vikramaditya-vi",
+  "veera-ballala-ii"
+ ],
+ "sources": [
+  {
+   "title": "Sacred Ensembles of the Hoysalas (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1670/"
+  },
+  {
+   "title": "Vishnuvardhana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bitti_Deva"
+  },
+  {
+   "title": "Hoysala Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hoysala_Kingdom"
+  },
+  {
+   "title": "J. Duncan M. Derrett, The Hoysaḷas: A Medieval Indian Royal Family (Oxford University Press, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Hoysalas+A+Medieval+Indian+Royal+Family+Derrett",
+   "unverified": true
+  }
+ ]
+}

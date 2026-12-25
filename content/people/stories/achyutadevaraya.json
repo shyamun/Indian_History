@@ -1,0 +1,85 @@
+{
+ "id": "achyutadevaraya",
+ "name": "Achyutadevaraya",
+ "names": {
+  "hi": "अच्युतदेवराय",
+  "kn": "ಅಚ್ಯುತದೇವರಾಯ",
+  "ta": "அச்சுததேவராயர்",
+  "te": "అచ్యుతదేవరాయలు",
+  "ml": "അച്യുതദേവരായർ"
+ },
+ "tagline": "Krishnadevaraya's younger brother and successor, who kept Vijayanagara whole for thirteen years while Rama Raya's power grew",
+ "life": "died 1542",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi"
+ ],
+ "summary": "Achyutadevaraya (Achyuta Deva Raya) followed his brother Krishnadevaraya on the throne of Vijayanagara in 1529. He lost the Raichur lands to Bijapur and won them back, put down rebels in the far south, and gave his name to one of the last great temples of the capital. He spent his reign in a quiet struggle with his brother's son-in-law Rama Raya. A Portuguese writer of his time painted him as cruel and weak; many historians now think that picture unfair.",
+ "story": [
+  {
+   "heading": "The chosen heir",
+   "when": "1529–1530",
+   "text": [
+    "He was a younger brother of [[person:krishnadevaraya|Krishnadevaraya]] of the Tuluva family. When Krishnadevaraya died in 1529, Achyuta succeeded him and was crowned at the capital late that year. [[person:aliya-rama-raya|Rama Raya]], who had married one of the late king's daughters, had hopes of his own. Achyuta relied instead on his wife's brothers, the Salakaraju brothers, who became his chief commanders and ministers."
+   ]
+  },
+  {
+   "heading": "Wars on the borders",
+   "when": "1530–1535",
+   "text": [
+    "The change of king tempted his neighbours. Ismail Adil Shah of Bijapur took the forts of Raichur and Mudgal. Achyuta pushed back attacks from Odisha and from Golconda, and later recovered Raichur and Mudgal.",
+    "His court poem, the Achyutarayabhyudaya, describes a campaign in the far south, where with his brother-in-law Salakaraju Tirumala he brought the ruler of Travancore and other rebel chiefs back to obedience."
+   ]
+  },
+  {
+   "heading": "Temples and a rival",
+   "when": "1534–1542",
+   "text": [
+    "In 1534 a great temple to Tiruvengalanatha, Vishnu as the lord of Tirupati, was built in the capital, and it is still called the Achyutaraya temple. Work also went on at the Vitthala temple, where inscriptions of 1536 survive. Tradition links the singer Purandara Dasa to his court.",
+    "Rama Raya kept placing his own men in office, and some accounts say he even held the king prisoner for a time around 1540. Achyuta died in 1542. His son Venkata was killed within months, and the boy Sadashiva became king, with Rama Raya ruling in his name until the [[event:battle-of-talikota|battle of Talikota]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign was the last in which a Tuluva king ruled Vijayanagara himself; after him real power passed to Rama Raya and his brothers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, the temples of his reign at Hampi, and the account of the Portuguese writer Fernão Nuniz, who was in the city in the mid-1530s."
+  },
+  {
+   "label": "tradition",
+   "text": "Two Sanskrit court poems tell his life as praise, and Telugu and Kannada chronicles add stories."
+  },
+  {
+   "label": "debated",
+   "text": "Nuniz calls him cruel, cowardly and given to vice, and Robert Sewell followed him in 1900. Later historians point out that Nuniz may have heard mostly from the king's enemies, and that the inscriptions show an active ruler."
+  }
+ ],
+ "related": [
+  "krishnadevaraya",
+  "aliya-rama-raya",
+  "tirumala-deva-raya"
+ ],
+ "sources": [
+  {
+   "title": "Achyuta Deva Raya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Achyuta_Deva_Raya",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire: Vijayanagar (Swan Sonnenschein, 1900), with the accounts of Paes and Nuniz",
+   "url": "https://openlibrary.org/search?q=A+Forgotten+Empire+Vijayanagar+Sewell",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  }
+ ]
+}

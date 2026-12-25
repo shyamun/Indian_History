@@ -1,0 +1,73 @@
+{
+ "id": "nizamuddin-auliya",
+ "name": "Nizamuddin Auliya",
+ "names": {
+  "hi": "निज़ामुद्दीन औलिया",
+  "kn": "ನಿಜಾಮುದ್ದೀನ್ ಔಲಿಯಾ",
+  "ta": "நிஜாமுதீன் அவுலியா",
+  "te": "నిజాముద్దీన్ ఔలియా",
+  "ml": "നിസാമുദ്ദീൻ ഔലിയ"
+ },
+ "tagline": "Chishti Sufi master of Delhi whose open kitchen fed thousands and who kept his distance from the sultans",
+ "life": "1238–1325",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Nizamuddin Auliya was the most loved Sufi master of medieval Delhi. Born in Badaun and raised in poverty, he became the chosen successor of Baba Farid and settled at Ghiyaspur, outside Delhi, where his hospice fed rich and poor alike. He lived through the reigns of several sultans and kept away from their courts. His disciples carried the Chishti order across India, and his shrine in Delhi is still crowded every evening.",
+ "story": [
+  {
+   "heading": "From Badaun to Pakpattan",
+   "when": "1238–c. 1265",
+   "text": [
+    "He was born at Badaun, east of Delhi, in 1238. His father died when he was a small child, and his mother Bibi Zulaikha brought him up; he later spoke of days when there was nothing to eat in the house. He came to Delhi as a young man to study, and at about twenty travelled to Ajodhan, now Pakpattan, to the master [[person:baba-farid|Baba Farid]]. Farid accepted him as a disciple and, before he died in the 1260s, named him his successor."
+   ]
+  },
+  {
+   "heading": "The hospice at Ghiyaspur",
+   "when": "c. 1265–1325",
+   "text": [
+    "He settled at Ghiyaspur on the Yamuna, then a village outside Delhi; the area is now named after him. His jamaat khana, a hall of the community, was open day and night. Its kitchen fed travellers and the poor, and gifts were given away the same day. He held gatherings of sama, listening to music and poetry, which strict scholars said Islam forbade. His follower, the historian Barani, writes that his example made many people in Delhi turn from vice to prayer.",
+    "He would not go to court. The [[dynasty:sufis|Sufi]] tradition remembers him saying that his house had two doors, and if the sultan came in by one, he would leave by the other. Sultan Qutbuddin Mubarak Shah Khalji resented him, and under Ghiyasuddin Tughlaq he was called before a gathering of scholars to defend music. Legend says that when Ghiyasuddin, returning from Bengal, sent word that he must leave Delhi, the saint answered, 'Delhi is still far'; the sultan died before he reached the city. That is a story, not a record.",
+    "[[person:amir-khusrau|Amir Khusrau]], the poet, was his closest disciple. Others, such as Nasiruddin Chiragh-i Dehli in Delhi, Burhanuddin Gharib in the Deccan and Akhi Siraj in Bengal, spread the order. He never married. He died in Delhi on 3 April 1325."
+   ]
+  }
+ ],
+ "legacy": [
+  "His shrine at Nizamuddin in Delhi, with Khusrau's tomb beside it, draws people of every faith, and qawwali is sung there every Thursday evening."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Fawaid al-Fuad, the record of his talks kept by his disciple Amir Hasan Sijzi between 1307 and 1322, the history of Barani, and the writings of Amir Khusrau."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his dealings with sultans, such as 'Delhi is still far', come from later lives of the saints."
+  }
+ ],
+ "related": [
+  "baba-farid",
+  "amir-khusrau",
+  "gesu-daraz"
+ ],
+ "sources": [
+  {
+   "title": "Nizamuddin Auliya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nizamuddin_Auliya",
+   "unverified": true
+  },
+  {
+   "title": "Bruce B. Lawrence (translator), Nizam ad-Din Awliya: Morals for the Heart (Paulist Press, 1992)",
+   "url": "https://openlibrary.org/search?q=Morals+for+the+Heart+Nizam+ad-din+Awliya",
+   "unverified": true
+  },
+  {
+   "title": "Carl W. Ernst and Bruce B. Lawrence, Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond (Palgrave Macmillan, 2002)",
+   "url": "https://openlibrary.org/search?q=Sufi+Martyrs+of+Love+Ernst+Lawrence",
+   "unverified": true
+  }
+ ]
+}

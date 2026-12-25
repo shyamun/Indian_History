@@ -1,0 +1,84 @@
+{
+ "id": "saluva-narasimha",
+ "name": "Saluva Narasimha",
+ "names": {
+  "hi": "सालुव नरसिंह",
+  "kn": "ಸಾಳುವ ನರಸಿಂಹ",
+  "ta": "சாளுவ நரசிம்மர்",
+  "te": "సాళువ నరసింహుడు",
+  "ml": "സാളുവ നരസിംഹൻ"
+ },
+ "tagline": "Governor of Chandragiri who took the Vijayanagara throne from the failing Sangama family and founded the short-lived Saluva line",
+ "life": "died 1491",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi"
+ ],
+ "summary": "Saluva Narasimha was a governor in the Tamil and Telugu borderland around Chandragiri who held back the Gajapati and Bahmani armies while the last Sangama kings lost control. Around 1485 his general seized the capital, and Narasimha became king. He won ports on the west coast to buy warhorses, but lost forts to the Gajapatis. His sons were left to his general Narasa Nayaka, whose family later took the throne.",
+ "story": [
+  {
+   "heading": "The governor",
+   "when": "1452–1485",
+   "text": [
+    "His family, the Saluvas, served the [[dynasty:vijayanagara|Vijayanagara]] kings as governors. Records say that he was made lord of Chandragiri, near Tirupati, in 1452, under Mallikarjuna, the son of [[person:devaraya-ii|Devaraya II]]. In those years the kingdom was squeezed from two sides. [[person:kapilendra|Kapilendra]] of Odisha sent armies far down the east coast, and the Bahmani sultans pressed from the north. Narasimha, from his base in the south-east, did much of the fighting for kings who could not."
+   ]
+  },
+  {
+   "heading": "Taking the throne",
+   "when": "c. 1485",
+   "text": [
+    "The last Sangama kings were weak and their court was torn by murder. Around 1485 Narasimha sent his general Narasa Nayaka, of the Tuluva family, to the capital. The Portuguese writer Nuniz, who heard the story about fifty years later, says that Narasa found the city unguarded and the king's palace without defenders. The king, Praudha Raya, was driven out and Narasimha took the throne. Historians call this the first usurpation: a general saving the state by taking it."
+   ]
+  },
+  {
+   "heading": "Horses and forts",
+   "when": "1485–1491",
+   "text": [
+    "The army depended on horses from Arabia and Iran, which came by sea. Narasimha took the west coast ports of Mangalore, Bhatkal and Honnavar, and chroniclers say he paid merchants whatever they asked for good horses. He also had to bring rebel chiefs inland back under control.",
+    "In the east he fared worse. Accounts from Odisha say that [[person:purushottama-gajapati|Purushottama Gajapati]] defeated him around 1489, took him prisoner at Udayagiri and let him go only when he gave up the fort and its lands. He died in 1491. His young sons were left in the care of Narasa Nayaka, and in 1505 Narasa's son took the throne for the Tuluva family, to which [[person:krishnadevaraya|Krishnadevaraya]] belonged."
+   ]
+  }
+ ],
+ "legacy": [
+  "He held the kingdom together through its worst years, and the general he raised up founded the family under which Vijayanagara reached its height."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions of his time, a Sanskrit court poem about him, the Saluvabhyudayam, and the Portuguese account of Nuniz, written about fifty years later."
+  },
+  {
+   "label": "tradition",
+   "text": "Telugu tradition makes him a patron of the singer Annamacharya at Tirupati. Odia tradition makes him the king of Kanchi in the legend of Purushottama Gajapati."
+  },
+  {
+   "label": "debated",
+   "text": "His birth year, the details of the coup, and exactly when and how he lost Udayagiri."
+  }
+ ],
+ "related": [
+  "devaraya-ii",
+  "purushottama-gajapati",
+  "krishnadevaraya"
+ ],
+ "sources": [
+  {
+   "title": "Saluva Narasimha Deva Raya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Saluva_Narasimha_Deva_Raya",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press, 1955)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire: Vijayanagar (Swan Sonnenschein, 1900), with the accounts of Paes and Nuniz",
+   "url": "https://openlibrary.org/search?q=A+Forgotten+Empire+Vijayanagar+Sewell",
+   "unverified": true
+  }
+ ]
+}

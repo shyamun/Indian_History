@@ -1,0 +1,86 @@
+{
+ "id": "sikandar-lodi",
+ "name": "Sikandar Lodi",
+ "names": {
+  "hi": "सिकंदर लोदी",
+  "kn": "ಸಿಕಂದರ್ ಲೋದಿ",
+  "ta": "சிக்கந்தர் லோடி",
+  "te": "సికందర్ లోడీ",
+  "ml": "സിക്കന്ദർ ലോദി"
+ },
+ "tagline": "Afghan sultan of Delhi who won back Jaunpur and Bihar, made Agra his capital and was remembered as both a careful ruler and a hard one",
+ "life": "died 1517",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "agra",
+  "delhi",
+  "jaunpur"
+ ],
+ "summary": "Sikandar Lodi, born Nizam Khan, was the son of Bahlul Lodi, the first Afghan sultan of Delhi. He ruled from 1489 to 1517, won back Jaunpur and Bihar, and made Agra, then a small place, into his capital. Afghan and Persian writers praise his justice and his care over accounts and prices. The same writers record that he pulled down temples, and Hindu tradition remembers him as a persecutor.",
+ "story": [
+  {
+   "heading": "A disputed throne",
+   "when": "1489–1496",
+   "text": [
+    "Afghan histories say his mother was the daughter of a Hindu goldsmith, and some nobles opposed him for that reason when Bahlul Lodi died in 1489. He was chosen all the same, and took the name Sikandar. His elder brother Barbak held Jaunpur in the east; Sikandar defeated him and took the province. Then he drove Husain Shah Sharqi, the last sultan of Jaunpur, out of Bihar. Husain Shah fled to Bengal, and Sikandar made peace with its sultan, [[person:alauddin-husain-shah|Alauddin Husain Shah]], so that the two kingdoms left each other alone."
+   ]
+  },
+  {
+   "heading": "Agra",
+   "when": "c. 1504–1517",
+   "text": [
+    "Around 1504 he made Agra on the Yamuna his base, the better to watch the Rajput chiefs of Gwalior, Dholpur and Narwar. He took Dholpur and Narwar, but the fort of Gwalior, held by Raja Man Singh Tomar, resisted him to the end. Agra grew into a city, and the Mughals who followed made it their capital.",
+    "Writers of his court describe a sultan who checked his governors' accounts, kept a network of news-writers and wanted grain to be cheap. The yard he fixed, the gaz-i Sikandari, was still used to measure land under the Mughals. He wrote Persian verse under the pen name Gulrukhi, and a medical book drawn from Sanskrit sources, the Ma'dan al-Shifa-i Sikandar Shahi, was written in his reign. Hindus in his service learned Persian and entered the offices of government in larger numbers."
+   ]
+  },
+  {
+   "heading": "The hard side",
+   "when": "1489–1517",
+   "text": [
+    "The same chroniclers record, often with approval, that he destroyed temples at Mathura and elsewhere, and that he had a Brahmin named Bodhan put to death for saying that Hinduism and Islam were equally true. Bhakti tradition tells that he tried to kill the poet [[person:kabir|Kabir]]; that is legend, not record. He died at Agra in 1517. His son [[person:ibrahim-lodi|Ibrahim Lodi]] built his tomb in what is now Delhi's Lodi Garden, and lost the kingdom to Babur nine years later."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave the last sultanate of Delhi its widest reach and left Agra to the Mughals. See [[dynasty:delhi-sultans|the sultans of Delhi]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian and Afghan histories written under the Mughals, such as the Tarikh-i Khan Jahani and the Tarikh-i Daudi, his coins and his tomb."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his clashes with saints, Kabir among them, in later bhakti tradition."
+  },
+  {
+   "label": "debated",
+   "text": "How to weigh his reputation for justice against his treatment of Hindu temples and teachers; most of what we know comes from Afghan writers who admired him."
+  }
+ ],
+ "related": [
+  "ibrahim-lodi",
+  "alauddin-husain-shah",
+  "daulat-khan-lodi"
+ ],
+ "sources": [
+  {
+   "title": "Sikandar Lodi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sikandar_Lodi",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part One (Har-Anand, 1997)",
+   "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals+Satish+Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+A+Political+and+Military+History+Jackson",
+   "unverified": true
+  }
+ ]
+}

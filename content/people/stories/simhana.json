@@ -1,0 +1,81 @@
+{
+ "id": "simhana",
+ "name": "Simhana",
+ "names": {
+  "hi": "सिंघण",
+  "kn": "ಸಿಂಘಣ",
+  "ta": "சிம்மணன்",
+  "te": "సింఘణుడు",
+  "ml": "സിംഹണൻ"
+ },
+ "tagline": "Yadava king of Devagiri who ruled the widest Yadava kingdom and whose court produced the great book of Indian music",
+ "life": "died c. 1247",
+ "regions": [
+  "deccan",
+  "west",
+  "central"
+ ],
+ "places": [
+  "devagiri",
+  "kolhapur",
+  "dwarasamudra"
+ ],
+ "summary": "Simhana, also called Singhana II, was the grandson of [[person:bhillama-v|Bhillama V]] and the most powerful king of the Yadavas of Devagiri. His armies pushed the Hoysalas back to the south, ended the Shilahara kingdom of Kolhapur and raided Gujarat and Malwa. At his court Sharngadeva wrote the Sangitaratnakara, the treatise on which both northern and southern Indian music build, and a school was founded to teach the works of the mathematician Bhaskara.",
+ "story": [
+  {
+   "heading": "Wars on every side",
+   "when": "c. 1200–1247",
+   "text": [
+    "He succeeded his father Jaitugi. Books give the start of his reign as about 1200 or about 1210; the records are not clear. His inscriptions tell of campaigns in all directions. In the south, around 1211–1213, his generals pressed into the lands of the [[dynasty:hoysalas|Hoysalas]] and took back much of what his grandfather had lost, reaching the Tunga river and, his records claim, the Kaveri.",
+    "In the west he overthrew Bhoja II, the Shilahara king of Kolhapur, and made the Kadambas of Goa his vassals. In the north his armies crossed the Narmada again and again to raid Lata, around Bharuch, Gujarat and Malwa. Gujarati sources say that some of these raids were turned back. An attempt to expand into the [[dynasty:kakatiyas|Kakatiya]] lands in the east was held off by Ganapati. Even so, by his death his kingdom stretched from the Narmada to the Krishna and beyond, the widest the Yadavas ever held."
+   ]
+  },
+  {
+   "heading": "A court of scholars",
+   "when": "13th century",
+   "text": [
+    "Simhana's court is remembered as much for books as for battles. Sharngadeva, an accountant in royal service, wrote the Sangitaratnakara, 'the ocean of music'. An inscription at Patne records that Changadeva, the king's astrologer and grandson of [[person:bhaskara-ii|Bhaskara]], founded a school there to teach his grandfather's works. Generals such as Kholeshvara and Bichana governed provinces in his name. Read [[dynasty:yadavas-of-devagiri|the story of the Yadavas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Sangitaratnakara, written at his court, is still studied by musicians of both the Hindustani and the Carnatic traditions."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Many inscriptions of Simhana and his officers in Kannada, Sanskrit and Marathi, the Patne inscription, the Sangitaratnakara itself, and the records of rival kingdoms."
+  },
+  {
+   "label": "debated",
+   "text": "The start of his reign, about 1200 or 1210, and how much of what his inscriptions claim, especially in the north, was lasting conquest rather than raids."
+  }
+ ],
+ "related": [
+  "bhillama-v",
+  "bhaskara-ii",
+  "veera-ballala-ii"
+ ],
+ "sources": [
+  {
+   "title": "Simhana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Simhana",
+   "unverified": true
+  },
+  {
+   "title": "Singhana II (Indianetzone)",
+   "url": "https://www.indianetzone.com/50/singhana.htm",
+   "unverified": true
+  },
+  {
+   "title": "The Yadavas of Devagiri, king list (The History Files)",
+   "url": "https://www.historyfiles.co.uk/KingListsFarEast/IndiaYadavas.htm",
+   "unverified": true
+  },
+  {
+   "title": "A. V. Narasimha Murthy, The Sevunas of Devagiri (1971)",
+   "url": "https://openlibrary.org/search?q=Sevunas+of+Devagiri",
+   "unverified": true
+  }
+ ]
+}

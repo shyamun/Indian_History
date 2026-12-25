@@ -1,0 +1,84 @@
+{
+ "id": "nund-rishi",
+ "name": "Nund Rishi",
+ "names": {
+  "hi": "नुंद ऋषि",
+  "kn": "ನುಂದ್ ರಿಷಿ",
+  "ta": "நுந்த் ரிஷி",
+  "te": "నుంద్ రిషి",
+  "ml": "നുന്ദ് ഋഷി"
+ },
+ "tagline": "Kashmiri saint and poet, founder of the Rishis, honoured by Hindus as Sahajanand and by Muslims as Sheikh Nur-ud-din",
+ "life": "c. 1377–1440",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Nund Rishi, known to Muslims as Sheikh Nur-ud-din Wali or Sheikh-ul-Alam and to Hindus as Sahajanand, was a Kashmiri saint who founded the order of the Rishis. He taught in short verses in the Kashmiri language, praised a simple life, ate no meat and urged people to care for trees. His shrine at Chrar-i-Sharif is one of the most visited in the valley.",
+ "story": [
+  {
+   "heading": "A village boy",
+   "when": "c. 1377–1400",
+   "text": [
+    "Tradition says he was born around 1377 at Kaimoh, near Kulgam in south Kashmir, into a poor family that had become Muslim not long before. He was a [[dynasty:kings-of-kashmir|Kashmir]] villager, not a scholar trained abroad, and he spoke to villagers in their own tongue. A well-loved legend says that the woman saint Lal Ded nursed him as a baby when he would not take his mother's milk; it shows how Kashmiris link the two, not something we can check.",
+    "As a young man, tradition says, he tried trades and left them, and then lived for years in a cave near his village, fasting and praying."
+   ]
+  },
+  {
+   "heading": "The Rishis",
+   "when": "c. 1400–1440",
+   "text": [
+    "He gathered disciples who became known as Rishis, a Sanskrit word for sages. They lived simply, often did not marry, ate no meat, planted trees and fed travellers. Historians see in them a meeting of the [[dynasty:sufis|Sufi]] path of Islam with older ascetic ways of the valley. He lived under Sultan Sikandar, remembered for breaking temples, and under [[person:zain-ul-abidin|Zain-ul-Abidin]], remembered for tolerance.",
+    "His verses, called shruks, are among the oldest poetry in Kashmiri. They mock pride and empty ritual and praise honest work. One line widely attributed to him says that food will last only as long as the forests last, and is still quoted in Kashmir by people who protect forests. He died around 1440 and was buried at Chrar-i-Sharif; tradition says Zain-ul-Abidin came to his funeral."
+   ]
+  },
+  {
+   "heading": "The shrine",
+   "when": "1440–1995",
+   "text": [
+    "His tomb became a place of pilgrimage for Kashmiris of every faith. In May 1995, during a long standoff between Indian security forces and militants who had taken shelter in the town, the shrine and much of Chrar-i-Sharif burned down; each side blamed the other. The shrine has since been rebuilt."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kashmiris call him Alamdar-e-Kashmir, the standard-bearer of Kashmir, and many see his Rishi tradition as the root of the valley's shared religious culture."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His verses, though they were passed down by mouth and written down much later, so it is hard to be sure which are his."
+  },
+  {
+   "label": "tradition",
+   "text": "Almost all details of his life come from Persian lives of the Rishis written in the seventeenth century, two hundred years after him, and from legends such as the one about Lal Ded."
+  },
+  {
+   "label": "debated",
+   "text": "How far the Rishis owed more to Sufi Islam or to older Hindu and Buddhist ascetic traditions of Kashmir."
+  }
+ ],
+ "related": [
+  "zain-ul-abidin",
+  "shah-mir",
+  "kabir"
+ ],
+ "sources": [
+  {
+   "title": "Nund Rishi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nund_Rishi",
+   "unverified": true
+  },
+  {
+   "title": "Mohammad Ishaq Khan, Kashmir's Transition to Islam: The Role of Muslim Rishis (Manohar, 1994)",
+   "url": "https://openlibrary.org/search?q=Kashmir's+Transition+to+Islam+The+Role+of+Muslim+Rishis",
+   "unverified": true
+  },
+  {
+   "title": "Chitralekha Zutshi, Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir (Permanent Black, 2003)",
+   "url": "https://openlibrary.org/search?q=Languages+of+Belonging+Zutshi",
+   "unverified": true
+  }
+ ]
+}

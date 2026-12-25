@@ -1,0 +1,90 @@
+{
+ "id": "prataparudra-gajapati",
+ "name": "Prataparudra Gajapati",
+ "names": {
+  "hi": "प्रतापरुद्र गजपति",
+  "kn": "ಪ್ರತಾಪರುದ್ರ ಗಜಪತಿ",
+  "ta": "பிரதாபருத்ர கஜபதி",
+  "te": "ప్రతాపరుద్ర గజపతి",
+  "ml": "പ്രതാപരുദ്ര ഗജപതി"
+ },
+ "tagline": "Last great Gajapati king of Odisha, follower of Chaitanya at Puri, who lost the southern lands to Krishnadevaraya and Golconda",
+ "life": "died 1540",
+ "regions": [
+  "east",
+  "deccan"
+ ],
+ "places": [
+  "puri",
+  "cuttack"
+ ],
+ "summary": "Prataparudra followed his father Purushottama on the Gajapati throne of Odisha in 1497 and ruled for more than forty years. He fought off raids from Bengal, but lost his southern forts to Krishnadevaraya of Vijayanagara and later to the Qutb Shahs of Golconda. At Puri he became a devoted follower of the saint Chaitanya, and Odia literature flowered in his reign. Soon after his death his minister killed his sons and took the throne.",
+ "story": [
+  {
+   "heading": "Wars on two sides",
+   "when": "1497–1519",
+   "text": [
+    "He came to the throne in 1497, still young, at the head of a kingdom that stretched from Bengal down the east coast. Armies of [[person:alauddin-husain-shah|Alauddin Husain Shah]] of Bengal attacked the north. In one raid they reached Cuttack and Puri, and, says the temple chronicle, the images of Jagannath were hidden on an island in Chilika lake until the danger passed.",
+    "In the south he faced [[person:krishnadevaraya|Krishnadevaraya]]. Vijayanagara armies besieged Udayagiri in 1512 and took it in 1514 after about eighteen months. Kondavidu fell next, and Vijayanagara records say a Gajapati prince was captured there. The war climbed up the coast as far as Simhachalam. Peace came with a marriage: a Gajapati princess went to Krishnadevaraya, and the lands north of the Krishna were given back."
+   ]
+  },
+  {
+   "heading": "The king and the saint",
+   "when": "1510–1534",
+   "text": [
+    "In 1510 [[person:chaitanya|Chaitanya]], the Bengali ascetic who led crowds singing Krishna's names, came to Puri. The king was already a devout Vaishnava. Chaitanya would not meet kings, and the biographies tell how Prataparudra won him at the car festival by sweeping the road before Jagannath like a servant. His governor of Rajahmundry, Ramananda Raya, left office to become one of Chaitanya's closest companions. An inscription at the Jagannath temple orders that only Jayadeva's Gitagovinda be sung before the god. The five poets called the Panchasakha, among them Jagannatha Das, who put the Bhagavata into Odia, wrote in his reign. A Sanskrit law book, the Sarasvativilasa, is credited to him."
+   ]
+  },
+  {
+   "heading": "Losses and the end",
+   "when": "1531–1541",
+   "text": [
+    "In 1531 Quli Qutb Shah of Golconda took Kondapalli and other forts, and Odisha's hold on the south was broken. Prataparudra died in 1540. Within a year his minister Govinda Vidyadhara had killed his sons and taken the throne, and in 1568 Odisha fell to the general of the sultan of Bengal. Read about the [[dynasty:eastern-gangas|Gangas and Gajapatis of Odisha]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him Puri became a centre of the Chaitanya movement, and Odia poetry and temple music took lasting shape."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions in Odisha and of Krishnadevaraya, the temple chronicle Madala Panji, Persian histories of Golconda, and the Bengali lives of Chaitanya."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the king sweeping the road to win Chaitanya's notice comes from the saint's biographies, written by his followers."
+  },
+  {
+   "label": "debated",
+   "text": "Some historians have blamed his devotion for Odisha's military decline; others point to strong enemies on three sides and to the Bahmani break-up that made Golconda and Bijapur stronger."
+  }
+ ],
+ "related": [
+  "chaitanya",
+  "krishnadevaraya",
+  "purushottama-gajapati"
+ ],
+ "sources": [
+  {
+   "title": "Prataparudra Deva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prataprudra_Deva",
+   "unverified": true
+  },
+  {
+   "title": "Anncharlott Eschmann, Hermann Kulke and Gaya Charan Tripathi (editors), The Cult of Jagannath and the Regional Tradition of Orissa (Manohar, 1978)",
+   "url": "https://openlibrary.org/search?q=The+Cult+of+Jagannath+and+the+Regional+Tradition+of+Orissa",
+   "unverified": true
+  },
+  {
+   "title": "Edward C. Dimock and Tony K. Stewart (trans.), Caitanya Caritamrta of Krsnadasa Kaviraja (Harvard Oriental Series, 1999)",
+   "url": "https://openlibrary.org/search?q=Caitanya+Caritamrta+Dimock+Stewart",
+   "unverified": true
+  },
+  {
+   "title": "R. D. Banerji, History of Orissa, 2 volumes (R. Chatterjee, 1930–31)",
+   "url": "https://openlibrary.org/search?q=History+of+Orissa+Banerji",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "kulottunga-iii",
+ "name": "Kulottunga III",
+ "names": {
+  "hi": "कुलोत्तुंग तृतीय",
+  "kn": "ಕುಲೋತ್ತುಂಗ III",
+  "ta": "மூன்றாம் குலோத்துங்கன்",
+  "te": "మూడవ కులోత్తుంగుడు",
+  "ml": "മൂന്നാം കുലോത്തുംഗൻ"
+ },
+ "tagline": "Last great Chola king, who fought three wars in the Pandya country and built the temple at Tribhuvanam, but was humbled by the Pandyas at the end",
+ "life": "died 1218",
+ "regions": [
+  "south",
+  "deccan",
+  "lanka"
+ ],
+ "places": [
+  "madurai",
+  "kanchipuram",
+  "thanjavur"
+ ],
+ "summary": "Kulottunga III came to the Chola throne in 1178 and was the last king to make the Cholas the masters of the south. He fought three wars in the Pandya country, took Madurai, beat back Sri Lankan armies and restored Chola control over Kanchipuram. He built the Kampahareshvara temple at Tribhuvanam. In 1216 the Pandya king Maravarman Sundara Pandya I invaded, burned Thanjavur and Uraiyur and forced him to accept defeat; he died two years later.",
+ "story": [
+  {
+   "heading": "A king from outside the main line",
+   "when": "1178",
+   "text": [
+    "How he was related to the kings before him is not clear; he was chosen as heir after [[person:rajaraja-ii|Rajaraja II]] and Rajadhiraja II, and some historians think he was Rajaraja II's son. He inherited a war in the Pandya country, where Chola and Sri Lankan armies had been backing rival princes for the throne of Madurai."
+   ]
+  },
+  {
+   "heading": "Three wars for Madurai",
+   "when": "c. 1182–1205",
+   "text": [
+    "In his first war he supported an exiled prince, Vikrama Pandya, defeated the Pandya and Sri Lankan forces and put him on the throne of Madurai, around 1187. In a second war he defeated Vira Pandya at Nettur in about 1193. In a third, around 1205, he took Madurai again, held a coronation there as king of both Cholas and Pandyas and gave the kingdom back to a Pandya prince as his subordinate. His titles say that he took Madurai and the crowned head of the Pandya.",
+    "In the north he put down a rising around Kanchipuram, where the Telugu Choda lords had grown strong, and records say he regained the city in about 1196. With the [[dynasty:hoysalas|Hoysalas]] he was sometimes at war and sometimes allied by marriage."
+   ]
+  },
+  {
+   "heading": "Temples and the last defeat",
+   "when": "1178–1218",
+   "text": [
+    "Booty from his wars went to temples at Chidambaram, Tiruvarur and elsewhere. His own great work was the temple at Tribhuvanam near Kumbakonam, which he built and consecrated, the last of the great royal temples of the [[dynasty:cholas|Cholas]].",
+    "In 1216 Maravarman Sundara Pandya I invaded the Chola country, destroyed palaces at Thanjavur and Uraiyur and drove the king to flight. The Pandya then gave the kingdom back in a ceremony at Ponnamaravati, and Hoysala help kept the Cholas alive. Kulottunga III died in 1218, and his son Rajaraja III was left with a weakened kingdom."
+   ]
+  }
+ ],
+ "legacy": [
+  "Historians call him the last great Chola king. After him the Pandyas and the Hoysalas decided the fate of the Tamil country, as the [[dynasty:pandyas|Pandya]] page tells."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Many inscriptions of his reign, including the record of his first Pandya war at Chidambaram, the temple at Tribhuvanam, and the Sri Lankan chronicle."
+  },
+  {
+   "label": "debated",
+   "text": "His parentage, and how far his victories over the Pandyas were real conquest rather than claims in his inscriptions."
+  }
+ ],
+ "related": [
+  "rajaraja-ii",
+  "veera-ballala-ii",
+  "parakramabahu-i"
+ ],
+ "sources": [
+  {
+   "title": "S. R. Balasubrahmanyam, Later Chola Temples (1979), chapter on Kulottunga III (wisdomlib.org)",
+   "url": "https://www.wisdomlib.org/hinduism/book/later-chola-temples/d/doc212059.html",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (University of Madras, 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Kulottunga III (Indianetzone)",
+   "url": "https://www.indianetzone.com/50/kulottunga_iii.htm",
+   "unverified": true
+  },
+  {
+   "title": "Kulothunga III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kulothunga_III",
+   "unverified": true
+  }
+ ]
+}

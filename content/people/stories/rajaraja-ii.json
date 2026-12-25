@@ -1,0 +1,85 @@
+{
+ "id": "rajaraja-ii",
+ "name": "Rajaraja II",
+ "names": {
+  "hi": "राजराज द्वितीय",
+  "kn": "ರಾಜರಾಜ II",
+  "ta": "இரண்டாம் ராஜராஜன்",
+  "te": "రెండవ రాజరాజు",
+  "ml": "രണ്ടാം രാജരാജൻ"
+ },
+ "tagline": "Chola king of the twelfth century who built the finely carved Airavateshvara temple at Darasuram",
+ "life": "died c. 1173",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "gangaikonda",
+  "thanjavur"
+ ],
+ "summary": "Rajaraja II ruled the Chola kingdom in a mostly quiet age, from about 1146, first beside his father Kulottunga II, until about 1173. He is remembered above all for the Airavateshvara temple at Darasuram near Kumbakonam, which he called Rajarajeshvaram and which is now a World Heritage monument. Tamil poetry flourished at his court. Late in his reign the Cholas were drawn into a war over the Pandya throne in Madurai, in which Sri Lanka took the other side.",
+ "story": [
+  {
+   "heading": "Heir of a long peace",
+   "when": "c. 1146–1163",
+   "text": [
+    "He was the son of Kulottunga II, and his records count his reign from about 1146, when he became co-ruler; he ruled alone from about 1150. The empire built by [[person:rajaraja-i|Rajaraja I]] and [[person:kulottunga-i|Kulottunga I]] still held the Tamil country, but Lanka had been lost long before, the hold on distant Vengi had loosened, and local lords were growing stronger.",
+    "The poet Ottakkuttar, who had served his grandfather Vikrama Chola and his father, wrote poems in his honour, among them an ula, a poem describing the king's procession through the streets."
+   ]
+  },
+  {
+   "heading": "The temple at Darasuram",
+   "when": "c. 1146–1173",
+   "text": [
+    "The temple at Rajarajapuram, now Darasuram, is smaller than the great temples of Thanjavur and Gangaikonda Cholapuram but is covered with fine carving. One hall is made in the form of a chariot drawn by horses, with stone wheels, and panels show the lives of the Shaiva saints. In 2004 UNESCO added it, with Gangaikonda Cholapuram, to the listing of the [[event:brihadishvara-temple|great temple of Thanjavur]] as the Great Living Chola Temples."
+   ]
+  },
+  {
+   "heading": "War over Madurai",
+   "when": "c. 1169–1173",
+   "text": [
+    "Around 1169 two princes fought for the Pandya throne. [[person:parakramabahu-i|Parakramabahu I]] of Sri Lanka sent an army to support one, and the [[dynasty:cholas|Cholas]] backed the other. The Sri Lankan chronicle tells of Lankan victories and Chola inscriptions claim the Lankan army was destroyed; the war went on into the next reign. Rajaraja II had no son to follow him, and Rajadhiraja II, a grandson of Vikrama Chola through his daughter, became king."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Darasuram temple, still in worship, is one of the finest examples of late Chola art."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Temple inscriptions of his reign, the Darasuram temple itself, Ottakkuttar's poems, and the Sri Lankan chronicle, the Culavamsa, for the war in Madurai."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly when he began and ended his reign, since Chola kings counted their years from the time they became co-rulers."
+  }
+ ],
+ "related": [
+  "kulottunga-iii",
+  "parakramabahu-i",
+  "rajaraja-i"
+ ],
+ "sources": [
+  {
+   "title": "S. R. Balasubrahmanyam, Later Chola Temples (1979), chapter on Rajaraja II (wisdomlib.org)",
+   "url": "https://www.wisdomlib.org/hinduism/book/later-chola-temples/d/doc212035.html",
+   "unverified": true
+  },
+  {
+   "title": "Great Living Chola Temples (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/250/",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (University of Madras, 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Rajaraja II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rajaraja_II",
+   "unverified": true
+  }
+ ]
+}

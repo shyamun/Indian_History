@@ -1,0 +1,78 @@
+{
+ "id": "anangabhima-iii",
+ "name": "Anangabhima III",
+ "names": {
+  "hi": "अनंगभीम तृतीय",
+  "kn": "ಅನಂಗಭೀಮ III",
+  "ta": "மூன்றாம் அனங்கபீமன்",
+  "te": "మూడవ అనంగభీముడు",
+  "ml": "മൂന്നാം അനംഗഭീമൻ"
+ },
+ "tagline": "Ganga king of Odisha who declared that the god Jagannath was the true king and he only his deputy",
+ "life": "1211–1238",
+ "regions": [
+  "east",
+  "deccan"
+ ],
+ "places": [
+  "cuttack",
+  "puri"
+ ],
+ "summary": "Anangabhima III ruled Odisha for the [[dynasty:eastern-gangas|Eastern Ganga]] family from 1211 to 1238, years when the Turkish governors of Bengal were pressing on its northern border. Around 1230 he declared that the kingdom belonged to the god Jagannath of Puri and that he himself was only the god's deputy. Later kings of Odisha kept that idea for centuries. Little else about him is known in detail.",
+ "story": [
+  {
+   "heading": "A border under pressure",
+   "when": "1211–1238",
+   "text": [
+    "He came to the throne in 1211, the year [[person:iltutmish|Iltutmish]] became sultan in Delhi. Bengal had been taken a few years earlier by Turkish commanders, and its governors raided the lands to the south. The Persian historian [[person:minhaj-us-siraj|Minhaj-us-Siraj]] says that the Bengal governor Iwaz Khalji took tribute from Jajnagar, as he called Odisha. An inscription of Anangabhima's Brahmin minister Vishnu, on the other hand, boasts that Vishnu beat the 'Yavanas', the Muslim armies, in battle. Both sides wrote to praise their own men, and neither tells us the whole story.",
+    "His grants name his capital Abhinava Varanasi Kataka, 'the new Varanasi', which historians identify with Cuttack."
+   ]
+  },
+  {
+   "heading": "The god as king",
+   "when": "c. 1230",
+   "text": [
+    "In copper-plate grants of around 1230 Anangabhima called himself the rauta, the deputy or servant, of Purushottama, as Jagannath was then called. The kingdom, he said, was the god's. Historians such as Hermann Kulke see in this a clever way to hold together a young kingdom of many peoples, Odia, Telugu and tribal, around one shrine that all of them honoured. The Gajapati kings who came after the Gangas kept the idea, and at the yearly car festival the king of Puri still sweeps the road before the god."
+   ]
+  }
+ ],
+ "legacy": [
+  "His dedication of the kingdom to Jagannath shaped the kingship of Odisha until the end of its independent kings, and the ritual of the king as the god's servant lives on at Puri."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A few copper-plate grants of about 1230, the inscription of his minister Vishnu, and short notices in Minhaj-us-Siraj's Persian history. The record is thin."
+  },
+  {
+   "label": "tradition",
+   "text": "The Madala Panji, the chronicle of the Puri temple, which credits him with building the Jagannath temple."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he built or only completed the temple begun under Anantavarman Chodaganga, and how far his wars with Bengal went in his favour."
+  }
+ ],
+ "related": [
+  "anantavarman-chodaganga",
+  "narasimha-i-of-odisha",
+  "iltutmish"
+ ],
+ "sources": [
+  {
+   "title": "Eastern Ganga dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Anncharlott Eschmann, Hermann Kulke and Gaya Charan Tripathi (editors), The Cult of Jagannath and the Regional Tradition of Orissa (Manohar, 1978)",
+   "url": "https://openlibrary.org/search?q=The+Cult+of+Jagannath+and+the+Regional+Tradition+of+Orissa",
+   "unverified": true
+  },
+  {
+   "title": "Hermann Kulke, Kings and Cults: State Formation and Legitimation in India and Southeast Asia (Manohar, 1993)",
+   "url": "https://openlibrary.org/search?q=Kings+and+Cults+Kulke",
+   "unverified": true
+  }
+ ]
+}

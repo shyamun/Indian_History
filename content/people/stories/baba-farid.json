@@ -1,0 +1,91 @@
+{
+ "id": "baba-farid",
+ "name": "Baba Farid",
+ "names": {
+  "hi": "बाबा फ़रीद",
+  "kn": "ಬಾಬಾ ಫರೀದ್",
+  "ta": "பாபா ஃபரீத்",
+  "te": "బాబా ఫరీద్",
+  "ml": "ബാബാ ഫരീദ്"
+ },
+ "tagline": "Chishti Sufi master of Ajodhan (Pakpattan) in the Punjab, teacher of Nizamuddin Auliya and the first poet of Punjabi whose verses survive",
+ "life": "c. 1173–1266",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "multan",
+  "delhi"
+ ],
+ "summary": "Fariduddin Masud, known as Baba Farid or Ganjshakar, 'treasure of sugar', was a Sufi of the Chishti order who lived most of his life at Ajodhan, today's Pakpattan in Pakistani Punjab. He was a disciple of Qutbuddin Bakhtiyar Kaki of Delhi and became his successor. His hospice drew seekers from far away, among them Nizamuddin Auliya, who carried the order to Delhi. Verses in Punjabi under his name were later placed in the Sikh scripture, and they are the oldest Punjabi poetry we have.",
+ "story": [
+  {
+   "heading": "Multan and Delhi",
+   "when": "c. 1173–1235",
+   "text": [
+    "Accounts agree that he was born in Kothewal, a village near Multan, though they give different years, from about 1173 to 1188. His family is said to have come from Afghanistan and settled near Multan some decades earlier. He studied in Multan, then a centre of Muslim learning, and there met Qutbuddin Bakhtiyar Kaki, a disciple of [[person:muin-ud-din-chishti|Muin-ud-din Chishti]] of Ajmer.",
+    "Later writers say he followed Kaki to Delhi, studied further and became his pupil for life. Tradition tells of long fasts and hard penances in these years, and of how he came by the name Ganjshakar; the stories differ and are best read as legend."
+   ]
+  },
+  {
+   "heading": "The hospice at Ajodhan",
+   "when": "c. 1235–1266",
+   "text": [
+    "After Kaki died in 1235, Farid became the head of his line. He did not stay in the capital. He moved first to Hansi and then to Ajodhan, a small town on a crossing of the Sutlej, on the road between Multan and Delhi. Its name was later changed to Pakpattan, 'the pure ferry'.",
+    "His hospice, the jamaat khana, was open to all comers. Food was shared, and he kept away from the court. The best record of his life comes from his pupil [[person:nizamuddin-auliya|Nizamuddin Auliya]], who lived with him at Ajodhan and whose talks, written down in Delhi as the Fawaid al-Fuad, are full of memories of the master. In them Farid is gentle, poor and strict with himself. He died at Ajodhan in about 1266, and his tomb became a shrine."
+   ]
+  },
+  {
+   "heading": "Verses in Punjabi",
+   "when": "1500s–1604",
+   "text": [
+    "Farid is said to have spoken to ordinary people in their own tongue. Sikh tradition says that [[person:guru-nanak|Guru Nanak]] received his verses from a later head of the Pakpattan shrine. In 1604 [[person:guru-arjan|Guru Arjan]] placed four hymns and more than a hundred couplets, or shaloks, under the name of Sheikh Farid in the Sikh scripture. They speak of the shortness of life, the body turning to dust and the need for humility."
+   ]
+  }
+ ],
+ "legacy": [
+  "His shrine at Pakpattan, with its Gate of Paradise opened at the yearly urs, still draws great crowds. Punjabis on both sides of the border count him as the first poet of their language, and his couplets are recited daily in gurdwaras."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The talks of his pupil Nizamuddin Auliya, recorded in the Fawaid al-Fuad, and later Chishti biographies such as the Siyar al-Auliya. Nothing written by Farid himself survives in his own hand."
+  },
+  {
+   "label": "tradition",
+   "text": "His birth year, his penances, the origin of the name Ganjshakar, and the story of how his verses reached the Sikh Gurus come from later saints' lives and from Sikh tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Some scholars have argued that the Punjabi verses in the Sikh scripture were written by a later successor at Pakpattan, Sheikh Ibrahim, sometimes called Farid the Second; most now credit them to Farid himself."
+  }
+ ],
+ "related": [
+  "nizamuddin-auliya",
+  "muin-ud-din-chishti",
+  "guru-arjan"
+ ],
+ "sources": [
+  {
+   "title": "Baba Farid (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Baba_Farid",
+   "unverified": true
+  },
+  {
+   "title": "Hazrat Baba Fariduddin Masud Gunj Shakar, Pakpattan (Auqaf and Religious Affairs Department, Government of Punjab, Pakistan)",
+   "url": "https://auqaf.punjab.gov.pk/node/106",
+   "unverified": true
+  },
+  {
+   "title": "Meet the mystic poets from subcontinental history: Baba Farid (Scroll.in)",
+   "url": "https://scroll.in/article/1008468/meet-the-mystic-poets-from-subcontinental-history-baba-farid-the-sufi-face-of-islam",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nizami, The Life and Times of Shaikh Farid-ud-Din Ganj-i-Shakar (1955)",
+   "url": "https://openlibrary.org/search?q=Life+and+Times+of+Shaikh+Farid-ud-din+Ganj-i-Shakar+Nizami",
+   "unverified": true
+  }
+ ]
+}

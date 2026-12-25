@@ -1,0 +1,82 @@
+{
+ "id": "abdur-razzaq",
+ "name": "Abdur Razzaq",
+ "names": {
+  "hi": "अब्दुर रज़्ज़ाक़",
+  "kn": "ಅಬ್ದುರ್ ರಜಾಕ್",
+  "ta": "அப்துர் ரசாக்",
+  "te": "అబ్దుర్ రజాక్",
+  "ml": "അബ്ദുർ റസാഖ്"
+ },
+ "tagline": "Timurid scholar from Herat who went as envoy to Calicut and Vijayanagara in 1442–1444 and wrote the best Persian account of the south",
+ "life": "1413–1482",
+ "regions": [
+  "iran",
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "calicut",
+  "hampi"
+ ],
+ "summary": "Abdur Razzaq Samarqandi was a scholar and official at the court of Timur's son Shah Rukh in Herat. In 1442 he was sent by sea as an envoy to the Zamorin of Calicut, and in 1443 he went on to Vijayanagara at the invitation of its king, Devaraya II. His account, part of a long Persian history, is one of the best pictures of the south in the fifteenth century.",
+ "story": [
+  {
+   "heading": "A scholar of Herat",
+   "when": "1413–1442",
+   "text": [
+    "He was born in Herat in November 1413. His father was a qazi, a judge, and an imam at the court of Shah Rukh, the son of [[person:timur|Timur]], and Abdur Razzaq followed him into royal service. In January 1442 Shah Rukh sent him on an embassy to India, answering envoys that had come from Calicut."
+   ]
+  },
+  {
+   "heading": "Calicut",
+   "when": "1442–1443",
+   "text": [
+    "He sailed from Hormuz and reached Calicut, the great port of the Malabar coast, which was open to merchants of every land. He described its safe harbour, its trade and its ruler, the Zamorin. He did not enjoy his stay: he felt that he was not received with enough honour, and he wrote with dislike of a people whose ways were strange to him. Then a messenger came from the king of Vijayanagara, asking that the envoy be sent on to him."
+   ]
+  },
+  {
+   "heading": "The City of Victory",
+   "when": "1443",
+   "text": [
+    "He travelled by way of Mangalore and reached Vijayanagara in 1443. He wrote that he had never seen or heard of a city like it. He describes seven rings of walls, one inside the other, bazaars of jewellers, roses sold everywhere, the elephants of the king and the treasury. He watched the Mahanavami festival, and he reports how the king's brother tried to kill [[person:devaraya-ii|Devaraya II]] at a feast that year. He left late in 1443 and was home in Herat by early 1445.",
+    "In Herat he wrote a history of the Timurids, the Matla-us-Sadain wa Majma-ul-Bahrain, covering about 1304 to 1470. His Indian journey is one chapter of it. He died in Herat in 1482."
+   ]
+  }
+ ],
+ "legacy": [
+  "Historians of Vijayanagara and of Calicut still begin with him, and his account of the city sits beside those of the Venetian Niccolò de' Conti and of [[person:domingo-paes|Domingo Paes]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own account in his Persian history, written some years later, translated into English in 1857 for the Hakluyt Society."
+  },
+  {
+   "label": "debated",
+   "text": "How far his dislike of Calicut and his praise of Vijayanagara reflect what he saw, and how much they reflect the honour he was or was not shown."
+  }
+ ],
+ "related": [
+  "devaraya-ii",
+  "ibn-battuta",
+  "domingo-paes"
+ ],
+ "sources": [
+  {
+   "title": "Abd al-Razzaq Samarqandi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Abd_al-Razzaq_Samarqandi",
+   "unverified": true
+  },
+  {
+   "title": "R. H. Major (editor), India in the Fifteenth Century (Hakluyt Society, 1857), with the narrative of Abdur Razzaq",
+   "url": "https://openlibrary.org/search?q=India+in+the+Fifteenth+Century+Major+Hakluyt",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire: Vijayanagar (Swan Sonnenschein, 1900), with the accounts of Paes and Nuniz",
+   "url": "https://openlibrary.org/search?q=A+Forgotten+Empire+Vijayanagar+Sewell",
+   "unverified": true
+  }
+ ]
+}

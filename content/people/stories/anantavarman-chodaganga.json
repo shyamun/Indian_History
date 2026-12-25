@@ -1,0 +1,79 @@
+{
+ "id": "anantavarman-chodaganga",
+ "name": "Anantavarman Chodaganga",
+ "names": {
+  "hi": "अनंतवर्मन चोडगंग",
+  "kn": "ಅನಂತವರ್ಮನ್ ಚೋಡಗಂಗ",
+  "ta": "அனந்தவர்மன் சோடகங்கன்",
+  "te": "అనంతవర్మ చోడగంగ",
+  "ml": "അനന്തവർമൻ ചോഡഗംഗൻ"
+ },
+ "tagline": "Ganga king, son of a Chola princess, who ruled Odisha's coast for about seventy years and began the temple of Jagannath at Puri",
+ "life": "1078–1147",
+ "regions": [
+  "east",
+  "deccan"
+ ],
+ "places": [
+  "puri",
+  "cuttack"
+ ],
+ "summary": "Anantavarman, called Chodaganga, was the son of a Ganga king and a Chola princess. He came to the throne as a boy around 1078 and ruled for about seventy years. In that time his family grew from small kings on the border of today's Andhra and Odisha into the masters of the coast from the Godavari to the Ganga. Tradition and later inscriptions of his family credit him with beginning the great temple of Jagannath at Puri.",
+ "story": [
+  {
+   "heading": "A boy king between two worlds",
+   "when": "1078–c. 1110",
+   "text": [
+    "The Eastern Gangas had ruled for centuries from Kalinganagara, near today's Srikakulam, a small kingdom on the border of the Telugu and Odia lands. Anantavarman's father was the Ganga king Rajaraja Deva, and his mother Rajasundari was a daughter of the [[dynasty:cholas|Chola]] king Virarajendra. That is why he was called Chodaganga, 'Chola and Ganga'. He became king around 1078, when he was still very young.",
+    "Being half Chola did not keep him at peace with the Cholas. Around 1110 an army of [[person:kulottunga-i|Kulottunga I]] invaded Kalinga. The Tamil war poem Kalingattupparani celebrates that campaign and says that the king of Kalinga fled. But the Ganga kingdom survived, and soon grew."
+   ]
+  },
+  {
+   "heading": "From the Godavari to the Ganga",
+   "when": "c. 1110–1147",
+   "text": [
+    "Early in the twelfth century he took Utkala, the coastal plain of central Odisha, from the last [[dynasty:somavamshis-of-odisha|Somavamshi]] kings. His rule then reached from the Godavari in the south to the mouths of the Ganga in the north. The Ganga kings later ruled from Cuttack, on the Mahanadi; many historians think he was the one who first moved the centre of the kingdom there.",
+    "At Puri he began the temple of Jagannath that still stands, a tall curved tower over the god's shrine. He had been brought up a worshipper of Shiva, as his family had been, and turned towards Vishnu. Later Vaishnava tradition links this to a visit of the teacher [[person:ramanuja|Ramanuja]] to Puri; that is a story told by followers, not something his own records say. He died in 1147, and his sons ruled after him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned a border family into the rulers of all Odisha and made Puri, and its god, the centre of the kingdom for the next four centuries. See [[dynasty:eastern-gangas|the Gangas and Gajapatis of Odisha]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own copper-plate grants and temple inscriptions, later grants of his family that list his deeds, and the Tamil poem Kalingattupparani, written for his Chola enemy."
+  },
+  {
+   "label": "tradition",
+   "text": "The Madala Panji, the chronicle of the Puri temple, and Vaishnava stories about Ramanuja and the king's change of faith."
+  },
+  {
+   "label": "debated",
+   "text": "Who began and who finished the Jagannath temple: later inscriptions credit Chodaganga, while the Madala Panji gives the temple to Anangabhima III. When exactly the capital moved to Cuttack is also argued over."
+  }
+ ],
+ "related": [
+  "kulottunga-i",
+  "anangabhima-iii",
+  "ramanuja"
+ ],
+ "sources": [
+  {
+   "title": "Eastern Ganga dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Anncharlott Eschmann, Hermann Kulke and Gaya Charan Tripathi (editors), The Cult of Jagannath and the Regional Tradition of Orissa (Manohar, 1978)",
+   "url": "https://openlibrary.org/search?q=The+Cult+of+Jagannath+and+the+Regional+Tradition+of+Orissa",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (University of Madras, 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}
