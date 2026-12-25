@@ -1,0 +1,80 @@
+{
+ "id": "a-k-gopalan",
+ "name": "A. K. Gopalan",
+ "names": {
+  "hi": "ए. के. गोपालन",
+  "kn": "ಎ. ಕೆ. ಗೋಪಾಲನ್",
+  "ta": "ஏ. கே. கோபாலன்",
+  "te": "ఎ. కె. గోపాలన్",
+  "ml": "എ. കെ. ഗോപാലൻ"
+ },
+ "tagline": "Kerala's 'AKG', teacher turned leader of peasants and workers, who led the communists in the Lok Sabha for its first two decades",
+ "life": "1904–1977",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "guruvayur",
+  "madras"
+ ],
+ "summary": "Ayillyath Kuttiari Gopalan, known as AKG, was a schoolteacher from north Malabar who left his job for the freedom movement in 1930. He was beaten in the temple-entry satyagraha at Guruvayur, led a hunger march to Madras and spent years in jail, escaping once. After independence his challenge to his own detention became a landmark case on personal liberty. From 1952 he led the communists in the Lok Sabha, then the largest group in opposition.",
+ "story": [
+  {
+   "heading": "Teacher and satyagrahi",
+   "when": "1904–1932",
+   "text": [
+    "He was born on 1 October 1904 at Peralasseri, near Kannur in north Malabar, then part of the Madras Presidency. He studied at Thalassery and became a teacher. He joined the Congress in 1927 and worked for khadi and for the uplift of the lowest castes. In 1930 he gave up teaching for the salt satyagraha and was arrested; in prison he first met the ideas of communism. In the satyagraha of 1931–32 led by [[person:k-kelappan|K. Kelappan]] to open the Guruvayur temple to all castes, he was a volunteer at the temple gate and was badly beaten."
+   ]
+  },
+  {
+   "heading": "Marches and jails",
+   "when": "1934–1947",
+   "text": [
+    "He joined the Congress Socialist Party and, when the [[dynasty:communists|Communist Party]] took shape in Kerala in 1939, became one of its leaders, with [[person:e-m-s-namboodiripad|E. M. S. Namboodiripad]]. In 1936 he led a hunger march from Malabar to Madras. He organised peasants and workers in Malabar and was jailed many times. Arrested after the Second World War began, he escaped from Vellore jail in 1942 and stayed free until 1945. On 15 August 1947 he was in jail again, and was released a few weeks later."
+   ]
+  },
+  {
+   "heading": "In Parliament",
+   "when": "1950–1977",
+   "text": [
+    "In 1950 he was detained once more, under the new Preventive Detention Act, and went to the Supreme Court. In A. K. Gopalan v. State of Madras, six judges upheld his detention by four votes to two, reading the right to life and liberty in Article 21 narrowly, though they struck down one section of the Act. Later judgments moved away from that reading.",
+    "In 1952 he won Kannur for the Communist Party, and from 1957 he represented Kasaragod. He led the communists, the largest opposition group, in the Lok Sabha until 1969. When the party split in 1964 he joined the CPI(M). He died in Thiruvananthapuram on 22 March 1977, the week [[event:the-emergency|the Emergency]] ended."
+   ]
+  }
+ ],
+ "legacy": [
+  "His court case is still a starting point for the study of personal liberty under India's Constitution, and the CPI(M)'s headquarters in Delhi, AKG Bhavan, bears his initials."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Lok Sabha records, the Supreme Court judgment of 1950, police and jail records, and his own memoir."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he should be called the first leader of the opposition: his group was the largest in the first Lok Sabhas, but the post was formally recognised only in 1969."
+  }
+ ],
+ "related": [
+  "k-kelappan",
+  "e-m-s-namboodiripad",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "A. K. Gopalan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/A._K._Gopalan",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Gopalan, In the Cause of the People: Reminiscences (Orient Longman, 1973)",
+   "url": "https://openlibrary.org/search?q=In+the+Cause+of+the+People+Gopalan",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Gopalan v. State of Madras, Supreme Court of India, 1950 (Indian Kanoon)",
+   "url": "https://indiankanoon.org/search/?formInput=A.K.+Gopalan+vs+State+of+Madras",
+   "unverified": true
+  }
+ ]
+}

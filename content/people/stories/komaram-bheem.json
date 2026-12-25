@@ -1,0 +1,87 @@
+{
+ "id": "komaram-bheem",
+ "name": "Komaram Bheem",
+ "names": {
+  "hi": "कोमरम भीम",
+  "kn": "ಕೊಮರಂ ಭೀಮ್",
+  "ta": "கொமரம் பீம்",
+  "te": "కొమురం భీమ్",
+  "ml": "കൊമരം ഭീം"
+ },
+ "tagline": "Gond leader of the Adilabad forests who fought the Nizam's officials for land and forest and was killed at Jodeghat in 1940",
+ "life": "c. 1901–1940",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "adilabad"
+ ],
+ "summary": "Komaram Bheem was a Gond Adivasi of the Adilabad forests, in the Nizam's state of Hyderabad, who led the Gonds and Kolams of the Jodeghat hills in an armed stand for their land and forests. The Nizam's police killed him and a number of his followers at Jodeghat in September 1940. Much of his life is known only from Gond memory and later retellings, but the rising led the Nizam's government to look into the Gonds' grievances. He is today the best-known Adivasi hero of Telangana.",
+ "story": [
+  {
+   "heading": "Land and forest",
+   "when": "c. 1901–1930s",
+   "text": [
+    "He was born around 1901 at Sankepalli in the forests of what is now Kumuram Bheem Asifabad district, in the domains of the Nizam of Hyderabad. He had no schooling. In those years forest laws closed the woods the Gonds had always used, forest guards fined and beat people for cutting wood or grazing cattle, and revenue officials, moneylenders and settlers from the plains took over Gond land. Read about [[dynasty:adivasi-risings|the Adivasi risings]].",
+    "The story told in Gond villages is that his father was killed by forest officials, and that the family moved to Sardapur. There, in a quarrel over crops seized by a landholder's men, Bheem struck down an official named Siddiqui and fled. He is said to have worked on the tea gardens of Assam, where he heard of the revolt of [[person:alluri-sitarama-raju|Alluri Sitarama Raju]], before returning to the hills in the 1930s."
+   ]
+  },
+  {
+   "heading": "Jodeghat",
+   "when": "1930s–1940",
+   "text": [
+    "Back in the valley of Babejhari and Jodeghat, Bheem and his friend Kumram Kondal gathered young men from about twelve Gond and Kolam villages. They claimed the right to farm forest land that the officials had closed to them, and resisted the police with guerrilla tactics. The call later linked with him, jal, jangal, zameen, water, forest, land, is still used by Adivasi movements. Accounts say he asked for the Gonds' land rights and for the release of men held on false charges, and some say he spoke of Gond self-rule. Talks with officials of the government of [[person:mir-osman-ali-khan|Mir Osman Ali Khan]] came to nothing.",
+    "In September 1940 the Nizam's armed police, guided by an informer, surrounded the rebels at Jodeghat. Bheem was killed with about fourteen or fifteen of his companions; accounts give 1 or 10 September as the day. Kondal escaped."
+   ]
+  },
+  {
+   "heading": "After Jodeghat",
+   "when": "1940s",
+   "text": [
+    "The rising worried the Nizam's government. It sent the anthropologist Christoph von Fürer-Haimendorf to study the Gonds. His reports showed how they had been pushed off their land, and, by one account, led the government to grant titles to land to some thirty thousand Adivasi families. Read about [[dynasty:nawabs-and-nizams|the Nawabs and Nizams]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Gonds remember him each year at Jodeghat, and in 2016 a new district of Telangana was named after him. The film RRR of 2022 made him famous across India, in a fictional story that has little to do with his real life."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Nizam's government's response, above all Fürer-Haimendorf's reports and books on the Gonds of Adilabad from the 1940s, and later newspaper and government accounts."
+  },
+  {
+   "label": "tradition",
+   "text": "Almost everything about his early life, his father's death, the killing of Siddiqui, his years in Assam and his demands comes from Gond oral tradition and later retellings, and the details vary."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he sought a Gond kingdom of his own or only land and forest rights, and the exact date of his death."
+  }
+ ],
+ "related": [
+  "alluri-sitarama-raju",
+  "birsa-munda",
+  "laxman-naik"
+ ],
+ "sources": [
+  {
+   "title": "Rewind: Tribals' fight to hold ground (Telangana Today)",
+   "url": "https://telanganatoday.com/rewind-tribals-fight-to-hold-ground"
+  },
+  {
+   "title": "Kumram Kondal, the companion of Kumram Bheem (Telangana Today)",
+   "url": "https://telanganatoday.com/kumram-kondal-the-companion-of-kumram-bheem"
+  },
+  {
+   "title": "Christoph von Fürer-Haimendorf, The Raj Gonds of Adilabad (Macmillan, 1948)",
+   "url": "https://openlibrary.org/search?q=The+Raj+Gonds+of+Adilabad",
+   "unverified": true
+  },
+  {
+   "title": "Komaram Bheem (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Komaram_Bheem",
+   "unverified": true
+  }
+ ]
+}

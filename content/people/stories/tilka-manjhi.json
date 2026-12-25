@@ -1,0 +1,75 @@
+{
+ "id": "tilka-manjhi",
+ "name": "Tilka Manjhi",
+ "names": {
+  "hi": "तिलका माँझी",
+  "kn": "ತಿಲ್ಕಾ ಮಾಂಝಿ",
+  "ta": "தில்கா மாஞ்சி",
+  "te": "తిల్కా మాంఝీ",
+  "ml": "തിൽക്ക മാഞ്ചി"
+ },
+ "tagline": "Remembered as the first Adivasi hero to fight the Company, in the Rajmahal hills, by tradition hanged at Bhagalpur in 1785",
+ "life": "died 1785, by tradition",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "bhognadih"
+ ],
+ "summary": "Tilka Manjhi is remembered as the first Adivasi to take up arms against the East India Company, in the Rajmahal hills and around Bhagalpur in the 1770s and 1780s. Tradition says he shot the Company's collector, Augustus Cleveland, with an arrow, and was dragged to Bhagalpur and hanged in 1785. Almost all of this comes from memory and later writing, not from records of the time, and even whether he was a Paharia or a Santhal is uncertain.",
+ "story": [
+  {
+   "heading": "The hills and the Company",
+   "when": "1770s–1780s",
+   "text": [
+    "After the Company took Bengal and Bihar, it pushed into the Rajmahal hills, home of the Paharia people. The famine of 1770 and the Company's revenue demands brought years of raids and reprisals. In the early 1780s Augustus Cleveland, the collector of Bhagalpur, tried a softer way: he paid pensions to hill chiefs, gave them a council of their own and raised a corps of hill archers. Records show that Cleveland died in 1784, on a voyage he had begun for his health."
+   ]
+  },
+  {
+   "heading": "The remembered rebel",
+   "when": "died 1785",
+   "text": [
+    "Tilka Manjhi's story belongs to this time. Tradition says he was born at Tilakpur near Sultanganj, that he led attacks on the Company from the hills, and that his arrow wounded Cleveland, who died of it. It says he was betrayed, captured in January 1785, dragged behind horses to Bhagalpur and hanged there. Some writers say he appears in Company papers under the name Jabra Paharia; others say the papers do not name him at all. The Santhals now claim him as one of their own, while many historians think he was a Paharia."
+   ]
+  }
+ ],
+ "legacy": [
+  "In 1991 Bihar named Bhagalpur's university after him, and a memorial stands where he is said to have been hanged. He heads the line of Adivasi fighters that runs through the [[dynasty:adivasi-risings|Adivasi risings]] to [[person:sidhu-and-kanhu-murmu|Sidhu and Kanhu]] and [[person:birsa-munda|Birsa Munda]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company records of the Rajmahal hills, of Cleveland's policy and of his death in 1784. They do not clearly describe Tilka Manjhi himself."
+  },
+  {
+   "label": "tradition",
+   "text": "His birth, his arrow, his capture and his hanging at Bhagalpur come from oral memory, later local histories and popular books."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was a Paharia or a Santhal, whether he is the 'Jabra Paharia' of the records, and whether he had any part in Cleveland's death."
+  }
+ ],
+ "related": [
+  "sidhu-and-kanhu-murmu",
+  "birsa-munda",
+  "jaipal-singh-munda"
+ ],
+ "sources": [
+  {
+   "title": "Tilka Manjhi: A Tribal Hero Our History Books Forgot (LiveHistory India)",
+   "url": "https://www.livehistoryindia.com/story/people/tilka-manjhi",
+   "unverified": true
+  },
+  {
+   "title": "Tuhin A. Sinha and Ambalika, The Great Tribal Warriors of Bharat (Rupa), excerpt in ThePrint, 2022",
+   "url": "https://theprint.in/pageturner/excerpt/how-santhal-chief-tilka-manjhi-gave-british-chilmil-saheb-a-run-for-his-money/1068403",
+   "unverified": true
+  },
+  {
+   "title": "Tilka Majhi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tilka_Majhi",
+   "unverified": true
+  }
+ ]
+}

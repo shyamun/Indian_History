@@ -1,0 +1,84 @@
+{
+ "id": "alluri-sitarama-raju",
+ "name": "Alluri Sitarama Raju",
+ "names": {
+  "hi": "अल्लूरी सीताराम राजू",
+  "kn": "ಅಲ್ಲೂರಿ ಸೀತಾರಾಮ ರಾಜು",
+  "ta": "அல்லூரி சீதாராம ராஜு",
+  "te": "అల్లూరి సీతారామరాజు",
+  "ml": "അല്ലൂരി സീതാരാമരാജു"
+ },
+ "tagline": "Young ascetic from the Andhra plains who led the hill peoples of the Godavari forests in the Rampa rising of 1922–24",
+ "life": "1897–1924",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "rampa",
+  "rajahmundry"
+ ],
+ "summary": "Alluri Sitarama Raju grew up in the Godavari delta, took up the life of a wandering holy man and settled among the Adivasi peoples of the hills above it. In August 1922 he led them in revolt against forest laws, forced labour and harsh officials, beginning with raids on police stations for guns. For nearly two years his small band held off far larger forces in the hills. He was captured and shot dead on 7 May 1924, and is honoured in Andhra Pradesh as Manyam Veerudu, the hero of the forests.",
+ "story": [
+  {
+   "heading": "From the plains to the hills",
+   "when": "1897–1922",
+   "text": [
+    "His birth date and place are disputed: most accounts give 4 July 1897, some 1898, and villages near Bhimavaram and near Bheemunipatnam both claim him. His father, Venkata Rama Raju, was a photographer who settled in Rajahmundry and died while the boy was still at school, and his studies were broken off. He travelled widely in India as a young man, then lived as an ascetic in the hill country of the Visakhapatnam and Godavari agencies.",
+    "The hill peoples there, Koyas and Konda Doras among them, had long cleared patches of forest for crops. The Madras forest rules now limited that, made them carry loads and build roads for officials, and left them at the mercy of contractors. Raju gained a name as a healer and holy man, and many came to him."
+   ]
+  },
+  {
+   "heading": "The Rampa rising",
+   "when": "1922–1924",
+   "text": [
+    "On 22 August 1922 some three hundred men under Raju raided the police station at Chintapalli and carried off its guns. Raids on Krishnadevipeta and Rajavommangi followed. Reports say he sometimes warned the police of the day of an attack. In September 1922 two British officers, Scott and Heiter, were killed in a clash. His chief lieutenants were the brothers Gam Gantam Dora and Gam Mallu Dora.",
+    "The rising came months after [[person:mahatma-gandhi|Gandhi]] had called off the Non-Cooperation Movement, and Raju chose arms. The government offered a reward of ten thousand rupees for him and sent the Malabar Special Police and the Assam Rifles into the hills. In April 1924 T. G. Rutherford was made commissioner of the agency; reports of the time and later accounts say his men used torture on villagers to find the rebels."
+   ]
+  },
+  {
+   "heading": "Death",
+   "when": "7 May 1924",
+   "text": [
+    "On 7 May 1924 Raju was taken near Koyyuru and shot dead without trial. Officials said he had been killed while trying to escape; his followers and later Indian accounts call it an execution, and some say he gave himself up to end the suffering of the villages. He was about twenty-seven. His lieutenants were killed or captured soon after, and the rising ended."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is one of Andhra's best-loved heroes, in songs, plays and films. In 2022 a district of Andhra Pradesh was named after him, and on his 125th birth anniversary [[person:narendra-modi|Narendra Modi]] unveiled a large bronze statue of him at Bhimavaram. Read on in [[dynasty:adivasi-risings|the Adivasi risings]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Madras government reports and police records of the rising, newspapers of 1922–24, and debates in the legislature."
+  },
+  {
+   "label": "tradition",
+   "text": "Telugu songs, ballads and later biographies, which add much about his early life and his powers as a holy man."
+  },
+  {
+   "label": "debated",
+   "text": "His birth date and place, and how he died: shot while escaping, as officials said, killed after capture, or after giving himself up."
+  }
+ ],
+ "related": [
+  "birsa-munda",
+  "komaram-bheem",
+  "rani-gaidinliu"
+ ],
+ "sources": [
+  {
+   "title": "Alluri Sitarama Raju (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju",
+   "unverified": true
+  },
+  {
+   "title": "Manyam Veerudu rattled British with primitive arms (The Hans India)",
+   "url": "https://www.thehansindia.com/andhra-pradesh/manyam-veerudu-rattled-british-with-primitive-arms-751912"
+  },
+  {
+   "title": "David Arnold, 'Rebellious Hillmen: The Gudem-Rampa Risings, 1839–1924', in Subaltern Studies I (Oxford University Press, 1982)",
+   "url": "https://openlibrary.org/search?q=Subaltern+Studies+I+Guha",
+   "unverified": true
+  }
+ ]
+}

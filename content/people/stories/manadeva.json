@@ -1,0 +1,82 @@
+{
+ "id": "manadeva",
+ "name": "Manadeva",
+ "names": {
+  "hi": "मानदेव",
+  "kn": "ಮಾನದೇವ",
+  "ta": "மானதேவன்",
+  "te": "మానదేవుడు",
+  "ml": "മാനദേവൻ"
+ },
+ "tagline": "Licchavi king of the Kathmandu valley whose pillar inscription of 464 is the oldest dated record of Nepal",
+ "life": "ruled c. 464–505",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Manadeva was a king of the Licchavis, the family that ruled the Kathmandu valley from about the fifth century. A Sanskrit inscription he set up on a pillar at Changu Narayan, dated to 464, is the earliest dated record found in Nepal, which is why the app calls him the first dated king. It tells how he consoled his widowed mother and then led his army east and west. Later inscriptions name a royal palace after him, but beyond that little is known of his long reign.",
+ "story": [
+  {
+   "heading": "The pillar at Changu Narayan",
+   "when": "464",
+   "text": [
+    "The Licchavis of Nepal said that their family came from the old Licchavi clan of Vaishali in north Bihar, the same clan whose princess [[person:kumaradevi|Kumaradevi]] married into the Gupta family. About a century before Manadeva, the Allahabad pillar of [[person:samudragupta|Samudragupta]] already listed Nepala among [[event:samudragupta-campaigns|the frontier lands that paid him tribute]].",
+    "Manadeva's own record stands on a stone pillar in front of the temple of Vishnu at Changu Narayan, on a hill at the eastern edge of the valley. It is written in Sanskrit verse, and its date, year 386, is usually read in the Shaka era as 464 CE. It says that his father, King Dharmadeva, had died, and that his mother, Queen Rajyavati, wished to follow her husband in death. Her son persuaded her to live. The inscription then tells how the young king marched east and brought rebellious chiefs back under his rule, and then went west across the Gandaki river."
+   ]
+  },
+  {
+   "heading": "A king known from stone",
+   "when": "c. 464–505",
+   "text": [
+    "Other short inscriptions bearing his name or dated in his reign have been found in the valley, the latest from about 505. Later Licchavi kings issued their orders from a palace called Managriha, the 'house of Mana', which is taken to be named after him. Copper coins marked 'Mananka' are often linked with him too, though some scholars think they were struck later. Chronicles written centuries afterwards place him in their lists of [[dynasty:kings-of-nepal|the kings of Nepal]], but add little that can be checked.",
+    "His time marks the start of written history in the valley. From then on the Licchavis and their ministers, among them [[person:amshuvarman|Amshuvarman]], left a steady line of inscriptions on stone."
+   ]
+  }
+ ],
+ "legacy": [
+  "The pillar at Changu Narayan, now part of the Kathmandu Valley World Heritage site, still carries his inscription, and Nepali historians count the beginning of the country's recorded history from it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Changu Narayan pillar inscription of 464 and a handful of other Licchavi inscriptions, read and published by scholars such as Raniero Gnoli and Dhanavajra Vajracharya. The record is thin: almost all we know comes from a few carved lines."
+  },
+  {
+   "label": "debated",
+   "text": "How the date should be converted, whether the 'Mananka' coins are his, and how far his campaigns really reached."
+  },
+  {
+   "label": "tradition",
+   "text": "The family's descent from the Licchavis of Vaishali, and the later chronicle lists of kings."
+  }
+ ],
+ "related": [
+  "amshuvarman",
+  "samudragupta",
+  "kumaradevi"
+ ],
+ "sources": [
+  {
+   "title": "Mānadeva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M%C4%81nadeva",
+   "unverified": true
+  },
+  {
+   "title": "Raniero Gnoli, Nepalese Inscriptions in Gupta Characters (IsMEO, Rome, 1956)",
+   "url": "https://openlibrary.org/search?q=Nepalese+Inscriptions+in+Gupta+Characters",
+   "unverified": true
+  },
+  {
+   "title": "Mary Shepherd Slusser, Nepal Mandala: A Cultural Study of the Kathmandu Valley (Princeton, 1982)",
+   "url": "https://openlibrary.org/search?q=Nepal+Mandala+Slusser",
+   "unverified": true
+  },
+  {
+   "title": "Kathmandu Valley (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/121/",
+   "unverified": true
+  }
+ ]
+}

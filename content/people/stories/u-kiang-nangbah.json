@@ -1,0 +1,70 @@
+{
+ "id": "u-kiang-nangbah",
+ "name": "U Kiang Nangbah",
+ "names": {
+  "hi": "यू कियांग नांगबाह",
+  "kn": "ಉ ಕಿಯಾಂಗ್ ನಾಂಗ್‌ಬಾ",
+  "ta": "உ கியாங் நங்பா",
+  "te": "ఉ కియాంగ్ నాంగ్‌బా",
+  "ml": "യു കിയാങ് നാങ്ബാ"
+ },
+ "tagline": "Young Pnar man of Jowai who led the Jaintia rising of 1860–62 and was hanged in public at Jowai market",
+ "life": "died 1862",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "jowai"
+ ],
+ "summary": "U Kiang Nangbah was a young Pnar man of Jowai, in the Jaintia Hills of today's Meghalaya. When the British imposed a house tax and stopped the Pnar's religious festivals, the people rose in 1860, and he became their leader. For about two years they fought British troops in the hills. He was betrayed, captured while wounded and hanged in public at Jowai on 30 December 1862.",
+ "story": [
+  {
+   "heading": "Taxes and festivals",
+   "when": "1835–1860",
+   "text": [
+    "The Jaintia kingdom came under the East India Company in 1835, a few years after the Company's war with Burma ended at [[event:treaty-of-yandabo|Yandabo]]. Its hill country was home to the Pnar people, whose villages were grouped under chiefs called dolloi. Around 1860 the British imposed a house tax, which the Pnar saw as an outsider's claim on land held by the community, and then an income tax. They also stopped religious festivals; at the village of Ialong soldiers seized the swords and shields of men dancing at a festival, which the people took as a grave insult."
+   ]
+  },
+  {
+   "heading": "The rising",
+   "when": "1860–1862",
+   "text": [
+    "The chiefs met at the weekly market of Iawmusiang in Jowai. Pnar tradition says that, after seeking divine guidance, they chose Kiang Nangbah, a young man with no experience of war, to lead them. With swords, shields, bows and arrows and a few old guns, the Pnar fought a guerrilla war, and the British needed many more troops and about two years to put it down.",
+    "Kiang Nangbah was wounded and hid in a cave at Mynser. Two men told the British where he was, and he was captured on 27 December 1862. Three days later, on 30 December, he was hanged in public at Iawmusiang market, as a warning to others. Tradition says that on the scaffold he told the crowd that if his face turned east after his death, his people would one day be free, and that it did."
+   ]
+  }
+ ],
+ "legacy": [
+  "Meghalaya keeps 30 December as a public holiday in his memory, and a government college in Jowai bears his name. Read on in [[dynasty:adivasi-risings|the Adivasi risings]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military and official reports of the Jaintia rising, which record the fighting and the date of his execution."
+  },
+  {
+   "label": "tradition",
+   "text": "Pnar oral tradition, which tells how he was chosen, how he was betrayed and what he said on the scaffold."
+  },
+  {
+   "label": "debated",
+   "text": "Little is known of his life before the rising. Writers also differ on whether to see the rising as part of India's freedom struggle or as the Pnar's own fight for their land and faith."
+  }
+ ],
+ "related": [
+  "rani-gaidinliu",
+  "haipou-jadonang",
+  "sidhu-and-kanhu-murmu"
+ ],
+ "sources": [
+  {
+   "title": "U Kiang Nangbah's 150th death anniversary (The Shillong Times, 15 October 2012)",
+   "url": "https://theshillongtimes.com/2012/10/15/u-kiang-nangbahs-150th-death-anniversary"
+  },
+  {
+   "title": "U Kiang Nangbah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/U_Kiang_Nangbah",
+   "unverified": true
+  }
+ ]
+}

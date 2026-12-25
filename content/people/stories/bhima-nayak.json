@@ -1,0 +1,74 @@
+{
+ "id": "bhima-nayak",
+ "name": "Bhima Nayak",
+ "names": {
+  "hi": "भीमा नायक",
+  "kn": "ಭೀಮಾ ನಾಯಕ್",
+  "ta": "பீமா நாயக்",
+  "te": "భీమా నాయక్",
+  "ml": "ഭീമ നായക്"
+ },
+ "tagline": "Bhil leader of the Narmada hills in Nimar who fought the British in and after 1857 and died a convict in the Andaman Islands",
+ "life": "died 1876",
+ "regions": [
+  "central",
+  "west"
+ ],
+ "places": [
+  "khandwa"
+ ],
+ "summary": "Bhima Nayak was a leader of the Bhils of Nimar, in the hills along the Narmada around Barwani in today's Madhya Pradesh. During and after the [[event:revolt-of-1857|revolt of 1857]] he led the Bhils against British rule and against the moneylenders and officials who were taking their land and forests. For some years he fought from the hills with a price on his head. He was finally captured and transported to the Andaman Islands, where, by most accounts, he died in 1876.",
+ "story": [
+  {
+   "heading": "The revolt in Nimar",
+   "when": "1857–1858",
+   "text": [
+    "His home is remembered as Dhaba Bawdi, in today's Barwani district. In 1857 he gathered Bhils and other hill peoples of the area into a force against the British. Accounts say his men watched the Bombay–Agra road, which ran through Bhil country, and harassed British troops moving along it. When [[person:tatya-tope|Tatya Tope]]'s army came south to the Narmada in late 1858, Bhima Nayak is said to have helped it cross the river into Nimar."
+   ]
+  },
+  {
+   "heading": "Capture and exile",
+   "when": "1858–1876",
+   "text": [
+    "He went on fighting after Tatya Tope's defeat, raiding British camps and posts, and Bhil memory calls him the Robin Hood of Nimar. In the end he was betrayed and captured; accounts differ on the year. He was sentenced to transportation for life and sent to the penal settlement at Port Blair, where, by most accounts, he died on 29 December 1876."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Bhils remember him, with [[person:tantia-bhil|Tantia Bhil]] who rose in the same country a generation later, as a hero of their resistance. Madhya Pradesh has named a government scheme after him, and in January 2017 its chief minister opened a memorial to him at Dhaba Bawdi. Read on in [[dynasty:adivasi-risings|the Adivasi risings]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A few British military and judicial records from the years after 1857. The written record of his life is thin."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of what is told of him, including his link with Tatya Tope and his betrayal, comes from Bhil memory and later local writing."
+  },
+  {
+   "label": "debated",
+   "text": "The year of his capture and some details of his death are uncertain, and accounts differ."
+  }
+ ],
+ "related": [
+  "tatya-tope",
+  "tantia-bhil",
+  "shankar-shah-raghunath-shah"
+ ],
+ "sources": [
+  {
+   "title": "Bhima Nayak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhima_Nayak",
+   "unverified": true
+  },
+  {
+   "title": "CM Chouhan dedicates martyr Bhima Nayak Memorial (The Hitavada, 22 January 2017)",
+   "url": "https://www.thehitavada.com/Encyc/2017/1/22/CM-Chouhan-dedicates-martyr-Bhima-Nayak-Memorial.html"
+  },
+  {
+   "title": "Bhima Nayak (IAS Toppers)",
+   "url": "https://iastoppers.in/?p=127445"
+  }
+ ]
+}

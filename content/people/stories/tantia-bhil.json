@@ -1,0 +1,78 @@
+{
+ "id": "tantia-bhil",
+ "name": "Tantia Bhil",
+ "names": {
+  "hi": "टंट्या भील",
+  "kn": "ತಾಂತಿಯಾ ಭಿಲ್",
+  "ta": "தாந்தியா பில்",
+  "te": "తాంత్యా భీల్",
+  "ml": "താന്ത്യാ ഭീൽ"
+ },
+ "tagline": "Bhil outlaw of Nimar who raided moneylenders and treasuries for over ten years and was hanged at Jabalpur in 1889; to villagers, 'Tantia Mama'",
+ "life": "1842–1889",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "khandwa",
+  "jabalpur",
+  "indore"
+ ],
+ "summary": "Tantia was a Bhil of the Nimar country near Khandwa, in today's Madhya Pradesh. After losing his land and going to jail on charges he said were false, he escaped and for more than ten years led a band in the Satpura and Vindhya hills, robbing moneylenders, landlords and government treasuries and, people said, sharing the loot with the poor. The police of several provinces and princely states hunted him until he was caught in 1889 and hanged at Jabalpur. Villagers called him Tantia Mama, uncle Tantia.",
+ "story": [
+  {
+   "heading": "A Bhil of Nimar",
+   "when": "c. 1842–1878",
+   "text": [
+    "He was born around 1842. Madhya Pradesh honours the village of Baroda Ahir, in the Pandhana area of Khandwa district, as his birthplace. In his lifetime the Bhils of Nimar were losing land to moneylenders and to new revenue rules, and many were treated by the police as criminals. When Tantia was a boy, in the years after 1857, [[person:bhima-nayak|Bhima Nayak]] had led the Bhils of the same country against British rule. Accounts of Tantia's life say he lost his family's land, was jailed on charges that he said were false, and broke out of jail."
+   ]
+  },
+  {
+   "heading": "In the hills",
+   "when": "c. 1878–1889",
+   "text": [
+    "From about 1878 he lived as an outlaw in the forests between the Narmada and the Tapti. His band robbed moneylenders, landlords and treasuries over a wide area of the Central Provinces, the Bombay Presidency and the princely states of central India, and people told how he gave money and grain to poor villagers. The police of the Central Provinces, Bombay and the states hunted him for years without success. Newspapers of the time called him the Robin Hood of India."
+   ]
+  },
+  {
+   "heading": "Capture and death",
+   "when": "1889",
+   "text": [
+    "He was caught in 1889; Bhil tradition says through the betrayal of someone he trusted. He was tried at Jabalpur and hanged there on 4 December 1889. The Bhils mark that day as his day of sacrifice."
+   ]
+  }
+ ],
+ "legacy": [
+  "His shrine at Patalpani, near Mhow, draws many visitors. In 2021 the Madhya Pradesh government announced that Patalpani railway station and two places in Indore would be named after him. Read on in [[dynasty:adivasi-risings|the Adivasi risings]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records of the Central Provinces, and newspaper reports from 1889."
+  },
+  {
+   "label": "tradition",
+   "text": "Bhil songs and stories, which tell of his kindness to the poor, his escapes and the betrayal that led to his capture."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was a bandit, a social rebel or a freedom fighter: British records called him a dacoit, while his people and later writers remember him as a rebel against oppression."
+  }
+ ],
+ "related": [
+  "bhima-nayak",
+  "birsa-munda",
+  "tatya-tope"
+ ],
+ "sources": [
+  {
+   "title": "Tantia Bhil (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tantia_Bhil",
+   "unverified": true
+  },
+  {
+   "title": "Patalpani railway station to be named after tribal icon Tantya Bhil: MP CM (Business Standard, 23 November 2021)",
+   "url": "https://business-standard.com/article/politics/patalpani-railway-station-to-be-named-after-tribal-icon-tantya-bhil-mp-cm-121112300610_1.html"
+  }
+ ]
+}

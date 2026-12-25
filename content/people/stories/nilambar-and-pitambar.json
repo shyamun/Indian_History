@@ -1,0 +1,74 @@
+{
+ "id": "nilambar-and-pitambar",
+ "name": "Nilambar and Pitambar",
+ "names": {
+  "hi": "नीलांबर और पीतांबर",
+  "kn": "ನೀಲಾಂಬರ್ ಮತ್ತು ಪೀತಾಂಬರ್",
+  "ta": "நீலாம்பர், பீதாம்பர்",
+  "te": "నీలాంబర్, పీతాంబర్",
+  "ml": "നീലാംബറും പീതാംബറും"
+ },
+ "tagline": "Kharwar brothers who led the Adivasi peoples of Palamu against the British in 1857 and were hanged in 1859",
+ "life": "died 1859",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "ranchi"
+ ],
+ "summary": "Nilambar and Pitambar were brothers, chiefs of the Bhogta clan of the Kharwar people in Palamu, in today's Jharkhand. In the [[event:revolt-of-1857|revolt of 1857]] they raised the Kharwars and many Chero landholders against British rule and attacked the estates of landlords who stood by the British. The British retook Palamu in 1858, but the brothers fought on from the forests. They were caught in 1859 and hanged.",
+ "story": [
+  {
+   "heading": "Palamu rises",
+   "when": "1857",
+   "text": [
+    "The Bhogtas, a branch of the Kharwar people, held ancestral jagirs, lands given for service, in Palamu, and had long served the Chero rulers of the area as fighters. When the sepoys of the Ramgarh Battalion rose at Ranchi and Hazaribagh in 1857, the brothers decided to throw off British rule, and many Chero jagirdars joined them. In the same months [[person:kunwar-singh|Kunwar Singh]] was fighting the British in western Bihar.",
+    "On 21 October 1857 they gathered a force of about five hundred. They attacked Chainpur, the seat of Raghubar Dayal, a landholder who had sided with the British, and then Leslieganj, where they did great damage. A British officer, Lieutenant Graham, with only fifty men, was besieged in Raghubar Dayal's house."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "1858–1859",
+   "text": [
+    "In December 1857 Major Cotter arrived with two companies and captured Devi Baksh Rai, another leader of the rising. In January 1858 the commissioner at Ranchi, E. T. Dalton, came to Palamu himself and took the Palamu fort. The brothers withdrew into the forests and kept up a guerrilla war for months more. Accounts say they were caught through betrayal in 1859, and they were hanged, by most accounts in public at Leslieganj."
+   ]
+  }
+ ],
+ "legacy": [
+  "Jharkhand honours them as Adivasi heroes of 1857, and Nilamber-Pitamber University at Medininagar is named after them. Read on in [[dynasty:adivasi-risings|the Adivasi risings]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military and district records of the fighting in Palamu in 1857–59, which name the brothers and the officers sent against them. Even these say little about the brothers' own lives."
+  },
+  {
+   "label": "tradition",
+   "text": "Kharwar memory and later local writing, which add the story of their betrayal and the details of their deaths."
+  },
+  {
+   "label": "debated",
+   "text": "The exact date and place of their capture and execution vary between accounts."
+  }
+ ],
+ "related": [
+  "sidhu-and-kanhu-murmu",
+  "kunwar-singh",
+  "birsa-munda"
+ ],
+ "sources": [
+  {
+   "title": "History of Latehar district (District Administration, Latehar)",
+   "url": "https://latehar.nic.in/history/"
+  },
+  {
+   "title": "Palamau Uprising and Local Resistance (GKToday)",
+   "url": "https://www.gktoday.in/palamau-uprising-and-local-resistance/"
+  },
+  {
+   "title": "Nilamber and Pitamber (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nilamber_and_Pitamber",
+   "unverified": true
+  }
+ ]
+}

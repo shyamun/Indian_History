@@ -1,0 +1,79 @@
+{
+ "id": "k-b-hedgewar",
+ "name": "K. B. Hedgewar",
+ "names": {
+  "hi": "के. बी. हेडगेवार",
+  "kn": "ಕೆ. ಬಿ. ಹೆಡಗೇವಾರ್",
+  "ta": "கே. பி. ஹெட்கேவார்",
+  "te": "కె. బి. హెడ్గేవార్",
+  "ml": "കെ. ബി. ഹെഡ്ഗേവാർ"
+ },
+ "tagline": "Nagpur doctor, once a revolutionary and Congress worker, who founded the Rashtriya Swayamsevak Sangh in 1925",
+ "life": "1889–1940",
+ "regions": [
+  "central",
+  "east",
+  "west"
+ ],
+ "places": [
+  "nagpur",
+  "calcutta"
+ ],
+ "summary": "Keshav Baliram Hedgewar was a doctor from Nagpur who had worked with Bengal's secret revolutionary societies and then with the Congress. In 1925 he founded the Rashtriya Swayamsevak Sangh, the RSS, a body of volunteers who met every day for drill, games and talk, with the aim of uniting and strengthening Hindu society. He led it until his death in 1940, when it had spread across much of India. Its members call him Doctorji.",
+ "story": [
+  {
+   "heading": "From revolutionary to Congressman",
+   "when": "1889–1924",
+   "text": [
+    "He was born in Nagpur in 1889, in a family that had come from Kandkurti in the Telugu country. Both his parents died of plague when he was thirteen, and he grew up poor. RSS accounts say he was thrown out of school for singing Vande Mataram in defiance of a ban.",
+    "In 1910 a group of Nagpur revolutionaries sent him to study at the National Medical College in Calcutta. There, his biographers say, he trained with the Anushilan Samiti, a secret society, and helped carry its literature and arms. He came home a qualified doctor in 1916. He joined the Congress, helped look after the delegates at its Nagpur session of 1920, and in 1921, during the Non-Cooperation movement, was jailed for a year for speeches the British judged seditious."
+   ]
+  },
+  {
+   "heading": "The Sangh",
+   "when": "1925–1940",
+   "text": [
+    "The Hindu–Muslim riots of the early 1920s, and [[person:vinayak-damodar-savarkar|Savarkar]]'s book Hindutva, convinced him that Hindus were divided and weak and needed to be organised. On Vijayadashami in 1925 he started the RSS with a few young men in Nagpur; the name was chosen at a meeting in April 1926. The core of his method was the shakha, a daily meeting in an open ground with drill, games, songs and talks. He kept the Sangh out of elections and, as an organisation, out of the campaigns against the British. Read about [[dynasty:hindu-nationalists|the Hindu nationalists]].",
+    "In 1930 he handed the leadership to a colleague for a time and joined the forest satyagraha of the [[event:salt-march|civil disobedience]] movement in his own name, and was jailed again. By the late 1930s the Sangh had spread from Nagpur to several provinces. Shortly before he died in Nagpur on 21 June 1940, he chose [[person:m-s-golwalkar|M. S. Golwalkar]] to lead it after him."
+   ]
+  }
+ ],
+ "legacy": [
+  "The RSS he founded turned a hundred in 2025. Around it grew a family of organisations, among them the Jan Sangh and later the BJP. Admirers credit him with building a lasting movement of disciplined volunteers; critics say his idea of the nation left out India's religious minorities."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British court and police records of 1921 and 1930, Congress records, and early RSS documents."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of his early life, including the story of his expulsion from school and his work with the revolutionaries, comes from biographies written by RSS members."
+  },
+  {
+   "label": "debated",
+   "text": "How far the RSS under him took part in the freedom struggle, and what his aims for the minorities were."
+  }
+ ],
+ "related": [
+  "m-s-golwalkar",
+  "vinayak-damodar-savarkar",
+  "syama-prasad-mookerjee"
+ ],
+ "sources": [
+  {
+   "title": "RSS founder Hedgewar was with Congress, and other facts you didn't know (ThePrint)",
+   "url": "https://theprint.in/india/rss-founder-hedgewar-was-with-congress-and-other-facts-you-didnt-know/387491"
+  },
+  {
+   "title": "Walter K. Andersen and Shridhar D. Damle, The Brotherhood in Saffron: The Rashtriya Swayamsevak Sangh and Hindu Revivalism (Westview, 1987)",
+   "url": "https://openlibrary.org/search?q=The+Brotherhood+in+Saffron",
+   "unverified": true
+  },
+  {
+   "title": "K. B. Hedgewar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/K._B._Hedgewar",
+   "unverified": true
+  }
+ ]
+}

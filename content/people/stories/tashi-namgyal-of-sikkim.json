@@ -1,0 +1,81 @@
+{
+ "id": "tashi-namgyal-of-sikkim",
+ "name": "Tashi Namgyal of Sikkim",
+ "names": {
+  "hi": "सिक्किम के ताशी नामग्याल",
+  "kn": "ಸಿಕ್ಕಿಂನ ತಾಶಿ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "சிக்கிமின் தாஷி நம்கியால்",
+  "te": "సిక్కిం తాషి నామ్‌గ్యాల్",
+  "ml": "സിക്കിമിലെ താഷി നംഗ്യാൽ"
+ },
+ "tagline": "Chogyal of Sikkim for almost fifty years, who took back the running of his state from the British and signed the treaty of 1950 with India",
+ "life": "1893–1963",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "gangtok"
+ ],
+ "summary": "Tashi Namgyal became Chogyal, the Buddhist king of Sikkim, in December 1914, after the sudden death of his half-brother, and reigned until his death in 1963. Under British protection, he gradually took back the running of the state that a British officer had controlled. After 1947 he faced a new popular party that wanted democracy and union with India, and in 1950 he signed the treaty that made Sikkim a protectorate of India. His long reign was the last calm period of [[dynasty:kingdom-of-sikkim|the Kingdom of Sikkim]].",
+ "story": [
+  {
+   "heading": "A king under the British",
+   "when": "1893–1947",
+   "text": [
+    "He was born on 26 October 1893, a son of the Chogyal Thutob Namgyal, who with his queen wrote the history of Sikkim. He studied at St Paul's School in Darjeeling. His half-brother Sidkeong Tulku became Chogyal in February 1914 but died in December, and Tashi Namgyal succeeded him.",
+    "Since 1889 the British political officer had run much of Sikkim's government. Correspondence with the political officer Charles Bell in 1917–18 records the handing back of administration to the young Chogyal, and he ruled his small state under British protection for the next three decades. His reign saw the founding of schools, among them the academy in Gangtok that carries his name."
+   ]
+  },
+  {
+   "heading": "Parties and a treaty",
+   "when": "1947–1950",
+   "text": [
+    "When the British left India, Sikkim's future was open. In December 1947 several groups joined to form the Sikkim State Congress, led by Tashi Tshering, which demanded an end to landlordism, a popular government and accession to India. In May 1949, after an agitation across the state, a popular ministry under Tashi Tshering took office, but it was dismissed within a month, and India sent an Indian officer, J. S. Lall, to serve as the Chogyal's chief minister, or dewan.",
+    "On 5 December 1950 Tashi Namgyal signed a treaty with India. Sikkim remained a separate state under its Chogyal, but India took charge of its defence, foreign affairs and communications and could station troops there."
+   ]
+  },
+  {
+   "heading": "The last calm years",
+   "when": "1950–1963",
+   "text": [
+    "In the 1950s an elected State Council was set up in which seats were shared between the Bhutia–Lepcha and Nepali communities. His son [[person:palden-thondup-namgyal|Palden Thondup Namgyal]], who had led Sikkim's side in the talks with India, served as his adviser. The Namgyal Institute of Tibetology opened in Gangtok in 1958, and the Chinese takeover of Tibet and the [[event:india-china-war|war of 1962]] turned his quiet kingdom into a frontier. He died in Gangtok on 2 December 1963."
+   ]
+  }
+ ],
+ "legacy": [
+  "In November 2026 Sikkim's chief minister unveiled a life-size statue of him at Tashi Namgyal Academy in Gangtok, as the school marked a hundred years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The treaty of 1950, the palace archive of Sikkim (now digitised by the British Library's Endangered Archives Programme), British and Indian government records, and the papers of Sikkim's early parties."
+  },
+  {
+   "label": "debated",
+   "text": "How much real choice Sikkim had in 1949–50, and whether his rule favoured the old landlords over the Nepali majority."
+  }
+ ],
+ "related": [
+  "palden-thondup-namgyal",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Transfer of administrative responsibilities from the Political Officer, 1917–18 (British Library, Endangered Archives Programme, EAP880/1/1/133)",
+   "url": "https://eap.bl.uk/archive-file/EAP880-1-1-133"
+  },
+  {
+   "title": "Sikkim CM unveils life-size statue of Chogyal Sir Tashi Namgyal (ThePrint, November 2026)",
+   "url": "https://theprint.in/india/sikkim-cm-unveils-life-size-statue-of-chogyal-sir-tashi-namgyal/3091690/"
+  },
+  {
+   "title": "Tashi Tshering (Sikkimese politician) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tashi_Tshering_(Sikkimese_politician)"
+  },
+  {
+   "title": "Andrew Duff, Sikkim: Requiem for a Himalayan Kingdom (Birlinn, 2015)",
+   "url": "https://openlibrary.org/search?q=Sikkim+Requiem+for+a+Himalayan+Kingdom+Duff",
+   "unverified": true
+  }
+ ]
+}

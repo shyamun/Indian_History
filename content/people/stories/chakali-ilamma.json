@@ -1,0 +1,83 @@
+{
+ "id": "chakali-ilamma",
+ "name": "Chakali Ilamma",
+ "names": {
+  "hi": "चाकलि ऐलम्मा",
+  "kn": "ಚಾಕಲಿ ಐಲಮ್ಮ",
+  "ta": "சாகலி ஐலம்மா",
+  "te": "చాకలి ఐలమ్మ",
+  "ml": "ചാകലി ഐലമ്മ"
+ },
+ "tagline": "Washerwoman of Palakurthi in Telangana whose stand against a landlord became a symbol of the peasant struggle of 1946–51",
+ "life": "c. 1895–1985",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "nalgonda",
+  "warangal"
+ ],
+ "summary": "Chakali Ilamma, also called Chityala Ailamma, was a woman of the washerman caste who farmed a small field at Palakurthi in the Nizam's Telangana. In the mid-1940s, while her husband and sons were in jail, a powerful landlord tried to take her harvest. With the help of the Andhra Mahasabha and the communists she kept her crop, and her stand became a rallying point for the peasant rising that followed. She is honoured in Telangana as a symbol of resistance by women and the lower castes.",
+ "story": [
+  {
+   "heading": "Palakurthi",
+   "when": "c. 1895–1944",
+   "text": [
+    "Little is written about her early life; she was born in about 1895. She lived at Palakurthi, in Jangaon taluq, in the dominions of [[person:mir-osman-ali-khan|the Nizam of Hyderabad]]. 'Chakali' is the name of her caste, the washermen. Because the caste name was used as an insult, she is often called by her family name, Chityala, or by her village. Her family washed clothes and farmed land as tenants, and later worked a field of about four acres. The village lay in the domain of a powerful deshmukh, or landlord, Ramachandra Reddy of Visunur."
+   ]
+  },
+  {
+   "heading": "The harvest",
+   "when": "1944–1946",
+   "text": [
+    "By the 1940s the Andhra Mahasabha, known in the villages as the Sangham and led more and more by communists, was organising peasants against forced labour and illegal dues. According to later accounts, in April 1944 the landlord's men attacked a Sangham meeting at Palakurthi, and the police then charged a dozen villagers, among them Ilamma's husband and sons, in what became known as the Palakurthi conspiracy case. They were held without bail through a long trial.",
+    "While they were in jail, the landlord planned to harvest her field. Ilamma refused to give it up, and Sangham volunteers cut the crop and carried it to her house. That a poor, low-caste woman had faced down the deshmukh became a story told across the district."
+   ]
+  },
+  {
+   "heading": "The rising and after",
+   "when": "1946–1985",
+   "text": [
+    "In 1946 the conflict grew into the Telangana armed struggle of the [[dynasty:communists|communists]]. Peasant squads drove out landlords and officials and shared out land in some three thousand villages. After the Indian army took Hyderabad in 1948 (read about [[event:gandhi-assassination-and-hyderabad|1948]]), it also fought the communist squads, and the struggle was called off in 1951. Ilamma lived on and died on 10 September 1985. In September 2024 Telangana's chief minister announced that the state's women's university would be named after her."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is remembered as the face of the women and lower castes who stood up to the landlords of Telangana."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Palakurthi case, histories of the Telangana struggle and memoirs of its leaders."
+  },
+  {
+   "label": "tradition",
+   "text": "The record of her own life is thin. Much of her story comes from oral accounts gathered decades later, and her birth year and the details of the events differ between tellings."
+  }
+ ],
+ "related": [
+  "mir-osman-ali-khan",
+  "godavari-parulekar"
+ ],
+ "sources": [
+  {
+   "title": "Who is Ailamma, after whom a university in Telangana is being named (South First)",
+   "url": "https://thesouthfirst.com/telangana/who-is-ailamma-after-whom-a-university-in-telangana-is-being-named/"
+  },
+  {
+   "title": "Chakali Ilamma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chakali_Ilamma",
+   "unverified": true
+  },
+  {
+   "title": "Stree Shakti Sanghatana, We Were Making History: Women and the Telangana Uprising (Zed, 1989)",
+   "url": "https://openlibrary.org/search?q=We+Were+Making+History+Women+and+the+Telangana+Uprising",
+   "unverified": true
+  },
+  {
+   "title": "P. Sundarayya, Telangana People's Struggle and Its Lessons (1972)",
+   "url": "https://openlibrary.org/search?q=Telangana+People's+Struggle+and+Its+Lessons",
+   "unverified": true
+  }
+ ]
+}

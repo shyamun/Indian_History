@@ -1,0 +1,82 @@
+{
+ "id": "amshuvarman",
+ "name": "Amshuvarman",
+ "names": {
+  "hi": "अंशुवर्मन",
+  "kn": "ಅಂಶುವರ್ಮನ್",
+  "ta": "அம்சுவர்மன்",
+  "te": "అంశువర్మ",
+  "ml": "അംശുവർമൻ"
+ },
+ "tagline": "Licchavi minister who rose to rule the Kathmandu valley in the early seventh century, praised as a scholar by Xuanzang",
+ "life": "ruled c. 605–621",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Amshuvarman began as the leading noble, or mahasamanta, at the court of the Licchavi king Shivadeva and ended as the ruler of the Kathmandu valley in his own name. His many inscriptions show a careful administrator who gave land to temples and fixed the duties of villages. The Chinese pilgrim Xuanzang heard of him as a learned king who wrote a book on grammar. Tibetan tradition makes him the father of a princess who married the Tibetan emperor, but Nepali records do not mention her.",
+ "story": [
+  {
+   "heading": "From minister to king",
+   "when": "c. 605–621",
+   "text": [
+    "In the late sixth century the Licchavi kings of [[dynasty:kings-of-nepal|Nepal]] were overshadowed by their great nobles. Amshuvarman's earliest inscriptions, from about 605, call him mahasamanta, 'great feudatory', and name King Shivadeva above him. Within a few years his inscriptions no longer mention the king, and he uses royal titles himself. His dates are counted in an era that began in 576; whether he or someone else started it is debated.",
+    "His inscriptions describe him as favoured by Pashupati, the form of Shiva worshipped at the great temple of the valley, while he also supported Buddhist monasteries. They record grants of land, rules about taxes and forced labour, and orders that officials must not trouble certain villages. Several were issued from a new palace called Kailashakuta. Coins carry his name. Records of his reign end around 621."
+   ]
+  },
+  {
+   "heading": "A name heard in China and Tibet",
+   "when": "7th century",
+   "text": [
+    "[[person:xuanzang|Xuanzang]], who travelled in India in the time of [[person:harsha|Harsha]], did not go to Nepal, but he wrote down what he heard of it: that a recent king named Amshuvarman was a man of learning who had composed a treatise on grammar and sounds. In these years the road from India over the Himalaya through Kathmandu to Tibet became busier, and Chinese envoys and Indian monks began to use it.",
+    "Later Tibetan histories say that the emperor Songtsen Gampo married a Nepali princess, Bhrikuti, and many name her as Amshuvarman's daughter; she is said to have brought Buddhist images to Lhasa. No Nepali inscription names her, and historians treat the story as tradition."
+   ]
+  }
+ ],
+ "legacy": [
+  "His inscriptions are among the richest records of how the Licchavi state ran its villages, temples and taxes, and the Licchavi age he belonged to is remembered as the classical period of the valley's art."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A good number of inscriptions from his time, his coins, and a short note by Xuanzang written from hearsay."
+  },
+  {
+   "label": "tradition",
+   "text": "The Tibetan story of Princess Bhrikuti and her marriage to Songtsen Gampo."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly when and how he took royal power, and who founded the era his inscriptions use."
+  }
+ ],
+ "related": [
+  "xuanzang",
+  "manadeva",
+  "harsha"
+ ],
+ "sources": [
+  {
+   "title": "Aṃśuvarman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Am%C5%9Buvarman",
+   "unverified": true
+  },
+  {
+   "title": "Raniero Gnoli, Nepalese Inscriptions in Gupta Characters (IsMEO, Rome, 1956)",
+   "url": "https://openlibrary.org/search?q=Nepalese+Inscriptions+in+Gupta+Characters",
+   "unverified": true
+  },
+  {
+   "title": "Samuel Beal (tr.), Si-yu-ki: Buddhist Records of the Western World (1884)",
+   "url": "https://openlibrary.org/search?q=Buddhist+Records+of+the+Western+World+Beal",
+   "unverified": true
+  },
+  {
+   "title": "Mary Shepherd Slusser, Nepal Mandala: A Cultural Study of the Kathmandu Valley (Princeton, 1982)",
+   "url": "https://openlibrary.org/search?q=Nepal+Mandala+Slusser",
+   "unverified": true
+  }
+ ]
+}

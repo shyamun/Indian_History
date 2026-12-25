@@ -1,0 +1,73 @@
+{
+ "id": "thutob-namgyal",
+ "name": "Thutob Namgyal",
+ "names": {
+  "hi": "थुटोब नामग्याल",
+  "kn": "ಥುಟೋಬ್ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "துடோப் நம்கியால்",
+  "te": "థుటోబ్ నామ్‌గ్యాల్",
+  "ml": "തുതോബ് നംഗ്യാൽ"
+ },
+ "tagline": "Chogyal of Sikkim, 1874–1914, who sided with Tibet, lost his powers to a British officer and wrote his kingdom's history",
+ "life": "1860–1914",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "gangtok"
+ ],
+ "summary": "Thutob Namgyal became Chogyal of Sikkim in 1874, as a boy of about fourteen, when Britain, Tibet and settlers from Nepal were all pressing on the small kingdom. He leaned towards Tibet, and after a British expedition in 1888 he was placed under a British political officer who ran the state. He moved the capital to Gangtok in 1894 and, with his queen Yeshe Dolma, compiled a history of Sikkim in 1908. He died in 1914.",
+ "story": [
+  {
+   "heading": "Between Tibet and the British",
+   "when": "1860–1888",
+   "text": [
+    "He was born in 1860, a son of the Chogyal Tsugphud Namgyal, and succeeded his half-brother Sidkeong Namgyal in 1874. The royal family had close ties to Tibet and spent long periods in the Chumbi valley across the passes. Sikkim had been a British protectorate since the treaty of Tumlong in 1861, and settlers from Nepal were moving into its valleys. When disputes arose between the settlers and the older inhabitants, the British decided in favour of the settlers, and the Chogyal withdrew to Chumbi.",
+    "In 1886 about 300 Tibetan soldiers crossed into Sikkim and built a post at Lingtu, on the trade road to Tibet. The British, angered that the Chogyal stayed in Tibet against the terms of the treaty, sent a force. It took Lingtu on 20 March 1888, and the fighting ended in September."
+   ]
+  },
+  {
+   "heading": "Under the political officer",
+   "when": "1889–1914",
+   "text": [
+    "In 1889 the British appointed John Claude White as political officer in Sikkim, and the Chogyal was placed under his supervision; White ran much of the state. In 1890 Britain and China signed a convention at Calcutta that recognised Britain's position in Sikkim. Relations with White broke down, and in 1892 Thutob Namgyal tried to leave for Tibet. He was kept in British India until 1895; his son [[person:tashi-namgyal-of-sikkim|Tashi Namgyal]], a future Chogyal, was born at Kurseong in 1893. In 1894 the capital moved from Tumlong to Gangtok.",
+    "In his later years he worked with the British, who made him a Knight Commander of the Indian Empire in 1911. With his queen Yeshe Dolma he compiled a history of Sikkim, finished in 1908, which is still the main written source for the early kings such as [[person:phuntsog-namgyal|Phuntsog Namgyal]]. He died in February 1914. His son Sidkeong Tulku ruled for less than a year, and then Tashi Namgyal took the throne. The family's story continues on the page of [[dynasty:kingdom-of-sikkim|the Kingdom of Sikkim]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The history of Sikkim he compiled with his queen preserved the royal family's account of its kingdom, and the Sir Thutob Namgyal Memorial Hospital in Gangtok, built in 1917, carries his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British records of the expedition of 1888 and of the political officers, the convention of 1890, and the history of Sikkim compiled by the Chogyal and his queen."
+  },
+  {
+   "label": "debated",
+   "text": "British writers of the time blamed him for siding with Tibet; others see him as a ruler trying to keep his kingdom's old ties against a stronger power. The dates of his flight and detention differ slightly between accounts."
+  }
+ ],
+ "related": [
+  "tashi-namgyal-of-sikkim",
+  "phuntsog-namgyal",
+  "palden-thondup-namgyal"
+ ],
+ "sources": [
+  {
+   "title": "Matteo Miele, 'The British Expedition to Sikkim of 1888: The Bhutanese Role', West Bohemian Historical Review VIII, 2 (2018)",
+   "url": "https://flore.unifi.it/retrieve/7376992b-e42e-42de-b3c3-4c318fd71a9c/The_British_Expedition_to_Sikkim_of_1888.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Thutob Namgyal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Thutob_Namgyal",
+   "unverified": true
+  },
+  {
+   "title": "Andrew Duff, Sikkim: Requiem for a Himalayan Kingdom (2015)",
+   "url": "https://openlibrary.org/search?q=Sikkim+Requiem+for+a+Himalayan+Kingdom+Duff",
+   "unverified": true
+  }
+ ]
+}
