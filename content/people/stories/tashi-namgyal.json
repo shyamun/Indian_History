@@ -1,0 +1,72 @@
+{
+ "id": "tashi-namgyal",
+ "name": "Tashi Namgyal",
+ "names": {
+  "hi": "ताशी नामग्याल",
+  "kn": "ತಾಶಿ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "தாஷி நம்கியால்",
+  "te": "తాషి నామ్‌గ్యాల్",
+  "ml": "താഷി നംഗ്യാൽ"
+ },
+ "tagline": "Ladakhi king of the 16th century who fought off raiders from Central Asia and built the fort and guardian temple on the peak above Leh",
+ "life": "died c. 1575",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "leh"
+ ],
+ "summary": "Tashi Namgyal was a king of Ladakh, on the upper Indus, who ruled from about 1555 to about 1575. The royal chronicle of Ladakh says he took power by having his elder brother blinded, then fought off raiders from Central Asia and brought the country from Purig to the Tibetan border under one rule. He built a castle and a temple of the guardian deities on the Namgyal Tsemo peak above Leh, which still stand. He had no son, and the throne passed to his brother's sons.",
+ "story": [
+  {
+   "heading": "A crafty younger brother",
+   "when": "mid-16th century",
+   "text": [
+    "He belonged to the [[dynasty:namgyal-kings-of-ladakh|Namgyal]] family, which had ruled Ladakh from Basgo since about 1460. The royal chronicle, written at the court later, calls him the crafty younger brother who had his elder brother's eyes put out. The blinded prince was sent to live with his wife at Lingshed, and the chronicle says this was done 'for the continuance of his race'. His three sons, Tsewang Namgyal, Namgyal Gonpo and [[person:jamyang-namgyal|Jamyang Namgyal]], later came to matter a great deal.",
+    "The chronicle credits Tashi Namgyal with conquering the land from Purig, near today's Kargil, up to the Tibetan border, and with bringing home large herds of ponies."
+   ]
+  },
+  {
+   "heading": "The fort on the peak",
+   "when": "c. 1555–1575",
+   "text": [
+    "Raiders from Central Asia, whom the chronicle calls the Hor, had troubled Ladakh for years. Tashi Namgyal fought an invading force of them and killed many. The chronicle says he laid their bodies beneath the feet of the images in the temple of the guardian deities that he built on the Namgyal Tsemo hill above Leh. It also says he built a castle there. The temple and its images still stand.",
+    "He supported the Buddhist monasteries. The chronicle says he invited a lama from Drigung in central Tibet and founded the monastery of Phyang, set rules on how many boys each village should send to become monks, and had the Buddhist canon copied. He died around 1575 without a son, and his nephew Tsewang Namgyal took the throne."
+   ]
+  }
+ ],
+ "legacy": [
+  "The fort and the red temple of Namgyal Tsemo, on the ridge above Leh, are among the oldest royal buildings of the town."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Almost everything comes from the royal chronicle of Ladakh (La dvags rgyal rabs), written at the court later and translated by A. H. Francke. The story of the blinding and of the invaders' bodies under the images comes from it alone."
+  },
+  {
+   "label": "evidence",
+   "text": "The buildings on Namgyal Tsemo survive. His dates, about 1555 to 1575, are the reckoning of the historian Luciano Petech; Francke gave earlier dates, and the exact years are not certain."
+  }
+ ],
+ "related": [
+  "jamyang-namgyal",
+  "sengge-namgyal",
+  "delek-namgyal"
+ ],
+ "sources": [
+  {
+   "title": "A. H. Francke, Antiquities of Indian Tibet, vol. 2: The Chronicles of Ladakh (1926), Digital Silk Road edition, Toyo Bunko",
+   "url": "https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page/0119.html.ja"
+  },
+  {
+   "title": "Luciano Petech, The Kingdom of Ladakh, c. 950–1842 A.D. (1977)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Ladakh+Petech",
+   "unverified": true
+  },
+  {
+   "title": "Tashi Namgyal I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tashi_Namgyal_I",
+   "unverified": true
+  }
+ ]
+}
