@@ -1,0 +1,85 @@
+{
+ "id": "peer-ali-khan",
+ "name": "Peer Ali Khan",
+ "names": {
+  "hi": "पीर अली ख़ान",
+  "kn": "ಪೀರ್ ಅಲಿ ಖಾನ್",
+  "ta": "பீர் அலி கான்",
+  "te": "పీర్ అలీ ఖాన్",
+  "ml": "പീർ അലി ഖാൻ"
+ },
+ "tagline": "Patna bookseller who led a small rising in July 1857 and was hanged four days later",
+ "life": "1820–1857",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "patna"
+ ],
+ "summary": "Peer Ali Khan was a bookseller in Patna whose shop became a meeting place for men who wanted to end British rule. On 3 July 1857 he led a band of armed men into the streets, and a British officer, Dr Lyell, was killed. He was caught at once, tried by the commissioner William Tayler and hanged on 7 July. According to accounts of the time, he refused to save himself by naming his comrades.",
+ "story": [
+  {
+   "heading": "The bookseller",
+   "when": "before 1857",
+   "text": [
+    "He is said to have been born about 1820 in a village called Muhammadpur and to have come to Patna as a boy, where he was brought up by a local landholder and learned Arabic, Persian and Urdu. Accounts differ on which district the village lay in. In Patna he ran a small bookshop.",
+    "Patna in 1857 was a large city with many people unhappy about British rule. British officials believed that groups in the city were in touch with rebels elsewhere, and Peer Ali's shop was one of the places where such men met. He is said to have had contacts with others planning a rising and to have collected arms."
+   ]
+  },
+  {
+   "heading": "The rising of 3 July",
+   "when": "July 1857",
+   "text": [
+    "News of the [[event:revolt-of-1857|revolt]] at Meerut and Delhi had reached Bihar, and the commissioner of Patna, William Tayler, had already arrested several Muslim leaders of the city as a precaution. On the evening of 3 July 1857, Peer Ali Khan led a band of men, said to number a few hundred, through the streets. Dr Lyell, a British officer who came out to meet them, was shot and killed. Troops soon dispersed the crowd.",
+    "Peer Ali was arrested within a day or two, along with many others. Tayler tried them quickly. According to accounts of the time, Peer Ali was offered his life if he would name his comrades, and he refused, telling the British that they might hang him and many more, but others would rise in his place. He was hanged on 7 July 1857 with several others."
+   ]
+  },
+  {
+   "heading": "After his death",
+   "when": "1857 onwards",
+   "text": [
+    "Later that month the sepoys at Danapur, near Patna, mutinied and joined [[person:kunwar-singh|Kunwar Singh]], and the revolt in Bihar spread. Tayler's harsh measures were criticised by his own superiors, and he was soon removed from his post, though he defended himself for the rest of his life. Today a park and a road in Patna bear Peer Ali Khan's name."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Bihar as a townsman, not a soldier or a noble, who gave his life in 1857."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Tayler's own reports and his later book about Patna in 1857, official records of the trials, and the debate over Tayler's conduct in the British Parliament."
+  },
+  {
+   "label": "tradition",
+   "text": "His words at the trial are known through later retellings of the British account; details of his birth and early life come from later writers and differ."
+  }
+ ],
+ "related": [
+  "kunwar-singh",
+  "maulvi-ahmadullah-shah",
+  "turrebaz-khan"
+ ],
+ "sources": [
+  {
+   "title": "Peer Ali Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Peer_Ali_Khan",
+   "unverified": true
+  },
+  {
+   "title": "Moulana Peer Ali Khan: one of the forgotten heroes from India's freedom struggle (Siasat)",
+   "url": "https://www.siasat.com/moulana-peer-ali-khan-one-of-the-forgotten-heroes-from-indias-freedom-struggle-2408791",
+   "unverified": true
+  },
+  {
+   "title": "William Tayler, Our Crisis; or, Three Months at Patna during the Insurrection of 1857 (London, 1858)",
+   "url": "https://openlibrary.org/search?q=Tayler+Our+Crisis+Patna",
+   "unverified": true
+  },
+  {
+   "title": "East India: Mr W. Tayler of Patna (House of Commons debate, 26 June 1888)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1888/jun/26/east-india-mr-w-tayler-of-patna",
+   "unverified": true
+  }
+ ]
+}

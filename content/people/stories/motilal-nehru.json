@@ -1,0 +1,80 @@
+{
+ "id": "motilal-nehru",
+ "name": "Motilal Nehru",
+ "names": {
+  "hi": "मोतीलाल नेहरू",
+  "kn": "ಮೋತಿಲಾಲ್ ನೆಹರು",
+  "ta": "மோதிலால் நேரு",
+  "te": "మోతీలాల్ నెహ్రూ",
+  "ml": "മോത്തിലാൽ നെഹ്റു"
+ },
+ "tagline": "Allahabad lawyer who left a life of luxury for Gandhi's movement, founded the Swaraj Party and wrote the Nehru Report",
+ "life": "1861–1931",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "prayagraj",
+  "lucknow"
+ ],
+ "summary": "Motilal Nehru was one of the most successful lawyers in India and lived in style at Anand Bhavan in Allahabad. In 1920 he followed Gandhi, gave up his practice and went to jail. He was twice president of the Congress, founded the Swaraj Party with C. R. Das, and in 1928 chaired the committee that drafted the Nehru Report, an early constitution for India. He was the father of Jawaharlal Nehru.",
+ "story": [
+  {
+   "heading": "The lawyer of Allahabad",
+   "when": "1861–1919",
+   "text": [
+    "He was born in 1861 into a Kashmiri Pandit family, after his father's death, and was raised by his elder brother. He trained as a lawyer and built a large practice at the High Court in Allahabad. In 1900 he bought the house he named Anand Bhavan. He sent his son [[person:jawaharlal-nehru|Jawaharlal]] to Harrow and Cambridge. In politics he was at first a moderate."
+   ]
+  },
+  {
+   "heading": "With Gandhi",
+   "when": "1919–1922",
+   "text": [
+    "The killings at [[event:jallianwala-bagh|Jallianwala Bagh]] in 1919 changed him. He served on the Congress's own inquiry, and in December 1919 presided over the Congress session at Amritsar, held there to show solidarity with Punjab. He also started a newspaper, the Independent. In 1920 he joined [[person:mahatma-gandhi|Gandhi]]'s non-cooperation, gave up his practice and his luxuries, and was jailed. He thought Gandhi's decision to call off the movement in 1922 a grave mistake."
+   ]
+  },
+  {
+   "heading": "Swarajist and constitution-maker",
+   "when": "1923–1931",
+   "text": [
+    "On 1 January 1923 he and [[person:chittaranjan-das|C. R. Das]] founded the Swaraj Party to fight elections and oppose the government from within the councils. He led the party in the Central Legislative Assembly, where the Swarajists defeated government measures.",
+    "In 1928 an All Parties Conference asked him to chair a committee to draft a constitution. The Nehru Report proposed dominion status, a list of fundamental rights and joint electorates with seats reserved for minorities. At Calcutta that December, where he was again Congress president, amendments proposed by [[person:muhammad-ali-jinnah|Jinnah]] were rejected, and younger leaders, his son among them, wanted full independence instead. In 1930 he gave his old house to the Congress, which renamed it Swaraj Bhavan. He was jailed again during the salt satyagraha and released when his health failed. He died in Lucknow on 6 February 1931."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Nehru Report's list of rights was an early model for the rights in [[event:constitution-of-india|the constitution of 1950]]. His family led Indian politics for three generations after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Nehru Report itself, Congress and Assembly records, his letters to his son, and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the rejection of Jinnah's amendments in 1928 was a turning point in the parting of the Congress and the Muslim League."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "chittaranjan-das",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Motilal Nehru (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Motilal_Nehru",
+   "unverified": true
+  },
+  {
+   "title": "B. R. Nanda, The Nehrus: Motilal and Jawaharlal (1962)",
+   "url": "https://openlibrary.org/search?q=The+Nehrus+Motilal+and+Jawaharlal+Nanda",
+   "unverified": true
+  },
+  {
+   "title": "All Parties Conference, Report of the Committee (Nehru Report, 1928)",
+   "url": "https://openlibrary.org/search?q=Nehru+Report+1928+All+Parties+Conference",
+   "unverified": true
+  }
+ ]
+}

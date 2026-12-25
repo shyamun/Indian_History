@@ -1,0 +1,81 @@
+{
+ "id": "liaquat-ali-khan",
+ "name": "Liaquat Ali Khan",
+ "names": {
+  "hi": "लियाक़त अली ख़ान",
+  "kn": "ಲಿಯಾಕತ್ ಅಲಿ ಖಾನ್",
+  "ta": "லியாகத் அலி கான்",
+  "te": "లియాఖత్ అలీ ఖాన్",
+  "ml": "ലിയാഖത്ത് അലി ഖാൻ"
+ },
+ "tagline": "Muslim League general secretary and Jinnah's deputy who became Pakistan's first prime minister and signed the Nehru–Liaquat Pact",
+ "life": "c. 1895–1951",
+ "regions": [
+  "ganga",
+  "northwest",
+  "east"
+ ],
+ "places": [
+  "delhi",
+  "karachi"
+ ],
+ "summary": "Liaquat Ali Khan, a landowner's son from Karnal, was general secretary of the Muslim League from 1936 and Jinnah's closest lieutenant. He was finance member in the interim government of 1946–47, and in August 1947 became the first prime minister of Pakistan. In his years in office Pakistan fought India over Kashmir, and in 1950 he signed a pact with Nehru to protect minorities. He was shot dead at a rally in Rawalpindi in 1951.",
+ "story": [
+  {
+   "heading": "From Karnal to the League",
+   "when": "c. 1895–1940",
+   "text": [
+    "He was born at Karnal in Punjab, in about 1895 or 1896, into a landowning family. He studied at Aligarh and at Oxford, and qualified as a barrister in London in 1922. Back in India he joined the [[dynasty:muslim-league|Muslim League]] and was elected to the legislative council of the United Provinces in 1926. When [[person:muhammad-ali-jinnah|Muhammad Ali Jinnah]] was living in London in the early 1930s, Liaquat is said to have been among those who urged him to come back and lead the League. From 1936 he was its general secretary."
+   ]
+  },
+  {
+   "heading": "Jinnah's deputy",
+   "when": "1940–1947",
+   "text": [
+    "He led the League's members in the Central Legislative Assembly alongside Jinnah. In 1945 he and the Congress leader [[person:bhulabhai-desai|Bhulabhai Desai]] drew up a proposal for an interim government, which the Congress did not accept. When the League joined the interim government in October 1946, Liaquat became its finance member. His budget of February 1947 put new taxes on large business profits; he called it a poor man's budget, while Congress leaders said it was aimed at Hindu businessmen. The quarrel helped convince some Congress leaders that sharing power with the League would not work."
+   ]
+  },
+  {
+   "heading": "Prime minister of Pakistan",
+   "when": "1947–1951",
+   "text": [
+    "At [[event:independence-and-partition|Partition]] in August 1947 he became Pakistan's first prime minister, in Karachi, while millions crossed the new borders. Within months India and Pakistan were at war over Kashmir, until a ceasefire arranged by the United Nations on 1 January 1949. After Jinnah died in September 1948 Liaquat was the country's leading figure, and in March 1949 he moved the Objectives Resolution in the Constituent Assembly, setting out principles for a future constitution.",
+    "Early in 1950 riots in East and West Bengal drove huge numbers of Hindus and Muslims from their homes. On 8 April 1950 Liaquat and [[person:jawaharlal-nehru|Jawaharlal Nehru]] signed a pact in Delhi in which each country promised equal rights and protection to its minorities and the safe return of refugees. [[person:syama-prasad-mookerjee|Syama Prasad Mookerjee]] left Nehru's cabinet in protest, saying it would not protect Hindus in East Bengal. On 16 October 1951 Liaquat was shot while addressing a rally in Rawalpindi. The gunman was killed on the spot, and who, if anyone, stood behind him has never been settled."
+   ]
+  }
+ ],
+ "legacy": [
+  "Pakistanis call him Quaid-e-Millat, leader of the nation, and the park in Rawalpindi where he was killed is named after him. The Nehru–Liaquat Pact remains the main agreement between India and Pakistan on the treatment of minorities."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Muslim League papers, the record of the interim government, the text of the Nehru–Liaquat Pact, debates of Pakistan's Constituent Assembly and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "His exact year of birth (1895 or 1896), whether his 1947 budget was fair taxation or a political blow at Congress supporters, and who was behind his assassination."
+  }
+ ],
+ "related": [
+  "muhammad-ali-jinnah",
+  "jawaharlal-nehru",
+  "bhulabhai-desai"
+ ],
+ "sources": [
+  {
+   "title": "Khan, Liaquat Ali (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Khan,_Liaquat_Ali"
+  },
+  {
+   "title": "Liaquat Ali Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Liaquat_Ali_Khan",
+   "unverified": true
+  },
+  {
+   "title": "Ayesha Jalal, The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan (Cambridge, 1985)",
+   "url": "https://openlibrary.org/search?q=The+Sole+Spokesman+Jalal",
+   "unverified": true
+  }
+ ]
+}

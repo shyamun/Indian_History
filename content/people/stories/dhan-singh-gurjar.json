@@ -1,0 +1,64 @@
+{
+ "id": "dhan-singh-gurjar",
+ "name": "Dhan Singh Gurjar",
+ "names": {
+  "hi": "धन सिंह गुर्जर",
+  "kn": "ಧನ್ ಸಿಂಗ್ ಗುರ್ಜರ್",
+  "ta": "தன் சிங் குர்ஜர்",
+  "te": "ధన్ సింగ్ గుర్జర్",
+  "ml": "ധൻ സിംഗ് ഗുർജർ"
+ },
+ "tagline": "Head of the city police at Meerut when the sepoys rose on 10 May 1857, honoured in local tradition as one of the first heroes of the revolt",
+ "life": "died 1857",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "meerut"
+ ],
+ "summary": "Dhan Singh was the kotwal, the head of the city police, at Meerut in May 1857. When the sepoys there rose on 10 May, the revolt of 1857 began. Local tradition says he let villagers from the countryside into the town and helped free prisoners from the jail. Little about him is written in the documents of the time, and most of his story is known through later accounts and local memory.",
+ "story": [
+  {
+   "heading": "Meerut, 10 May 1857",
+   "when": "1857",
+   "text": [
+    "On the evening of 10 May 1857 the sepoys at Meerut rose, broke open the jail and freed their comrades, and crowds from the town and the bazaar joined them. That night the soldiers rode for Delhi; read [[event:revolt-of-1857|the revolt of 1857]]. Dhan Singh, the kotwal of the city, was responsible for order in the town.",
+    "Later accounts, some drawn from statements the British collected after the outbreak, say that many of his policemen left their posts that night, that he held his men back from arresting looters for fear of the crowds, and that he later left the police himself. Local tradition goes further. It says that he came from a Gurjar family of Panchli village near Meerut, that he let men from the surrounding villages into the town, and that he helped them free the prisoners of the jail. It also says he was later hanged by the British. In the weeks after, peasant leaders such as [[person:shah-mal|Shah Mal]] rose in the villages of the upper Doab."
+   ]
+  }
+ ],
+ "legacy": [
+  "In recent years he has been honoured, especially by the Gurjar community, as one of the first heroes of 1857. In 2018 the Uttar Pradesh police unveiled a statue of him at the Sadar police station in Meerut, and colleges and a road bear his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "He appears only briefly in British papers on the Meerut outbreak, which say little about what he intended."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of his story, including his part in freeing the prisoners, his family and his death, comes from local tradition and writing of the twentieth and twenty-first centuries."
+  }
+ ],
+ "related": [
+  "shah-mal",
+  "mangal-pandey",
+  "bahadur-shah-zafar"
+ ],
+ "sources": [
+  {
+   "title": "Kim A. Wagner, The Great Fear of 1857: Rumours, Conspiracies and the Making of the Indian Uprising (Peter Lang, 2010)",
+   "url": "https://openlibrary.org/search?q=The+Great+Fear+of+1857+Wagner",
+   "unverified": true
+  },
+  {
+   "title": "Statue of 1857 hero Kotwal Dhan Singh Gurjar unveiled at Meerut police station (The Statesman)",
+   "url": "https://www.thestatesman.com/india/statue-of-1857-hero-kotwal-dhan-singh-gurjar-unveiled-at-meerut-police-station-1502656819.html"
+  },
+  {
+   "title": "Dhan Singh Gurjar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dhan_Singh_Gurjar",
+   "unverified": true
+  }
+ ]
+}

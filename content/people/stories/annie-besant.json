@@ -1,0 +1,80 @@
+{
+ "id": "annie-besant",
+ "name": "Annie Besant",
+ "names": {
+  "hi": "एनी बेसेंट",
+  "kn": "ಅನಿ ಬೆಸೆಂಟ್",
+  "ta": "அன்னி பெசன்ட்",
+  "te": "అనీ బిసెంట్",
+  "ml": "ആനി ബസന്റ്"
+ },
+ "tagline": "British campaigner and theosophist who made India her home, founded the Home Rule League and was the first woman president of the Congress",
+ "life": "1847–1933",
+ "regions": [
+  "south",
+  "ganga"
+ ],
+ "places": [
+  "madras"
+ ],
+ "summary": "Annie Besant was a British campaigner for free thought, women's rights and workers who became a leader of the Theosophical Society and settled in India in 1893. She founded a college at Benares that grew into the Banaras Hindu University. In 1916 she launched the All India Home Rule League, and after the government interned her in 1917 she was elected the first woman president of the Congress. She broke with Gandhi over non-cooperation but stayed in India until her death.",
+ "story": [
+  {
+   "heading": "A radical in London",
+   "when": "1847–1893",
+   "text": [
+    "She was born Annie Wood in London on 1 October 1847, into a family of Irish descent. She married a clergyman, Frank Besant, and left him after losing her faith. In London she became a famous speaker for free thought, was put on trial in 1877 for publishing a pamphlet on birth control, and helped the women of a match factory in their strike of 1888. In 1889 she joined the Theosophical Society, which taught that all religions share one truth."
+   ]
+  },
+  {
+   "heading": "In India",
+   "when": "1893–1914",
+   "text": [
+    "She came to India in 1893 and made the society's headquarters at Adyar in Madras her home. She praised Hindu religion and learning, and in 1898 founded the Central Hindu College in Benares, which became part of the new Banaras Hindu University in 1916. In 1907 she became president of the Theosophical Society. She also brought up and promoted a young boy from Madras, Jiddu Krishnamurti, as a coming world teacher; in 1929 he broke with the society."
+   ]
+  },
+  {
+   "heading": "Home rule",
+   "when": "1914–1933",
+   "text": [
+    "She ran a daily paper, New India, and in September 1916 founded the All India Home Rule League, while [[person:bal-gangadhar-tilak|Tilak]] ran his own league in western India. Their branches, meetings and pamphlets drew many young people, [[person:jawaharlal-nehru|Jawaharlal Nehru]] among them, into politics. In June 1917 the Madras government interned her at Ootacamund. Protests across India forced her release in September, and that December she presided over the Congress at Calcutta.",
+    "She opposed [[person:mahatma-gandhi|Gandhi]]'s mass non-cooperation as dangerous, and after 1920 her influence in politics faded. She kept working for self-government within the empire, and helped draft a Commonwealth of India Bill in 1925. She died at Adyar on 20 September 1933."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her Home Rule League showed how to run a campaign across the whole country, a lesson the Congress used soon after. The Theosophical Society's campus at Adyar remains."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her own books, speeches and newspapers, the records of the Theosophical Society, the Congress and the Madras government, and court records of her trials."
+  },
+  {
+   "label": "debated",
+   "text": "How to weigh her praise of Hindu tradition: some saw it as giving Indians pride in their past, others as uncritical. Historians also differ on how much her leagues prepared the ground for Gandhi."
+  }
+ ],
+ "related": [
+  "bal-gangadhar-tilak",
+  "mahatma-gandhi",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Annie Besant (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Annie_Besant",
+   "unverified": true
+  },
+  {
+   "title": "Anne Taylor, Annie Besant: A Biography (Oxford, 1992)",
+   "url": "https://openlibrary.org/search?q=Annie+Besant+A+Biography+Anne+Taylor",
+   "unverified": true
+  },
+  {
+   "title": "Bipan Chandra and others, India's Struggle for Independence (Penguin, 1989)",
+   "url": "https://openlibrary.org/search?q=India's+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  }
+ ]
+}

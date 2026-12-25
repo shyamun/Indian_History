@@ -1,0 +1,82 @@
+{
+ "id": "bhulabhai-desai",
+ "name": "Bhulabhai Desai",
+ "names": {
+  "hi": "भूलाभाई देसाई",
+  "kn": "ಭುಲಾಭಾಯಿ ದೇಸಾಯಿ",
+  "ta": "புலாபாய் தேசாய்",
+  "te": "భూలాభాయ్ దేశాయ్",
+  "ml": "ഭുലാഭായ് ദേശായി"
+ },
+ "tagline": "Bombay lawyer who led the Congress in the Central Assembly and defended the INA officers at the Red Fort",
+ "life": "1877–1946",
+ "regions": [
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "bombay",
+  "delhi",
+  "bardoli"
+ ],
+ "summary": "Bhulabhai Desai was one of the leading lawyers of Bombay. He argued the case of the Bardoli peasants in 1928, led the Congress members in the Central Legislative Assembly from the mid-1930s, and in 1945 made a private proposal with Liaquat Ali Khan for a joint interim government. In November 1945, though in poor health, he led the defence of the Indian National Army officers at the Red Fort. He died in May 1946.",
+ "story": [
+  {
+   "heading": "Teacher and lawyer",
+   "when": "1877–1928",
+   "text": [
+    "He was born on 13 October 1877 in Valsad in Gujarat. He studied at Elphinstone College in Bombay, took a master's degree in English and taught English and history at Gujarat College in Ahmedabad while studying law. In 1905 he was enrolled as an advocate in Bombay and soon became one of the most sought-after counsel at the Bombay High Court.",
+    "In 1928 the peasants of Bardoli refused to pay a raised land revenue, under the leadership of [[person:vallabhbhai-patel|Vallabhbhai Patel]]. When the government agreed to an inquiry, Desai presented the peasants' case, and the increase was cut down."
+   ]
+  },
+  {
+   "heading": "In the Congress",
+   "when": "1930–1945",
+   "text": [
+    "He joined the Congress in 1930, started a society to promote swadeshi goods and was jailed in 1932. After the elections of 1934 he led the Congress members in the Central Legislative Assembly, where he was known as a skilled debater. In 1940 he argued in the Assembly that India should not be drawn into a war that was not its own.",
+    "While most Congress leaders were in prison after the [[event:quit-india|Quit India movement]], he held talks with [[person:liaquat-ali-khan|Liaquat Ali Khan]] of the Muslim League. Early in 1945 news came out of the Desai–Liaquat proposal: a joint interim government at the centre, with equal numbers from the Congress and the League. Neither party took it up; Jinnah said he had not known of it, and many in the Congress felt Desai had acted without authority."
+   ]
+  },
+  {
+   "heading": "The Red Fort trial",
+   "when": "1945–1946",
+   "text": [
+    "In 1945 the British put officers of the [[dynasty:ina|Indian National Army]] on trial for waging war against the King. The first trial opened in the Red Fort in November 1945, against [[person:shah-nawaz-khan|Shah Nawaz Khan]], Prem Kumar Sahgal and Gurbaksh Singh Dhillon. Desai led their defence, with Jawaharlal Nehru and others. He argued that they had fought as soldiers of a free Indian government, under the laws of war, and his long speech was widely admired. The officers were convicted, but their sentences were remitted. Desai died in Bombay on 6 May 1946."
+   ]
+  }
+ ],
+ "legacy": [
+  "His defence at the Red Fort turned a court-martial into a national cause and is still studied by Indian lawyers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Red Fort trial, the proceedings of the Central Legislative Assembly, and newspaper reports of the Desai–Liaquat proposal."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he had the backing of Congress leaders for his talks with Liaquat Ali Khan in 1944–45."
+  }
+ ],
+ "related": [
+  "shah-nawaz-khan",
+  "liaquat-ali-khan",
+  "vallabhbhai-patel"
+ ],
+ "sources": [
+  {
+   "title": "Bhulabhai Desai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhulabhai_Desai",
+   "unverified": true
+  },
+  {
+   "title": "The story of Bhulabhai Desai, the lawyer who argued India her freedom (LiveLaw)",
+   "url": "https://www.livelaw.in/columns/the-story-of-bhulabhai-desai-the-lawyer-who-argued-india-her-freedom-161729"
+  },
+  {
+   "title": "M. C. Setalvad, Bhulabhai Desai (biography; e-book on the Delhi High Court website)",
+   "url": "https://delhihighcourt.nic.in/files/2025-09/Ebook/bhulabhaidesai00seta.pdf",
+   "unverified": true
+  }
+ ]
+}

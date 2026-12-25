@@ -1,0 +1,75 @@
+{
+ "id": "shah-mal",
+ "name": "Shah Mal",
+ "names": {
+  "hi": "शाहमल",
+  "kn": "ಷಾ ಮಲ್",
+  "ta": "ஷா மல்",
+  "te": "షా మల్",
+  "ml": "ഷാ മൽ"
+ },
+ "tagline": "Jat landholder who led the villages between Delhi and Meerut in revolt in 1857",
+ "life": "died 1857",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "baghpat",
+  "meerut",
+  "delhi"
+ ],
+ "summary": "Shah Mal was a Jat landholder of Bijraul village in the Baghpat area, between Delhi and Meerut. In 1857 he led the peasants of the surrounding villages in revolt against the Company, cut its roads and bridges, and sent supplies to the rebels in Delhi. He was killed in a fight with a British-led force on 18 July 1857.",
+ "story": [
+  {
+   "heading": "A grievance over land",
+   "when": "before 1857",
+   "text": [
+    "The country around Baraut and Baghpat was rich farmland watered by canals. Under Company rule the land revenue there was heavy, and many cultivators who could not pay lost their land to moneylenders and traders from the towns. Shah Mal belonged to a family of Jat cultivators with ties across a group of villages known as the chaurasi des, the eighty-four villages."
+   ]
+  },
+  {
+   "heading": "The revolt in the villages",
+   "when": "May–July 1857",
+   "text": [
+    "When the sepoys rose at Meerut on 10 May 1857 and marched to Delhi, the [[event:revolt-of-1857|revolt]] spread into the countryside between the two cities. Shah Mal went from village to village, often by night, and brought the headmen and cultivators out against the British. His men attacked government buildings, destroyed a bridge, dug up roads and cut the line of communication between Meerut and the British camp outside Delhi. They also sent grain to the rebels inside the city.",
+    "For some weeks he held a wide stretch of country. He made the bungalow of an official of the canal department his headquarters and held court there. The British saw him as a serious danger to their army at Delhi.",
+    "On 18 July 1857 a British-led force of volunteers and troops caught up with his men. Shah Mal was killed in the fight, and his head was cut off and displayed to frighten the villagers."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in western Uttar Pradesh as a peasant leader of 1857, and he is one of the examples Indian school textbooks give of how the revolt became a rising of villagers, not only of soldiers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British accounts of the fighting around Meerut and Baghpat in 1857, and later studies of the rural revolt by historians such as Eric Stokes."
+  },
+  {
+   "label": "tradition",
+   "text": "Almost nothing is known of his life before 1857, not even the year of his birth; local memory fills some of the gaps."
+  }
+ ],
+ "related": [
+  "rao-tula-ram",
+  "bakht-khan",
+  "bahadur-shah-zafar"
+ ],
+ "sources": [
+  {
+   "title": "Sah Mal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sah_Mal",
+   "unverified": true
+  },
+  {
+   "title": "NCERT, Our Pasts III, Class 8 history, chapter 'When People Rebel'",
+   "url": "https://www.selfstudys.com/books/ncert-old-book/english/8th/our-pasts-iii-part-1/05-when-people-rebel/17840",
+   "unverified": true
+  },
+  {
+   "title": "Eric Stokes, The Peasant Armed: The Indian Revolt of 1857 (Oxford, 1986)",
+   "url": "https://openlibrary.org/search?q=The+Peasant+Armed+Stokes",
+   "unverified": true
+  }
+ ]
+}

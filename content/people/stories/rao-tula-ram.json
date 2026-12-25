@@ -1,0 +1,83 @@
+{
+ "id": "rao-tula-ram",
+ "name": "Rao Tula Ram",
+ "names": {
+  "hi": "राव तुलाराम",
+  "kn": "ರಾವ್ ತುಲಾ ರಾಮ್",
+  "ta": "ராவ் துலா ராம்",
+  "te": "రావ్ తులా రామ్",
+  "ml": "റാവു തുലാ റാം"
+ },
+ "tagline": "Ahir chief of Rewari who ruled his district for the rebels in 1857 and died in exile in Kabul",
+ "life": "1825–1863",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "rewari",
+  "delhi",
+  "kabul"
+ ],
+ "summary": "Rao Tula Ram was the young head of an Ahir family that held estates around Rewari, south-west of Delhi. In May 1857 he took over the district, ran it for the rebels and sent money, grain and men to the defenders of Delhi. After Delhi fell, his forces were defeated at Nasibpur near Narnaul in November 1857. He escaped, went abroad to seek help against the British, and died in Kabul in 1863.",
+ "story": [
+  {
+   "heading": "Rewari in 1857",
+   "when": "1825–1857",
+   "text": [
+    "He was born on 9 December 1825 at Rampura near Rewari, into the family of Rao Puran Singh, chiefs of the Ahir landholders of the area.",
+    "When the sepoys rose at Meerut and Delhi in May 1857, at the start of the [[event:revolt-of-1857|revolt]], Tula Ram and his cousin Gopal Dev removed the Company's officials at Rewari and took charge of the district on 17 May. He collected revenue, raised a force of several thousand men and set up a workshop to make guns. He accepted the authority of [[person:bahadur-shah-zafar|Bahadur Shah Zafar]] in Delhi and sent him money, men and grain through the summer siege."
+   ]
+  },
+  {
+   "heading": "Nasibpur",
+   "when": "November 1857",
+   "text": [
+    "After the British took Delhi in September 1857, a column under Colonel Gerrard marched against Rewari. Tula Ram withdrew, and on 16 November 1857 the two sides fought at Nasibpur near Narnaul. The British commander was killed, but Tula Ram's forces were beaten with heavy losses, among them several of his commanders. A memorial at Nasibpur now marks the battlefield.",
+    "Tula Ram escaped. According to later accounts, he joined the forces of [[person:tatya-tope|Tatya Tope]] in Rajasthan for a time."
+   ]
+  },
+  {
+   "heading": "Exile",
+   "when": "1858–1863",
+   "text": [
+    "When the revolt had failed, he left India to seek help abroad. He is said to have travelled to Iran and Afghanistan, and to have sought support from the Shah of Iran and from Dost Muhammad Khan, the ruler of Afghanistan. Nothing came of it. He died in Kabul on 23 September 1863, aged 37. The British confiscated his estates."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Haryana as its leading hero of 1857. The government issued a postage stamp in his honour in 2001, and a fair in his memory is held at Rampura each year."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military and district records of 1857, the record of the battle at Nasibpur, and the confiscation of his estates."
+  },
+  {
+   "label": "tradition",
+   "text": "The details of his travels in Iran and Afghanistan, and of his time with Tatya Tope, come from family and local accounts written down later."
+  }
+ ],
+ "related": [
+  "bahadur-shah-zafar",
+  "tatya-tope",
+  "shah-mal"
+ ],
+ "sources": [
+  {
+   "title": "Rao Tula Ram (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rao_Tula_Ram",
+   "unverified": true
+  },
+  {
+   "title": "Rao Tularam Singh 1825–1863 (Vajiram and Ravi)",
+   "url": "https://vajiramandravi.com/current-affairs/rao-tularam-singh/",
+   "unverified": true
+  },
+  {
+   "title": "Dictionary of Martyrs: India's Freedom Struggle 1857–1947, Vol. 1 (Ministry of Culture)",
+   "url": "https://www.indiaculture.gov.in/sites/default/files/pdf/Martyrs_Vol_1_Part_I_06_03_2019.pdf",
+   "unverified": true
+  }
+ ]
+}

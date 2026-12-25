@@ -1,0 +1,79 @@
+{
+ "id": "chittaranjan-das",
+ "name": "Chittaranjan Das",
+ "names": {
+  "hi": "चित्तरंजन दास",
+  "kn": "ಚಿತ್ತರಂಜನ್ ದಾಸ್",
+  "ta": "சித்தரஞ்சன் தாஸ்",
+  "te": "చిత్తరంజన్ దాస్",
+  "ml": "ചിത്തരഞ്ജൻ ദാസ്"
+ },
+ "tagline": "Calcutta barrister and poet who gave up his practice for non-cooperation, founded the Swaraj Party and became Calcutta's first mayor",
+ "life": "1870–1925",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta"
+ ],
+ "summary": "Chittaranjan Das was one of the richest lawyers in India when he gave up his practice in 1920 to join Gandhi's non-cooperation movement. He led the movement in Bengal, went to jail, and then founded the Swaraj Party with Motilal Nehru to fight the British from inside the councils. He made a pact to share power with Bengal's Muslims and became the first mayor of Calcutta, but died in 1925 at 54. Bengal called him 'Deshbandhu', friend of the country.",
+ "story": [
+  {
+   "heading": "The lawyer",
+   "when": "1870–1919",
+   "text": [
+    "He was born in Calcutta on 5 November 1870 and studied in England, where he qualified as a barrister. Back in Calcutta he also wrote poetry in Bengali. He became famous in 1908–09 as the lawyer who defended [[person:aurobindo-ghose|Aurobindo Ghose]] in the Alipore bomb case; Aurobindo was acquitted in May 1909. In 1919 he served on the Congress inquiry into the killings at [[event:jallianwala-bagh|Jallianwala Bagh]]."
+   ]
+  },
+  {
+   "heading": "Non-cooperation",
+   "when": "1920–1922",
+   "text": [
+    "At first he doubted Gandhi's plan, but at the Nagpur session of December 1920 he backed it. He gave up one of the largest legal practices in India and became the leader of the movement in Bengal. A young civil servant, [[person:subhas-chandra-bose|Subhas Chandra Bose]], resigned in 1921 to work under him. Das was jailed late in 1921, and was elected president of that year's Congress while still in prison. When Gandhi called off the movement after Chauri Chaura in February 1922, Das was among the leaders who thought it a grave mistake."
+   ]
+  },
+  {
+   "heading": "Swaraj Party and Calcutta",
+   "when": "1922–1925",
+   "text": [
+    "As president of the Gaya session of December 1922 he asked the Congress to contest the new councils. It refused, and on 1 January 1923 he and [[person:motilal-nehru|Motilal Nehru]] formed the Swaraj Party to enter the councils and obstruct the government from within. The Swarajists did well in Bengal in the elections of 1923. In Bengal he made a pact with Muslim leaders to share government jobs and seats more fairly; supporters saw it as the way to unity, while many Hindu leaders in Bengal and in the Congress opposed it.",
+    "In 1924 he became the first mayor of the Calcutta Corporation, with Bose as its chief executive officer. He died at Darjeeling on 16 June 1925. He left his house to the public, and it became a hospital for women, the Chittaranjan Seva Sadan."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Bengal Pact lapsed after his death, and many historians count its failure as a lost chance for Hindu–Muslim partnership in Bengal. His idea of fighting both inside and outside the councils outlived him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records of the Alipore case, Congress and Swaraj Party records, Calcutta Corporation papers, newspapers and his own speeches and poems."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Bengal Pact could have held Bengal's Hindus and Muslims together had he lived."
+  }
+ ],
+ "related": [
+  "motilal-nehru",
+  "subhas-chandra-bose",
+  "aurobindo-ghose"
+ ],
+ "sources": [
+  {
+   "title": "Chittaranjan Das (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chittaranjan_Das",
+   "unverified": true
+  },
+  {
+   "title": "Sumit Sarkar, Modern India 1885–1947 (Macmillan, 1983)",
+   "url": "https://openlibrary.org/search?q=Modern+India+1885-1947+Sumit+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Bipan Chandra and others, India's Struggle for Independence (Penguin, 1989)",
+   "url": "https://openlibrary.org/search?q=India's+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  }
+ ]
+}

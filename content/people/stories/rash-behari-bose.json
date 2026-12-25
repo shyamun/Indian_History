@@ -1,0 +1,88 @@
+{
+ "id": "rash-behari-bose",
+ "name": "Rash Behari Bose",
+ "names": {
+  "hi": "रासबिहारी बोस",
+  "kn": "ರಾಸ್ ಬಿಹಾರಿ ಬೋಸ್",
+  "ta": "ராஷ் பிஹாரி போஸ்",
+  "te": "రాస్ బిహారీ బోస్",
+  "ml": "റാഷ് ബിഹാരി ബോസ്"
+ },
+ "tagline": "Bengali revolutionary who planned the bomb attack on the viceroy in 1912, escaped to Japan, and in 1942–43 led the Indian Independence League there",
+ "life": "1886–1945",
+ "regions": [
+  "ganga",
+  "northwest",
+  "seasia"
+ ],
+ "places": [
+  "dehradun",
+  "delhi"
+ ],
+ "summary": "Rash Behari Bose was a Bengali clerk at the Forest Research Institute in Dehradun who led a secret life as a revolutionary. He planned the bomb attack on the viceroy, Lord Hardinge, in Delhi in 1912 and helped prepare the failed rising of Indian soldiers in February 1915. He then escaped to Japan, where he married, became a citizen and lived for thirty years. In the Second World War he led the Indian Independence League and helped form the first Indian National Army, which he handed to Subhas Chandra Bose in 1943.",
+ "story": [
+  {
+   "heading": "The clerk at Dehradun",
+   "when": "1886–1912",
+   "text": [
+    "He was born in Bengal in 1886. Most accounts name the village of Subaldaha in Burdwan district; some say Chandannagar, the French town near Calcutta where he grew up and went to school. As a young man he was drawn into the secret societies of Bengal. He took a job as a clerk at the Forest Research Institute in Dehradun, which gave him cover to travel and to build a network in northern India."
+   ]
+  },
+  {
+   "heading": "The bomb and the rising",
+   "when": "1912–1915",
+   "text": [
+    "On 23 December 1912 the viceroy, Lord Hardinge, rode on an elephant into Delhi, the new capital. In Chandni Chowk a bomb was thrown into the procession. Hardinge was wounded and an attendant was killed. Bose had planned the attack, and his young follower [[person:basanta-kumar-biswas|Basanta Kumar Biswas]] is believed to have thrown the bomb. Bose returned to Dehradun and was not caught.",
+    "During the First World War he worked with returning members of the Ghadar party, among them [[person:vishnu-ganesh-pingle|Vishnu Ganesh Pingle]], on a plan for Indian regiments from Punjab to Bengal to rise together in February 1915. A police informer betrayed the date, and the plan collapsed. Many of his comrades were hanged. Bose escaped and in 1915 sailed to Japan, reports say under a false name. Read about [[dynasty:revolutionaries|the revolutionaries]]."
+   ]
+  },
+  {
+   "heading": "The Bose of Nakamuraya",
+   "when": "1915–1941",
+   "text": [
+    "Britain asked Japan to hand him over. Japanese nationalists who sympathised with Asian movements against European rule hid him, and the Soma family sheltered him at their Nakamuraya bakery in Shinjuku, Tokyo. He later married the family's daughter, and they had two children. He became a Japanese citizen in 1923. He wrote and spoke for India's freedom, and in Japan he is also remembered for the Indian-style curry he helped the bakery's kitchen create."
+   ]
+  },
+  {
+   "heading": "The league and the army",
+   "when": "1942–1945",
+   "text": [
+    "When Japan went to war with Britain, he was the senior Indian leader in East Asia. In 1942 he presided over conferences of Indians in Tokyo and Bangkok and became president of the Indian Independence League, which backed the first Indian National Army raised by [[person:mohan-singh|Mohan Singh]]. When that army broke up at the end of 1942, Bose kept the league going. In July 1943, in Singapore, he handed the league and the army over to [[person:subhas-chandra-bose|Subhas Chandra Bose]]. He died in Tokyo in January 1945, before the war ended."
+   ]
+  }
+ ],
+ "legacy": [
+  "He linked the secret societies of the First World War with the armed struggle of the Second, and kept the idea of an Indian army abroad alive until Subhas Chandra Bose took it over."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records of the Delhi and Lahore conspiracy cases, British intelligence files, Japanese records and his own writings in Japan."
+  },
+  {
+   "label": "debated",
+   "text": "His birthplace, Subaldaha or Chandannagar, and how far his work in Japan in the war years served India's cause and how far it served Japan's."
+  }
+ ],
+ "related": [
+  "basanta-kumar-biswas",
+  "mohan-singh",
+  "subhas-chandra-bose"
+ ],
+ "sources": [
+  {
+   "title": "Rash Behari Bose: the Indian freedom fighter Japan remembers as its beloved chef (ThePrint)",
+   "url": "https://theprint.in/theprint-essential/rash-behari-bose-the-indian-freedom-fighter-japan-remembers-as-its-beloved-chef/62722"
+  },
+  {
+   "title": "Takeshi Nakajima, Bose of Nakamuraya: An Indian Revolutionary in Japan (Promilla, 2009)",
+   "url": "https://openlibrary.org/search?q=Bose+of+Nakamuraya",
+   "unverified": true
+  },
+  {
+   "title": "Rash Behari Bose (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rash_Behari_Bose",
+   "unverified": true
+  }
+ ]
+}

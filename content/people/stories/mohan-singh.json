@@ -1,0 +1,80 @@
+{
+ "id": "mohan-singh",
+ "name": "Mohan Singh",
+ "names": {
+  "hi": "मोहन सिंह",
+  "kn": "ಮೋಹನ್ ಸಿಂಗ್",
+  "ta": "மோகன் சிங்",
+  "te": "మోహన్ సింగ్",
+  "ml": "മോഹൻ സിംഗ്"
+ },
+ "tagline": "Punjabi army captain who formed the first Indian National Army from prisoners of war in 1942 and was arrested by the Japanese when he dissolved it",
+ "life": "1909–1989",
+ "regions": [
+  "seasia",
+  "northwest"
+ ],
+ "places": [
+  "singapore"
+ ],
+ "summary": "Mohan Singh was a Sikh officer of the British Indian army who was taken prisoner in Malaya in December 1941. With the help of a Japanese officer, Major Fujiwara, he began to turn Indian prisoners of war into an Indian National Army. By the end of 1942 he had fallen out with the Japanese, dissolved the army and been arrested. Subhas Chandra Bose revived it the next year; Mohan Singh later sat in the Rajya Sabha.",
+ "story": [
+  {
+   "heading": "Sepoy to captain",
+   "when": "1909–1941",
+   "text": [
+    "He was born in 1909 near Sialkot in Punjab. In 1927 he joined the 14th Punjab Regiment as an ordinary soldier, and he later won a commission as an officer. In 1941 he was a captain with a battalion of that regiment in northern Malaya when Japan attacked."
+   ]
+  },
+  {
+   "heading": "The first Indian National Army",
+   "when": "1941–1942",
+   "text": [
+    "In mid-December 1941, after the British lines broke, he surrendered near Alor Setar. He met Pritam Singh, a Sikh activist of the Indian Independence League, and Major Fujiwara Iwaichi, the Japanese officer in charge of contacts with Indians. They agreed that Mohan Singh would gather Indian prisoners into an army to free India from British rule.",
+    "When Singapore fell in February 1942, the Japanese handed tens of thousands of Indian prisoners over to him. Many joined; others refused and stayed in the camps. In June 1942 a conference of Indians in Bangkok, led by [[person:rash-behari-bose|Rash Behari Bose]], backed the plan, and the [[dynasty:ina|Indian National Army]] was formally set up on 1 September 1942 with Mohan Singh as its general.",
+    "Soon he and the Japanese disagreed. He wanted the army treated as the force of an independent ally; the Japanese, he came to believe, wanted only helpers. In December 1942 he refused to go on, dissolved the army, and on 29 December the Japanese military police arrested him. He was held until the end of the war."
+   ]
+  },
+  {
+   "heading": "After the war",
+   "when": "1945–1989",
+   "text": [
+    "[[person:subhas-chandra-bose|Subhas Chandra Bose]] revived the army in 1943, and it fought without him. After Japan's surrender, the British brought Mohan Singh back to India as a prisoner. When Punjab was divided in 1947, his home area went to Pakistan, and he settled at Jugiana near Ludhiana. He joined the Congress and was twice elected to the Rajya Sabha. He died at Jugiana on 26 December 1989."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the first to try to build an Indian army out of prisoners of war to fight for India's freedom; the army that Subhas Chandra Bose led grew from what he started."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British intelligence files, Japanese records and the memoirs of Major Fujiwara and of Mohan Singh himself."
+  },
+  {
+   "label": "debated",
+   "text": "How freely the prisoners chose to join, how many did, and how far Mohan Singh's men pressed those who refused."
+  }
+ ],
+ "related": [
+  "rash-behari-bose",
+  "subhas-chandra-bose",
+  "gurbaksh-singh-dhillon"
+ ],
+ "sources": [
+  {
+   "title": "Mohan Singh, General (1909–1989) (Encyclopaedia of Sikhism, Punjabi University, Patiala)",
+   "url": "https://eos.learnpunjabi.org/MOHAN%20SINGH%20GENERAL%20(1909-1989).html"
+  },
+  {
+   "title": "Mohan Singh (general) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohan_Singh_(general)",
+   "unverified": true
+  },
+  {
+   "title": "Peter Ward Fay, The Forgotten Army: India's Armed Struggle for Independence, 1942–1945 (University of Michigan Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Forgotten+Army+Peter+Ward+Fay",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "veer-surendra-sai",
+ "name": "Veer Surendra Sai",
+ "names": {
+  "hi": "वीर सुरेंद्र साय",
+  "kn": "ವೀರ ಸುರೇಂದ್ರ ಸಾಯಿ",
+  "ta": "வீர் சுரேந்திர சாய்",
+  "te": "వీర్ సురేంద్ర సాయి",
+  "ml": "വീർ സുരേന്ദ്ര സായ്"
+ },
+ "tagline": "Claimant to the throne of Sambalpur who fought the British for decades and spent most of his life in prison",
+ "life": "1809–1884",
+ "regions": [
+  "east",
+  "central"
+ ],
+ "places": [
+  "sambalpur"
+ ],
+ "summary": "Surendra Sai belonged to the Chauhan ruling family of Sambalpur in western Odisha and claimed its throne, which the British refused him. He fought them from 1827, was jailed at Hazaribagh in 1840, and was freed by rebel sepoys in 1857. He then led a guerrilla war in the hills of Sambalpur until he surrendered in 1862. Arrested again in 1864, he spent the rest of his life in the fort of Asirgarh, where he died in 1884.",
+ "story": [
+  {
+   "heading": "A disputed throne",
+   "when": "1809–1857",
+   "text": [
+    "He was born on 23 January 1809 at Khinda near Sambalpur. His family descended from an earlier raja of Sambalpur, Madhukar Sai. When Raja Maharaj Sai died without a son in 1827, the British placed his widow on the throne, and later an elderly landholder, Narayan Singh. Surendra, then eighteen, believed the throne was his, and many landholders and Adivasi chiefs of the area backed him.",
+    "Years of fighting followed. In 1840, after a raid in which a rival landholder was killed, he was captured with his brother and his uncle and sentenced to life imprisonment in Hazaribagh jail. When Narayan Singh died without an heir in 1849, the Company annexed Sambalpur."
+   ]
+  },
+  {
+   "heading": "The guerrilla war",
+   "when": "1857–1862",
+   "text": [
+    "On 30 July 1857, during the [[event:revolt-of-1857|revolt]], sepoys at Hazaribagh broke open the jail and freed him. He returned to Sambalpur with his followers. For more than four years he and his brothers fought from forts in the hills and forests, such as Debrigarh, cutting the roads and the post. His followers included Gond, Binjhal and other Adivasi fighters and many local landholders. His brother Chhabila was killed in a fight in December 1857.",
+    "In 1862, persuaded by the British officer Major Impey and by his brothers who had already surrendered, Surendra Sai gave himself up."
+   ]
+  },
+  {
+   "heading": "Prison to the end",
+   "when": "1864–1884",
+   "text": [
+    "In January 1864 he was arrested again, with several members of his family, on charges of plotting a new rising. A court sentenced him, and when an appeal set the sentence aside, the government held him anyway under an old regulation that allowed imprisonment without trial. He was kept in the fort of Asirgarh in central India for twenty years and is said to have lost his sight there. He died on 28 February 1884, having spent some 37 years of his life in prison."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured in Odisha as Veer Surendra Sai, and the Veer Surendra Sai University of Technology at Burla is named after him. His birthday, 23 January, is marked in western Odisha each year."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British district records of Sambalpur, the reports of officers who fought him, and the court records of 1840 and 1864."
+  },
+  {
+   "label": "tradition",
+   "text": "Many details of his campaigns and companions come from local histories and songs of western Odisha."
+  }
+ ],
+ "related": [
+  "kunwar-singh",
+  "birsa-munda",
+  "rao-tula-ram"
+ ],
+ "sources": [
+  {
+   "title": "Surendra Sai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Surendra_Sai",
+   "unverified": true
+  },
+  {
+   "title": "Veer Surendra Sai (Odisha Review, August 2012, Government of Odisha)",
+   "url": "https://magazines.odisha.gov.in/Orissareview/2012/August/engpdf/9-11.pdf"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "lala-lajpat-rai",
+ "name": "Lala Lajpat Rai",
+ "names": {
+  "hi": "लाला लाजपत राय",
+  "kn": "ಲಾಲಾ ಲಜಪತ್ ರಾಯ್",
+  "ta": "லாலா லஜபதி ராய்",
+  "te": "లాలా లజపతిరాయ్",
+  "ml": "ലാലാ ലജ്പത് റായ്"
+ },
+ "tagline": "Punjab lawyer, Arya Samaj leader and nationalist, the 'Punjab Kesari', who died after a police beating in 1928",
+ "life": "1865–1928",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore"
+ ],
+ "summary": "Lala Lajpat Rai was a lawyer from Punjab who helped build schools, a bank and a national movement. With Tilak and Bipin Chandra Pal he led the more radical wing of the Congress, was deported without trial in 1907 and spent the First World War in America. In October 1928 the police beat him at a protest in Lahore against the Simon Commission, and he died weeks later. People called him 'Punjab Kesari', the lion of Punjab.",
+ "story": [
+  {
+   "heading": "Lawyer and Arya Samaji",
+   "when": "1865–1905",
+   "text": [
+    "He was born on 28 January 1865 in the Ferozepur district of Punjab, the son of a schoolteacher. He studied law at Lahore and practised in Hisar and then Lahore. As a young man he joined the Arya Samaj, the reform movement of Dayananda Saraswati, and he helped build the Dayanand Anglo-Vedic College in Lahore and later the Punjab National Bank, a bank run by Indians. Many later leaders of Punjab came from the Arya Samaj's ranks."
+   ]
+  },
+  {
+   "heading": "Lal, Bal, Pal",
+   "when": "1905–1919",
+   "text": [
+    "After the [[event:partition-of-bengal-and-swadeshi|partition of Bengal]] in 1905, he joined [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] and [[person:bipin-chandra-pal|Bipin Chandra Pal]] in calling for boycott and self-rule; people called the three 'Lal, Bal, Pal'. In 1907, when farmers in Punjab protested against new canal-colony laws, the government deported him and [[person:ajit-singh|Ajit Singh]] to Mandalay in Burma without trial, under an old regulation of 1818. He was released later that year.",
+    "He was abroad when the First World War began and spent most of it in the United States. There he founded the Indian Home Rule League of America and wrote and lectured on India's case for self-rule. He came home in 1920."
+   ]
+  },
+  {
+   "heading": "The last protest",
+   "when": "1920–1928",
+   "text": [
+    "In 1920 he presided over the special session of the Congress at Calcutta that took up non-cooperation, and became the first president of the All India Trade Union Congress. He was jailed during non-cooperation. In the 1920s, as riots between Hindus and Muslims spread, he also worked with the Hindu Mahasabha; admirers see this as defending his community, critics as a turn towards religious politics. In 1928 he wrote Unhappy India, a reply to an American book that had attacked Indian society.",
+    "On 30 October 1928 he led a silent protest at Lahore against the all-British Simon Commission. On the orders of the police superintendent, James Scott, the police charged with lathis, and he was struck on the chest. He died on 17 November. Young revolutionaries around [[person:bhagat-singh|Bhagat Singh]] set out to avenge him, and in December killed a police officer, John Saunders, in mistake for Scott."
+   ]
+  }
+ ],
+ "legacy": [
+  "Schools, a bank and the Lajpat Nagar districts of Indian cities carry his name; the manner of his death turned a generation of young Punjabis to revolution."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own books and speeches, newspaper reports, Congress records and government files on his deportation and on the Lahore protest."
+  },
+  {
+   "label": "debated",
+   "text": "How far the blows of 30 October caused his death, which the government denied, and how to judge his work with the Hindu Mahasabha in the 1920s."
+  }
+ ],
+ "related": [
+  "bal-gangadhar-tilak",
+  "bipin-chandra-pal",
+  "bhagat-singh"
+ ],
+ "sources": [
+  {
+   "title": "Lala Lajpat Rai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lala_Lajpat_Rai",
+   "unverified": true
+  },
+  {
+   "title": "Lala Lajpat Rai, Unhappy India (1928)",
+   "url": "https://openlibrary.org/search?q=Unhappy+India+Lajpat+Rai",
+   "unverified": true
+  },
+  {
+   "title": "Bipan Chandra and others, India's Struggle for Independence (Penguin, 1989)",
+   "url": "https://openlibrary.org/search?q=India's+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  }
+ ]
+}
