@@ -1,0 +1,88 @@
+{
+ "id": "nedunjeliyan-pandya",
+ "name": "Nedunjeliyan Pandya",
+ "names": {
+  "hi": "नेडुंजेलियन पांड्य",
+  "kn": "ನೆಡುಂಜೆಳಿಯನ್ ಪಾಂಡ್ಯ",
+  "ta": "பாண்டியன் நெடுஞ்செழியன்",
+  "te": "నెడుంజెళియన్ పాండ్యుడు",
+  "ml": "നെടുഞ്ചെഴിയൻ പാണ്ഡ്യൻ"
+ },
+ "tagline": "Pandya king of Madurai in the Sangam poems, who as a young king beat the Chera, the Chola and five chiefs at Talaiyalanganam",
+ "life": "c. 2nd–3rd century CE",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Nedunjeliyan was a Pandya king of Madurai in the age of the Sangam poems. Soon after he came to the throne, while still young, he defeated the united armies of the Chera and Chola kings and five lesser chiefs at Talaiyalanganam. Poets remembered him as the Pandya who won at Talaiyalanganam, and two long poems are addressed to him. He is known only from poems, and his dates are uncertain.",
+ "story": [
+  {
+   "heading": "The young king's vow",
+   "when": "c. 2nd–3rd century CE",
+   "text": [
+    "The [[dynasty:tamil-kings|three crowned kings]] of the Tamils fought one another without end. When Nedunjeliyan came to the throne in Madurai, the poems say, his neighbours took the young king for easy prey. The Chera and Chola kings marched against him with five chiefs of the hills, the Velir.",
+    "One poem in the Purananuru, the anthology of four hundred poems of war and wisdom, is given to the king himself. In it he answers those who mocked his youth with a vow: if he does not scatter their armies, let poets such as Mangudi Marudan refuse to sing of his land. He met the allies at Talaiyalanganam, usually placed in the Kaveri delta, in Chola country, and won. Other poems praise the victory and his gifts to poets."
+   ]
+  },
+  {
+   "heading": "Madurai in the poems",
+   "when": "c. 2nd–3rd century CE",
+   "text": [
+    "The poet Mangudi Marudanar addressed to him the Maduraikkanchi, one of the Ten Idylls (Pattuppattu). In nearly 800 lines it describes his city: its markets by day and by night, its temples and festivals, and the port of Korkai, where pearls were fished. It also reminds the king that all glory passes. Old notes on another of the Ten Idylls, the Nedunalvadai by Nakkirar, name him as its hero; it sets a lonely queen in the palace against a king in his winter war camp.",
+    "These are the fullest pictures we have of a Tamil royal city of the time, though poets who lived on a king's gifts praised him freely. See [[dynasty:pandyas|the Pandyas]] for the later kings of Madurai."
+   ]
+  },
+  {
+   "heading": "Not the king of the epic",
+   "when": "a different king",
+   "text": [
+    "He is not the Pandya Nedunjeliyan of the epic Silappatikaram, who wrongly has the merchant Kovalan put to death and dies of grief when he learns his mistake. The epic calls that king the one who defeated the Aryan army, and places him in the time of the Chera [[person:senguttuvan-chera|Senguttuvan]]; most scholars treat the two as different men. A Tamil-Brahmi cave inscription at Mangulam near Madurai also names a Nedunjeliyan, but it is usually dated much earlier."
+   ]
+  }
+ ],
+ "legacy": [
+  "His victory at Talaiyalanganam, won as a young man against all his neighbours, is one of the best-known battles of early Tamil history, and the Maduraikkanchi is still read as a portrait of ancient Madurai."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Sangam poems addressed to him, chiefly the Maduraikkanchi and poems of the Purananuru. They are poetry written for a patron, not chronicles."
+  },
+  {
+   "label": "tradition",
+   "text": "The notes that name each poem's poet and king were added by later editors."
+  },
+  {
+   "label": "debated",
+   "text": "The dates of the Sangam poems, and so of the king; where Talaiyalanganam was; and how the several Pandya kings called Nedunjeliyan relate to one another."
+  }
+ ],
+ "related": [
+  "senguttuvan-chera",
+  "karikala-chola"
+ ],
+ "sources": [
+  {
+   "title": "George L. Hart and Hank Heifetz (trans.), The Four Hundred Songs of War and Wisdom: An Anthology of Poems from Classical Tamil, the Purananuru (Columbia University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Four+Hundred+Songs+of+War+and+Wisdom",
+   "unverified": true
+  },
+  {
+   "title": "J. V. Chelliah, Pattupattu: Ten Tamil Idylls (1946)",
+   "url": "https://openlibrary.org/search?q=Pattupattu+Ten+Tamil+Idylls+Chelliah",
+   "unverified": true
+  },
+  {
+   "title": "Kamil Zvelebil, The Smile of Murugan: On Tamil Literature of South India (Brill, 1973)",
+   "url": "https://openlibrary.org/search?q=The+Smile+of+Murugan+Zvelebil",
+   "unverified": true
+  },
+  {
+   "title": "Pandya dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+   "unverified": true
+  }
+ ]
+}

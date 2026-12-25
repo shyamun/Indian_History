@@ -1,0 +1,74 @@
+{
+ "id": "vasudeva-kanva",
+ "name": "Vasudeva Kanva",
+ "names": {
+  "hi": "वासुदेव कण्व",
+  "kn": "ವಾಸುದೇವ ಕಣ್ವ",
+  "ta": "வாசுதேவ கண்வர்",
+  "te": "వాసుదేవ కణ్వుడు",
+  "ml": "വാസുദേവ കണ്വൻ"
+ },
+ "tagline": "Minister of the last Shunga king who, the Puranas say, overthrew his master and founded the short-lived Kanva dynasty",
+ "life": "ruled c. 73–64 BCE",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "pataliputra",
+  "vidisha"
+ ],
+ "summary": "Vasudeva was a Brahmin minister at the court of [[person:devabhuti|Devabhuti]], the last [[dynasty:shungas-and-kanvas|Shunga]] king. Around 73 BCE, the Puranas say, he overthrew his master and became king himself, the first of four Kanva kings. A later writer says he had Devabhuti killed by a slave girl disguised as the queen. No inscription or coin of his is known.",
+ "story": [
+  {
+   "heading": "From minister to king",
+   "when": "c. 73–64 BCE",
+   "text": [
+    "The Puranas, Sanskrit texts whose king lists were written down long after these events, say that the minister Vasudeva overthrew Devabhuti, a king given to pleasure, and took the throne. They call his family the Kanvas or Kanvayanas, Brahmins like the Shungas, and give Vasudeva a reign of nine years.",
+    "About seven centuries later [[person:banabhatta|Banabhatta]], in his Harshacharita, sharpened the story: Devabhuti was killed by a slave girl dressed as the queen, at the bidding of his minister Vasudeva. It is a moral tale, but it agrees with the Puranas that the minister was behind the king's fall. Read [[event:shunga-dynasty|the Shunga dynasty]]."
+   ]
+  },
+  {
+   "heading": "Four Kanva kings",
+   "when": "c. 73–28 BCE",
+   "text": [
+    "The Puranas name three kings after him, Bhumimitra, Narayana and Susharman, and give the four of them 45 years in all. Then, they say, Simuka of the Andhras, the [[dynasty:satavahanas|Satavahanas]], killed Susharman and took the land. Where the Kanvas ruled is not recorded; the Shungas before them had held Pataliputra and Vidisha. How the Puranic dates fit with the Satavahanas' own records is debated."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave his name to the Kanva dynasty, the last royal house of the old Magadhan heartland before a long gap that ended with the Guptas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The king lists of the Puranas and Banabhatta's Harshacharita. No inscription or coin can be tied to him, and the record is very thin."
+  },
+  {
+   "label": "debated",
+   "text": "The dates and size of the Kanva kingdom, and how and when it fell to the Satavahanas."
+  }
+ ],
+ "related": [
+  "devabhuti",
+  "pushyamitra-shunga",
+  "simuka"
+ ],
+ "sources": [
+  {
+   "title": "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (Oxford University Press, 1913)",
+   "url": "https://openlibrary.org/search?q=The+Purana+Text+of+the+Dynasties+of+the+Kali+Age",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Kanva dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kanva_dynasty",
+   "unverified": true
+  }
+ ]
+}

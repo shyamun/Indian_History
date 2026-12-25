@@ -1,0 +1,87 @@
+{
+ "id": "senguttuvan-chera",
+ "name": "Senguttuvan Chera",
+ "names": {
+  "hi": "सेंगुट्टुवन चेर",
+  "kn": "ಸೆಂಗುಟ್ಟುವನ್ ಚೇರ",
+  "ta": "சேரன் செங்குட்டுவன்",
+  "te": "సెంగుట్టువన్ చేరుడు",
+  "ml": "ചേരൻ ചെങ്കുട്ടുവൻ"
+ },
+ "tagline": "Chera king of the Sangam age, praised in the Patirruppattu, whom the epic Silappatikaram made the builder of a temple to Kannagi",
+ "life": "c. 2nd century CE",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "muziris"
+ ],
+ "summary": "Senguttuvan, 'the Red Kuttuvan', was a Chera king of the west coast in the age of the Sangam poems. A set of ten poems by the poet Paranar praises him as a war leader and a giver of gifts. Centuries later the Tamil epic Silappatikaram made him the king who marched to the Himalaya for a stone to carve an image of Kannagi, the faithful wife who burned Madurai. The march is legend, but it made him one of the best-known kings of early Tamil history.",
+ "story": [
+  {
+   "heading": "In the Sangam poems",
+   "when": "c. 2nd century CE",
+   "text": [
+    "The Cheras, one of the [[dynasty:tamil-kings|three crowned kings]] of the Tamils, ruled what is now Kerala and the Kongu country, with the pepper port of Muziris on their coast. The Patirruppattu, 'Ten Tens', is a collection of ten sets of ten poems, each praising a Chera king. Its fifth set, by Paranar, praises a Kuttuvan 'who drove back the sea', usually taken to be Senguttuvan. It praises his wars, among them against the Kongu people, and his gifts to poets. The same collection names his father as Imayavaramban Nedum Cheralatan, 'whose border is the Himalaya'."
+   ]
+  },
+  {
+   "heading": "The king of the epic",
+   "when": "in the later epic",
+   "text": [
+    "The Silappatikaram, 'the Tale of an Anklet', tells of Kannagi, a merchant's wife from Puhar. Her husband Kovalan was put to death in Madurai on a false charge of stealing the queen's anklet. Kannagi proved his innocence with her own anklet before the Pandya king, cursed the city, and it burned. She walked west into the Chera hills and was taken up to heaven. The epic is said to be by Ilango Adigal, who is called Senguttuvan's younger brother, a prince who became a monk.",
+    "In its third book, hill people tell Senguttuvan of the woman who rose to heaven. He resolves to honour her as a goddess, Pattini, and marches north for a stone from the Himalaya. He defeats two northern kings, Kanaka and Vijaya, who had mocked Tamil kings, makes them carry the stone, and has it bathed in the Ganga. Back in his capital, Vanji, he consecrates her image, and among the kings who come is Gajabahu of Lanka."
+   ]
+  },
+  {
+   "heading": "Dating a legend",
+   "when": "debated",
+   "text": [
+    "The chronicles of [[dynasty:kings-of-lanka|Lanka]] name a king Gajabahu I, usually placed in the second century CE. Historians long used this meeting to date Senguttuvan. Others reply that the epic was written centuries later, perhaps in the fifth or sixth century, and that the meeting may be the poet's invention. Where Vanji was is also argued: at Karur in Tamil Nadu, or near Kodungallur in Kerala."
+   ]
+  }
+ ],
+ "legacy": [
+  "The worship of Kannagi as the goddess Pattini spread to Kerala and Sri Lanka, where Sinhala Buddhists and Tamil Hindus still honour her, and tradition in Kerala links the Bhagavati temple at Kodungallur with her. The epic in which Senguttuvan plays his part became one of the great books of Tamil."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The fifth set of the Patirruppattu, Sangam poems written for the Chera court."
+  },
+  {
+   "label": "tradition",
+   "text": "The Silappatikaram, written long after him, which tells of the Himalayan march and the Pattini image."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Kuttuvan of the poems and the king of the epic are one man, his dates, the meeting with Gajabahu, and where Vanji was."
+  }
+ ],
+ "related": [
+  "nedunjeliyan-pandya",
+  "karikala-chola"
+ ],
+ "sources": [
+  {
+   "title": "R. Parthasarathy (trans.), The Cilappatikaram of Ilanko Atikal: An Epic of South India (Columbia University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=Cilappatikaram+Parthasarathy",
+   "unverified": true
+  },
+  {
+   "title": "Gananath Obeyesekere, The Cult of the Goddess Pattini (University of Chicago Press, 1984)",
+   "url": "https://openlibrary.org/search?q=The+Cult+of+the+Goddess+Pattini",
+   "unverified": true
+  },
+  {
+   "title": "Kamil Zvelebil, The Smile of Murugan: On Tamil Literature of South India (Brill, 1973)",
+   "url": "https://openlibrary.org/search?q=The+Smile+of+Murugan+Zvelebil",
+   "unverified": true
+  },
+  {
+   "title": "Cheran Senguttuvan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cheran_Senguttuvan",
+   "unverified": true
+  }
+ ]
+}

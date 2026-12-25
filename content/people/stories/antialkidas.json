@@ -1,0 +1,73 @@
+{
+ "id": "antialkidas",
+ "name": "Antialkidas",
+ "names": {
+  "hi": "एंटियाल्किडस",
+  "kn": "ಆಂಟಿಯಾಲ್ಕಿಡಾಸ್",
+  "ta": "ஆன்டியால்கிடாஸ்",
+  "te": "ఆంటియాల్కిడాస్",
+  "ml": "ആന്റിയൽകിഡാസ്"
+ },
+ "tagline": "Indo-Greek king of Taxila whose envoy Heliodorus raised the Garuda pillar at Vidisha",
+ "life": "ruled c. 115–95 BCE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "taxila",
+  "vidisha"
+ ],
+ "summary": "Antialkidas (also written Antialcidas) was an [[dynasty:indo-greeks|Indo-Greek]] king who ruled from Taxila in the late second century BCE. Like most Greek kings of the northwest he is known mainly from his coins. One stone in central India gives him a place in Indian history: the pillar at Vidisha set up by his envoy, Heliodorus, at the court of King Bhagabhadra.",
+ "story": [
+  {
+   "heading": "Coins of victory",
+   "when": "c. 115–95 BCE",
+   "text": [
+    "After [[person:menander-i|Menander]] the Greek lands south of the Hindu Kush broke into rival kingdoms. The coins of Antialkidas call him Nikephoros, 'bringer of victory', in Greek, and jayadhara, with much the same meaning, in Prakrit. Many show Zeus enthroned, holding a small figure of Nike, the goddess of victory, with an elephant beside him. A few coins name him together with another king, Lysias; how the two were related is not known. His dates come from the study of coins and are estimates."
+   ]
+  },
+  {
+   "heading": "An envoy to Vidisha",
+   "when": "late 2nd century BCE",
+   "text": [
+    "The pillar at Besnagar, near Vidisha, says that it was set up by Heliodorus, son of Dion, a Yavana from Taxila. He had come as envoy from the great king Antialkidas, written Amtalikita, to King Kasiputra [[person:bhagabhadra|Bhagabhadra]], in the fourteenth year of Bhagabhadra's reign. On the pillar, once crowned by a Garuda, Heliodorus calls himself a devotee of Vasudeva. Read [[person:heliodorus|the story of Heliodorus]].",
+    "Some decades earlier Greek armies had raided the Ganga plain. Now a Greek king sent an ambassador to a king of central India, and the ambassador honoured an Indian god. Why the embassy was sent, for trade, for an alliance or for something else, the stone does not say."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through his envoy's pillar he is one of the few Indo-Greek kings named in an Indian inscription, a sign of peaceful dealings between Greek and Indian courts."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, and the Heliodorus pillar at Besnagar, which names him."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates, how far his kingdom reached, and his link with Lysias."
+  }
+ ],
+ "related": [
+  "heliodorus",
+  "bhagabhadra",
+  "menander-i"
+ ],
+ "sources": [
+  {
+   "title": "A. K. Narain, The Indo-Greeks (Clarendon Press, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Indo-Greeks+Narain",
+   "unverified": true
+  },
+  {
+   "title": "Osmund Bopearachchi, Monnaies gréco-bactriennes et indo-grecques: catalogue raisonné (Bibliothèque nationale, 1991)",
+   "url": "https://openlibrary.org/search?q=Monnaies+greco-bactriennes+et+indo-grecques",
+   "unverified": true
+  },
+  {
+   "title": "Antialcidas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Antialcidas",
+   "unverified": true
+  }
+ ]
+}

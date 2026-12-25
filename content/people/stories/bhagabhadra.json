@@ -1,0 +1,71 @@
+{
+ "id": "bhagabhadra",
+ "name": "Bhagabhadra",
+ "names": {
+  "hi": "भागभद्र",
+  "kn": "ಭಾಗಭದ್ರ",
+  "ta": "பாகபத்திரன்",
+  "te": "భాగభద్రుడు",
+  "ml": "ഭാഗഭദ്രൻ"
+ },
+ "tagline": "King at Vidisha, perhaps of the Shunga line, whose court received the Greek envoy Heliodorus",
+ "life": "c. 110 BCE",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "vidisha"
+ ],
+ "summary": "Kasiputra Bhagabhadra was a king who ruled at Vidisha in central India in the late second century BCE. He is known from a single inscription: the pillar set up at Besnagar, near Vidisha, by the Greek envoy [[person:heliodorus|Heliodorus]], who came to his court from the Indo-Greek king Antialkidas in the fourteenth year of Bhagabhadra's reign. Many historians think he was one of the later [[dynasty:shungas-and-kanvas|Shunga]] kings, but this cannot be proved.",
+ "story": [
+  {
+   "heading": "A king on a pillar",
+   "when": "c. 110 BCE",
+   "text": [
+    "The inscription, in Prakrit in Brahmi letters, calls him King Kasiputra Bhagabhadra, the Saviour (tratara). Kasiputra, 'son of the Kashi woman', names him by his mother, a custom of the time. Tratara is the Indian form of the title Soter, 'Saviour', that Greek kings put on their coins. The pillar shows that he reigned at least fourteen years, and that his court mattered enough for a king of Taxila, [[person:antialkidas|Antialkidas]], to send an ambassador. The envoy set up a Garuda pillar to Vasudeva and called himself a devotee, a Bhagavata."
+   ]
+  },
+  {
+   "heading": "Which king?",
+   "when": "debated",
+   "text": [
+    "The Puranas list ten Shunga kings. The fifth is called Bhadraka in some manuscripts, and the ninth Bhagavata, and scholars have identified Bhagabhadra with each of them. Another short inscription from Besnagar dates a Garuda pillar to the twelfth year of a Maharaja Bhagavata, which some take as support for the second view. Other historians think he was a local king of Vidisha and not a Shunga at all. See [[event:shunga-dynasty|the Shunga dynasty]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign is the setting for one of the earliest records of devotion to Vasudeva-Krishna, and a sign that Greek and Indian kings exchanged envoys."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One inscription, the Heliodorus pillar at Besnagar. Nothing else certainly names him."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was a Shunga, which king of the Puranic lists he was, and his exact dates, which depend on the uncertain dates of Antialkidas."
+  }
+ ],
+ "related": [
+  "heliodorus",
+  "antialkidas",
+  "devabhuti"
+ ],
+ "sources": [
+  {
+   "title": "D. C. Sircar, Select Inscriptions Bearing on Indian History and Civilization, vol. 1 (University of Calcutta, 1942)",
+   "url": "https://openlibrary.org/search?q=Select+Inscriptions+Bearing+on+Indian+History+and+Civilization+Sircar",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Heliodorus pillar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar",
+   "unverified": true
+  }
+ ]
+}

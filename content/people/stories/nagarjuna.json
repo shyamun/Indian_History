@@ -1,0 +1,91 @@
+{
+ "id": "nagarjuna",
+ "name": "Nagarjuna",
+ "names": {
+  "hi": "नागार्जुन",
+  "kn": "ನಾಗಾರ್ಜುನ",
+  "ta": "நாகார்ஜுனர்",
+  "te": "నాగార్జునుడు",
+  "ml": "നാഗാർജുനൻ"
+ },
+ "tagline": "Buddhist philosopher of the Deccan who founded the Madhyamaka, the school of the middle way and of emptiness",
+ "life": "c. 2nd century CE",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "nagarjunakonda",
+  "amaravati"
+ ],
+ "summary": "Nagarjuna was a Buddhist monk and thinker who probably lived in the second century CE, in the Deccan. His Verses on the Middle Way argue that nothing exists on its own, apart from the causes and conditions that make it, and that this emptiness is the Buddha's middle way. The school he founded, the Madhyamaka, shaped Buddhist thought in India, Tibet, China and Japan. About his life almost nothing is certain; what we have are legends written down centuries later.",
+ "story": [
+  {
+   "heading": "A teacher of the south",
+   "when": "c. 2nd century CE",
+   "text": [
+    "Most scholars place Nagarjuna in the second or early third century CE, in the lands of the [[dynasty:satavahanas|Satavahana]] kings, where great stupas such as Amaravati stood on the Krishna. The oldest account of his life is a short biography translated into Chinese by the monk Kumarajiva around 400 CE, two centuries or more after him. It says he was born a Brahmin in south India, learned the Vedas as a boy and later became a Buddhist monk. Tibetan tradition adds that he studied at Nalanda, but nothing found at the site confirms this. See [[event:nalanda-founded|the founding of Nalanda]].",
+    "A work called the Letter to a Friend, which survives in Tibetan and Chinese, gives a king advice on a good life. Tradition says this king was a Satavahana and Nagarjuna's friend. Some scholars have suggested [[person:yajna-shri-satakarni|Yajna Shri Satakarni]], but no record names him. Another work given to Nagarjuna, the Precious Garland, also advises a king, on ruling with generosity and mercy."
+   ]
+  },
+  {
+   "heading": "Emptiness and the middle way",
+   "when": "c. 2nd century CE",
+   "text": [
+    "His best-known work, the Mulamadhyamakakarika, 'Root Verses on the Middle Way', has about 450 short Sanskrit verses in 27 chapters. In it he takes ideas one by one, such as cause, motion, time, the self, even nirvana, and argues that none of them can be found as a thing with a nature of its own. Everything arises in dependence on other things. That dependence is what he calls emptiness, shunyata. Emptiness does not mean that nothing exists. It is the middle way between saying that things exist in their own right and saying that they do not exist at all.",
+    "He also spoke of two levels of truth: the everyday truth by which we talk and act, and the final truth that all things are empty. Critics, Buddhist and Brahmin, said that he taught that nothing exists. In a short work, 'Turning Back Objections' (Vigrahavyavartani), he answers them."
+   ]
+  },
+  {
+   "heading": "Legends",
+   "when": "written down from c. 400 CE",
+   "text": [
+    "Because so little was known, stories grew. Kumarajiva's biography says he was born under an arjuna tree and was taught by the nagas, the serpent beings, hence his name. Another legend says he went down to the nagas' kingdom and brought back the Perfection of Wisdom sutras, which they had kept. [[person:xuanzang|Xuanzang]], who travelled in India in the seventh century, heard that a Satavahana king had a monastery cut into a mountain for him, and that a prince, impatient for the throne, asked the monk for his head, because the king's life was bound to his. Nagarjuna gave it.",
+    "Later Indian and Tibetan books also give the name Nagarjuna to an alchemist and to tantric teachers. Many scholars think these were different men of later centuries. The valley of Nagarjunakonda, 'Nagarjuna's hill', on the Krishna carries his name by tradition, but none of the early inscriptions found there mentions him."
+   ]
+  }
+ ],
+ "legacy": [
+  "His verses were translated into Chinese by Kumarajiva and into Tibetan, and explained by later Indian teachers such as Buddhapalita, Bhavaviveka and Chandrakirti. Tibetan monasteries still study the Madhyamaka as the summit of Buddhist philosophy, and many schools of Chinese and Japanese Buddhism count him among their founding teachers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own writings: the Verses on the Middle Way survive in Sanskrit, and other works in Sanskrit, Tibetan and Chinese. Which of the many works given to him are really his is argued over."
+  },
+  {
+   "label": "tradition",
+   "text": "Kumarajiva's biography of about 400 CE, Xuanzang's travel record of the seventh century and later Tibetan histories such as Taranatha's. They are full of legend."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, where in the Deccan he lived, which king was his friend, and whether the alchemist and tantric Nagarjunas were the same man."
+  }
+ ],
+ "related": [
+  "yajna-shri-satakarni",
+  "xuanzang",
+  "taranatha"
+ ],
+ "sources": [
+  {
+   "title": "Jan Westerhoff, Nāgārjuna (Stanford Encyclopedia of Philosophy)",
+   "url": "https://plato.stanford.edu/entries/nagarjuna/",
+   "unverified": true
+  },
+  {
+   "title": "Jay L. Garfield, The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā (Oxford University Press, 1995)",
+   "url": "https://openlibrary.org/search?q=The+Fundamental+Wisdom+of+the+Middle+Way+Garfield",
+   "unverified": true
+  },
+  {
+   "title": "Jan Westerhoff, Nāgārjuna's Madhyamaka: A Philosophical Introduction (Oxford University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Nagarjuna%27s+Madhyamaka+Westerhoff",
+   "unverified": true
+  },
+  {
+   "title": "Nagarjuna (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nagarjuna",
+   "unverified": true
+  }
+ ]
+}

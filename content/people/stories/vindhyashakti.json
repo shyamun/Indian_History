@@ -1,0 +1,78 @@
+{
+ "id": "vindhyashakti",
+ "name": "Vindhyashakti",
+ "names": {
+  "hi": "विंध्यशक्ति",
+  "kn": "ವಿಂಧ್ಯಶಕ್ತಿ",
+  "ta": "விந்தியசக்தி",
+  "te": "వింధ్యశక్తి",
+  "ml": "വിന്ധ്യശക്തി"
+ },
+ "tagline": "Founder of the Vakataka dynasty of the Deccan, known from one later inscription at Ajanta and a line in the Puranas",
+ "life": "c. 3rd century",
+ "regions": [
+  "central",
+  "deccan"
+ ],
+ "places": [
+  "ajanta",
+  "nagpur"
+ ],
+ "summary": "Vindhyashakti founded the power of the [[dynasty:vakatakas|Vakatakas]], the family that ruled Vidarbha and the northern Deccan after the Satavahanas. He is remembered as a Brahmin warrior who rose in the middle of the third century. Almost nothing is known of his deeds. His name survives in an inscription carved at Ajanta some two hundred years after him, and in the king lists of the Puranas.",
+ "story": [
+  {
+   "heading": "A founder seen from afar",
+   "when": "c. 250–270",
+   "text": [
+    "After the [[event:end-of-the-satavahanas|end of the Satavahanas]], the Deccan was shared by several new families. In Vidarbha, the land around today's Nagpur, one of them was the Vakatakas. The copper plates of the later Vakataka kings begin their family tree with his son, [[person:pravarasena-i|Pravarasena I]], and do not name Vindhyashakti at all.",
+    "He is named in a long inscription in Cave 16 at Ajanta, set up in the late fifth century by Varahadeva, a minister of [[person:harishena-vakataka|Harishena]]. It calls Vindhyashakti a twice-born man, the banner of the Vakataka family, and praises his strength and his victories in battle. It gives no place, no date and no details of those battles."
+   ]
+  },
+  {
+   "heading": "In the Puranas",
+   "text": [
+    "The Puranas, in their lists of kings who came after the Andhras, name a Vindhyashakti and say that his son Pravira was a mighty king. Many historians take Pravira to be Pravarasena I, and so take this Vindhyashakti to be the Vakataka founder. His dates, about 250 to 270, are worked out backwards from the dates of later kings.",
+    "Where the family came from is not known. Some historians place its first home in Vidarbha, others further north in central India, and others in Andhra, where an early inscription at Amaravati mentions a man called a Vakataka."
+   ]
+  }
+ ],
+ "legacy": [
+  "He started the line under which, two centuries later, the great painted caves of Ajanta were made."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only one inscription names him: Varahadeva's record in Ajanta Cave 16, written about two centuries after his time. No inscription or coin of his own is known."
+  },
+  {
+   "label": "tradition",
+   "text": "A brief mention in the king lists of the Puranas, which call him the father of Pravira."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, the extent of his rule, and where the Vakatakas first came from. The record is very thin."
+  }
+ ],
+ "related": [
+  "pravarasena-i",
+  "harishena-vakataka",
+  "prabhavatigupta"
+ ],
+ "sources": [
+  {
+   "title": "Hans T. Bakker, The Vākāṭakas: An Essay in Hindu Iconology (Egbert Forsten, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Vakatakas+An+Essay+in+Hindu+Iconology+Bakker",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar and A. S. Altekar (eds.), The Vakataka-Gupta Age (1946)",
+   "url": "https://openlibrary.org/search?q=The+Vakataka-Gupta+Age+Majumdar+Altekar",
+   "unverified": true
+  },
+  {
+   "title": "Vindhyashakti (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vindhyashakti",
+   "unverified": true
+  }
+ ]
+}

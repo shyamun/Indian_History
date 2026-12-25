@@ -1,0 +1,73 @@
+{
+ "id": "vasudeva-i",
+ "name": "Vasudeva I",
+ "names": {
+  "hi": "वासुदेव प्रथम",
+  "kn": "ವಾಸುದೇವ I",
+  "ta": "முதலாம் வாசுதேவர்",
+  "te": "మొదటి వాసుదేవుడు",
+  "ml": "ഒന്നാം വാസുദേവൻ"
+ },
+ "tagline": "Last great Kushan emperor, whose Indian name and Shiva coins mark the end of the empire's high days",
+ "life": "c. late 2nd–early 3rd century CE",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "mathura"
+ ],
+ "summary": "Vasudeva I followed Huvishka as emperor of the [[dynasty:kushans|Kushans]] and was the last to rule both sides of the Hindu Kush. His name, a name of Krishna, is fully Indian. Inscriptions of his reign come mostly from Mathura, and almost all his gold coins show the god Oesho, often taken as Shiva, with a bull. After him the empire lost its western lands to the Sasanians of Iran.",
+ "story": [
+  {
+   "heading": "An Indian name",
+   "when": "c. 190–230 CE",
+   "text": [
+    "Dated inscriptions of his reign, counted in Kanishka's era, run from about year 64 to year 98. Most come from Mathura and its neighbourhood, where they record gifts of Buddhist and Jain images. On the common reckoning that the era began in about 127 CE, he ruled from about 190 to 225. How he was related to [[person:huvishka|Huvishka]] is not known.",
+    "Where [[person:kanishka|Kanishka]] and Huvishka put dozens of gods on their coins, Vasudeva's gold almost always shows Oesho with his trident and the bull. Some see this as a sign of personal devotion to Shiva; others as a narrowing of the coinage. Read [[event:kanishka|the story of Kanishka's time]]."
+   ]
+  },
+  {
+   "heading": "An envoy to China and a shrinking empire",
+   "text": [
+    "The Chinese history of the Three Kingdoms records that in 229 CE Bodiao, king of the Great Yuezhi, sent an envoy to the Wei court and received a title from the emperor. Many historians think Bodiao was Vasudeva.",
+    "Around this time the new Sasanian kings of Iran pushed east into Bactria. In the following decades the western lands passed to governors called Kushanshahs under Sasanian control, whose coins copied Vasudeva's. In India, later Kushan kings held parts of the Punjab, while Mathura passed to other rulers."
+   ]
+  }
+ ],
+ "legacy": [
+  "His coin type, the king at an altar and Shiva with the bull, was copied by later Kushan and Kushano-Sasanian rulers for generations."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Dated inscriptions from Mathura, his gold and copper coins, and a Chinese record of an embassy in 229 CE."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, his relation to Huvishka, whether Bodiao of the Chinese record was he, and when exactly the Sasanians took Bactria."
+  }
+ ],
+ "related": [
+  "huvishka",
+  "kanishka",
+  "vima-kadphises"
+ ],
+ "sources": [
+  {
+   "title": "Kushan dynasty i. Dynastic history (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/kushan-dynasty-i-history",
+   "unverified": true
+  },
+  {
+   "title": "Craig Benjamin, Empires of Ancient Eurasia: The First Silk Roads Era (Cambridge University Press, 2018)",
+   "url": "https://openlibrary.org/search?q=Empires+of+Ancient+Eurasia+The+First+Silk+Roads+Era",
+   "unverified": true
+  },
+  {
+   "title": "Vasudeva I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vasudeva_I",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "huvishka",
+ "name": "Huvishka",
+ "names": {
+  "hi": "हुविष्क",
+  "kn": "ಹುವಿಷ್ಕ",
+  "ta": "ஹுவிஷ்கர்",
+  "te": "హువిష్కుడు",
+  "ml": "ഹുവിഷ്കൻ"
+ },
+ "tagline": "Kushan emperor of the second century whose coins show more gods than any other Indian king's",
+ "life": "c. 2nd century CE",
+ "regions": [
+  "northwest",
+  "ganga",
+  "centralasia"
+ ],
+ "places": [
+  "mathura",
+  "kabul"
+ ],
+ "summary": "Huvishka ruled the [[dynasty:kushans|Kushan]] empire for about three decades after Kanishka, from Afghanistan to Mathura. Dated inscriptions of his reign run from about year 26 to year 60 of Kanishka's era. He is best known for his gold coins, which show Indian, Iranian, Greek, Roman and Egyptian gods. Mathura flourished in his time, and a monastery there bore his name.",
+ "story": [
+  {
+   "heading": "After Kanishka",
+   "when": "c. 150–190 CE",
+   "text": [
+    "[[person:kanishka|Kanishka]]'s inscriptions stop around year 23 of his era. After a short reign by Vasishka, Huvishka took the throne. How he was related to Kanishka and Vasishka is not certain. Inscriptions of his reign, counted in Kanishka's era, come from Mathura and from the northwest, and run for more than thirty years. On the common reckoning that the era began in about 127 CE, he ruled in the second half of the second century.",
+    "No major war of his is recorded. Coins and inscriptions show that the empire held together under him, from Bactria to the Ganga plain. Read [[event:kanishka|the story of Kanishka's time]]."
+   ]
+  },
+  {
+   "heading": "A crowd of gods",
+   "text": [
+    "His gold coins show the king on one side, often with a rich jewelled coat and a helmet, and a god on the other. The range is wider than any other Kushan king's: Oesho, often taken as Shiva; Skanda, Kumara, Vishakha and Mahasena, forms of the war god; the Iranian Mithra and Mao; the goddess Nana; Greek Herakles; the Egyptian Serapis; and others. Historians read this as the court speaking to many peoples at once."
+   ]
+  },
+  {
+   "heading": "Mathura and beyond",
+   "text": [
+    "Mathura's red sandstone workshops were busy in his time, making Buddhist, Jain and Hindu images. Inscriptions from the Jamalpur mound speak of a monastery of the great king Huvishka, and an inscription at Mat near Mathura records repairs to a royal shrine in his reign. Far to the west, a bronze vase found at Wardak near Kabul carries an inscription of year 51 that dedicates relics in a stupa and wishes for his welfare.",
+    "Kashmir's chronicle, the Rajatarangini, written a thousand years later, names three kings, Hushka, Jushka and Kanishka, who founded towns in the valley. Hushka is often taken to be Huvishka, but this is tradition. He was followed by [[person:vasudeva-i|Vasudeva I]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His coins are one of the richest records of the gods worshipped across the Kushan world, and his reign marks the high point of Mathura's art."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Many gold and copper coins; dated inscriptions from Mathura, Mat and the Jamalpur mound; the Wardak vase inscription."
+  },
+  {
+   "label": "tradition",
+   "text": "The Rajatarangini's king Hushka, who founded a town in Kashmir."
+  },
+  {
+   "label": "debated",
+   "text": "His relation to Kanishka and Vasishka, and his dates, which depend on the debated start of Kanishka's era."
+  }
+ ],
+ "related": [
+  "kanishka",
+  "vasudeva-i",
+  "vima-kadphises"
+ ],
+ "sources": [
+  {
+   "title": "John M. Rosenfield, The Dynastic Arts of the Kushans (University of California Press, 1967)",
+   "url": "https://openlibrary.org/search?q=The+Dynastic+Arts+of+the+Kushans+Rosenfield",
+   "unverified": true
+  },
+  {
+   "title": "Kushan dynasty i. Dynastic history (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/kushan-dynasty-i-history",
+   "unverified": true
+  },
+  {
+   "title": "Huvishka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Huvishka",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "kujula-kadphises",
+ "name": "Kujula Kadphises",
+ "names": {
+  "hi": "कुजुल कडफ़िसेस",
+  "kn": "ಕುಜುಲ ಕಡ್ಫಿಸೆಸ್",
+  "ta": "குஜுல கட்பிசஸ்",
+  "te": "కుజుల కడ్ఫిసెస్",
+  "ml": "കുജുല കഡ്ഫിസസ്"
+ },
+ "tagline": "Chief of the Kushan clan who united the Yuezhi and carried their rule across the Hindu Kush",
+ "life": "c. 1st century CE",
+ "regions": [
+  "centralasia",
+  "northwest"
+ ],
+ "places": [
+  "kabul",
+  "taxila"
+ ],
+ "summary": "Kujula Kadphises was the first king of the [[dynasty:kushans|Kushans]]. Chinese histories say he was chief of one of five Yuezhi clans in Bactria, defeated the other four and made himself king, then took the Kabul valley and lands further south. His coins, found from Afghanistan to Taxila, copy Greek and Roman designs. An inscription found in 1993 names him as the great-grandfather of Kanishka.",
+ "story": [
+  {
+   "heading": "One clan over five",
+   "when": "c. 30–50 CE",
+   "text": [
+    "The Yuezhi had been driven west from the borders of China in the second century BCE and settled in Bactria, in today's northern Afghanistan, under five chiefs. The Hou Hanshu, the history of the Later Han dynasty, says that more than a century later Qiujiuque, chief of the Guishuang (Kushan) clan, attacked and destroyed the other four and became king. Historians agree that Qiujiuque is Kujula Kadphises.",
+    "The same history says he invaded Parthian lands, took Gaofu, usually taken to be the Kabul region, and conquered the lands called Puda and Jibin, which seem to lie in the Kabul valley and the Gandhara region. In these lands he took over from Indo-Parthian and Shaka rulers."
+   ]
+  },
+  {
+   "heading": "Borrowed faces on coins",
+   "when": "c. 50–80 CE",
+   "text": [
+    "His early copper coins copy those of Hermaeus, one of the last Greek kings of the Kabul valley, with Kujula's own name in Kharoshthi letters on the back. Others copy a Roman emperor's head, probably Augustus or one of his successors. Large numbers of his coins have been found at Sirkap, the city of Taxila. Their legends call him the Kushan chief, the yavuga, and one common type calls him steadfast in the dharma, which some read as a sign of interest in Buddhism.",
+    "The Hou Hanshu says he died at more than eighty years of age and that his son took the throne and conquered India. The Rabatak inscription of [[person:kanishka|Kanishka]] gives the line: Kujula, then [[person:vima-taktu|Vima Taktu]], then [[person:vima-kadphises|Vima Kadphises]], then Kanishka. Read [[event:kanishka|the story of Kanishka]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned a clan of Bactria into a power south of the Hindu Kush, the start of an empire that would reach the Ganga plain within three generations."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, found in Afghanistan, Gandhara and Taxila; the Rabatak inscription, which names him as Kanishka's great-grandfather."
+  },
+  {
+   "label": "tradition",
+   "text": "The Chinese Hou Hanshu, written in the fifth century from earlier reports, which tells of his rise and his death after eighty."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates, which places the Chinese names stand for, and whether the 'dharma' on his coins points to Buddhism."
+  }
+ ],
+ "related": [
+  "vima-taktu",
+  "vima-kadphises",
+  "kanishka"
+ ],
+ "sources": [
+  {
+   "title": "Kushan dynasty i. Dynastic history (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/kushan-dynasty-i-history",
+   "unverified": true
+  },
+  {
+   "title": "John E. Hill, Through the Jade Gate to Rome: A Study of the Silk Routes during the Later Han Dynasty (2009)",
+   "url": "https://openlibrary.org/search?q=Through+the+Jade+Gate+to+Rome+Hill",
+   "unverified": true
+  },
+  {
+   "title": "Kujula Kadphises (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kujula_Kadphises",
+   "unverified": true
+  }
+ ]
+}
