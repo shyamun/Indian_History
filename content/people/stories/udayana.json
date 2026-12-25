@@ -1,0 +1,84 @@
+{
+ "id": "udayana",
+ "name": "Udayana",
+ "names": {
+  "hi": "उदयन",
+  "kn": "ಉದಯನ",
+  "ta": "உதயணன்",
+  "te": "ఉదయనుడు",
+  "ml": "ഉദയനൻ"
+ },
+ "tagline": "King of Vatsa at Kaushambi, lute-playing elephant tamer who became a hero of Sanskrit plays",
+ "life": "6th–5th century BCE (dates uncertain)",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "kausambi",
+  "ujjain"
+ ],
+ "summary": "Udayana, in Pali Udena, ruled Vatsa from Kaushambi on the Yamuna, a town on the road between the Ganga plain and the west, in the time of [[person:the-buddha|the Buddha]]. Buddhist texts know him as a king whose queens and court were drawn to the Buddha's teaching. Later Sanskrit plays and tales made him the great romantic hero of ancient India, above all for his marriage to Vasavadatta, daughter of [[person:pradyota|Pradyota]] of Avanti. How much of his story is history is unknown.",
+ "story": [
+  {
+   "heading": "The king of Kaushambi",
+   "when": "6th–5th century BCE",
+   "text": [
+    "Vatsa was one of the [[event:mahajanapadas|sixteen mahajanapadas]]. Pali commentaries say Udayana's father was Parantapa, and that he grew up in the forest and learned charms for taming elephants before coming to Kaushambi to claim the throne. The Puranas instead call his father Shatanika and make him one of the last kings of the line of the Pandavas, who had moved to Kaushambi from Hastinapura.",
+    "Buddhist texts set many of the Buddha's stays in parks at Kaushambi, among them the Ghositarama, named after Udayana's treasurer Ghosita. They say his queen Samavati became a follower through her maid Khujjuttara, and that a learned monk, Pindola Bharadvaja, explained to the king how young monks kept their vows."
+   ]
+  },
+  {
+   "heading": "Vasavadatta",
+   "when": "tradition",
+   "text": [
+    "The story told of him most is his capture by Pradyota of Avanti. Sanskrit tales say Udayana could charm wild elephants with his lute. Pradyota used this love of elephants to trap him; later versions say he hid soldiers inside a wooden elephant. Held at Ujjain, Udayana fell in love with Pradyota's daughter Vasavadatta and escaped with her on a she-elephant. The Buddhist commentaries tell this briefly; Sanskrit writers made it a romance."
+   ]
+  },
+  {
+   "heading": "A hero of the stage",
+   "when": "later tradition",
+   "text": [
+    "Two plays credited to Bhasa, rediscovered in Kerala in the early twentieth century, tell of his capture and of his minister Yaugandharayana, who pretends that Vasavadatta has died in a fire so that the king will marry a Magadhan princess, Padmavati. The seventh-century king [[person:harsha|Harsha]] made him the hero of two comedies, the Ratnavali and the Priyadarshika. In the Meghaduta, [[person:kalidasa|Kalidasa]] speaks of the village elders of Avanti who know the tales of Udayana, and the Kathasaritsagara, a Kashmiri story collection of the eleventh century, retells his adventures and those of his son."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kaushambi's great earthen ramparts can still be seen, and his love story with Vasavadatta became one of the most retold tales of Sanskrit literature."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Buddhist texts and commentaries in Pali, the Puranas, and Sanskrit plays and stories written many centuries after his time. No inscription or coin names him."
+  },
+  {
+   "label": "evidence",
+   "text": "Excavations at Kaushambi have uncovered the ramparts of the capital of Vatsa and a monastery identified as the Ghositarama, but nothing that names the king."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, and how much of the romance with Vasavadatta, told mostly in late literature, goes back to real events."
+  }
+ ],
+ "related": [
+  "pradyota",
+  "the-buddha",
+  "harsha"
+ ],
+ "sources": [
+  {
+   "title": "Udena, in G. P. Malalasekera, Dictionary of Pali Proper Names (1937), online edition",
+   "url": "https://www.aimwell.org/DPPN/udena.html"
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Udayana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Udayana",
+   "unverified": true
+  }
+ ]
+}

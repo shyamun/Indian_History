@@ -1,0 +1,86 @@
+{
+ "id": "muhammad-bin-bakhtiyar-khalji",
+ "name": "Muhammad bin Bakhtiyar Khalji",
+ "names": {
+  "hi": "मुहम्मद बिन बख़्तियार ख़िलजी",
+  "kn": "ಮಹಮ್ಮದ್ ಬಿನ್ ಬಖ್ತಿಯಾರ್ ಖಿಲ್ಜಿ",
+  "ta": "முகமது பின் பக்தியார் கில்ஜி",
+  "te": "మహమ్మద్ బిన్ బఖ్తియార్ ఖిల్జీ",
+  "ml": "മുഹമ്മദ് ബിൻ ബഖ്തിയാർ ഖിൽജി"
+ },
+ "tagline": "Khalji commander who raided Bihar, took Nadia and Lakhnauti in Bengal, and died after a failed march towards Tibet",
+ "life": "died c. 1206",
+ "regions": [
+  "ganga",
+  "east",
+  "northeast"
+ ],
+ "places": [
+  "gaur",
+  "guwahati"
+ ],
+ "summary": "Muhammad bin Bakhtiyar Khalji was a Turkic officer from Garmsir, in today's Afghanistan, who made his fortune in the Ghurid conquest of north India. Around 1200 he raided Bihar, where Buddhist monasteries were sacked or abandoned, and around 1204 he surprised the Sena king at Nadia in Bengal. He made Lakhnauti, near Gaur, the centre of the first Muslim-ruled state in Bengal. In about 1206 he led an army through Kamarupa towards Tibet; it was almost destroyed, and he died soon after.",
+ "story": [
+  {
+   "heading": "A soldier of fortune",
+   "when": "before c. 1200",
+   "text": [
+    "Most of what we know about him comes from the historian [[person:minhaj-us-siraj|Minhaj-us-Siraj]], who wrote in Delhi about fifty years later. Minhaj says he was of the Khalji tribe, from Garmsir. The story goes that he was turned away from the army at Ghazni because of his unimpressive looks. He found service instead with commanders in the newly conquered Ganga plain, and one of them gave him lands near Mirzapur, on the eastern frontier. From there he gathered followers and raided the country beyond."
+   ]
+  },
+  {
+   "heading": "Bihar and Bengal",
+   "when": "c. 1200–1205",
+   "text": [
+    "His raids reached Bihar. Minhaj describes the capture of a walled place full of books and shaven-headed men which turned out to be a vihara, a Buddhist monastery; most historians think this was Odantapuri. The great monasteries of Bihar were sacked or abandoned around this time. How much his men destroyed, and how much had already declined, is debated: see [[event:nalanda-founded|the story of Nalanda]].",
+    "Around 1204 he rode into Bengal. In Minhaj's famous story he reached Nadia, a seat of the old king [[person:lakshmanasena|Lakshmanasena]], so far ahead of his army that only eighteen horsemen were with him, and the townspeople took them for horse dealers. The king fled by a back door, and the town was taken. Bakhtiyar then made Lakhnauti, near Gaur, his capital, and ruled it in the name of the Ghurids but largely on his own."
+   ]
+  },
+  {
+   "heading": "The march towards Tibet",
+   "when": "c. 1206",
+   "text": [
+    "About 1206 he led an army north-east through Kamarupa, in the Brahmaputra valley, intending to reach Tibet, with a local guide whom Minhaj calls Ali Mech. Minhaj, who heard the story from survivors, says the army crossed an old stone bridge, met hard resistance in the hills and turned back, and was trapped and almost destroyed on the way home. Bakhtiyar reached Devkot with only about a hundred men. A rock inscription near Guwahati, dated to the year equal to 1206, records the destruction of the Turks in Kamarupa.",
+    "He died soon after at Devkot; Minhaj says he was killed by one of his own officers, Ali Mardan. In the same year [[person:muhammad-of-ghor|Muhammad of Ghor]] was killed, and the [[event:delhi-sultanate-begins|Delhi Sultanate]] was born. Bakhtiyar's Khalji successors in Bengal went their own way until Iltutmish brought them under Delhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began more than five centuries of Muslim-ruled states in Bengal. His name is also tied to the end of the great monasteries of Bihar, and these events have been remembered very differently by different communities."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Minhaj-us-Siraj's Tabaqat-i Nasiri, written about fifty years later, partly from what survivors told him in Bengal; and the rock inscription of 1206 near Guwahati."
+  },
+  {
+   "label": "tradition",
+   "text": "Colourful details, such as his rejection at Ghazni and the eighteen horsemen at Nadia, come from Minhaj's storytelling and later retellings, and may have been shaped to make a good tale."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the destruction of Nalanda and the other monasteries of Bihar was his doing, and whether the place Minhaj describes was Odantapuri."
+  }
+ ],
+ "related": [
+  "minhaj-us-siraj",
+  "lakshmanasena",
+  "muhammad-of-ghor"
+ ],
+ "sources": [
+  {
+   "title": "Bakhtiyar Khalji (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Bakhtiyar_Khalji"
+  },
+  {
+   "title": "Minhaj-us-Siraj, Tabaqat-i Nasiri, translated by H. G. Raverty (1881)",
+   "url": "https://openlibrary.org/works/OL36917869W",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204–1760 (University of California Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+Islam+and+the+Bengal+Frontier",
+   "unverified": true
+  }
+ ]
+}

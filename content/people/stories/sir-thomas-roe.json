@@ -1,0 +1,87 @@
+{
+ "id": "sir-thomas-roe",
+ "name": "Sir Thomas Roe",
+ "names": {
+  "hi": "सर थॉमस रो",
+  "kn": "ಸರ್ ಥಾಮಸ್ ರೋ",
+  "ta": "சர் தாமஸ் ரோ",
+  "te": "సర్ థామస్ రో",
+  "ml": "സർ തോമസ് റോ"
+ },
+ "tagline": "English diplomat who spent nearly four years at Jahangir's court and won protection for English trade at Surat",
+ "life": "c. 1581–1644",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "surat",
+  "ajmer",
+  "ahmedabad"
+ ],
+ "summary": "Sir Thomas Roe was the first ambassador sent by an English king to the Mughal court. From 1615 to 1619 he followed the emperor Jahangir's moving court through Ajmer, Mandu and Ahmedabad. He never got the formal treaty he wanted, but he won orders that protected English trade at Surat, and his journal is one of the best outside descriptions of Jahangir's court.",
+ "story": [
+  {
+   "heading": "Courtier and traveller",
+   "when": "c. 1581–1615",
+   "text": [
+    "He was born about 1581 at Low Leyton, near London, studied at Oxford, and served at the court of Elizabeth I. James I knighted him in 1604. In 1610 he led a voyage to Guiana and the Amazon river in search of gold, and found none. In 1614 he sat in Parliament.",
+    "That year James I, at the East India Company's request, chose him as ambassador to the Mughal emperor. The Company hoped that a royal envoy would win the secure rights that the merchant [[person:william-hawkins|William Hawkins]] had failed to get. Roe sailed in February 1615 and landed near Surat in September."
+   ]
+  },
+  {
+   "heading": "At the Mughal court",
+   "when": "1615–1619",
+   "text": [
+    "On 10 January 1616 he was received by [[person:jahangir|Jahangir]] at Ajmer. For nearly four years he travelled with the court, to Mandu and to Ahmedabad, dealing with the emperor, with Prince Khurram (the future [[person:shah-jahan|Shah Jahan]]) and with the powerful noble Asaf Khan. The Company's gifts arrived damaged and were thought poor, and Roe's journal shows a proud envoy often frustrated by court ceremony.",
+    "He asked for a treaty between two kings, but Jahangir did not make treaties with merchants' kings. Roe learned that Mughal favours came as farmans, orders that were granted for a purpose and could be withdrawn. He did win several. In 1617 the empress [[person:nur-jahan|Nur Jahan]] placed English trade at Surat under her protection, granting many of the privileges Roe had sought. Read [[event:east-india-company-chartered|the story of the Company's first years]].",
+    "Roe left the court in 1618 and sailed from India in February 1619. He advised the Company to remain a trading body: forts and wars, he argued, would cost more than they earned. For several decades the Company followed that advice in Mughal lands."
+   ]
+  },
+  {
+   "heading": "Later life",
+   "when": "1619–1644",
+   "text": [
+    "He went on to serve as English ambassador at Constantinople from 1621 to 1628 and on missions in Europe, and he sat again in Parliament. He died in November 1644."
+   ]
+  }
+ ],
+ "legacy": [
+  "His embassy secured the Company's position at Surat, and his advice to trade rather than fight shaped English policy in India for most of the seventeenth century.",
+  "His journal and letters remain a key source for Jahangir's court, read today alongside Mughal sources that barely mention him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Roe's journal and letters, edited by William Foster for the Hakluyt Society in 1899, Jahangir's letter to James I, and the Company's records."
+  },
+  {
+   "label": "debated",
+   "text": "How much Roe achieved, and how far his picture of the Mughal court reflects his own impatience; Jahangir's memoirs do not mention his departure."
+  }
+ ],
+ "related": [
+  "jahangir",
+  "nur-jahan",
+  "william-hawkins"
+ ],
+ "sources": [
+  {
+   "title": "Thomas Roe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Roe"
+  },
+  {
+   "title": "Clare Jackson, review of Nandini Das, Courting India (London Review of Books, 2023)",
+   "url": "https://www.lrb.co.uk/the-paper/v45/n19/clare-jackson/base-people-in-a-little-island"
+  },
+  {
+   "title": "Eastern Encounters, chapter 1 (Royal Collection Trust)",
+   "url": "https://rct.uk/collection/themes/publications/eastern-encounters/chapter-1"
+  },
+  {
+   "title": "The Embassy of Sir Thomas Roe to the Court of the Great Mogul, ed. William Foster (1899)",
+   "url": "https://openlibrary.org/search?q=Embassy+of+Sir+Thomas+Roe+Foster",
+   "unverified": true
+  }
+ ]
+}

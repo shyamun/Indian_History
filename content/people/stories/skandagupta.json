@@ -1,0 +1,91 @@
+{
+ "id": "skandagupta",
+ "name": "Skandagupta",
+ "names": {
+  "hi": "स्कंदगुप्त",
+  "kn": "ಸ್ಕಂದಗುಪ್ತ",
+  "ta": "ஸ்கந்தகுப்தர்",
+  "te": "స్కందగుప్తుడు",
+  "ml": "സ്കന്ദഗുപ്തൻ"
+ },
+ "tagline": "Gupta emperor who restored his family's shaken fortunes and turned back the first Huna attacks on north India",
+ "life": "r. c. 455–467",
+ "regions": [
+  "ganga",
+  "west",
+  "northwest"
+ ],
+ "places": [
+  "girnar"
+ ],
+ "summary": "Skandagupta came to the Gupta throne around 455, at a time of danger. His inscriptions say that he restored the fortunes of his family, which had been shaken, defeated enemies inside the empire and fought off the Hunas, newcomers from Central Asia. This is the first time an Indian record names the Hunas. He is often called the last great Gupta emperor, though his own gold coins show the strain on his treasury.",
+ "story": [
+  {
+   "heading": "A throne in danger",
+   "when": "c. 455",
+   "text": [
+    "Skandagupta was a son of the emperor [[person:kumaragupta-i|Kumaragupta I]] and a grandson of Chandragupta II. Our main source for his reign is an inscription on a stone pillar at Bhitari, near Ghazipur in eastern Uttar Pradesh. It says that when he set out to restore his family's fortunes, he spent a night sleeping on the bare earth. It says he defeated enemies called the Pushyamitras, though the reading of that damaged word is itself debated, and no one knows for certain who they were.",
+    "The Bhitari inscription names his father but not his mother, while most Gupta records name the king's mother as chief queen. It says that after his victories he went to his weeping mother, as Krishna went to Devaki. His inscription at Junagadh says that the goddess of fortune chose him herself, after considering all the other princes. Some historians read these lines as signs of a struggle for the throne, perhaps with Purugupta, who later became king. Others think they are only poetic praise. No source describes a civil war."
+   ]
+  },
+  {
+   "heading": "The Hunas",
+   "when": "c. 455–460",
+   "text": [
+    "The Bhitari inscription says that when Skandagupta met the Hunas in battle, the earth shook with the force of his arms. It does not say where. Most historians guess the northwest or the Punjab, where Gupta lands met those of the Kidarite and Alchon rulers.",
+    "The Junagadh inscription, dated in the years corresponding to about 455–458, says his fame had spread even among his enemies in the lands of the Mlecchas, a general word for foreigners, whose pride he had broken. If this means the Hunas, the victory came early in his reign. Neither record gives numbers, places or the name of any Huna leader. Read more in [[event:skandagupta-and-the-hunas|Skandagupta and the Hunas]]."
+   ]
+  },
+  {
+   "heading": "Running the empire",
+   "when": "c. 455–467",
+   "text": [
+    "The same Junagadh inscription says he chose [[person:parnadatta|Parnadatta]] with great care to govern Saurashtra. When the Sudarshana dam at Girnar burst in heavy rain, Parnadatta's son [[person:chakrapalita|Chakrapalita]] had it rebuilt, and the work was recorded on the rock that already carried the words of Ashoka and Rudradaman.",
+    "Other records show a working state. A pillar at Kahaum, dated about 460, records images of Jain teachers set up in his 'peaceful reign'. A copper plate from Indor, about 465, records a gift to a temple of the sun god. His gold coins were struck on a heavier standard but with less gold in them. Many historians see the cost of war in this; others think the change had other reasons. He used the title Kramaditya and died around 467."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the king who kept the Hunas out of the Gupta heartland for a generation. Within about fifty years of his death, Huna rulers such as [[person:toramana|Toramana]] held parts of the north, and the empire was breaking apart."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Bhitari pillar inscription and the Junagadh rock inscription, both court poetry written to praise him, and smaller inscriptions from Kahaum, Indor and Supia."
+  },
+  {
+   "label": "evidence",
+   "text": "His gold and silver coins."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his succession was contested, who the 'Pushyamitras' were, which Huna group he fought and where, and what his lighter gold coins mean."
+  }
+ ],
+ "related": [
+  "kumaragupta-i",
+  "parnadatta",
+  "toramana"
+ ],
+ "sources": [
+  {
+   "title": "Skandagupta (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Skandagupta",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, The Gupta Inscriptions: introduction to the Junagadh rock inscription of Skandagupta (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/earlyguptakings/theguptainscriptions95.html"
+  },
+  {
+   "title": "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (1989) (library search, Open Library)",
+   "url": "https://openlibrary.org/search?q=Rise+and+Fall+of+the+Imperial+Guptas",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Corpus Inscriptionum Indicarum volume 3: Inscriptions of the Early Gupta Kings and Their Successors (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  }
+ ]
+}

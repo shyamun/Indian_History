@@ -1,0 +1,71 @@
+{
+ "id": "fatima-sheikh",
+ "name": "Fatima Sheikh",
+ "names": {
+  "hi": "फ़ातिमा शेख़",
+  "kn": "ಫಾತಿಮಾ ಶೇಖ್",
+  "ta": "பாத்திமா ஷேக்",
+  "te": "ఫాతిమా షేక్",
+  "ml": "ഫാത്തിമ ഷെയ്ഖ്"
+ },
+ "tagline": "Teacher remembered as Savitribai Phule's colleague in the first girls' schools of Pune, and often called India's first Muslim woman teacher",
+ "life": "active 1850s",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "pune"
+ ],
+ "summary": "Fatima Sheikh is remembered as a teacher who worked with Savitribai Phule in the schools for girls that the Phules opened in Pune from 1848. She is named in a letter that Savitribai wrote in 1856, but few other records of her survive. Much of what is said about her today comes from later tradition, and historians are still trying to piece her story together.",
+ "story": [
+  {
+   "heading": "In the Phules' schools",
+   "when": "c. 1849–1856",
+   "text": [
+    "In 1848 [[person:jyotirao-phule|Jyotirao Phule]] and [[person:savitribai-phule|Savitribai Phule]] opened [[event:phules-girls-school|a school for girls]] in Pune. When Jyotirao's father turned them out of his house, probably around 1849, the family of his friend [[person:usman-sheikh|Usman Sheikh]] is remembered as having given them shelter. Fatima Sheikh, remembered as Usman's sister, taught alongside Savitribai in the Phules' schools.",
+    "The firmest record of her is a letter that Savitribai wrote to Jyotirao on 10 October 1856, while staying with her own family. In it she says that her absence must be causing Fatima a lot of trouble, which suggests that Fatima was keeping the work going in Pune. The letter was first published in 1988, in a Marathi collection of Savitribai's writings edited by M. G. Mali. Mali's book also printed a photograph said to show the two women together; when and where it was taken is not certain."
+   ]
+  },
+  {
+   "heading": "Remembered and questioned",
+   "when": "1991–2025",
+   "text": [
+    "From 1991 her name appeared in books on Indian women's writing and history, and later in school textbooks in Maharashtra and, from 2022, Andhra Pradesh. On 9 January 2022 Google marked what was said to be her birthday with a doodle.",
+    "Scholars have since asked where some of these details come from. The Phule scholar Hari Narke said in 2022 that no source had been shown for the birth date, and that stories about her had been made up. Others, such as Shraddha Kumbhojkar, say there is no evidence that she was the first Muslim woman teacher in India. Scholars such as Susie Tharu and Shamsuddin Tamboli accept that she lived and taught, and Tamboli sees the new doubts as an attempt to erase her role."
+   ]
+  }
+ ],
+ "legacy": [
+  "Whatever the gaps in the record, she has become a widely celebrated symbol of girls' education and of people from different communities working together for it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Savitribai Phule's letter of 10 October 1856, which names her."
+  },
+  {
+   "label": "tradition",
+   "text": "That she was Usman Sheikh's sister and trained as a teacher with Savitribai, and most other details of her life, come from later accounts."
+  },
+  {
+   "label": "debated",
+   "text": "Her birth date, the photograph said to show her, and how much of her story rests on evidence rather than later retelling."
+  }
+ ],
+ "related": [
+  "savitribai-phule",
+  "jyotirao-phule",
+  "usman-sheikh"
+ ],
+ "sources": [
+  {
+   "title": "Vandana Menon, 'Finding Fatima Sheikh: scholars point to Phule's letter, photo negative, British-era document' (ThePrint, 10 January 2025)",
+   "url": "https://theprint.in/india/finding-fatima-sheikh-scholars-point-to-phules-letter-photo-negative-british-era-document/2440053"
+  },
+  {
+   "title": "Fatima Sheikh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fatima_Sheikh",
+   "unverified": true
+  }
+ ]
+}

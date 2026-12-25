@@ -1,0 +1,88 @@
+{
+ "id": "nasir-ud-din-mahmud-shah-tughlaq",
+ "name": "Nasir-ud-din Mahmud Shah Tughlaq",
+ "names": {
+  "hi": "नासिरुद्दीन महमूद शाह तुग़लक़",
+  "kn": "ನಾಸಿರುದ್ದೀನ್ ಮಹಮೂದ್ ಶಾ ತುಘಲಕ್",
+  "ta": "நசீருதீன் மகமூது ஷா துக்ளக்",
+  "te": "నాసిరుద్దీన్ మహమూద్ షా తుగ్లక్",
+  "ml": "നാസിറുദ്ദീൻ മഹ്മൂദ് ഷാ തുഗ്ലക്ക്"
+ },
+ "tagline": "Last Tughlaq sultan of Delhi, whose army Timur routed in 1398 and who came back to rule a shrunken city",
+ "life": "died 1412/13",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "kannauj",
+  "dhar"
+ ],
+ "summary": "Nasir-ud-din Mahmud Shah, a grandson of Firuz Shah Tughlaq, became sultan of Delhi in 1394, when rival princes and nobles were tearing the sultanate apart. Real power lay with his noble Mallu Iqbal Khan, and a cousin, Nusrat Shah, ruled as a rival sultan a few kilometres away. In December 1398 Timur defeated his army outside Delhi, and the city was sacked. He came back in 1401 and ruled a small territory until his death in 1412 or 1413, the last of the Tughlaq line.",
+ "story": [
+  {
+   "heading": "A throne split in two",
+   "when": "1388–1398",
+   "text": [
+    "After [[person:firuz-shah-tughlaq|Firuz Shah Tughlaq]] died in 1388, his sons and grandsons fought for the throne, and Delhi had several sultans in a few years. Mahmud was raised to the throne in 1394. Another group of nobles soon set up his cousin Nusrat Shah as sultan at Firozabad, Firuz Shah's city on the Yamuna, while Mahmud held Old Delhi. [[person:mallu-iqbal-khan|Mallu Iqbal Khan]], the strongest noble on Mahmud's side, ran his government.",
+    "The provinces stopped sending revenue. In 1394 Malik Sarwar founded what became the Sharqi sultanate of Jaunpur, and the governors of Gujarat and Malwa acted more and more on their own."
+   ]
+  },
+  {
+   "heading": "Defeat by Timur",
+   "when": "1398–1399",
+   "text": [
+    "In September 1398 [[person:timur|Timur]] crossed the Indus. On 17 December Mahmud and Mallu Iqbal led their army, with its war elephants, out of the city to meet him. Timur's cavalry broke it, and both men fled that night, Mahmud towards Gujarat. In the days that followed, Timur's soldiers plundered the cities of Delhi. Read [[event:timur-sacks-delhi|Timur sacks Delhi]].",
+    "In Gujarat the governor Zafar Khan refused to help him. He moved on to Malwa, where the governor Dilawar Khan received him at Dhar."
+   ]
+  },
+  {
+   "heading": "A sultan in name",
+   "when": "1401–1413",
+   "text": [
+    "In 1401 Mahmud returned to a ruined and much reduced Delhi. Mallu Iqbal still held power there, and the sultan soon set up a separate court at Kannauj. After Mallu Iqbal was killed fighting [[person:khizr-khan-sayyid|Khizr Khan]] in November 1405, Mahmud came back to the capital.",
+    "He now ruled only a small territory around Delhi. Zafar Khan proclaimed himself sultan of Gujarat in 1407, Dilawar Khan took royal titles in Malwa, and the Sharqi sultans of Jaunpur became Delhi's strongest rivals. Mahmud died in 1412 or 1413, and with him the Tughlaq dynasty ended. In 1414 Khizr Khan took Delhi."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign marks the end of Delhi as the centre of an empire. For more than a century after him it was one power among many in north India, while Gujarat, Malwa and Jaunpur grew into sultanates of their own."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tarikh-i Mubarakshahi of Yahya Sirhindi, written in Delhi in the 1430s for the Sayyid sultans, and the Persian histories of Timur's campaign by Nizam al-Din Shami and Sharaf al-Din Ali Yazdi."
+  },
+  {
+   "label": "debated",
+   "text": "How far Timur's raid caused the break-up of the sultanate, and how far it only gave the final blow to a state already falling apart."
+  }
+ ],
+ "related": [
+  "firuz-shah-tughlaq",
+  "mallu-iqbal-khan",
+  "timur"
+ ],
+ "sources": [
+  {
+   "title": "Tughluq dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Tughluq-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Political+and+Military+History+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Stanley Lane-Poole, \"Disintegration: Provincial Dynasties, 1388–1451\", in A. V. Williams Jackson (ed.), History of India, vol. 3",
+   "url": "https://ibiblio.org/britishraj/Jackson3/chapter07.html",
+   "unverified": true
+  },
+  {
+   "title": "Tughlaq dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty",
+   "unverified": true
+  }
+ ]
+}

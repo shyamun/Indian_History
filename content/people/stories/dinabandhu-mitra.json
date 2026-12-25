@@ -1,0 +1,79 @@
+{
+ "id": "dinabandhu-mitra",
+ "name": "Dinabandhu Mitra",
+ "names": {
+  "hi": "दीनबंधु मित्र",
+  "kn": "ದೀನಬಂಧು ಮಿತ್ರ",
+  "ta": "தீனபந்து மித்ரா",
+  "te": "దీనబంధు మిత్ర",
+  "ml": "ദീനബന്ധു മിത്ര"
+ },
+ "tagline": "Postal officer and playwright whose Nil Darpan showed the cruelty of indigo planting in Bengal",
+ "life": "1830–1873",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "krishnanagar",
+  "calcutta",
+  "dhaka"
+ ],
+ "summary": "Dinabandhu Mitra was an officer of the postal service whose travels took him through the indigo districts of Bengal. In 1860, without his name, he published Nil Darpan, a Bengali play about a peasant family ruined by European indigo planters. When an English translation appeared, the planters sued its publisher, the missionary James Long, who was fined and jailed. Dinabandhu went on to write popular comedies, and his play opened the first public theatre in Calcutta.",
+ "story": [
+  {
+   "heading": "Student and postmaster",
+   "when": "1830–1859",
+   "text": [
+    "He was born in 1830 at Chouberia in Nadia district. He studied at a free school run by James Long and then, from 1850, at the Hindu College in Calcutta. In 1855 he became postmaster at Patna, and later served as a postal officer in Nadia, Dhaka and Orissa. These postings showed him the countryside of eastern Bengal, where European planters forced peasants to grow indigo for little or no profit."
+   ]
+  },
+  {
+   "heading": "The mirror of indigo",
+   "when": "1860–1861",
+   "text": [
+    "In 1859–60 peasants across Bengal refused to sow indigo, in what is called the Indigo revolt, and the government of the [[dynasty:british-raj|British Raj]] appointed a commission in 1860 to inquire into the planters' methods. In 1860 Dinabandhu published Nil Darpan ('the mirror of indigo') under a pen name. It shows the planters beating, jailing and cheating the family of a peasant, until the family is destroyed.",
+    "In 1861 an English translation, said to be 'by a native' and often credited to the poet Michael Madhusudan Dutt, was printed and circulated by James Long. The planters sued Long for libel. He was fined a thousand rupees and sent to prison for a month. The case made the play famous in Britain as well as in India."
+   ]
+  },
+  {
+   "heading": "Comedies and the stage",
+   "when": "1861–1873",
+   "text": [
+    "He wrote more plays, among them the comedies Sadhabar Ekadashi and Biye Pagla Budo (both 1866), Lilavati (1867) and Jamai Barik (1872), which mocked the manners of Calcutta's new rich. He moved to Calcutta in 1870, and the government made him a Rai Bahadur for his postal work during the Lushai expedition. In December 1872 the National Theatre in Calcutta, the first public Bengali theatre, opened with Nil Darpan. He died on 1 November 1873. His friend [[person:bankim-chandra-chatterjee|Bankim Chandra Chatterjee]] wrote a memoir of his life and work."
+   ]
+  }
+ ],
+ "legacy": [
+  "Nil Darpan is often counted among the first works of Indian literature to protest against colonial exploitation, and it helped carry the peasants' cause to the towns."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The play itself, the 1861 English translation, the record of the libel trial of James Long, and postal service records."
+  },
+  {
+   "label": "debated",
+   "text": "Who made the English translation is not certain; it is usually credited to Michael Madhusudan Dutt, but some scholars doubt this."
+  }
+ ],
+ "related": [
+  "bankim-chandra-chatterjee",
+  "ishwar-chandra-vidyasagar"
+ ],
+ "sources": [
+  {
+   "title": "Mitra, Rai Bahadur Dinabandhu (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Mitra,_Rai_Bahadur_Dinabandhu"
+  },
+  {
+   "title": "Nil Darpan, or the Indigo Planting Mirror, first English edition 1861 (Wikisource)",
+   "url": "https://en.wikisource.org/wiki/Index:Nil_Darpan_or_The_Indigo_Planting_Mirror_(First_Edition,_1861).pdf",
+   "unverified": true
+  },
+  {
+   "title": "Dinabandhu Mitra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dinabandhu_Mitra",
+   "unverified": true
+  }
+ ]
+}

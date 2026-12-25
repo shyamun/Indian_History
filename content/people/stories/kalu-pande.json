@@ -1,0 +1,85 @@
+{
+ "id": "kalu-pande",
+ "name": "Kalu Pande",
+ "names": {
+  "hi": "कालू पांडे",
+  "kn": "ಕಾಲು ಪಾಂಡೆ",
+  "ta": "காலு பாண்டே",
+  "te": "కాలూ పాండే",
+  "ml": "കാലു പാണ്ഡെ"
+ },
+ "tagline": "Gorkha noble and general, a chief adviser of Prithvi Narayan Shah, killed in the first attack on Kirtipur",
+ "life": "died 1757",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "gorkha",
+  "kathmandu"
+ ],
+ "summary": "Kalu Pande was a noble of the small hill kingdom of Gorkha and one of the chief advisers and commanders of its king, Prithvi Narayan Shah, in the early years of the campaign to win the Kathmandu valley. He helped take the fort of Nuwakot in 1744 and was killed in 1757 in the first, failed attack on the Newar town of Kirtipur. Little is known about him beyond these events, and much of what is told comes from later Nepali histories and family tradition.",
+ "story": [
+  {
+   "heading": "A family of ministers",
+   "when": "before 1757",
+   "text": [
+    "The Pandes were one of the leading noble families of Gorkha. Nepali histories say that his father, Bhimraj Pande, had served an earlier king as a minister. When [[person:prithvi-narayan-shah|Prithvi Narayan Shah]] came to the throne in 1743 and set out to win the rich valley to the east, Kalu Pande became a kaji, a senior officer of state, and one of the king's closest advisers.",
+    "In 1744 Gorkha took Nuwakot, a hill fort northwest of the valley that guarded the road to Tibet. Nepali accounts say that Kalu Pande commanded one of the attacking divisions. Read [[event:gorkha-conquest-of-kathmandu|the story of the Gorkha conquest]]."
+   ]
+  },
+  {
+   "heading": "Death at Kirtipur",
+   "when": "1757",
+   "text": [
+    "Kirtipur stood on a ridge southwest of Kathmandu and belonged to the kingdom of Patan. In 1757 the Gorkha army attacked it. The attack failed, Kalu Pande was killed, and Prithvi Narayan himself is said to have barely escaped. Accounts of how he died differ. Nepali historians quote a letter in which the king wrote that he lost heart when Kalu Pande was killed.",
+    "Gorkha took Kirtipur only after a third siege, about ten years later. A hill near Chandragiri, on the southwestern rim of the valley, is known as Kalu Pande's hill; tradition says he was buried there."
+   ]
+  },
+  {
+   "heading": "A family at court",
+   "when": "after 1757",
+   "text": [
+    "His sons rose high at the court of the [[dynasty:kings-of-nepal|Shah kings]]. One of them, Damodar Pande, became one of the most powerful men in Nepal at the end of the century. Rivalry between the Pandes and other noble houses, such as the Thapas, shaped Nepali court politics well into the nineteenth century."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Nepal as one of the men who began the making of the Gorkha kingdom, and his family stayed at the centre of court politics for generations."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Letters of Prithvi Narayan Shah and other Gorkha documents, studied by Nepali historians such as Baburam Acharya."
+  },
+  {
+   "label": "tradition",
+   "text": "Most details of his life, his burial place included, come from later chronicles and family histories."
+  },
+  {
+   "label": "debated",
+   "text": "Writers differ on the exact course of the first battle of Kirtipur and on how he died."
+  }
+ ],
+ "related": [
+  "prithvi-narayan-shah",
+  "jaya-prakash-malla",
+  "ranajit-malla"
+ ],
+ "sources": [
+  {
+   "title": "Kalu Pande (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalu_Pande",
+   "unverified": true
+  },
+  {
+   "title": "Ludwig F. Stiller, The Rise of the House of Gorkha (1973)",
+   "url": "https://openlibrary.org/search?q=Rise+of+the+House+of+Gorkha+Stiller",
+   "unverified": true
+  },
+  {
+   "title": "John Whelpton, A History of Nepal (Cambridge, 2005)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Nepal+Whelpton",
+   "unverified": true
+  }
+ ]
+}

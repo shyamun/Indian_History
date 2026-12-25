@@ -1,0 +1,88 @@
+{
+ "id": "mirza-haidar-dughlat",
+ "name": "Mirza Haidar Dughlat",
+ "names": {
+  "hi": "मिर्ज़ा हैदर दुग़लत",
+  "kn": "ಮಿರ್ಜಾ ಹೈದರ್ ದುಘ್ಲತ್",
+  "ta": "மிர்சா ஹைதர் துக்லத்",
+  "te": "మీర్జా హైదర్ దుగ్లత్",
+  "ml": "മിർസ ഹൈദർ ദുഗ്ലത്ത്"
+ },
+ "tagline": "Babur's cousin, a soldier who fought at Kannauj, ruled Kashmir and wrote the Tarikh-i Rashidi",
+ "life": "1499–1551",
+ "regions": [
+  "centralasia",
+  "ganga",
+  "himalaya"
+ ],
+ "places": [
+  "kannauj",
+  "lahore",
+  "srinagar"
+ ],
+ "summary": "Mirza Haidar Dughlat was a cousin of Babur from a noble family of Central Asia. He spent much of his life as a soldier, first for the khans of Kashgar and then for the Mughals. He fought on Humayun's side at Kannauj in 1540 and left an eyewitness account of the defeat. Afterwards he took Kashmir and ruled it until he was killed in 1551, and there he wrote the Tarikh-i Rashidi, a history of the Mongol khans of Central Asia and of his own life.",
+ "story": [
+  {
+   "heading": "A cousin of Babur",
+   "when": "1499–1533",
+   "text": [
+    "Haidar was born in 1499 or 1500 at Tashkent into the Dughlat family, Mongol nobles of Central Asia. His mother was a sister of [[person:babur|Babur]]'s mother, so he and Babur were first cousins. His father was killed on the orders of the Uzbek ruler Shaybani Khan, and the boy escaped to Babur in Kabul, who looked after him for some years.",
+    "He then served Sultan Said Khan, a Mongol khan who ruled from Kashgar and Yarkand. For about twenty years he led campaigns for him, including expeditions into Ladakh, Baltistan, Kashmir and western Tibet. After Said Khan died in 1533, the new khan turned against Haidar's family, and he fled."
+   ]
+  },
+  {
+   "heading": "Kannauj",
+   "when": "1539–1540",
+   "text": [
+    "He went to [[person:kamran-mirza|Kamran]] at Lahore and then joined [[person:humayun|Humayun]] at Agra, as the Mughals prepared to face Sher Shah. He fought at Kannauj on 17 May 1540. In his book he blamed the defeat on the confusion and poor discipline of the Mughal camp more than on the strength of the enemy. See [[event:sher-shah-suri|Sher Shah's rise]]."
+   ]
+  },
+  {
+   "heading": "Ruler of Kashmir",
+   "when": "1540–1551",
+   "text": [
+    "After the defeat he went north. Late in 1540, with help from one faction of Kashmiri nobles, he entered Kashmir and took control. He ruled for more than ten years, at first in the name of a Kashmiri sultan and later in the name of Humayun. Kashmiri chronicles say he encouraged trade and crafts, but also that he persecuted some religious groups, which made him enemies. In 1551 he was killed in a night attack during a revolt of Kashmiri nobles.",
+    "In Kashmir, between about 1541 and 1546, he wrote the Tarikh-i Rashidi in Persian. Its first part is a history of the Mongol khans of Moghulistan; its second is a lively memoir of his own times, his travels and the people he knew."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Tarikh-i Rashidi is a main source for the history of Central Asia in his time and for the Mughal defeat at Kannauj."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Tarikh-i Rashidi, translated into English by N. Elias and E. Denison Ross in 1895, and Babur's memoirs, which mention him as a boy."
+  },
+  {
+   "label": "evidence",
+   "text": "Later Kashmiri and Mughal chronicles describe his rule in Kashmir, often from opposing sides."
+  },
+  {
+   "label": "debated",
+   "text": "How his rule in Kashmir should be judged: some writers stress order and trade, others the harshness towards religious groups that led to the revolt in which he died."
+  }
+ ],
+ "related": [
+  "babur",
+  "humayun",
+  "kamran-mirza"
+ ],
+ "sources": [
+  {
+   "title": "Mirza Muhammad Haidar Dughlat, The Tarikh-i-Rashidi, translated by N. Elias and E. Denison Ross (1895)",
+   "url": "https://openlibrary.org/search?q=Tarikh-i-Rashidi+Elias+Ross",
+   "unverified": true
+  },
+  {
+   "title": "Muhammad Haidar Dughlat (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Muhammad-Haidar-Dughlat",
+   "unverified": true
+  },
+  {
+   "title": "Mirza Muhammad Haidar Dughlat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mirza_Muhammad_Haidar_Dughlat",
+   "unverified": true
+  }
+ ]
+}

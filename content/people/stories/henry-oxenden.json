@@ -1,0 +1,86 @@
+{
+ "id": "henry-oxenden",
+ "name": "Henry Oxenden",
+ "names": {
+  "hi": "हेनरी ऑक्सेंडन",
+  "kn": "ಹೆನ್ರಿ ಆಕ್ಸೆಂಡನ್",
+  "ta": "ஹென்றி ஆக்சென்டன்",
+  "te": "హెన్రీ ఆక్సెండెన్",
+  "ml": "ഹെൻറി ഓക്സെൻഡൻ"
+ },
+ "tagline": "East India Company envoy from Bombay who watched Shivaji's coronation and signed a treaty with him",
+ "life": "died 1709",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "raigad",
+  "bombay"
+ ],
+ "summary": "Henry Oxenden was sent by the English East India Company at Bombay to Shivaji's capital, Raigad, in 1674. He stayed there from 13 May to 16 June, saw the coronation of 6 June and came away with a signed treaty. His letters and diary are among the few eyewitness accounts of the coronation. He is usually identified with the Henry Oxenden who later served as deputy governor of Bombay.",
+ "story": [
+  {
+   "heading": "A mission to Raigad",
+   "when": "1673–1674",
+   "text": [
+    "The English at Bombay had an old quarrel with [[person:shivaji|Shivaji]]: their factory at Rajapur on the Konkan coast had been plundered by his men years before, and they wanted compensation and the right to trade in his lands. A treaty was agreed with Shivaji's envoy in October 1673, but Shivaji, away on campaign, did not confirm it.",
+    "The Company decided to send a formal mission before the coronation. An agent, Narayan Shenvi, went ahead to Raigad in March 1674. Oxenden arrived on 13 May."
+   ]
+  },
+  {
+   "heading": "The coronation and the treaty",
+   "when": "June 1674",
+   "text": [
+    "Oxenden attended the ceremonies and described the throne, the presents and the crowd. Read [[event:coronation-of-shivaji|the coronation of Shivaji]]. The talks were slow. Shivaji held out for a time over ships wrecked on his coast. On 11 June Oxenden was told that the king had granted all the English demands except one: that English money should pass current in his country. On 12 June the treaty was signed by Shivaji's eight ministers. The English could trade in his lands and were to have part of their old losses made good. Their factory at Rajapur reopened in 1675, though with difficulty."
+   ]
+  },
+  {
+   "heading": "Later years",
+   "when": "1677–1709",
+   "text": [
+    "A Henry Oxenden, nephew of Sir George Oxenden, the Company's former president at Surat, was deputy governor of Bombay from 1677 to 1681. He later became a baronet in England and died in 1709. Most writers take him to be the envoy of 1674."
+   ]
+  }
+ ],
+ "legacy": [
+  "His account of 1674 is one of the few descriptions of Shivaji's coronation written at the time, and the treaty he signed set the terms of trade between the [[dynasty:east-india-company|East India Company]] and the Maratha kingdom."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Oxenden's letters and diary, kept in the East India Company's records and printed in collections of English records on Shivaji; Jadunath Sarkar used them for his account of the mission."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the envoy of 1674 and the later deputy governor of Bombay were the same man is usually assumed rather than shown."
+  }
+ ],
+ "related": [
+  "shivaji",
+  "gaga-bhatt",
+  "jijabai"
+ ],
+ "sources": [
+  {
+   "title": "Jadunath Sarkar, Shivaji and His Times (1919), chapter on the English (Wikisource)",
+   "url": "https://en.wikisource.org/wiki/Page:Shivaji_and_His_Times.djvu/418",
+   "unverified": true
+  },
+  {
+   "title": "English Records on Shivaji (1931; Internet Archive)",
+   "url": "https://archive.org/download/in.ernet.dli.2015.63051/2015.63051.English-Records-On-Shivaji-Vol-Vi_text.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Dictionary of National Biography, vol. 43: Oxenden, Sir George (Wikisource)",
+   "url": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_43.djvu/16",
+   "unverified": true
+  },
+  {
+   "title": "Henry Oxenden (Indianetzone)",
+   "url": "https://www.indianetzone.com/henry_oxenden",
+   "unverified": true
+  }
+ ]
+}

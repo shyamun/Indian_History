@@ -1,0 +1,93 @@
+{
+ "id": "alauddin-hasan-bahman-shah",
+ "name": "Alauddin Hasan Bahman Shah",
+ "names": {
+  "hi": "अलाउद्दीन हसन बहमन शाह",
+  "kn": "ಅಲಾವುದ್ದೀನ್ ಹಸನ್ ಬಹಮನ್ ಶಾ",
+  "ta": "அலாவுதீன் ஹசன் பாமன் ஷா",
+  "te": "అల్లావుద్దీన్ హసన్ బహమన్ షా",
+  "ml": "അലാവുദ്ദീൻ ഹസൻ ബഹ്മൻ ഷാ"
+ },
+ "tagline": "Rebel officer of the Delhi Sultanate in the Deccan who became the first Bahmani sultan and made Gulbarga his capital",
+ "life": "died 1358",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "gulbarga",
+  "devagiri",
+  "bidar"
+ ],
+ "summary": "Hasan was an officer of the Delhi Sultanate in the Deccan who joined the revolt of 1345 against Sultan Muhammad bin Tughlaq. After he defeated the sultan's army near Bidar in 1347, the rebels proclaimed him sultan as Alauddin Hasan Bahman Shah. He made Gulbarga his capital, divided the kingdom into four provinces and won over local chiefs. The Bahmani Sultanate he founded ruled much of the Deccan for about 180 years.",
+ "story": [
+  {
+   "heading": "An officer in the Deccan",
+   "when": "before 1345",
+   "text": [
+    "Little is certain about Hasan's early life. He was one of the many soldiers from the north who served the Delhi Sultanate in the Deccan after Delhi conquered the region in the early 1300s, and by the 1340s he had served there for years. Around 1327 [[person:muhammad-bin-tughlaq|Muhammad bin Tughlaq]] made Devagiri, renamed Daulatabad, a second capital, and a community of northern officials, soldiers and Sufis settled in the Deccan.",
+    "Many of the sultan's local officers were \"commanders of a hundred\" (amiran-i sada), who collected revenue from groups of villages. In the 1340s the sultan tried to tighten his control over them, and they came to fear for their lives."
+   ]
+  },
+  {
+   "heading": "The revolt",
+   "when": "1345–1347",
+   "text": [
+    "In 1345 the sultan summoned the commanders of the Deccan. They rebelled on the way, seized Daulatabad and its treasury, and proclaimed one of their number, the Afghan officer [[person:ismail-mukh|Ismail Mukh]], sultan. Hasan was given the title Zafar Khan and became one of their leading commanders.",
+    "Muhammad bin Tughlaq marched south, defeated the rebels and besieged Daulatabad, while Hasan withdrew towards Gulbarga to gather troops. Then a revolt in Gujarat drew the sultan away, and he never came back. In 1347 Hasan defeated the royal army near Bidar, where its commander Imad-ul-Mulk was killed, and the siege of Daulatabad was lifted. Ismail Mukh, older and with less support among the soldiers, stepped aside."
+   ]
+  },
+  {
+   "heading": "Sultan at Gulbarga",
+   "when": "1347–1358",
+   "text": [
+    "On 3 August 1347 Hasan was proclaimed sultan as Alauddin Hasan Bahman Shah, and [[event:bahmani-sultanate-founded|the Bahmani Sultanate]] took its name from this title. He claimed descent from Bahman, a king of ancient Iran in Persian legend. He chose Gulbarga, which he named Ahsanabad, as his capital. It lay further from Delhi and closer to the rich lands between the Krishna and the Tungabhadra.",
+    "He divided the kingdom into four provinces, called tarafs, centred on Gulbarga, Daulatabad, Berar and Bidar. Maratha and Telugu landholders kept their lands in return for service and tribute, and local officials went on collecting revenue in the villages. The court used Persian, and coins in the new sultan's name announced that the Deccan no longer belonged to Delhi. Chishti Sufis were honoured, and the poet Isami wrote his verse history of the Delhi sultans, the Futuh-us-Salatin, at the new court and dedicated it to him.",
+    "When he died in February 1358, his kingdom stretched roughly from Berar in the north to the Krishna river in the south. His son Muhammad Shah I succeeded him and was soon at war with [[dynasty:vijayanagara|Vijayanagara]], the new power to the south."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded a state that ruled much of the Deccan for nearly two centuries. Its five successor sultanates, from Bijapur to Golconda, shaped the region until the Mughal conquest."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Isami's Futuh-us-Salatin, written at his court, and Ziauddin Barani's history of the Delhi sultans, both from the fourteenth century; Bahmani coins and inscriptions; the fort and great mosque at Gulbarga."
+  },
+  {
+   "label": "tradition",
+   "text": "Firishta, writing at Bijapur around 1600, tells that as a young man in Delhi Hasan served a Brahmin astrologer named Gangu, who foretold that he would be king. Modern historians generally treat this as a later tale, since the name Gangu does not appear on Hasan's coins or inscriptions."
+  },
+  {
+   "label": "debated",
+   "text": "His family background, and whether the name Bahman reflects real descent or a claim to the prestige of Persian kingship."
+  }
+ ],
+ "related": [
+  "muhammad-bin-tughlaq",
+  "ismail-mukh",
+  "bukka-i"
+ ],
+ "sources": [
+  {
+   "title": "Bahmani sultanate (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/place/Bahmani-sultanate",
+   "unverified": true
+  },
+  {
+   "title": "H. K. Sherwani, The Bahmanis of the Deccan (1953)",
+   "url": "https://openlibrary.org/search?q=The+Bahmanis+of+the+Deccan+Sherwani",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761 (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+Eaton",
+   "unverified": true
+  },
+  {
+   "title": "Ala-ud-Din Bahman Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ala-ud-Din_Bahman_Shah",
+   "unverified": true
+  }
+ ]
+}

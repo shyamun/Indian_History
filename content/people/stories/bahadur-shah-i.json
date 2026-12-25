@@ -1,0 +1,86 @@
+{
+ "id": "bahadur-shah-i",
+ "name": "Bahadur Shah I (Muazzam)",
+ "names": {
+  "hi": "बहादुरशाह प्रथम (मुअज़्ज़म)",
+  "kn": "ಮೊದಲನೇ ಬಹಾದುರ್ ಶಾ (ಮುಅಜ್ಜಮ್)",
+  "ta": "முதலாம் பகதூர் ஷா (முவாசம்)",
+  "te": "మొదటి బహదూర్ షా (ముఅజ్జమ్)",
+  "ml": "ബഹാദൂർ ഷാ ഒന്നാമൻ (മുഅസ്സം)"
+ },
+ "tagline": "Aurangzeb's eldest surviving son, who waited decades for the throne and ruled the Mughal empire for five years after his father's death",
+ "life": "1643–1712",
+ "regions": [
+  "ganga",
+  "deccan",
+  "northwest"
+ ],
+ "places": [
+  "agra",
+  "lahore",
+  "delhi"
+ ],
+ "summary": "Muhammad Muazzam, the eldest surviving son of Aurangzeb, spent about seven years in his father's prison and became emperor at about 63, after he defeated his brother Azam at Jajau in 1707. As Bahadur Shah I he made terms with the Rajput kings, defeated his youngest brother Kam Bakhsh and spent his last years fighting a Sikh rising in the Punjab. He died at Lahore in 1712. The war among his sons that followed opened the years in which nobles made and unmade emperors.",
+ "story": [
+  {
+   "heading": "A prince who waited",
+   "when": "1643–1707",
+   "text": [
+    "He was born at Burhanpur in the Deccan on 14 October 1643, a son of the future emperor [[person:aurangzeb|Aurangzeb]]. From the 1660s he served in his father's wars in the Deccan. In 1687, during the siege of Golconda, Aurangzeb suspected him of secret dealings with the Qutb Shahi king Abul Hasan and imprisoned him with two of his sons. He was released about seven years later and made governor of Agra, and in 1699 governor of Kabul. He was still in the northwest when his father died at Ahmadnagar in March 1707."
+   ]
+  },
+  {
+   "heading": "Three brothers",
+   "when": "1707–1709",
+   "text": [
+    "His brother Azam, nearer the camp, proclaimed himself emperor and marched north. Muazzam crowned himself near Lahore as Bahadur Shah and hurried south, while his son Azim-ush-Shan held Agra for him. The armies met at Jajau near Agra in June 1707, and [[person:azam-shah|Azam]] was killed with two of his sons. Read [[event:death-of-aurangzeb|the death of Aurangzeb and the war that followed]].",
+    "Sikh accounts say that [[person:guru-gobind-singh|Guru Gobind Singh]] sent fighters to help him at Jajau, met him near Agra and received a robe of honour. The Guru travelled south with the imperial camp, but their talks led to no settlement, and in 1708 he was attacked at Nanded and later died of his wounds. In January 1709 Bahadur Shah defeated his youngest brother, Kam Bakhsh, near Hyderabad; Kam Bakhsh died of his wounds. With the Marathas, now led by Shahu, he reached no firm agreement."
+   ]
+  },
+  {
+   "heading": "Rajputs, Sikhs and a sermon",
+   "when": "1708–1712",
+   "text": [
+    "In Rajputana, Ajit Singh of Marwar had retaken Jodhpur as soon as Aurangzeb died. The emperor marched against him and against Amber, but soon recognised both rajas in their lands. In the Punjab, [[person:banda-singh-bahadur|Banda Singh Bahadur]] took Sirhind in 1710. Bahadur Shah came north himself and took Banda's fort at Lohgarh in December 1710, but Banda escaped. That month, according to the Encyclopaedia of Sikhism, he ordered his officers to kill the followers of Nanak wherever they were found.",
+    "He leaned towards Shia Islam, and he ordered that the Friday sermon call Ali the Prophet's heir. Sunni scholars protested, and he dropped the order. He died at Lahore in February 1712 and was buried at Mehrauli near Delhi. His four sons fought for the throne, and the winner, Jahandar Shah, lasted less than a year."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the last Mughal emperor to lead his armies in person from the Deccan to the Punjab. After him, real power at court passed to the nobles who chose the emperors."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories and court news-letters of his reign, used by later historians such as William Irvine and Jadunath Sarkar."
+  },
+  {
+   "label": "tradition",
+   "text": "Sikh accounts of his meeting with Guru Gobind Singh and the help the Guru gave him at Jajau."
+  },
+  {
+   "label": "debated",
+   "text": "Persian writers praised him as gentle and generous. Many historians judge him a weak statesman who gave away too much; others say compromise was the only course an empire worn out by war had left."
+  }
+ ],
+ "related": [
+  "aurangzeb",
+  "azam-shah",
+  "banda-singh-bahadur"
+ ],
+ "sources": [
+  {
+   "title": "Sri Ram Sharma, 'Bahadur Shah (1643–1712)', Encyclopaedia of Sikhism (Punjabi University)",
+   "url": "https://eos.learnpunjabi.org/BAHADUR%20SHAH%20(1643-1712).html"
+  },
+  {
+   "title": "'Bahadır Şah I', TDV İslâm Ansiklopedisi",
+   "url": "https://islamansiklopedisi.org.tr/bahadir-sah-i"
+  },
+  {
+   "title": "William Irvine, Later Mughals, vol. 1 (1922)",
+   "url": "https://openlibrary.org/search?q=Later+Mughals+Irvine",
+   "unverified": true
+  }
+ ]
+}

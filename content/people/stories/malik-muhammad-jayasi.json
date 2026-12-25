@@ -1,0 +1,78 @@
+{
+ "id": "malik-muhammad-jayasi",
+ "name": "Malik Muhammad Jayasi",
+ "names": {
+  "hi": "मलिक मुहम्मद जायसी",
+  "kn": "ಮಲಿಕ್ ಮುಹಮ್ಮದ್ ಜಾಯಸಿ",
+  "ta": "மாலிக் முகமது ஜாயசி",
+  "te": "మలిక్ మహమ్మద్ జాయసీ",
+  "ml": "മാലിക് മുഹമ്മദ് ജായസി"
+ },
+ "tagline": "Sufi poet of Jais in Awadh whose Padmavat (1540), an Awadhi romance of Chittor, first told the story of Queen Padmini",
+ "life": "16th century",
+ "regions": [
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "chittorgarh"
+ ],
+ "summary": "Malik Muhammad Jayasi was a Sufi poet from Jais in Awadh, in today's Uttar Pradesh, who wrote in Awadhi. His long poem Padmavat, finished in 1540, tells of Ratansen, king of Chittor, his queen Padmavati and the siege of the fort by Sultan Alauddin Khalji. Written more than two centuries after the real siege of 1303, it is the first known telling of the Padmini story. Little is known of his life beyond what his poems say and what later tradition adds.",
+ "story": [
+  {
+   "heading": "The poet of Jais",
+   "when": "early 1500s",
+   "text": [
+    "His name links him to Jais, a town with a long Sufi tradition. In his poems he names his spiritual teachers. One line led back, through Shaikh Burhan of Kalpi, to Sayyid Muhammad of Jaunpur, founder of the Mahdavi movement; another passed through Chishti masters. He wrote in Awadhi, the speech of the countryside, but usually in the Persian script.",
+    "Besides Padmavat, his works include Akhiri Kalam, about the Day of Judgement, Akhrawat, a poem built on the letters of the alphabet, and Kanhavat, on Krishna. In the opening of Padmavat he praises [[person:sher-shah-suri|Sher Shah]] as sultan of Delhi."
+   ]
+  },
+  {
+   "heading": "Padmavat",
+   "when": "1540",
+   "text": [
+    "The poem tells how a talking parrot describes the beauty of Padmavati, princess of Simhala, to Ratansen of Chittor; how he goes in search of her and wins her; and how a banished Brahmin, Raghav Chetan, tells [[person:alauddin-khalji|Alauddin]] of her beauty. The sultan besieges Chittor and captures Ratansen by a trick, and the heroes Gora and Badal rescue him. In the end Ratansen dies, Padmavati and the other women die in a jauhar, and Alauddin finds only ashes.",
+    "Jayasi suggests that the story can be read as an allegory, in which Chittor is the body, Ratansen the mind and Padmavati wisdom. Historians see Padmini as a literary character: Amir Khusrau, who was at the [[event:siege-of-chittor-1303|siege of Chittor]] in 1303, does not mention her. In Jayasi's poem the king is called Ratansen; the real ruler of 1303 was [[person:ratnasimha|Ratnasimha]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Padmavat was retold in Persian, Bengali and Rajasthani bardic versions, and the Padmini legend became one of the best-known stories of Chittor. In 2018 a film based on it led to strong public argument."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His poems, preserved in manuscripts in Persian, Kaithi and Nagari scripts; the oldest known copy of Padmavat was made in 1675."
+  },
+  {
+   "label": "tradition",
+   "text": "The dates of his life, often given as about 1477 to 1542, his death near Amethi and stories of the raja of Amethi as his patron come from later tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Whether any real queen lies behind Padmini, and whether he belonged mainly to the Chishti or the Mahdavi tradition."
+  }
+ ],
+ "related": [
+  "alauddin-khalji",
+  "ratnasimha",
+  "sher-shah-suri"
+ ],
+ "sources": [
+  {
+   "title": "Ramya Sreenivasan, The Many Lives of a Rajput Queen: Heroic Pasts in India, c. 1500–1900 (2007)",
+   "url": "https://openlibrary.org/search?q=The+Many+Lives+of+a+Rajput+Queen",
+   "unverified": true
+  },
+  {
+   "title": "Malik Muhammad Jayasi, Padmavati, translated by A. G. Shirreff (1944)",
+   "url": "https://openlibrary.org/search?q=Padmavati+Jayasi+Shirreff",
+   "unverified": true
+  },
+  {
+   "title": "Malik Muhammad Jayasi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Malik_Muhammad_Jayasi",
+   "unverified": true
+  }
+ ]
+}

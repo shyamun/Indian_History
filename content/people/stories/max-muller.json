@@ -1,0 +1,81 @@
+{
+ "id": "max-muller",
+ "name": "Max Müller",
+ "names": {
+  "hi": "मैक्स मूलर",
+  "kn": "ಮ್ಯಾಕ್ಸ್ ಮುಲ್ಲರ್",
+  "ta": "மாக்ஸ் முல்லர்",
+  "te": "మాక్స్ ముల్లర్",
+  "ml": "മാക്സ് മുള്ളർ"
+ },
+ "tagline": "German-born Oxford scholar who printed the Rigveda with Sayana's commentary and made Indian texts known in Europe",
+ "life": "1823–1900",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "calcutta"
+ ],
+ "summary": "Friedrich Max Müller was a German scholar of Sanskrit who spent most of his life at Oxford. Between 1849 and 1874 he published the complete Rigveda with Sayana's commentary, and later he edited the fifty volumes of the Sacred Books of the East. He never visited India, but he wrote and lectured about it all his life and corresponded with many Indian reformers. His work on the 'Aryans', meant as a family of languages, was later misused by others as a theory of race.",
+ "story": [
+  {
+   "heading": "From Dessau to the Rigveda",
+   "when": "1823–1849",
+   "text": [
+    "He was born in Dessau, in Germany, on 6 December 1823, the son of the poet Wilhelm Müller. He studied at Leipzig and then in Berlin and Paris, where the scholar Eugène Burnouf encouraged him to edit the Rigveda with [[person:sayana|Sayana]]'s commentary. The manuscripts he needed were in London, and in 1846 he moved to England. The East India Company agreed to pay for the edition, and he settled in Oxford."
+   ]
+  },
+  {
+   "heading": "The Rigveda in print",
+   "when": "1849–1874",
+   "text": [
+    "The six volumes appeared between 1849 and 1874. They gave scholars everywhere, in India as well as Europe, a complete printed text of the hymns with Sayana's explanations. In 1859 he suggested that the oldest hymns dated from about 1200 BCE, a figure he himself called a guess; read [[event:rigveda|the story of the Rigveda]].",
+    "At Oxford he became a professor of modern languages, lost the election for the chair of Sanskrit in 1860 to Monier Monier-Williams, and in 1868 became the university's first professor of comparative philology. From 1879 he edited the Sacred Books of the East, English translations of scriptures from India, China, Iran and the Muslim world, including the Upanishads, which he translated himself."
+   ]
+  },
+  {
+   "heading": "India from afar",
+   "when": "1880s–1900",
+   "text": [
+    "In lectures published as India: What Can It Teach Us? (1883) he urged young British officials to respect Indian thought. He wrote essays on [[person:ram-mohan-roy|Ram Mohan Roy]] and other reformers of his time, and a book on the life and sayings of Ramakrishna (1898). In 1896 [[person:vivekananda|Swami Vivekananda]] visited him at Oxford.",
+    "He used 'Aryan' for a family of languages and late in life protested that it made no sense to speak of an Aryan race. Others used the word in racial theories all the same. Indian views of him differ: admirers point to his devotion to Indian texts, critics to private letters in which he hoped his work would help bring Indians to Christianity. He died at Oxford on 28 October 1900."
+   ]
+  }
+ ],
+ "legacy": [
+  "His printed Rigveda and the Sacred Books of the East made Indian texts part of world scholarship. The German cultural centres in India, Max Mueller Bhavan, are named after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own editions, books and lectures, and his letters, published by his widow in 1902."
+  },
+  {
+   "label": "debated",
+   "text": "His date for the Rigveda, his part in the 'Aryan' idea, and how far his scholarship served religious or imperial aims."
+  }
+ ],
+ "related": [
+  "sayana",
+  "vivekananda",
+  "ram-mohan-roy"
+ ],
+ "sources": [
+  {
+   "title": "Friedrich Max Müller (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Max-Muller",
+   "unverified": true
+  },
+  {
+   "title": "F. Max Müller, India: What Can It Teach Us? (1883)",
+   "url": "https://www.gutenberg.org/ebooks/search/?query=India+what+can+it+teach+us",
+   "unverified": true
+  },
+  {
+   "title": "Max Müller (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Max_M%C3%BCller",
+   "unverified": true
+  }
+ ]
+}

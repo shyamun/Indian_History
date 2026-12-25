@@ -1,0 +1,81 @@
+{
+ "id": "rajendra-prasad",
+ "name": "Rajendra Prasad",
+ "names": {
+  "hi": "राजेंद्र प्रसाद",
+  "kn": "ರಾಜೇಂದ್ರ ಪ್ರಸಾದ್",
+  "ta": "ராஜேந்திர பிரசாத்",
+  "te": "రాజేంద్ర ప్రసాద్",
+  "ml": "രാജേന്ദ്ര പ്രസാദ്"
+ },
+ "tagline": "Lawyer from Bihar who joined Gandhi at Champaran, presided over the Constituent Assembly and was India's first president, 1950–1962",
+ "life": "1884–1963",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "champaran",
+  "patna",
+  "delhi"
+ ],
+ "summary": "Rajendra Prasad was a brilliant student and a successful lawyer who gave up his practice to follow Gandhi. He led the Congress in Bihar for a generation and was three times president of the party. He presided over the assembly that wrote the Constitution and became the first President of India, the only one to serve two full terms.",
+ "story": [
+  {
+   "heading": "The lawyer from Ziradei",
+   "when": "1884–1920",
+   "text": [
+    "He was born on 3 December 1884 at Ziradei, a village in what is now Siwan district of Bihar. He came first in the entrance examination of Calcutta University, studied at Presidency College in Calcutta, and took degrees in economics and law. From 1916 he practised at the new Patna High Court.",
+    "In 1917 [[person:mahatma-gandhi|Mahatma Gandhi]] came to Champaran in north Bihar to look into the complaints of farmers forced to grow indigo for European planters. Prasad joined him, wrote down the statements of the farmers and learned his methods. When Gandhi called for non-cooperation in 1920, Prasad gave up his practice and helped to found the Bihar Vidyapith, a national college at Patna."
+   ]
+  },
+  {
+   "heading": "Congress leader",
+   "when": "1920–1947",
+   "text": [
+    "He became the leading Congress figure in Bihar. He was jailed during the salt satyagraha of 1930. After the great earthquake of January 1934 he led the relief work in Bihar, and later that year he presided over the Congress session at Bombay. He was made Congress president again in 1939, when Subhas Chandra Bose resigned. In 1942 he was arrested in the [[event:quit-india|Quit India]] movement and held until 1945. In the jail he wrote his autobiography. In 1946 he became minister for food and agriculture in the interim government, and in 1947 he was chosen Congress president a third time."
+   ]
+  },
+  {
+   "heading": "Assembly and republic",
+   "when": "1946–1963",
+   "text": [
+    "On 11 December 1946 the Constituent Assembly elected him its president, and he guided its debates for three years. On 24 January 1950 the Assembly elected him the first President of India, and on 26 January he was sworn in as [[event:constitution-of-india|the Constitution]] came into force. He was elected again in 1952 and 1957.",
+    "He and [[person:jawaharlal-nehru|Jawaharlal Nehru]] did not always agree. In 1951 Prasad had doubts about the Hindu Code Bill, which changed Hindu family law, and he asked how far a president could act on his own judgement. The same year he attended the consecration of [[event:sack-of-somnath|the rebuilt temple at Somnath]], though Nehru had argued that the government should keep its distance. But he never blocked a law: when the Hindu Code was passed in parts in 1955 and 1956, he signed it. He left office on 13 May 1962 and was given the Bharat Ratna that year. He went home to the Sadaqat Ashram in Patna and died there on 28 February 1963."
+   ]
+  }
+ ],
+ "legacy": [
+  "He set many of the habits of the presidency: a head of state who could advise and question, but who in the end acted on the advice of the elected government."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Official records of the presidency, the debates of the Constituent Assembly, his letters and his autobiography, Atmakatha."
+  },
+  {
+   "label": "debated",
+   "text": "How far a president may differ from the cabinet; Prasad raised the question, and historians still read his disagreements with Nehru in different ways."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "jawaharlal-nehru",
+  "b-r-ambedkar"
+ ],
+ "sources": [
+  {
+   "title": "Dr. Rajendra Prasad (President of India, official page)",
+   "url": "https://www.presidentofindia.gov.in/dr.-rajendra-prasad"
+  },
+  {
+   "title": "Rajendra Prasad, Autobiography (Atmakatha) (1946; English translation 1957)",
+   "url": "https://openlibrary.org/search?q=Rajendra+Prasad+Autobiography",
+   "unverified": true
+  },
+  {
+   "title": "Rajendra Prasad (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rajendra_Prasad",
+   "unverified": true
+  }
+ ]
+}

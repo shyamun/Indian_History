@@ -1,0 +1,76 @@
+{
+ "id": "chakradhwaj-singha",
+ "name": "Chakradhwaj Singha",
+ "names": {
+  "hi": "चक्रध्वज सिंह",
+  "kn": "ಚಕ್ರಧ್ವಜ ಸಿಂಹ",
+  "ta": "சக்ரத்வஜ் சிங்கா",
+  "te": "చక్రధ్వజ సింహ",
+  "ml": "ചക്രധ്വജ സിംഹൻ"
+ },
+ "tagline": "Ahom king who refused to accept the Mughal treaty of 1663 and sent Lachit Borphukan to win back Guwahati",
+ "life": "died c. 1670",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "guwahati",
+  "sivasagar"
+ ],
+ "summary": "Chakradhwaj Singha became king of the Ahoms in Assam in 1663, just after his kingdom had been forced to sign a harsh treaty with the Mughals. He stopped the payments it demanded, rebuilt the army and chose Lachit Borphukan as his commander. In 1667 the Ahoms took back Guwahati and all of western Assam. He died soon after a heavy defeat at Alaboi in 1669, before the final victory at Saraighat.",
+ "story": [
+  {
+   "heading": "King after a defeat",
+   "when": "1663–1667",
+   "text": [
+    "His Ahom name was Supangmung; Chakradhwaj Singha was the Hindu name he took as king. He came from a branch of the royal family and was a cousin of the king Jayadhwaj Singha, who died without sons in 1663, soon after the Mughal governor [[person:mir-jumla|Mir Jumla]] had taken the Ahom capital and forced the Treaty of Ghilajharighat on him. The nobles called Chakradhwaj to the throne.",
+    "The treaty gave western Assam to the Mughals and demanded a large payment. The new king stopped paying it and repaired his forts. The buranjis, the Ahom court chronicles, say that when the Mughal envoys insisted that he wear a robe of honour sent by [[person:aurangzeb|Aurangzeb]] in their presence, he refused. They report his words, in translation, as 'Death is preferable to a life of subordination to foreigners.' In 1665 he told his nobles to plan how to drive the Mughals out."
+   ]
+  },
+  {
+   "heading": "Guwahati won back",
+   "when": "1667–1670",
+   "text": [
+    "He chose Lachit, son of the senior official Momai Tamuli Borbarua, as Borphukan, commander in the west, and the chronicles describe two years of preparation. In August 1667 the army set out, with the chief minister [[person:atan-burhagohain|Atan Burhagohain]]. In November [[person:lachit-borphukan|Lachit Borphukan]] took the Mughal fort at Itakhuli in Guwahati, and the Mughals were pushed back to the Manas river. Captives taken in 1662 were freed, and the king set up Ahom officers to govern and collect revenue in lower Assam. Read [[event:battle-of-saraighat|the story of Saraighat]].",
+    "Aurangzeb sent Raja Ram Singh of Amber to recover Guwahati. In August 1669 an Ahom force fought the Mughals in the open at Alaboi and lost very heavily. Chakradhwaj died soon afterwards; accounts differ on whether this was late in 1669 or in April 1670. His brother Udayaditya Singha ruled during the last stage of the war."
+   ]
+  }
+ ],
+ "legacy": [
+  "His refusal to accept the treaty of 1663 began the war that ended with the Ahom victory at Saraighat in 1671, and in Assam he is remembered as the king who chose Lachit Borphukan."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The buranjis, written by Ahom officials close to the events, and a rock inscription of 1667 at Guwahati, dated in his reign, recording the building of an Ahom fort."
+  },
+  {
+   "label": "tradition",
+   "text": "His words to the Mughal envoys and to his nobles come from the chronicles as later translated and retold; they show how the court remembered him."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year of his death, given as 1669 in some accounts and April 1670 in others."
+  }
+ ],
+ "related": [
+  "lachit-borphukan",
+  "atan-burhagohain",
+  "mir-jumla"
+ ],
+ "sources": [
+  {
+   "title": "Supangmung (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Supangmung"
+  },
+  {
+   "title": "The Ahom–Mughal Conflict (Vivekananda International Foundation)",
+   "url": "https://www.vifindia.org/sites/default/files/The-Ahom-Mughal-Conflict.pdf"
+  },
+  {
+   "title": "Edward Gait, A History of Assam (1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  }
+ ]
+}

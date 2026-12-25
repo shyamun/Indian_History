@@ -1,0 +1,85 @@
+{
+ "id": "daulat-rao-scindia",
+ "name": "Daulat Rao Scindia",
+ "names": {
+  "hi": "दौलतराव सिंधिया",
+  "kn": "ದೌಲತ್‌ರಾವ್ ಸಿಂಧಿಯಾ",
+  "ta": "தௌலத் ராவ் சிந்தியா",
+  "te": "దౌలత్ రావు సింధియా",
+  "ml": "ദൗലത്ത് റാവു സിന്ധ്യ"
+ },
+ "tagline": "Maratha ruler of the Scindia house, 1794–1827, who lost the north to the Company in 1803 and kept Gwalior by staying out of the war of 1817–18",
+ "life": "1779–1827",
+ "regions": [
+  "central",
+  "deccan",
+  "ganga"
+ ],
+ "places": [
+  "gwalior",
+  "ujjain",
+  "pune"
+ ],
+ "summary": "Daulat Rao Scindia was fifteen when he succeeded his great-uncle Mahadji Shinde in 1794 as head of the strongest [[dynasty:marathas|Maratha]] house, with a European-trained army and control of Delhi. His struggle with Yashwant Rao Holkar for power at Pune helped drive the Peshwa into the East India Company's arms in 1802. Beaten at Assaye and Laswari in 1803, he gave up Delhi, Agra and much else. In 1817 he signed a treaty with the Company and stayed out of the last Anglo-Maratha war, so the Scindias kept Gwalior as a princely state.",
+ "story": [
+  {
+   "heading": "Mahadji's heir",
+   "when": "1779–1800",
+   "text": [
+    "He was born in 1779, a grandson of Tukoji, a brother of [[person:mahadji-shinde|Mahadji Shinde]]. Mahadji had no son, and when he died in February 1794 the boy succeeded him and was confirmed by the Peshwa at Pune. He inherited lands in Malwa and the north, the guardianship of the emperor at Delhi, and infantry battalions trained and led by European officers, under Benoît de Boigne and then Pierre Perron.",
+    "Instead of going north he stayed for years at Pune, deep in the politics of the court. In 1798 he married the daughter of Sarje Rao Ghatge, an adviser whom Maratha writers remember with distrust, and he fought a long quarrel with Mahadji's widows over money and power."
+   ]
+  },
+  {
+   "heading": "Holkar, Bassein and 1803",
+   "when": "1800–1805",
+   "text": [
+    "After the minister Nana Phadnavis died in 1800, he and Yashwant Rao Holkar fought for control of the young Peshwa, [[person:baji-rao-ii|Baji Rao II]]. Scindia's troops under Ghatge sacked Indore in 1801; in October 1802 Holkar defeated the armies of Scindia and the Peshwa near Pune. Baji Rao fled to the coast and signed the Treaty of Bassein, accepting Company troops. Daulat Rao and the Bhonsle of Nagpur saw this as a surrender of Maratha independence, and war came in 1803.",
+    "Arthur Wellesley beat their armies at Assaye in September, and General Lake took Delhi and destroyed Scindia's northern army at Laswari in November. Perron and other European officers left his service during the campaign. By the Treaty of Surji-Anjangaon in December 1803 Daulat Rao gave up the land between the Ganga and the Yamuna, with Delhi and Agra, Broach in Gujarat, and lands in the Deccan. British writers, starting with the Governor-General Richard Wellesley, presented the war as removing a French-led threat; many Maratha historians blame the feud with Holkar for opening the door."
+   ]
+  },
+  {
+   "heading": "Gwalior",
+   "when": "1805–1827",
+   "text": [
+    "In 1805, when the Company drew back under a new policy, it returned the fort of Gwalior and Gohad to him, and the Chambal river became his northern border. From about 1810 his army camp below the fort, the Lashkar, became his capital. In these years bands of Pindari raiders plundered central India.",
+    "In November 1817, with Company armies around him, he signed the Treaty of Gwalior and promised help against the Pindaris. He stayed out when the Peshwa, the Bhonsle and the Holkars fought and lost; read [[event:end-of-the-maratha-wars|the end of the Maratha wars]]. In 1818 he ceded Ajmer. He died at Gwalior in March 1827, and the Scindias ruled Gwalior as a princely state until after independence."
+   ]
+  }
+ ],
+ "legacy": [
+  "Some see his choice in 1817 as hard-headed survival, others as abandoning the Peshwa; either way, it is why the house of Scindia outlasted the Maratha empire, and the Lashkar he founded grew into the city of Gwalior as it is today."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The treaties of Surji-Anjangaon (1803) and Gwalior (1817), East India Company despatches, including those of Arthur Wellesley, and Maratha state papers and letters."
+  },
+  {
+   "label": "debated",
+   "text": "How much the feud between Scindia and Holkar, rather than the Company's own plans, caused the fall of Maratha power, and whether Daulat Rao was right to stay out in 1817."
+  }
+ ],
+ "related": [
+  "mahadji-shinde",
+  "baji-rao-ii",
+  "lord-hastings"
+ ],
+ "sources": [
+  {
+   "title": "James Grant Duff, A History of the Mahrattas (1826)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Mahrattas+Grant+Duff",
+   "unverified": true
+  },
+  {
+   "title": "Daulat Rao Sindhia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Daulat_Rao_Sindhia",
+   "unverified": true
+  },
+  {
+   "title": "Treaty of Surji-Anjangaon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Surji-Anjangaon",
+   "unverified": true
+  }
+ ]
+}

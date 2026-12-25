@@ -1,0 +1,80 @@
+{
+ "id": "chandra-shekhar",
+ "name": "Chandra Shekhar",
+ "names": {
+  "hi": "चंद्रशेखर",
+  "kn": "ಚಂದ್ರಶೇಖರ್",
+  "ta": "சந்திரசேகர்",
+  "te": "చంద్రశేఖర్",
+  "ml": "ചന്ദ്രശേഖർ"
+ },
+ "tagline": "Socialist rebel from Ballia who led a short minority government during the crisis of 1990–91",
+ "life": "1927–2007",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "ballia",
+  "prayagraj",
+  "delhi"
+ ],
+ "summary": "Chandra Shekhar, a farmer's son from Ballia, began in the socialist movement, joined the Congress and became one of its \"Young Turks\". Jailed in the Emergency, he led the Janata Party from 1977 and walked across India in 1983. In November 1990 he split the Janata Dal and became prime minister with the Congress's support from outside, in the worst months of the economic crisis. The Congress withdrew that support within four months, but he sat in Parliament until his death.",
+ "story": [
+  {
+   "heading": "Socialist and Young Turk",
+   "when": "1927–1977",
+   "text": [
+    "He was born in 1927 in Ibrahimpatti, a village in Ballia district of eastern Uttar Pradesh, into a farming family, and took a master's degree in political science at Allahabad University. He worked in the Praja Socialist Party, close to Acharya Narendra Dev, entered the Rajya Sabha in 1962 and joined the Congress in 1965.",
+    "With other \"Young Turks\" he pushed [[person:indira-gandhi|Indira Gandhi]] to the left, and in 1969 he founded a weekly, Young Indian. Yet when she declared [[event:the-emergency|the Emergency]] in June 1975 he was arrested, although he sat on the Congress Working Committee. His prison diary was later published."
+   ]
+  },
+  {
+   "heading": "The long walk",
+   "when": "1977–1990",
+   "text": [
+    "After the Emergency he became president of the Janata Party, which won the election of 1977, and he kept that post until 1988. On 6 January 1983 he set out on foot from Kanyakumari and walked about 4,260 kilometres to Rajghat in Delhi, which he reached on 25 June. He lost his seat at Ballia in 1984 but won it back in 1989 for the Janata Dal, which formed a government under his rival [[person:v-p-singh|V. P. Singh]]."
+   ]
+  },
+  {
+   "heading": "Prime minister",
+   "when": "1990–2007",
+   "text": [
+    "When the BJP withdrew its support from Singh over the Ayodhya campaign, Chandra Shekhar and Devi Lal led about sixty MPs out of the Janata Dal. With the Congress of [[person:rajiv-gandhi|Rajiv Gandhi]] backing him from outside, he became prime minister on 10 November 1990. His government drew on IMF loans, let American military planes refuel in India during the Gulf war, and held talks between the two sides in the Ayodhya dispute.",
+    "In March 1991 the Congress accused his government of sending two policemen to watch Rajiv Gandhi, and withdrew its support. He resigned on 6 March and stayed on as caretaker until 21 June; in those months his government allowed the sale of about twenty tonnes of seized gold to raise money. Read about [[event:economic-reforms-1991|the crisis of 1991]]. He kept winning Ballia and died in Delhi on 8 July 2007."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as a rebel who would not bow to party bosses, and as the prime minister who kept India paying its debts, with borrowed money and sold gold, through the worst weeks of 1991. His critics saw a government that lived only on the Congress's terms."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Parliamentary records, the official biography on the prime minister's website, his own writings and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his government's IMF loans and gold sale prepared the reforms of 1991 or were only stopgaps, and why the Congress really withdrew its support."
+  }
+ ],
+ "related": [
+  "v-p-singh",
+  "rajiv-gandhi",
+  "p-v-narasimha-rao"
+ ],
+ "sources": [
+  {
+   "title": "Shri Chandra Shekhar (Prime Minister of India, former prime ministers)",
+   "url": "https://www.pmindia.gov.in/en/former_pm/shri-chandra-shekhar/"
+  },
+  {
+   "title": "Ex-PM Chandra Shekhar dies (Arab News, 2007)",
+   "url": "https://www.arabnews.com/node/300456"
+  },
+  {
+   "title": "Chandra Shekhar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chandra_Shekhar",
+   "unverified": true
+  }
+ ]
+}

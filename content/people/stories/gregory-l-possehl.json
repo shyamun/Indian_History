@@ -1,0 +1,73 @@
+{
+ "id": "gregory-l-possehl",
+ "name": "Gregory L. Possehl",
+ "names": {
+  "hi": "ग्रेगरी एल. पोसेल",
+  "kn": "ಗ್ರೆಗೊರಿ ಎಲ್. ಪೊಸೆಲ್",
+  "ta": "கிரெகரி எல். போசல்",
+  "te": "గ్రెగొరీ ఎల్. పొసెల్",
+  "ml": "ഗ്രിഗറി എൽ. പോസെൽ"
+ },
+ "tagline": "American archaeologist of the Indus civilisation who dug in Gujarat and Rajasthan and described its end as a change, not a collapse",
+ "life": "1941–2011",
+ "regions": [
+  "west",
+  "northwest"
+ ],
+ "places": [
+  "lothal",
+  "harappa"
+ ],
+ "summary": "Gregory L. Possehl was an American archaeologist at the University of Pennsylvania who spent some forty years studying the Indus civilisation. He explored and excavated Harappan sites in Saurashtra in Gujarat, and later at Gilund in Rajasthan with Indian colleagues. He gathered information on hundreds of sites into books that became standard works, and he called the late period 'Posturban', a time when people moved east and south rather than a collapse.",
+ "story": [
+  {
+   "heading": "Gujarat",
+   "when": "1941–1998",
+   "text": [
+    "He took his first degrees in anthropology at the University of Washington and his doctorate at the University of Chicago in 1974. He joined the University of Pennsylvania in 1973 and later became a curator of its museum. His fieldwork began in Gujarat, where he explored the valleys of Saurashtra and dug at small Harappan sites such as Oriyo Timbo, Babar Kot and Rojdi. The work at Rojdi helped define the Sorath Harappan, a regional form of the civilisation in Saurashtra."
+   ]
+  },
+  {
+   "heading": "Gilund and the big picture",
+   "when": "1999–2011",
+   "text": [
+    "From 1999 he co-directed excavations at Gilund in Rajasthan with Vasant Shinde of Deccan College, Pune. In the 2002–2003 season they found a bin with more than a hundred clay seal impressions, dated to about 2100–1700 BCE. Late in his career he also began work at Bat in Oman, a Bronze Age site linked by trade to the Indus world.",
+    "He wrote more than a dozen books, among them Indus Age: The Writing System (1996), Indus Age: The Beginnings (1999) and The Indus Civilization: A Contemporary Perspective (2002), which won an award in 2003. In them he argued that after about 1900 BCE the cities did not simply fall. Settlements moved east into Haryana and the Ganga-Yamuna doab and south into Gujarat, and many Harappan skills carried on. Read about [[event:decline-of-indus-cities|the decline of the Indus cities]]. He died on 8 October 2011."
+   ]
+  }
+ ],
+ "legacy": [
+  "His books remain standard guides to the Indus civilisation, and The Indus Civilization is still widely recommended as an introduction.",
+  "His idea of a 'Posturban' change rather than a collapse is now shared by many archaeologists, alongside the work of [[person:george-f-dales|George F. Dales]] and [[person:r-s-bisht|R. S. Bisht]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His books and excavation reports, and obituaries published by the University of Pennsylvania and its museum."
+  },
+  {
+   "label": "debated",
+   "text": "How sudden the end of the cities was. Possehl stressed change and movement; others give more weight to crisis, disease and violence seen in the late skeletons at Harappa."
+  }
+ ],
+ "related": [
+  "george-f-dales",
+  "r-s-bisht",
+  "mortimer-wheeler"
+ ],
+ "sources": [
+  {
+   "title": "Obituary: Gregory Possehl (University of Pennsylvania Almanac, 2011)",
+   "url": "https://almanac.upenn.edu/archive/volumes/v58/n08/obit.html"
+  },
+  {
+   "title": "Greg Possehl (Expedition, Penn Museum)",
+   "url": "https://www.penn.museum/sites/expedition?p=14257"
+  },
+  {
+   "title": "Gregory L. Possehl, The Indus Civilization: A Contemporary Perspective (AltaMira Press, 2002)",
+   "url": "https://openlibrary.org/search?q=The+Indus+Civilization+A+Contemporary+Perspective",
+   "unverified": true
+  }
+ ]
+}

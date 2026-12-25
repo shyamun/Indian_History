@@ -1,0 +1,66 @@
+{
+ "id": "huijing",
+ "name": "Huijing",
+ "names": {
+  "hi": "हुईजिंग",
+  "kn": "ಹುಯಿಜಿಂಗ್",
+  "ta": "ஹுய்ஜிங்",
+  "te": "హుయిజింగ్",
+  "ml": "ഹുയിജിങ്"
+ },
+ "tagline": "Chinese monk who set out with Faxian for India in 399 and died crossing the mountains of the northwest",
+ "life": "died c. 402",
+ "regions": [
+  "northwest",
+  "centralasia",
+  "tibetchina"
+ ],
+ "places": [
+  "peshawar"
+ ],
+ "summary": "Huijing was one of the four monks who agreed to travel with Faxian from Chang'an to India in 399, to look for the rules of monastic life. He crossed the deserts and mountains of Central Asia and reached Gandhara, but died of cold in the mountains south of Nagarahara, near today's Jalalabad, before he reached the Ganga plain. All we know of him comes from Faxian's own book.",
+ "story": [
+  {
+   "heading": "On the road",
+   "when": "399–c. 402",
+   "text": [
+    "Faxian names Huijing first among the monks who set out with him from Chang'an, together with [[person:daozheng|Daozheng]], Huiying and Huiwei. Several times Huijing went ahead of the main party. From Khotan he travelled on in advance with Daozheng and another monk, Huida, and the groups met again further west. In Udyana, the Swat valley, the same three went ahead to Nagarahara to see a cave said to hold the shadow of the Buddha. Later Huijing fell ill, and Daozheng stayed behind to look after him."
+   ]
+  },
+  {
+   "heading": "The Little Snowy Mountains",
+   "when": "c. 402",
+   "text": [
+    "Huijing, Daozheng and [[person:faxian|Faxian]] then turned south and crossed the 'Little Snowy Mountains' beyond Nagarahara. In the cold Huijing could go no further. Faxian writes that a white froth came from his mouth, and that he told Faxian to go on at once so that they would not all die there; then he died. Faxian stroked the body and cried out that their plan had failed, and that it was fate. Read the journey in [[event:faxian-in-india|Faxian in India]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Faxian's lament for him is one of the most quoted passages of his book, and a reminder of how many pilgrims on the roads to India never came home."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Faxian's Record of Buddhist Kingdoms is the only source. It tells nothing of Huijing's life before 399, or of his age."
+  },
+  {
+   "label": "debated",
+   "text": "One passage of Faxian's text says that Huijing died earlier, at the monastery of the Buddha's alms-bowl in Peshawar. Since he appears alive later, the translator James Legge took this as a slip for another companion, Huiying."
+  }
+ ],
+ "related": [
+  "faxian",
+  "daozheng"
+ ],
+ "sources": [
+  {
+   "title": "James Legge (translator), A Record of Buddhistic Kingdoms: the travels of Fa-Hien (1886), Project Gutenberg",
+   "url": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm"
+  },
+  {
+   "title": "Faxian (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Faxian",
+   "unverified": true
+  }
+ ]
+}

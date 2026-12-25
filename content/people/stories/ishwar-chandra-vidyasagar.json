@@ -1,0 +1,81 @@
+{
+ "id": "ishwar-chandra-vidyasagar",
+ "name": "Ishwar Chandra Vidyasagar",
+ "names": {
+  "hi": "ईश्वरचंद्र विद्यासागर",
+  "kn": "ಈಶ್ವರಚಂದ್ರ ವಿದ್ಯಾಸಾಗರ",
+  "ta": "ஈஸ்வர சந்திர வித்யாசாகர்",
+  "te": "ఈశ్వరచంద్ర విద్యాసాగర్",
+  "ml": "ഈശ്വര ചന്ദ്ര വിദ്യാസാഗർ"
+ },
+ "tagline": "Sanskrit scholar of Calcutta who won the law for widows to remarry, opened schools for girls and wrote the Bengali primer",
+ "life": "1820–1891",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta",
+  "midnapore"
+ ],
+ "summary": "Ishwar Chandra Bandyopadhyay, known by his title Vidyasagar ('ocean of learning'), was a Sanskrit scholar from a poor village family in Midnapore who became principal of the Sanskrit College in Calcutta. Using the scriptures themselves, he argued that Hindu widows could marry again, and the law allowing it was passed in 1856. He opened schools for girls, wrote the primer from which generations of Bengali children learned to read, and gave much of his income away.",
+ "story": [
+  {
+   "heading": "The village boy",
+   "when": "1820–1851",
+   "text": [
+    "He was born on 26 September 1820 in Birsingha, a village in Midnapore district, to a poor Brahmin family. A well-known story says he learned his numbers from the milestones on the road to Calcutta. He entered the Sanskrit College in Calcutta in 1829 and earned the title Vidyasagar in 1839. In 1841 he became head pandit at Fort William College, where British officers learned Indian languages."
+   ]
+  },
+  {
+   "heading": "Principal and teacher",
+   "when": "1851–1858",
+   "text": [
+    "He became principal of the Sanskrit College in 1851 and opened it to Hindu students who were not Brahmins. He also brought in English and modern subjects. His Bengali primer, Barnaparichay, and his clear prose helped shape modern written Bengali.",
+    "As a government inspector of schools he opened many village schools, among them about thirty-five schools for girls in 1857–58, and he supported the girls' school in Calcutta that later became Bethune College. Read [[event:phules-girls-school|about girls' schools in this age]]."
+   ]
+  },
+  {
+   "heading": "The widows' law",
+   "when": "1855–1891",
+   "text": [
+    "Many Hindu widows in Bengal were girls who had been married as children and could never marry again. In 1855 Vidyasagar published tracts showing from the Parashara Smriti that a widow might remarry, and he sent a petition to the government. Orthodox leaders answered with larger counter-petitions. In July 1856 the government of [[person:lord-canning|Lord Canning]] passed the Hindu Widows' Remarriage Act, and the first marriage under it took place in Calcutta that December. Vidyasagar paid for many such weddings himself and fell into debt; his own son later married a widow. Read [[event:ban-on-sati|how the debate on widows began]].",
+    "He also campaigned against high-caste Kulin men taking many wives, though no law followed. He left government service in 1858 after disagreements with officials, and later built up the Metropolitan Institution, a college run by Indians. In his last years he spent long stays at Karmatar, among the Santals, giving them medicine and help. He died in Calcutta on 29 July 1891."
+   ]
+  }
+ ],
+ "legacy": [
+  "Vidyasagar College, Vidyasagar University at Midnapore and the second bridge across the Hooghly carry his name. In Bengal he is remembered as much for his kindness and stubbornness as for his learning, and he heads the list of the [[dynasty:reformers|reformers of the nineteenth century]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own tracts and books, government records of the petitions and of the 1856 Act, school reports, and memoirs by his brother and friends."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his childhood and his charity, such as learning numbers from milestones, are part of Bengali tradition and cannot all be checked."
+  }
+ ],
+ "related": [
+  "ram-mohan-roy",
+  "lord-canning",
+  "kandukuri-veeresalingam"
+ ],
+ "sources": [
+  {
+   "title": "Vidyasagar, Ishwar Chandra (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Vidyasagar,_Ishwar_Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Asok Sen, Iswar Chandra Vidyasagar and His Elusive Milestones (Riddhi-India, 1977)",
+   "url": "https://openlibrary.org/search?q=Iswar+Chandra+Vidyasagar+and+His+Elusive+Milestones",
+   "unverified": true
+  },
+  {
+   "title": "Ishwar Chandra Vidyasagar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ishwar_Chandra_Vidyasagar",
+   "unverified": true
+  }
+ ]
+}

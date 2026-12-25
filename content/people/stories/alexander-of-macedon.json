@@ -1,0 +1,90 @@
+{
+ "id": "alexander-of-macedon",
+ "name": "Alexander of Macedon",
+ "names": {
+  "hi": "मकदूनिया का सिकंदर",
+  "kn": "ಮ್ಯಾಸಿಡೋನಿಯಾದ ಅಲೆಕ್ಸಾಂಡರ್",
+  "ta": "மாசிடோனின் அலெக்சாண்டர்",
+  "te": "మాసిడోనియాకు చెందిన అలెగ్జాండర్",
+  "ml": "മാസിഡോണിലെ അലക്സാണ്ടർ"
+ },
+ "tagline": "Macedonian king who conquered the Persian empire and spent about two years fighting in the Indus lands, 327–325 BCE",
+ "life": "356–323 BCE",
+ "regions": [
+  "northwest",
+  "iran",
+  "centralasia"
+ ],
+ "places": [
+  "taxila",
+  "hydaspes",
+  "multan"
+ ],
+ "summary": "Alexander became king of Macedon in northern Greece in 336 BCE and within a few years had conquered the Persian empire. Because the Indus lands had once been Persian provinces, he marched on into them in 327 BCE. He was welcomed at Taxila, defeated Porus on the Jhelum and reached the Beas, where his army refused to go further. He left India in 325 BCE and died at Babylon two years later; no Indian text of the time mentions him.",
+ "story": [
+  {
+   "heading": "From Macedon to the Hindu Kush",
+   "when": "356–327 BCE",
+   "text": [
+    "He was born in 356 BCE, the son of King Philip II of Macedon, and came to the throne in 336 BCE. Two years later he invaded the Persian empire. He defeated Darius III at Gaugamela in 331 BCE and then spent years of hard fighting in Bactria and Sogdiana, in today's Afghanistan and Central Asia.",
+    "Greek writers say he regarded the Indus lands, which Darius I had taken around 518 BCE, as part of the empire he had won. They also say he wanted to reach the eastern edge of the world, which Greek geographers believed lay not far beyond the Indus."
+   ]
+  },
+  {
+   "heading": "In the Punjab",
+   "when": "327–326 BCE",
+   "text": [
+    "In 327 BCE he crossed the Hindu Kush and fought his way through the valleys of Swat and Bajaur, storming hill towns. Early in 326 BCE he crossed the Indus, and [[person:ambhi|Ambhi]], king of Taxila, opened his city to him. Some of his companions met Indian ascetics there, and one of them, [[person:kalanos|Kalanos]], joined the army.",
+    "Beyond the Jhelum, [[person:porus|Porus]] refused to submit. Alexander crossed the swollen river by night upstream and won a hard battle against an army with war elephants. Greek writers say that when the wounded Porus was asked how he wished to be treated, he answered 'like a king'. Alexander gave him back his kingdom and made him an ally. Read [[event:alexander-and-porus|the story of the campaign]]."
+   ]
+  },
+  {
+   "heading": "Turning back",
+   "when": "326–323 BCE",
+   "text": [
+    "He pushed east to the Beas in the monsoon rains. There he heard of the rich Nanda kingdom on the Ganga with its huge army. His soldiers, tired after eight years of marching, refused to go on, and Alexander gave way.",
+    "He sailed down the Jhelum and the Indus with armies on both banks. Many towns that resisted were stormed and their people killed, and Alexander was shot through the chest while attacking a town of the Malloi. In 325 BCE he left India through the Gedrosian desert, where many of his men died. He died at Babylon in June 323 BCE, aged thirty-two."
+   ]
+  }
+ ],
+ "legacy": [
+  "His rule in the Indus lands did not outlast him: within a few years his governors were gone and [[person:chandragupta-maurya|Chandragupta Maurya]] held the Punjab. The lasting results were the Greek accounts of India written by his officers and the later contacts with Greek kings in Bactria and Iran.",
+  "In Persian and Arabic romances he became the legendary 'Sikandar', and the name passed into many Indian languages."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Greek and Roman histories, above all Arrian's, written centuries later but drawing on lost memoirs by his officers Ptolemy and Aristobulus. Silver coins showing a horseman attacking a war elephant are thought to celebrate the campaign."
+  },
+  {
+   "label": "tradition",
+   "text": "Speeches and famous words, such as Porus's reply, come from Greek writers and cannot be checked. No Indian text of the time mentions Alexander."
+  },
+  {
+   "label": "debated",
+   "text": "Where the battle on the Jhelum was fought, how large the armies were, and how much the campaign mattered for India."
+  }
+ ],
+ "related": [
+  "porus",
+  "ambhi",
+  "chandragupta-maurya"
+ ],
+ "sources": [
+  {
+   "title": "Alexander the Great (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Alexander-the-Great",
+   "unverified": true
+  },
+  {
+   "title": "Arrian, The Campaigns of Alexander, tr. Aubrey de Sélincourt (Penguin Classics)",
+   "url": "https://openlibrary.org/search?q=Arrian+Campaigns+of+Alexander",
+   "unverified": true
+  },
+  {
+   "title": "Indian campaign of Alexander the Great (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great",
+   "unverified": true
+  }
+ ]
+}

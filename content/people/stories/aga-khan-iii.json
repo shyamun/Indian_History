@@ -1,0 +1,91 @@
+{
+ "id": "aga-khan-iii",
+ "name": "Aga Khan III",
+ "names": {
+  "hi": "आग़ा ख़ाँ तृतीय",
+  "kn": "ಮೂರನೇ ಆಗಾಖಾನ್",
+  "ta": "மூன்றாம் ஆகா கான்",
+  "te": "ఆగాఖాన్ III",
+  "ml": "ആഗാഖാൻ മൂന്നാമൻ"
+ },
+ "tagline": "Imam of the Nizari Ismaili Muslims for 72 years, who led the Simla deputation of 1906 and was the Muslim League's early president",
+ "life": "1877–1957",
+ "regions": [
+  "west",
+  "northwest"
+ ],
+ "places": [
+  "bombay",
+  "karachi",
+  "simla"
+ ],
+ "summary": "Sultan Muhammad Shah, the Aga Khan III, became the spiritual head of the Nizari Ismaili Muslims as a boy of seven and led them for seventy-two years from Bombay and later from Europe. In 1906 he led the Muslim deputation to the Viceroy at Simla that asked for separate representation, and from 1908 he was president of the new Muslim League. He spoke for India's Muslims at the Round Table Conferences and presided over the Assembly of the League of Nations in 1937. His palace at Poona later became the prison of Gandhi.",
+ "story": [
+  {
+   "heading": "The boy imam",
+   "when": "1877–1905",
+   "text": [
+    "He was born in Karachi on 2 November 1877. His father, Aga Khan II, died in 1885, and the boy succeeded him as imam of the Nizari Ismailis, a branch of Shia Islam whose followers in India were mostly Khoja traders of Bombay, Gujarat and Sindh. Ismaili tradition counts him as the forty-eighth imam in a line going back to Ali, the cousin and son-in-law of the Prophet Muhammad. He grew up in Bombay under his mother's care, with lessons in Persian, Arabic and English. In 1892 he built a palace at Poona."
+   ]
+  },
+  {
+   "heading": "Simla and the League",
+   "when": "1906–1928",
+   "text": [
+    "On 1 October 1906 he led a deputation of about thirty-five Muslim notables to [[person:lord-minto|Lord Minto]] at Simla. They asked that Muslims be given seats of their own in the councils, in proportion to their political importance and not only their numbers. That December [[event:muslim-league-founded|the All-India Muslim League was founded]] at Dacca, and in 1908 the Aga Khan became its president, a post he kept until about 1913. The reforms of 1909 granted separate electorates for Muslims. Some historians see this as a fair safeguard for a minority; others see a step that hardened division.",
+    "He also raised money to turn the Muslim college at Aligarh, founded by [[person:syed-ahmad-khan|Syed Ahmad Khan]], into a university, which it became in 1920."
+   ]
+  },
+  {
+   "heading": "Round tables and Geneva",
+   "when": "1928–1957",
+   "text": [
+    "In 1928–29 he presided over an all-parties Muslim conference in Delhi, which asked for guaranteed Muslim rights within a self-governing, federal India. At the Round Table Conferences in London in 1930–32 he led the Muslim delegates, who included [[person:muhammad-ali-jinnah|Muhammad Ali Jinnah]]. He then represented India at the League of Nations in Geneva and was president of its Assembly in 1937.",
+    "By the 1940s he stood apart from both the League's demand for Pakistan and the Congress, and he played little part in the last years before 1947. During the war the government used his palace at Poona as a place of detention. After the [[event:quit-india|Quit India]] resolution of August 1942, Gandhi was held there for nearly two years, and his wife Kasturba and his secretary Mahadev Desai died there. The Aga Khan died in Switzerland on 11 July 1957 and was buried at Aswan in Egypt. He had chosen his grandson Karim to succeed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the first leader of the Muslim League and the man most identified with the demand for separate electorates, a decision still argued over."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The address of the Simla deputation and Minto's reply, the League's records, the proceedings of the Round Table Conferences and the League of Nations, and his own memoirs, World Enough and Time (1954)."
+  },
+  {
+   "label": "tradition",
+   "text": "His place in the line of Ismaili imams comes from the community's own tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Simla deputation spoke for Muslims on its own or was encouraged by British officials, and whether separate electorates protected Muslims or divided India."
+  }
+ ],
+ "related": [
+  "lord-minto",
+  "nawab-khwaja-salimullah",
+  "muhammad-ali-jinnah"
+ ],
+ "sources": [
+  {
+   "title": "Hamid Algar, 'Āqā Khan III', Encyclopaedia Iranica",
+   "url": "https://www.iranicaonline.org/?p=63082",
+   "unverified": true
+  },
+  {
+   "title": "Aga Khan Palace, Pune (Incredible India, Ministry of Tourism)",
+   "url": "https://incredibleindia.gov.in/en/maharashtra/pune/aga-khan-palace"
+  },
+  {
+   "title": "The Aga Khan, World Enough and Time: Memoirs (1954)",
+   "url": "https://openlibrary.org/search?q=Memoirs+of+Aga+Khan+World+Enough+and+Time",
+   "unverified": true
+  },
+  {
+   "title": "Aga Khan III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aga_Khan_III",
+   "unverified": true
+  }
+ ]
+}

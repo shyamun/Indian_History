@@ -1,0 +1,90 @@
+{
+ "id": "lord-irwin",
+ "name": "Lord Irwin",
+ "names": {
+  "hi": "लॉर्ड इरविन",
+  "kn": "ಲಾರ್ಡ್ ಇರ್ವಿನ್",
+  "ta": "இர்வின் பிரபு",
+  "te": "లార్డ్ ఇర్విన్",
+  "ml": "ഇർവിൻ പ്രഭു"
+ },
+ "tagline": "Viceroy during the Simon Commission boycott, the Salt March and the Gandhi–Irwin pact; later Britain's foreign secretary as Lord Halifax",
+ "life": "1881–1959",
+ "regions": [
+  "ganga",
+  "west",
+  "northwest"
+ ],
+ "places": [
+  "delhi",
+  "dandi",
+  "lahore"
+ ],
+ "summary": "Edward Wood, Lord Irwin, was Viceroy of India from 1926 to 1931, years in which the national movement grew into a mass campaign. His government faced the boycott of the all-British Simon Commission, the Salt March and the civil disobedience that followed. He promised that India's goal was dominion status, and in 1931 he negotiated with Gandhi as an equal, which angered many in Britain. Indian critics remember that his government jailed tens of thousands and that he did not spare Bhagat Singh.",
+ "story": [
+  {
+   "heading": "A Yorkshire politician",
+   "when": "1881–1926",
+   "text": [
+    "He was born on 16 April 1881, the son of Viscount Halifax, a Yorkshire landowner. He studied at Eton and Oxford and sat in the House of Commons from 1910 to 1925 as a Conservative, serving as minister of education and of agriculture. He was made Lord Irwin and took office as Viceroy in April 1926."
+   ]
+  },
+  {
+   "heading": "Simon and dominion status",
+   "when": "1927–1929",
+   "text": [
+    "In 1927 the British government named a commission under Sir John Simon to review India's constitution. It had no Indian member, and almost every party boycotted it. Crowds met it with black flags and the cry 'Simon, go back'. At Lahore in October 1928 the police beat [[person:lala-lajpat-rai|Lala Lajpat Rai]], who died weeks later. To avenge him, [[person:bhagat-singh|Bhagat Singh]] and his comrades shot a police officer.",
+    "On 31 October 1929 Irwin announced, for the British government, that 'the natural issue of India's constitutional progress' was dominion status, and that a Round Table Conference would be held. Indian leaders welcomed it; many British politicians were furious. On 23 December 1929 a bomb exploded under his train as it approached Delhi; he was unhurt, and one attendant was slightly injured. That afternoon he met Gandhi and other leaders, but would not promise dominion status soon. The Congress then declared complete independence its goal."
+   ]
+  },
+  {
+   "heading": "Salt and the pact",
+   "when": "1930–1931",
+   "text": [
+    "On 2 March 1930 Gandhi wrote to Irwin that he would break the salt laws. Irwin's office replied only with regret, and he chose not to arrest Gandhi during [[event:salt-march|the march to Dandi]]. Gandhi was arrested in May, and as civil disobedience spread, tens of thousands were jailed under emergency ordinances.",
+    "In January 1931 Irwin released Gandhi, and after eight meetings in Delhi they signed the Gandhi–Irwin pact on 5 March. Civil disobedience was called off, non-violent prisoners were freed and people near the coast could make salt. Winston Churchill denounced the talks with what he called 'a half-naked fakir'. Gandhi asked Irwin to commute the death sentences on Bhagat Singh, Rajguru and Sukhdev; Irwin refused, and they were hanged on 23 March 1931. He left India in April.",
+    "As Lord Halifax he was Britain's foreign secretary from 1938 to 1940, when he supported the policy of appeasing Hitler, and ambassador to the United States during the Second World War. He died on 23 December 1959."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the first viceroy to treat the Congress leader as someone to bargain with, and his promise of dominion status shaped the talks of the 1930s. For his critics in India, his years are remembered for mass arrests and the executions of 1931."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His statement of 31 October 1929, Gandhi's letter of 2 March 1930 and the text of the pact, debates in the British Parliament, and his own memoir Fulness of Days (1957)."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the pact was a British concession won by civil disobedience or a retreat by Gandhi, and whether Irwin could have saved Bhagat Singh without wrecking the agreement."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "bhagat-singh",
+  "lala-lajpat-rai"
+ ],
+ "sources": [
+  {
+   "title": "Irwin Declaration, 1929 (Constitution of India, CLPR)",
+   "url": "https://www.constitutionofindia.net/historical-constitution/irwin-declaration-lord-irwin-1929/",
+   "unverified": true
+  },
+  {
+   "title": "House of Commons debate, 'Outrage, Delhi', 23 December 1929 (Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1929/dec/23/outrage-delhi",
+   "unverified": true
+  },
+  {
+   "title": "Irwin, Lord (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Irwin,_Lord",
+   "unverified": true
+  },
+  {
+   "title": "Andrew Roberts, The Holy Fox: A Life of Lord Halifax (1991)",
+   "url": "https://openlibrary.org/search?q=The+Holy+Fox+Roberts",
+   "unverified": true
+  }
+ ]
+}

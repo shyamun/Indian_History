@@ -1,0 +1,84 @@
+{
+ "id": "ambhi",
+ "name": "Ambhi (Taxiles)",
+ "names": {
+  "hi": "आंभी (टैक्सिलीज़)",
+  "kn": "ಆಂಭಿ (ಟ್ಯಾಕ್ಸಿಲೀಸ್)",
+  "ta": "ஆம்பி (டாக்சிலீஸ்)",
+  "te": "ఆంభి (టాక్సిలీస్)",
+  "ml": "ആംഭി (ടാക്സിലസ്)"
+ },
+ "tagline": "King of Taxila who welcomed Alexander and fought on his side against his rival Porus",
+ "life": "fl. 326 BCE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "taxila",
+  "hydaspes"
+ ],
+ "summary": "Ambhi ruled Taxila, the largest city between the Indus and the Jhelum, when Alexander of Macedon arrived in 327–326 BCE. He chose to submit rather than fight, fed and housed the Macedonian army and joined it against his neighbour and rival Porus. Alexander left him in charge of his lands under Macedonian oversight. He is known only from Greek and Roman writers, who called him Taxiles after his city.",
+ "story": [
+  {
+   "heading": "The king who opened his gates",
+   "when": "327–326 BCE",
+   "text": [
+    "Greek writers say the ruler of Taxila sent envoys and gifts to [[person:alexander-of-macedon|Alexander]] even before he crossed the Indus. When the army arrived early in 326 BCE, he welcomed it into his city. Arrian lists his gifts as two hundred talents of silver, thousands of cattle and sheep, thirty elephants and seven hundred horsemen. Plutarch says Alexander answered with even richer gifts of his own.",
+    "The Greeks called him Taxiles, 'the man of Taxila'. The Roman writer Curtius gives his own name as Omphis and says he took the title Taxiles when his father died. 'Ambhi' is the Indian form that modern historians have reconstructed from these Greek spellings; no Indian source names him."
+   ]
+  },
+  {
+   "heading": "Against Porus",
+   "when": "326 BCE",
+   "text": [
+    "Most historians think Ambhi sided with Alexander to gain an advantage over [[person:porus|Porus]], who ruled the rich land beyond the Jhelum and was his enemy. Ambhi's troops marched with the Macedonians to the river. After [[event:alexander-and-porus|the battle]], Greek writers say, Alexander sent him after the wounded Porus to call on him to surrender, and Porus drove him off with a spear. Alexander then made peace between the two kings."
+   ]
+  },
+  {
+   "heading": "Under Macedonian oversight",
+   "when": "326–321 BCE",
+   "text": [
+    "Alexander left Ambhi ruling his kingdom, with a Macedonian governor, Philip, placed over the region. When Philip was murdered in 325 BCE, Alexander told Ambhi and the officer Eudemus to look after the province. Greek writers say that after Alexander's death his successors confirmed Ambhi in his lands. After that the record falls silent; we do not know when or how he died."
+   ]
+  }
+ ],
+ "legacy": [
+  "In later Indian retellings Ambhi is often cast as a traitor and Porus as the hero. Historians note that 'India' was then many rival states, and that Ambhi made the choice many small kings made when a great army came."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Only Greek and Roman writers, chiefly Arrian, Curtius, Diodorus and Plutarch, written centuries later from lost accounts by Alexander's officers. They differ on details and names."
+  },
+  {
+   "label": "tradition",
+   "text": "Scenes such as Porus driving Ambhi off with a spear are told by Greek writers and cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "His own name, and why he chose to join Alexander."
+  }
+ ],
+ "related": [
+  "porus",
+  "alexander-of-macedon",
+  "kalanos"
+ ],
+ "sources": [
+  {
+   "title": "Taxila (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/139",
+   "unverified": true
+  },
+  {
+   "title": "J. W. McCrindle, The Invasion of India by Alexander the Great (1893)",
+   "url": "https://archive.org/search?query=McCrindle+Invasion+of+India+by+Alexander",
+   "unverified": true
+  },
+  {
+   "title": "Taxiles (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Taxiles",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "lord-hastings",
+ "name": "Lord Hastings",
+ "names": {
+  "hi": "लॉर्ड हेस्टिंग्स",
+  "kn": "ಲಾರ್ಡ್ ಹೇಸ್ಟಿಂಗ್ಸ್",
+  "ta": "ஹேஸ்டிங்ஸ் பிரபு",
+  "te": "లార్డ్ హేస్టింగ్స్",
+  "ml": "ഹേസ്റ്റിംഗ്സ് പ്രഭു"
+ },
+ "tagline": "Irish-born soldier and Governor-General, 1813–1823, who fought Nepal, crushed the Pindaris, ended the Peshwa's state and claimed paramountcy for the Company",
+ "life": "1754–1826",
+ "regions": [
+  "central",
+  "deccan",
+  "himalaya",
+  "west"
+ ],
+ "places": [
+  "calcutta",
+  "pune",
+  "kathmandu"
+ ],
+ "summary": "Francis Rawdon-Hastings, Earl of Moira, was a British soldier and politician who came to India as Governor-General and commander-in-chief in 1813. In ten years he fought a war with Nepal, broke up the Pindari bands of central India and defeated the last Maratha powers in 1817–1818. He then described the Company as the paramount power in India, with the remaining princes bound to it by treaty. He is not the same person as Warren Hastings, the first governor-general.",
+ "story": [
+  {
+   "heading": "A soldier and courtier",
+   "when": "1754–1813",
+   "text": [
+    "He was born in County Down in Ireland on 9 December 1754. As a young officer he fought for Britain in the American War of Independence and was wounded at Bunker Hill. He later sat in Parliament and inherited the title Earl of Moira. In 1813 he was appointed Governor-General of the Company's territories and commander-in-chief, and he reached Calcutta that October, nearly sixty years old."
+   ]
+  },
+  {
+   "heading": "Nepal and the Pindaris",
+   "when": "1814–1817",
+   "text": [
+    "The kingdom of Nepal, built by the successors of [[person:prithvi-narayan-shah|Prithvi Narayan Shah]], had expanded along the hills and the Terai until it met Company territory. Disputes over border lands led to war in 1814. The first Company attacks failed against Gorkha forts, but in 1815 General David Ochterlony took the western hills. By the treaty of Sugauli, signed in 1815 and ratified in 1816, Nepal gave up Kumaon, Garhwal and much of the Terai and accepted a British Resident at Kathmandu. In Nepal the long defence of hill forts such as Nalapani is still remembered. Hastings was made Marquess of Hastings after the war.",
+    "In central India, bands of horsemen called Pindaris, many once attached to Maratha armies, raided widely from Malwa. In 1817 Hastings gathered the largest armies the Company had yet put into the field, from Bengal, Madras and Bombay, to hunt them down. He also pressed [[person:daulat-rao-scindia|Daulat Rao Scindia]] to sign a treaty at Gwalior promising help against them. The bands were broken up over the following months; one leader, Amir Khan, was recognised as Nawab of Tonk."
+   ]
+  },
+  {
+   "heading": "The end of the Peshwas",
+   "when": "1817–1823",
+   "text": [
+    "In November 1817 the Peshwa [[person:baji-rao-ii|Baji Rao II]] attacked the Company's troops at Khadki outside Pune and lost; Pune fell. The Bhonsle ruler of Nagpur and the Holkar army were beaten in the following weeks. After Koregaon and Ashti, Baji Rao surrendered in June 1818 and was sent to Bithur on a pension, and his lands were annexed. Hastings described the result as paramountcy, and in 1818 most of the Rajput states also signed treaties accepting the Company's supremacy. For the Marathas, [[event:end-of-the-maratha-wars|the end of the Maratha wars]] meant the end of the last Indian power that had claimed authority across much of the subcontinent; for many Dalits the battle of Koregaon later became a memory of victory over the caste order of the Peshwas' state.",
+    "He encouraged a freer press, repaired old Mughal canals near Delhi and approved the founding of Singapore in 1819. His last years in India were clouded by questions over the banking house of William Palmer and Company, which had lent money to the Nizam's government at Hyderabad, and over his favour to one of its partners; he was later cleared. He left India early in 1823, became governor of Malta, and died at sea off Naples on 28 November 1826."
+   ]
+  }
+ ],
+ "legacy": [
+  "After his campaigns no Indian power except the Sikh kingdom of the Punjab could stand against the Company, and the system of princely states under British paramountcy lasted until 1947."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company despatches and treaties, Hastings's own private journal, which was later published, and the papers of officials such as Elphinstone and Malcolm. Maratha and Nepali records give the other side of his wars."
+  },
+  {
+   "label": "debated",
+   "text": "British historians long praised him for bringing order to central India; others see his wars as the planned conquest of states that were seeking to remain independent. The fairness of the treaty forced on the Peshwa in 1817 is also disputed."
+  }
+ ],
+ "related": [
+  "baji-rao-ii",
+  "mountstuart-elphinstone",
+  "warren-hastings"
+ ],
+ "sources": [
+  {
+   "title": "\"Hastings, Lord\" (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Hastings,_Lord"
+  },
+  {
+   "title": "Francis Rawdon-Hastings, 1st Marquess of Hastings (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Francis_Rawdon-Hastings,_1st_Marquess_of_Hastings"
+  },
+  {
+   "title": "Major Ross-of-Bladensburg, The Marquess of Hastings and the Final Overthrow of the Mahratta Power (Rulers of India, 1893)",
+   "url": "https://openlibrary.org/search?q=Marquess+of+Hastings+Ross-of-Bladensburg",
+   "unverified": true
+  }
+ ]
+}

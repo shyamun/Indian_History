@@ -1,0 +1,85 @@
+{
+ "id": "r-chidambaram",
+ "name": "R. Chidambaram",
+ "names": {
+  "hi": "आर. चिदंबरम",
+  "kn": "ಆರ್. ಚಿದಂಬರಂ",
+  "ta": "ஆர். சிதம்பரம்",
+  "te": "ఆర్. చిదంబరం",
+  "ml": "ആർ. ചിദംബരം"
+ },
+ "tagline": "Physicist who worked on India's first nuclear test and led the atomic energy side of the tests of 1998",
+ "life": "1936–2025",
+ "regions": [
+  "south",
+  "west"
+ ],
+ "places": [
+  "madras",
+  "bombay",
+  "pokhran"
+ ],
+ "summary": "Rajagopala Chidambaram was a physicist who spent his working life in India's atomic energy programme. He was part of the team behind the test of 1974, and as chairman of the Atomic Energy Commission he led the Department of Atomic Energy's side of the five tests of May 1998. From 2001 to 2018 he was principal scientific adviser to the government of India. He died in Mumbai in January 2025, aged 88.",
+ "story": [
+  {
+   "heading": "A physicist at Trombay",
+   "when": "1936–1990",
+   "text": [
+    "He was born in 1936. He studied at Presidency College in Madras and at the Indian Institute of Science in Bangalore, and then joined the atomic research centre at Trombay, near Bombay, that [[person:homi-j-bhabha|Homi Bhabha]] had built and that was later named the Bhabha Atomic Research Centre (BARC). His own research was in condensed matter physics, the study of solids and how their atoms are arranged.",
+    "He was part of the team that carried out India's first nuclear test at Pokhran on 18 May 1974, which the government called a peaceful nuclear explosion. In 1975 he received the Padma Shri."
+   ]
+  },
+  {
+   "heading": "Pokhran again",
+   "when": "1990–2000",
+   "text": [
+    "He became director of BARC in 1990, and in 1993 chairman of the Atomic Energy Commission and secretary of the Department of Atomic Energy. In 1994–95 he also chaired the board of governors of the International Atomic Energy Agency.",
+    "In 1998 the new government of [[person:atal-bihari-vajpayee|Atal Bihari Vajpayee]] decided to test again. Chidambaram's department, whose centre at Trombay designed the devices, and the defence research organisation under [[person:a-p-j-abdul-kalam|A. P. J. Abdul Kalam]] prepared in secret at Pokhran. On 11 May three devices were exploded, one of which India called thermonuclear, and two more on 13 May. Read [[event:nuclear-tests-1998|the story of the tests]]. He received the Padma Vibhushan in 1999.",
+    "In 2009 K. Santhanam, a defence scientist who had directed preparations at the site, said that the thermonuclear device had fallen short of its designed yield. Chidambaram rejected this. He said that BARC's scientists had measured about 50 kilotons, in line with the design and with seismic estimates, and that such a claim needed scientific evidence behind it. Some outside experts still question the yield."
+   ]
+  },
+  {
+   "heading": "Adviser",
+   "when": "2001–2025",
+   "text": [
+    "From November 2001 to March 2018 he was principal scientific adviser to the government, under three prime ministers, and chaired the scientific advisory committee to the cabinet. In that post he started groups to bring technology to villages and helped to build the National Knowledge Network, which links some 1,500 institutions. He wrote a memoir, India Rising. He died in a hospital in Mumbai on 4 January 2025, aged 88."
+   ]
+  }
+ ],
+ "legacy": [
+  "He linked the generation of Bhabha to India's open nuclear status after 1998, and as adviser pushed science towards uses in villages and industry."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Official statements of May 1998, the records and obituary notice of the Department of Atomic Energy, and his own interviews and memoir."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the thermonuclear device of 1998 worked as designed; he and other officials said it did, some scientists have doubted it."
+  }
+ ],
+ "related": [
+  "a-p-j-abdul-kalam",
+  "homi-j-bhabha",
+  "atal-bihari-vajpayee"
+ ],
+ "sources": [
+  {
+   "title": "Obituary notice for Dr Rajagopala Chidambaram (Department of Atomic Energy, January 2025)",
+   "url": "https://dae.gov.in/dr-rajagopala-chidambaram-renowned-scientist-and-former-principal-scientific-adviser-and-secretary-to-the-government-of-india-dae-and-chairman-atomic-energy-commission-passes-away/"
+  },
+  {
+   "title": "'Obituary: Architect of India's nuclear milestones' (The Tribune, January 2025)",
+   "url": "https://www.tribuneindia.com/news/india/obituary-architect-of-indias-nuclear-milestones"
+  },
+  {
+   "title": "'Veteran nuclear scientist Rajagopala Chidambaram passes away at 88' (All India Radio News)",
+   "url": "https://newsonair.gov.in/veteran-nuclear-scientist-rajagopala-chidambaram-passes-away-at-88"
+  },
+  {
+   "title": "Siddharth Varadarajan, 'Fizzle claim for thermonuclear test refuted' (2009)",
+   "url": "https://svaradarajan.com/2009/08/28/fizzle-claim-for-thermonuclear-test-refuted/"
+  }
+ ]
+}

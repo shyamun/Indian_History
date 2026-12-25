@@ -1,0 +1,82 @@
+{
+ "id": "swami-ramananda-tirtha",
+ "name": "Swami Ramananda Tirtha",
+ "names": {
+  "hi": "स्वामी रामानंद तीर्थ",
+  "kn": "ಸ್ವಾಮಿ ರಾಮಾನಂದ ತೀರ್ಥ",
+  "ta": "சுவாமி ராமானந்த தீர்த்தர்",
+  "te": "స్వామి రామానంద తీర్థ",
+  "ml": "സ്വാമി രാമാനന്ദ തീർഥ"
+ },
+ "tagline": "Teacher turned monk who led the Hyderabad State Congress against the Nizam's rule and for joining India",
+ "life": "1903–1972",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "hyderabad",
+  "bijapur",
+  "gulbarga"
+ ],
+ "summary": "Swami Ramananda Tirtha, born Venkatesh Khedgikar, was a schoolteacher in the Marathi-speaking districts of Hyderabad state who became a monk and gave his life to politics. In 1938 he led the satyagraha of the banned Hyderabad State Congress, and in 1947–48 its campaign for the state to join India, spending long spells in the Nizam's jails. After Hyderabad became part of India he sat in the Lok Sabha and founded colleges in Marathwada.",
+ "story": [
+  {
+   "heading": "The teacher who became a swami",
+   "when": "1903–1938",
+   "text": [
+    "He was born Venkatesh Bhagwanrao Khedgikar on 3 October 1903 at Sindgi, in Bijapur district of the Bombay Presidency. He worked as a teacher, and founded a national school at Hipparga, a village in the Osmanabad district of Hyderabad state, and taught at Ausa, near Latur. Records say a teacher from the north initiated him as a monk at Hipparga, and he took the name Swami Ramananda Tirtha.",
+    "Hyderabad, ruled by the Nizam [[person:mir-osman-ali-khan|Mir Osman Ali Khan]], was the largest princely state, and political parties had little room there. Most of its people spoke Telugu, Marathi or Kannada, and the government worked in Urdu. Ramananda Tirtha came to believe that schooling and political rights had to go together."
+   ]
+  },
+  {
+   "heading": "The State Congress",
+   "when": "1938–1948",
+   "text": [
+    "In 1938 the Hyderabad State Congress was formed and banned at once. In October that year Ramananda Tirtha led its members in a satyagraha, courting arrest. At [[person:mahatma-gandhi|Gandhi]]'s advice the State Congress called off its campaign in December 1938, so that it would not be mixed up with a separate Arya Samaj and Hindu Mahasabha campaign about religious restrictions. He was jailed several times in the following years.",
+    "In 1947, as British rule ended, the Nizam tried to keep Hyderabad independent. The State Congress, with Ramananda Tirtha as its leading figure, ran a campaign for joining India, and he and many of its members were jailed again. Young workers such as [[person:p-v-narasimha-rao|P. V. Narasimha Rao]] took part in the movement. He was freed after Indian troops entered the state in September 1948 and the Nizam surrendered; read [[event:gandhi-assassination-and-hyderabad|the story of 1948]]."
+   ]
+  },
+  {
+   "heading": "After integration",
+   "when": "1948–1972",
+   "text": [
+    "He was elected to the first Lok Sabha in 1952 from Gulbarga, and in 1957 from Aurangabad. In 1950 he founded the Nanded Education Society, which runs colleges in that town. When India redrew its states in 1956 and Hyderabad state was divided, its Marathi districts went to Bombay State. He wrote a memoir of the freedom struggle in Hyderabad. He died in Hyderabad on 22 January 1972."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the main leader of the movement for responsible government and for joining India in Hyderabad state. The university at Nanded, founded in 1994, is named Swami Ramanand Teerth Marathwada University after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own memoir of the Hyderabad freedom struggle, Lok Sabha records, and government papers on Hyderabad in 1938–48."
+  },
+  {
+   "label": "debated",
+   "text": "How much the State Congress's campaign, as against the Telangana peasant rising and India's military action, decided Hyderabad's fate in 1948 is still argued over."
+  }
+ ],
+ "related": [
+  "mir-osman-ali-khan",
+  "p-v-narasimha-rao",
+  "vallabhbhai-patel"
+ ],
+ "sources": [
+  {
+   "title": "Swami Ramanand Tirtha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Swami_Ramanand_Tirtha",
+   "unverified": true
+  },
+  {
+   "title": "Swami Ramananda Tirtha, Memoirs of Hyderabad Freedom Struggle",
+   "url": "https://openlibrary.org/search?q=Memoirs+of+Hyderabad+Freedom+Struggle",
+   "unverified": true
+  },
+  {
+   "title": "Lucien D. Benichou, From Autocracy to Integration: Political Developments in Hyderabad State, 1938–1948 (Orient Longman, 2000)",
+   "url": "https://openlibrary.org/search?q=From+Autocracy+to+Integration+Benichou",
+   "unverified": true
+  }
+ ]
+}

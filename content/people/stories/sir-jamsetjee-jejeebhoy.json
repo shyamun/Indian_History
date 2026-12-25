@@ -1,0 +1,87 @@
+{
+ "id": "sir-jamsetjee-jejeebhoy",
+ "name": "Sir Jamsetjee Jejeebhoy",
+ "names": {
+  "hi": "सर जमशेदजी जीजीभॉय",
+  "kn": "ಸರ್ ಜಮ್‌ಸೆಟ್‌ಜೀ ಜೀಜೀಭಾಯ್",
+  "ta": "சர் ஜம்ஷெட்ஜி ஜீஜீபாய்",
+  "te": "సర్ జంషెట్జీ జీజీభాయ్",
+  "ml": "സർ ജംഷെഡ്ജി ജീജീഭോയ്"
+ },
+ "tagline": "Parsi merchant of Bombay who grew rich in the China trade and gave much of his fortune to hospitals, schools and charities",
+ "life": "1783–1859",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "bombay"
+ ],
+ "summary": "Jamsetjee Jejeebhoy rose from a small start, selling empty bottles, to become the leading Indian merchant in the trade between Bombay and China. Much of his fortune came from cotton and from opium, which was shipped to China against the laws of the Chinese empire. He gave away large sums for hospitals, schools and relief of the poor, supported the first railway plans for Bombay, and in 1842 became the first Indian to be knighted by Queen Victoria.",
+ "story": [
+  {
+   "heading": "Bottles and voyages",
+   "when": "1783–1818",
+   "text": [
+    "He was born in Bombay on 15 July 1783 into a modest Parsi family and grew up in Navsari in Gujarat. Both his parents died in 1799, and he went to Bombay to learn business from his uncle, whose daughter Avabai he married in 1803. His first trade, in empty bottles, earned him the nickname Battliwala. Between 1799 and 1807 he made five voyages to China himself.",
+    "In 1814 he bought his first ship, and in 1818 he set up a firm with partners from other communities. His closest business tie was with the British firm of Jardine Matheson at Canton."
+   ]
+  },
+  {
+   "heading": "Cotton and opium",
+   "when": "1818–1842",
+   "text": [
+    "Bombay sent raw cotton and opium to China. The opium was grown in western and central India and sold at Canton, although the Chinese government had banned it; the Company and the private traders who worked with it profited greatly. Encyclopaedia Iranica describes the opium trade as Jejeebhoy's main business and the source of much of his wealth. China's attempts to stop it led to the First Opium War of 1839–42. In Bombay, the China trade made a class of Parsi, Hindu and other Indian merchants rich, and he was the foremost of them. He joined the Parsi Panchayat in 1823, and in 1843 he was the only Indian director of the Bombay Bank."
+   ]
+  },
+  {
+   "heading": "The giver",
+   "when": "1822–1859",
+   "text": [
+    "His first recorded charity, in 1822, paid the debts of poor prisoners in the civil jail. Later gifts were much larger: about two lakh rupees towards the hospital in Bombay that bears his name, the J. J. Hospital; more than four lakh rupees for the Parsi Benevolent Institution in 1849; and a lakh for the Sir J. J. School of Art in 1857. His wife Avabai paid for the Mahim causeway, which joined Bombay island to Salsette in 1845. Like [[person:jagannath-shankarshet|Jagannath Shankarshet]], he also backed the early railway schemes for Bombay that led to [[event:first-passenger-train|the first passenger train]] in 1853.",
+    "He was knighted in 1842 and made a baronet in 1857, the first Indian to be made a baronet. He died in Bombay on 14 April 1859. By then his gifts were reckoned at nearly twenty-five lakh rupees."
+   ]
+  }
+ ],
+ "legacy": [
+  "The hospital, art school and charities he founded still carry his name in Mumbai, and his life shows how the China trade, opium included, built the wealth of nineteenth-century Bombay."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Business letters with Jardine Matheson, Bombay newspapers and government records, the deeds of his charities, and the patents of his knighthood and baronetcy."
+  },
+  {
+   "label": "tradition",
+   "text": "Family and community histories, which tell the story of the bottle-seller who became a baronet."
+  },
+  {
+   "label": "debated",
+   "text": "How to weigh his charity against a fortune made in large part from opium; some biographers also place his birth in Navsari rather than Bombay."
+  }
+ ],
+ "related": [
+  "jagannath-shankarshet",
+  "dadabhai-naoroji"
+ ],
+ "sources": [
+  {
+   "title": "Jejeebhoy, Jamsetjee (Encyclopaedia Iranica)",
+   "url": "https://iranicaonline.org/articles/jejeebhoy-jamsetjee"
+  },
+  {
+   "title": "Jesse S. Palsetia, Jamsetjee Jejeebhoy of Bombay: Partnership and Public Culture in Empire (2015)",
+   "url": "https://openlibrary.org/search?q=Jamsetjee+Jejeebhoy+of+Bombay+Palsetia",
+   "unverified": true
+  },
+  {
+   "title": "Sir Jamsetjee Jeejeebhoy (Bombay history pages, TIFR)",
+   "url": "https://theory.tifr.res.in/bombay/persons/jamsetjee-jeejeebhoy.html",
+   "unverified": true
+  },
+  {
+   "title": "Jamsetjee Jejeebhoy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jamsetjee_Jejeebhoy",
+   "unverified": true
+  }
+ ]
+}

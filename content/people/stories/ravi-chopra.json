@@ -1,0 +1,81 @@
+{
+ "id": "ravi-chopra",
+ "name": "Ravi Chopra",
+ "names": {
+  "hi": "रवि चोपड़ा",
+  "kn": "ರವಿ ಚೋಪ್ರಾ",
+  "ta": "ரவி சோப்ரா",
+  "te": "రవి చోప్రా",
+  "ml": "രവി ചോപ്ര"
+ },
+ "tagline": "Engineer turned environmentalist of Dehradun who led the Supreme Court's inquiries into dams and roads in the Uttarakhand hills",
+ "life": "born 1947",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "dehradun",
+  "kedarnath"
+ ],
+ "summary": "Ravi Chopra trained as a metallurgical engineer and spent his life on the water, forests and villages of the Himalaya. After the Kedarnath flood of 2013 he led the expert body that told the Supreme Court that hydroelectric projects had added to the damage. In 2019 the court made him chairman of its committee on the Char Dham highways; he resigned in 2022, saying that the hills were being harmed.",
+ "story": [
+  {
+   "heading": "From metals to rivers",
+   "when": "1947–2013",
+   "text": [
+    "He was born in Dehradun in 1947. He took a degree in metallurgical engineering at IIT Bombay in 1968 and did doctoral research at the Stevens Institute of Technology in New Jersey. Back in India he helped produce the first citizens' report on the state of India's environment, published in 1982. He founded the People's Science Institute in Dehradun, a non-profit body that works with villages on water, environment and disasters, and led it for decades. He served on committees of the Planning Commission and the ministries of water resources and rural development, and was a member of the National Ganga River Basin Authority, chaired by the prime minister."
+   ]
+  },
+  {
+   "heading": "The expert body",
+   "when": "2013–2014",
+   "text": [
+    "After the [[event:uttarakhand-floods-2013|flood of June 2013]], the Supreme Court stopped new clearances for hydroelectric projects in Uttarakhand and asked for experts to study what the projects had done. Chopra led the expert body, which reported in 2014 that several projects had added to the damage. He later explained that the rain was natural but much of the destruction was not: dams and their debris blocked the rivers, and when they gave way the water struck harder downstream, as at the Vishnuprayag project. His committee advised against dams in the zone just below the glaciers. Power companies and some government bodies disputed its findings."
+   ]
+  },
+  {
+   "heading": "The Char Dham road",
+   "when": "2019–2025",
+   "text": [
+    "In September 2019 the Supreme Court made him chairman of a committee on the Char Dham highways, about 900 kilometres of road to the four shrines. He and some members held that roads ten metres wide would weaken the slopes, and in 2020 the court limited the width to 5.5 metres. In December 2021 a bench led by [[person:d-y-chandrachud|D. Y. Chandrachud]] allowed double-lane roads on three stretches that the army needed near the border with China. In a letter of 27 January 2022 Chopra resigned, writing that his belief that the committee could protect the hills \"has been shattered\".",
+    "He went on warning. After workers were trapped in the Silkyara tunnel in 2023 he said the collapse came from mistakes, not bad luck. After the flood at Dharali in August 2025 he said it was more likely an avalanche from a glacier than a cloudburst, and that a new town had been built on the river bed while the old village on the slope was safe."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reports gave the courts and the public a detailed account of how dams and roads change the risks of floods in the young Himalaya."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The expert body's report of 2014, Supreme Court orders, his resignation letter of 2022 and his interviews."
+  },
+  {
+   "label": "debated",
+   "text": "Whether dams and wide roads make Himalayan disasters worse, as his committees found, or whether the rain alone did the damage, as power companies and some engineers say; and how to weigh the army's needs against the slopes."
+  }
+ ],
+ "related": [
+  "madhav-gadgil",
+  "vijay-bahuguna",
+  "d-y-chandrachud"
+ ],
+ "sources": [
+  {
+   "title": "Dr. Ravi Chopra, Distinguished Alumnus profile (IIT Bombay Alumni)",
+   "url": "https://acr.iitbombay.org/awards/dr-ravi-chopra/"
+  },
+  {
+   "title": "Engineers 'assaulting' Himalayas: why SC-appointed Char Dham panel's head Ravi Chopra resigned (ThePrint, February 2022)",
+   "url": "https://theprint.in/environment/engineers-assaulting-himalayas-why-sc-appointed-char-dham-panels-head-ravi-chopra-resigned/831643"
+  },
+  {
+   "title": "Risky development in Uttarakhand: interview with environmentalist Ravi Chopra (Mongabay, February 2024)",
+   "url": "https://news.mongabay.com/2024/02/risky-development-in-uttarakhand-interview-with-environmentalist-ravi-chopra/"
+  },
+  {
+   "title": "'The government has invited these Himalayan disasters' (Down To Earth, 18 August 2025)",
+   "url": "https://www.downtoearth.org.in/natural-disasters/the-government-has-invited-these-himalayan-disasters"
+  }
+ ]
+}

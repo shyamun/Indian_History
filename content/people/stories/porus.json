@@ -1,0 +1,85 @@
+{
+ "id": "porus",
+ "name": "Porus",
+ "names": {
+  "hi": "पोरस (पुरु)",
+  "kn": "ಪುರು",
+  "ta": "போரஸ்",
+  "te": "పురుషోత్తముడు (పోరస్)",
+  "ml": "പോറസ്"
+ },
+ "tagline": "King between the Jhelum and the Chenab who fought Alexander of Macedon in 326 BCE",
+ "life": "died c. 317 BCE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hydaspes",
+  "taxila"
+ ],
+ "summary": "Porus ruled the rich land between the Jhelum and the Chenab in the Punjab. In 326 BCE, when Alexander of Macedon crossed the Indus, Porus refused to submit and met him on the Jhelum with an army that included war elephants. He lost a hard battle, but Alexander gave him back his kingdom and more, and he served as Alexander's ally. Everything we know about him comes from Greek and Roman writers; no Indian text of the time names him.",
+ "story": [
+  {
+   "heading": "The king beyond the Jhelum",
+   "when": "before 326 BCE",
+   "text": [
+    "Greek writers call him Poros. The name may be a Greek form of Paurava, 'of the Puru line', an old family named in Vedic texts. In his time the Punjab was divided among many kingdoms and clan republics. His neighbour to the west, [[person:ambhi|Ambhi]] of Taxila, was his enemy, and Abisares, king of the hills to the north, was his ally. Greek writers describe Porus as unusually tall and brave."
+   ]
+  },
+  {
+   "heading": "The battle on the Jhelum",
+   "when": "326 BCE",
+   "text": [
+    "When [[person:alexander-of-macedon|Alexander]] reached Taxila, he sent word to Porus to come and submit. Porus is said to have replied that he would meet him at the frontier, but armed. He drew up his army on the east bank of the swollen Jhelum, the Greek Hydaspes. Alexander crossed upstream by night in a storm. Porus sent a son with chariots to stop him; the chariots stuck in the mud and the son was killed.",
+    "In the battle Porus placed his elephants in front of his infantry. Alexander's cavalry broke Porus's horsemen, and his infantry closed in on the elephants, which in the end turned and trampled Porus's own men. Greek writers say Porus fought on from his elephant until badly wounded. Read [[event:alexander-and-porus|the story of Alexander and Porus]]."
+   ]
+  },
+  {
+   "heading": "'Like a king'",
+   "when": "326–c. 317 BCE",
+   "text": [
+    "According to Arrian, Alexander asked Porus how he wished to be treated, and he answered: 'Like a king.' Whether he really said this we cannot know. What is clear is that Alexander returned his kingdom and added more land to it, up to the Beas. Porus brought elephants and troops to help Alexander besiege Sangala. Greek writers also mention a second Porus, a cousin and rival, who fled east as Alexander advanced.",
+    "After Alexander's death in 323 BCE his commanders fought over his empire. Around 317 BCE Eudemus, the last Macedonian commander in the Punjab, had Porus killed and left for the west with his elephants. Within a few years [[person:chandragupta-maurya|Chandragupta Maurya]] held the Punjab."
+   ]
+  }
+ ],
+ "legacy": [
+  "In modern India Porus has become a hero of popular memory, and his reply to Alexander is retold in school books, plays and films. Silver coins struck soon after the campaign, showing a horseman attacking an elephant, are often linked to the battle."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Arrian's Anabasis of Alexander, written in the 2nd century CE from lost memoirs of Alexander's officers, and the histories of Diodorus, Curtius, Plutarch and Justin, which often disagree on numbers."
+  },
+  {
+   "label": "tradition",
+   "text": "His famous reply, 'Like a king', comes from Greek writers who admired a brave enemy, and may be a story."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his name stands for Paurava, the size of his army and losses, and whether he can be matched with any king in Indian texts."
+  }
+ ],
+ "related": [
+  "alexander-of-macedon",
+  "ambhi",
+  "chandragupta-maurya"
+ ],
+ "sources": [
+  {
+   "title": "Porus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Porus",
+   "unverified": true
+  },
+  {
+   "title": "Arrian, The Campaigns of Alexander, translated by Aubrey de Sélincourt (Penguin Classics)",
+   "url": "https://openlibrary.org/search?q=Arrian+Campaigns+of+Alexander+de+Selincourt",
+   "unverified": true
+  },
+  {
+   "title": "A. B. Bosworth, Conquest and Empire: The Reign of Alexander the Great (Cambridge, 1988)",
+   "url": "https://openlibrary.org/search?q=Conquest+and+Empire+Reign+of+Alexander+the+Great+Bosworth",
+   "unverified": true
+  }
+ ]
+}

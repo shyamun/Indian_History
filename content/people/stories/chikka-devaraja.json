@@ -1,0 +1,86 @@
+{
+ "id": "chikka-devaraja",
+ "name": "Chikka Devaraja",
+ "names": {
+  "hi": "चिक्क देवराज",
+  "kn": "ಚಿಕ್ಕದೇವರಾಜ",
+  "ta": "சிக்க தேவராஜர்",
+  "te": "చిక్క దేవరాజ",
+  "ml": "ചിക്ക ദേവരാജൻ"
+ },
+ "tagline": "King of Mysore who doubled its land, bought Bangalore, organised its government and left a full treasury",
+ "life": "1645–1704",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "srirangapatna",
+  "bengaluru"
+ ],
+ "summary": "Chikka Devaraja ruled [[dynasty:mysore|Mysore]] from 1673 to 1704 and made it the strongest kingdom of the southern plateau. He took land on all sides, bought Bangalore from the Mughals, and organised his government into eighteen departments. His treasury was so full that he was called Navakoti Narayana, 'the lord of nine crores'. His new taxes also met fierce resistance, and the way he ended it is still argued over.",
+ "story": [
+  {
+   "heading": "Wars and new land",
+   "when": "1673–1700",
+   "text": [
+    "He was born in 1645, the son of a prince of the family, and was crowned at Srirangapatna in February 1673 after his uncle's death. His close friend Tirumalarya became his minister and the chronicler of his reign.",
+    "These were years of war across the south. The [[dynasty:marathas|Marathas]], the Nayakas of Madurai and Keladi and the officers of the fallen Bijapur sultanate all fought over the plateau. Chikka Devaraja held his own against them and pushed his borders outward: north to Maddagiri, east into the Baramahal and Salem country, and in 1694 west to the Baba Budan hills. A siege of Tiruchirappalli in 1696 failed. When a Mughal army took Bangalore in 1687, he bought the town from its commander for three lakh rupees."
+   ]
+  },
+  {
+   "heading": "A government on paper",
+   "when": "1700–1704",
+   "text": [
+    "In 1700 he sent an embassy to [[person:aurangzeb|Aurangzeb]], then campaigning at Ahmadnagar. The emperor sent back a title, the right to sit on an ivory throne and a sword, and Mysore accepted Mughal overlordship and a yearly tribute. The same year, perhaps on the Mughal model his envoys had seen, he arranged his government into eighteen departments, the Attara Kacheri. He is also credited with a post service, with canals from the Kaveri that are still named after him, and with careful accounts that filled the treasury.",
+    "He was a devoted follower of the Srivaishnava faith. A devotional work, the Chikkadevaraja Binnapam, goes by his name, and his court supported poets in Kannada, among them the woman poet Honnamma. He died in November 1704."
+   ]
+  },
+  {
+   "heading": "Taxes and protest",
+   "when": "1670s–1680s",
+   "text": [
+    "Early in his reign he brought in many small new taxes. Peasants protested across the kingdom, backed by Jangama priests of the Virashaiva monasteries. Later accounts, including the history written by the British officer Mark Wilks in the early 1800s, say the king invited hundreds of these priests to Nanjangud and had them killed as they left. How far this is true, and how many died, is not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "The canals and the departments of government he set up served Mysore for long after; the full treasury he left helped later rulers, including [[person:hyder-ali|Hyder Ali]], build an army."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, his court's chronicles, Mysore accounts of the embassy of 1700, and the Kannada works of his court."
+  },
+  {
+   "label": "tradition",
+   "text": "The nickname 'Navakoti Narayana' and many details of his reforms come from chronicles written to praise him."
+  },
+  {
+   "label": "debated",
+   "text": "The killing of the Jangama priests at Nanjangud is known only from later accounts, and historians differ over what really happened."
+  }
+ ],
+ "related": [
+  "kanthirava-narasaraja-i",
+  "aurangzeb",
+  "hyder-ali"
+ ],
+ "sources": [
+  {
+   "title": "Chikka Devaraja (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chikka_Devaraja",
+   "unverified": true
+  },
+  {
+   "title": "C. Hayavadana Rao, History of Mysore (1399–1799), 3 volumes (Government Press, Bangalore, 1943–1946)",
+   "url": "https://openlibrary.org/search?q=History+of+Mysore+Hayavadana+Rao",
+   "unverified": true
+  },
+  {
+   "title": "Mark Wilks, Historical Sketches of the South of India, volume 1 (1810)",
+   "url": "https://openlibrary.org/search?q=Historical+Sketches+of+the+South+of+India+Wilks",
+   "unverified": true
+  }
+ ]
+}

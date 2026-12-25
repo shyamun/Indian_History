@@ -1,0 +1,83 @@
+{
+ "id": "maulvi-ahmadullah-shah",
+ "name": "Maulvi Ahmadullah Shah",
+ "names": {
+  "hi": "मौलवी अहमदुल्ला शाह",
+  "kn": "ಮೌಲ್ವಿ ಅಹ್ಮದುಲ್ಲಾ ಷಾ",
+  "ta": "மௌல்வி அகமதுல்லா ஷா",
+  "te": "మౌల్వీ అహ్మదుల్లా షా",
+  "ml": "മൗലവി അഹ്മദുള്ള ഷാ"
+ },
+ "tagline": "Sufi preacher who became one of the most determined commanders of the revolt of 1857 in Awadh",
+ "life": "c. 1787–1858",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "faizabad",
+  "lucknow",
+  "shahjahanpur"
+ ],
+ "summary": "Maulvi Ahmadullah Shah was a Muslim preacher who toured northern India before 1857 calling on people to resist British rule, and was jailed for it at Faizabad. When the sepoys there rose in June 1857 they freed him, and he became one of the leading commanders of the revolt in Awadh. He fought at Chinhat and Lucknow and then in Rohilkhand, and was killed in June 1858 by the men of a local raja, who handed his head to the British for a reward.",
+ "story": [
+  {
+   "heading": "The preacher",
+   "when": "before 1857",
+   "text": [
+    "Accounts of his early life rest mostly on later writings, and they differ. Several say he was born about 1787 in the south, in the Madras region, into a family of some standing, and that his name at birth was Ahmad Ali Khan. He became a Sufi of the Qadiri order and took the name Ahmadullah Shah. People called him the Maulvi, a title for a learned man.",
+    "In the 1850s he travelled through northern India, to Gwalior, Agra and Lucknow, preaching and, according to British reports, urging people to rise against the Company. He also spread pamphlets calling for a holy war against it. Early in 1857 the British arrested him and held him at Faizabad."
+   ]
+  },
+  {
+   "heading": "Commander in Awadh",
+   "when": "June 1857–March 1858",
+   "text": [
+    "When the sepoys at Faizabad rose in June 1857, during the [[event:revolt-of-1857|revolt of 1857]], they released him, and he quickly became one of the rebels' leading figures in Awadh. He was with the rebel forces that defeated Sir Henry Lawrence at Chinhat, near Lucknow, on 30 June 1857, and he took part in the long siege of the British Residency in Lucknow.",
+    "He worked alongside the court of [[person:begum-hazrat-mahal|Begum Hazrat Mahal]], though reports say the two sides did not always agree. When the British retook Lucknow in March 1858, he was among the last to leave the city."
+   ]
+  },
+  {
+   "heading": "Rohilkhand and death",
+   "when": "March–June 1858",
+   "text": [
+    "He went on fighting. In the spring of 1858 he moved into Rohilkhand, where [[person:khan-bahadur-khan|Khan Bahadur Khan]] held Bareilly until May, and that month he besieged the small British force left at Shahjahanpur. British officers wrote of him as one of their most able and stubborn enemies, and the government put a large price on his head.",
+    "On 5 June 1858 he rode to the fort of Powayn, north of Shahjahanpur, hoping to win over its raja, Jagannath Singh. He was shot at the gate by the raja's brother and men. His head was cut off and taken to the British at Shahjahanpur, and the raja's family received the reward."
+   ]
+  }
+ ],
+ "legacy": [
+  "The British historian G. B. Malleson later wrote that if a patriot is one who fights for the lost independence of his country, the Maulvi was a true patriot. In Awadh he is remembered as the 'lighthouse of the rebellion', and as a Muslim leader who drew Hindu and Muslim fighters alike."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military reports and letters of 1857–58, the account of his death and the reward, and the histories of Malleson and others written soon after the revolt."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of what is told about his birth, family and travels before 1857 comes from later biographies and local memory, and the versions do not agree."
+  }
+ ],
+ "related": [
+  "begum-hazrat-mahal",
+  "khan-bahadur-khan",
+  "bakht-khan"
+ ],
+ "sources": [
+  {
+   "title": "Ahmadullah Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ahmadullah_Shah",
+   "unverified": true
+  },
+  {
+   "title": "The Maulvi of Faizabad whose name will be on Ayodhya mosque project (The Sentinel, January 2021)",
+   "url": "https://www.sentinelassam.com/more-news/national-news/the-maulvi-of-faizabad-whose-name-will-be-on-ayodhya-mosque-project-522352",
+   "unverified": true
+  },
+  {
+   "title": "G. B. Malleson, History of the Indian Mutiny, 1857–1858 (London, 1878–80)",
+   "url": "https://openlibrary.org/search?q=Malleson+History+of+the+Indian+Mutiny",
+   "unverified": true
+  }
+ ]
+}

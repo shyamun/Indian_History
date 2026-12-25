@@ -1,0 +1,69 @@
+{
+ "id": "kharavela-s-chief-queen",
+ "name": "Kharavela's chief queen",
+ "names": {
+  "hi": "खारवेल की पटरानी",
+  "kn": "ಖಾರವೇಲನ ಪಟ್ಟದ ರಾಣಿ",
+  "ta": "காரவேலரின் பட்டத்தரசி",
+  "te": "ఖారవేలుని పట్టపురాణి",
+  "ml": "ഖാരവേലന്റെ മുഖ്യരാജ്ഞി"
+ },
+ "tagline": "Queen of Kalinga who had a cave cut for Jain monks on Udayagiri hill",
+ "life": "c. 1st century BCE",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "udayagiri_odisha"
+ ],
+ "summary": "Kharavela's chief queen is known from one short inscription in the upper storey of the Manchapuri cave on Udayagiri hill, near Bhubaneswar. It says that she had the cave made for the Jain monks of Kalinga. Her own name is not given, though the record names her father. Nothing else is known about her life.",
+ "story": [
+  {
+   "heading": "A cave for the monks",
+   "when": "c. 1st century BCE",
+   "text": [
+    "Udayagiri and Khandagiri, the hills where [[person:kharavela|Kharavela]] had shelters cut for Jain monks, hold several short inscriptions besides his long [[event:kharavela-hathigumpha|Hathigumpha]] record. One of them, three lines of Prakrit in the Brahmi script, is cut in the upper storey of the two-storeyed Manchapuri cave. It invokes the grace of the Arhats, the liberated teachers of the Jains, and records that the cave for the shramanas, the monks, of Kalinga was made by the chief queen (agamahisi) of Sri Kharavela, whom it calls the chakravartin, the universal ruler, of Kalinga.",
+    "The gift fits what the Hathigumpha inscription says of Kharavela's thirteenth year, when he provided shelters, food and robes for Jain monks on the Kumari hill, the old name of Udayagiri. The queen's record shows a royal woman making such a gift in her own name."
+   ]
+  },
+  {
+   "heading": "Daughter of a king",
+   "when": "c. 1st century BCE",
+   "text": [
+    "The inscription describes her as the daughter of a king called Lalaka (also read Lalarka), and links her family to an ancestor named Hathisiha (Hastisimha). Scholars translate these damaged words in slightly different ways, and nothing more is known about Lalaka or where he ruled."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her cave still stands among the protected monuments of Udayagiri, an early record of a queen's own religious gift in eastern India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The short inscription in the upper storey of the Manchapuri cave on Udayagiri."
+  },
+  {
+   "label": "debated",
+   "text": "This one inscription is all we have. Her personal name, her dates beyond Kharavela's (themselves uncertain) and the rest of her life are unknown, and readings of her father's and ancestor's names differ."
+  }
+ ],
+ "related": [
+  "kharavela",
+  "mahavira"
+ ],
+ "sources": [
+  {
+   "title": "Manchapuri cave inscription, in 'Jainism in Odisha' (Wisdom Library)",
+   "url": "https://www.wisdomlib.org/history/essay/jainism-in-odisha-orissa/d/doc1147755.html"
+  },
+  {
+   "title": "Odisha Historical Research Journal, vol. XLVII, no. 3 (Government of Odisha)",
+   "url": "https://magazines.odisha.gov.in/Journal/journalvol3/pdf/9-10.pdf"
+  },
+  {
+   "title": "Udayagiri and Khandagiri Caves (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Udayagiri_and_Khandagiri_Caves",
+   "unverified": true
+  }
+ ]
+}

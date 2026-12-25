@@ -1,0 +1,84 @@
+{
+ "id": "devapala",
+ "name": "Devapala",
+ "names": {
+  "hi": "देवपाल",
+  "kn": "ದೇವಪಾಲ",
+  "ta": "தேவபாலர்",
+  "te": "దేవపాలుడు",
+  "ml": "ദേവപാലൻ"
+ },
+ "tagline": "Pala king of Bengal and Bihar under whom Pala power reached its height, and a patron of Nalanda",
+ "life": "r. c. 810–850",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "nalanda",
+  "rajgir"
+ ],
+ "summary": "Devapala, son of Dharmapala, ruled Bengal and Bihar for about forty years in the first half of the ninth century, when the Pala kingdom was at its strongest. His family's inscriptions claim wide conquests, from Kamarupa to the Dravida country, though how much of this was real conquest is debated. His best-known record is a copper plate found at Nalanda: at the request of Balaputradeva, a Shailendra king from across the sea, he gave five villages to support a monastery there. It shows the Pala kingdom at the centre of a Buddhist world that stretched across the Bay of Bengal.",
+ "story": [
+  {
+   "heading": "Son of Dharmapala",
+   "when": "c. 810",
+   "text": [
+    "He succeeded his father [[person:dharmapala|Dharmapala]] around 810. Dharmapala had fought the Pratiharas and the Rashtrakutas for Kannauj and had lost it to the Pratihara [[person:nagabhata-ii|Nagabhata II]]. But the Palas kept Bengal and Bihar, and Devapala inherited a rich kingdom along the lower Ganga, with great monasteries at Nalanda, Vikramashila and Somapura. Like the other Pala kings, he called himself a devoted follower of the Buddha in his records."
+   ]
+  },
+  {
+   "heading": "Claims of conquest",
+   "when": "c. 810–850",
+   "text": [
+    "Pala inscriptions, some of them written after his death, praise Devapala as a conqueror. They claim that he defeated Kamarupa in the north-east and Utkala (Odisha), humbled the Hunas and the Dravidas, and broke the pride of the Gurjara king, meaning the Pratiharas. Later Pala records say his rule reached from the Himalaya to the Vindhya hills.",
+    "Historians treat such claims with care. Court poets wrote in a style of praise, and rival dynasties claimed the same wars as their own victories: the Pratihara praise-poem at Gwalior says the opposite of the Pala records. The most likely picture is that Devapala had the upper hand in the early years of the Pratihara king [[person:mihira-bhoja|Mihira Bhoja]], and that the Pratiharas pushed east along the Ganga only after his death."
+   ]
+  },
+  {
+   "heading": "Gifts to Nalanda",
+   "when": "9th century",
+   "text": [
+    "His copper plate found at Nalanda was issued from his victory camp at Mudgagiri, today's Munger. It records that [[person:balaputradeva|Balaputradeva]], ruler of Suvarnadvipa and descendant of the Shailendra kings of Java, had built a monastery at Nalanda and sent a messenger to ask for its support. Devapala granted five villages, free of tax, in the districts of Rajagriha (Rajgir) and Gaya. Their income was to pay for offerings, for the monks' food, robes, bedding and medicine, for copying Buddhist texts and for repairs to the monastery.",
+    "Another inscription, from Ghosrawan near Nalanda, tells of a monk named Viradeva from Nagarahara, near today's Jalalabad in Afghanistan. He studied at the great Kanishka monastery near Peshawar, was honoured by a king named Devapala, and was chosen to lead the monks at Nalanda. Most historians take that king to be the Pala Devapala."
+   ]
+  }
+ ],
+ "legacy": [
+  "After him the Pala kingdom weakened and lost ground, until Mahipala I restored it around 988. His Nalanda plate remains one of the clearest records of India's ties with Southeast Asia. Read [[event:gopala-and-the-palas|the rise of the Palas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His copper plates, among them the Nalanda plate (dated in his regnal year 35 by its latest editors, and 39 by earlier ones), the Ghosrawan inscription and the praise of later Pala records."
+  },
+  {
+   "label": "debated",
+   "text": "How far his conquests were real, and the exact years of his reign, which are worked out from regnal years rather than dates."
+  },
+  {
+   "label": "evidence",
+   "text": "The Pratihara praise-poem at Gwalior, which tells the wars with the Palas from the other side."
+  }
+ ],
+ "related": [
+  "dharmapala",
+  "balaputradeva",
+  "mihira-bhoja"
+ ],
+ "sources": [
+  {
+   "title": "Nalanda plate of Devapāla, year 35: text and translation (DHARMA project, Dharmalekha)",
+   "url": "https://dharmalekha.info/texts/INSBengalCharters00104"
+  },
+  {
+   "title": "Indian Antiquary, volume 17 (1888): the Ghosrawa inscription of Viradeva",
+   "url": "https://jainqq.org/pagetext/Indian_Antiquary_Vol_17/032509/333"
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  }
+ ]
+}

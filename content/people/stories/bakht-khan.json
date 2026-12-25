@@ -1,0 +1,80 @@
+{
+ "id": "bakht-khan",
+ "name": "Bakht Khan",
+ "names": {
+  "hi": "बख़्त ख़ान",
+  "kn": "ಬಖ್ತ್ ಖಾನ್",
+  "ta": "பக்த் கான்",
+  "te": "బఖ్త్ ఖాన్",
+  "ml": "ബഖ്ത് ഖാൻ"
+ },
+ "tagline": "Veteran artillery officer from Rohilkhand who led the Bareilly sepoys to Delhi and commanded the rebel army there in 1857",
+ "life": "c. 1797–1859",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "bareilly",
+  "delhi"
+ ],
+ "summary": "Bakht Khan was a subedar, a senior Indian officer, of artillery in the East India Company's army, with about forty years of service. When the sepoys at Bareilly rose in 1857 he led them to Delhi, and in July the emperor Bahadur Shah Zafar made him commander of the city's defenders. He tried to bring order and pay to a divided army but met jealousy from princes and other officers. When Delhi fell he left to fight on, and he is believed to have died in 1859.",
+ "story": [
+  {
+   "heading": "A Company soldier",
+   "when": "c. 1797–1857",
+   "text": [
+    "Accounts say he was born around 1797 in Rohilkhand, the country around Bareilly and Bijnor. He joined the Company's Bengal artillery and rose to subedar, the highest rank open to an Indian soldier. He served in the first Anglo-Afghan war of 1839–42. British accounts of 1857 describe him as an experienced and capable gunner."
+   ]
+  },
+  {
+   "heading": "Commander at Delhi",
+   "when": "1857",
+   "text": [
+    "On 31 May 1857 the regiments at Bareilly rose, and Bakht Khan became the leader of the soldiers. While [[person:khan-bahadur-khan|Khan Bahadur Khan]] took charge of Rohilkhand, Bakht Khan marched the Bareilly brigade to Delhi, where the [[event:revolt-of-1857|revolt]] had made [[person:bahadur-shah-zafar|Bahadur Shah Zafar]] its leader. He reached the city at the start of July with a large force and money from the Bareilly treasury.",
+    "The emperor gave him the title of governor and made him commander of the army, above the emperor's son Mirza Mughal, who had held the command. Bakht Khan tried to bring discipline to the many regiments in the city, to stop looting and to find money to pay them. Records of the rebel court show how hard this was. Princes and other commanders resented the newcomer, and attacks on the British camp on the ridge outside Delhi failed one after another."
+   ]
+  },
+  {
+   "heading": "After Delhi",
+   "when": "1857–1859",
+   "text": [
+    "In September 1857 the British stormed Delhi. Bakht Khan is reported to have urged the emperor to leave with the army and carry on the war from the countryside; Bahadur Shah stayed behind and surrendered. Bakht Khan left with his troops and joined the rebels in Awadh and Rohilkhand. Little is certain about his last months. He is believed to have died of wounds in 1859, probably in the Nepal Terai, where other leaders such as [[person:begum-hazrat-mahal|Begum Hazrat Mahal]] had taken refuge."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the soldier who tried to turn the rebel army at Delhi into a disciplined force, and as one of the leading commanders of 1857."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British intelligence reports from Delhi, the papers of the rebel court and army captured in the city, and the evidence given at Bahadur Shah's trial."
+  },
+  {
+   "label": "debated",
+   "text": "His last months and the place and manner of his death are not clearly recorded, and accounts differ."
+  }
+ ],
+ "related": [
+  "bahadur-shah-zafar",
+  "khan-bahadur-khan",
+  "begum-hazrat-mahal"
+ ],
+ "sources": [
+  {
+   "title": "William Dalrymple, The Last Mughal: The Fall of a Dynasty, Delhi, 1857 (Bloomsbury, 2006)",
+   "url": "https://openlibrary.org/search?q=The+Last+Mughal+Dalrymple",
+   "unverified": true
+  },
+  {
+   "title": "Surendra Nath Sen, Eighteen Fifty-Seven (Publications Division, Government of India, 1957)",
+   "url": "https://openlibrary.org/search?q=Eighteen+Fifty-Seven+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Bakht Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bakht_Khan",
+   "unverified": true
+  }
+ ]
+}

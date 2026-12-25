@@ -1,0 +1,83 @@
+{
+ "id": "lord-wavell",
+ "name": "Lord Wavell",
+ "names": {
+  "hi": "लॉर्ड वेवेल",
+  "kn": "ಲಾರ್ಡ್ ವೇವೆಲ್",
+  "ta": "வேவல் பிரபு",
+  "te": "లార్డ్ వేవెల్",
+  "ml": "വേവൽ പ്രഭു"
+ },
+ "tagline": "British field marshal who, as viceroy from 1943 to 1947, faced the Bengal famine and tried and failed to bring the Congress and the League together",
+ "life": "1883–1950",
+ "regions": [
+  "ganga",
+  "east",
+  "seasia"
+ ],
+ "places": [
+  "calcutta",
+  "simla",
+  "yangon"
+ ],
+ "summary": "Archibald Wavell was a British soldier who commanded in the Middle East and then in India and Burma before becoming viceroy in October 1943. He sent the army into famine-stricken Bengal and pressed London for grain. After the war he tried at Simla and again in 1946 to bring the Congress and the Muslim League into one government, but they could not agree, and the British government replaced him with Lord Mountbatten in 1947.",
+ "story": [
+  {
+   "heading": "The soldier",
+   "when": "1883–1943",
+   "text": [
+    "He was born in England in 1883 into an army family and served in the Boer War, on the North-West Frontier and in the First World War. In 1940–41, as commander-in-chief in the Middle East, he defeated an Italian army in North Africa, but after later setbacks Churchill moved him to India as commander-in-chief in 1941. When Japan attacked, he briefly led the Allied command in Southeast Asia and then had to direct the defence of India after the retreat from Burma."
+   ]
+  },
+  {
+   "heading": "Famine viceroy",
+   "when": "1943–1944",
+   "text": [
+    "In October 1943 he replaced [[person:lord-linlithgow|Lord Linlithgow]] as viceroy, in the middle of the [[event:bengal-famine|Bengal famine]]. Within days he visited Calcutta and the districts and ordered the army to move and distribute food and to set up relief camps and medical care. With the support of the Secretary of State, Leopold Amery, he asked the War Cabinet for large imports of grain; Churchill's government, short of ships, approved only part of what he asked. His journal records his anger at London's response. In 1944 he released Gandhi from detention on grounds of health."
+   ]
+  },
+  {
+   "heading": "Simla, the Cabinet Mission and the end",
+   "when": "1945–1950",
+   "text": [
+    "As the war in Europe ended he released the Congress leaders in June 1945 and called a conference at Simla. He proposed an executive council in which all members except the viceroy and the commander-in-chief would be Indians. It broke down in July when [[person:muhammad-ali-jinnah|Jinnah]] insisted that the Muslim League alone should choose the Muslim members. Elections followed, and in 1946 a British Cabinet Mission proposed a loose union, which also broke down. In September 1946 he installed an interim government under Nehru, and the League joined it in October, amid the killings that followed Direct Action Day in Calcutta.",
+    "Fearing a collapse, he drew up a plan for Britain to withdraw province by province if no agreement came. The Labour government of Clement Attlee rejected it and lost confidence in him. On 20 February 1947 it announced that Britain would leave India by June 1948 and that [[person:lord-mountbatten|Lord Mountbatten]] would replace him. He left India in March 1947 and died in London in 1950."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in India above all for taking the famine seriously when London did not, and his published journal is one of the main records of the last years of British rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Wavell's own journal, published in 1973, the government papers collected in the British series on the transfer of power, the Famine Inquiry Commission report, and the memoirs of Indian and British leaders."
+  },
+  {
+   "label": "debated",
+   "text": "Congress leaders thought he leaned towards the Muslim League, while his defenders say he was an honest broker given an impossible task. Historians also argue whether his plan for a phased withdrawal would have saved lives or made the violence of 1947 worse."
+  }
+ ],
+ "related": [
+  "lord-linlithgow",
+  "lord-mountbatten",
+  "muhammad-ali-jinnah"
+ ],
+ "sources": [
+  {
+   "title": "Archibald Wavell, 1st Earl Wavell (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Archibald_Wavell,_1st_Earl_Wavell",
+   "unverified": true
+  },
+  {
+   "title": "Penderel Moon (ed.), Wavell: The Viceroy's Journal (Oxford University Press, 1973)",
+   "url": "https://openlibrary.org/search?q=Wavell+The+Viceroy%27s+Journal",
+   "unverified": true
+  },
+  {
+   "title": "Victoria Schofield, Wavell: Soldier and Statesman (John Murray, 2006)",
+   "url": "https://openlibrary.org/search?q=Wavell+Soldier+and+Statesman+Schofield",
+   "unverified": true
+  }
+ ]
+}

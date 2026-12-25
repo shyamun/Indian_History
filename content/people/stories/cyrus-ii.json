@@ -1,0 +1,87 @@
+{
+ "id": "cyrus-ii",
+ "name": "Cyrus II (Cyrus the Great)",
+ "names": {
+  "hi": "कुरुष द्वितीय (महान कुरुष)",
+  "kn": "ಎರಡನೇ ಸೈರಸ್ (ಮಹಾನ್ ಸೈರಸ್)",
+  "ta": "இரண்டாம் சைரஸ் (மகா சைரஸ்)",
+  "te": "రెండవ సైరస్ (మహా సైరస్)",
+  "ml": "സൈറസ് രണ്ടാമൻ (മഹാനായ സൈറസ്)"
+ },
+ "tagline": "Founder of the Persian Achaemenid empire, whose eastern campaigns may first have brought Gandhara under Persian rule",
+ "life": "c. 600–530 BCE",
+ "regions": [
+  "iran",
+  "centralasia",
+  "northwest"
+ ],
+ "places": [
+  "kabul"
+ ],
+ "summary": "Cyrus II, known as Cyrus the Great, built the Persian Achaemenid empire, the largest the world had yet seen, in about twenty years. Between about 550 and 539 BCE he conquered the Medes, the kingdom of Lydia in Anatolia and the Babylonian empire, and he also campaigned in the east around Bactria and the Hindu Kush. Later writers say he reached the edges of India and that peoples west of the Indus paid him tribute, but how far east he actually ruled is uncertain. He died in 530 BCE fighting in Central Asia.",
+ "story": [
+  {
+   "heading": "King of kings",
+   "when": "c. 559–539 BCE",
+   "text": [
+    "Cyrus was born into the ruling family of Anshan in Persis, in south-western Iran. Around 550 BCE he overthrew Astyages, king of the Medes, and took his kingdom. A few years later he defeated Croesus of Lydia, and in 539 BCE he took Babylon. A clay cylinder found at Babylon, written in his name, presents him as a king who restored temples and let deported peoples go home. He built a new capital at Pasargadae, where his tomb still stands."
+   ]
+  },
+  {
+   "heading": "Towards India",
+   "when": "c. 545–530 BCE",
+   "text": [
+    "Cyrus also fought in the east, in Bactria, Sogdiana and the lands around the Hindu Kush. No record of his own describes these wars. About ten years after his death, [[person:darius-i|Darius I]] listed Gandhara and Arachosia, around Kandahar, among his lands in the Behistun inscription, which suggests they were already Persian, perhaps conquered by Cyrus.",
+    "Later writers add more. The Roman writer Pliny the Elder says Cyrus destroyed a city called Capisa, near Kabul. Arrian, writing in the second century CE, says that peoples living between the Indus and the Kabul river had paid tribute to Cyrus, yet also says that Cyrus never invaded India itself. Alexander's admiral Nearchus repeated a story that Cyrus lost almost his whole army crossing the desert of Gedrosia, in today's Baluchistan. Read [[event:persian-rule-in-indus-lands|the story of Persian rule in the Indus lands]]."
+   ]
+  },
+  {
+   "heading": "Death in the east",
+   "when": "530 BCE",
+   "text": [
+    "The Greek writers tell his death in different ways. [[person:herodotus|Herodotus]] says he was killed fighting the Massagetae, a people beyond the Jaxartes river, under their queen Tomyris. Ctesias, a Greek doctor at the Persian court, says he was fighting a people called the Derbices, who had Indian allies and elephants, and that an Indian wounded him with a javelin; he died three days later. Both stories place his end on the empire's north-eastern frontier."
+   ]
+  }
+ ],
+ "legacy": [
+  "The empire he founded brought Gandhara and the Indus lands into the Persian world for about two centuries, with lasting effects on writing, coins and trade in the northwest."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Cyrus Cylinder and other Babylonian records, the buildings at Pasargadae, and the inscriptions of Darius I, which show Gandhara already in Persian hands around 520 BCE."
+  },
+  {
+   "label": "tradition",
+   "text": "His campaigns towards India and the manner of his death come from Greek and Roman writers such as Herodotus, Ctesias, Pliny and Arrian, who wrote long after him and do not agree."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Cyrus or Darius first conquered Gandhara, and how far east his rule reached."
+  }
+ ],
+ "related": [
+  "darius-i",
+  "herodotus"
+ ],
+ "sources": [
+  {
+   "title": "Cyrus II (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Cyrus-the-Great",
+   "unverified": true
+  },
+  {
+   "title": "Photius' excerpt of Ctesias' Persica (Livius.org)",
+   "url": "https://www.livius.org/sources/content/ctesias-overview-of-the-works/photius-excerpt-of-ctesias-persica/"
+  },
+  {
+   "title": "Arrian, Indica, translated by E. Iliff Robson (Internet Ancient History Sourcebook, Fordham University)",
+   "url": "https://sourcebooks.web.fordham.edu/ancient/arrian-bookVIII-India.asp"
+  },
+  {
+   "title": "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (Eisenbrauns, 2002)",
+   "url": "https://openlibrary.org/search?q=From+Cyrus+to+Alexander+Briant",
+   "unverified": true
+  }
+ ]
+}

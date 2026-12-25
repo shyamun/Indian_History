@@ -1,0 +1,81 @@
+{
+ "id": "zakia-jafri",
+ "name": "Zakia Jafri",
+ "names": {
+  "hi": "ज़किया जाफ़री",
+  "kn": "ಜಕಿಯಾ ಜಾಫ್ರಿ",
+  "ta": "ஜகியா ஜாஃப்ரி",
+  "te": "జకియా జాఫ్రీ",
+  "ml": "സാക്കിയ ജാഫ്രി"
+ },
+ "tagline": "Widow of Ehsan Jafri, killed at the Gulberg society in 2002, who took her complaint about the violence through every court for twenty years",
+ "life": "1939–2025",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "ahmedabad"
+ ],
+ "summary": "Zakia Jafri survived the attack on the Gulberg housing society in Ahmedabad in February 2002, in which her husband, the former member of Parliament Ehsan Jafri, and 68 others were killed. She accused the chief minister, Narendra Modi, and dozens of others of a conspiracy to let the violence happen. A special investigation team found no evidence on which to try them, and in 2022 the Supreme Court dismissed her final appeal. She died in 2025.",
+ "story": [
+  {
+   "heading": "Gulberg",
+   "when": "1939–2002",
+   "text": [
+    "She was born in 1939 and married Ehsan Jafri, a lawyer who was elected to Parliament for the Congress from Ahmedabad in 1977. They lived in the Gulberg society, a Muslim housing colony in the city.",
+    "On 28 February 2002, the day after the burning of a train coach at Godhra, a large crowd surrounded the society. Read [[event:gujarat-2002|the story of the violence of 2002]]. Ehsan Jafri telephoned for help for hours. Sixty-nine people were killed, among them her husband. She survived inside the house and saw her neighbours killed."
+   ]
+  },
+  {
+   "heading": "The complaint",
+   "when": "2006–2022",
+   "text": [
+    "In June 2006 she filed a complaint with the Gujarat police against 63 people, among them [[person:narendra-modi|Narendra Modi]], ministers and senior officers, saying they had planned or allowed the killings. The police did not register it, and in 2007 the Gujarat High Court refused to order them to. She went to the Supreme Court, which asked its special investigation team to look into her complaint. The activist Teesta Setalvad and her group, Citizens for Justice and Peace, joined her in the case.",
+    "In February 2012 the team filed a closure report: it found no evidence on which Modi or the others could be tried. The court's own adviser, the lawyer Raju Ramachandran, had argued that there was material for some charges against Modi to be tested at a trial. She filed a long protest petition, but a magistrate in Ahmedabad accepted the report in 2013, and the Gujarat High Court upheld him in October 2017. On 24 June 2022 the Supreme Court dismissed her appeal, holding that there was no material to show a larger conspiracy, and it criticised those who had pursued the case. Setalvad was arrested by the Gujarat police the next day."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "2022–2025",
+   "text": [
+    "After 2002 she moved to Surat, where her son lived. She died in Ahmedabad on 1 February 2025, aged 86. In a separate trial, a special court in 2016 had convicted 24 people for the killings at Gulberg and acquitted 36."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her case was one of the longest attempts in India to hold those in power to account for communal violence, and it ended with every court finding no case to answer."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records: the High Court and Supreme Court judgments, the special investigation team's report and the amicus curiae's report; newspaper reports of her death."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the state's leaders failed to stop the violence or encouraged it. The courts found no evidence of a conspiracy; she, her supporters and human rights groups did not accept that finding."
+  }
+ ],
+ "related": [
+  "narendra-modi",
+  "atal-bihari-vajpayee"
+ ],
+ "sources": [
+  {
+   "title": "Zakia Jafri and Gujarat Riots SIT (Supreme Court Observer, case page)",
+   "url": "https://www.scobserver.in/cases/protest-petition-against-gujarat-riots-sit-zakia-jafri-state-of-gujarat/"
+  },
+  {
+   "title": "PUCL salutes the fight for justice led by Zakia Jafri (1939–2025) (People's Union for Civil Liberties, February 2025)",
+   "url": "https://pucl.org/?p=1250"
+  },
+  {
+   "title": "Zakia Jafri, who fought legal battle over 2002 Gujarat riots, dies at 86 in Ahmedabad (Free Press Journal, 1 February 2025)",
+   "url": "https://www.freepressjournal.in/india/zakia-jafri-who-fought-legal-battle-over-2002-gujarat-riots-dies-at-86-in-ahmedabad"
+  },
+  {
+   "title": "Zakia Jafri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zakia_Jafri",
+   "unverified": true
+  }
+ ]
+}

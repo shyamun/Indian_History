@@ -1,0 +1,79 @@
+{
+ "id": "virarajendra",
+ "name": "Virarajendra",
+ "names": {
+  "hi": "वीरराजेंद्र",
+  "kn": "ವೀರರಾಜೇಂದ್ರ",
+  "ta": "வீரராஜேந்திரன்",
+  "te": "వీరరాజేంద్రుడు",
+  "ml": "വീരരാജേന്ദ്രൻ"
+ },
+ "tagline": "Chola king who fought the Western Chalukyas, made a Chalukya prince his son-in-law and sent an army against Vijayabahu",
+ "life": "died 1070",
+ "regions": [
+  "south",
+  "deccan",
+  "lanka",
+  "seasia"
+ ],
+ "places": [
+  "gangaikonda",
+  "kalyani"
+ ],
+ "summary": "Virarajendra was a son of the great Chola king Rajendra I and ruled the [[dynasty:cholas|Chola]] empire from about 1063 to 1070, after two of his elder brothers. His short reign was taken up by war with the Western Chalukyas of Kalyani, which he ended by marrying his daughter to the Chalukya prince Vikramaditya. He also fought in Vengi, Sri Lanka and, his records say, Kadaram in Southeast Asia. His death in 1070 opened a crisis that cost the Cholas Sri Lanka.",
+ "story": [
+  {
+   "heading": "A younger son",
+   "when": "before 1063",
+   "text": [
+    "He was a son of [[person:rajendra-i|Rajendra I]] and a younger brother of the kings Rajadhiraja I and Rajendra II. Under them he served as a prince and commander in the long wars with the Western Chalukyas. He came to the throne around 1063."
+   ]
+  },
+  {
+   "heading": "War with the Chalukyas",
+   "when": "1063–1068",
+   "text": [
+    "His inscriptions describe battles against the Chalukya king Someshvara I on the Tungabhadra and at Kudalasangamam. They say that Someshvara once named a day and a place to fight but never came, and that the Chola army ravaged the country instead. In 1068 Someshvara drowned himself in the Tungabhadra, an end that Chalukya records present as a religious act.",
+    "In the east, Virarajendra defeated a Chalukya army near the Krishna river and placed an Eastern Chalukya prince on the throne of Vengi. When Someshvara's sons quarrelled, the younger, [[person:vikramaditya-vi|Vikramaditya VI]], came to him for support. Virarajendra recognised him, married his daughter to him, and backed him against his brother Someshvara II."
+   ]
+  },
+  {
+   "heading": "Across the sea",
+   "when": "1060s–1070",
+   "text": [
+    "Chola rule in northern Sri Lanka was under attack from [[person:vijayabahu-i|Vijayabahu]] of Ruhuna. Virarajendra sent an army, and his inscriptions claim it defeated Vijayabahu and drove him into the hills. One of his records also says he conquered Kadaram and gave it back to its king, who had asked for help; see [[event:chola-raid-on-srivijaya|the Chola raid on Srivijaya]].",
+    "He died early in 1070. His son Adhirajendra ruled only briefly before he was killed, and the throne passed to [[person:kulottunga-i|Kulottunga I]]. In those months [[event:vijayabahu-ends-chola-rule-in-lanka|Chola rule in Sri Lanka ended]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His marriage alliance with Vikramaditya VI shows the Chola–Chalukya wars turning into a struggle fought through family ties as well as battles."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His Tamil inscriptions, with long lists of victories written to praise him, and the records of the Western Chalukyas."
+  },
+  {
+   "label": "debated",
+   "text": "Why Someshvara did not appear at Kudalasangamam, and how far the claims of victory in Sri Lanka and Kadaram can be trusted."
+  }
+ ],
+ "related": [
+  "rajendra-i",
+  "vikramaditya-vi",
+  "kulottunga-i"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (University of Madras, 1955)",
+   "url": "https://archive.org/search?query=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "Virarajendra Chola (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Virarajendra_Chola",
+   "unverified": true
+  }
+ ]
+}

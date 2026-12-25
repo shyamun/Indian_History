@@ -1,0 +1,74 @@
+{
+ "id": "jaisiah",
+ "name": "Jaisiah",
+ "names": {
+  "hi": "जयसिंह (जैसिया)",
+  "kn": "ಜೈಸಿಯಾ",
+  "ta": "ஜெய்சியா",
+  "te": "జైసియా",
+  "ml": "ജൈസിയ"
+ },
+ "tagline": "Son of King Dahir of Sindh, who kept up resistance to the Arabs after his father was killed in 712",
+ "life": "died 720s",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hyderabad_sindh"
+ ],
+ "summary": "Jaisiah was a son of Dahir, the king of Sindh killed by the Arab army of Muhammad bin Qasim in 712. He escaped as the Arabs took the cities of central Sindh and kept up resistance for some years. The Arab historian al-Baladhuri says that he later accepted Islam for a time, then came into conflict with a new Arab governor and was killed. Very little is known about him, and the details are uncertain.",
+ "story": [
+  {
+   "heading": "After his father fell",
+   "when": "712",
+   "text": [
+    "His name appears in Arabic and Persian sources as Jaishiya or Jaisiah; it may stand for the Sanskrit name Jayasimha. When his father [[person:dahir|Dahir]] was killed near Rawar in 712, Jaisiah got away. The sources agree that he escaped as [[person:muhammad-bin-qasim|Muhammad bin Qasim]]'s army took Brahmanabad and the other cities of central Sindh, and that he went on resisting. The Chachnama says he found refuge with neighbouring rulers, but its details are hard to check. Read [[event:arab-conquest-of-sindh|the Arab conquest of Sindh]]."
+   ]
+  },
+  {
+   "heading": "Peace and a last conflict",
+   "when": "c. 717–720s",
+   "text": [
+    "According to al-Baladhuri, the caliph Umar II (717–720) wrote to the princes of Sindh inviting them to accept Islam, and Jaisiah was among those who did, keeping his lands. A few years later a new governor, Junayd ibn Abd al-Rahman, arrived. Al-Baladhuri says that Jaisiah had turned away from the agreement, that Junayd fought him, and that he was captured and killed. A brother of his who set out to complain to the governor of Iraq was killed as well. The story is told only from the Arab side, and what Jaisiah himself intended is not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the last of Dahir's family to hold out against Arab rule in Sindh."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A few lines in al-Baladhuri's ninth-century Arabic history of the conquests, the only early source that follows him after 712."
+  },
+  {
+   "label": "tradition",
+   "text": "The Persian Chachnama of about 1216, which adds stories of his flight and exile."
+  },
+  {
+   "label": "debated",
+   "text": "His Sanskrit name, where he went after 712, and why he was killed. The record is very thin, and this page tells only the little that the sources say."
+  }
+ ],
+ "related": [
+  "dahir",
+  "muhammad-bin-qasim"
+ ],
+ "sources": [
+  {
+   "title": "Al-Baladhuri, The Origins of the Islamic State (Futuh al-Buldan), translated by P. K. Hitti and F. C. Murgotten, Open Library",
+   "url": "https://openlibrary.org/search?q=Origins+of+the+Islamic+State+Baladhuri",
+   "unverified": true
+  },
+  {
+   "title": "The Chachnama, translated by Mirza Kalichbeg Fredunbeg (1900), Open Library",
+   "url": "https://openlibrary.org/search?q=Chachnamah+Kalichbeg",
+   "unverified": true
+  },
+  {
+   "title": "Muhammad ibn al-Qasim (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim",
+   "unverified": true
+  }
+ ]
+}

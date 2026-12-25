@@ -1,0 +1,82 @@
+{
+ "id": "anura-kumara-dissanayake",
+ "name": "Anura Kumara Dissanayake",
+ "names": {
+  "hi": "अनुरा कुमार दिसानायके",
+  "kn": "ಅನುರ ಕುಮಾರ ದಿಸ್ಸನಾಯಕೆ",
+  "ta": "அனுர குமார திசாநாயக்க",
+  "te": "అనుర కుమార దిస్సనాయకే",
+  "ml": "അനുര കുമാര ദിസ്സനായകെ"
+ },
+ "tagline": "Leader of a former rebel party who became president of Sri Lanka in 2024, the first from outside the old political families",
+ "life": "born 1968",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "colombo",
+  "jaffna"
+ ],
+ "summary": "Anura Kumara Dissanayake grew up in a village of the dry zone, joined a Marxist party that had twice risen in arms against the state, and won only three per cent of the vote for president in 2019. After the crisis and protests of 2022 voters turned to him, and in September 2024 he became president. His alliance then won a two-thirds majority in Parliament. A party that once fought against an agreement with India now leads a government that has signed Sri Lanka's first defence pact with India.",
+ "story": [
+  {
+   "heading": "The student radical",
+   "when": "1968–2014",
+   "text": [
+    "He was born on 24 November 1968 in a village in the Matale district, the son of a surveyor's assistant, and went to school at Thambuttegama in the dry north-central plain. In 1987 he joined the student union of the Janatha Vimukthi Peramuna, the JVP, a Marxist party that had led an uprising in 1971. That year it rose in arms again, against the government and against the agreement by which India sent troops to the north and Tamil areas were to get a measure of self-rule. The rising was crushed by 1989 and thousands died on both sides.",
+    "He studied science at the University of Kelaniya and graduated in 1995. As the JVP returned to elections, he rose in its ranks, entered Parliament in 2000 and, when the party joined a coalition government in 2004, became minister of agriculture, lands and irrigation for about a year. In February 2014 the party chose him as its leader."
+   ]
+  },
+  {
+   "heading": "From three per cent to the presidency",
+   "when": "2019–2024",
+   "text": [
+    "In 2019 he helped form the National People's Power, an alliance of the JVP with smaller groups, and won 3.16 per cent in the presidential election. Then came the bankruptcy and the protests of 2022 that drove out [[person:gotabaya-rajapaksa|Gotabaya Rajapaksa]]. Read [[event:sri-lanka-crisis-2022|about Sri Lanka's struggle]]. Dissanayake promised to punish corruption, end the privileges of politicians and keep the deal with the IMF, with changes. In September 2024 he won 42.3 per cent in the first count, ahead of Sajith Premadasa and the sitting president [[person:ranil-wickremesinghe|Ranil Wickremesinghe]]; for the first time a second count of preferences was needed, and he won. In November his alliance took 159 of 225 seats, and for the first time a party from the Sinhala south came first in Tamil Jaffna."
+   ]
+  },
+  {
+   "heading": "Between India and China",
+   "when": "2024–2026",
+   "text": [
+    "His first trip abroad as president was to New Delhi in December 2024, and only then to Beijing. When [[person:narendra-modi|Narendra Modi]] came to Colombo on 5 April 2025, the two governments signed a five-year agreement on defence cooperation, with training of Sri Lankan officers in India, and agreed with the United Arab Emirates to study an energy hub at Trincomalee. Dissanayake said that Sri Lankan territory would not be used by anyone to undermine India's security.",
+    "At the end of November 2025 cyclone Ditwah killed more than 600 people. India sent relief from the day the storm struck, its army engineers flew in a steel bridge for Kilinochchi in the north, and in December [[person:s-jaishankar|S. Jaishankar]] announced a package of 450 million dollars for rebuilding. Under his government the police arrested or questioned leaders of the old parties, among them a son of Mahinda Rajapaksa and Wickremesinghe himself; his supporters call this the end of impunity, his opponents call it revenge."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is the first Sri Lankan president from outside the families and parties that had ruled since independence, and a sign of how far the crisis of 2022 changed the island's politics."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Election Commission results, his official biography, the joint statements of India and Sri Lanka, and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "How far his party has left behind its violent past and its old opposition to self-rule for the Tamil areas, and whether the cases against the old leaders are justice or revenge."
+  }
+ ],
+ "related": [
+  "gotabaya-rajapaksa",
+  "ranil-wickremesinghe",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "Anura Kumara Dissanayake, President of Sri Lanka (Permanent Mission of Sri Lanka to the United Nations)",
+   "url": "https://www.un.int/srilanka/news/anura-kumara-dissanayake-president-democratic-socialist-republic-sri-lanka"
+  },
+  {
+   "title": "Who is Anura Kumara Dissanayake, Sri Lanka's new Marxist president? (AP, via ABC News, 23 September 2024)",
+   "url": "https://abcnews.go.com/International/wireStory/anura-kumara-dissanayake-sri-lankas-new-marxist-president-113922204"
+  },
+  {
+   "title": "India's Modi clinches defence, energy deals in Sri Lanka (Dawn, 5 April 2025)",
+   "url": "https://www.dawn.com/news/1902258"
+  },
+  {
+   "title": "India announces USD 450 million package for cyclone-hit Lanka (The Tribune, 23 December 2025)",
+   "url": "https://www.tribuneindia.com/news/india/india-announces-usd-450-million-package-as-pm-modis-special-envoy-meets-cyclone-hit-lankas-top-leaders/"
+  }
+ ]
+}

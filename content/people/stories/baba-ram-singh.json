@@ -1,0 +1,86 @@
+{
+ "id": "baba-ram-singh",
+ "name": "Baba Ram Singh",
+ "names": {
+  "hi": "बाबा राम सिंह",
+  "kn": "ಬಾಬಾ ರಾಮ್ ಸಿಂಗ್",
+  "ta": "பாபா ராம் சிங்",
+  "te": "బాబా రామ్ సింగ్",
+  "ml": "ബാബാ രാം സിംഗ്"
+ },
+ "tagline": "Founder of the Namdhari (Kuka) Sikhs, who preached a boycott of British institutions and died in exile in Burma",
+ "life": "1816–1885",
+ "regions": [
+  "northwest",
+  "seasia"
+ ],
+ "places": [
+  "malerkotla",
+  "yangon"
+ ],
+ "summary": "Ram Singh, a former soldier of the Sikh kingdom, founded the Namdhari movement at Bhaini Sahib near Ludhiana in 1857. He called on Sikhs to live simply, to give up caste distinctions and costly weddings, and to stay away from British courts, schools, post and cloth. After a band of his followers attacked Malerkotla in 1872 and dozens of them were executed without trial, the British deported him to Burma, where he died. Namdharis honour him as their Satguru.",
+ "story": [
+  {
+   "heading": "Soldier and seeker",
+   "when": "1816–1857",
+   "text": [
+    "He was born in 1816 in the village of Bhaini in Ludhiana district. He served as a soldier in the army of the Sikh kingdom founded by [[person:ranjit-singh|Ranjit Singh]], and became a follower of Balak Singh of Hazro, a teacher who preached a return to simple devotion. After the British annexed Punjab in 1849 he went home to Bhaini."
+   ]
+  },
+  {
+   "heading": "The Namdhari movement",
+   "when": "1857–1871",
+   "text": [
+    "In April 1857, at Bhaini Sahib, he founded the Namdhari ('bearers of the Name') movement. His followers wore white, chanted the name of God and were known as Kukas, from the cries (kuk) they gave in their prayers. He taught them to marry simply and without dowry, to give up caste distinctions, and to refuse British courts, schools, the post office and foreign cloth. He also preached the protection of cows. His following grew fast across central Punjab, and the British began to watch it closely.",
+    "In 1871 some Kukas killed butchers at Amritsar and Raikot, and the British hanged those convicted. Ram Singh said he had not ordered these acts."
+   ]
+  },
+  {
+   "heading": "Malerkotla and exile",
+   "when": "1872–1885",
+   "text": [
+    "On 15 January 1872 a band of about two hundred Kukas, after raiding the fort at Malaudh for arms, attacked the town of Malerkotla and were beaten off. Two days later the deputy commissioner of Ludhiana, John Lambert Cowan, had 49 of the captives blown away from cannon without trial, and 16 more were executed the next day. The British government later dismissed Cowan, and the killings were questioned in the British Parliament.",
+    "Although he had not taken part, Ram Singh was arrested and deported, first to Rangoon and later to Mergui on the Burmese coast. Records say he died there in 1885. Many Namdharis believe that he did not die and will return."
+   ]
+  }
+ ],
+ "legacy": [
+  "His call to boycott British institutions is often seen as an early form of the non-cooperation that [[person:mahatma-gandhi|Gandhi]] later led. The Namdhari community, with its centre at Bhaini Sahib, remembers the executed men every January at Malerkotla."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British government reports and correspondence, parliamentary questions of 1872 and newspaper reports describe the movement and the Malerkotla executions."
+  },
+  {
+   "label": "tradition",
+   "text": "Namdhari histories and hymns preserve the community's own account of his life, and its belief that he did not die in Burma."
+  }
+ ],
+ "related": [
+  "ranjit-singh",
+  "maharaja-duleep-singh",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Namdhari Shaheedi Diwas: 66 Kukas executed by cannon (The Tribune)",
+   "url": "https://www.tribuneindia.com/news/anniversary/namdhari-shaheedi-diwas-66-kukas-executed-by-cannon"
+  },
+  {
+   "title": "India's Kuka Revolt Ends in Death (History Today)",
+   "url": "https://www.historytoday.com/archive/months-past/indias-kuka-revolt-ends-death",
+   "unverified": true
+  },
+  {
+   "title": "House of Commons debate, 29 February 1872 (Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1872/feb/29/question-2",
+   "unverified": true
+  },
+  {
+   "title": "Ram Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ram_Singh_Kuka",
+   "unverified": true
+  }
+ ]
+}

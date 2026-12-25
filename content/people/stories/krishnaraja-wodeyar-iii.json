@@ -1,0 +1,80 @@
+{
+ "id": "krishnaraja-wodeyar-iii",
+ "name": "Krishnaraja Wodeyar III",
+ "names": {
+  "hi": "कृष्णराज वोडेयार तृतीय",
+  "kn": "ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್ III",
+  "ta": "மூன்றாம் கிருஷ்ணராஜ உடையார்",
+  "te": "మూడవ కృష్ణరాజ ఒడెయార్",
+  "ml": "മൂന്നാം കൃഷ്ണരാജ ഒഡയാർ"
+ },
+ "tagline": "Boy king put back on the throne of Mysore by the British in 1799, who lost his government to them in 1831 and turned to books, music and art",
+ "life": "1794–1868",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "srirangapatna"
+ ],
+ "summary": "Krishnaraja Wodeyar III was five years old when the East India Company, having defeated [[person:tipu-sultan|Tipu Sultan]], placed him on the throne of a smaller Mysore. He ruled for himself from 1810, but in 1831, after a peasant revolt, the British took over the government and kept it for fifty years. Without power, he became a writer and a patron of Kannada books, painting, music and games, and he kept the old court alive for the heirs who would rule again.",
+ "story": [
+  {
+   "heading": "Put on the throne",
+   "when": "1794–1810",
+   "text": [
+    "He was born at Srirangapatna in July 1794, into the Wodeyar family that Hyder Ali and Tipu had kept in the palace without power. After the [[event:fall-of-srirangapatna|fall of Srirangapatna]] in May 1799, Governor-General [[person:richard-wellesley|Richard Wellesley]] did not annex the whole kingdom. On 30 June 1799 the boy was installed at Mysore, under the care of his grandmother, Maharani Lakshmi Devi. The state signed a subsidiary alliance: the Company ran its defence and foreign affairs and kept a Resident at court. [[person:purnaiah|Purnaiah]], Tipu's old minister, governed as diwan."
+   ]
+  },
+  {
+   "heading": "Rule and its loss",
+   "when": "1810–1831",
+   "text": [
+    "In 1810, at sixteen, he took the government into his own hands, and Purnaiah retired. Over the next twenty years the treasury ran down; the British blamed his spending and the farming out of revenue to contractors. In 1830–31 peasants in the Nagar country, in the northwest of the state, rose against heavy demands. Governor-General Lord William Bentinck used the revolt to take over the administration in 1831. A British commissioner ran Mysore from then on, from 1834 to 1861 Mark Cubbon."
+   ]
+  },
+  {
+   "heading": "A king of books and games",
+   "when": "1831–1868",
+   "text": [
+    "He kept his title, his palace and the Dasara, and for the rest of his life asked for his government back. Meanwhile his court became a centre of learning. More than fifty works are credited to him, among them the Sritattvanidhi, a large illustrated collection on gods, stars, music and games. He played the veena, supported Yakshagana and musicians, and his painters' workshop shaped what is now called the Mysore style of painting. He was also a great player and collector of board games and of ganjifa cards.",
+    "In 1865 he adopted a young boy of the family, Chamarajendra, and the British accepted him as heir in 1867. Krishnaraja died at Mysore in March 1868. In 1881 the British gave the government back to his adopted son."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Sritattvanidhi and the paintings and books of his court are a large part of what survives of Mysore's old court culture."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company and Residency records, the reports on the revolt of 1830–31, and his own illustrated books and the paintings of his court, many of which survive."
+  },
+  {
+   "label": "debated",
+   "text": "How far the revolt and the debts were his fault, and how far the British exaggerated them to justify taking over."
+  }
+ ],
+ "related": [
+  "purnaiah",
+  "tipu-sultan",
+  "krishnaraja-wodeyar-iv"
+ ],
+ "sources": [
+  {
+   "title": "Krishnaraja Wadiyar III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Krishnaraja_Wadiyar_III",
+   "unverified": true
+  },
+  {
+   "title": "Aya Ikegame, Princely India Re-imagined: A Historical Anthropology of Mysore from 1799 to the Present (Routledge, 2013)",
+   "url": "https://openlibrary.org/search?q=Princely+India+Re-imagined+Ikegame",
+   "unverified": true
+  },
+  {
+   "title": "Janaki Nair, Mysore Modern: Rethinking the Region under Princely Rule (University of Minnesota Press, 2011)",
+   "url": "https://openlibrary.org/search?q=Mysore+Modern+Nair",
+   "unverified": true
+  }
+ ]
+}

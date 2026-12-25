@@ -1,0 +1,85 @@
+{
+ "id": "panini",
+ "name": "Panini",
+ "names": {
+  "hi": "पाणिनि",
+  "kn": "ಪಾಣಿನಿ",
+  "ta": "பாணினி",
+  "te": "పాణిని",
+  "ml": "പാണിനി"
+ },
+ "tagline": "Grammarian from Gandhara whose Ashtadhyayi set out the rules of Sanskrit in about four thousand short sutras",
+ "life": "c. 5th–4th century BCE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "taxila",
+  "peshawar"
+ ],
+ "summary": "Panini wrote the Ashtadhyayi, 'the eight chapters', a grammar of Sanskrit in nearly four thousand short rules. It describes the language so completely and so economically that it became the standard for all later Sanskrit, and it is still studied in India and by linguists around the world. He came from Gandhara in the northwest. Almost nothing else is known about his life, and even his century is debated.",
+ "story": [
+  {
+   "heading": "A man from Shalatura",
+   "when": "c. 5th–4th century BCE",
+   "text": [
+    "Later tradition calls him Shalaturiya, 'the man from Shalatura', a village near the meeting of the Kabul and Indus rivers, in Gandhara. The Chinese pilgrim Xuanzang, who passed that way in the 7th century CE, was told it was his birthplace and saw a statue of him there. Tradition also names his mother as Dakshi.",
+    "His grammar fits this setting: it mentions many places, peoples and rivers of the northwest, as well as the realms of the Ganga plain. Because it does not clearly mention the Mauryas, and because it was known to later commentators, most scholars place him in the 5th or 4th century BCE, perhaps while Gandhara was still under Persian rule. Read [[event:persian-rule-in-indus-lands|the story of Persian rule in the Indus lands]]."
+   ]
+  },
+  {
+   "heading": "The grammar",
+   "when": "c. 5th–4th century BCE",
+   "text": [
+    "The Ashtadhyayi was composed to be learned by heart. It opens with fourteen short lists of the sounds of Sanskrit, arranged so that a whole group of sounds can be named by a short code word. Then come the rules, very short and ordered so that each builds on those before it. With the help of a list of verb roots, the rules show how every correct word and sentence can be formed. Panini covers both the everyday Sanskrit of his time and the older language of the Vedas, and he names about ten earlier grammarians whose views he records.",
+    "The grammar also gives a picture of its world. It names janapadas, coins, crafts and trades, and historians use it alongside Buddhist and Jain texts to describe [[event:mahajanapadas|the age of the sixteen realms]]."
+   ]
+  },
+  {
+   "heading": "Commentators and legends",
+   "when": "after Panini",
+   "text": [
+    "Katyayana wrote short notes on Panini's rules, and in the 2nd century BCE [[person:patanjali|Patanjali]] wrote the Mahabhashya, the 'great commentary', on both. Panini, Katyayana and Patanjali came to be called the three sages of grammar.",
+    "Later stories turned Panini into a legend. A tale in the Kathasaritsagara says he was a dull pupil until the god Shiva taught him, and a verse in the Panchatantra says that a lion killed him. These are stories, not history."
+   ]
+  }
+ ],
+ "legacy": [
+  "His grammar fixed the form of classical Sanskrit for more than two thousand years. Modern linguists, from European scholars of the 19th century to the American Leonard Bloomfield, have studied his method and admired it as one of the most complete descriptions of any language."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Ashtadhyayi itself, together with the commentaries of Katyayana and Patanjali, which show it was already a classic by the 2nd century BCE."
+  },
+  {
+   "label": "tradition",
+   "text": "His birthplace, his mother's name and the stories of his life and death come from much later sources, including Xuanzang's travel account and collections of tales."
+  },
+  {
+   "label": "debated",
+   "text": "His date, which scholars place anywhere from the 6th to the 4th century BCE, and whether he composed the grammar orally or with the help of writing."
+  }
+ ],
+ "related": [
+  "patanjali",
+  "darius-i"
+ ],
+ "sources": [
+  {
+   "title": "Panini (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/P%C4%81%E1%B9%87ini",
+   "unverified": true
+  },
+  {
+   "title": "George Cardona, Pāṇini: A Survey of Research (Mouton, 1976)",
+   "url": "https://openlibrary.org/search?q=Panini+A+Survey+of+Research+Cardona",
+   "unverified": true
+  },
+  {
+   "title": "V. S. Agrawala, India as Known to Pāṇini (University of Lucknow, 1953)",
+   "url": "https://openlibrary.org/search?q=India+as+Known+to+Panini+Agrawala",
+   "unverified": true
+  }
+ ]
+}

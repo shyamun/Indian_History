@@ -1,0 +1,78 @@
+{
+ "id": "pir-pagaro",
+ "name": "Pir Pagaro Sibghatullah Shah II",
+ "names": {
+  "hi": "पीर पगारो सिबग़तुल्ला शाह द्वितीय",
+  "kn": "ಪೀರ್ ಪಗಾರೋ ಸಿಬ್ಘತುಲ್ಲಾ ಷಾ II",
+  "ta": "பீர் பகாரோ சிப்கத்துல்லா ஷா II",
+  "te": "పీర్ పగారో సిబ్ఘతుల్లా షా II",
+  "ml": "പീർ പഗാരോ സിബ്ഗത്തുള്ള ഷാ രണ്ടാമൻ"
+ },
+ "tagline": "Hereditary Sufi leader of the Hurs of Sindh, whose followers rose against British rule and who was hanged by a military court in 1943",
+ "life": "1909–1943",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hyderabad_sindh"
+ ],
+ "summary": "Sibghatullah Shah Rashdi II was the Pir Pagaro, the hereditary spiritual leader of the Hurs, devoted followers in central and lower Sindh. He became Pir as a boy and grew into an open opponent of British rule, and was jailed for long periods from 1930. In 1942 his followers rose in revolt, and the British blamed him for it. A military court sentenced him to death, and he was hanged in Hyderabad jail on 20 March 1943.",
+ "story": [
+  {
+   "heading": "The young Pir",
+   "when": "1909–1941",
+   "text": [
+    "The Pir Pagaro is the head of a Sufi family of Sindh whose followers, the Hurs, had clashed with British rule since the nineteenth century. Sibghatullah Shah became Pir in 1922, at about twelve, according to Pakistani accounts.",
+    "The British jailed him in 1930, and for some years he was held in jails far from Sindh. After his release he went back to organising his followers. Accounts say he was arrested again in the early 1940s and held in jails in central India. His slogan, reports say, was 'Watan ya kafan, azadi ya maut': homeland or shroud, freedom or death."
+   ]
+  },
+  {
+   "heading": "Revolt and martial law",
+   "when": "1942–1943",
+   "text": [
+    "In the early 1940s the Hurs rose in revolt, attacking police posts, railways, officials and canals. In May 1942 they derailed the Lahore Mail and attacked its passengers. In June 1942, as the [[event:quit-india|Quit India]] movement was about to begin elsewhere, the government declared martial law in parts of Sindh, used troops and aircraft against the Hurs, and held thousands of them, women and children too, in camps.",
+    "In January 1943 the Pir was brought back to Sindh and put in Hyderabad jail. A military court tried him on a charge of treason, reports say, and sentenced him to death. He was hanged on 20 March 1943, and the authorities kept his place of burial secret. In the same months, under the same martial law, the student [[person:hemu-kalani|Hemu Kalani]] of Sukkur was also hanged."
+   ]
+  },
+  {
+   "heading": "After him",
+   "when": "1943–1952",
+   "text": [
+    "Arrests and confiscations against the Hurs went on for some years after his death. His young sons were taken to England. They were brought to Pakistan at the end of 1951, and the elder became Pir Pagaro in 1952."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Pakistan, and especially in Sindh, he is honoured as a martyr of the struggle against British rule and is called Soreh Badshah, often rendered 'the brave' or 'victorious king'."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records of the martial law in Sindh in 1942–43, the trial and the date of his execution, and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "Sources disagree on when he was released from his first long imprisonment (1936 or 1938) and on when and where he was arrested again. How the revolt should be judged is also debated: British officials treated it as crime and banditry and passed special laws against the Hurs, while Sindhi writers see it as a rising against colonial rule. Sindhi nationalist writers also say he never backed the Muslim League."
+  }
+ ],
+ "related": [
+  "hemu-kalani",
+  "allah-bux-soomro",
+  "mir-sher-muhammad-talpur"
+ ],
+ "sources": [
+  {
+   "title": "Pir Sibghatullah Shah Rashdi, Soreh Badshah (Dawn, Karachi)",
+   "url": "https://www.dawn.com/news/1179149"
+  },
+  {
+   "title": "A victorious king vs his empire (Daily Times, Lahore)",
+   "url": "https://dailytimes.com.pk/737886/a-victorious-king-vs-his-empire"
+  },
+  {
+   "title": "Pir of Pagaro VI (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pir_of_Pagaro_VI",
+   "unverified": true
+  }
+ ]
+}

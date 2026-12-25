@@ -1,0 +1,75 @@
+{
+ "id": "gundadhur",
+ "name": "Gundadhur",
+ "names": {
+  "hi": "गुंडाधुर",
+  "kn": "ಗುಂಡಾಧುರ್",
+  "ta": "குண்டாதூர்",
+  "te": "గుండాధూర్",
+  "ml": "ഗുണ്ടാധൂർ"
+ },
+ "tagline": "Dhurwa man of Netanar who led the Bhumkal, the 'earthquake' rising of Bastar in 1910, and was never caught",
+ "life": "active 1910",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jagdalpur"
+ ],
+ "summary": "Gundadhur (Gunda Dhur) was a Dhurwa man of the village of Netanar in Bastar, a princely state in today's Chhattisgarh. In February 1910 he became the best-known leader of the Bhumkal, a rising of Bastar's Adivasi peoples against forest reservation, forced labour and the officials who ran the state. British troops crushed it within a few months, but Gundadhur slipped away and was never found. Almost nothing is known of his life before or after 1910.",
+ "story": [
+  {
+   "heading": "Why Bastar rose",
+   "when": "1905–1910",
+   "text": [
+    "Bastar had its own raja, but in these years the state was run by officials under British control. From 1905 they planned to reserve about two-thirds of its forests, which would have barred shifting cultivation, hunting and gathering there. Forced labour was demanded, rents rose, country liquor was banned and contractors were let into the forests to cut timber for railway sleepers. A famine in 1907–08 made things worse. The Dhurwa villages, where reservation began, were among the hardest hit."
+   ]
+  },
+  {
+   "heading": "The Bhumkal",
+   "when": "1910",
+   "text": [
+    "Messengers carried bundles of mango twigs, a lump of earth, chillies and arrows from village to village as the call to rise. The rising broke out on 2 February 1910. Rebels looted the market at Pushpal and shared out the grain, then attacked the houses of officials and moneylenders, police posts and mission schools, and closed in on the capital, Jagdalpur. Reports say the revolt spread to 46 of Bastar's 84 parganas, its districts.",
+    "British troops came in. Accounts say they won over one rebel leader, Sonu Manjhi, and with his help surrounded the rebel camp; many rebels were killed in the last stand at the village of Alnar. Villages were punished and many people fled to the forest. In three or four months the rising was over. Gundadhur escaped by night and was never caught. Afterwards the government cut the area of forest to be reserved to about half of what it had planned."
+   ]
+  }
+ ],
+ "legacy": [
+  "Bastar's songs still tell of Gundadhur, and the Chhattisgarh government gives a state sports award in his name. The Bhumkal is part of the background to later conflicts over Bastar's forests, including the [[event:naxalite-insurgency|Naxalite insurgency]]. Read on in [[dynasty:adivasi-risings|the Adivasi risings]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British official reports on the rising and on the forest policy of Bastar. They tell us about the revolt, but very little about Gundadhur himself."
+  },
+  {
+   "label": "tradition",
+   "text": "Almost everything else about him, including his escape and later fate, comes from Bastar's songs and stories."
+  },
+  {
+   "label": "debated",
+   "text": "Who planned the rising: British officials blamed members of the raja's own family, while later historians stress the anger of the villages. Some writers call it a rising of the Gonds, others stress that many peoples of Bastar took part."
+  }
+ ],
+ "related": [
+  "veer-narayan-singh",
+  "birsa-munda",
+  "tantia-bhil"
+ ],
+ "sources": [
+  {
+   "title": "Bastar's Bhumkaal Rebellion and its Forgotten Legacy (Live History India)",
+   "url": "https://livehistoryindia.com/story/eras/bhumkaal-rebellion"
+  },
+  {
+   "title": "Nandini Sundar, Subalterns and Sovereigns: An Anthropological History of Bastar, 1854–1996 (Oxford University Press, 1997)",
+   "url": "https://openlibrary.org/search?q=Subalterns+and+Sovereigns+Nandini+Sundar",
+   "unverified": true
+  },
+  {
+   "title": "Bastar rebellion (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bastar_rebellion",
+   "unverified": true
+  }
+ ]
+}

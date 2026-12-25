@@ -1,0 +1,82 @@
+{
+ "id": "hosh-muhammad-sheedi",
+ "name": "Hosh Muhammad Sheedi",
+ "names": {
+  "hi": "होश मुहम्मद शीदी",
+  "kn": "ಹೋಶ್ ಮುಹಮ್ಮದ್ ಶೀದಿ",
+  "ta": "ஹோஷ் முகம்மது ஷீதி",
+  "te": "హోష్ ముహమ్మద్ షీదీ",
+  "ml": "ഹോഷ് മുഹമ്മദ് ഷീദി"
+ },
+ "tagline": "Commander of African descent in the Talpur Mirs' army, killed fighting the British at Dubba in 1843",
+ "life": "died 1843",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "hyderabad_sindh"
+ ],
+ "summary": "Hosh Muhammad Sheedi, remembered in Sindh as Hoshu Sheedi, was a commander in the army of the Talpur Mirs. He came from the Sheedi community, people of African descent in Sindh. He was killed at the battle of Dubba near Hyderabad in March 1843, when the East India Company completed its conquest of Sindh. Little about him was written down at the time, and most of what is told about him comes from later memory.",
+ "story": [
+  {
+   "heading": "In the Mirs' service",
+   "when": "before 1843",
+   "text": [
+    "Very little is known of his life. The scholar Feroz Ahmed, writing about the Sheedis of Pakistan, suggested that his father served Mir Fateh Ali Khan Talpur and that Hoshu was born and raised in the Mirs' household. He is said to have been close to Sobdar Khan, a son of Mir Fateh Ali Khan.",
+    "A British history of the conquest, written in the 1850s by Sir Charles Napier's brother William, says that he urged the Mirs to go to war and largely directed their army at Miani. This cannot be checked against other records."
+   ]
+  },
+  {
+   "heading": "Dubba",
+   "when": "1843",
+   "text": [
+    "In February 1843 [[person:sir-charles-napier|Sir Charles Napier]] defeated the Mirs' army at Miani, and the senior Mirs of Hyderabad surrendered. [[person:mir-sher-muhammad-talpur|Mir Sher Muhammad Talpur]] of Mirpur Khas fought on, and Hoshu is said to have joined him. On 24 March 1843 Napier defeated Sher Muhammad at Dubba, close to Hyderabad. Hoshu was killed in the battle; the Napiers' account says that he and his men died sword in hand without a step back. Soon afterwards [[event:conquest-of-sindh|Sindh was annexed]]."
+   ]
+  },
+  {
+   "heading": "Memory",
+   "when": "after 1843",
+   "text": [
+    "Sindhi tradition credits him with a rallying cry, often given as 'Marvesoon, marvesoon, par Sindh na desoon': we will die, but we will not give up Sindh. The words come to us through later memory, not through records made at the time.",
+    "His grave is at Goth Siyal near Hyderabad, across the field from the British monument to their own dead, and the Sindh government has worked on its upkeep. Politicians in Pakistan still quote his cry, and his story is told with pride by Sindhis of different faiths."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Sindh he is a symbol of resistance to the Company's conquest, and his story is part of the longer history of people of African descent in South Asia."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "His battle cry and most stories about him come from Sindhi memory, written down long afterwards."
+  },
+  {
+   "label": "evidence",
+   "text": "The battle of Dubba is well recorded; British accounts by the Napiers mention him briefly."
+  },
+  {
+   "label": "debated",
+   "text": "His exact rank and role in the Mirs' army, and whether he directed the fighting at Miani, as one British account claims."
+  }
+ ],
+ "related": [
+  "mir-sher-muhammad-talpur",
+  "sir-charles-napier",
+  "james-outram"
+ ],
+ "sources": [
+  {
+   "title": "How a Siddi nearly stopped the British in their tracks in 1843 on a Sindhi battlefield (Down To Earth, 2025)",
+   "url": "https://www.downtoearth.org.in/africa/independence-day-2025-how-a-siddi-nearly-stopped-the-british-in-their-tracks-in-1843-on-a-sindhi-battlefield"
+  },
+  {
+   "title": "Ashes to ashes, dust to dust (Dawn, 10 July 2016)",
+   "url": "https://www.dawn.com/news/1269825"
+  },
+  {
+   "title": "Aftab Nabi, The Battle of Miani and the Conquest of Sindh (2018)",
+   "url": "https://openlibrary.org/search?q=Battle+of+Miani+Conquest+of+Sindh+Nabi",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "farrukhi-sistani",
+ "name": "Farrukhi Sistani",
+ "names": {
+  "hi": "फ़र्रुख़ी सीस्तानी",
+  "kn": "ಫರ್ರುಖಿ ಸಿಸ್ತಾನಿ",
+  "ta": "ஃபர்ருகி சிஸ்தானி",
+  "te": "ఫర్రుఖీ సిస్తానీ",
+  "ml": "ഫർറുഖി സിസ്താനി"
+ },
+ "tagline": "Persian court poet of Mahmud of Ghazni, whose poem on the Somnath raid is its earliest literary account",
+ "life": "died c. 1037",
+ "regions": [
+  "iran",
+  "northwest",
+  "west"
+ ],
+ "places": [
+  "ghazni",
+  "somnath"
+ ],
+ "summary": "Farrukhi of Sistan was one of the best-known Persian poets at the court of Ghazni. He praised Sultan Mahmud and his sons in long poems called qasidas, written for festivals, hunts and victories. His poem on the raid on Somnath in 1025–26 is the earliest literary account of it. It celebrated the raid and gave the temple's name a false Arabian origin that later writers repeated.",
+ "story": [
+  {
+   "heading": "From Sistan to Chaghaniyan",
+   "when": "before c. 1017",
+   "text": [
+    "Farrukhi's full name was Abu'l-Hasan Ali, son of Julugh. Reference works say his father was a military slave in the service of the ruler of Sistan, in what is now the border land of Iran and Afghanistan. His date of birth is not known.",
+    "As a young man he served a local landowner, and left when he was refused a higher wage. He then found a patron at the court of Chaghaniyan, north of the Oxus river. A famous story, told more than a century later by the writer Nizami Aruzi, says that he won the amir's favour with two poems, one of them describing the branding of young horses. The story is told as an example of how a poet made his name, and its details cannot be checked."
+   ]
+  },
+  {
+   "heading": "Poet of Ghazni",
+   "when": "c. 1017–1030",
+   "text": [
+    "Before about 1017 he moved to Ghazni and entered the service of [[person:mahmud-of-ghazni|Mahmud]]. He wrote for the sultan, for his brothers and his sons Muhammad and Masud, and for leading ministers. His poems described feasts, hunts and campaigns, and they were meant to be recited aloud at court. Later critics praised their clear and easy style.",
+    "Many of his war poems concern Mahmud's raids into India. The most celebrated is his poem on [[event:sack-of-somnath|the raid on Somnath]]. Farrukhi seems to have gone on the expedition himself. He explained the name 'Somnat' as su-manat, linking the image to Manat, a goddess worshipped in Arabia before Islam. Historians think this is almost certainly wrong, but it let the poem present the raid as completing the Prophet's destruction of the idols of Arabia. His fellow courtier [[person:al-biruni|Al-Biruni]] gave a soberer prose account a few years later."
+   ]
+  },
+  {
+   "heading": "After Mahmud",
+   "when": "1030–c. 1037",
+   "text": [
+    "When Mahmud died in 1030, Farrukhi wrote a well-known elegy for him. He first served the new ruler Muhammad, and moved to Masud when Masud took the throne from his brother. He died during Masud's reign. The year usually given, about 1037, rests on a late source, and a poem by a contemporary says he died young. About nine thousand couplets of his poetry survive."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Somnath poem shaped how the raid was remembered at Ghazni and in later Persian writing, including the false link between Somnath and Manat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own collected poems (divan), which survive only in manuscripts copied centuries later, and mention of him by later Persian writers."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of how he won fame at Chaghaniyan comes from Nizami Aruzi's book of anecdotes, written more than a century after his death."
+  },
+  {
+   "label": "debated",
+   "text": "His year of birth and death; the date of about 1037 rests on a nineteenth-century source."
+  }
+ ],
+ "related": [
+  "mahmud-of-ghazni",
+  "al-biruni",
+  "al-utbi"
+ ],
+ "sources": [
+  {
+   "title": "Farrokhi Sistani (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/?p=9335"
+  },
+  {
+   "title": "Romila Thapar, Somanatha: The Many Voices of a History (Penguin, 2004)",
+   "url": "https://openlibrary.org/search?q=Somanatha+Many+Voices+of+a+History+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Farrukhi Sistani (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Farrukhi_Sistani",
+   "unverified": true
+  }
+ ]
+}

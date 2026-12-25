@@ -1,0 +1,72 @@
+{
+ "id": "hakim-khan-sur",
+ "name": "Hakim Khan Sur",
+ "names": {
+  "hi": "हकीम ख़ान सूर",
+  "kn": "ಹಕೀಮ್ ಖಾನ್ ಸೂರ್",
+  "ta": "ஹக்கீம் கான் சூர்",
+  "te": "హకీమ్ ఖాన్ సూర్",
+  "ml": "ഹക്കീം ഖാൻ സൂർ"
+ },
+ "tagline": "Afghan commander of the Sur family who led the charge for Rana Pratap at Haldighati",
+ "life": "died 1576",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "haldighati"
+ ],
+ "summary": "Hakim Khan Sur was an Afghan of the Sur family, the house of Sher Shah, who fought for Rana Pratap of Mewar against the Mughals. At the battle of Haldighati in June 1576 he led part of the first charge of Pratap's army. Later histories and Mewar's memory say that he was killed in the battle. Very little else is known about his life.",
+ "story": [
+  {
+   "heading": "An Afghan with Mewar",
+   "when": "before 1576",
+   "text": [
+    "The Sur family had ruled north India under [[person:sher-shah-suri|Sher Shah]] and his successors until the Mughals returned in 1555 and defeated their last champion, Hemu, at the [[event:second-battle-of-panipat|second battle of Panipat]] in 1556. Hakim Khan belonged to this family. How he came to serve [[person:rana-pratap|Rana Pratap]] is not recorded, but he joined a ruler who was still refusing to accept the overlordship of Akbar."
+   ]
+  },
+  {
+   "heading": "Haldighati",
+   "when": "June 1576",
+   "text": [
+    "When the Mughal army under [[person:man-singh|Man Singh]] marched against Mewar, Hakim Khan was among the commanders of Pratap's army. At the [[event:battle-of-haldighati|battle of Haldighati]] Pratap's forces opened with a fierce charge, and Hakim Khan led part of the attack. The first Mughal lines gave way before the Mughal reserves steadied the army.",
+    "Later histories of Mewar say that Hakim Khan was killed in the fighting. A grave honoured as his stands near the battlefield, and he is remembered there each year. His presence on Pratap's side, like that of Rajputs on the Mughal side, shows that the battle was a political contest, not a simple struggle between religions."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured in Mewar as one of the heroes of Haldighati, an Afghan who gave his life for a Rajput ruler."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Accounts of the battle place him on Pratap's side leading part of the first charge; modern historians of Mewar and Rajasthan accept this."
+  },
+  {
+   "label": "tradition",
+   "text": "The record is very thin. Details of his ancestry, his death in battle and the place of his grave come mainly from later Mewar histories and local memory."
+  }
+ ],
+ "related": [
+  "rana-pratap",
+  "man-singh",
+  "sher-shah-suri"
+ ],
+ "sources": [
+  {
+   "title": "Gopinath Sharma, Mewar and the Mughal Emperors (1954)",
+   "url": "https://openlibrary.org/search?q=Mewar+and+the+Mughal+Emperors",
+   "unverified": true
+  },
+  {
+   "title": "Rima Hooja, A History of Rajasthan (Rupa, 2006)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Rajasthan+Hooja",
+   "unverified": true
+  },
+  {
+   "title": "Hakim Khan Suri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hakim_Khan_Suri",
+   "unverified": true
+  }
+ ]
+}

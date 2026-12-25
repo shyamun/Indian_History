@@ -1,0 +1,87 @@
+{
+ "id": "mahmud-gawan",
+ "name": "Mahmud Gawan",
+ "names": {
+  "hi": "महमूद गवाँ",
+  "kn": "ಮಹಮೂದ್ ಗವಾನ್",
+  "ta": "மஹ்மூத் கவான்",
+  "te": "మహమూద్ గవాన్",
+  "ml": "മഹ്മൂദ് ഗാവാൻ"
+ },
+ "tagline": "Merchant from Gilan in Iran who became chief minister of the Bahmani Sultanate, took Goa, built the great college at Bidar and was executed on a forged letter",
+ "life": "1411–1481",
+ "regions": [
+  "deccan",
+  "iran"
+ ],
+ "places": [
+  "bidar",
+  "goa",
+  "gulbarga"
+ ],
+ "summary": "Mahmud Gawan was a merchant and scholar from Gilan in northern Iran who came to the Deccan in 1453 and rose to run the Bahmani Sultanate for some fifteen years. Under him the kingdom reached its widest extent, from Goa to the Telugu coast, and he reorganised its provinces. His college at Bidar, finished in 1472, still stands in part. In 1481 rival nobles forged a letter to accuse him of treason, and the sultan had him killed.",
+ "story": [
+  {
+   "heading": "The merchant",
+   "when": "1411–1466",
+   "text": [
+    "He was born in 1411 in Gilan, in a family of officials, and travelled widely as a merchant, through western Asia and Egypt. In 1453 he landed at Dabhol on the Konkan coast and went on to Bidar, the capital of the [[dynasty:deccan-sultans|Bahmani sultans]]. Persian was the language of their court, and men of learning from Iran were welcome there.",
+    "Sultan Ahmad Shah II made him a noble, and Humayun Shah made him chief minister. When Humayun died, leaving a boy king, Gawan governed with the queen mother and another noble. From 1466 he was the real head of government, with the title Malik-ut-Tujjar, 'prince of merchants'."
+   ]
+  },
+  {
+   "heading": "The minister",
+   "when": "1466–1481",
+   "text": [
+    "He fought on every frontier. He turned back an invasion by the Gajapati king [[person:kapilendra|Kapilendra]] of Odisha, made peace with Malwa, took the Konkan and captured Goa in 1472. Records say he used gunpowder mines to take the fort of Belgaum. Read [[event:bahmani-sultanate-founded|the story of the Bahmani Sultanate]].",
+    "At home he split the four large provinces into eight smaller ones, so that no governor grew too strong, and fixed what each noble owed in troops. At Bidar he built a madrasa, a college with a library and lecture halls, completed in 1472. His Persian letters, collected as Riyaz al-Insha, show him writing to rulers and scholars across the Islamic world."
+   ]
+  },
+  {
+   "heading": "A forged letter",
+   "when": "1481",
+   "text": [
+    "His power made enemies, above all among the Deccani nobles, who resented newcomers from Iran and Central Asia. They forged a letter in his name inviting the Gajapati king to invade. Gawan denied writing it, but Sultan Muhammad Shah III had him executed on 5 April 1481. Reports say the sultan soon regretted it; he died the next year. After Gawan's death the governors grew ever more independent, and within a few decades the sultanate broke into five kingdoms."
+   ]
+  }
+ ],
+ "legacy": [
+  "The ruined madrasa at Bidar, with traces of its coloured tilework, is one of the finest Bahmani buildings; his death is often seen as the start of the sultanate's break-up."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own letters, the madrasa at Bidar, and the account of the Russian merchant Afanasy Nikitin, who was in Bidar around 1469–1472."
+  },
+  {
+   "label": "tradition",
+   "text": "Firishta's history, written about 1600, gives the fullest story of the plot and the sultan's remorse."
+  },
+  {
+   "label": "debated",
+   "text": "How far his reforms, and his death, caused the break-up of the sultanate, and how much the rivalry of Deccanis and newcomers was to blame."
+  }
+ ],
+ "related": [
+  "alauddin-hasan-bahman-shah",
+  "kapilendra",
+  "purushottama-gajapati"
+ ],
+ "sources": [
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761: Eight Indian Lives (Cambridge, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+Eaton",
+   "unverified": true
+  },
+  {
+   "title": "H. K. Sherwani, The Bahmanis of the Deccan (1953), Internet Archive",
+   "url": "https://archive.org/download/in.ernet.dli.2015.68551/2015.68551.The-Bahmanis-Of-The-Deccan_text.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Mahmud Gawan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "unverified": true
+  }
+ ]
+}

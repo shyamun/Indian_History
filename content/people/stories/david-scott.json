@@ -1,0 +1,80 @@
+{
+ "id": "david-scott",
+ "name": "David Scott",
+ "names": {
+  "hi": "डेविड स्कॉट",
+  "kn": "ಡೇವಿಡ್ ಸ್ಕಾಟ್",
+  "ta": "டேவிட் ஸ்காட்",
+  "te": "డేవిడ్ స్కాట్",
+  "ml": "ഡേവിഡ് സ്കോട്ട്"
+ },
+ "tagline": "Scottish official of the East India Company who managed its North-East Frontier and set up the first British administration in Assam",
+ "life": "1786–1831",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "guwahati"
+ ],
+ "summary": "David Scott was a Scottish official of the East India Company who spent nearly thirty years on the northern and eastern frontiers of Bengal. As the Company's agent for the North-East Frontier he dealt with Assam, the hill peoples and Burma before and after the first Anglo-Burmese war, and then governed Assam. He tried to rule through Assamese officials and old institutions, but his plans for a road and settlements in the Khasi hills ended in a long war. He died in 1831.",
+ "story": [
+  {
+   "heading": "A frontier officer",
+   "when": "1786–1823",
+   "text": [
+    "He was born in Scotland in 1786, a nephew of a director of the East India Company who bore the same name. From 1802 he served the Company on the northern and eastern edge of the Bengal Presidency. During the Company's war with Nepal in 1814 he made his name by handling relations with Bhutan and Tibet.",
+    "He then worked among the Garo people in the hills of the frontier. He took a close interest in the hill peoples, and historians trace the beginnings of the separate 'non-regulation' system, under which the hills were not ruled by the ordinary laws and courts of Bengal, partly to his work there."
+   ]
+  },
+  {
+   "heading": "War and Assam",
+   "when": "1824–1831",
+   "text": [
+    "By the 1820s Burmese armies held Assam and Manipur, and Scott, as agent for the North-East Frontier, watched the border. In the war that ended with the [[event:treaty-of-yandabo|Treaty of Yandabo]] in 1826, Company troops moved up the Brahmaputra, and by 1825 the Burmese had left the valley.",
+    "The treaty did not say who would rule Assam. Scott governed it, as agent and as commissioner. Lower Assam, around Guwahati, came under direct Company rule. He tried to govern through Assamese officials and some of the old [[dynasty:ahoms|Ahom]] institutions. Plans to restore an Ahom king in Upper Assam took shape in his time and were carried out in 1833, after his death, when [[person:purandar-singha|Purandar Singha]] became a tributary ruler; in 1838 the Company annexed Upper Assam too.",
+    "At the same time the Company ended the paik system, in which free men owed the state regular labour and service, and replaced it with taxes paid in money. This changed the basis of Assamese society. Scott also encouraged Christian missionaries to work in the hills and pressed for trade with Burma and China."
+   ]
+  },
+  {
+   "heading": "The Khasi hills",
+   "when": "1827–1831",
+   "text": [
+    "Scott wanted a road from the Brahmaputra valley across the Khasi hills to Sylhet, to avoid the fever-ridden plains. In 1827, after a durbar, the chiefs of Nongkhlaw, led by U Tirot Sing, agreed, and work began. He also proposed European settlements and military posts in the cool hills, which he hoped could become the base of a new province centred on Assam.",
+    "On 4 April 1829 Tirot Sing's men attacked the British party at Nongkhlaw and killed two officers. Scott had left for Cherrapunji shortly before and escaped. A guerrilla war followed until Tirot Sing was captured in 1833. British reports and Khasi memory tell the reasons for the rising differently, and in Meghalaya Tirot Sing is honoured as a hero of resistance.",
+    "Scott died on 20 August 1831, aged forty-five. A stone memorial to him stands at Cherrapunji (Sohra)."
+   ]
+  }
+ ],
+ "legacy": [
+  "He drew the first lines of British rule in the Northeast: direct rule in the Assam valley, separate treatment for the hills, and roads and posts in Khasi country. Admirers saw a paternal ruler who knew the frontier peoples; the Khasi war showed how differently many of those peoples saw his plans."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company records and Scott's own correspondence, studied in detail by the historian Nirode K. Barooah; the memorial at Cherrapunji."
+  },
+  {
+   "label": "debated",
+   "text": "How far his 'paternal' rule served the people of the frontier and how far it served the Company's expansion. Barooah describes him both as a paternalist and as a supporter of a forward policy in Assam."
+  }
+ ],
+ "related": [
+  "purandar-singha",
+  "gambhir-singh",
+  "maha-bandula"
+ ],
+ "sources": [
+  {
+   "title": "Niroda Kumar Barooah, David Scott on the North-East Frontier of India and in Assam (PhD thesis, SOAS, 1964)",
+   "url": "https://eprints.soas.ac.uk/34126"
+  },
+  {
+   "title": "David Scott's Monument, Cherrapunji (Archaeological Survey of India, Guwahati Circle)",
+   "url": "https://asiguwahaticircle.gov.in/davidscott.html"
+  },
+  {
+   "title": "U Tirot Singh and Meghalaya's fight for freedom (Live History India)",
+   "url": "https://livehistoryindia.com/story/history-daily/u-tirot-singh-meghalayas-fight-for-freedom"
+  }
+ ]
+}

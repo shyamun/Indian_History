@@ -1,0 +1,81 @@
+{
+ "id": "brahmagupta",
+ "name": "Brahmagupta",
+ "names": {
+  "hi": "ब्रह्मगुप्त",
+  "kn": "ಬ್ರಹ್ಮಗುಪ್ತ",
+  "ta": "பிரம்மகுப்தர்",
+  "te": "బ్రహ్మగుప్తుడు",
+  "ml": "ബ്രഹ്മഗുപ്തൻ"
+ },
+ "tagline": "Astronomer of Bhillamala who wrote the first known rules for zero and negative numbers",
+ "life": "598–after 665",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "ujjain"
+ ],
+ "summary": "Brahmagupta wrote his great book on astronomy, the Brahmasphutasiddhanta, in 628, when he was thirty, at Bhillamala in today's Rajasthan. In it he gave the first known rules for adding, subtracting and multiplying with zero and with negative numbers, which he called fortunes and debts. He also solved hard equations in whole numbers and sharply criticised Aryabhata. His books were translated into Arabic and helped carry Indian numbers to the wider world.",
+ "story": [
+  {
+   "heading": "Bhillamala",
+   "when": "598–628",
+   "text": [
+    "He tells us that he wrote his book in Shaka year 550, which is 628 CE, at the age of thirty; so he was born in 598. Read about [[event:shaka-era|the Shaka era]] in which he dated it. He names his father as Jishnugupta and says that he lived at Bhillamala, today's Bhinmal in southern Rajasthan, under a king named Vyaghramukha.",
+    "Modern books often say that he headed an observatory at Ujjain. His own works do not say so, though like most Indian astronomers he measured longitude from the meridian of Ujjain."
+   ]
+  },
+  {
+   "heading": "Fortunes, debts and zero",
+   "when": "628",
+   "text": [
+    "The Brahmasphutasiddhanta, 'the corrected treatise of Brahma', has about twenty-five chapters. Most are on the sky: the motions of the planets, eclipses, and the instruments to observe them. Two are on mathematics.",
+    "There he treats zero as a number in its own right, the result of taking a number away from itself. A debt minus zero is a debt; a fortune times a debt is a debt; a debt times a debt is a fortune. He tried to divide by zero too, and said that zero divided by zero is zero, which mathematicians do not accept. He gave a formula for the area of a four-sided figure drawn inside a circle, and a method for finding whole-number answers to equations such as 61 times a square plus 1 equals a square, a problem that European mathematicians took up only in the seventeenth century."
+   ]
+  },
+  {
+   "heading": "Quarrels and a handbook",
+   "when": "628–665",
+   "text": [
+    "Brahmagupta argued hard against other schools, above all against [[person:aryabhata|Aryabhata]]. He rejected the idea that the earth turns, and attacked several of Aryabhata's methods. Read [[event:aryabhatiya|the story of the Aryabhatiya]].",
+    "Yet in 665, at about sixty-seven, he wrote the Khandakhadyaka, a handy book for calendar makers that follows Aryabhata's lost system of counting the day from midnight. It includes a rule for estimating values between the entries of a table. Nothing is known of him after that."
+   ]
+  }
+ ],
+ "legacy": [
+  "Around 770 a Sanskrit book on astronomy was brought from Sindh to Baghdad and put into Arabic; many historians think it was Brahmagupta's work. Read about [[dynasty:mathematicians|India's astronomers and mathematicians]]. Centuries later [[person:bhaskara-ii|Bhaskara II]] built on his methods and praised him as the jewel of the circle of mathematicians."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His two books, the Brahmasphutasiddhanta (628) and the Khandakhadyaka (665), which give his age, his father, his town and his king, and later commentaries, among them one by Prthudakasvamin in the ninth century."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he worked at Ujjain, and exactly which Sanskrit book reached Baghdad around 770."
+  }
+ ],
+ "related": [
+  "aryabhata",
+  "varahamihira",
+  "bhaskara-i"
+ ],
+ "sources": [
+  {
+   "title": "Brahmagupta (MacTutor History of Mathematics, University of St Andrews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+   "unverified": true
+  },
+  {
+   "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker",
+   "unverified": true
+  },
+  {
+   "title": "Brahmagupta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Brahmagupta",
+   "unverified": true
+  }
+ ]
+}

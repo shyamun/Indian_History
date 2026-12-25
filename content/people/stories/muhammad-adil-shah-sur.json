@@ -1,0 +1,76 @@
+{
+ "id": "muhammad-adil-shah-sur",
+ "name": "Muhammad Adil Shah Sur",
+ "names": {
+  "hi": "मुहम्मद आदिल शाह सूर",
+  "kn": "ಮುಹಮ್ಮದ್ ಆದಿಲ್ ಶಾ ಸೂರ್",
+  "ta": "முகமது ஆதில் ஷா சூர்",
+  "te": "మహమ్మద్ ఆదిల్ షా సూర్",
+  "ml": "മുഹമ്മദ് ആദിൽ ഷാ സൂർ"
+ },
+ "tagline": "Sur king of north India whose general Hemu fought the Mughals at Panipat",
+ "life": "died 1557",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "gwalior",
+  "agra"
+ ],
+ "summary": "Muhammad Adil Shah, often called Adali, was one of the last kings of the Sur dynasty founded by Sher Shah. He seized the throne after the death of Sher Shah's son Islam Shah, but his relatives soon set themselves up as rival kings, and his realm shrank to the east. He left the work of government and war to his minister Hemu, who won many battles for him and took Delhi in 1556. After Hemu's defeat at Panipat, Adil Shah was killed fighting in Bengal in 1557.",
+ "story": [
+  {
+   "heading": "Seizing the throne",
+   "when": "1553–1555",
+   "text": [
+    "His name was Mubariz Khan. He was a nephew of [[person:sher-shah-suri|Sher Shah]] and the brother of a wife of Sher Shah's son Islam Shah. When Islam Shah died in 1553, his young son was put on the throne. Persian chronicles say Mubariz Khan had the boy killed and made himself king as Muhammad Adil Shah.",
+    "The Sur family then split. One relative, Ibrahim Shah, took Delhi and Agra; another, Sikandar Shah, took the Punjab; and the governor of Bengal also made himself independent. Adil Shah was left with the eastern lands, with the fort of Chunar on the Ganga as his base. In 1555 [[person:humayun|Humayun]] returned from exile and took Delhi from Sikandar Shah."
+   ]
+  },
+  {
+   "heading": "King and minister",
+   "when": "1555–1557",
+   "text": [
+    "Mughal and Afghan historians agree that Adil Shah cared little for government and left its business to his minister and general, [[person:hemu|Hemu]]. Hemu fought the king's Afghan rivals, and later writers say he won more than twenty battles. Mughal writers also remembered Adil Shah as a gifted musician.",
+    "When Humayun died in 1556, Hemu marched west, took Agra and Delhi, and took the title Raja Vikramaditya. Adil Shah stayed in the east. Whether Hemu still acted for him or now ruled for himself is not clear from the sources. On 5 November 1556 Hemu was defeated and killed by Akbar's army at the [[event:second-battle-of-panipat|second battle of Panipat]].",
+    "The next year Adil Shah was killed in a battle in Bengal against the Afghan ruler of Bengal. With his death and Sikandar Shah's surrender to the Mughals, the Sur claims to north India came to an end."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign marks the break-up of Sher Shah's empire, which opened the way for Akbar."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories written under Akbar, such as the Akbarnama, the Tabaqat-i Akbari and Badauni's Muntakhab-ut-Tawarikh, and Afghan histories of the Sur and Lodi kings. All were written after his death, and the Mughal ones by his enemies' side."
+  },
+  {
+   "label": "debated",
+   "text": "How much power he really had in 1556, and whether Hemu broke with him when he took the royal title in Delhi."
+  }
+ ],
+ "related": [
+  "hemu",
+  "sher-shah-suri",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "Battles of Panipat (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battles-of-Panipat",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part Two (1999)",
+   "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals+Satish+Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Muhammad Adil Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Adil_Shah",
+   "unverified": true
+  }
+ ]
+}

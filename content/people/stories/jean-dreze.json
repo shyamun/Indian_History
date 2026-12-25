@@ -1,0 +1,86 @@
+{
+ "id": "jean-dreze",
+ "name": "Jean Drèze",
+ "names": {
+  "hi": "ज्यां द्रेज़",
+  "kn": "ಜ್ಯಾನ್ ಡ್ರೇಜ್",
+  "ta": "ழான் ட்ரேஸ்",
+  "te": "జీన్ డ్రేజ్",
+  "ml": "ഴാൻ ദ്രേസ്"
+ },
+ "tagline": "Belgian-born Indian economist of hunger and poverty who helped to draft the rural work guarantee",
+ "life": "born 1959",
+ "regions": [
+  "east",
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "ranchi",
+  "delhi"
+ ],
+ "summary": "Jean Drèze is an economist born in Belgium who came to India in the late 1970s and became an Indian citizen in 2002. With Amartya Sen he wrote books on hunger and on why India's growth had done so little for its poorest people. He took part in the campaigns for the right to information and the right to food, and helped to design the rural work guarantee of 2005 and the food law of 2013. He lives in Ranchi, and in 2026 he was still arguing for the work guarantee after Parliament replaced it.",
+ "story": [
+  {
+   "heading": "Economist of hunger",
+   "when": "1959–2000",
+   "text": [
+    "He was born in Belgium in 1959, the son of the economist Jacques Drèze, and came to India in the late 1970s. He took his doctorate at the Indian Statistical Institute in Delhi, and he has taught at the London School of Economics and the Delhi School of Economics.",
+    "With [[person:amartya-sen|Amartya Sen]] he wrote Hunger and Public Action (1989) and India: Economic Development and Social Opportunity (1995). The books argued that hunger and famine can be fought by public action, and that India had neglected schools and health care for its poor."
+   ]
+  },
+  {
+   "heading": "Rights, not favours",
+   "when": "2001–2013",
+   "text": [
+    "In 2001 a civil liberties group went to the Supreme Court because people were going hungry beside full government grain stores. The case grew into the Right to Food campaign, in which Drèze was a leading figure. He also took part in the campaign for the right to information. In 2004 he joined the National Advisory Council led by [[person:sonia-gandhi|Sonia Gandhi]] and helped to draft the work guarantee, and he and others travelled by bus across the country to demand it. Read about [[event:rights-laws-2005|the rights laws of 2005–2013]]. He also argued for the food law of 2013, and that year he and Sen published An Uncertain Glory."
+   ]
+  },
+  {
+   "heading": "Ranchi",
+   "when": "2013–2026",
+   "text": [
+    "He made his home in Ranchi, in Jharkhand, where he has taught at the university, and with students and local groups he has surveyed pensions, rations and the work scheme on the ground. He has recorded the scheme's failures as well as its successes, and has criticised the rule that payments pass through Aadhaar-linked accounts for leaving genuine workers unpaid.",
+    "In December 2025 Parliament replaced the work guarantee with a new law that promises 125 days. In an interview with Outlook in January 2026 Drèze said the law promised jobs without guaranteeing work, because the centre now sets a limit for each state. In June 2026 he received the Global Inequality Research Award in Paris."
+   ]
+  }
+ ],
+ "legacy": [
+  "He helped to turn ideas about welfare into laws that poor people could claim, and to show how such laws could be checked in the villages."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His books and articles, the records of the National Advisory Council, and his interviews and surveys."
+  },
+  {
+   "label": "debated",
+   "text": "How well the rights laws he championed worked, and whether they were worth their cost; supporters and critics, including the government, still disagree."
+  }
+ ],
+ "related": [
+  "amartya-sen",
+  "aruna-roy",
+  "sonia-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Jean Drèze receives the 2026 Global Inequality Research Award (Sciences Po, CRIS)",
+   "url": "https://www.sciencespo.fr/cris/en/news/jean-dreze-est-laureat-du-prix-gi-ra-2026/"
+  },
+  {
+   "title": "MGNREGA gave workers power, that is what is being taken away: Jean Drèze on VB–G RAM G Act (Outlook, January 2026)",
+   "url": "https://www.outlookindia.com/national/mgnrega-gave-workers-power-that-is-what-is-being-taken-away-jean-drèze-on-vbg-ram-g-act"
+  },
+  {
+   "title": "Jean Drèze and Amartya Sen, An Uncertain Glory: India and Its Contradictions (Allen Lane, 2013)",
+   "url": "https://openlibrary.org/search?q=An+Uncertain+Glory+Dreze+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Jean Drèze (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jean_Dr%C3%A8ze",
+   "unverified": true
+  }
+ ]
+}

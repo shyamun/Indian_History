@@ -1,0 +1,89 @@
+{
+ "id": "atan-burhagohain",
+ "name": "Atan Burhagohain",
+ "names": {
+  "hi": "अतन बुढ़ागोहाईं",
+  "kn": "ಅತನ್ ಬುಢಾಗೋಹೈನ್",
+  "ta": "அத்தான் புர்ககோஹைன்",
+  "te": "ఆతన్ బుఢాగోహైన్",
+  "ml": "അതൻ ബുർഹാഗോഹായ്ൻ"
+ },
+ "tagline": "Chief minister of the Ahom kingdom through the Mughal wars and the troubled decade after Saraighat",
+ "life": "died 1679",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "guwahati",
+  "sivasagar"
+ ],
+ "summary": "Atan Burhagohain held the office of Burhagohain, one of the three great ministers of the Ahom kingdom of Assam, from 1662 until his death in 1679. He took office during Mir Jumla's invasion and advised the court through the war that ended in the Ahom victory at Saraighat in 1671. In the unsettled 1670s he became the most powerful man in the kingdom, raising and removing kings. A rival commander captured him and had him killed in 1679.",
+ "story": [
+  {
+   "heading": "A minister in a time of invasion",
+   "when": "1662–1667",
+   "text": [
+    "Atan came from the Bahgaria family of Ahom nobles. He was made Burhagohain early in 1662, the year in which [[person:mir-jumla|Mir Jumla]], Aurangzeb's governor of Bengal, invaded Assam and took the Ahom capital Garhgaon. The treaty of 1663 forced the Ahoms to give up western Assam and Guwahati.",
+    "Under King [[person:chakradhwaj-singha|Chakradhwaj Singha]] the court prepared to undo that treaty. Atan was one of the senior ministers in these years, when [[person:lachit-borphukan|Lachit Borphukan]] was made commander and won back Guwahati in 1667."
+   ]
+  },
+  {
+   "heading": "The war with Ram Singh",
+   "when": "1669–1671",
+   "text": [
+    "When the Mughal general [[person:raja-ram-singh|Ram Singh]] came to retake Guwahati, the two armies faced each other for more than a year. The Ahom chronicles tell a story from these months. Ram Singh shot an arrow into the Ahom camp with a letter claiming that Lachit had agreed to sell Guwahati. The king grew suspicious, but Atan persuaded him that it was a trick, and Lachit kept his command. In March 1671 the Ahoms destroyed the Mughal fleet at [[event:battle-of-saraighat|Saraighat]]."
+   ]
+  },
+  {
+   "heading": "Kingmaker",
+   "when": "1672–1679",
+   "text": [
+    "After the war the Ahom court fell into a decade of quarrels, in which rival ministers put kings on the throne and removed them. Atan was at the centre of it. He won a civil war against King Sujinphaa and then chose a prince, Khamcheo, who became king as Sudoiphaa in 1677. Accounts say that Atan was twice offered the crown himself and refused it.",
+    "His relations with the new king soon soured. His chief rival was Laluk Sola Borphukan, the commander at Guwahati, who in 1679 handed the city over to the Mughals and turned on the ministers at court. Atan's forces were defeated. He was caught trying to escape across the Brahmaputra with his elder brother, and was put to death that year. Order returned only when Gadadhar Singha became king in 1681."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Assam he is remembered as the wise minister behind the Saraighat campaign, and as a man who held power for seventeen years without taking the throne."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The buranjis, the court chronicles of the Ahom kingdom, which record his appointment, the quarrels of the 1670s and his death."
+  },
+  {
+   "label": "tradition",
+   "text": "The arrow-letter story and his refusals of the crown come from the chronicles and later Assamese retellings; their details cannot be checked against other sources."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the planning of the Saraighat campaign was his and how much Lachit's. Some Assamese writers call him its chief strategist."
+  }
+ ],
+ "related": [
+  "lachit-borphukan",
+  "raja-ram-singh",
+  "chakradhwaj-singha"
+ ],
+ "sources": [
+  {
+   "title": "S. K. Bhuyan, Lachit Barphukan and His Times (1947)",
+   "url": "https://openlibrary.org/search?q=Lachit+Barphukan+and+His+Times",
+   "unverified": true
+  },
+  {
+   "title": "Edward Gait, A History of Assam (1906)",
+   "url": "https://openlibrary.org/search?q=Gait+History+of+Assam",
+   "unverified": true
+  },
+  {
+   "title": "Atan Buragohain: the forgotten hero (The Sentinel, Assam, 2019)",
+   "url": "https://sentinelassam.com/melange/atan-buragohain-the-forgotten-hero"
+  },
+  {
+   "title": "Atan Burhagohain (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Atan_Burhagohain",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "patanjali",
+ "name": "Patanjali",
+ "names": {
+  "hi": "पतंजलि",
+  "kn": "ಪತಂಜಲಿ",
+  "ta": "பதஞ்சலி",
+  "te": "పతంజలి",
+  "ml": "പതഞ്ജലി"
+ },
+ "tagline": "Sanskrit grammarian who wrote the Mahabhashya, the great commentary on Panini",
+ "life": "c. 2nd century BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra",
+  "ayodhya"
+ ],
+ "summary": "Patanjali wrote the Mahabhashya, the 'Great Commentary' on the Sanskrit grammar of Panini. It became the final authority of the Sanskrit grammatical tradition. A few example sentences in it mention Greek sieges and a sacrifice for Pushyamitra Shunga, which is why most scholars date him to the 2nd century BCE. Indian tradition also makes him the author of the Yoga Sutras, but many scholars think that was a different person.",
+ "story": [
+  {
+   "heading": "The great commentary",
+   "when": "c. 2nd century BCE",
+   "text": [
+    "[[person:panini|Panini]]'s grammar, the Ashtadhyayi, describes Sanskrit in about four thousand short rules. A later scholar, Katyayana, wrote notes on many of them. Patanjali's Mahabhashya discusses both, rule by rule, explaining, defending and sometimes correcting them.",
+    "It is written as a lively dialogue, with an objector raising doubts and a teacher answering. Patanjali begins by asking why anyone should study grammar at all, and he discusses what a word is and how words relate to meanings. Later grammarians called Panini, Katyayana and Patanjali the three sages of grammar, and when they disagree the tradition usually follows Patanjali."
+   ]
+  },
+  {
+   "heading": "A window on his time",
+   "when": "c. 2nd century BCE",
+   "text": [
+    "To explain verb forms, Patanjali gives everyday examples, and some of them speak of events of his own day. 'The Yavana besieged Saketa' and 'The Yavana besieged Madhyamika' describe Greek raids on towns near Ayodhya and near Chittorgarh. 'Here we perform sacrifices for Pushyamitra' points to [[person:pushyamitra-shunga|Pushyamitra Shunga]], who took power in about 185 BCE. Another passage mentions the Mauryas, who, it says, set up images of gods because they wanted gold.",
+    "From these examples historians date him to the time of the [[event:shunga-dynasty|Shunga dynasty]]. They also use them as evidence that Greek raids reached deep into the Ganga plain in these years. See [[event:end-of-the-mauryas|the end of the Mauryas]]."
+   ]
+  },
+  {
+   "heading": "One Patanjali or two?",
+   "when": "later tradition",
+   "text": [
+    "A well-known verse praises Patanjali for purifying the mind by yoga, speech by grammar and the body by medicine. In this tradition the grammarian is also the author of the Yoga Sutras, and he is described as an incarnation of the divine serpent Shesha. Many modern scholars date the Yoga Sutras several centuries later and think that two different men shared the name; others accept that they may be one."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Mahabhashya fixed the rules of classical Sanskrit for the next two thousand years, and later grammarians and philosophers of language wrote their own works as commentaries on it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Mahabhashya itself survives. Its examples about Yavana sieges and sacrifices for Pushyamitra are the main basis for dating him. Nothing certain is known of his birthplace or his life."
+  },
+  {
+   "label": "tradition",
+   "text": "The verse that makes him grammarian, yogi and physician, and the story that he was an incarnation of Shesha, belong to later tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the grammarian also wrote the Yoga Sutras, and the exact decades in which he lived."
+  }
+ ],
+ "related": [
+  "panini",
+  "pushyamitra-shunga"
+ ],
+ "sources": [
+  {
+   "title": "George Cardona, Pāṇini: A Survey of Research (Mouton, 1976)",
+   "url": "https://openlibrary.org/search?q=Panini+A+Survey+of+Research+Cardona",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Patanjali (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Patanjali",
+   "unverified": true
+  }
+ ]
+}

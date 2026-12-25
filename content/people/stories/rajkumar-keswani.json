@@ -1,0 +1,76 @@
+{
+ "id": "rajkumar-keswani",
+ "name": "Rajkumar Keswani",
+ "names": {
+  "hi": "राजकुमार केसवानी",
+  "kn": "ರಾಜ್‌ಕುಮಾರ್ ಕೇಸ್ವಾನಿ",
+  "ta": "ராஜ்குமார் கேஸ்வானி",
+  "te": "రాజ్‌కుమార్ కేశ్వానీ",
+  "ml": "രാജ്കുമാർ കേശ്വാനി"
+ },
+ "tagline": "Bhopal journalist who warned, two years before the gas disaster, that the Union Carbide factory endangered the city",
+ "life": "1950–2021",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "bhopal"
+ ],
+ "summary": "Rajkumar Keswani was a reporter in Bhopal who, after a friend died at the Union Carbide factory, wrote in a small Hindi weekly from 1982 that the plant was a danger to the whole city. The government and the company did not act on his warnings, and on the night of 2–3 December 1984 gas from the factory killed thousands of people. He went on to report for Indian and foreign papers and to write about Hindi cinema, and died in Bhopal in 2021.",
+ "story": [
+  {
+   "heading": "A friend dies",
+   "when": "1950–1982",
+   "text": [
+    "He was born in Bhopal in 1950 and lived there all his life. He began in journalism while still at college, as a sub-editor on a sports paper. In December 1981 his friend Mohammad Ashraf, a worker at the Union Carbide pesticide factory, died after breathing phosgene gas in an accident at the plant. Keswani began to look into how the factory was run."
+   ]
+  },
+  {
+   "heading": "The warnings",
+   "when": "1982–1984",
+   "text": [
+    "On 26 September 1982 he published his first warning in Rapat, a small Hindi weekly of Bhopal, and repeated it in the issues of the following weeks. One article's title begged the rulers to save the city; another said that Bhopal was sitting at the mouth of a volcano. The Indian Express took up his report. In November 1982 he wrote to Arjun Singh, the chief minister of Madhya Pradesh, about the danger; according to his later account, he had no reply.",
+    "He went on writing in 1983 and 1984, and about six months before the disaster he wrote again that Bhopal was on the brink of a catastrophe. Nobody acted. Late on 2 December 1984 water got into a tank of methyl isocyanate, and in the early hours the gas spread over the huts and lanes around the factory. Read [[event:bhopal-gas-disaster|the Bhopal gas disaster]]. In the days after, Union Carbide's chairman, [[person:warren-anderson|Warren Anderson]], accepted moral responsibility, and in 1989 the government of [[person:rajiv-gandhi|Rajiv Gandhi]] settled the victims' claims for 470 million dollars."
+   ]
+  },
+  {
+   "heading": "After the gas",
+   "when": "1985–2021",
+   "text": [
+    "In 1985 he received the B. D. Goenka award for excellence in journalism, by one account the youngest person to win it. Over the following decades he reported for the Illustrated Weekly of India, Sunday, India Today, The Week, the New York Times and NDTV, and worked for the Hindi daily Dainik Bhaskar. In 2010 he won the Prem Bhatia award for environmental reporting.",
+    "He also wrote about Hindi cinema, including a book on the film Mughal-e-Azam. He fell ill with Covid-19 in April 2021 and died in Bhopal on 21 May 2021 of complications that followed."
+   ]
+  }
+ ],
+ "legacy": [
+  "His articles are the clearest proof that the danger at Bhopal was known, and written about in public, long before the night of the leak."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His articles in Rapat and his letter of 1982 as described in later reports, and obituaries in Indian papers in May 2021."
+  },
+  {
+   "label": "debated",
+   "text": "Accounts differ on the exact dates and titles of some of his articles, and on his age at death."
+  }
+ ],
+ "related": [
+  "warren-anderson",
+  "rajiv-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Indira Jaising, 'Rajkumar Keswani's warning about a gas tragedy in Bhopal fell on deaf ears' (The Leaflet, 2021)",
+   "url": "https://theleaflet.in/analysis/rajkumar-keswanis-warning-about-a-gas-tragedy-in-bhopal-fell-on-deaf-ears"
+  },
+  {
+   "title": "'Rajkumar Keswani, Journalist Who Predicted Bhopal, Dies of Covid' (Bhopal Medical Appeal)",
+   "url": "https://www.bhopal.org/news/rajkumar-keswani-journalist-who-predicted-bhopal-dies-of-covid/"
+  },
+  {
+   "title": "'Journalist who warned of Bhopal gas tragedy dies of post COVID-19 complications' (DT Next, May 2021)",
+   "url": "https://www.dtnext.in/news/national/journalist-who-warned-of-bhopal-gas-tragedy-dies-of-post-covid19-complications"
+  }
+ ]
+}

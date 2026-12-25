@@ -1,0 +1,78 @@
+{
+ "id": "anasuya-sarabhai",
+ "name": "Anasuya Sarabhai",
+ "names": {
+  "hi": "अनसूया साराभाई",
+  "kn": "ಅನಸೂಯಾ ಸಾರಾಭಾಯಿ",
+  "ta": "அனசூயா சாராபாய்",
+  "te": "అనసూయా సారాభాయ్",
+  "ml": "അനസൂയ സാരാഭായ്"
+ },
+ "tagline": "Daughter of a mill-owning family who led Ahmedabad's textile workers against the owners, her brother among them; 'Motaben'",
+ "life": "1885–1972",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "ahmedabad"
+ ],
+ "summary": "Anasuya Sarabhai was born into one of Ahmedabad's richest mill-owning families and spent her life working for the city's mill hands. In 1918 she led the workers' strike for higher wages against the mill owners, whose association was headed by her own brother, Ambalal, and brought Gandhi in on their side. In 1920 she helped found the Textile Labour Association, the Majoor Mahajan Sangh, and led it for the rest of her life. The workers called her 'Motaben', elder sister.",
+ "story": [
+  {
+   "heading": "London and back",
+   "when": "1885–1917",
+   "text": [
+    "She was born in Ahmedabad on 11 November 1885 into the Sarabhai family of textile industrialists. Her parents died when she was about nine, and she and her younger brother Ambalal were brought up by an uncle. In 1912, with Ambalal's help, she went to England to study medicine, but changed to the London School of Economics; reports say dissection troubled her Jain beliefs. In London she came to know the ideas of the Fabian socialists and the women's suffrage movement.",
+    "She returned in 1913 and began working among the poor of Ahmedabad, especially the women and children of the mills. She opened a school, and in 1914 she helped the textile workers in a strike."
+   ]
+  },
+  {
+   "heading": "The strike of 1918",
+   "when": "1918",
+   "text": [
+    "In 1917–18 a plague epidemic and wartime prices had led the owners to pay the workers a large bonus. When the owners planned to stop it early in 1918, the workers asked for a dearness allowance instead. The owners offered 20 per cent. Anasuya Sarabhai, whose brother Ambalal was president of the Mill Owners' Association, asked [[person:mahatma-gandhi|Gandhi]] to step in. Gandhi advised the workers to ask for 35 per cent and to stay peaceful.",
+    "The strike lasted several weeks. She organised daily mass meetings of the strikers under a tree by the Sabarmati river, which Gandhi addressed. When the workers began to waver, Gandhi began a fast on 15 March 1918, saying he would not eat until a settlement was reached. Three days later the owners agreed to arbitration, and the arbitrator in the end awarded the 35 per cent."
+   ]
+  },
+  {
+   "heading": "Motaben",
+   "when": "1920–1972",
+   "text": [
+    "In 1920 she and Gandhi helped found the Ahmedabad Textile Labour Association, known in Gujarati as the Majoor Mahajan Sangh, and she was its president for the rest of her life. The union preferred talks and arbitration to strikes, and ran schools, clinics and other services for workers. In 1927 she founded a hostel and school for the daughters of mill workers. Her niece [[person:mridula-sarabhai|Mridula]] and nephew [[person:vikram-sarabhai|Vikram Sarabhai]] grew up in the same family. The Gandhian labour organiser Ela Bhatt, who later founded SEWA, worked under her at the union. She died on 1 November 1972."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is often called India's first woman trade union leader, and the union she led became one of the largest and longest-lived in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Gandhi's leaflets and letters written during the strike, printed in his Collected Works, his Autobiography, records of the Textile Labour Association, and the newspapers of 1918."
+  },
+  {
+   "label": "debated",
+   "text": "Historians differ on whether the Majoor Mahajan's way of settling disputes by arbitration served the workers well or kept them under the owners' and Gandhi's guidance."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "vikram-sarabhai",
+  "mridula-sarabhai"
+ ],
+ "sources": [
+  {
+   "title": "Anasuya Sarabhai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Anasuya_Sarabhai"
+  },
+  {
+   "title": "Ahmedabad textile laborers win strike for economic justice, 1918 (Global Nonviolent Action Database, Swarthmore College)",
+   "url": "https://nvdatabase.swarthmore.edu/content/ahmedabad-textile-laborers-win-strike-economic-justice-1918"
+  },
+  {
+   "title": "M. K. Gandhi, An Autobiography, or The Story of My Experiments with Truth, Part V",
+   "url": "https://openlibrary.org/search?q=Gandhi+Story+of+My+Experiments+with+Truth",
+   "unverified": true
+  }
+ ]
+}

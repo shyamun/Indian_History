@@ -1,0 +1,85 @@
+{
+ "id": "sharaf-al-din-ali-yazdi",
+ "name": "Sharaf al-Din Ali Yazdi",
+ "names": {
+  "hi": "शरफ़ुद्दीन अली यज़्दी",
+  "kn": "ಶರಫ್ ಅಲ್-ದೀನ್ ಅಲಿ ಯಜ್ದಿ",
+  "ta": "ஷரஃபுதீன் அலி யஸ்தி",
+  "te": "షరఫుద్దీన్ అలీ యజ్దీ",
+  "ml": "ശറഫുദ്ദീൻ അലി യസ്ദി"
+ },
+ "tagline": "Persian historian of Yazd whose Zafarnama, written for Timur's grandson, is the fullest account of Timur's raid on Delhi",
+ "life": "died 1454",
+ "regions": [
+  "iran",
+  "centralasia",
+  "ganga"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Sharaf al-Din Ali Yazdi was a scholar and poet from Yazd in Iran who served the Timurid princes, the descendants of Timur. In the 1420s he wrote the Zafarnama ('Book of Victory'), a long Persian history of Timur's life and wars. It is our fullest account of Timur's invasion of India in 1398 and of the sack of Delhi. It is also a work of praise, written for Timur's family, and historians read it with care.",
+ "story": [
+  {
+   "heading": "A scholar at the Timurid courts",
+   "when": "1370s–1440s",
+   "text": [
+    "He was born in Yazd, probably in the 1370s, and was known in his own time for poetry, riddles, mathematics and astronomy as well as history. He became a companion of Shah Rukh, Timur's son, who ruled from Herat, and of Shah Rukh's son Ibrahim Sultan, governor of Fars at Shiraz.",
+    "Ibrahim Sultan asked him to write a history of his grandfather. Yazdi worked from an earlier Zafarnama by Nizam al-Din Shami, finished in Timur's lifetime, and from other court records, and completed his book in 1424–25. Fine illustrated copies were soon made at Shiraz."
+   ]
+  },
+  {
+   "heading": "Timur in India",
+   "when": "the Zafarnama",
+   "text": [
+    "Yazdi's book follows [[person:timur|Timur]] across the Indus in 1398, through the Punjab and up to the walls of Delhi. It describes the battle of 17 December against Sultan Mahmud Shah and [[person:mallu-iqbal-khan|Mallu Iqbal Khan]], with their war elephants, and the plunder of the city that followed. Read [[event:timur-sacks-delhi|the story of Timur's raid]].",
+    "Yazdi does not hide the killing. He writes that before the battle Timur ordered the Indian captives in his camp to be killed and gives their number as 100,000. Historians cannot check this figure and think it may be exaggerated, but they accept that a great massacre took place. Yazdi presents such acts as signs of the conqueror's strength and says the sack began with quarrels between soldiers and townspeople, not on Timur's order. Whether that is true cannot be known."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1440s–1454",
+   "text": [
+    "In the 1440s he advised another Timurid prince, Sultan Muhammad, in western Iran, and was caught up in that prince's revolt against Shah Rukh in 1446–47. He spent his last years near Yazd and died in 1454."
+   ]
+  }
+ ],
+ "legacy": [
+  "His book helped keep alive the memory of Timur's conquest of Delhi among Timur's descendants. More than a century later [[person:babur|Babur]] pointed to that conquest as a claim to Hindustan, and the Mughals called themselves Timurids. The Zafarnama remains a main source, with all its bias, for Delhi in 1398."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Zafarnama itself, its dated manuscripts (some made at Shiraz in the 1430s) and catalogue records of his life."
+  },
+  {
+   "label": "debated",
+   "text": "How far to trust his numbers and his claim that Timur did not order the sack; historians compare him with Shami's earlier history and with Yahya Sirhindi, who wrote in Delhi."
+  }
+ ],
+ "related": [
+  "timur",
+  "nasir-ud-din-mahmud-shah-tughlaq",
+  "babur"
+ ],
+ "sources": [
+  {
+   "title": "Šaraf al-Dīn ʿAlī Yazdī (Persian Literature in Translation, Packard Humanities Institute)",
+   "url": "https://persian.packhum.org/bio?anum=0200"
+  },
+  {
+   "title": "Folio from a Zafarnama of Sharaf al-Din 'Ali Yazdi, Shiraz, 1436 (Metropolitan Museum of Art)",
+   "url": "https://www.metmuseum.org/art/collection/search/451304"
+  },
+  {
+   "title": "Sharaf al-Din Ali Yazdi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sharaf_al-Din_Ali_Yazdi",
+   "unverified": true
+  },
+  {
+   "title": "Beatrice Forbes Manz, The Rise and Rule of Tamerlane (Cambridge, 1989)",
+   "url": "https://openlibrary.org/search?q=The+Rise+and+Rule+of+Tamerlane",
+   "unverified": true
+  }
+ ]
+}

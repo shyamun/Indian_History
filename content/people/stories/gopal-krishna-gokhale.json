@@ -1,0 +1,79 @@
+{
+ "id": "gopal-krishna-gokhale",
+ "name": "Gopal Krishna Gokhale",
+ "names": {
+  "hi": "गोपाल कृष्ण गोखले",
+  "kn": "ಗೋಪಾಲಕೃಷ್ಣ ಗೋಖಲೆ",
+  "ta": "கோபால கிருஷ்ண கோகலே",
+  "te": "గోపాలకృష్ణ గోఖలే",
+  "ml": "ഗോപാലകൃഷ്ണ ഗോഖലെ"
+ },
+ "tagline": "Pune teacher and the leading moderate of the Congress, founder of the Servants of India Society and Gandhi's political guru",
+ "life": "1866–1915",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "pune"
+ ],
+ "summary": "Gopal Krishna Gokhale was a teacher in Pune who became the most respected moderate leader of the Congress. In the legislative councils he used careful arguments and figures to show how British rule kept India poor, and he pressed for free primary schooling. In 1905 he was Congress president and founded the Servants of India Society. Gandhi called him his political guru.",
+ "story": [
+  {
+   "heading": "Teacher and disciple",
+   "when": "1866–1899",
+   "text": [
+    "He was born on 9 May 1866 in the Ratnagiri district of the Konkan, in a poor family. After studying at Kolhapur and Bombay, he joined the Deccan Education Society in Pune and taught for many years at its Fergusson College, on a small salary. He became the disciple of the judge and reformer [[person:mahadev-govind-ranade|M. G. Ranade]], who trained him in public work and in the study of India's economy. In 1897 he gave evidence in London to a royal commission on Indian spending, which made his name."
+   ]
+  },
+  {
+   "heading": "The voice in the council",
+   "when": "1899–1912",
+   "text": [
+    "He entered the Bombay legislative council in 1899 and the Imperial Legislative Council in 1902. His speeches on the budget, taxes, the cost of the army and the poverty of the people were known for their facts and their calm. In 1905 he was president of the Congress at Benares, and that June he founded the Servants of India Society, whose members gave their lives to public service on small salaries.",
+    "He believed that India would win self-government step by step, through debate, education and reform. This set him against [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] and the 'extremists', and the two wings of the Congress split at Surat in 1907. In 1911 he moved a bill for free and compulsory primary education; the council rejected it."
+   ]
+  },
+  {
+   "heading": "Gandhi's guru",
+   "when": "1912–1915",
+   "text": [
+    "In 1912 he toured South Africa to support [[person:mahatma-gandhi|Gandhi]]'s campaign for Indians there. Gandhi called him his political guru. When Gandhi came back to India in January 1915, Gokhale advised him to spend a year travelling the country before taking a stand. Gokhale died on 19 February 1915, a month later, aged 48."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Servants of India Society still exists. His method of arguing from facts and figures, and his idea of politics as a form of public service, shaped both Gandhi and the moderates who followed him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His speeches in the councils, printed in collected volumes, the records of the Congress and the Servants of India Society, and Gandhi's own writings about him."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the moderates' patient methods won real gains or, as their critics said, asked too little; historians now give more credit to their economic case against British rule."
+  }
+ ],
+ "related": [
+  "mahadev-govind-ranade",
+  "bal-gangadhar-tilak",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Gopal Krishna Gokhale (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale",
+   "unverified": true
+  },
+  {
+   "title": "B. R. Nanda, Gokhale: The Indian Moderates and the British Raj (Princeton, 1977)",
+   "url": "https://openlibrary.org/search?q=Gokhale+Indian+Moderates+British+Raj+Nanda",
+   "unverified": true
+  },
+  {
+   "title": "Sumit Sarkar, Modern India 1885–1947 (Macmillan, 1983)",
+   "url": "https://openlibrary.org/search?q=Modern+India+1885-1947+Sumit+Sarkar",
+   "unverified": true
+  }
+ ]
+}

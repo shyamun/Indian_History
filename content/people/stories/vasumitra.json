@@ -1,0 +1,75 @@
+{
+ "id": "vasumitra",
+ "name": "Vasumitra",
+ "names": {
+  "hi": "वसुमित्र",
+  "kn": "ವಸುಮಿತ್ರ",
+  "ta": "வசுமித்திரன்",
+  "te": "వసుమిత్రుడు",
+  "ml": "വസുമിത്രൻ"
+ },
+ "tagline": "Shunga prince remembered for defeating Greek horsemen while guarding his grandfather's sacrificial horse",
+ "life": "2nd century BCE",
+ "regions": [
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "vidisha",
+  "pataliputra"
+ ],
+ "summary": "Vasumitra was a son of Agnimitra and a grandson of Pushyamitra, founder of the Shunga dynasty. In Kalidasa's play Malavikagnimitra, as a young prince, he guards the horse let loose for his grandfather's horse sacrifice and defeats a band of Yavanas (Greeks) who seize it on the banks of the Sindhu. The Puranas list him as a later Shunga king. No inscription or coin of his is known, so his life rests on these later texts.",
+ "story": [
+  {
+   "heading": "Guarding the horse",
+   "when": "c. 185–150 BCE",
+   "text": [
+    "In the play, the old king [[person:pushyamitra-shunga|Pushyamitra]] writes to his son [[person:agnimitra|Agnimitra]] at Vidisha. The sacrificial horse, he says, was let loose to wander for a year in Vasumitra's care. On the southern bank of the Sindhu it was seized by Yavana horsemen; Vasumitra fought them, defeated them and brought the horse back.",
+    "Which river is meant is debated. Some scholars think it was the Indus, which would put the fight in the northwest; others think of the Kali Sindh in Malwa or another river of the same name. Either way, the story fits other signs of war between the Shungas and the Indo-Greeks in these years, such as the Yavana sieges mentioned by [[person:patanjali|Patanjali]]. See [[event:shunga-dynasty|the Shunga dynasty]]."
+   ]
+  },
+  {
+   "heading": "King, and a death among actors",
+   "when": "later 2nd century BCE",
+   "text": [
+    "The Puranas list the Shunga kings after Pushyamitra as Agnimitra, Vasujyeshtha (or Sujyeshtha) and then Vasumitra, and give Vasumitra a reign of about ten years. The names and numbers differ between manuscripts.",
+    "The poet [[person:banabhatta|Banabhatta]], in the 7th century CE, lists kings who died through their own carelessness. One of them is Sumitra, son of Agnimitra, who was too fond of plays and was killed by a man named Mitradeva while among actors. Many historians take Sumitra to be Vasumitra, but this is not certain."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kalidasa's play made him the Shunga prince who turned back the Greeks, and that is how he is remembered."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The record is thin. Kalidasa's play, written several centuries later, tells of his fight with the Yavanas; the Puranas give only his place in the king list and a reign length; Banabhatta's story of his death may or may not be about him."
+  },
+  {
+   "label": "debated",
+   "text": "Which Sindhu river he fought on, and whether he is the Sumitra of Banabhatta's story."
+  }
+ ],
+ "related": [
+  "agnimitra",
+  "pushyamitra-shunga",
+  "banabhatta"
+ ],
+ "sources": [
+  {
+   "title": "Vasumitra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vasumitra",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Kalidasa, Malavikagnimitra (library record search)",
+   "url": "https://openlibrary.org/search?q=Malavikagnimitra+Kalidasa",
+   "unverified": true
+  }
+ ]
+}

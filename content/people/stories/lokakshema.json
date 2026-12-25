@@ -1,0 +1,74 @@
+{
+ "id": "lokakshema",
+ "name": "Lokakshema",
+ "names": {
+  "hi": "लोकक्षेम",
+  "kn": "ಲೋಕಕ್ಷೇಮ",
+  "ta": "லோகக்ஷேமர்",
+  "te": "లోకక్షేముడు",
+  "ml": "ലോകക്ഷേമൻ"
+ },
+ "tagline": "Monk from the Kushan lands who made some of the first Chinese translations of Mahayana Buddhist texts",
+ "life": "active c. 170–190 CE",
+ "regions": [
+  "centralasia",
+  "tibetchina",
+  "northwest"
+ ],
+ "places": [
+  "peshawar"
+ ],
+ "summary": "Lokakshema was a Buddhist monk from the lands of the Kushan empire who travelled to Luoyang, the capital of Han China, in the later second century CE. Working with helpers, he translated some of the earliest Mahayana sutras into Chinese, among them the first version of the Perfection of Wisdom in 8,000 lines. His translations are among the oldest surviving witnesses to Mahayana Buddhism anywhere.",
+ "story": [
+  {
+   "heading": "From the Kushan lands to Luoyang",
+   "when": "c. 160s–170s CE",
+   "text": [
+    "Chinese records call him Zhi Loujiachen, or Zhi Chen for short. The surname Zhi was given to people of the Yuezhi, the people from whom the [[dynasty:kushans|Kushans]] came, so he is thought to have come from the Kushan empire, which then reached from Bactria into the Ganga plain. Where exactly he was born is not recorded.",
+    "He reached Luoyang, the Han capital, around the 160s, and his translations are dated between about 178 and 189 CE. Monks, merchants and pilgrims travelled the same Kushan roads; read [[event:kanishka|the story of Kanishka's reign]]."
+   ]
+  },
+  {
+   "heading": "The first Mahayana texts in Chinese",
+   "when": "c. 178–189 CE",
+   "text": [
+    "His best-known work, dated 179, is a translation of the Ashtasahasrika Prajnaparamita, the Perfection of Wisdom in 8,000 lines, a text on emptiness and the path of the bodhisattva. Another of the same year, the Pratyutpanna Samadhi Sutra, describes a meditation in which one sees the Buddhas of other worlds, among them Amitabha. Chinese catalogues credit him with about a dozen works; scholars today accept fewer as surely his.",
+    "He did not work alone. An Indian monk, called Zhu Shuofo in Chinese, is named as working with him, and Chinese helpers wrote down the translations. Their language is rough and full of sounds copied from Indian words, which makes them hard to read but valuable, since they show these texts as they stood in the second century."
+   ]
+  }
+ ],
+ "legacy": [
+  "With the Parthian monk An Shigao, who came to Luoyang a little before him, he began the long work of putting Indian Buddhist texts into Chinese, which shaped Buddhism in China, Korea and Japan. Through his translations the Mahayana teachings of the Kushan lands reached East Asia."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The translations themselves, some with old prefaces giving dates, and Chinese catalogues of Buddhist texts, the oldest surviving one from the early sixth century."
+  },
+  {
+   "label": "debated",
+   "text": "Which of the works credited to him are really his, and where in the Kushan lands he came from."
+  }
+ ],
+ "related": [
+  "kanishka",
+  "bala"
+ ],
+ "sources": [
+  {
+   "title": "Jan Nattier, A Guide to the Earliest Chinese Buddhist Translations (Soka University, 2008)",
+   "url": "https://openlibrary.org/search?q=Guide+to+the+Earliest+Chinese+Buddhist+Translations+Nattier",
+   "unverified": true
+  },
+  {
+   "title": "Erik Zürcher, The Buddhist Conquest of China (Brill, 1959)",
+   "url": "https://openlibrary.org/search?q=The+Buddhist+Conquest+of+China+Zurcher",
+   "unverified": true
+  },
+  {
+   "title": "Lokaksema (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lokaksema_(Buddhist_monk)",
+   "unverified": true
+  }
+ ]
+}

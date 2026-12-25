@@ -1,0 +1,95 @@
+{
+ "id": "james-outram",
+ "name": "James Outram",
+ "names": {
+  "hi": "जेम्स आउट्रम",
+  "kn": "ಜೇಮ್ಸ್ ಔಟ್ರಮ್",
+  "ta": "ஜேம்ஸ் அவுட்ராம்",
+  "te": "జేమ్స్ ఔట్రామ్",
+  "ml": "ജെയിംസ് ഔട്രം"
+ },
+ "tagline": "Company soldier and political officer who opposed the conquest of Sindh, carried out the annexation of Awadh and fought in the relief of Lucknow in 1857",
+ "life": "1803–1863",
+ "regions": [
+  "west",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "hyderabad_sindh",
+  "lucknow"
+ ],
+ "summary": "James Outram spent forty years in the Company's service in western and northern India. In Sindh he argued for a peaceful settlement with the Mirs and later attacked the conquest in print; in Awadh he wrote the report that supported its annexation and took over the kingdom in 1856. In 1857 he fought his way into besieged Lucknow. British writers called him 'the Bayard of India'; in Lucknow he is remembered as the man who took the kingdom from Wajid Ali Shah.",
+ "story": [
+  {
+   "heading": "Khandesh and Afghanistan",
+   "when": "1803–1842",
+   "text": [
+    "He was born on 29 January 1803 at Butterley Hall in Derbyshire, England, and grew up in Aberdeen. In 1819, aged sixteen, he reached Bombay as a cadet in the Company's army. From 1825 he was the Company's agent in Khandesh, where he recruited Bhils into a local corps and worked to bring the Bhil hill country under Company control; British accounts praise his success, which for the Bhils also meant the end of their independence.",
+    "In the First Anglo-Afghan War of 1838–42 he served on the staff of the Bombay army, led a party that chased the Afghan ruler Dost Mohammad in 1839, and rode in disguise through Baloch country to carry news to the coast. He was then made political agent in Lower Sindh, and in 1841 in Upper Sindh too."
+   ]
+  },
+  {
+   "heading": "Against the conquest of Sindh",
+   "when": "1842–1843",
+   "text": [
+    "In 1842 [[person:sir-charles-napier|Sir Charles Napier]] arrived with full powers and Outram was placed under him. Outram argued for patience with the Talpur Mirs and believed a peaceful settlement was still possible. On 15 February 1843 a large Baloch force attacked the Residency at Hyderabad, where he had a small escort; after several hours the defenders escaped by steamer on the Indus. Two days later Napier won at Miani, and [[event:conquest-of-sindh|Sindh was annexed]]. Outram became one of the sharpest critics of the conquest and wrote a long book against Napier's account. Napier's side said the Mirs had brought the war on themselves."
+   ]
+  },
+  {
+   "heading": "Baroda and Awadh",
+   "when": "1845–1856",
+   "text": [
+    "He was Resident at Satara from 1845 and at Baroda from 1847. In 1851 he reported corruption at the Baroda court and among Company officials there, and in 1852 he was removed; the directors upheld the removal but praised his honesty. After a spell at Aden he became Resident at Lucknow in late 1854.",
+    "Dalhousie asked him to report on Awadh, and his report of 1855 confirmed the picture of misgovernment. Critics, then and since, say it gave Dalhousie the case he already wanted. Outram presented [[person:wajid-ali-shah|Wajid Ali Shah]] with a treaty handing over his kingdom; the king refused to sign and, accounts say, placed his turban in Outram's hands. In February 1856 [[event:annexation-of-awadh|Awadh was annexed]] and Outram became its first Chief Commissioner, but he soon left India because of ill health."
+   ]
+  },
+  {
+   "heading": "Persia and Lucknow",
+   "when": "1857–1863",
+   "text": [
+    "Early in 1857 he commanded a short British war against Persia. When he returned, the [[event:revolt-of-1857|revolt of 1857]] had begun. In September he joined Henry Havelock's force to relieve the Residency at Lucknow. Though senior, he let Havelock keep command until Lucknow was reached, a gesture British writers celebrated. They broke in during late September but were themselves trapped until Colin Campbell brought the garrison out in November. Outram then held the Alambagh outside the city until Lucknow was retaken in March 1858.",
+    "He later sat on the Governor-General's council and was made a baronet. He left India in 1860, died at Pau in France on 11 March 1863, and was buried in Westminster Abbey."
+   ]
+  }
+ ],
+ "legacy": [
+  "He shows how one officer could oppose one annexation and carry out another: a critic of the conquest of Sindh, and the man who took Awadh from its king."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company records and parliamentary papers, including his report on Awadh of 1855, his own book on the conquest of Sindh (1846), and accounts of the siege of Lucknow."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his report on Awadh was a fair account or written to fit a decision already made, and whether Napier or the Mirs were to blame for the war in Sindh, as Outram and Napier argued against each other."
+  }
+ ],
+ "related": [
+  "sir-charles-napier",
+  "wajid-ali-shah",
+  "william-sleeman"
+ ],
+ "sources": [
+  {
+   "title": "Sir James Outram (Westminster Abbey)",
+   "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-james-outram"
+  },
+  {
+   "title": "James Outram (EBSCO Research Starters)",
+   "url": "https://ebsco.com/research-starters/history/james-outram",
+   "unverified": true
+  },
+  {
+   "title": "Lionel J. Trotter, The Bayard of India: A Life of General Sir James Outram (1903)",
+   "url": "https://archive.org/download/bayardofindialif00trotuoft/bayardofindialif00trotuoft.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Sir James Outram, 1st Baronet (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sir_James_Outram,_1st_Baronet",
+   "unverified": true
+  }
+ ]
+}

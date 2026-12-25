@@ -1,0 +1,81 @@
+{
+ "id": "yahya-khan",
+ "name": "Yahya Khan",
+ "names": {
+  "hi": "याह्या ख़ान",
+  "kn": "ಯಾಹ್ಯಾ ಖಾನ್",
+  "ta": "யாஹ்யா கான்",
+  "te": "యాహ్యా ఖాన్",
+  "ml": "യഹ്യാ ഖാൻ"
+ },
+ "tagline": "Army general who ruled Pakistan from 1969 to 1971, held its first free election and ordered the crackdown that led to the birth of Bangladesh",
+ "life": "1917–1980",
+ "regions": [
+  "northwest",
+  "east"
+ ],
+ "places": [
+  "islamabad",
+  "dhaka"
+ ],
+ "summary": "Agha Muhammad Yahya Khan was a career soldier who became Pakistan's army chief in 1966 and took power from Ayub Khan in 1969. He held the country's first general election by universal vote in December 1970, which Sheikh Mujibur Rahman's Awami League won. When he postponed the new assembly and sent the army against East Pakistan in March 1971, a war began that ended with India's victory and the independence of Bangladesh. He resigned in disgrace in December 1971.",
+ "story": [
+  {
+   "heading": "A soldier's career",
+   "when": "1917–1969",
+   "text": [
+    "He was born in 1917 in the Punjab. He was commissioned into the British Indian Army in 1938 and served in the Second World War in North Africa and Italy. After 1947 he rose quickly in the Pakistan army. In the war of 1965 with India he commanded a division in the Chhamb sector of Kashmir. In 1966 Ayub Khan made him commander-in-chief of the army."
+   ]
+  },
+  {
+   "heading": "Election and crackdown",
+   "when": "1969–1971",
+   "text": [
+    "In March 1969, after months of mass protest against Ayub Khan, Yahya took power, declared martial law and promised elections. He broke up West Pakistan's single province into its old provinces and decided that seats would follow population, which gave the more populous east a majority. In the election of December 1970 the Awami League of [[person:sheikh-mujibur-rahman|Sheikh Mujibur Rahman]] won almost every seat in the east, and with them a majority in the whole country.",
+    "Bhutto and the military leadership opposed a government based on Mujib's Six Points. On 1 March 1971 Yahya postponed the first meeting of the National Assembly. Talks with Mujib and Bhutto went on in Dhaka in the middle of March while more troops arrived from the west. On the night of 25 March the army began Operation Searchlight. Mujib was arrested and flown to West Pakistan, and months of killing followed. About ten million refugees fled into India. Read [[event:bangladesh-liberation-war|the story of 1971]]."
+   ]
+  },
+  {
+   "heading": "War and defeat",
+   "when": "1971–1980",
+   "text": [
+    "Yahya had close ties with the United States. In the summer of 1971 Pakistan served as the secret channel through which President Nixon's government opened relations with China, and Washington went on backing Pakistan. [[person:indira-gandhi|Indira Gandhi]] signed a treaty with the Soviet Union in August. On 3 December 1971 Pakistan's air force struck airfields in northern and western India, and India declared war. On 16 December the Pakistani commander in the east surrendered in Dhaka, and about 93,000 soldiers and civilians became prisoners in India.",
+    "Yahya resigned, and on 20 December Zulfikar Ali Bhutto became president. Bhutto's government placed Yahya under house arrest. Pakistan's own inquiry into the defeat, the Hamoodur Rahman Commission, blamed him and his senior generals, but its report was kept secret for decades. He died in Rawalpindi in 1980."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave Pakistan its first fair election and then refused to accept its result. The crackdown he ordered cost Pakistan half its people and gave India its greatest military victory."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The election results of 1970, the instrument of surrender, American diplomatic papers released later, the Hamoodur Rahman Commission report, and the accounts of journalists and diplomats in Dhaka in 1971."
+  },
+  {
+   "label": "debated",
+   "text": "How far Yahya himself, rather than Bhutto and other generals, decided to withhold power from the Awami League, and how many people were killed in East Pakistan in 1971."
+  }
+ ],
+ "related": [
+  "sheikh-mujibur-rahman",
+  "indira-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Yahya Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yahya_Khan",
+   "unverified": true
+  },
+  {
+   "title": "Gary J. Bass, The Blood Telegram: Nixon, Kissinger and a Forgotten Genocide (Knopf, 2013)",
+   "url": "https://openlibrary.org/search?q=The+Blood+Telegram+Bass",
+   "unverified": true
+  },
+  {
+   "title": "Srinath Raghavan, 1971: A Global History of the Creation of Bangladesh (Harvard, 2013)",
+   "url": "https://openlibrary.org/search?q=1971+Global+History+Creation+of+Bangladesh+Raghavan",
+   "unverified": true
+  }
+ ]
+}

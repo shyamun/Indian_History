@@ -1,0 +1,82 @@
+{
+ "id": "khizr-khan-sayyid",
+ "name": "Khizr Khan (Sayyid)",
+ "names": {
+  "hi": "ख़िज़्र ख़ाँ",
+  "kn": "ಖಿಜರ್ ಖಾನ್",
+  "ta": "கிஸ்ர் கான்",
+  "te": "ఖిజర్ ఖాన్",
+  "ml": "ഖിസ്ർ ഖാൻ"
+ },
+ "tagline": "Governor of Multan who joined Timur, took Delhi in 1414 and founded the Sayyid dynasty",
+ "life": "died 1421",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "multan",
+  "delhi"
+ ],
+ "summary": "Khizr Khan was a noble of Multan who lost his post in the struggles after Firuz Shah Tughlaq's death and joined Timur during the invasion of 1398. Timur left him in charge of Multan and Dipalpur. From the Punjab he defeated Mallu Iqbal Khan in 1405, and in 1414 he took Delhi and founded the Sayyid dynasty. He never called himself sultan and recognised Timur's son Shah Rukh as his overlord.",
+ "story": [
+  {
+   "heading": "A family of Multan",
+   "when": "before 1398",
+   "text": [
+    "His father, Malik Sulaiman, was an adopted son of Malik Mardan Daulat, governor of Multan under [[person:firuz-shah-tughlaq|Firuz Shah Tughlaq]], and Khizr Khan followed his father in the post. In the fighting after Firuz Shah's death, Sarang Khan, governor of Dipalpur and brother of the Delhi noble [[person:mallu-iqbal-khan|Mallu Iqbal Khan]], drove him out of Multan.",
+    "The family later claimed to be Sayyids, descendants of the Prophet Muhammad. The Delhi historian Yahya Sirhindi supported the claim by pointing to the recognition of a Sufi, Sayyid Jalaluddin Bukhari of Uch, and to Khizr Khan's good character. Some modern historians doubt it."
+   ]
+  },
+  {
+   "heading": "With Timur",
+   "when": "1398–1405",
+   "text": [
+    "When [[person:timur|Timur]] invaded in 1398, Khizr Khan joined him; some historians describe him as a Punjabi chief who served as an envoy and go-between. Before Timur went home in 1399 he gave Khizr Khan the government of Multan and Dipalpur. Read [[event:timur-sacks-delhi|Timur sacks Delhi]].",
+    "From this base in the Punjab, Khizr Khan became the main rival of Mallu Iqbal, who held Delhi. In November 1405 he defeated and killed Mallu Iqbal in battle."
+   ]
+  },
+  {
+   "heading": "Ruler of Delhi",
+   "when": "1414–1421",
+   "text": [
+    "After [[person:nasir-ud-din-mahmud-shah-tughlaq|Mahmud Shah]], the last Tughlaq sultan, died in 1412 or 1413, the noble Daulat Khan Lodi held Delhi. On 28 May 1414 Khizr Khan captured the city and imprisoned him.",
+    "He did not take the title of sultan. He called himself Rayat-i-Ala and recognised Timur's son Shah Rukh as his overlord, sending him tribute and having his name read in the Friday sermon, while coins went on being struck in the names of earlier Tughlaq sultans. His minister Taj-ul-Mulk led expeditions against the raja of Katehar and to Bayana and Gwalior to make local chiefs pay tribute. Khizr Khan died on 20 May 1421 and was succeeded by his son, Mubarak Shah."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Sayyid dynasty he founded ruled Delhi until 1451, when the Afghan Lodis replaced it. Under the Sayyids Delhi was one power among many in north India rather than the centre of an empire."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tarikh-i Mubarakshahi of Yahya Sirhindi, written in Delhi in the 1430s for the Sayyid sultans, and the Timurid histories of the campaign of 1398."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the family were really Sayyids, and where its roots lay: historians variously describe it as of Arab descent settled in Multan or as a Punjabi family."
+  }
+ ],
+ "related": [
+  "timur",
+  "mallu-iqbal-khan",
+  "nasir-ud-din-mahmud-shah-tughlaq"
+ ],
+ "sources": [
+  {
+   "title": "Khizr Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khizr_Khan"
+  },
+  {
+   "title": "Sayyid dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Sayyid-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Political+and+Military+History+Jackson",
+   "unverified": true
+  }
+ ]
+}

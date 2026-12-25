@@ -1,0 +1,76 @@
+{
+ "id": "sheikh-imam-ud-din",
+ "name": "Sheikh Imam-ud-din",
+ "names": {
+  "hi": "शेख़ इमामुद्दीन",
+  "kn": "ಶೇಖ್ ಇಮಾಮ್-ಉದ್-ದೀನ್",
+  "ta": "ஷேக் இமாமுத்தீன்",
+  "te": "షేక్ ఇమాముద్దీన్",
+  "ml": "ഷെയ്ഖ് ഇമാമുദ്ദീൻ"
+ },
+ "tagline": "Last governor of Kashmir for the Sikh kingdom of Lahore, who held the valley against Gulab Singh in 1846",
+ "life": "1819–1859",
+ "regions": [
+  "himalaya",
+  "northwest"
+ ],
+ "places": [
+  "srinagar",
+  "lahore",
+  "multan"
+ ],
+ "summary": "Sheikh Imam-ud-din was a Muslim noble in the service of the Sikh state at Lahore, and its last governor of Kashmir. When the Treaty of Amritsar gave the valley to Gulab Singh in 1846, he refused to hand it over and beat back the first Dogra force. He gave up only when Company and Lahore troops came against him, and then showed that the chief minister at Lahore had told him to resist. Little else is known of him beyond the official record.",
+ "story": [
+  {
+   "heading": "Father and son",
+   "when": "1819–1845",
+   "text": [
+    "He was the son of Sheikh Ghulam Muhy-ud-din, an official of the Lahore court who governed the Jalandhar Doab. Imam-ud-din served as a young man under the prince Nau Nihal Singh, and in 1841, when his father was sent to restore order in Kashmir, he took over as governor of the Jalandhar Doab. In 1844 he led reinforcements to his father in Kashmir during a rising there. When his father died in 1845, he became governor of the valley."
+   ]
+  },
+  {
+   "heading": "Holding Kashmir",
+   "when": "1846",
+   "text": [
+    "After the Sikh defeat in the war on the Sutlej, the Company took Kashmir from Lahore and, by [[event:treaty-of-amritsar|the Treaty of Amritsar]] of March 1846, handed it to [[person:gulab-singh|Gulab Singh]] of Jammu. Imam-ud-din refused to give up the valley, and his troops defeated the first Dogra force sent to Srinagar.",
+    "The Company sent troops under Henry Lawrence, together with Sikh soldiers from Lahore, to support Gulab Singh. Imam-ud-din gave up in November 1846. At an inquiry in Lahore he produced letters showing that [[person:lal-singh|Lal Singh]], the chief minister, had told him to resist. He was cleared, and his confiscated property in Lahore was given back; Lal Singh was removed from office and exiled."
+   ]
+  },
+  {
+   "heading": "On the British side",
+   "when": "1848–1859",
+   "text": [
+    "In 1848, when [[person:diwan-mulraj|Diwan Mulraj]] rose at Multan, Imam-ud-din led about 2,000 men to help the British officer Herbert Edwardes against him, in the war that ended with [[event:annexation-of-punjab|the annexation of the Punjab]]. The British gave him the title of Nawab and a pension. In 1857 he helped raise cavalry for the British at Delhi. He died at Lahore in March 1859, aged about forty, and was buried near the shrine of Data Ganj Bakhsh."
+   ]
+  }
+ ],
+ "legacy": [
+  "His few months of resistance delayed the start of Dogra rule in Kashmir and exposed divisions inside the Lahore court after its defeat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company records of the transfer of Kashmir, the inquiry at Lahore and Lal Singh's trial in 1846, and Persian chronicles of the Lahore court."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he resisted mainly on Lal Singh's orders, as the letters suggested, or also to keep his own position in the valley."
+  }
+ ],
+ "related": [
+  "gulab-singh",
+  "lal-singh",
+  "henry-lawrence"
+ ],
+ "sources": [
+  {
+   "title": "Imam ud-Din, Shaikh (1819–1859), The Encyclopaedia of Sikhism, Punjabi University Patiala",
+   "url": "https://eos.learnpunjabi.org/IMAM%20UD-DIN%20SHAIKH%20(1819-1859).html"
+  },
+  {
+   "title": "Shaikh Imam-ud-Din (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shaikh_Imam-ud-Din",
+   "unverified": true
+  }
+ ]
+}

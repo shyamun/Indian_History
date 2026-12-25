@@ -1,0 +1,75 @@
+{
+ "id": "muhammad-al-adil",
+ "name": "Muhammad al-Adil",
+ "names": {
+  "hi": "मुहम्मद अल-आदिल",
+  "kn": "ಮುಹಮ್ಮದ್ ಅಲ್-ಆದಿಲ್",
+  "ta": "முகம்மது அல்-ஆதில்",
+  "te": "ముహమ్మద్ అల్-ఆదిల్",
+  "ml": "മുഹമ്മദ് അൽ-ആദിൽ"
+ },
+ "tagline": "Dhovemi, the Buddhist king of the Maldives who, tradition says, became a Muslim in 1153 and the first sultan",
+ "life": "12th century",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "male"
+ ],
+ "summary": "Dhovemi was the Buddhist king of the Maldives who, island tradition says, became a Muslim in 1153 and took the title of sultan. The island chronicles call him Sultan Muhammad al-Adil, 'the just'; he is also known as Sultan Muhammad ibn Abdullah. His conversion turned a Buddhist kingdom into a sultanate that lasted until 1968, and Maldivians treat it as the starting point of their history.",
+ "story": [
+  {
+   "heading": "A Buddhist kingdom in the ocean",
+   "when": "before 1153",
+   "text": [
+    "The first settlers of the islands came mainly from the Indian subcontinent and Sri Lanka, and for centuries most islanders were Buddhists; the remains of monasteries and stupas still show it. The islands sat on the sea routes of the Indian Ocean and sold cowrie shells, dried tuna and coconut products, and Muslim merchants knew them well before the king's conversion. A century and a half earlier, the Chola king [[person:rajaraja-i|Rajaraja I]] had claimed to have taken the islands.",
+    "Old records, the copper plates and the chronicles, say that Dhovemi reigned for about 35 years, about twelve as a Buddhist and the rest as a Muslim."
+   ]
+  },
+  {
+   "heading": "The conversion",
+   "when": "1153",
+   "text": [
+    "Two centuries later, [[person:ibn-battuta|Ibn Battuta]] heard the story the islanders told. A demon from the sea, Rannamaari, came each month and was given a young girl, until a visiting Muslim, Abu al-Barakat, took the girl's place and spent the night reciting the Qur'an. The demon did not come back, and the king became a Muslim. It is a legend, not a record, but it shows that the conversion was already tied to a foreign teacher in local memory.",
+    "Who the teacher was is still argued. His name al-Barbari has been read as pointing to North Africa; Somali tradition also claims him; and later Maldivian writers named him Yusuf Shams al-Din of Tabriz, in Iran. The chronicles say the king sent envoys to every atoll to spread the new faith and built mosques; the oldest mosque of Malé is credited to him. Tradition says he sailed for Mecca on pilgrimage late in life and never came back. The line he began is told on the page of [[dynasty:maldives-sultanate|the Sultanate of the Maldives]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "In September 2026 the Maldives marked 900 years, by the Islamic calendar, since his conversion; President Mohamed Muizzu led the events and laid the foundation stone of a grand mosque named after Sultan Muhammad ibn Abdullah."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The loamaafaanu copper plates, written in the decades after the conversion, are the oldest written records of the islands. Ruins of Buddhist sites confirm the islands' older faith."
+  },
+  {
+   "label": "tradition",
+   "text": "The demon story comes from Ibn Battuta, two centuries later; the date 1153 and the details of the king's later life come from the much later royal chronicles."
+  },
+  {
+   "label": "debated",
+   "text": "Who the teacher Abu al-Barakat was, and the exact years of the reign, which different records give differently."
+  }
+ ],
+ "related": [
+  "ibn-battuta",
+  "khadija-of-the-maldives",
+  "muhammad-thakurufaanu"
+ ],
+ "sources": [
+  {
+   "title": "Maldives celebrates 900 Hijri years since conversion to Islam (The New Arab, 14 September 2026)",
+   "url": "https://www.newarab.com/news/maldives-celebrates-900-hijri-years-conversion-islam"
+  },
+  {
+   "title": "Maldives: History, in Maldives: A Country Study (Library of Congress, 1994)",
+   "url": "https://countrystudies.us/maldives/1.htm"
+  },
+  {
+   "title": "Dhovemi of the Maldives (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dhovemi_of_the_Maldives",
+   "unverified": true
+  }
+ ]
+}

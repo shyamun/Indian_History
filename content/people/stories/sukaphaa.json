@@ -1,0 +1,85 @@
+{
+ "id": "sukaphaa",
+ "name": "Sukaphaa (Siu-Ka-Pha)",
+ "names": {
+  "hi": "सुकाफ़ा (सिउ-का-फा)",
+  "kn": "ಸುಕಾಫಾ (ಸಿಯು-ಕಾ-ಫಾ)",
+  "ta": "சுகாபா (சியு-கா-பா)",
+  "te": "సుకాఫా (సియు-కా-ఫా)",
+  "ml": "സുകഫാ (സിയു-ക-ഫാ)"
+ },
+ "tagline": "Tai prince who crossed the Patkai hills in 1228 and founded the Ahom kingdom of Assam",
+ "life": "died 1268",
+ "regions": [
+  "northeast",
+  "seasia"
+ ],
+ "places": [
+  "sivasagar"
+ ],
+ "summary": "Sukaphaa (Siu-Ka-Pha) was a Tai prince who, according to the Ahom chronicles, left his home in Mong Mao around 1215 and crossed the Patkai hills into the upper Brahmaputra valley in 1228. After some twenty-five years of moving from place to place, he settled at Charaideo. The small state he began became the [[dynasty:ahoms|Ahom kingdom]], which ruled much of the valley until 1826. Assam remembers him every 2 December as Sukaphaa Divas, or Asom Divas.",
+ "story": [
+  {
+   "heading": "Out of Mong Mao",
+   "when": "c. 1215–1228",
+   "text": [
+    "The buranjis, the Ahom court chronicles, say that Sukaphaa was a prince of Mong Mao, a Tai state in the valley of the Shweli river on today's border between Myanmar and China, though different texts give his home differently. He left around 1215. Some versions say he went after a quarrel over the succession; others give no reason. With him went nobles, soldiers and their families, with horses and elephants. The chronicles give numbers, but they differ and cannot be checked.",
+    "In 1228 the group crossed the Patkai hills by an eastern pass and came down into the upper Brahmaputra valley. Read [[event:ahom-kingdom-founded|the founding of the Ahom kingdom]]."
+   ]
+  },
+  {
+   "heading": "Years of wandering",
+   "when": "1228–c. 1253",
+   "text": [
+    "He did not found a capital at once. The chronicles name many places he tried and left, among them Tipam, Abhaypur and Habung, and sites along the Dikhow and Dihing rivers. Some were left because of floods or poor land, others because of conflict.",
+    "Two peoples of the upper valley, the Morans and the Borahis, appear often in these accounts. The chronicles say he won them over by both force and friendship, and that their people married into Tai families. He avoided full war with the larger Chutiya and Dimasa kingdoms."
+   ]
+  },
+  {
+   "heading": "Charaideo",
+   "when": "c. 1253–1268",
+   "text": [
+    "Around 1253 he settled at Charaideo, in low hills near today's Sivasagar, and organised a small state. His closest followers became its first great officers; tradition traces the high titles of Burhagohain and Borgohain to his time. He took the Tai royal title Chao Pha, 'lord of heaven', which later appears in Assamese as Swargadeo.",
+    "He died in 1268 and was succeeded by his son [[person:suteuphaa|Suteuphaa]]. Charaideo stayed sacred. Ahom kings and nobles were buried there in great earthen mounds called maidams, and in 2024 UNESCO added the mound burials of the Ahom dynasty to its World Heritage List."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded one of the longest-lasting ruling houses in South Asian history. The kingdom that later held off the Mughals at [[event:battle-of-saraighat|Saraighat]] grew from his band of followers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Almost everything about his life comes from the buranjis, written down or copied long after his time, and from Ahom family and priestly traditions."
+  },
+  {
+   "label": "evidence",
+   "text": "Charaideo and its burial mounds, and the Tai language, script and royal titles the Ahoms kept, which link them to the Shan, Lao and Thai."
+  },
+  {
+   "label": "debated",
+   "text": "Where exactly Mong Mao lay, why he left (a quarrel over succession, pressure from neighbours, or the search for land), and how far the early dates of the chronicles can be trusted."
+  }
+ ],
+ "related": [
+  "suteuphaa",
+  "suhungmung",
+  "lachit-borphukan"
+ ],
+ "sources": [
+  {
+   "title": "Moidams – the Mound-Burial System of the Ahom Dynasty, decision 46 COM 8B.16 (UNESCO World Heritage Committee, 2024)",
+   "url": "https://whc.unesco.org/en/decisions/8608"
+  },
+  {
+   "title": "Edward Gait, A History of Assam (1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "Sukaphaa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sukaphaa",
+   "unverified": true
+  }
+ ]
+}

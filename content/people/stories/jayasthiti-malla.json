@@ -1,0 +1,77 @@
+{
+ "id": "jayasthiti-malla",
+ "name": "Jayasthiti Malla",
+ "names": {
+  "hi": "जयस्थिति मल्ल",
+  "kn": "ಜಯಸ್ಥಿತಿ ಮಲ್ಲ",
+  "ta": "ஜெயஸ்திதி மல்லர்",
+  "te": "జయస్థితి మల్లుడు",
+  "ml": "ജയസ്ഥിതി മല്ലൻ"
+ },
+ "tagline": "Malla king who brought order to the Kathmandu valley in the late fourteenth century and is remembered for its code of castes and laws",
+ "life": "died 1395",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Jayasthiti Malla came to the Kathmandu valley as an outsider, married the heiress of the royal house of Bhaktapur, and by 1382 had made himself master of the whole valley after a century of earthquakes, raids and quarrelling nobles. Later chronicles credit him with dividing society into sixty-four occupational castes and with rules for land, houses and measures. Historians agree that he restored a strong monarchy, but debate how much of the famous social code was really his work. His descendants ruled the valley until 1769.",
+ "story": [
+  {
+   "heading": "A troubled valley",
+   "when": "1255–1382",
+   "text": [
+    "The century before him was hard for the valley. A great earthquake in 1255 killed many people, including the king, and in 1349 an army of [[person:shamsuddin-ilyas-shah|Shamsuddin Ilyas Shah]], the sultan of Bengal, raided it and damaged temples such as Swayambhu and Pashupatinath. Power was split between the royal houses of Bhaktapur and Patan and the great noble families.",
+    "Jayasthiti's origins are not clear. Some later accounts link him with the royal family of Mithila, south of the hills; others are silent. Around 1354 he married Rajalladevi, the young heiress of the Bhaktapur house, in a match arranged by her grandmother Devaladevi, who held power there. For years he worked through the queen's court, and after a long struggle with the nobles he was the undisputed ruler of the valley by 1382."
+   ]
+  },
+  {
+   "heading": "Order and law",
+   "when": "1382–1395",
+   "text": [
+    "The best-known story about him is told in chronicles written long afterwards. It says that with the help of learned Brahmins he arranged the people of the valley, Hindu and Buddhist alike, into sixty-four castes by occupation, each with its own duties and dress, and laid down rules for measuring land, building houses and selling property. Records from his own time are fewer but real: a chronicle written in his reign, the Gopalarajavamshavali, praises him, and a Newar version of the old Sanskrit law book of Narada was made at his court.",
+    "He died in 1395. His three sons ruled jointly for a while, and his grandson [[person:yaksha-malla|Yaksha Malla]] was the last to hold the whole valley before it split into rival kingdoms. Read about [[dynasty:kings-of-nepal|the kings of Nepal]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Many Nepalis still see him as the lawgiver who shaped Newar society, while others point out that the caste order credited to him grew over a long time."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions and manuscripts of his reign, and the Gopalarajavamshavali, a chronicle compiled in his time."
+  },
+  {
+   "label": "tradition",
+   "text": "The detailed story of his sixty-four castes and building rules, which comes from chronicles written centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "Where he came from, and how much of the social code he actually made."
+  }
+ ],
+ "related": [
+  "yaksha-malla",
+  "shamsuddin-ilyas-shah",
+  "jaya-prakash-malla"
+ ],
+ "sources": [
+  {
+   "title": "Jayasthiti Malla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jayasthiti_Malla",
+   "unverified": true
+  },
+  {
+   "title": "Luciano Petech, Medieval History of Nepal (c. 750–1482), 2nd ed. (IsMEO, Rome, 1984)",
+   "url": "https://openlibrary.org/search?q=Medieval+History+of+Nepal+Petech",
+   "unverified": true
+  },
+  {
+   "title": "Mary Shepherd Slusser, Nepal Mandala: A Cultural Study of the Kathmandu Valley (Princeton, 1982)",
+   "url": "https://openlibrary.org/search?q=Nepal+Mandala+Slusser",
+   "unverified": true
+  }
+ ]
+}

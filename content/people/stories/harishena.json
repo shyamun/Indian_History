@@ -1,0 +1,78 @@
+{
+ "id": "harishena",
+ "name": "Harishena",
+ "names": {
+  "hi": "हरिषेण",
+  "kn": "ಹರಿಷೇಣ",
+  "ta": "ஹரிசேனர்",
+  "te": "హరిషేణుడు",
+  "ml": "ഹരിഷേണൻ"
+ },
+ "tagline": "Court poet and minister who wrote Samudragupta's praise on Ashoka's pillar, now at Prayagraj",
+ "life": "mid-4th century",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "prayagraj",
+  "kausambi"
+ ],
+ "summary": "Harishena was an officer and poet at the court of [[person:samudragupta|Samudragupta]]. He composed the long Sanskrit praise poem carved on the old Ashokan pillar now in the fort at Prayagraj, the main record of how the Gupta empire was made. In it he names himself, his offices and his father. Everything we know of him comes from that one inscription.",
+ "story": [
+  {
+   "heading": "Officer and poet",
+   "when": "c. 350–375",
+   "text": [
+    "At the end of the poem Harishena gives his own titles. He was sandhivigrahika, minister of peace and war; kumaramatya, a high office of the court; and mahadandanayaka, a senior officer whose duties seem to have covered the army and justice. He calls himself the son of Dhruvabhuti, who also held the rank of mahadandanayaka, and the servant of the king. The carving itself was overseen by another officer, Tilabhattaka.",
+    "So Harishena was no wandering poet. He was a senior official, probably close to the king's own decisions on war and alliance, writing about campaigns he may have helped to run."
+   ]
+  },
+  {
+   "heading": "The pillar poem",
+   "when": "c. 350–375",
+   "text": [
+    "The poem, a prashasti, is written partly in verse and partly in long, ornate prose. It tells how [[person:chandragupta-i|Chandragupta I]] chose Samudragupta as his heir, and then sorts the king's conquests into classes: kings of the north 'uprooted', twelve kings of the south, among them [[person:vishnugopa-of-kanchi|Vishnugopa of Kanchi]], captured and set free, forest chiefs made servants, frontier kingdoms and republics that paid tribute, and distant rulers who sent gifts. It also praises the king as a poet and musician. See [[event:samudragupta-campaigns|Samudragupta's campaigns]].",
+    "It was carved on a polished sandstone pillar that already carried the edicts of [[person:ashoka|Ashoka]], some six centuries older. The pillar may first have stood at Kaushambi, since some of its Ashokan edicts are addressed to officials there. Harishena's work became a model for royal praise in Sanskrit, carved on stone and copper for the next thousand years."
+   ]
+  }
+ ],
+ "legacy": [
+  "His poem names more kings and peoples than any other record of its time. Historians use it carefully, because it is praise and mentions no setbacks, but without it the making of the Gupta empire would be almost unknown."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Allahabad (Prayagraj) pillar inscription itself, in which he names his offices and his father. No other record of him is known."
+  },
+  {
+   "label": "debated",
+   "text": "When exactly the poem was carved, and how far it exaggerates. He should not be confused with Harishena, the Vakataka king of the late fifth century in whose time the finest Ajanta caves were made."
+  }
+ ],
+ "related": [
+  "samudragupta",
+  "chandragupta-i",
+  "vishnugopa-of-kanchi"
+ ],
+ "sources": [
+  {
+   "title": "Allahabad Pillar Inscription of Samudragupta (e-PG Pathshala, INFLIBNET, module on Indian epigraphy)",
+   "url": "https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001689/M022047/ET/1504072712P08-M33-AllahabadPillarInscriptionofSamudragupta-ET.pdf"
+  },
+  {
+   "title": "Allahabad Pillar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Allahabad_Pillar",
+   "unverified": true
+  },
+  {
+   "title": "D. C. Sircar, Select Inscriptions Bearing on Indian History and Civilization, volume 1 (1942) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Sircar+Select+Inscriptions+Bearing+on+Indian+History",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and Their Successors, Corpus Inscriptionum Indicarum volume 3 (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  }
+ ]
+}

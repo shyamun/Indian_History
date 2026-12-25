@@ -1,0 +1,91 @@
+{
+ "id": "aliya-rama-raya",
+ "name": "Aliya Rama Raya",
+ "names": {
+  "hi": "आलिय राम राय",
+  "kn": "ಅಳಿಯ ರಾಮರಾಯ",
+  "ta": "அளிய ராமராயர்",
+  "te": "అళియ రామరాయలు",
+  "ml": "അളിയ രാമരായർ"
+ },
+ "tagline": "Telugu warrior and politician who ruled Vijayanagara as regent for over twenty years and was killed at Talikota",
+ "life": "1484–1565",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi",
+  "talikota",
+  "golconda"
+ ],
+ "summary": "Rama Raya, of the Aravidu family, began his career as a commander of the sultan of Golconda and rose to become the real ruler of [[dynasty:vijayanagara|Vijayanagara]]. He married a daughter of Krishnadevaraya, which is why Kannada tradition calls him Aliya ('son-in-law') Rama Raya. From about 1542 he governed in the name of the young king Sadashiva Raya and played the Deccan sultanates against one another. In 1565 four of them united against him, and he was captured and beheaded at Talikota.",
+ "story": [
+  {
+   "heading": "A commander between kingdoms",
+   "when": "1484–1542",
+   "text": [
+    "Rama Raya was a Telugu warrior from the Aravidu family. The historian Richard Eaton notes that he first appears in the records in 1512, when Sultan Quli of Golconda enrolled him as a military commander and gave him land. Serving a sultan was not unusual: soldiers and officers in the Deccan often moved between Hindu and Muslim courts.",
+    "He later moved to Vijayanagara and married a daughter of [[person:krishnadevaraya|Krishnadevaraya]]; his brother Tirumala married another. After Krishnadevaraya died in 1529, his brother Achyuta Deva Raya ruled, and Rama Raya's influence grew. When Achyuta died in 1542 there was a struggle for the throne. It ended with the young Sadashiva Raya as king and Rama Raya, with his brothers [[person:tirumala-deva-raya|Tirumala]] and Venkatadri, holding real power."
+   ]
+  },
+  {
+   "heading": "Playing the sultans against each other",
+   "when": "1542–1564",
+   "text": [
+    "For over twenty years Rama Raya ruled in Sadashiva's name. He hired Muslim cavalry and gunners, and he gave shelter at Vijayanagara to the exiled Golconda prince [[person:ibrahim-qutb-shah|Ibrahim]], who later became sultan. His main policy was to keep the five Deccan sultanates divided. He allied first with one and then another, sent armies to help Bijapur or Ahmadnagar or Golconda, and took land and payments as his price.",
+    "In the early 1560s Vijayanagara's armies, allied with Bijapur and Golconda, invaded Ahmadnagar. Persian writers later complained of great destruction and of disrespect shown to the sultans and to Muslim places of worship. Whether or not these accounts are exaggerated, the sultans came to see Rama Raya as a danger to all of them. In 1564 four of them made peace with one another and formed an alliance."
+   ]
+  },
+  {
+   "heading": "Talikota",
+   "when": "January 1565",
+   "text": [
+    "The armies met south of the Krishna river, in what is called the [[event:battle-of-talikota|battle of Talikota]]. Rama Raya, by then very old, is said to have directed his centre from a litter. The battle went well for Vijayanagara at first, but the allied artillery and cavalry broke his lines. Accounts differ on why: some say an elephant threw down his litter, others that two commanders in his service changed sides. He was captured and brought to Hussain Nizam Shah I of Ahmadnagar, who had him beheaded at once. His army fled, and in the following months the capital at Hampi was sacked."
+   ]
+  }
+ ],
+ "legacy": [
+  "His death ended Vijayanagara's greatness, though the kingdom lived on under his brother's Aravidu dynasty. Historians still argue whether he was a clever statesman who overreached or a ruler whose arrogance united his enemies; many now see him as a typical figure of a Deccan where courts, soldiers and ideas crossed religious lines."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories from the Deccan courts, above all Firishta, written for the victors, and the Golconda chronicle Tarikh-i Muhammad Qutb Shah; Portuguese and Italian accounts of the battle and the sack; inscriptions of the period."
+  },
+  {
+   "label": "tradition",
+   "text": "Kannada and Telugu chronicles and ballads, which tell his fall as a tragedy or a betrayal."
+  },
+  {
+   "label": "debated",
+   "text": "His exact birth year (1484 is the date most often given), how far his own policy caused the alliance against him, and whether commanders betrayed him at Talikota."
+  }
+ ],
+ "related": [
+  "krishnadevaraya",
+  "tirumala-deva-raya",
+  "hussain-nizam-shah-i"
+ ],
+ "sources": [
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761, chapter 4: \"Rama Raya (1484–1565)\" (Cambridge University Press, 2005)",
+   "url": "https://cambridge.org/core/books/social-history-of-the-deccan-13001761/rama-raya-14841565-elite-mobility-in-a-persianized-world/EABCC41A5AAFC5E0672C759AB59C053A"
+  },
+  {
+   "title": "Battle of Talikota (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battle-of-Talikota",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire (Vijayanagar) (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/ebooks/3310",
+   "unverified": true
+  },
+  {
+   "title": "Rama Raya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rama_Raya",
+   "unverified": true
+  }
+ ]
+}

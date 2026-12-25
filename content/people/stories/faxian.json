@@ -1,0 +1,98 @@
+{
+ "id": "faxian",
+ "name": "Faxian",
+ "names": {
+  "hi": "फ़ाह्यान",
+  "kn": "ಫಾಹಿಯಾನ್",
+  "ta": "பாஹியான்",
+  "te": "ఫాహియాన్",
+  "ml": "ഫാഹിയാൻ"
+ },
+ "tagline": "Chinese monk who walked to Gupta India for the rules of monastic life and wrote the first surviving Chinese account of it",
+ "life": "c. 337–422",
+ "regions": [
+  "ganga",
+  "northwest",
+  "east",
+  "lanka",
+  "centralasia",
+  "tibetchina",
+  "seasia"
+ ],
+ "places": [
+  "pataliputra",
+  "bodhgaya",
+  "anuradhapura"
+ ],
+ "summary": "Faxian (Fa-hsien) was a Chinese Buddhist monk who left Chang'an in 399, at about sixty, to find complete copies of the Vinaya, the rules for monks. He crossed Central Asia, travelled through the Gupta lands of the Ganga plain, studied Sanskrit at Pataliputra, and came home by sea through Sri Lanka and Southeast Asia in 412. His short book, the Record of Buddhist Kingdoms, is the oldest surviving eyewitness account of India by a Chinese visitor.",
+ "story": [
+  {
+   "heading": "A monk in search of rules",
+   "when": "c. 337–402",
+   "text": [
+    "Chinese biographies say he was born in what is now Shanxi in northern China and became a monk as a child. Chinese monasteries had many Buddhist texts by then, but only parts of the Vinaya. In 399 Faxian set out with four other monks, among them [[person:huijing|Huijing]] and [[person:daozheng|Daozheng]]. They crossed the desert beyond Dunhuang, where, he wrote, the bones of the dead were the only signposts, visited the Buddhist kingdom of Khotan, and climbed over the Pamirs."
+   ]
+  },
+  {
+   "heading": "Through India",
+   "when": "c. 402–408",
+   "text": [
+    "In Gandhara he saw the great stupa at Peshawar that tradition linked with [[event:kanishka|Kanishka]]. Some companions turned back, and Huijing died of cold crossing the mountains near Nagarahara. From Mathura Faxian entered what he called the Middle Kingdom, the Gupta heartland. He wrote that people did not have to register their households, that only those who farmed the king's land paid a share of the crop, and that the king ruled without the death penalty. He also recorded that the Chandalas had to live apart and strike a piece of wood to warn others when they entered a town.",
+    "He visited Lumbini, Bodh Gaya, Sarnath, Rajgir and Kushinagar, and spent about three years at Pataliputra learning Sanskrit and copying texts, among them the Vinaya of the Mahasanghika school. Daozheng chose to stay in India, and Faxian went on alone. Read the whole journey in [[event:faxian-in-india|Faxian in India]]."
+   ]
+  },
+  {
+   "heading": "By sea to China",
+   "when": "c. 408–412",
+   "text": [
+    "He spent two years at Tamralipti, the port of Bengal, then sailed to Sri Lanka and stayed two years at the Abhayagiri monastery in Anuradhapura, where the sight of a Chinese silk fan offered at a shrine made him weep. On the way home storms drove his ship to a land he called Yepoti, probably in Java or Sumatra, and then far north to the coast of Shandong, where he landed in 412."
+   ]
+  },
+  {
+   "heading": "Translator and author",
+   "when": "412–c. 422",
+   "text": [
+    "At Jiankang (Nanjing) he worked with the Indian monk [[person:buddhabhadra|Buddhabhadra]] to translate the Mahasanghika Vinaya and a version of the Mahaparinirvana sutra, and around 414 he wrote his book. Strangely, he never names the Gupta king whose lands he crossed, Chandragupta II. He died around 422, by tradition at about eighty-six."
+   ]
+  }
+ ],
+ "legacy": [
+  "His book, translated into French in 1836 and into English several times in the nineteenth century, helped archaeologists such as Alexander Cunningham find forgotten Buddhist sites. His picture of mild laws and free hospitals shaped the modern idea of a Gupta 'golden age', though historians now read it with care: he wrote as a devout pilgrim who saw mostly monasteries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Record of Buddhist Kingdoms, written around 414, and the texts he brought back, whose translations survive in the Chinese Buddhist canon."
+  },
+  {
+   "label": "tradition",
+   "text": "His birthplace, childhood and age at death come from later Chinese biographies of eminent monks and are not certain."
+  },
+  {
+   "label": "debated",
+   "text": "How accurate his picture of a peaceful, lightly taxed India is, and where some places he names, such as Yepoti, lay."
+  }
+ ],
+ "related": [
+  "xuanzang",
+  "buddhabhadra",
+  "chandragupta-ii"
+ ],
+ "sources": [
+  {
+   "title": "Faxian (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Faxian",
+   "unverified": true
+  },
+  {
+   "title": "James Legge (translator), A Record of Buddhistic Kingdoms: the travels of Fa-Hien (1886), Project Gutenberg",
+   "url": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

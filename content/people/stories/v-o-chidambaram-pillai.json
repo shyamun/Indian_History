@@ -1,0 +1,80 @@
+{
+ "id": "v-o-chidambaram-pillai",
+ "name": "V. O. Chidambaram Pillai",
+ "names": {
+  "hi": "वी. ओ. चिदंबरम पिल्लै",
+  "kn": "ವ. ಉ. ಚಿದಂಬರಂ ಪಿಳ್ಳೈ",
+  "ta": "வ. உ. சிதம்பரம் பிள்ளை",
+  "te": "వ.ఉ. చిదంబరం పిళ్ళై",
+  "ml": "വി. ഒ. ചിദംബരം പിള്ള"
+ },
+ "tagline": "Tuticorin lawyer who launched an Indian-owned steamship line against British shipping in 1906 and was jailed for sedition; 'Kappalottiya Tamizhan'",
+ "life": "1872–1936",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "tuticorin",
+  "madras"
+ ],
+ "summary": "V. O. Chidambaram Pillai, a lawyer of Tuticorin, answered the swadeshi call by founding the Swadeshi Steam Navigation Company in 1906 to compete with British ships on the route to Colombo. In 1908 he backed a strike at the Coral Mills, was arrested and was sentenced to transportation for life for sedition, a sentence later reduced. He came out of jail in 1912 poor and in poor health, and spent his later years writing in Tamil. Tamils remember him as 'Kappalottiya Tamizhan', the Tamil who sailed ships.",
+ "story": [
+  {
+   "heading": "A lawyer in Tuticorin",
+   "when": "1872–1905",
+   "text": [
+    "He was born on 5 September 1872 at Ottapidaram in Tirunelveli district, the son of a lawyer, and became a pleader himself. He moved to Tuticorin, a busy port on the Tamil coast, and was drawn to the more radical wing of the Congress led by [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]]. When [[event:partition-of-bengal-and-swadeshi|the partition of Bengal]] in 1905 set off the swadeshi movement, he took it up in the south, together with his friend the poet [[person:subramania-bharati|Subramania Bharati]]."
+   ]
+  },
+  {
+   "heading": "Swadeshi ships",
+   "when": "1906–1908",
+   "text": [
+    "Shipping between Tuticorin and Colombo was controlled by the British India Steam Navigation Company. In October 1906 he founded the Swadeshi Steam Navigation Company with Indian shareholders and bought two steamships, the Gallia and the Lawoe, to run the route. The British company cut its fares sharply and even offered free tickets to drive the new firm out, and officials put pressure on its supporters.",
+    "In February 1908 the workers of the British-owned Coral Mills at Tuticorin struck over long hours and low pay. Chidambaram Pillai and the speaker [[person:subramania-siva|Subramania Siva]] supported them, and the strike won some of its demands, one of the first political strikes in the south."
+   ]
+  },
+  {
+   "heading": "Prison and after",
+   "when": "1908–1936",
+   "text": [
+    "On 12 March 1908 he and Siva were arrested. The next day crowds in Tirunelveli and Tuticorin attacked government offices, and the police fired, killing four people. On 6 July 1908 a court sentenced him to transportation for life for seditious speeches. He appealed to the Madras High Court, and the sentence was later reduced; questions about his case were asked in the British Parliament. In Coimbatore jail he was made to turn an oil press like a bullock. Without him the shipping company lost support and was wound up in 1911.",
+    "He was released in 1912, his health and fortune ruined, and lived the rest of his life in hardship. He wrote and edited books in Tamil, including a commentary on the Tirukkural, and translated works of the English writer James Allen. He died at Tuticorin on 18 November 1936."
+   ]
+  }
+ ],
+ "legacy": [
+  "Tuticorin's port now carries his name as V. O. Chidambaranar Port, and his shipping company is remembered as one of the boldest attempts to meet British business with Indian enterprise. A Tamil film of 1961, Kappalottiya Thamizhan, told his story."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court and police records of the Tirunelveli sedition case, questions and answers in the British House of Commons in 1908 and 1912, the records of the shipping company, and his own Tamil writings."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of how he is remembered, including the details of his suffering in jail, comes from Tamil biographies, songs and the film of 1961."
+  }
+ ],
+ "related": [
+  "bal-gangadhar-tilak",
+  "subramania-bharati",
+  "subramania-siva"
+ ],
+ "sources": [
+  {
+   "title": "Tinnevelly sedition trial, House of Commons debate, 27 October 1908 (Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1908/oct/27/tinnevelly-sedition-trial"
+  },
+  {
+   "title": "A. R. Venkatachalapathy, Swadeshi Steam: V. O. Chidambaram Pillai and the Battle against the British Maritime Empire (Penguin, 2023)",
+   "url": "https://openlibrary.org/search?q=Venkatachalapathy+Swadeshi+Steam",
+   "unverified": true
+  },
+  {
+   "title": "V. O. Chidambaram Pillai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/V._O._Chidambaram_Pillai",
+   "unverified": true
+  }
+ ]
+}

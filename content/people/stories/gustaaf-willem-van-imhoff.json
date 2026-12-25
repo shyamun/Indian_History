@@ -1,0 +1,86 @@
+{
+ "id": "gustaaf-willem-van-imhoff",
+ "name": "Gustaaf Willem van Imhoff",
+ "names": {
+  "hi": "गुस्ताफ़ विलेम फ़ान इमहॉफ़",
+  "kn": "ಗುಸ್ತಾಫ್ ವಿಲ್ಲೆಮ್ ವಾನ್ ಇಮ್‌ಹಾಫ್",
+  "ta": "குஸ்டாஃப் வில்லெம் வான் இம்ஹாஃப்",
+  "te": "గుస్తాఫ్ విల్లెమ్ వాన్ ఇమ్‌హోఫ్",
+  "ml": "ഗുസ്താഫ് വില്ലം വാൻ ഇംഹോഫ്"
+ },
+ "tagline": "Dutch East India Company governor of Ceylon whose warning to Travancore in 1739 led to the war that ended at Colachel",
+ "life": "1705–1750",
+ "regions": [
+  "lanka",
+  "south",
+  "seasia"
+ ],
+ "places": [
+  "colombo",
+  "colachel"
+ ],
+ "summary": "Gustaaf Willem van Imhoff was a senior official of the Dutch East India Company (the VOC). He governed its lands in Ceylon from 1736 to 1740, a post that also oversaw the Company's pepper trade on the Malabar coast. In 1739 he visited Cochin, warned Marthanda Varma of Travancore to stop his conquests and advised his superiors to use force; the war that followed ended in the Dutch surrender at Colachel in 1741. He later became Governor-General of the VOC at Batavia, from 1743 until his death in 1750.",
+ "story": [
+  {
+   "heading": "A Company man in Ceylon",
+   "when": "1705–1739",
+   "text": [
+    "He was born in 1705 at Leer in East Frisia, in north-western Germany, and made his career in Asia in the service of the [[dynasty:european-companies|Dutch East India Company]]. In 1736 the Company sent him to Colombo as governor of Ceylon. The Dutch then held the coasts of the island, while the kingdom of Kandy ruled the hills inland. Records show that he kept working relations with Kandy's king, Vira Narendra Sinha. When he left in March 1740 he wrote a long memoir of advice for his successor, which survives."
+   ]
+  },
+  {
+   "heading": "The warning to Travancore",
+   "when": "1739–1741",
+   "text": [
+    "From Colombo the governor also directed the Company's trade on the Malabar coast, which was run from Cochin. In January 1739 van Imhoff went to Cochin to see it for himself. [[person:marthanda-varma|Marthanda Varma]] of Travancore was taking over the small kingdoms whose rulers had promised their pepper to the Dutch. Van Imhoff met the king, demanded that he give the kingdom of Elayadathu Swarupam back to its queen, and warned that the Company would use force.",
+    "Later Travancore histories say the king answered that if the Dutch invaded, he might one day invade Europe with his fishing boats. The story shows how the meeting was remembered, but its words cannot be checked. Dutch records show that van Imhoff told his superiors at Batavia that Travancore had to be checked by arms. The war that followed went badly for the Dutch, and in August 1741 their force at Colachel surrendered. Read [[event:battle-of-colachel|the battle of Colachel]]."
+   ]
+  },
+  {
+   "heading": "Batavia",
+   "when": "1740–1750",
+   "text": [
+    "He went on to Batavia (Jakarta), the Company's headquarters in Asia. There, in 1740, he opposed the harsh policy of the Governor-General, Adriaan Valckenier, towards the city's Chinese residents, which ended that October in a massacre of thousands. Van Imhoff was arrested and sent home. The Company's directors instead made him Governor-General, and he ruled at Batavia from 1743 until he died in 1750. Those years belong mostly to the history of Java, not of India."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Kerala and Tamil Nadu he is remembered as the Dutch governor who threatened Travancore and so set off the war that ended at Colachel."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The records of the Dutch East India Company in the National Archives of the Netherlands, and his own memoir for his successor in Ceylon, published in English translation in Colombo."
+  },
+  {
+   "label": "tradition",
+   "text": "Nineteenth-century Travancore histories, such as P. Shungoonny Menon's of 1878, which keep the story of his threat and the king's reply."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the famous exchange of threats really took place, and how far the war he urged had the backing of the Company's government at Batavia; some accounts say it did not."
+  }
+ ],
+ "related": [
+  "marthanda-varma",
+  "eustachius-de-lannoy",
+  "ramayyan-dalawa"
+ ],
+ "sources": [
+  {
+   "title": "Memoir left by Gustaaf Willem Baron van Imhoff, Governor and Director of Ceylon, to his successor Willem Maurits Bruynink, 1740 (South Asia Commons)",
+   "url": "https://southasiacommons.net/artifacts/4999991/memoir-left-by-gustaaf-willem-baron-van-imhoff-governor-and-director-of-ceylon-to-his-successor-willem-maurits-bruynink-1740",
+   "unverified": true
+  },
+  {
+   "title": "Imhoff, Gustav Wilhelm Baron van (Deutsche Biographie)",
+   "url": "https://www.deutsche-biographie.de/sfz36370.html",
+   "unverified": true
+  },
+  {
+   "title": "Gustaaf Willem van Imhoff (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gustaaf_Willem_van_Imhoff",
+   "unverified": true
+  }
+ ]
+}

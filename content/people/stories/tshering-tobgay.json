@@ -1,0 +1,85 @@
+{
+ "id": "tshering-tobgay",
+ "name": "Tshering Tobgay",
+ "names": {
+  "hi": "शेरिंग तोबगे",
+  "kn": "ಶೆರಿಂಗ್ ತೋಬ್ಗೇ",
+  "ta": "ஷெரிங் டோப்கே",
+  "te": "షెరింగ్ తోబ్గే",
+  "ml": "ഷെറിങ് ടോബ്‌ഗെ"
+ },
+ "tagline": "Engineer and civil servant who led Bhutan's opposition, was prime minister during the Doklam standoff of 2017, and returned to office in 2024",
+ "life": "born 1965",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "doklam",
+  "gangtok",
+  "rajgir"
+ ],
+ "summary": "Tshering Tobgay helped found one of Bhutan's first political parties when the king handed power to an elected parliament in 2008. As prime minister from 2013 to 2018 he received Narendra Modi on his first foreign visit and steered his small country through the standoff at Doklam between India and China. He lost office in 2018, won it back in 2024, and has since worked with India on hydropower, railways and the new city of Gelephu.",
+ "story": [
+  {
+   "heading": "A new democracy",
+   "when": "1965–2013",
+   "text": [
+    "He was born in 1965 in Haa, a valley in western Bhutan close to the plateau of Doklam. He studied mechanical engineering in the United States, at the University of Pittsburgh, and later public administration at Harvard, and worked for years in the government's department of technical and vocational education.",
+    "In 2007, when the fourth king, Jigme Singye Wangchuck, decided that Bhutan should become a democracy under a king, Tobgay was among the founders of the People's Democratic Party. In the first election, in 2008, his party won only two of the 47 seats, and he became leader of a very small opposition. In 2013 the party won and he became prime minister."
+   ]
+  },
+  {
+   "heading": "Between two giants",
+   "when": "2013–2018",
+   "text": [
+    "In June 2014, weeks after taking office, [[person:narendra-modi|Narendra Modi]] chose Bhutan for his first foreign visit as prime minister. India was by far Bhutan's largest donor and the buyer of the electricity from its rivers, and Tobgay's government kept the two countries close.",
+    "The test came in June 2017, when Chinese army engineers began to push a road across Doklam, which Bhutan claims. A Bhutanese patrol asked them to stop; Indian soldiers then crossed from Sikkim and stood in front of the bulldozers. Tobgay's government protested to China, said in public that the road broke the agreements of 1988 and 1998, and then said almost nothing more, hoping for a peaceful end. After 73 days both armies stepped back. Read [[event:doklam-standoff|the story of Doklam]].",
+    "In the election of 2018 his party came third in the first round, which meant that it won no seats at all in the new National Assembly."
+   ]
+  },
+  {
+   "heading": "Second term",
+   "when": "2024–2026",
+   "text": [
+    "In January 2024 the People's Democratic Party won 30 of the 47 seats, on promises to revive an economy still hurt by the pandemic and to create jobs, and Tobgay became prime minister again. India's aid grew: it pledged 10,000 crore rupees for Bhutan's thirteenth five-year plan.",
+    "In September 2025 he came to India with the chief abbot of Bhutan to consecrate a Bhutanese temple at Rajgir in Bihar, and visited Ayodhya. In the same month the two countries agreed to build their first railway links, from Kokrajhar in Assam to Gelephu and from Banarhat in Bengal to Samtse. In November 2025 Modi and the king opened the Punatsangchhu-II hydropower station, and India lent 40 billion rupees more for energy projects and backed the king's plan for a new 'Mindfulness City' at Gelephu on the Assam border. In October 2026 Tobgay wrote in a Hindi newspaper in praise of Modi's twenty-five years in public life."
+   ]
+  }
+ ],
+ "legacy": [
+  "He led Bhutan through its most serious border crisis in decades without breaking with either India or China, and in his second term tied its economy more closely to India's railways and power grid."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Statements of the governments of Bhutan and India, joint press releases, election results and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "How much Bhutan's quiet during the Doklam standoff was its own choice, and how far Bhutan may in time settle its border with China on its own terms."
+  }
+ ],
+ "related": [
+  "narendra-modi",
+  "sushma-swaraj",
+  "s-jaishankar"
+ ],
+ "sources": [
+  {
+   "title": "Tshering Tobgay set to return as Bhutan PM after liberal PDP wins elections (Al Jazeera, 10 January 2024)",
+   "url": "https://www.aljazeera.com/news/2024/1/10/tshering-tobgay-set-to-return-as-bhutan-pm-after-liberal-pdp-wins-elections"
+  },
+  {
+   "title": "Joint Press Release on the State Visit to Bhutan by Prime Minister of India (PM India, November 2025)",
+   "url": "https://www.pmindia.gov.in/en/news_updates/joint-press-release-on-the-state-visit-to-bhutan-by-pm-of-india/"
+  },
+  {
+   "title": "Bhutan PM Dasho Tshering Tobgay begins official visit to India today (All India Radio News, 3 September 2025)",
+   "url": "https://www.newsonair.gov.in/bhutan-pm-dasho-tshering-tobgay-begins-official-visit-to-india-today"
+  },
+  {
+   "title": "Bhutan Prime Minister lauds PM Modi's 25 years in public service (All India Radio News, 7 October 2026)",
+   "url": "https://newsonair.gov.in/bhutan-prime-minister-lauds-pm-modis-25-years-in-public-service/"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "kirtivarman-ii",
+ "name": "Kirtivarman II",
+ "names": {
+  "hi": "कीर्तिवर्मन द्वितीय",
+  "kn": "ಇಮ್ಮಡಿ ಕೀರ್ತಿವರ್ಮ",
+  "ta": "இரண்டாம் கீர்த்திவர்மன்",
+  "te": "రెండవ కీర్తివర్మ",
+  "ml": "കീർത്തിവർമൻ രണ്ടാമൻ"
+ },
+ "tagline": "Last ruling king of the Chalukyas of Badami, who lost his kingdom to the Rashtrakutas",
+ "life": "reigned c. 746–757",
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "places": [
+  "badami",
+  "pattadakal",
+  "kanchipuram"
+ ],
+ "summary": "Kirtivarman II was the son of the Chalukya king Vikramaditya II and queen Trailokyamahadevi. As crown prince he fought the Pallavas of Kanchi; as king he inherited a large but stretched kingdom. Around 753 his subordinate Dantidurga took the northern Deccan from him, and a few years later Dantidurga's uncle Krishna I took the rest. He was the last ruling king of the Chalukyas of Badami.",
+ "story": [
+  {
+   "heading": "The crown prince",
+   "when": "c. 740s",
+   "text": [
+    "His father [[person:vikramaditya-ii|Vikramaditya II]] [[event:chalukyas-take-kanchipuram|took Kanchipuram]], the Pallava capital, around 740. His mother [[person:trailokyamahadevi|Trailokyamahadevi]] built a temple at Pattadakal beside the one built by her sister. Kirtivarman's own grants, especially the Vakkaleri plates of 757, say that as crown prince he led a further campaign against the Pallavas and took elephants and treasure. The details are hard to separate from the praise of court poets."
+   ]
+  },
+  {
+   "heading": "Losing the Deccan",
+   "when": "c. 746–757",
+   "text": [
+    "He became king when his father died, around 744–746. The Chalukya state had fought long wars in the south and faced Arab raids in the north-west, and it was held together by subordinate chiefs who kept their own lands and troops. One of them, the Rashtrakuta [[person:dantidurga|Dantidurga]], grew strong in the northern Deccan. Dantidurga's grant of 753 claims a victory over the Chalukya army. Kirtivarman was not killed or captured, and his inscriptions continue for a few more years, including the Vakkaleri plates of 757, but he had lost the northern part of his kingdom.",
+    "After Dantidurga's death around 756, his uncle [[person:krishna-i|Krishna I]] defeated Kirtivarman in a final campaign, around 757–760. After this the Chalukyas of Badami disappear as rulers. What became of Kirtivarman himself is not recorded."
+   ]
+  }
+ ],
+ "legacy": [
+  "His defeat ended two centuries of Chalukya rule from Badami. Much later, in 973, a chief claiming descent from the old Chalukyas overthrew the Rashtrakutas in turn."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own copper-plate grants, such as the Vakkaleri plates of 757, and the Samangad grant of Dantidurga of 753. Beyond these, very little is known of his reign."
+  },
+  {
+   "label": "debated",
+   "text": "How Dantidurga defeated him, why the Chalukya state collapsed so quickly, and how much the long wars with the Pallavas had weakened it."
+  }
+ ],
+ "related": [
+  "vikramaditya-ii",
+  "trailokyamahadevi",
+  "dantidurga"
+ ],
+ "sources": [
+  {
+   "title": "Chalukya dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Chalukya-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford, 1955)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Kirtivarman II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kirtivarman_II",
+   "unverified": true
+  }
+ ]
+}

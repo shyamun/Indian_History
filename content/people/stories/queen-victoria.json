@@ -1,0 +1,83 @@
+{
+ "id": "queen-victoria",
+ "name": "Queen Victoria",
+ "names": {
+  "hi": "महारानी विक्टोरिया",
+  "kn": "ರಾಣಿ ವಿಕ್ಟೋರಿಯಾ",
+  "ta": "விக்டோரியா அரசி",
+  "te": "విక్టోరియా రాణి",
+  "ml": "വിക്ടോറിയ രാജ്ഞി"
+ },
+ "tagline": "Queen of Britain from 1837 to 1901, in whose name the Crown took India from the East India Company and who was proclaimed Empress of India in 1877",
+ "life": "1819–1901",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "prayagraj",
+  "delhi",
+  "calcutta"
+ ],
+ "summary": "Victoria never saw India, but for most of her long reign it was ruled in her name. After the revolt of 1857 a proclamation in her name, read at Allahabad in 1858, announced that the Crown had taken over from the East India Company and promised religious freedom and equal treatment. In 1877 she was proclaimed Empress of India at Delhi while a terrible famine spread across the south. Indian leaders later held up her proclamation as a promise that British rule had not kept.",
+ "story": [
+  {
+   "heading": "A queen and a company",
+   "when": "1819–1857",
+   "text": [
+    "She was born in London on 24 May 1819 and became queen in 1837, at eighteen. At that time the East India Company still ruled most of the subcontinent under charters from Parliament. In 1849 the Company annexed the Punjab, and the Koh-i-noor diamond was taken from the ten-year-old [[person:maharaja-duleep-singh|Maharaja Duleep Singh]] and presented to the queen in 1850. Duleep Singh himself was brought to England in 1854, where she took an interest in him."
+   ]
+  },
+  {
+   "heading": "The proclamation",
+   "when": "1857–1858",
+   "text": [
+    "The [[event:revolt-of-1857|revolt of 1857]] shook British rule, and in August 1858 Parliament ended the Company's government. On 1 November 1858 [[person:lord-canning|Lord Canning]] read a proclamation in her name at Allahabad, and it was read in towns across India and printed in Indian languages. It promised no more annexations, respect for the rights of the princes, religious toleration, pardon for most rebels, and equal entry to government service regardless of race or creed. Her letters show that she asked her ministers to rewrite the draft so that it spoke more of generosity and religious tolerance.",
+    "Read [[event:crown-rule-begins|how the Crown took over]]. In the decades that followed, leaders of the early Congress often appealed to the proclamation's promise of equal treatment when they argued against unfair laws."
+   ]
+  },
+  {
+   "heading": "Empress of India",
+   "when": "1876–1901",
+   "text": [
+    "In 1876 Parliament passed the Royal Titles Act, and on 1 January 1877 the viceroy [[person:lord-lytton|Lord Lytton]] held a great assemblage at Delhi where she was proclaimed Empress of India, Kaiser-i-Hind. She did not attend. The ceremony took place while famine was spreading in the Deccan and the south; official estimates put the deaths in British India at about five and a half million, and Indian critics pointed to the contrast.",
+    "In 1887 Abdul Karim, a young man from Agra, joined her household and taught her Hindustani; her courtiers resented his rise. Her Diamond Jubilee was celebrated in 1897. She died on 22 January 1901. In Calcutta the Victoria Memorial, proposed by Lord Curzon, was built in her memory and opened in 1921."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her name stayed on stations, colleges, markets and the great memorial hall in Calcutta, and her proclamation of 1858 remained the yardstick by which Indian leaders measured, and criticised, British rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The text of the proclamation of 1858, the Royal Titles Act of 1876, official records of the Delhi assemblage and of the famine, the queen's published letters and journals, and Indian newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "How much the queen herself shaped Indian policy, which was made by her ministers and the viceroys, and how far the promises of 1858 were kept."
+  }
+ ],
+ "related": [
+  "lord-canning",
+  "lord-lytton",
+  "maharaja-duleep-singh"
+ ],
+ "sources": [
+  {
+   "title": "Queen Victoria (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+   "unverified": true
+  },
+  {
+   "title": "Miles Taylor, Empress: Queen Victoria and India (Yale University Press, 2018)",
+   "url": "https://openlibrary.org/search?q=Miles+Taylor+Empress+Queen+Victoria+and+India",
+   "unverified": true
+  },
+  {
+   "title": "Shrabani Basu, Victoria & Abdul: The True Story of the Queen's Closest Confidant (2010)",
+   "url": "https://openlibrary.org/search?q=Shrabani+Basu+Victoria+Abdul",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "ibrahim-lodi",
+ "name": "Ibrahim Lodi",
+ "names": {
+  "hi": "इब्राहिम लोदी",
+  "kn": "ಇಬ್ರಾಹಿಮ್ ಲೋದಿ",
+  "ta": "இப்ராஹிம் லோடி",
+  "te": "ఇబ్రహీం లోడీ",
+  "ml": "ഇബ്രാഹിം ലോദി"
+ },
+ "tagline": "Last sultan of the Lodi dynasty of Delhi, killed fighting Babur at Panipat",
+ "life": "died 1526; r. 1517–1526",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "agra",
+  "panipat",
+  "gwalior"
+ ],
+ "summary": "Ibrahim Lodi was the last Afghan sultan of Delhi. He came to the throne in 1517 after his father Sikandar Lodi and tried to make the proud Afghan nobles obey the sultan as servants rather than as partners. Many of them turned against him, and some looked to Babur in Kabul for help. In April 1526 Ibrahim was defeated and killed by Babur at Panipat, one of the very few sultans of Delhi to die on the battlefield.",
+ "story": [
+  {
+   "heading": "A son of Sikandar",
+   "when": "1517",
+   "text": [
+    "Ibrahim was a son of [[person:sikandar-lodi|Sikandar Lodi]], who had ruled the upper Ganga plain from 1489 and made Agra his capital. The Lodis were Afghans. Under the first Lodi sultan, Bahlul, the great Afghan nobles had been treated almost as equals of the ruler, each holding his own lands and troops.",
+    "When Sikandar died in 1517, Ibrahim became sultan at Agra. Some nobles set up his brother Jalal Khan as a rival king at Jaunpur in the east. Ibrahim defeated him, and Jalal Khan was killed."
+   ]
+  },
+  {
+   "heading": "A sultan and his nobles",
+   "when": "1517–1525",
+   "text": [
+    "Ibrahim wanted the nobles to stand before him at court and to obey without question. He imprisoned or put to death several leading men who had served his father. Their families and friends rose in revolt. In Bihar, Afghan nobles broke away and set up their own ruler.",
+    "His armies took the great fort of Gwalior from its Tomar rajas, whose ruler Vikramajit then served him. But in the west Rana Sanga of Mewar defeated Ibrahim's armies. In the Punjab, the governor [[person:daulat-khan-lodi|Daulat Khan Lodi]] feared for his own life. According to [[person:babur|Babur]], Daulat Khan and Ibrahim's uncle Alam Khan both invited him into India."
+   ]
+  },
+  {
+   "heading": "Panipat",
+   "when": "21 April 1526",
+   "text": [
+    "Babur marched from Kabul in late 1525 and reached Panipat, north of Delhi, in April 1526. Ibrahim came to meet him with an army much larger than Babur's. Babur says it was reckoned at 100,000 men and about 1,000 elephants; modern historians think these numbers may be too high.",
+    "On 21 April Ibrahim's army attacked Babur's line of carts and guns, and was surrounded by horse archers on both flanks. By about midday it had broken. Ibrahim was killed in the battle, and Raja Vikramajit of Gwalior died fighting on his side. Read [[event:first-battle-of-panipat|the first battle of Panipat]].",
+    "His mother survived him. Babur writes that in December 1526 she bribed cooks in the royal kitchen to poison him. Babur fell ill but recovered."
+   ]
+  }
+ ],
+ "legacy": [
+  "His defeat ended the Delhi sultanate, which had lasted from the 1200s, and began the Mughal empire. His tomb stands at Panipat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Babur's memoirs describe the campaign and the battle, from the winner's side. Later Persian histories of Akbar's reign, and Afghan histories written for Afghan readers, give the Lodi side of his reign."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Ibrahim was a harsh and suspicious ruler who drove his nobles into revolt, as Babur and some later writers suggest, or a sultan trying to build a stronger state against nobles who wanted to remain almost independent. Historians weigh both views."
+  }
+ ],
+ "related": [
+  "sikandar-lodi",
+  "babur",
+  "daulat-khan-lodi"
+ ],
+ "sources": [
+  {
+   "title": "Battles of Panipat (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battles-of-Panipat",
+   "unverified": true
+  },
+  {
+   "title": "The Babur-nama in English, translated by Annette S. Beveridge (1922)",
+   "url": "https://openlibrary.org/search?q=Babur-nama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Satish Chandra, Medieval India: From Sultanat to the Mughals, Part One (1997)",
+   "url": "https://openlibrary.org/search?q=Medieval+India+From+Sultanat+to+the+Mughals+Satish+Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Ibrahim Lodi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_Lodi",
+   "unverified": true
+  }
+ ]
+}

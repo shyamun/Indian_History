@@ -1,0 +1,73 @@
+{
+ "id": "bhava-brihaspati",
+ "name": "Bhava Brihaspati",
+ "names": {
+  "hi": "भाव बृहस्पति",
+  "kn": "ಭಾವ ಬೃಹಸ್ಪತಿ",
+  "ta": "பாவ பிருகஸ்பதி",
+  "te": "భావ బృహస్పతి",
+  "ml": "ഭാവ ബൃഹസ്പതി"
+ },
+ "tagline": "Pashupata Shaiva teacher who became chief priest of Somanatha and led its rebuilding under Kumarapala",
+ "life": "12th century",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "somnath",
+  "dhar",
+  "ujjain"
+ ],
+ "summary": "Bhava Brihaspati was a Shaiva teacher of the Pashupata order who became the chief priest of the temple of Somanatha in Gujarat. Almost all we know of him comes from one long Sanskrit inscription of 1169, set up at Prabhas Patan in his honour. It says he persuaded the Chaulukya king Kumarapala to rebuild the decayed temple, and it gives a legendary history of the shrine that historians still use.",
+ "story": [
+  {
+   "heading": "A teacher from the north",
+   "when": "early 12th century",
+   "text": [
+    "According to the inscription, as scholars have read it, Bhava Brihaspati was born into a Kanyakubja Brahmin family at Varanasi. He travelled to Malwa, where he stayed at Dhara and Ujjain, looked after Shaiva monasteries and taught members of the Paramara royal family. He then came to Gujarat and was honoured by the Chaulukya king Jayasimha Siddharaja. The inscription praises him as a form of Nandi, the attendant of Shiva."
+   ]
+  },
+  {
+   "heading": "Rebuilding Somanatha",
+   "when": "c. 1143–1169",
+   "text": [
+    "Under the next king, Kumarapala, he became the chief of the Shaiva priests and head of the temple town of Somanatha. The inscription says the temple had decayed, and that the king rebuilt it at his urging.",
+    "It also tells the shrine's history over four ages: built in gold by the Moon, in silver by Ravana, in wood by Krishna, and in stone by Bhimadeva. Most historians take Bhimadeva to be [[person:bhima-i|Bhima I]], who would have rebuilt the temple after [[event:sack-of-somnath|Mahmud's raid of 1025–26]]. The inscription says nothing direct about the raid itself."
+   ]
+  }
+ ],
+ "legacy": [
+  "His inscription is the main Sanskrit source on Somanatha after Mahmud's raid, and shows the temple being repaired and honoured by Gujarat's kings."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One Sanskrit inscription dated 1169, now in the wall of the Bhadrakali temple at Prabhas Patan, first edited by Georg Bühler in 1889. Nearly everything about his life comes from it."
+  },
+  {
+   "label": "tradition",
+   "text": "The four-age history of the temple in the same inscription is legend, not a record of events; only the stone temple of Bhimadeva is likely to be historical."
+  }
+ ],
+ "related": [
+  "bhima-i",
+  "mahmud-of-ghazni"
+ ],
+ "sources": [
+  {
+   "title": "Bhadrakali Temple Inscription chronicles Somnath Temple's legacy and Kumarapala's role (Republic World, 11 January 2026)",
+   "url": "https://www.republicworld.com/india/bhadrakali-temple-inscription-chronicles-somnath-temple-s-timeless-legacy-and-kumarapala-s-role-in-its-revival"
+  },
+  {
+   "title": "Romila Thapar, Somanatha: The Many Voices of a History (Penguin, 2004)",
+   "url": "https://openlibrary.org/search?q=Somanatha+Many+Voices+of+a+History+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "G. Bühler and V. G. Ozha, 'The Somnathpattan Prasasti of Bhava Brihaspati', Wiener Zeitschrift für die Kunde des Morgenlandes 3 (1889)",
+   "url": "https://www.jstor.org/action/doBasicSearch?Query=Somnathpattan+Prasasti+Bhava+Brihaspati",
+   "unverified": true
+  }
+ ]
+}

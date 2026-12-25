@@ -1,0 +1,86 @@
+{
+ "id": "king-tribhuvan",
+ "name": "King Tribhuvan",
+ "names": {
+  "hi": "राजा त्रिभुवन",
+  "kn": "ರಾಜ ತ್ರಿಭುವನ",
+  "ta": "அரசர் திரிபுவன்",
+  "te": "రాజు త్రిభువన్",
+  "ml": "ത്രിഭുവൻ രാജാവ്"
+ },
+ "tagline": "King of Nepal who reigned for decades in name under the Rana prime ministers, fled to India in 1950 and came back to end their rule",
+ "life": "1906–1955",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu",
+  "delhi"
+ ],
+ "summary": "Tribhuvan became king of Nepal as a small boy in 1911, at a time when the Rana family held all real power as hereditary prime ministers. In November 1950 he took refuge with his family in the Indian embassy in Kathmandu and was flown to Delhi, while the Nepali Congress began an armed revolt. A settlement made in Delhi brought him home in February 1951 as a king with real power and ended Rana rule. He promised an elected assembly, but died in 1955 before it met.",
+ "story": [
+  {
+   "heading": "A king without power",
+   "when": "1906–1950",
+   "text": [
+    "He was born in Kathmandu in 1906 and came to the throne in December 1911, at the age of five, on the death of his father. Since 1846 the kings of [[dynasty:kings-of-nepal|the Shah dynasty]] had reigned while the Rana prime ministers ruled, passing the office from brother to brother. The king lived in the palace and appeared at ceremonies.",
+    "In the 1930s and 1940s small groups began to work against the Ranas, and in 1941 four members of one of them were executed. The young king was suspected of sympathy with them. After India became independent in 1947, Nepali exiles there founded the Nepali Congress, which wanted to end Rana rule and set up democracy."
+   ]
+  },
+  {
+   "heading": "Escape to Delhi",
+   "when": "1950–1951",
+   "text": [
+    "On 6 November 1950 Tribhuvan drove with most of his family into the Indian embassy in Kathmandu. A few days later Indian aircraft flew them to Delhi, where [[person:jawaharlal-nehru|Jawaharlal Nehru]]'s government received him as king. The Ranas put his three-year-old grandson, [[person:gyanendra-shah|Gyanendra]], on the throne, but India and most other countries did not recognise the boy. The Nepali Congress launched an armed revolt from the Indian border.",
+    "Talks in Delhi between the king, the Ranas and the Nepali Congress produced a settlement. Tribhuvan returned to Kathmandu on 15 February 1951, and on 18 February he proclaimed that Nepal would be governed by an elected constituent assembly. A coalition government of Ranas and Congress leaders followed, and the century of Rana rule was over."
+   ]
+  },
+  {
+   "heading": "The last years",
+   "when": "1951–1955",
+   "text": [
+    "The following years were unsettled. Governments came and went, quarrelling parties looked to the palace, and the promised assembly was not elected. India's influence in Kathmandu was strong, which some Nepalis welcomed and others resented. Tribhuvan went to Switzerland for treatment and died in Zurich on 13 March 1955. His son [[person:king-mahendra|Mahendra]] succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Nepal's main international airport and its oldest university carry his name, and 18 February, the day of his proclamation in 1951, is kept as Democracy Day."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Indian and Nepali government records of 1950–51, the reports of diplomats and journalists in Kathmandu and Delhi, and the memoirs of Nepali Congress leaders."
+  },
+  {
+   "label": "debated",
+   "text": "How far the escape was the king's own plan and how far India's, and whether the Delhi settlement gave Nepal democracy or simply moved power from the Ranas to the palace."
+  }
+ ],
+ "related": [
+  "king-mahendra",
+  "gyanendra-shah",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Tribhuvan of Nepal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tribhuvan_of_Nepal",
+   "unverified": true
+  },
+  {
+   "title": "John Whelpton, A History of Nepal (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Nepal+Whelpton",
+   "unverified": true
+  },
+  {
+   "title": "Rishikesh Shaha, Modern Nepal: A Political History, 1769–1955 (Manohar, 1990)",
+   "url": "https://openlibrary.org/search?q=Modern+Nepal+A+Political+History+Rishikesh+Shaha",
+   "unverified": true
+  },
+  {
+   "title": "Bhuwan Lal Joshi and Leo E. Rose, Democratic Innovations in Nepal (University of California Press, 1966)",
+   "url": "https://openlibrary.org/search?q=Democratic+Innovations+in+Nepal",
+   "unverified": true
+  }
+ ]
+}

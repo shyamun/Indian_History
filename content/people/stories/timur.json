@@ -1,0 +1,95 @@
+{
+ "id": "timur",
+ "name": "Timur (Tamerlane)",
+ "names": {
+  "hi": "तैमूर (टैमरलेन)",
+  "kn": "ತೈಮೂರ್ (ಟ್ಯಾಮರ್‌ಲೇನ್)",
+  "ta": "தைமூர் (டாமர்லேன்)",
+  "te": "తైమూర్ (టామర్లేన్)",
+  "ml": "തിമൂർ (ടാമർലെയ്ൻ)"
+ },
+ "tagline": "Turkic conqueror from Samarkand whose raid of 1398–99 sacked Delhi and broke the Tughlaq sultanate",
+ "life": "1336–1405",
+ "regions": [
+  "centralasia",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "multan",
+  "meerut"
+ ],
+ "summary": "Timur, known in Europe as Tamerlane, built an empire from Samarkand across Central Asia, Iran and western Asia. In 1398 he invaded north India, defeated the army of the Delhi sultan outside the city, and his soldiers plundered Delhi, carrying off treasure, captives and craftsmen. He stayed only a few months and left no government behind, but his raid ended what remained of Tughlaq power. More than a century later his descendant Babur claimed Hindustan as Timur's conquest.",
+ "story": [
+  {
+   "heading": "The conqueror of Samarkand",
+   "when": "1336–1397",
+   "text": [
+    "Timur was born in 1336 near Kesh, today's Shahrisabz in Uzbekistan, into a Turkic-speaking Muslim family of a Mongol tribe. The Persian form of his name, Timur-i lang, \"Timur the lame\", gave Europe the name Tamerlane. He was not descended from Genghis Khan, but he married a woman of that family and called himself gurkan, \"son-in-law\". Over three decades his armies took Iran, Iraq, parts of the Caucasus and the steppe, often with great destruction.",
+    "Why he turned to India is not certain. His court historians say he meant to fight non-Muslims and to punish Delhi's sultans for being too lenient towards them. Historians today point also to the weakness of Delhi, where rival sultans and nobles fought over a shrinking state, and to his need to reward his soldiers."
+   ]
+  },
+  {
+   "heading": "The march on Delhi",
+   "when": "1397–1398",
+   "text": [
+    "His grandson Pir Muhammad crossed the Indus first, in 1397, and took Multan after a siege of about six months. Timur himself crossed in September 1398 and moved across the Punjab, plundering towns such as Tulamba and Bhatnair. Near Delhi, fearing that his many Indian captives would rise during the battle, he ordered them killed. His later historian Yazdi gives the number as 100,000, a figure that cannot be checked.",
+    "On 17 December 1398 his cavalry defeated the army of [[person:nasir-ud-din-mahmud-shah-tughlaq|Sultan Mahmud Shah]] and his noble Mallu Iqbal Khan, with its war elephants, on the plain outside the city. Read [[event:timur-sacks-delhi|Timur sacks Delhi]]."
+   ]
+  },
+  {
+   "heading": "The sack and the return",
+   "when": "December 1398–1405",
+   "text": [
+    "Delhi's leading men submitted, and the Friday sermon was read in Timur's name. But his soldiers, who had entered the cities to collect a ransom and supplies, clashed with the townspeople, and for several days they plundered Siri, Jahanpanah and Old Delhi, killing many and taking large numbers as slaves. His historians say this happened without his order; whether that is true cannot be known. He had stonemasons and other craftsmen set apart and taken to Samarkand.",
+    "He left around the turn of the year, sacked Meerut, fought in the Siwalik hills near Haridwar and crossed the Indus again in March 1399. He gave Multan and Dipalpur to [[person:khizr-khan-sayyid|Khizr Khan]], a Punjab noble who had joined him, but left no garrison in Delhi. He then went to war in western Asia, defeated the Ottoman sultan at Ankara in 1402, and died at Otrar in February 1405, on his way to attack China."
+   ]
+  }
+ ],
+ "legacy": [
+  "His raid broke the Delhi Sultanate as an empire and sped the rise of the regional sultanates of Gujarat, Malwa and Jaunpur.",
+  "His descendant [[person:babur|Babur]] pointed to Timur's conquest as his claim to Hindustan when he invaded in 1526, and the Mughal emperors called themselves Timurids."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories written for Timur and his family: the Zafarnama of Nizam al-Din Shami, finished about 1404, and the longer one of Sharaf al-Din Ali Yazdi from the 1420s. Both are detailed but written to glorify him. The Delhi historian Yahya Sirhindi gives a view from the Indian side."
+  },
+  {
+   "label": "tradition",
+   "text": "The so-called memoirs of Timur (Malfuzat-i Timuri), which appeared in the 1600s. Most historians think they were written long after his death and are not his own words."
+  },
+  {
+   "label": "debated",
+   "text": "How many people were killed, since all the figures come from Timurid writers, and whether Timur ordered the sack of Delhi or, as his historians say, it began without him."
+  }
+ ],
+ "related": [
+  "nasir-ud-din-mahmud-shah-tughlaq",
+  "khizr-khan-sayyid",
+  "babur"
+ ],
+ "sources": [
+  {
+   "title": "Timur (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Timur",
+   "unverified": true
+  },
+  {
+   "title": "Beatrice Forbes Manz, The Rise and Rule of Tamerlane (Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=The+Rise+and+Rule+of+Tamerlane+Manz",
+   "unverified": true
+  },
+  {
+   "title": "Justin Marozzi, Tamerlane: Sword of Islam, Conqueror of the World (2004)",
+   "url": "https://openlibrary.org/search?q=Tamerlane+Sword+of+Islam+Marozzi",
+   "unverified": true
+  },
+  {
+   "title": "Timur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Timur",
+   "unverified": true
+  }
+ ]
+}

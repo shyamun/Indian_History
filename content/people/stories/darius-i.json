@@ -1,0 +1,87 @@
+{
+ "id": "darius-i",
+ "name": "Darius I",
+ "names": {
+  "hi": "दारा (दारयवहु) प्रथम",
+  "kn": "ಒಂದನೇ ಡೇರಿಯಸ್",
+  "ta": "முதலாம் டேரியஸ்",
+  "te": "మొదటి దరియస్",
+  "ml": "ദാരിയസ് ഒന്നാമൻ"
+ },
+ "tagline": "Persian king who made Gandhara and the Indus lands provinces of the Achaemenid empire",
+ "life": "c. 550–486 BCE",
+ "regions": [
+  "iran",
+  "northwest"
+ ],
+ "places": [
+  "taxila",
+  "peshawar"
+ ],
+ "summary": "Darius I seized the throne of the Persian empire in 522 BCE and ruled it for thirty-six years. He divided it into provinces under governors, built roads and recorded his deeds in great inscriptions. Under him Persian rule reached the Indus: Gandhara already appears among his lands, and a new province called Hindush was added around 518 BCE. For nearly two centuries the northwest of the subcontinent paid tribute to Persia and sent soldiers to its armies.",
+ "story": [
+  {
+   "heading": "A king who wrote on cliffs",
+   "when": "522–c. 519 BCE",
+   "text": [
+    "Darius came from a branch of the royal Achaemenid family. In 522 BCE, after the death of King Cambyses, he and a small group of nobles killed a man who held the throne, and Darius became king. Revolts broke out across the empire, and he spent about a year putting them down.",
+    "Around 520 BCE he had the story of his victories carved high on a cliff at Behistun in western Iran, in Old Persian, Elamite and Babylonian. In it he lists the lands that belonged to him. Among them are Gandhara, the valley around Peshawar and Taxila, and Arachosia, around Kandahar. These lands were probably already Persian when he came to the throne, perhaps conquered by [[person:cyrus-ii|Cyrus the Great]]."
+   ]
+  },
+  {
+   "heading": "Down the Indus",
+   "when": "c. 519–518 BCE",
+   "text": [
+    "The Greek historian [[person:herodotus|Herodotus]], writing about seventy years later, says that Darius wanted to know where the Indus met the sea. He sent the Greek captain [[person:scylax-of-caryanda|Scylax]] and others down the river from a town in Gandhara. They reached the sea and sailed west, arriving in Egypt in the thirtieth month. After this, Herodotus says, Darius conquered the Indians.",
+    "Darius's later inscriptions, at Persepolis, at Susa and on his tomb, add a new land to the list: Hindush, from Sindhu, the Persian name for the Indus. The conquest is usually dated to about 518 BCE, but no record gives the exact year, and it is debated whether Hindush lay in Sindh, in the western Punjab, or both. Read [[event:persian-rule-in-indus-lands|the story of Persian rule in the Indus lands]]."
+   ]
+  },
+  {
+   "heading": "Gold, teak and soldiers",
+   "when": "c. 518–486 BCE",
+   "text": [
+    "Darius organised the empire into satrapies, each under a governor who collected tribute and raised troops, and linked them with roads and a royal post. Herodotus says the Indian province paid the largest tribute of all, 360 talents of gold dust a year, a figure that cannot be checked. In a charter for his palace at Susa, Darius says ivory came from Hindush and teak from Gandhara. On his tomb at Naqsh-e Rustam, figures of the peoples of the empire hold up his throne; a Gandharan and an Indian stand among them, each labelled.",
+    "Darius died in 486 BCE. His son Xerxes took Indian soldiers in cotton clothes, with cane bows, on his invasion of Greece in 480 BCE."
+   ]
+  }
+ ],
+ "legacy": [
+  "His empire tied the northwest of the subcontinent to a world reaching Egypt and Greece. The Aramaic writing of Persian officials is thought to be the source of the Kharoshthi script of Gandhara, and the Persian name Hindush gave the outside world the words 'India' and 'Hindu'."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Darius's own inscriptions at Behistun, Persepolis, Susa and Naqsh-e Rustam, with their lists of lands and the carved figures of the peoples who served him."
+  },
+  {
+   "label": "evidence",
+   "text": "The Histories of Herodotus, written in the 5th century BCE by a man who never visited India. His story of Scylax and his tribute figures are useful but cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly when Hindush was conquered, what land it covered, and how far Persian rule shaped later Indian government, coins and art."
+  }
+ ],
+ "related": [
+  "cyrus-ii",
+  "scylax-of-caryanda",
+  "herodotus"
+ ],
+ "sources": [
+  {
+   "title": "Darius the Great (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Darius_the_Great",
+   "unverified": true
+  },
+  {
+   "title": "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (Eisenbrauns, 2002)",
+   "url": "https://openlibrary.org/search?q=From+Cyrus+to+Alexander+Briant",
+   "unverified": true
+  },
+  {
+   "title": "Amélie Kuhrt, The Persian Empire: A Corpus of Sources from the Achaemenid Period (Routledge, 2007)",
+   "url": "https://openlibrary.org/search?q=The+Persian+Empire+corpus+of+sources+Kuhrt",
+   "unverified": true
+  }
+ ]
+}

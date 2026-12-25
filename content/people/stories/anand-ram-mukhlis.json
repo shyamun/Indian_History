@@ -1,0 +1,70 @@
+{
+ "id": "anand-ram-mukhlis",
+ "name": "Anand Ram Mukhlis",
+ "names": {
+  "hi": "आनंद राम मुख़लिस",
+  "kn": "ಆನಂದ್ ರಾಮ್ ಮುಖ್ಲಿಸ್",
+  "ta": "ஆனந்த் ராம் முக்லிஸ்",
+  "te": "ఆనంద్ రామ్ ముఖ్లిస్",
+  "ml": "ആനന്ദ് റാം മുഖ്‌ലിസ്"
+ },
+ "tagline": "Delhi official, Persian poet and prose writer who saw Nadir Shah sack Delhi in 1739 and wrote it down",
+ "life": "c. 1699–1750",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "delhi",
+  "lahore"
+ ],
+ "summary": "Anand Ram Mukhlis was a Hindu official at the Mughal court in Delhi who wrote in Persian. He worked as an agent at court for the emperor's chief minister and for the governor of Lahore and Multan. He lived through the sack of Delhi by Nadir Shah in 1739, and his eyewitness account is one of the main sources for those weeks. Little is known of his private life beyond what his own writings tell.",
+ "story": [
+  {
+   "heading": "A family of court agents",
+   "when": "c. 1699–1739",
+   "text": [
+    "Mukhlis was born at Sodhra in the Sialkot district of the Punjab, about 1699. His grandfather had held a high post in the Mughal civil service, and his father, Hirday Ram, was a wakil, a personal agent at court, for Amin Khan, the chief minister of the emperor [[person:muhammad-shah|Muhammad Shah]].",
+    "Mukhlis followed the same path. He became the wakil of the next chief minister, Qamar-ud-din Khan, and of the governor of Lahore and Multan. A wakil carried letters and requests between his master and the court, so he saw a great deal of politics at close range. \"Mukhlis\", meaning \"the sincere one\", was his pen name as a poet. He wrote Persian verse as a pupil of the poet Mirza Abdul Qadir Bedil."
+   ]
+  },
+  {
+   "heading": "The witness",
+   "when": "1739–1750",
+   "text": [
+    "In 1739 [[person:nadir-shah|Nadir Shah]] of Iran defeated the Mughal army and entered Delhi. When a rumour of his death led to attacks on his soldiers, he ordered his troops to punish the city, and for several hours they killed people in the neighbourhoods around Chandni Chowk. Mukhlis was in the city. His chronicle, the Badai-i Waqai, describes the [[event:nadir-shah-sacks-delhi|sack of Delhi]] from inside, including streets filled with the dead.",
+    "The same chronicle also gives first-hand reports of Muhammad Shah's campaign against the Rohilla chief Ali Muhammad Khan, and of the first invasion of India by [[person:ahmad-shah-durrani|Ahmad Shah Durrani]] in 1748. An edition was later printed under the title Safarnama-i Mukhlis.",
+    "He also compiled the Mirat-ul-Istilah, an alphabetical guide to the Persian of his day. It explains official terms, idioms and proverbs, and records details such as Mughal pay scales and the cost of the Peacock Throne. He left a collection of letters and a book of poems. He died about 1750."
+   ]
+  }
+ ],
+ "legacy": [
+  "His chronicle is one of the few eyewitness sources for Nadir Shah's invasion and the sack of Delhi, and his word book is a window on the language and workings of the late Mughal court."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Persian writings, which survive in manuscripts in Karachi and Aligarh, and notices of him by Persian writers of the eighteenth century."
+  },
+  {
+   "label": "debated",
+   "text": "Scholars praise his account as calm and restrained towards both patrons and enemies, but it is still the view of one Mughal official; Iranian accounts of 1739 tell the story from Nadir Shah's side."
+  }
+ ],
+ "related": [
+  "nadir-shah",
+  "muhammad-shah",
+  "ahmad-shah-durrani"
+ ],
+ "sources": [
+  {
+   "title": "Barakat Ahmad, \"Anand Ram Mokles\" (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/anand-ram-mokles"
+  },
+  {
+   "title": "Ernest Tucker, \"1739: History, Self, and Other in Afsharid Iran and Mughal India\" (Iranian Studies)",
+   "url": "https://www.cambridge.org/core/journals/iranian-studies/article/1739-history-self-and-other-in-afsharid-iran-and-mughal-india/477FF0A13F36639475034C9873636A09",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "susima",
+ "name": "Susima",
+ "names": {
+  "hi": "सुसीम",
+  "kn": "ಸುಸೀಮ",
+  "ta": "சுசீமர்",
+  "te": "సుసీముడు",
+  "ml": "സുസീമൻ"
+ },
+ "tagline": "Eldest son of Bindusara in the Buddhist legend, who lost the struggle for the Mauryan throne to Ashoka",
+ "life": "died c. 270 BCE",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "pataliputra",
+  "taxila"
+ ],
+ "summary": "Susima appears in the Ashokavadana, a book of Buddhist legends from northern India, as the eldest son of the Mauryan emperor [[person:bindusara|Bindusara]] and his chosen heir. The ministers preferred his half-brother [[person:ashoka|Ashoka]], and when Bindusara died Ashoka took the throne. In the legend Susima marched on Pataliputra and died in a pit of burning coals at the city gate. No inscription names him.",
+ "story": [
+  {
+   "heading": "The favoured son",
+   "when": "before c. 273 BCE",
+   "text": [
+    "The Ashokavadana says Bindusara loved Susima best and wanted him to be king. It also tells how he lost the ministers' goodwill: one day, as he came in from a park, he playfully slapped the bald head of the chief minister, Khallataka. The minister, the story says, decided that such a prince should not rule, and won the other ministers to Ashoka's side.",
+    "When the people of Taxila, in the northwest, rose in revolt, Bindusara sent Susima to deal with it. The revolt was not put down."
+   ]
+  },
+  {
+   "heading": "The struggle for the throne",
+   "when": "c. 273–270 BCE",
+   "text": [
+    "As Bindusara lay dying, he asked for Susima to be called home and for Ashoka to go to Taxila in his place. In the legend the ministers stopped this, and on the old king's death Ashoka was made king. Susima marched on Pataliputra. The minister [[person:radhagupta|Radhagupta]] had a pit filled with burning coals and covered at one of the gates, and Susima fell into it and died. Read [[event:ashoka-becomes-king|the story of Ashoka's accession]].",
+    "The Sri Lankan chronicles tell the struggle differently and name the eldest brother Sumana. In their version Ashoka killed him, and his pregnant wife escaped and gave birth to a son, Nigrodha, who later became a monk and drew Ashoka to Buddhism. Many historians think Susima and Sumana are two memories of the same prince."
+   ]
+  }
+ ],
+ "legacy": [
+  "His story is the centre of the Buddhist picture of a violent young Ashoka, before his change of heart."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Ashokavadana for Susima, and the Sri Lankan Dipavamsa and Mahavamsa for Sumana, all written centuries later by Buddhists who wanted to show how cruel Ashoka was before he turned to the Buddha's teaching."
+  },
+  {
+   "label": "evidence",
+   "text": "No inscription names him. Ashoka's Rock Edict V speaks of the households of his brothers and sisters still living, which suggests that not all of his family was killed."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Susima and Sumana are the same person, and how much of the story of his death is true."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "bindusara",
+  "radhagupta"
+ ],
+ "sources": [
+  {
+   "title": "John S. Strong, The Legend of King Asoka: A Study and Translation of the Asokavadana (Princeton, 1983)",
+   "url": "https://openlibrary.org/search?q=The+Legend+of+King+Asoka+Strong",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Asoka and the Decline of the Mauryas (1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Susima (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Susima",
+   "unverified": true
+  }
+ ]
+}

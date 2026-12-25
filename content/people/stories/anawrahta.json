@@ -1,0 +1,77 @@
+{
+ "id": "anawrahta",
+ "name": "Anawrahta",
+ "names": {
+  "hi": "अनवरहता",
+  "kn": "ಅನವ್ರಹತ",
+  "ta": "அநவ்ரதா",
+  "te": "అనవ్రహ్త",
+  "ml": "അനവ്രഹ്ത"
+ },
+ "tagline": "King who united Burma under Pagan, made it a Theravada Buddhist power, and sent monks to restore ordination in Sri Lanka",
+ "life": "died 1077",
+ "regions": [
+  "seasia",
+  "lanka"
+ ],
+ "places": [
+  "polonnaruwa"
+ ],
+ "summary": "Anawrahta ruled Pagan, on the Irrawaddy river in Burma, from 1044 to 1077. He brought the Irrawaddy valley under one king for the first time and made Theravada Buddhism the faith of his court. Across the Bay of Bengal, he was an ally of Vijayabahu I of Sri Lanka in his war against the Cholas. When the Buddhist order on the island had decayed, monks from his kingdom went there to restore ordination.",
+ "story": [
+  {
+   "heading": "King of Pagan",
+   "when": "1044–c. 1060",
+   "text": [
+    "Historians date the start of verifiable Burmese history to his accession in 1044. Later Burmese chronicles tell many stories about him, including how he took the throne from his predecessor, Sokkate. They also say that a Mon monk, Shin Arahan, turned him to Theravada Buddhism, and that he conquered the Mon city of Thaton and carried its monks and scriptures to Pagan. Some historians now doubt the Thaton story and think it was shaped much later.",
+    "Better attested is the kingdom he built: Pagan came to rule the Irrawaddy valley, and weirs and canals near the city turned dry land into rice fields. Clay votive tablets bearing his name have been found in many parts of Burma."
+   ]
+  },
+  {
+   "heading": "An ally across the Bay",
+   "when": "1060s–1077",
+   "text": [
+    "In Sri Lanka the Sinhala prince [[person:vijayabahu-i|Vijayabahu]] was fighting the [[dynasty:cholas|Cholas]]. The Culavamsa, which calls Anawrahta 'Anuruddha, king of Ramanna', says Vijayabahu sent him envoys and gifts and received rich gifts in return. After Vijayabahu won back the north, the [[dynasty:sangha|Buddhist order]] on the island had too few fully ordained monks to ordain new ones. He asked his Burmese ally for help, and senior monks came and restored the ordination. Read [[event:vijayabahu-ends-chola-rule-in-lanka|the story of Vijayabahu's war]].",
+    "Burmese chronicles add that Anawrahta received copies of the scriptures and a replica of the Buddha's Tooth Relic from Sri Lanka. He died in 1077. In time, Sri Lankan Buddhism in turn shaped the Buddhism of Burma and Thailand."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made Pagan the first great Burmese kingdom, and his exchange of monks with Sri Lanka began a lasting link between the Theravada Buddhists of the island and of mainland Southeast Asia."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Votive tablets bearing his name, the remains of Pagan, and the Culavamsa's account of his dealings with Vijayabahu."
+  },
+  {
+   "label": "tradition",
+   "text": "The Burmese royal chronicles, compiled centuries later, which tell the stories of his rise, his conversion and the conquest of Thaton."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he really conquered Thaton and brought Theravada from the Mon country, as the chronicles say."
+  }
+ ],
+ "related": [
+  "vijayabahu-i",
+  "virarajendra"
+ ],
+ "sources": [
+  {
+   "title": "Michael Aung-Thwin, The Mists of Ramanna: The Legend that was Lower Burma (University of Hawaii Press, 2005)",
+   "url": "https://openlibrary.org/search?q=Mists+of+Ramanna",
+   "unverified": true
+  },
+  {
+   "title": "Victor Lieberman, Strange Parallels, vol. 1 (Cambridge, 2003)",
+   "url": "https://openlibrary.org/search?q=Strange+Parallels+Lieberman",
+   "unverified": true
+  },
+  {
+   "title": "Anawrahta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Anawrahta",
+   "unverified": true
+  }
+ ]
+}

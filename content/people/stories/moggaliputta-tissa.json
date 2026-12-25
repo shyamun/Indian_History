@@ -1,0 +1,82 @@
+{
+ "id": "moggaliputta-tissa",
+ "name": "Moggaliputta Tissa",
+ "names": {
+  "hi": "मोग्गलिपुत्त तिस्स",
+  "kn": "ಮೊಗ್ಗಲಿಪುತ್ತ ತಿಸ್ಸ",
+  "ta": "மொக்கலிபுத்த திஸ்ஸர்",
+  "te": "మొగ్గలిపుత్త తిస్స",
+  "ml": "മൊഗ്ഗലിപുത്ത തിസ്സൻ"
+ },
+ "tagline": "Elder monk who, in Theravada tradition, led the Buddhist council at Pataliputra in Ashoka's time and sent out the missions",
+ "life": "3rd century BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Moggaliputta Tissa is the elder monk whom the Sri Lankan chronicles make Ashoka's teacher, the head of a Buddhist council at Pataliputra around 250 BCE, and the organiser of missions to nine regions, including Mahinda's to Sri Lanka. Theravada tradition also credits him with the Kathavatthu, a book of debates in the Pali canon. He is known only from the texts of this one school: Ashoka's inscriptions do not name him, and other Buddhist traditions do not mention him.",
+ "story": [
+  {
+   "heading": "A teacher in the line of the Vinaya",
+   "when": "3rd century BCE",
+   "text": [
+    "The chronicles say he was born into a brahmin family at Pataliputra, the son of a man named Moggali, and was ordained by the elder Siggava. The Dipavamsa places him in a line of masters of the monastic rules, the Vinaya, running back through Siggava and others to Upali, a disciple of the Buddha. The story adds that he had been a god in his past life, sent down to protect the teaching.",
+    "When quarrels broke out in the sangha at Pataliputra, the chronicles say, he withdrew to a retreat in the hills on the upper Ganga for seven years."
+   ]
+  },
+  {
+   "heading": "The council",
+   "when": "c. 250 BCE",
+   "text": [
+    "[[person:ashoka|Ashoka]] sent for him twice before he came by boat to the capital. He told the king, who was troubled by the killing of monks by one of his ministers, that there was no guilt without intention, and taught him for a week. Then, with the king beside him, he questioned the monks one group at a time and had those with wrong views put out of the order. With a thousand chosen monks he recited the teaching and the rules. Read [[event:third-buddhist-council|the story of the council]].",
+    "Tradition says he then sent elders to Kashmir and Gandhara, the Deccan, the western coast, the Himalaya, Suvannabhumi and Lanka. [[person:mahinda|Mahinda]], whom he had ordained, led the mission to Lanka."
+   ]
+  }
+ ],
+ "legacy": [
+  "Theravada Buddhists remember him as the elder who kept their teaching pure and sent it out across Asia. The Kathavatthu, though most scholars think it grew over a long time, keeps his name at the head of a tradition of debate."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Dipavamsa, the Mahavamsa and Buddhaghosa's commentaries, written in Sri Lanka six or seven centuries later by one school, are our only accounts of him."
+  },
+  {
+   "label": "evidence",
+   "text": "Ashoka's own edicts never name him or a council. His Schism Edict, ordering that monks and nuns who split the sangha be expelled, fits the story but does not confirm it. A relic casket from a stupa at Sanchi names a monk Mogaliputa; whether this is the same elder is not certain."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the council happened as told, and whether he was a real leader of the whole sangha or the hero of one school. Some scholars have suggested that he and Upagupta, Ashoka's teacher in the North Indian legends, are memories of the same person; others treat them as different men."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "mahinda",
+  "sanghamitta"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (trans.), The Mahavamsa or the Great Chronicle of Ceylon (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "Rupert Gethin, The Foundations of Buddhism (Oxford, 1998)",
+   "url": "https://openlibrary.org/search?q=The+Foundations+of+Buddhism+Gethin",
+   "unverified": true
+  },
+  {
+   "title": "Buddhist Monuments at Sanchi (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/524",
+   "unverified": true
+  },
+  {
+   "title": "Moggaliputta-Tissa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Moggaliputta-Tissa",
+   "unverified": true
+  }
+ ]
+}

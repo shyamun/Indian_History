@@ -1,0 +1,72 @@
+{
+ "id": "bhaskar-rao-bhave",
+ "name": "Bhaskar Rao Bhave",
+ "names": {
+  "hi": "भास्कर राव भावे",
+  "kn": "ಭಾಸ್ಕರರಾವ್ ಭಾವೆ",
+  "ta": "பாஸ்கர் ராவ் பாவே",
+  "te": "భాస్కర్ రావ్ భావే",
+  "ml": "ഭാസ്കർ റാവു ഭാവെ"
+ },
+ "tagline": "Chief of Nargund in north Karnataka who rose against the British in 1858 and was hanged at Belgaum",
+ "life": "died 1858",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "nargund",
+  "belgaum"
+ ],
+ "summary": "Bhaskar Rao Bhave, known as Baba Saheb, ruled the small state of Nargund in the southern Maratha country. The British refused to let him adopt an heir, which meant his state would pass to them, and in 1858 they pressed him to give up his guns. At the end of May 1858 his men killed the British political agent, Charles Manson. Within a week Nargund fell, and on 12 June 1858 he was hanged at Belgaum.",
+ "story": [
+  {
+   "heading": "A chief without an heir",
+   "when": "before 1858",
+   "text": [
+    "Nargund, near the Malaprabha river, was one of the small states that had grown up under the [[dynasty:marathas|Marathas]], held by the Bhave family. Bhaskar Rao had no son who lived, and the British government refused him the right to adopt one. Under this policy, which also cost [[person:rani-lakshmibai|Rani Lakshmibai]] her state at Jhansi, Nargund would pass to the British when he died.",
+    "During the [[event:revolt-of-1857|revolt of 1857]] the British set about disarming the chiefs of the region. Bhaskar Rao sent in a list of his guns and began to hand them over, but when Charles Manson took charge as political agent in May 1858 he recalled them and prepared to fight."
+   ]
+  },
+  {
+   "heading": "The rising",
+   "when": "May–June 1858",
+   "text": [
+    "Manson set out towards Nargund with a small escort. On the night of 29 May his party was attacked as it rested at a temple near the village of Surebun, and Manson was killed. A British force under Colonel George Malcolm reached Nargund a few days later, took the town and found the fort empty on 2 June.",
+    "Bhaskar Rao fled, disguised as a pilgrim, and was caught on the night of 3 June. British accounts say his wife and his mother were found drowned in the Malaprabha the same night. He was tried at Belgaum on 11 June, pleaded guilty, and was hanged before the troops and a large crowd on 12 June 1858. Nargund was taken over by the British."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in north Karnataka as one of its heroes of 1857; his palace at Nargund and memorials at Belagavi are linked to his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British accounts, especially Kaye and Malleson's history of the revolt, and the records of his trial give the main events."
+  },
+  {
+   "label": "tradition",
+   "text": "Local accounts in Karnataka add other details, such as his betrayal by a courtier, and some give different dates and names for the attack on Manson; the British record is followed here."
+  }
+ ],
+ "related": [
+  "venkatappa-nayaka",
+  "rani-lakshmibai"
+ ],
+ "sources": [
+  {
+   "title": "Kaye and Malleson, History of the Indian Mutiny, vol. 5, book 14, chapter 4 (ibiblio)",
+   "url": "https://ibiblio.org/britishraj/KayeMalleson5/bk14ch04.html"
+  },
+  {
+   "title": "Memorial of martyr of First War of Independence languishes in anonymity in Belagavi (The Hindu, via inkl)",
+   "url": "https://www.inkl.com/news/memorial-of-martyr-of-first-war-of-independence-languishes-in-anonymity-in-belagavi",
+   "unverified": true
+  },
+  {
+   "title": "Of Nargund's brave sons (Deccan Herald)",
+   "url": "https://www.deccanherald.com/content/20089/of-nargunds-brave-sons-died.html",
+   "unverified": true
+  }
+ ]
+}

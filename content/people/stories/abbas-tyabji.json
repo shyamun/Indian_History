@@ -1,0 +1,78 @@
+{
+ "id": "abbas-tyabji",
+ "name": "Abbas Tyabji",
+ "names": {
+  "hi": "अब्बास तैयबजी",
+  "kn": "ಅಬ್ಬಾಸ್ ತ್ಯಾಬ್ಜಿ",
+  "ta": "அப்பாஸ் தியாப்ஜி",
+  "te": "అబ్బాస్ తయ్యబ్జీ",
+  "ml": "അബ്ബാസ് ത്യാബ്ജി"
+ },
+ "tagline": "Retired chief justice of Baroda who became a khadi-clad follower of Gandhi and was chosen to lead the Dharasana salt raid",
+ "life": "1854–1936",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "dandi",
+  "ahmedabad"
+ ],
+ "summary": "Abbas Tyabji was a wealthy, English-educated judge from a leading Bohra Muslim family of Bombay and Gujarat, and became chief justice of the princely state of Baroda. After serving on the Congress inquiry into the Punjab killings of 1919, he gave up his English way of life, took to khadi and toured Gujarat for Gandhi. In May 1930, at seventy-six, he was chosen to lead the raid on the Dharasana salt works after Gandhi's arrest, and was himself arrested.",
+ "story": [
+  {
+   "heading": "The judge",
+   "when": "1854–1919",
+   "text": [
+    "Abbas Tyabji was born on 1 February 1854 in Gujarat, into the Tyabji family of Sulaimani Bohras. His uncle was [[person:badruddin-tyabji|Badruddin Tyabji]], the lawyer who presided over the Congress in 1887. Abbas studied law in England and returned to serve the state of Baroda as a judge, rising to be chief justice of its high court. Accounts describe him as a man of English dress and habits, and his family was known for educating its daughters."
+   ]
+  },
+  {
+   "heading": "Turning to Gandhi",
+   "when": "1919–1929",
+   "text": [
+    "After the [[event:jallianwala-bagh|massacre at Jallianwala Bagh]] in 1919, the Congress set up its own inquiry into the events in Punjab. Abbas Tyabji was one of its members, with Gandhi, Motilal Nehru, C. R. Das and M. R. Jayakar. What he heard changed him. He burned his foreign clothes, wore khadi and travelled the villages of Gujarat by bullock cart, selling khadi and speaking for non-cooperation and for unity between Hindus and Muslims, though he was well past sixty. He supported [[person:vallabhbhai-patel|Vallabhbhai Patel]] in the Bardoli satyagraha of 1928."
+   ]
+  },
+  {
+   "heading": "Dharasana",
+   "when": "1930–1936",
+   "text": [
+    "During the [[event:salt-march|salt satyagraha]], Gandhi planned a raid on the government salt works at Dharasana. When Gandhi was arrested in early May 1930, he had named Abbas Tyabji to lead it. Tyabji, then seventy-six, set out with the volunteers but was arrested within days, before the raid. [[person:sarojini-naidu|Sarojini Naidu]] took his place, and the beating of the volunteers at Dharasana was reported around the world. He died at Mussoorie on 9 June 1936. Gandhi wrote a tribute calling him the 'Grand Old Man of Gujarat'."
+   ]
+  }
+ ],
+ "legacy": [
+  "He became one of the best known examples of a rich, westernised Indian who gave up privilege for Gandhi's movement, and of a Muslim leader in the Gandhian Congress of Gujarat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The report of the Congress Punjab inquiry, Gandhi's writings in Young India and Harijan, newspaper reports of May 1930 and debates in the British Parliament on the Dharasana raids."
+  },
+  {
+   "label": "tradition",
+   "text": "Stories of his burning his English clothes and touring by bullock cart come from family memories and admirers, and are told in slightly different ways."
+  }
+ ],
+ "related": [
+  "badruddin-tyabji",
+  "sarojini-naidu",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Abbas Tyabji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Abbas_Tyabji",
+   "unverified": true
+  },
+  {
+   "title": "Abbas Tyabji, New India Samachar (Government of India, February 2023), p. 48",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2023/Feb/1st/English/files/basic-html/page48.html"
+  },
+  {
+   "title": "Salt Works, Dharasana (Raids), House of Commons debate, 23 July 1930 (Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1930/jul/23/salt-works-dharasana-raids",
+   "unverified": true
+  }
+ ]
+}

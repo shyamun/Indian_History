@@ -1,0 +1,73 @@
+{
+ "id": "rani-avantibai",
+ "name": "Rani Avantibai",
+ "names": {
+  "hi": "रानी अवंतीबाई",
+  "kn": "ರಾಣಿ ಅವಂತಿಬಾಯಿ",
+  "ta": "ராணி அவந்திபாய்",
+  "te": "రాణి అవంతీబాయి",
+  "ml": "റാണി അവന്തീബായ്"
+ },
+ "tagline": "Queen of Ramgarh in the Mandla country who raised local chiefs against the Company in 1857 and died rather than be captured",
+ "life": "1831–1858",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "mandla",
+  "jabalpur"
+ ],
+ "summary": "Avantibai was the queen of Ramgarh, a small state in the Mandla region of today's Madhya Pradesh. When her husband became unable to rule, the Company put the state under its Court of Wards and pushed her aside. In 1857 she gathered local chiefs and their men, drove out the Company's officials and fought the British in the hills and forests. Surrounded in March 1858, she took her own life rather than be captured.",
+ "story": [
+  {
+   "heading": "Queen of Ramgarh",
+   "when": "1831–1857",
+   "text": [
+    "She is said to have been born in 1831 into a Lodhi landholding family in the Seoni area. She married Vikramaditya Singh, heir of the raja of Ramgarh, a small state in the forested hills near Mandla, and they had two sons. Vikramaditya became raja around 1850.",
+    "When he became unable to govern, the British put Ramgarh under their Court of Wards, which ran the estates of minors and rulers judged unfit, and sent their own manager. Avantibai wanted to govern for her young sons and was refused. Local accounts say she sent the Company's men away."
+   ]
+  },
+  {
+   "heading": "War in the hills",
+   "when": "1857–1858",
+   "text": [
+    "In 1857 the [[event:revolt-of-1857|revolt]] spread to the Narmada country. At nearby Jabalpur the British executed the old Gond royal heirs [[person:shankar-shah-raghunath-shah|Shankar Shah and Raghunath Shah]] in September. Avantibai raised men from the local chiefs and peasants, drove the Company's officials out of Ramgarh and fought British forces around Mandla. Local tradition says she sent glass bangles to neighbouring chiefs, telling them to fight or wear bangles, and that her forces beat the deputy commissioner of Mandla in a first battle.",
+    "In early 1858 a stronger British force, helped by troops of the raja of Rewa, attacked Ramgarh. She fell back into the hills of Devhargarh and fought on. On 20 March 1858, surrounded, she killed herself with her sword rather than be taken. Ramgarh was then brought under British control."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is honoured in Madhya Pradesh and by the Lodhi community as a heroine of 1857. India Post issued stamps in her memory in 1988 and 2001, and part of the Bargi dam project near Jabalpur bears her name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British records of the Mandla district in 1857–58 and the reports of the officers who fought her, though they say little about her personally."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of her story, including the bangles, her speeches and many details of her battles, comes from Gond and Lodhi folk songs and local memory."
+  }
+ ],
+ "related": [
+  "shankar-shah-raghunath-shah",
+  "rani-lakshmibai",
+  "jhalkari-bai"
+ ],
+ "sources": [
+  {
+   "title": "Surendra Nath Sen, Eighteen Fifty-Seven (Publications Division, Government of India, 1957)",
+   "url": "https://openlibrary.org/search?q=Eighteen+Fifty-Seven+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Warrior Queen Avantibai Lodhi (New India Samachar, Government of India, August 2026)",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page40.html"
+  },
+  {
+   "title": "Avantibai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Avantibai",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "shilabhadra",
+ "name": "Shilabhadra",
+ "names": {
+  "hi": "शीलभद्र",
+  "kn": "ಶೀಲಭದ್ರ",
+  "ta": "சீலபத்திரர்",
+  "te": "శీలభద్రుడు",
+  "ml": "ശീലഭദ്രൻ"
+ },
+ "tagline": "Aged head of Nalanda who taught the Chinese pilgrim Xuanzang the Yogachara philosophy",
+ "life": "active early 7th century",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "nalanda"
+ ],
+ "summary": "Shilabhadra was a Buddhist scholar of the Yogachara school who headed Nalanda, the greatest monastery in India, when the Chinese monk Xuanzang came to study there in the 630s. Xuanzang calls him the most learned man at Nalanda and studied with him for about five years. Almost all we know of him comes from Xuanzang's own record and from the biography of Xuanzang written by his disciple Huili.",
+ "story": [
+  {
+   "heading": "A prince of Samatata",
+   "when": "6th–7th century",
+   "text": [
+    "Xuanzang says that Shilabhadra came from Samatata, in the east of Bengal, and belonged to a royal family of Brahmins. As a young man he went to Nalanda and became a pupil of Dharmapala, a famous teacher of Yogachara, the school which holds that the world we experience is shaped by the mind.",
+    "Xuanzang tells that when Shilabhadra was about thirty he defeated a learned opponent from the south in a public debate. The king offered him the revenue of a town as a reward. He accepted it only after some persuasion, and used it to build a monastery, which Xuanzang later saw near Gaya."
+   ]
+  },
+  {
+   "heading": "The teacher of Xuanzang",
+   "when": "c. 637–642",
+   "text": [
+    "When [[person:xuanzang|Xuanzang]] reached Nalanda, Shilabhadra was its head, honoured by the monks with a title meaning 'treasury of the true teaching'. Huili says he was very old, more than a hundred years; the figure may be exaggerated. Huili also tells that he had long been ill, and that in a dream three divine beings told him to wait for a monk from China who wished to learn from him. Such stories were written down by Xuanzang's followers to honour their teacher.",
+    "Shilabhadra lectured to Xuanzang on the Yogacharabhumi, the long Yogachara text that Xuanzang had crossed Central Asia to find. Read [[event:xuanzang-in-india|Xuanzang's travels in India]] and [[event:nalanda-founded|the story of Nalanda]].",
+    "Huili describes kings writing to him. [[person:harsha|Harsha]] asked Nalanda to send learned monks to a debate, and Shilabhadra chose four, among them Xuanzang. [[person:bhaskaravarman|Bhaskaravarman]] of Kamarupa sent messengers asking for the Chinese monk; Shilabhadra at first refused and then let him go. His exact dates, and the year of his death, are not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through Xuanzang, who translated the Yogachara texts he had studied with Shilabhadra, his teaching shaped a school of Buddhist thought in China that later spread to Korea and Japan."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Xuanzang's Record of the Western Regions, completed in 646, by a pupil who knew him well. A commentary preserved in Tibetan is also attributed to him."
+  },
+  {
+   "label": "tradition",
+   "text": "The biography of Xuanzang by Huili, which adds his great age, his illness and his dream. These stories honour Xuanzang and cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, his true age when Xuanzang arrived, and which writings are really his."
+  }
+ ],
+ "related": [
+  "xuanzang",
+  "harsha",
+  "bhaskaravarman"
+ ],
+ "sources": [
+  {
+   "title": "Silabhadra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C5%9A%C4%ABlabhadra",
+   "unverified": true
+  },
+  {
+   "title": "Samuel Beal, Si-yu-ki: Buddhist Records of the Western World (1884), Open Library",
+   "url": "https://openlibrary.org/search?q=Si-yu-ki+Buddhist+Records+of+the+Western+World+Beal",
+   "unverified": true
+  },
+  {
+   "title": "Hwui Li, The Life of Hiuen-Tsiang, translated by Samuel Beal (1888), Open Library",
+   "url": "https://openlibrary.org/search?q=Life+of+Hiuen-Tsiang+Beal",
+   "unverified": true
+  }
+ ]
+}

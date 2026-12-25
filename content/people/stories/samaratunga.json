@@ -1,0 +1,73 @@
+{
+ "id": "samaratunga",
+ "name": "Samaratunga",
+ "names": {
+  "hi": "समरतुंग",
+  "kn": "ಸಮರತುಂಗ",
+  "ta": "சமரதுங்கர்",
+  "te": "సమరతుంగుడు",
+  "ml": "സമരതുംഗൻ"
+ },
+ "tagline": "Shailendra king of central Java in the early 9th century, linked with the age of Borobudur",
+ "life": "early 9th century",
+ "regions": [
+  "seasia",
+  "east"
+ ],
+ "places": [
+  "nalanda"
+ ],
+ "summary": "Samaratunga was a king of the Shailendras, the Buddhist 'lords of the mountain' of central Java. He is named in an inscription of 824 found at Karangtengah, and he is often thought to have ruled when Borobudur was completed, though no inscription at the monument names him. His family's Buddhism was closely tied to eastern India, through teachers from Bengal and a Shailendra monastery at Nalanda. Beyond this, most of what is said about him is reconstruction.",
+ "story": [
+  {
+   "heading": "The inscription of 824",
+   "when": "824",
+   "text": [
+    "The Karangtengah inscription, dated 824, names King Samaratunga and records the consecration of a Buddhist shrine by his daughter Pramodavardhani. It is the firmest evidence for his reign. Many historians link him with the completion of Borobudur, which was built in phases between about 780 and 830; others are more cautious, because the monument carries no royal inscription. Read [[event:borobudur|the story of Borobudur]]."
+   ]
+  },
+  {
+   "heading": "Links with India",
+   "when": "early 9th century",
+   "text": [
+    "The Shailendras followed the Mahayana Buddhism taught in the monasteries of Bihar and Bengal. In 782, before Samaratunga's time, a Shailendra king had an image of Manjushri consecrated by [[person:kumaraghosha|Kumaraghosha]], a teacher from Bengal. Later in the ninth century the Pala king [[person:devapala|Devapala]] granted villages for a monastery at Nalanda built by [[person:balaputradeva|Balaputradeva]], who traced his family to the Shailendras of Java.",
+    "Some historians think Balaputradeva was Samaratunga's son, who lost a struggle for the throne in Java and moved to Sumatra. The Nalanda plate names Balaputra's father as Samaragravira; whether he and Samaratunga were the same man is debated. It is also often said that Pramodavardhani married Rakai Pikatan, a prince of a Javanese family devoted to Shiva, and that power in central Java passed to him. This too rests on reading several inscriptions together, and not all historians accept it."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name is tied to the great age of Buddhist building in Java, when the Shailendras belonged to a world of trade and pilgrimage that reached from Java to Nalanda."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record is thin: one dated inscription, from Karangtengah in 824, names him. Nothing he did in India or towards India is recorded."
+  },
+  {
+   "label": "debated",
+   "text": "His part in building Borobudur, whether he was the Samaragravira of the Nalanda plate and so Balaputradeva's father, and the marriage of his daughter to Rakai Pikatan."
+  }
+ ],
+ "related": [
+  "balaputradeva",
+  "kumaraghosha",
+  "devapala"
+ ],
+ "sources": [
+  {
+   "title": "Borobudur Temple Compounds (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/592",
+   "unverified": true
+  },
+  {
+   "title": "George Coedès, The Indianized States of Southeast Asia (East-West Center Press, 1968)",
+   "url": "https://openlibrary.org/search?q=The+Indianized+States+of+Southeast+Asia+Coedes",
+   "unverified": true
+  },
+  {
+   "title": "J. G. de Casparis, Prasasti Indonesia I (1950)",
+   "url": "https://openlibrary.org/search?q=Prasasti+Indonesia+de+Casparis",
+   "unverified": true
+  }
+ ]
+}

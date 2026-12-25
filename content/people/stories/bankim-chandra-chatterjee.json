@@ -1,0 +1,90 @@
+{
+ "id": "bankim-chandra-chatterjee",
+ "name": "Bankim Chandra Chatterjee",
+ "names": {
+  "hi": "बंकिमचंद्र चट्टोपाध्याय",
+  "kn": "ಬಂಕಿಮಚಂದ್ರ ಚಟ್ಟೋಪಾಧ್ಯಾಯ",
+  "ta": "பங்கிம் சந்திர சட்டர்ஜி",
+  "te": "బంకించంద్ర ఛటర్జీ",
+  "ml": "ബങ്കിം ചന്ദ്ര ചാറ്റർജി"
+ },
+ "tagline": "Government officer who founded the modern Bengali novel and wrote the song 'Vande Mataram'",
+ "life": "1838–1894",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta"
+ ],
+ "summary": "Bankim Chandra Chatterjee (Chattopadhyay) spent more than thirty years as a deputy magistrate in the British service, and in the same years wrote the novels that founded modern Bengali fiction. His journal Bangadarshan shaped the thinking of educated Bengal. His song 'Vande Mataram', later set in his novel Anandamath, became the anthem of the freedom struggle and, in 1950, India's national song. Parts of the song and the novel have also drawn objections, especially from some Muslims.",
+ "story": [
+  {
+   "heading": "Graduate and magistrate",
+   "when": "1838–1891",
+   "text": [
+    "He was born in June 1838 at Kanthalpara, near Naihati north of Calcutta. In 1858 he was one of the first two graduates of the new University of Calcutta. The same year he joined the government service as a deputy magistrate and deputy collector, and he served in many districts of Bengal until he retired in 1891."
+   ]
+  },
+  {
+   "heading": "The Bengali novel",
+   "when": "1864–1884",
+   "text": [
+    "His first novel, Rajmohan's Wife (1864), was written in English, but he soon turned to Bengali. Durgeshnandini (1865) and Kapalkundala (1866) brought romance and history into Bengali prose, and were followed by more than a dozen novels, among them Devi Chaudhurani (1884). In 1872 he founded the monthly Bangadarshan, which carried his essays on religion, society and science as well as his fiction, and gave a platform to younger writers."
+   ]
+  },
+  {
+   "heading": "'Vande Mataram'",
+   "when": "1875–1950",
+   "text": [
+    "The song 'Vande Mataram' ('I bow to thee, Mother') addresses the motherland as a goddess. The Government of India dates it to 1875; it was later placed in his novel Anandamath (1882), set among ascetic rebels at the time of the Bengal famine of 1770. [[person:rabindranath-tagore|Rabindranath Tagore]] set it to music and sang it at the Congress session of 1896. In the [[event:partition-of-bengal-and-swadeshi|swadeshi movement]] after 1905 it became the slogan and anthem of the struggle.",
+    "Some Muslims objected to the later verses of the song, which name Hindu goddesses, and to the way Anandamath portrays Muslim rule. In 1937 the Congress decided to use only the first two verses. On 24 January 1950 [[person:rajendra-prasad|Rajendra Prasad]] told the Constituent Assembly that it would be the national song, with equal status to the anthem 'Jana Gana Mana'. Bankim had died in Calcutta on 8 April 1894."
+   ]
+  },
+  {
+   "heading": "150 years",
+   "when": "2025–2026",
+   "text": [
+    "On 7 November 2025 the Government of India began a year-long commemoration of 150 years of the song, with a stamp, a coin and programmes across the country and in Indian missions abroad."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave Bengali its first modern novels and a prose style that later writers built on, and he gave the freedom movement its best-known slogan."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His novels, essays and the files of Bangadarshan survive, as do government records of his service and the debates of 1937 and 1950 about the song."
+  },
+  {
+   "label": "debated",
+   "text": "How far Anandamath and the song should be read as hostile to Muslims, or as a call to the nation in religious images, has been argued since the 1930s."
+  }
+ ],
+ "related": [
+  "rabindranath-tagore",
+  "aurobindo-ghose",
+  "bipin-chandra-pal"
+ ],
+ "sources": [
+  {
+   "title": "Commemoration of 150 years of Vande Mataram, backgrounder (Press Information Bureau, Government of India, 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2186984"
+  },
+  {
+   "title": "PM to inaugurate year-long commemoration of 150 years of Vande Mataram (PM India)",
+   "url": "https://www.pmindia.gov.in/en/news_updates/pm-to-inaugurate-year-long-commemoration-of-150-years-of-the-national-song-vande-mataram-on-7th-november",
+   "unverified": true
+  },
+  {
+   "title": "Sudipta Kaviraj, The Unhappy Consciousness: Bankimchandra Chattopadhyay and the Formation of Nationalist Discourse in India (Oxford University Press, 1995)",
+   "url": "https://openlibrary.org/search?q=The+Unhappy+Consciousness+Kaviraj",
+   "unverified": true
+  },
+  {
+   "title": "Bankim Chandra Chattopadhyay (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bankim_Chandra_Chattopadhyay",
+   "unverified": true
+  }
+ ]
+}

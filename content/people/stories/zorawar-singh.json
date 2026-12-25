@@ -1,0 +1,85 @@
+{
+ "id": "zorawar-singh",
+ "name": "Zorawar Singh",
+ "names": {
+  "hi": "ज़ोरावर सिंह",
+  "kn": "ಜೊರಾವರ್ ಸಿಂಗ್",
+  "ta": "ஜோராவர் சிங்",
+  "te": "జోరావర్ సింగ్",
+  "ml": "സൊറാവർ സിംഗ്"
+ },
+ "tagline": "Dogra general who conquered Ladakh and Baltistan for Gulab Singh of Jammu and died invading western Tibet",
+ "life": "c. 1784–1841",
+ "regions": [
+  "himalaya",
+  "tibetchina"
+ ],
+ "places": [
+  "leh",
+  "kargil"
+ ],
+ "summary": "Zorawar Singh was a soldier from the western Himalaya who rose in the service of Gulab Singh, the Dogra raja of Jammu. From 1834 he led small armies over passes of 5,000 metres and made Ladakh, and then Baltistan, part of Gulab Singh's lands. In 1841 he marched into western Tibet and was killed there in December. His conquests became the high eastern part of the state of Jammu and Kashmir.",
+ "story": [
+  {
+   "heading": "A soldier from the hills",
+   "when": "c. 1784–1834",
+   "text": [
+    "Little is certain about his early life. Most accounts say he was a Rajput born in about 1784 in the hill state of Kahlur, today's Bilaspur in Himachal Pradesh. He entered the service of [[person:gulab-singh|Gulab Singh]], one of three Dogra brothers who rose high at the court of [[person:ranjit-singh|Maharaja Ranjit Singh]] in Lahore. Ranjit made Gulab Singh raja of Jammu in 1822, and accounts say Zorawar was given charge of Kishtwar, on the edge of the high mountains."
+   ]
+  },
+  {
+   "heading": "Ladakh and Baltistan",
+   "when": "1834–1840",
+   "text": [
+    "In 1834 he marched into Ladakh, the Buddhist kingdom of the Namgyal kings. In a few campaigns he made its king a tributary, and by 1842 Ladakh was part of the Dogra state; the last king was given the estate of Stok. Around 1840 he also conquered Baltistan, the Muslim kingdom of the upper Indus around Skardu.",
+    "These wars made Gulab Singh, still a vassal of Lahore, the master of a large mountain territory of his own. Control of Ladakh also gave the Dogras a hold on the trade in pashm, the fine goat wool from Ladakh and western Tibet that Kashmir's shawl weavers used."
+   ]
+  },
+  {
+   "heading": "Into Tibet",
+   "when": "1841",
+   "text": [
+    "In 1841 he led an army of Dogras and Ladakhis east into western Tibet, towards the lakes and the wool country around Mount Kailash. At first he took Tibetan forts and posts. But Tibetan troops, reinforced from Lhasa, gathered against him, and winter closed in on an army far from home. He was killed in battle in December 1841, and many of his soldiers died in the fighting or in the cold, or were taken prisoner.",
+    "Tibetan forces then advanced into Ladakh, but they were pushed back, and in 1842 Dogra and Tibetan representatives agreed to keep the old boundary between Ladakh and Tibet. That boundary was never clearly marked, a problem that returned in the twentieth century."
+   ]
+  }
+ ],
+ "legacy": [
+  "His conquests gave the state that Gulab Singh received under [[event:treaty-of-amritsar|the treaty of Amritsar]] in 1846 its lands in Ladakh and Baltistan. For the Namgyal kings and many Ladakhis, his campaigns were a conquest that ended their kingdom's independence.",
+  "The Indian Army honours him as a pioneer of mountain warfare. In July 2024 India's defence research agency and Larsen & Toubro unveiled a light tank for high-altitude fighting named Zorawar after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Dogra and British records, the accounts of travellers and officers such as Alexander Cunningham, who visited Ladakh in the 1840s, and Tibetan records of the war of 1841–42."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of what is told about his birth, early life and personal courage comes from later Dogra histories and family tradition."
+  },
+  {
+   "label": "debated",
+   "text": "His exact year and place of birth, and whether the Tibetan campaign aimed mainly at conquest or at control of the wool trade."
+  }
+ ],
+ "related": [
+  "gulab-singh",
+  "ranjit-singh"
+ ],
+ "sources": [
+  {
+   "title": "Zorawar Singh Kahluria (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zorawar_Singh_Kahluria",
+   "unverified": true
+  },
+  {
+   "title": "Alexander Cunningham, Ladak: Physical, Statistical and Historical (1854)",
+   "url": "https://openlibrary.org/search?q=Ladak+Physical+Statistical+Historical+Cunningham",
+   "unverified": true
+  },
+  {
+   "title": "Stephen W. Miller, 'India Debuts \"Mountain\" Tank', Asian Military Review (8 July 2024)",
+   "url": "https://www.asianmilitaryreview.com/2024/07/india-debuts-mountain-tank/"
+  }
+ ]
+}

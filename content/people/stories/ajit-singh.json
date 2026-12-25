@@ -1,0 +1,79 @@
+{
+ "id": "ajit-singh",
+ "name": "Ajit Singh",
+ "names": {
+  "hi": "अजीत सिंह",
+  "kn": "ಅಜಿತ್ ಸಿಂಗ್",
+  "ta": "அஜித் சிங்",
+  "te": "అజిత్ సింగ్",
+  "ml": "അജിത് സിംഗ്"
+ },
+ "tagline": "Punjabi agitator of 1907 who spent thirty-eight years in exile and died on the day India became free; uncle of Bhagat Singh",
+ "life": "1881–1947",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore"
+ ],
+ "summary": "Ajit Singh led the protests of Punjab's farmers in 1907 against new laws for the canal colonies, and was deported to Mandalay with Lala Lajpat Rai. Fearing a new arrest, he left India in 1909 and spent thirty-eight years abroad, in Iran, Turkey, Europe, Brazil and Italy, looking for allies against British rule. He came home in 1947 and died at Dalhousie on 15 August, the day of independence. He was the uncle of Bhagat Singh.",
+ "story": [
+  {
+   "heading": "Pagri sambhal jatta",
+   "when": "1881–1907",
+   "text": [
+    "He was born in February 1881 at Khatkar Kalan in Jalandhar district, one of three brothers. His brother Kishan Singh was the father of [[person:bhagat-singh|Bhagat Singh]]. In 1906 and 1907 the Punjab government brought in a law that tightened its control over the farmers of the new canal colonies, and raised water rates. Many of the farmers were former soldiers.",
+    "Ajit Singh made fiery speeches across the province. With Sufi Amba Prasad and others he set up the Bharat Mata Society in Lahore, which put out pamphlets against the government. The song 'Pagri sambhal jatta', 'guard your turban, O farmer', written by the editor Banke Dayal, became the anthem of the protests and is still linked with his name."
+   ]
+  },
+  {
+   "heading": "Mandalay",
+   "when": "1907",
+   "text": [
+    "In May 1907 the government deported him and [[person:lala-lajpat-rai|Lala Lajpat Rai]] to Mandalay in Burma without trial, under an old regulation of 1818. The arrests caused anger across India, and some officials feared unrest among Punjabi soldiers. The viceroy, Lord Minto, vetoed the colonies law, and the two men were released in November 1907."
+   ]
+  },
+  {
+   "heading": "Thirty-eight years abroad",
+   "when": "1909–1947",
+   "text": [
+    "In 1909, expecting to be arrested again, he slipped out of India into Persia. He worked for a time from Shiraz and Bushire, went on to Turkey, and then to Paris and Switzerland, where he met other Indian revolutionaries, among them [[person:lala-har-dayal|Lala Har Dayal]]. From 1914 to 1932 he lived in Brazil and kept in touch with the Ghadar Party in the United States. When he came back to Europe in the 1930s, he was refused leave to return to India.",
+    "In the Second World War he was in Italy. Accounts say he spoke to Indian soldiers fighting for Britain in North Africa and tried to win Indian prisoners of war to the cause of independence. After the fall of Italy he was held in prison until after the war. With help from [[person:jawaharlal-nehru|Jawaharlal Nehru]] he came home in 1947 by way of London. He went to Dalhousie in the hills and died there on 15 August 1947. In a last testament he grieved that the country was being divided."
+   ]
+  }
+ ],
+ "legacy": [
+  "Punjab remembers him through 'Pagri sambhal jatta', a cry heard again in later farmers' protests, and through his samadhi at Panjpula near Dalhousie."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records of the agitation of 1907 and of the deportations, British intelligence files on Indian revolutionaries abroad, and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "The details of his years abroad, especially in Brazil and in wartime Italy, rest largely on his own account and on later biographies, and accounts differ."
+  }
+ ],
+ "related": [
+  "bhagat-singh",
+  "lala-lajpat-rai",
+  "lala-har-dayal"
+ ],
+ "sources": [
+  {
+   "title": "Ajit Singh (1881–1947), The Encyclopaedia of Sikhism (Punjabi University, Patiala)",
+   "url": "https://eos.learnpunjabi.org/AJIT%20SINGH%20(1881-1947).html"
+  },
+  {
+   "title": "Sardar Ajit Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sardar_Ajit_Singh",
+   "unverified": true
+  },
+  {
+   "title": "Sardar Ajit Singh: Freedom Fighter Who Died the Day Independent India Was Born (The Wire, 15 August 2018)",
+   "url": "https://thewire.in/history/sardar-ajit-singh-freedom-fighter-who-died-the-day-independent-india-was-born",
+   "unverified": true
+  }
+ ]
+}

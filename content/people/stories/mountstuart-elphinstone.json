@@ -1,0 +1,85 @@
+{
+ "id": "mountstuart-elphinstone",
+ "name": "Mountstuart Elphinstone",
+ "names": {
+  "hi": "माउंटस्टुअर्ट एल्फ़िंस्टन",
+  "kn": "ಮೌಂಟ್‌ಸ್ಟುವರ್ಟ್ ಎಲ್ಫಿನ್‌ಸ್ಟನ್",
+  "ta": "மவுன்ட்ஸ்டுவர்ட் எல்பின்ஸ்டன்",
+  "te": "మౌంట్‌స్టువర్ట్ ఎల్ఫిన్‌స్టోన్",
+  "ml": "മൗണ്ട്സ്റ്റുവർട്ട് എൽഫിൻസ്റ്റൺ"
+ },
+ "tagline": "Scottish Company official who led the first British mission to the Afghans, brought down the Peshwa at Pune and governed Bombay",
+ "life": "1779–1859",
+ "regions": [
+  "deccan",
+  "west",
+  "northwest"
+ ],
+ "places": [
+  "pune",
+  "bombay",
+  "peshawar"
+ ],
+ "summary": "Mountstuart Elphinstone came to India at sixteen as a clerk of the East India Company and became one of its leading diplomats. He led a mission to the Afghan king at Peshawar in 1808–09 and wrote a famous book on the Afghans. As resident at Pune he pressed the Peshwa Baji Rao II into the treaty of 1817 and was at Khadki when war broke out. He then ran the conquered Deccan and governed Bombay from 1819 to 1827, before writing a history of India.",
+ "story": [
+  {
+   "heading": "Clerk to diplomat",
+   "when": "1779–1810",
+   "text": [
+    "He was born in Scotland in 1779, a younger son of Lord Elphinstone, and reached Calcutta in 1796 as a junior official, a 'writer', of the [[dynasty:east-india-company|East India Company]]. After some years at Benares, he went to Pune in 1801 as an assistant at the British residency at the Peshwa's court.",
+    "In 1803 he served on the staff of [[person:arthur-wellesley|Arthur Wellesley]] in the war against the Shinde and the Bhonsle, and saw the battle of Assaye. He was then resident at the Bhonsle court at Nagpur from 1804. In 1808 he was sent to the Afghan king Shah Shuja, because the Company feared a French advance through Iran. He met the king at Peshawar in 1809 and went no further. The treaty they made soon meant little, but his 'Account of the Kingdom of Caubul' (1815), drawn largely from Afghan informants, was for long the main European book on the Afghans."
+   ]
+  },
+  {
+   "heading": "The resident and the Peshwa",
+   "when": "1811–1818",
+   "text": [
+    "In 1811 he returned to Pune as resident. Company records show him watching [[person:baji-rao-ii|Baji Rao II]]'s court closely. In 1815, after the murder of the Gaekwad's envoy Gangadhar Shastri, he blamed the Peshwa's minister Trimbakji Dengle and forced his surrender. In June 1817 he made Baji Rao sign the Treaty of Poona, which cost the Peshwa his leadership of the Maratha chiefs, more land and more money.",
+    "On 5 November 1817 the Peshwa's army attacked at Khadki. The residency was burned, but the Company's smaller force held. Pune fell twelve days later, and by June 1818 Baji Rao had surrendered. Read [[event:end-of-the-maratha-wars|the story of the end of the Maratha wars]]. British writers praised Elphinstone's firmness; in Maratha memory he is the man who outmanoeuvred and ended the Peshwas' state."
+   ]
+  },
+  {
+   "heading": "Bombay and the history",
+   "when": "1818–1859",
+   "text": [
+    "As commissioner of the Deccan he kept some old institutions for a time and preserved the Peshwas' records, now the Peshwa Daftar in Pune. As Governor of Bombay from 1819 to 1827 he spread the ryotwari land settlement and supported schooling for Indians at a time when many British officials opposed it. Citizens of Bombay later named Elphinstone College after him.",
+    "Back in Britain he twice refused the post of Governor-General. His 'History of India' (1841), on the centuries before British rule, became a standard textbook. He died in England in 1859."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was both a maker of Company rule in western India and one of its more careful observers, whose books on the Afghans and on India were read for a century.",
+  "Critics point out that the ryotwari settlement he spread in Bombay put a heavy cash demand on cultivators, and many fell into debt."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own letters, journals and despatches, the treaties of 1817–1818, his books, and the Peshwa Daftar records in Pune."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he drove Baji Rao into war by pressing him too hard in 1815–1817, or only answered the Peshwa's own plans to throw off the Company."
+  }
+ ],
+ "related": [
+  "baji-rao-ii",
+  "arthur-wellesley",
+  "lord-hastings"
+ ],
+ "sources": [
+  {
+   "title": "Elphinstone, Mountstuart (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/elphinstone"
+  },
+  {
+   "title": "T. E. Colebrooke, Life of the Honourable Mountstuart Elphinstone (1884; Cambridge reprint)",
+   "url": "https://cambridge.org/core/books/life-of-the-honourable-mountstuart-elphinstone/9CE2042EFF8BB46750700A1F051E246C",
+   "unverified": true
+  },
+  {
+   "title": "Montstuart Elphinstone (Bombay history pages, TIFR)",
+   "url": "https://theory.tifr.res.in/bombay/persons/montstuart-elphinstone.html",
+   "unverified": true
+  }
+ ]
+}

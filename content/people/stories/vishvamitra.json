@@ -1,0 +1,82 @@
+{
+ "id": "vishvamitra",
+ "name": "Vishvamitra",
+ "names": {
+  "hi": "विश्वामित्र",
+  "kn": "ವಿಶ್ವಾಮಿತ್ರ",
+  "ta": "விசுவாமித்திரர்",
+  "te": "విశ్వామిత్రుడు",
+  "ml": "വിശ്വാമിത്രൻ"
+ },
+ "tagline": "Vedic seer of book 3 of the Rigveda and the Gayatri verse, remembered in legend as a king who became a sage",
+ "life": "c. 1400–1200 BCE (dates debated)",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "amritsar"
+ ],
+ "summary": "Vishvamitra was a poet of the Rigvedic age, and tradition gives him and his family, the Kushikas, the third book of [[event:rigveda|the Rigveda]]. It contains the Gayatri verse, which many Hindus still recite every day. Hymns in that book show him serving King [[person:sudas|Sudas]] and the Bharata tribe. Later stories made him a king who won the rank of a Brahmin sage through fierce austerity, and the great rival of [[person:vasishtha|Vasishtha]].",
+ "story": [
+  {
+   "heading": "The poet of book 3",
+   "when": "c. 1400–1200 BCE",
+   "text": [
+    "Tradition calls him the son of Gathin, and the hymns call his family the Kushikas. Book 3 is made up mainly of his family's hymns, to Agni, Indra and other gods. Verse 3.62.10, addressed to Savitr, the sun as the one who stirs all life, is the Gayatri, named after its metre.",
+    "Hymn 3.33 is a dialogue in which Vishvamitra asks two rivers, the Vipash and the Shutudri, the Beas and the Sutlej east of today's Amritsar, to grow shallow so that the Bharatas can cross with their wagons and chariots, and the rivers agree. Hymn 3.53 links him and the Kushikas with Sudas and his victories."
+   ]
+  },
+  {
+   "heading": "Rival of Vasishtha?",
+   "when": "debated",
+   "text": [
+    "In book 7 it is Vasishtha who is Sudas's priest at the battle of the ten kings. Many scholars think Vishvamitra served Sudas first and was later replaced, and that the bitter rivalry of the two sages in later legend grew from this. The Rigveda itself does not say so, and the reading is debated."
+   ]
+  },
+  {
+   "heading": "The king who became a sage",
+   "when": "tradition",
+   "text": [
+    "Texts composed many centuries later tell his story in full. In the Ramayana he is Vishvamitra, a king and son of Gadhi, who tries to take Vasishtha's wish-granting cow, is defeated, and turns to austerities until even Vasishtha calls him a brahmarshi, a Brahmin seer. He later takes the young Rama and Lakshmana to guard his sacrifice and leads them to Mithila, where Rama wins Sita. The Mahabharata makes him the father of Shakuntala, and the Aitareya Brahmana says he adopted the boy Shunahshepa, who was to be sacrificed."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Gayatri verse is one of the most widely recited lines of the Vedas, and many families still trace their gotra, their family line, to Vishvamitra."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The hymns of book 3 of the Rigveda, composed by his family and passed down by memory. They are poems and say little about his life."
+  },
+  {
+   "label": "tradition",
+   "text": "His birth as a king, his rivalry with Vasishtha and his part in Rama's story come from the Brahmanas, the epics and the Puranas, composed long after the Rigveda."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was replaced as Sudas's priest, and whether the name stands for one man or a family of poets."
+  }
+ ],
+ "related": [
+  "vasishtha",
+  "sudas"
+ ],
+ "sources": [
+  {
+   "title": "Vishvamitra (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Vishvamitra",
+   "unverified": true
+  },
+  {
+   "title": "Ralph T. H. Griffith (translator), The Hymns of the Rigveda (1896), book 3 (sacred-texts.com)",
+   "url": "https://sacred-texts.com/hin/rigveda/rv03000.htm",
+   "unverified": true
+  },
+  {
+   "title": "Stephanie W. Jamison and Joel P. Brereton (translators), The Rigveda: The Earliest Religious Poetry of India (Oxford, 2014)",
+   "url": "https://openlibrary.org/search?q=Rigveda+Jamison+Brereton",
+   "unverified": true
+  }
+ ]
+}

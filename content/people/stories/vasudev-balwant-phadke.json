@@ -1,0 +1,76 @@
+{
+ "id": "vasudev-balwant-phadke",
+ "name": "Vasudev Balwant Phadke",
+ "names": {
+  "hi": "वासुदेव बलवंत फड़के",
+  "kn": "ವಾಸುದೇವ ಬಲವಂತ ಫಡಕೆ",
+  "ta": "வாசுதேவ் பல்வந்த் பட்கே",
+  "te": "వాసుదేవ్ బల్వంత్ ఫడ్కే",
+  "ml": "വാസുദേവ് ബൽവന്ത് ഫഡ്കെ"
+ },
+ "tagline": "Poona clerk who raised an armed band against British rule in 1879 and died a prisoner in Aden",
+ "life": "1845–1883",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "pune"
+ ],
+ "summary": "Vasudev Balwant Phadke was a government clerk in Poona who decided, after the famine of 1876–77, that British rule had to be fought with arms. In 1879 he led a small band of Ramoshis, Kolis, Dhangars and others that raided rich households around Poona to raise money for a revolt. He was caught in July 1879, transported for life to Aden and died there in 1883. He is often called the father of armed revolution in India.",
+ "story": [
+  {
+   "heading": "A clerk in Poona",
+   "when": "1845–1876",
+   "text": [
+    "He was born on 4 November 1845 into a family settled at Shirdhon, near Panvel. After jobs in Bombay he joined the Military Finance Department in 1864 and was posted to its Poona office the next year. A Lok Sabha booklet on his life says that in 1870 he was refused leave to be at his dying mother's side, and that this embittered him against his British superiors.",
+    "In the 1870s he heard [[person:mahadev-govind-ranade|Mahadev Govind Ranade]] and others speak in Poona about how British rule was draining India of its wealth. Ranade wanted reform by lawful means. Phadke came to want a rising."
+   ]
+  },
+  {
+   "heading": "Famine and revolt",
+   "when": "1876–1879",
+   "text": [
+    "The great famine of 1876–77 killed huge numbers in the Deccan, while revenue was still collected. Phadke travelled through the stricken districts and blamed the government. He tried to win support among educated young men of Poona, without much success, and turned instead to men of the Ramoshi, Koli and Dhangar communities.",
+    "On the evening of 23 February 1879 his band raided the village of Dhamari in Poona district. More raids followed on the houses of moneylenders and traders, to collect money for arms and an army. In May he issued a proclamation against British rule that demanded relief for the peasants. The government sent troops and offered a large reward."
+   ]
+  },
+  {
+   "heading": "Capture and Aden",
+   "when": "1879–1883",
+   "text": [
+    "A police officer, Major Daniell, tracked him south towards Hyderabad. On the night of 20 July 1879 Phadke was caught, exhausted and ill, at a temple at Devar Navadgi in Bijapur district. He was tried at Poona with other members of his band and sentenced to transportation for life. He was sent to the fort at Aden.",
+    "On 12 October 1880 he escaped from the prison but was recaptured soon after. Weakened by tuberculosis, solitary confinement and a hunger strike, he died in Aden on 17 February 1883."
+   ]
+  }
+ ],
+ "legacy": [
+  "His rising was small and short, but later revolutionaries of Maharashtra, from [[person:chapekar-brothers|the Chapekar brothers]] onwards, remembered him as the first to try. His portrait was unveiled in Parliament House in 2004. Read of the movement on the page on [[dynasty:revolutionaries|the revolutionaries]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government and court records of 1879, his proclamations and the prison records from Aden, summarised in a booklet published by the Lok Sabha Secretariat in 2004."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the leave refused at his mother's death comes from accounts of his life and is often told as the turning point; the official booklet repeats it."
+  }
+ ],
+ "related": [
+  "mahadev-govind-ranade",
+  "chapekar-brothers",
+  "vinayak-damodar-savarkar"
+ ],
+ "sources": [
+  {
+   "title": "Vasudev Balwant Phadke (Lok Sabha Secretariat, 2004)",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/761784/1/Vasudev_Balwant_Phadke_English.pdf"
+  },
+  {
+   "title": "Vasudev Balwant Phadke (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vasudev_Balwant_Phadke",
+   "unverified": true
+  }
+ ]
+}

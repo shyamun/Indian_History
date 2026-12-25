@@ -1,0 +1,85 @@
+{
+ "id": "vikramaditya-of-ujjain",
+ "name": "Vikramaditya of Ujjain",
+ "names": {
+  "hi": "उज्जैन के विक्रमादित्य",
+  "kn": "ಉಜ್ಜಯಿನಿಯ ವಿಕ್ರಮಾದಿತ್ಯ",
+  "ta": "உஜ்ஜயினியின் விக்கிரமாதித்தன்",
+  "te": "ఉజ్జయిని విక్రమాదిత్యుడు",
+  "ml": "ഉജ്ജയിനിയിലെ വിക്രമാദിത്യൻ"
+ },
+ "tagline": "Legendary king of Ujjain, remembered as founder of the Vikram Samvat and hero of many tales",
+ "life": "c. 1st century BCE",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "ujjain"
+ ],
+ "summary": "Vikramaditya of Ujjain is the king who, in Indian tradition, defeated the Shakas and began the Vikram Samvat in 57 BCE. He is also the hero of story cycles such as the Thirty-two Tales of the Throne and the Tales of the Vetala, and of the legend of the 'nine gems' at his court. No inscription, coin or text from the 1st century BCE names him. Historians regard him as a figure of legend, perhaps shaped by later kings who took the title Vikramaditya.",
+ "story": [
+  {
+   "heading": "The founder of an era",
+   "when": "57 BCE in tradition",
+   "text": [
+    "In the best-known story, told in Jain texts written down in the medieval period, the monk [[person:kalaka|Kalaka]] brought the Shakas to overthrow Gardabhilla, king of Ujjain, who had carried off Kalaka's sister. Some years later Gardabhilla's son Vikramaditya defeated the Shakas, freed Ujjain and started a new era to mark his victory. Jain chronology places Mahavira's nirvana 470 years before the start of this era.",
+    "Hindu tradition, too, remembers Vikramaditya as the ideal king: brave, generous and just. A verse in the Prakrit anthology Gaha Sattasai praises a generous king called Vikrama, though the date of that verse is uncertain."
+   ]
+  },
+  {
+   "heading": "What the inscriptions show",
+   "when": "3rd–9th century CE",
+   "text": [
+    "The oldest inscriptions that use the count of years beginning in 57 BCE do not mention Vikrama. They date themselves in the Krita era, and then, in the 4th and 5th centuries CE, in the reckoning of the Malavas, a people of Rajasthan and Malwa. The name of Vikrama is attached to the era only from about the 9th century; an inscription from Dholpur dated 842 CE is often cited as the earliest. Read [[event:vikram-samvat|the story of the Vikram Samvat]].",
+    "Many historians think the legend borrowed from [[person:chandragupta-ii|Chandragupta II]], the Gupta king who took the title Vikramaditya, 'sun of valour', conquered the Shaka rulers of the west around 400 CE and made Ujjain a second capital. Others have suggested a forgotten local king. None of these ideas has been proven."
+   ]
+  },
+  {
+   "heading": "The king of stories",
+   "when": "medieval period",
+   "text": [
+    "As the era took his name, the legend grew. In the Simhasana Dvatrimshika, 'Thirty-two tales of the throne', [[person:bhoja|King Bhoja]] of Dhar finds Vikramaditya's buried throne, and each of the thirty-two figures on it tells a tale of his virtue before letting Bhoja sit. In later versions of the Vetala Panchavimshati, the Baital Pachisi, Vikramaditya is the king who carries a corpse-spirit and must answer its riddles.",
+    "A late verse names nine 'gems' at his court, among them the poet Kalidasa, the astronomer Varahamihira and the lexicographer Amarasimha. These men lived in different centuries, so the list describes an ideal court, not a real one."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name is carried by the Vikram Samvat, still used across north and west India and as Nepal's official calendar, and the title Vikramaditya was taken by many later kings, from Chandragupta II to Hemu in 1556."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions dated in the Krita and Malava eras, and from about the 9th century CE in the era of Vikrama. None from his supposed lifetime names him."
+  },
+  {
+   "label": "tradition",
+   "text": "Jain texts such as the Kalakacharya-katha, and Hindu story collections about King Vikramaditya of Ujjain, all written down centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether a real King Vikramaditya ruled Ujjain in the 1st century BCE, or whether he is a legend built from later kings with the same title."
+  }
+ ],
+ "related": [
+  "kalaka",
+  "chandragupta-ii",
+  "bhoja"
+ ],
+ "sources": [
+  {
+   "title": "D. C. Sircar, Ancient Malwa and the Vikramaditya Tradition (1969)",
+   "url": "https://openlibrary.org/search?q=Ancient+Malwa+and+the+Vikramaditya+Tradition",
+   "unverified": true
+  },
+  {
+   "title": "Vikramaditya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vikramaditya",
+   "unverified": true
+  },
+  {
+   "title": "Vikram Samvat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vikram_Samvat",
+   "unverified": true
+  }
+ ]
+}

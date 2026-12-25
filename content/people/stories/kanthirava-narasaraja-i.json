@@ -1,0 +1,79 @@
+{
+ "id": "kanthirava-narasaraja-i",
+ "name": "Kanthirava Narasaraja I",
+ "names": {
+  "hi": "कंठीरव नरसराज प्रथम",
+  "kn": "ಕಂಠೀರವ ನರಸರಾಜ I",
+  "ta": "முதலாம் கண்டீரவ நரசராஜர்",
+  "te": "మొదటి కంఠీరవ నరసరాజ",
+  "ml": "ഒന്നാം കണ്ഠീരവ നരസരാജൻ"
+ },
+ "tagline": "Warrior king of Mysore who held Srirangapatna against Bijapur and struck the first Mysore coins",
+ "life": "1615–1659",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "srirangapatna"
+ ],
+ "summary": "Kanthirava Narasaraja I, remembered as Ranadhira, 'brave in battle', ruled [[dynasty:mysore|Mysore]] from 1638 to 1659. He beat off an army of the Bijapur sultans, took land on every side, and was the first Wodeyar to set up mints. His gold coins, which Europeans called 'Canteroy' after him, stayed in use for more than a century.",
+ "story": [
+  {
+   "heading": "A violent start",
+   "when": "1615–1638",
+   "text": [
+    "He was born in 1615 into a side branch of the family and grew up at Terakanambi, near Gundlupet. In 1638 the young king Raja Wodeyar II was poisoned within a year of taking the throne, reportedly on the orders of his own commander. Kanthirava, then 23, was chosen to succeed him."
+   ]
+  },
+  {
+   "heading": "Wars and coins",
+   "when": "1638–1659",
+   "text": [
+    "Soon after, armies of the Adil Shahi sultans of Bijapur, who were pushing into the south, attacked Srirangapatna. He held the fortress. He then took Satyamangalam from the Nayakas of Madurai, Piriyapatna in the west, Hosur in the north and Yelahanka near Bangalore, where he exacted a large tribute. He still recognised the last [[dynasty:vijayanagara|Vijayanagara]] emperor, Sriranga III, but by now that was a formality.",
+    "He set up mints and struck his own coins, and was the first of his family to use royal emblems such as a coat of arms. In 1649 he allowed a Jesuit priest, Leonardo Cinnami, to open a mission at Srirangapatna; opposition at court had him sent away, but he later returned. Kanthirava died in July 1659."
+   ]
+  },
+  {
+   "heading": "The strong man of legend",
+   "when": "",
+   "text": [
+    "Mysore remembers him above all for his strength. Stories of his duels and of a famous wrestling bout are told to this day and were made into the Kannada film Ranadheera Kanteerava in 1960. A Kannada poem about his reign, by his court poet Govinda Vaidya, is one of the main sources for it."
+   ]
+  }
+ ],
+ "legacy": [
+  "His coins, the 'Canteroy' pagodas and fanams, were a common currency of the south long after his death."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins survive, and inscriptions and Jesuit letters confirm parts of his reign."
+  },
+  {
+   "label": "tradition",
+   "text": "Details of his wars and his feats of strength come from a court poem and later chronicles that praise him, and the wrestling stories are legend."
+  }
+ ],
+ "related": [
+  "raja-wodeyar-i",
+  "chikka-devaraja"
+ ],
+ "sources": [
+  {
+   "title": "Kanthirava Narasaraja I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kanthirava_Narasaraja_I",
+   "unverified": true
+  },
+  {
+   "title": "C. Hayavadana Rao, History of Mysore (1399–1799), 3 volumes (Government Press, Bangalore, 1943–1946)",
+   "url": "https://openlibrary.org/search?q=History+of+Mysore+Hayavadana+Rao",
+   "unverified": true
+  },
+  {
+   "title": "Caleb Simmons, Devotional Sovereignty: Kingship and Religion in India (Oxford University Press, 2020)",
+   "url": "https://openlibrary.org/search?q=Devotional+Sovereignty+Simmons",
+   "unverified": true
+  }
+ ]
+}

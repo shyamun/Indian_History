@@ -1,0 +1,75 @@
+{
+ "id": "mubariz-khan",
+ "name": "Mubariz Khan",
+ "names": {
+  "hi": "मुबारिज़ ख़ाँ",
+  "kn": "ಮುಬಾರಿಜ್ ಖಾನ್",
+  "ta": "முபாரிஸ் கான்",
+  "te": "ముబారిజ్ ఖాన్",
+  "ml": "മുബാരിസ് ഖാൻ"
+ },
+ "tagline": "Mughal governor of Hyderabad for about a decade, sent by the emperor to stop the Nizam and killed at Shakar Kheda in 1724",
+ "life": "died 1724",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "hyderabad",
+  "golconda"
+ ],
+ "summary": "Mubariz Khan was a Mughal noble who governed the province of Hyderabad, the old Golconda kingdom, from about 1713 to 1724. In 1723 the emperor Muhammad Shah secretly named him viceroy of the whole Deccan and urged him to stop the Nizam-ul-Mulk, who was marching south. In October 1724 he was defeated and killed at Shakar Kheda in Berar. Little is known about his early life, and he is remembered mostly as the man the Nizam had to beat.",
+ "story": [
+  {
+   "heading": "Governor of Hyderabad",
+   "when": "c. 1713–1723",
+   "text": [
+    "Mubariz Khan was a title, not a personal name, and the sources say little about his birth or family. Records show that he held the province of Hyderabad, which [[dynasty:mughals|the Mughals]] had taken from the Golconda sultans in 1687, from about 1713 until his death.",
+    "He kept the province under firm control for about ten years, while the emperors in Delhi rose and fell. Maratha commanders still raided the Deccan and demanded a share of its revenue, called chauth. The historian John F. Richards, who studied the Mughal records of Golconda, saw him as a governor who ran his province almost like a family domain, a step on the road to the regional states of the eighteenth century."
+   ]
+  },
+  {
+   "heading": "The emperor's man against the Nizam",
+   "when": "1723–1724",
+   "text": [
+    "Late in 1723 [[person:nizam-ul-mulk-asaf-jah-i|Nizam-ul-Mulk]], the emperor's chief minister, left Delhi and marched south. His rivals at court persuaded [[person:muhammad-shah|Muhammad Shah]] that he was a danger. The emperor quietly appointed Mubariz Khan viceroy of the six Deccan provinces and encouraged him to stop the Nizam.",
+    "Mubariz Khan gathered an army and moved north. The two armies met at Shakar Kheda, a village in Berar, on 11 October 1724. Mubariz Khan attacked, but the Nizam's artillery and cavalry broke his army. He was killed, and accounts say some of his sons died with him. No reliable figures survive for the size of the armies or the losses. Some accounts say that Maratha horsemen under [[person:baji-rao-i|Baji Rao I]] rode with the Nizam that day; the Nizam had at least tried to keep the Marathas from joining his enemy.",
+    "The victory made the Nizam master of the Deccan. The emperor had to confirm him and give him the title Asaf Jah. Read [[event:nizams-of-hyderabad|how Hyderabad became a separate state]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His defeat marked the moment when the Deccan slipped out of Delhi's control, and when a Mughal governor's province became the base of the Nizams' state, which lasted until 1948."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories of the time, such as Khafi Khan's Muntakhab al-Lubab, and Mughal administrative records of the Hyderabad province studied by modern historians."
+  },
+  {
+   "label": "debated",
+   "text": "How far Muhammad Shah himself pushed Mubariz Khan into the fight, and whether Maratha troops took part in the battle on the Nizam's side."
+  }
+ ],
+ "related": [
+  "nizam-ul-mulk-asaf-jah-i",
+  "muhammad-shah",
+  "baji-rao-i"
+ ],
+ "sources": [
+  {
+   "title": "John F. Richards, Mughal Administration in Golconda (Oxford, 1975)",
+   "url": "https://openlibrary.org/search?q=Mughal+Administration+in+Golconda",
+   "unverified": true
+  },
+  {
+   "title": "Yusuf Husain Khan, The First Nizam: The Life and Times of Nizamu'l-Mulk Asaf Jah I (1963)",
+   "url": "https://openlibrary.org/search?q=The+First+Nizam+Yusuf+Husain",
+   "unverified": true
+  },
+  {
+   "title": "Mubariz Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mubariz_Khan",
+   "unverified": true
+  }
+ ]
+}

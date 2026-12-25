@@ -1,0 +1,83 @@
+{
+ "id": "tatya-tope",
+ "name": "Tatya Tope",
+ "names": {
+  "hi": "तात्या टोपे",
+  "kn": "ತಾತ್ಯಾ ಟೋಪೆ",
+  "ta": "தாத்யா தோபே",
+  "te": "తాంత్యా తోపే",
+  "ml": "താന്ത്യാ തോപ്പെ"
+ },
+ "tagline": "Nana Sahib's general, the ablest commander of the revolt of 1857, who fought on across central India for ten months after Gwalior fell",
+ "life": "1814–1859",
+ "regions": [
+  "central",
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "shivpuri",
+  "gwalior",
+  "kanpur"
+ ],
+ "summary": "Ramchandra Pandurang Tope, known as Tatya Tope, grew up at Bithur in the household of the exiled Peshwa and became the general of Nana Sahib in the revolt of 1857. He fought at Kanpur, tried to relieve Jhansi and, with Rani Lakshmibai, took Gwalior in June 1858. After Gwalior was lost he led British columns on a long chase across Rajputana and central India. He was betrayed in April 1859 and hanged at Sipri (Shivpuri).",
+ "story": [
+  {
+   "heading": "Bithur and Kanpur",
+   "when": "1814–1857",
+   "text": [
+    "He was born in 1814 into a Marathi Brahmin family; most accounts name Yeola, near Nashik, as his home. His father served [[person:baji-rao-ii|Baji Rao II]], the last Peshwa, whom the British had sent to live at Bithur, near Kanpur, after 1818. Tatya grew up there with the Peshwa's adopted son, [[person:nana-sahib|Nana Sahib]], and stayed close to him all his life.",
+    "When the [[event:revolt-of-1857|revolt of 1857]] reached Kanpur in June, Tatya was among Nana Sahib's commanders. He was one of the leaders at Kanpur during the siege of the British entrenchment. After the British retook the town in July, he became the main commander of Nana Sahib's forces. In November 1857 he led the Gwalior Contingent, a force of sepoys that had joined the revolt, against Kanpur and for a time drove the British back, before being defeated there in December."
+   ]
+  },
+  {
+   "heading": "Jhansi, Kalpi and Gwalior",
+   "when": "1858",
+   "text": [
+    "In March 1858 the British under Hugh Rose besieged Jhansi. Tatya marched to help [[person:rani-lakshmibai|Rani Lakshmibai]], but his army was beaten at the Betwa river, and Jhansi fell in April. The Rani escaped and joined him at Kalpi. After Kalpi too was lost, they made a bold move: on 1 June 1858 they and Rao Sahib took the great fortress of Gwalior, whose ruler fled to the British. Rose retook it within weeks, and the Rani was killed in the fighting near Gwalior in June."
+   ]
+  },
+  {
+   "heading": "The long chase",
+   "when": "June 1858–April 1859",
+   "text": [
+    "Tatya left Gwalior on 20 June 1858 with a small band and no guns. For the next ten months he moved through Rajputana, Malwa and Bundelkhand, crossing the Chambal and later the Narmada, and turning back north again. He gathered men and guns where he could, and several British columns failed to catch him. Reports say the Bhil leader [[person:bhima-nayak|Bhima Nayak]] helped his army in the Narmada country.",
+    "In April 1859 he was handed over to the British; records say he was betrayed by Man Singh, a chief of Narwar who had made his peace with them. He was tried by a military court and hanged at Sipri on 18 April 1859."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the great guerrilla general of 1857, and his name is honoured across India in statues, streets and schools."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military reports and dispatches, the record of his trial and the statement taken from him before it, and accounts by British officers who fought him."
+  },
+  {
+   "label": "debated",
+   "text": "A few writers, including a descendant, have argued that another man was hanged in his place and that Tatya lived on in hiding; another view says he died earlier in battle. Most historians accept the British record that he was hanged at Sipri in April 1859."
+  }
+ ],
+ "related": [
+  "nana-sahib",
+  "rani-lakshmibai",
+  "baji-rao-ii"
+ ],
+ "sources": [
+  {
+   "title": "Surendra Nath Sen, Eighteen Fifty-Seven (Publications Division, Government of India, 1957)",
+   "url": "https://openlibrary.org/search?q=Eighteen+Fifty-Seven+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Tatya Tope: key leader of 1857 revolt whose fate is still debated (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/tatya-tope-key-leader-of-1857-revolt-whose-fate-is-still-debated/1524929"
+  },
+  {
+   "title": "Tatya Tope (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tatya_Tope",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "amanat-khan",
+ "name": "Amanat Khan",
+ "names": {
+  "hi": "अमानत ख़ान",
+  "kn": "ಅಮಾನತ್ ಖಾನ್",
+  "ta": "அமானத் கான்",
+  "te": "అమానత్ ఖాన్",
+  "ml": "അമാനത് ഖാൻ"
+ },
+ "tagline": "Calligrapher from Shiraz who designed the Quranic inscriptions of the Taj Mahal and signed his work there",
+ "life": "died c. 1645",
+ "regions": [
+  "ganga",
+  "northwest",
+  "iran"
+ ],
+ "places": [
+  "agra",
+  "lahore",
+  "amritsar"
+ ],
+ "summary": "Amanat Khan, born Abd al-Haqq in Shiraz in Iran, was the calligrapher of the Taj Mahal. He chose the verses from the Quran that frame its arches and designed the great black marble letters. His signature inside the tomb, dated 1638–39, is the only signature on the building. He also wrote the inscriptions on the gateway of Akbar's tomb at Sikandra, and built a caravanserai in Punjab that still carries his name.",
+ "story": [
+  {
+   "heading": "From Shiraz to the Mughal court",
+   "when": "c. 1608–1631",
+   "text": [
+    "Abd al-Haqq came to India about 1608 with his elder brother Afzal Khan, who later became chief minister to [[person:shah-jahan|Shah Jahan]]. One of his signatures names his father as Qasim of Shiraz. His date of birth is not known.",
+    "His first known great work is the calligraphy of the gateway of [[person:akbar|Akbar]]'s tomb at Sikandra, near Agra, finished about 1613; he signed it in three places and probably composed its Persian verses. He also seems to have worked in the royal library, where his seals appear in Mughal manuscripts. In 1631 he led the party that received an ambassador from Iran and escorted him to the court."
+   ]
+  },
+  {
+   "heading": "The writing on the Taj",
+   "when": "1632–1645",
+   "text": [
+    "About a year after the death of [[person:mumtaz-mahal|Mumtaz Mahal]] in 1631, Shah Jahan gave him the title Amanat Khan and a Mughal rank of 900. He selected the passages of the Quran for her tomb and designed them in black marble set into the white. The letters grow larger towards the top, so that from the ground they appear the same size. His signature in the domed hall is dated 1048 of the Islamic calendar (1638–39), the twelfth year of the reign. Read [[event:taj-mahal|the story of the Taj Mahal]].",
+    "He then built a caravanserai, a walled rest-house for travellers, on the road between Lahore and Delhi, about twenty kilometres southwest of Amritsar. Its tiled inscriptions are dated 1640–41. The court history records his death in 1644–45, and a writer of the time says he was buried at his sarai."
+   ]
+  }
+ ],
+ "legacy": [
+  "His inscriptions on the Taj Mahal are among the best-known works of calligraphy in the world, and the village of Sarai Amanat Khan in Punjab keeps his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His signed and dated inscriptions at Sikandra, the Taj Mahal and his sarai, his seals in Mughal manuscripts, and the court history Padshahnama, which records his title and death."
+  },
+  {
+   "label": "evidence",
+   "text": "Little is known of his private life; the record of him is almost entirely his own signed work and a few lines in court histories."
+  }
+ ],
+ "related": [
+  "shah-jahan",
+  "mumtaz-mahal",
+  "ustad-ahmad-lahori"
+ ],
+ "sources": [
+  {
+   "title": "Amanat Khan Shirazi (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/amanat-khan-sirazi-abd-al-haqq"
+  },
+  {
+   "title": "Calligraphy of the Taj Mahal (Taj Mahal official website)",
+   "url": "https://tajmahal.gov.in/calligraphy.aspx",
+   "unverified": true
+  },
+  {
+   "title": "Sarai Amanat Khan (Incredible India)",
+   "url": "https://incredibleindia.gov.in/en/punjab/amritsar/sarai-amanat-khan",
+   "unverified": true
+  }
+ ]
+}

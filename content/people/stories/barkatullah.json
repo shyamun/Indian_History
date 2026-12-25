@@ -1,0 +1,84 @@
+{
+ "id": "barkatullah",
+ "name": "Maulana Barkatullah",
+ "names": {
+  "hi": "मौलाना बरकतुल्लाह",
+  "kn": "ಮೌಲಾನಾ ಬರಕತುಲ್ಲಾ",
+  "ta": "மௌலானா பர்கத்துல்லா",
+  "te": "మౌలానా బర్కతుల్లా",
+  "ml": "മൗലാന ബർക്കത്തുള്ള"
+ },
+ "tagline": "Scholar from Bhopal who spent his life abroad working against British rule, and prime minister of the Provisional Government of India in Kabul",
+ "life": "c. 1854–1927",
+ "regions": [
+  "central",
+  "centralasia"
+ ],
+ "places": [
+  "bhopal",
+  "kabul"
+ ],
+ "summary": "Mohamed Barkatullah was born in Bhopal and spent almost forty years abroad, in England, the United States, Japan, Afghanistan, Russia and Germany, writing and organising against British rule in India. He taught at Tokyo until the British had him dismissed, joined the Ghadar movement, and in 1915 became prime minister of the Provisional Government of India declared in Kabul. He died in California in 1927. Barkatullah University in Bhopal is named after him.",
+ "story": [
+  {
+   "heading": "A scholar abroad",
+   "when": "c. 1854–1914",
+   "text": [
+    "He was born in Bhopal; the year is given as 1854 in some accounts and a few years later in others. He trained as a religious scholar in Bhopal, studied in Bombay, and in 1887 went to London, where he worked as a tutor and later taught at Liverpool. Contact with Indian nationalists in England, and his criticism of British policy, brought him under watch.",
+    "In 1899 he moved to New York, where he wrote for newspapers and taught Arabic. In 1909 he went to Japan as a teacher of Urdu at the University of Tokyo and started a journal, The Islamic Fraternity, which attacked British rule. It was suppressed, and in 1914 the university ended his post. He moved to San Francisco and joined the Ghadar Party of Indian migrants."
+   ]
+  },
+  {
+   "heading": "Kabul and Moscow",
+   "when": "1915–1927",
+   "text": [
+    "During the First World War he travelled with a German and Turkish mission to Afghanistan, alongside [[person:mahendra-pratap|Mahendra Pratap]], to persuade its ruler to attack British India. In Kabul they were joined by [[person:ubaidullah-sindhi|Ubaidullah Sindhi]], and on 1 December 1915 they declared a Provisional Government of India, with Mahendra Pratap as president and Barkatullah as prime minister. The Amir stayed neutral, and the government achieved little.",
+    "Barkatullah then sought help from the new Soviet state; he met Lenin in Moscow in 1919. Through the 1920s he moved between Russia, Germany and France, organising Indians abroad. In 1927, already ill, he sailed to the United States with Mahendra Pratap and toured Indian communities there. He died on 20 September 1927, on his way to San Francisco, and was buried in Sacramento."
+   ]
+  },
+  {
+   "heading": "A name in Bhopal",
+   "when": "1988–2026",
+   "text": [
+    "The University of Bhopal was renamed after him in 1988. In June 2026 its executive council approved a proposal to rename it Vagdevi Bhojpal University. Opposition parties, teachers and students objected, and by late June the university said the proposal had been shelved. In July 2026 Madhya Pradesh's higher education minister told the state assembly that the government had taken no decision to rename it."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was one of the first Indians to carry the case against British rule to Japan, Afghanistan and Soviet Russia, and an early example of the government-in-exile that [[person:subhas-chandra-bose|Subhas Chandra Bose]] revived in 1943."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own articles and journals, British intelligence files that followed him across several countries, records of the Kabul mission, and reports in American newspapers of his last tour."
+  },
+  {
+   "label": "debated",
+   "text": "His year of birth, which sources give anywhere from 1854 to about 1861."
+  }
+ ],
+ "related": [
+  "mahendra-pratap",
+  "ubaidullah-sindhi",
+  "lala-har-dayal"
+ ],
+ "sources": [
+  {
+   "title": "Mawlana Barakatullah: An Indian Muslim Revolutionary in America (Ilmgate)",
+   "url": "https://www.ilmgate.org/mawlana-barakatullah-an-indian-muslim-revolutionary-in-america/"
+  },
+  {
+   "title": "No Renaming: Bhopal's Barkatullah University to Remain Barkatullah University (The Wire, 25 June 2026)",
+   "url": "https://m.thewire.in/article/education/no-renaming-bhopals-barkatullah-university-to-remain-barkatullah-university"
+  },
+  {
+   "title": "No decision to rename Barkatullah University, clarifies Higher Education Minister in MP Assembly (Free Press Journal, 20 July 2026)",
+   "url": "https://www.freepressjournal.in/amp/bhopal/no-decision-to-rename-barkatullah-university-clarifies-higher-education-minister-inder-singh-parmar-in-mp-assembly"
+  },
+  {
+   "title": "Mohamed Barakatullah Bhopali (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Barakatullah_Bhopali",
+   "unverified": true
+  }
+ ]
+}

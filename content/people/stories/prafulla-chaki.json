@@ -1,0 +1,73 @@
+{
+ "id": "prafulla-chaki",
+ "name": "Prafulla Chaki",
+ "names": {
+  "hi": "प्रफुल्ल चाकी",
+  "kn": "ಪ್ರಫುಲ್ಲ ಚಾಕಿ",
+  "ta": "பிரபுல்ல சாகி",
+  "te": "ప్రఫుల్ల చాకీ",
+  "ml": "പ്രഫുല്ല ചാക്കി"
+ },
+ "tagline": "Young Jugantar revolutionary from north Bengal who threw the Muzaffarpur bomb with Khudiram Bose and shot himself to avoid capture",
+ "life": "1888–1908",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "muzaffarpur"
+ ],
+ "summary": "Prafulla Chaki, from Bogra district in north Bengal, was thrown out of school for joining the swadeshi protests and joined the Jugantar group in Calcutta. In April 1908 he and Khudiram Bose bombed a carriage at Muzaffarpur, meant for the judge Douglas Kingsford, and killed two British women. The next day, cornered by police at Mokama, he shot himself. He was nineteen.",
+ "story": [
+  {
+   "heading": "Bogra to Calcutta",
+   "when": "1888–1908",
+   "text": [
+    "He was born on 10 December 1888 in Bogra district, now in Bangladesh. During the protests against the [[event:partition-of-bengal-and-swadeshi|partition of Bengal]] he was expelled from the district school. He moved to the new national school at Rangpur and joined the local branch of the Anushilan Samiti.",
+    "He then went to Calcutta and joined the Jugantar group of [[person:barindra-kumar-ghose|Barindra Kumar Ghose]]. Accounts say he used the name Dinesh Chandra Roy. Early in 1908 the group chose him, with [[person:khudiram-bose|Khudiram Bose]], to kill Douglas Kingsford at Muzaffarpur."
+   ]
+  },
+  {
+   "heading": "Muzaffarpur and Mokama",
+   "when": "1908",
+   "text": [
+    "The two young men watched Kingsford for some days. On the night of 30 April 1908 they threw a bomb at a carriage they took to be his. It held Mrs Kennedy and her daughter, who were killed. Kingsford was unhurt.",
+    "Prafulla escaped by train. A police sub-inspector on board, Nandalal Banerjee, grew suspicious of him and had police waiting at Mokama Ghat. On 1 May 1908, when they tried to seize him, he fired at them and then shot himself. Months later, revolutionaries shot Nandalal Banerjee dead in Calcutta."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured beside Khudiram Bose as a martyr of Bengal's [[dynasty:revolutionaries|revolutionaries]]; the two are usually named together."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records of the Muzaffarpur case and newspapers of 1908."
+  },
+  {
+   "label": "evidence",
+   "text": "The record of his short life is thin: most of what is known comes from the inquiry into the bombing and from later memoirs of members of the group."
+  }
+ ],
+ "related": [
+  "khudiram-bose",
+  "barindra-kumar-ghose",
+  "aurobindo-ghose"
+ ],
+ "sources": [
+  {
+   "title": "Prafulla Chaki and revolutionary action (GKToday)",
+   "url": "https://www.gktoday.in/prafulla-chaki-and-revolutionary-action/"
+  },
+  {
+   "title": "Peter Heehs, The Bomb in Bengal: The Rise of Revolutionary Terrorism in India, 1900–1910 (Oxford University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Bomb+in+Bengal+Heehs",
+   "unverified": true
+  },
+  {
+   "title": "Prafulla Chaki (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prafulla_Chaki",
+   "unverified": true
+  }
+ ]
+}

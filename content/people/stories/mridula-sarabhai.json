@@ -1,0 +1,83 @@
+{
+ "id": "mridula-sarabhai",
+ "name": "Mridula Sarabhai",
+ "names": {
+  "hi": "मृदुला साराभाई",
+  "kn": "ಮೃದುಲಾ ಸಾರಾಭಾಯಿ",
+  "ta": "மிருதுளா சாராபாய்",
+  "te": "మృదులా సారాభాయ్",
+  "ml": "മൃദുല സാരാഭായ്"
+ },
+ "tagline": "Ahmedabad Congress worker who led India's search for women abducted in the Partition, and later stood by Sheikh Abdullah",
+ "life": "1911–1974",
+ "regions": [
+  "west",
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "ahmedabad",
+  "delhi",
+  "amritsar"
+ ],
+ "summary": "Mridula Sarabhai, from a family of Ahmedabad mill owners, joined Gandhi's movement at nineteen and went to jail several times. After Partition she led India's side of the effort to find and return women abducted during the violence. From 1953 she defended the jailed Kashmiri leader Sheikh Abdullah, which cost her her place in the Congress and led to her own detention.",
+ "story": [
+  {
+   "heading": "Daughter of a mill family",
+   "when": "1911–1946",
+   "text": [
+    "She was born in Ahmedabad in 1911 into the Sarabhai family of textile industrialists. Her aunt was the labour leader Anasuya Sarabhai, and the physicist [[person:vikram-sarabhai|Vikram Sarabhai]] was her younger brother. In 1930 she left home to join the salt satyagraha, and between 1930 and 1944 she was imprisoned several times. She organised women volunteers in Ahmedabad, ran Jyoti Sangh, a centre that helped women in distress, and became one of the general secretaries of the Congress. She never stood for election."
+   ]
+  },
+  {
+   "heading": "Partition and the recovery of women",
+   "when": "1946–1952",
+   "text": [
+    "In 1946 and 1947 she worked with [[person:mahatma-gandhi|Mahatma Gandhi]] in the riot-torn districts of Bihar. After the Independence Day ceremonies in Delhi she asked [[person:jawaharlal-nehru|Jawaharlal Nehru]] to let her go to Punjab, flew to Lahore and travelled with a refugee convoy to Amritsar.",
+    "During [[event:independence-and-partition|Partition]] tens of thousands of women were abducted on both sides. India and Pakistan agreed to search for them and send them back, and Mridula led India's side of the work, with teams of women social workers and police. Thousands of women were recovered between 1947 and the 1950s. Later writers have criticised the programme for sending some women back against their will, after they had married or had children in their new homes."
+   ]
+  },
+  {
+   "heading": "Kashmir and isolation",
+   "when": "1953–1974",
+   "text": [
+    "In August 1953 [[person:sheikh-abdullah|Sheikh Abdullah]], the prime minister of Jammu and Kashmir, was dismissed and arrested. Mridula took up his cause and that of his supporters, even when they were accused of conspiracy against the state. She was watched by the police, left one organisation after another, and was expelled from the Congress in 1958. She was held in Tihar jail under the Preventive Detention Act and later kept under detention at her home in Ahmedabad. Her supporters saw her as standing up for civil liberties; the government saw her campaign as harmful to national interest. She died on 26 October 1974 and left no memoirs."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is remembered for the hardest relief work of Partition, the search for abducted women, and as an example of a Congress worker who broke with her own party over Kashmir."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records of the recovery work, her papers kept at the Nehru Memorial Museum and Library, and the biography by Aparna Basu."
+  },
+  {
+   "label": "debated",
+   "text": "Whether returning women to the families they had been taken from served them, and whether her stand on Kashmir was principled dissent or, as the government of the day held, against the national interest."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "sheikh-abdullah",
+  "vikram-sarabhai"
+ ],
+ "sources": [
+  {
+   "title": "Aparna Basu, Mridula Sarabhai: Rebel with a Cause (Oxford University Press, 1996)",
+   "url": "https://openlibrary.org/books/OL549239M",
+   "unverified": true
+  },
+  {
+   "title": "Urvashi Butalia, The Other Side of Silence: Voices from the Partition of India (1998)",
+   "url": "https://openlibrary.org/search?q=The+Other+Side+of+Silence+Butalia",
+   "unverified": true
+  },
+  {
+   "title": "Hari Desai, 'Mridula Sarabhai earned the title Anti-National' (Asian Voice)",
+   "url": "https://www.asian-voice.com/Opinion/Columnists/Hari-Desai/Mridula-Sarabhai-earned-the-title-‘Anti-National’",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "nizam-ali-khan",
+ "name": "Nizam Ali Khan",
+ "names": {
+  "hi": "निज़ाम अली ख़ाँ",
+  "kn": "ನಿಜಾಮ್ ಅಲಿ ಖಾನ್",
+  "ta": "நிஜாம் அலி கான்",
+  "te": "నిజాం అలీ ఖాన్",
+  "ml": "നിസാം അലി ഖാൻ"
+ },
+ "tagline": "Second Nizam of Hyderabad, who made the city his capital, fought the Marathas and Mysore, and accepted a subsidiary alliance with the British in 1798",
+ "life": "1734–1803",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "hyderabad",
+  "pune"
+ ],
+ "summary": "Nizam Ali Khan was a son of Nizam-ul-Mulk, the founder of Hyderabad state. After years of family wars and French interference, he took power from his brother Salabat Jang in 1762 and ruled for forty-one years. He moved the capital to Hyderabad in 1763, fought and bargained with the Marathas, Mysore and the British in turn, and in 1798 accepted a subsidiary alliance with the East India Company. The alliance kept his family on the throne, at the cost of its independence.",
+ "story": [
+  {
+   "heading": "A contested inheritance",
+   "when": "1734–1762",
+   "text": [
+    "He was born in 1734, the fourth son of [[person:nizam-ul-mulk-asaf-jah-i|Nizam-ul-Mulk Asaf Jah I]]. When his father died in 1748, his elder brother Nasir Jang and a nephew, Muzaffar Jang, fought for the succession, with the British and the French backing rival sides. Both were dead within three years, and the French commander Bussy placed another brother, Salabat Jang, on the throne.",
+    "Nizam Ali served as a governor and army commander, and as French influence faded he took control of the government. In 1762 he set Salabat Jang aside and imprisoned him; Salabat died in captivity the next year. Nizam Ali thus became the second ruler of the [[dynasty:nawabs-and-nizams|Nizams of Hyderabad]]."
+   ]
+  },
+  {
+   "heading": "Between Pune and Mysore",
+   "when": "1762–1795",
+   "text": [
+    "He tried to profit from Maratha weakness after Panipat. In 1763 his army plundered Pune, but that August the young Peshwa Madhavrao I defeated him at Rakshasbhuvan on the Godavari, and he had to make peace. In the same year he moved his capital from Aurangabad to Hyderabad, the old Qutb Shahi city. Read [[event:nizams-of-hyderabad|how the Nizams' state took shape]].",
+    "For thirty years he changed sides as his interests required. In 1767 he joined Hyder Ali of Mysore against the Company, then made peace with it, accepting its hold on the Northern Circars on the Andhra coast in return for payments. In 1790–92 he joined the Company and the Marathas against [[person:tipu-sultan|Tipu Sultan]] and gained land. But in March 1795 a Maratha army defeated him at Kharda, and he had to give up territory and promise a large indemnity. Maratha writers remember Kharda as the last great victory of the united Maratha chiefs."
+   ]
+  },
+  {
+   "heading": "The subsidiary alliance",
+   "when": "1795–1803",
+   "text": [
+    "After Kharda he relied more and more on a corps of soldiers trained and led by French officers under a commander named Raymond. The British saw it as a danger. In 1798 the new Governor-General, [[person:richard-wellesley|Richard Wellesley]], had him disband it and accept a subsidiary alliance: the Nizam paid for Company troops stationed in his state and gave up an independent foreign policy.",
+    "His troops marched with the Company against Tipu in 1799, and he received a share of Mysore's lands, which he soon handed over to the Company to pay for its troops. He died in Hyderabad in August 1803."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave Hyderabad its capital and its long-term shape, and his alliance with the Company set the pattern by which the Nizams survived as the largest princely state until 1948."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian chronicles of the Hyderabad court, Maratha letters and records, and the treaties and letters of the East India Company and its residents at Hyderabad."
+  },
+  {
+   "label": "debated",
+   "text": "Some historians see the alliance of 1798 as a shrewd choice that saved his dynasty when Mysore and the Peshwas fell; others see it as the moment Hyderabad lost its independence."
+  }
+ ],
+ "related": [
+  "nizam-ul-mulk-asaf-jah-i",
+  "tipu-sultan",
+  "richard-wellesley"
+ ],
+ "sources": [
+  {
+   "title": "Nizam Ali Khan, Asaf Jah II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nizam_Ali_Khan,_Asaf_Jah_II",
+   "unverified": true
+  },
+  {
+   "title": "Hyderabad, historical state (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/place/Hyderabad-historical-state-India",
+   "unverified": true
+  },
+  {
+   "title": "Narendra Luther, Hyderabad: A Biography (2006)",
+   "url": "https://openlibrary.org/search?q=Hyderabad+A+Biography+Luther",
+   "unverified": true
+  }
+ ]
+}

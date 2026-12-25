@@ -1,0 +1,72 @@
+{
+ "id": "turrebaz-khan",
+ "name": "Turrebaz Khan",
+ "names": {
+  "hi": "तुर्रेबाज़ ख़ान",
+  "kn": "ತುರ್ರೆಬಾಜ್ ಖಾನ್",
+  "ta": "துர்ரேபாஸ் கான்",
+  "te": "తుర్రేబాజ్ ఖాన్",
+  "ml": "തുർറെബാസ് ഖാൻ"
+ },
+ "tagline": "Hyderabad soldier who led the attack on the British Residency in July 1857",
+ "life": "died 1859",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "hyderabad"
+ ],
+ "summary": "Turrebaz Khan was a soldier in Hyderabad who, with Maulvi Allauddin, led an attack on the British Residency on 17 July 1857 to free a comrade held there. The attack was beaten off that night. He was captured and sentenced to transportation for life, but escaped, and in January 1859 he was hunted down and killed near Toopran. A memorial in Hyderabad remembers the attack.",
+ "story": [
+  {
+   "heading": "The attack on the Residency",
+   "when": "July 1857",
+   "text": [
+    "The Nizam's government in Hyderabad, guided by its chief minister Salar Jung, stayed on the British side in 1857. But news of the [[event:revolt-of-1857|revolt in the north]] stirred people in the city. When a jamadar, named in accounts as Cheeda Khan, was arrested for refusing to march against the rebels and handed over to the British, anger grew.",
+    "Turrebaz Khan was a jamadar, a junior officer, in Hyderabad; some accounts say he came from Begum Bazaar. On the evening of 17 July 1857, he and Maulvi Allauddin led a band of Rohilla soldiers and others, about five hundred by the usual count, against the Residency, where the prisoner was held. They broke into two houses next to its walls. The Residency's troops answered with guns, and by morning the attack had failed."
+   ]
+  },
+  {
+   "heading": "Escape and death",
+   "when": "1857–1859",
+   "text": [
+    "Maulvi Allauddin was caught and transported to the Andaman Islands. Turrebaz Khan was captured, tried and sentenced to transportation for life, but he escaped, and the government offered a reward for him. On 24 January 1859 he was tracked down in the forest near Toopran, north of Hyderabad, and shot. His body was brought back to the city and hung in public near the Residency as a warning."
+   ]
+  }
+ ],
+ "legacy": [
+  "Hyderabad remembers him as the leader of one of the few open risings in the Deccan in 1857. A memorial near the old Residency, now the Women's College at Koti, honours those who attacked it, and a road bears his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British reports of the attack and of his death, and the records of the Hyderabad government."
+  },
+  {
+   "label": "tradition",
+   "text": "Very little is known of his life before July 1857. Some details, such as the size of the crowd and how he escaped, differ between accounts."
+  }
+ ],
+ "related": [
+  "peer-ali-khan",
+  "maulvi-ahmadullah-shah",
+  "rao-tula-ram"
+ ],
+ "sources": [
+  {
+   "title": "Turrebaz Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Turrebaz_Khan",
+   "unverified": true
+  },
+  {
+   "title": "Turrebaaz Khan took on Britishers, led first independence struggle in Hyderabad (ETV Bharat, August 2022)",
+   "url": "https://www.etvbharat.com/english/national/bharat/turum-khan-who-challenged-the-british-led-the-first-independence-struggle-in-hyderabad/na20220810163757696696587",
+   "unverified": true
+  },
+  {
+   "title": "Kaye and Malleson, History of the Indian Mutiny, vol. 5, the Deccan in 1857",
+   "url": "https://ibiblio.org/britishraj/KayeMalleson5/bk13ch04.html",
+   "unverified": true
+  }
+ ]
+}

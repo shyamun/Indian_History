@@ -1,0 +1,84 @@
+{
+ "id": "prasenajit",
+ "name": "Prasenajit (Pasenadi)",
+ "names": {
+  "hi": "प्रसेनजित (पसेनदि)",
+  "kn": "ಪ್ರಸೇನಜಿತ್ (ಪಸೇನದಿ)",
+  "ta": "பிரசேனஜித் (பசேனதி)",
+  "te": "ప్రసేనజిత్తు (పసేనది)",
+  "ml": "പ്രസേനജിത്ത് (പസേനദി)"
+ },
+ "tagline": "King of Kosala at Shravasti, the Buddha's friend and questioner, overthrown by his own son",
+ "life": "6th–5th century BCE (dates debated)",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "ayodhya",
+  "taxila"
+ ],
+ "summary": "Prasenajit, in Pali Pasenadi, ruled Kosala from Shravasti, with Saketa (Ayodhya) as another great town, in the time of [[person:the-buddha|the Buddha]]. Buddhist texts show him more often in conversation with the Buddha than any other king. He was a rival and in-law of the kings of Magadha, fought [[person:ajatashatru|Ajatashatru]] over a village of Kashi, and in old age was overthrown by his son Vidudabha. Our picture of him comes almost wholly from Buddhist texts.",
+ "story": [
+  {
+   "heading": "A king of Kosala",
+   "when": "6th century BCE",
+   "text": [
+    "Kosala was one of the largest of the [[event:mahajanapadas|mahajanapadas]], stretching across the Ganga plain north of the river. Pali commentaries say Prasenajit was the son of a king called Mahakosala, studied at Taxila in the northwest, and was made king when he came home.",
+    "His sister married [[person:bimbisara|Bimbisara]] of Magadha, and a village of Kashi was given as part of her dowry. His chief queen, Mallika, is described as the daughter of a garland-maker, and she appears in the texts as a wise adviser."
+   ]
+  },
+  {
+   "heading": "The Buddha's questioner",
+   "when": "6th–5th century BCE",
+   "text": [
+    "A whole section of the Pali canon, the Kosala Samyutta, is made up of his talks with the Buddha, and he appears in many other suttas. He asks about death, wealth, power and why the good and bad prosper. In one sutta he sets out with soldiers to catch the bandit Angulimala and finds him already a monk. The texts call him and the Buddha equals in age. The merchant Anathapindika gave the Buddha the Jetavana park at Shravasti, where many of the teachings are set; read [[event:buddha-and-mahavira|the story of the Buddha and Mahavira]]."
+   ]
+  },
+  {
+   "heading": "War with Magadha and a fall",
+   "when": "5th century BCE",
+   "text": [
+    "After Ajatashatru took the throne of Magadha and Bimbisara died, Prasenajit took back the Kashi village, and war followed. Suttas of the Kosala Samyutta say that he lost the first battle and won a later one, captured Ajatashatru alive, took his army and let him go. Later commentaries add that he gave him his daughter Vajira in marriage, with the village as a wedding gift.",
+    "His end is told in the Majjhima Nikaya and its commentary. While the old king was away visiting the Buddha, his commander Digha Karayana took the royal insignia and made his son Vidudabha king. Prasenajit hurried to Rajagriha to seek Ajatashatru's help, arrived after the gates had closed, and died that night outside the city. Vidudabha's mother was said to be the daughter of a Shakya noble and a slave woman, passed off as a princess, and Buddhist stories say Vidudabha later took revenge on the Shakyas. Kosala was soon absorbed by Magadha."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is the best-drawn king in the early Buddhist texts, and his talks with the Buddha are still read as lessons on how a ruler should think about power."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Pali canon, especially the Kosala Samyutta and the Majjhima Nikaya, and later commentaries and Jataka stories, all written down centuries after his time. No inscription of his is known."
+  },
+  {
+   "label": "evidence",
+   "text": "Excavations at Shravasti and Ayodhya show that Kosala's towns grew in this period, but nothing found there names him."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, which depend on the debated date of the Buddha, and how far the stories of his family are history."
+  }
+ ],
+ "related": [
+  "the-buddha",
+  "ajatashatru",
+  "bimbisara"
+ ],
+ "sources": [
+  {
+   "title": "Pasenadi, in G. P. Malalasekera, Dictionary of Pali Proper Names (1937), online edition",
+   "url": "https://www.aimwell.org/DPPN/pasenadi.html"
+  },
+  {
+   "title": "Bhikkhu Bodhi (translator), The Connected Discourses of the Buddha: Kosala Samyutta (Wisdom, 2000)",
+   "url": "https://openlibrary.org/search?q=Connected+Discourses+of+the+Buddha+Bodhi",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

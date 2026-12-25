@@ -1,0 +1,89 @@
+{
+ "id": "dayananda-saraswati",
+ "name": "Dayananda Saraswati",
+ "names": {
+  "hi": "दयानंद सरस्वती",
+  "kn": "ದಯಾನಂದ ಸರಸ್ವತಿ",
+  "ta": "தயானந்த சரஸ்வதி",
+  "te": "దయానంద సరస్వతి",
+  "ml": "ദയാനന്ദ സരസ്വതി"
+ },
+ "tagline": "Wandering monk from Kathiawar who founded the Arya Samaj and called Hindus back to the Vedas",
+ "life": "1824–1883",
+ "regions": [
+  "west",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "bombay",
+  "mathura",
+  "ajmer"
+ ],
+ "summary": "Dayananda Saraswati, born Mool Shankar in Kathiawar, left home as a young man and spent years as a wandering ascetic. He came to believe that the Vedas alone held true religion, and that image worship, caste by birth and child marriage were later errors. In 1875 he founded the Arya Samaj in Bombay and wrote the Satyarth Prakash. His movement grew strongest in Punjab, where it opened schools and colleges and trained many leaders of the next generation.",
+ "story": [
+  {
+   "heading": "The boy and the image",
+   "when": "1824–1863",
+   "text": [
+    "He was born in 1824 at Tankara, in the Morvi state of Kathiawar, into a Brahmin family devoted to Shiva. By his own account, at about fourteen he kept the night vigil of Shivaratri in a temple and saw mice running over the image and eating the offerings. He began to doubt that the image could be God. Later the deaths of a sister and an uncle turned his mind to the question of death.",
+    "To escape a marriage his family had arranged, he left home as a young man and became a wandering monk, taking the name Dayananda Saraswati. After many years of travel he studied at Mathura, from about 1860 to 1863, with Virajananda, a blind teacher of Sanskrit grammar who valued only the oldest texts."
+   ]
+  },
+  {
+   "heading": "Arguing for the Vedas",
+   "when": "1863–1875",
+   "text": [
+    "He began to preach and to debate. In 1869 at Varanasi, before the Maharaja of Benares, he argued with the city's pandits that image worship had no place in the Vedas; both sides claimed victory. In Calcutta in the early 1870s, reformers advised him to speak in Hindi rather than Sanskrit so that ordinary people could follow, and he did so from then on, though his mother tongue was Gujarati.",
+    "On 10 April 1875 he founded the Arya Samaj in Bombay. In the same year he published the Satyarth Prakash ('Light of Truth'), which set out his teachings. The book also criticised Hindu sects and other faiths, including Islam and Christianity, which gave offence and led to long disputes."
+   ]
+  },
+  {
+   "heading": "Punjab and the last years",
+   "when": "1877–1883",
+   "text": [
+    "In 1877 he went to Punjab, where many educated Hindus took up his message, and the Lahore Samaj fixed its ten principles. The Samaj opened its membership to all castes, supported the education of girls, opposed child marriage and used Hindi. He also campaigned for the protection of cows.",
+    "In 1883 he stayed at the court of the Maharaja of Jodhpur, whom he urged to give up a life of pleasure. He fell gravely ill there, was moved to Ajmer and died on 30 October 1883, the night of Diwali. His followers believe that people at the court who resented him had him poisoned; this was never proved.",
+    "After his death his followers founded the Dayanand Anglo-Vedic College at Lahore in 1886. [[person:lala-lajpat-rai|Lala Lajpat Rai]] and [[person:swami-shraddhanand|Swami Shraddhanand]] were among the leaders who came from the Samaj."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Arya Samaj still runs schools, colleges and temples in India and abroad. Historians see his movement as part of both a national awakening and a religious revival, and note that its later work of reconversion, called shuddhi, sharpened tensions between communities in Punjab. He is counted among the leading [[dynasty:reformers|reformers of the nineteenth century]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own books, including the Satyarth Prakash, the short accounts of his early life that he gave himself, his letters, and the records of the Arya Samaj."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the mice at Shivaratri comes from his own telling and is retold in the Samaj's tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was poisoned at Jodhpur is not known; the charge was never proved."
+  }
+ ],
+ "related": [
+  "swami-shraddhanand",
+  "lala-lajpat-rai",
+  "vivekananda"
+ ],
+ "sources": [
+  {
+   "title": "Sarasvati, Dayananda (Encyclopedia of Religion, via Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarasvati-dayananda"
+  },
+  {
+   "title": "Swami Dayanand Saraswati: shaper of modern Hindu thought (The Tribune)",
+   "url": "https://www.tribuneindia.com/news/anniversary/swami-dayanand-saraswati-shaper-of-modern-hindu-thought",
+   "unverified": true
+  },
+  {
+   "title": "Kenneth W. Jones, Arya Dharm: Hindu Consciousness in 19th-Century Punjab (University of California Press, 1976)",
+   "url": "https://openlibrary.org/search?q=Arya+Dharm+Kenneth+Jones",
+   "unverified": true
+  }
+ ]
+}

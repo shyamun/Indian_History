@@ -1,0 +1,79 @@
+{
+ "id": "pherozeshah-mehta",
+ "name": "Pherozeshah Mehta",
+ "names": {
+  "hi": "फ़िरोज़शाह मेहता",
+  "kn": "ಫಿರೋಜ್‌ಷಾ ಮೆಹ್ತಾ",
+  "ta": "பெரோஸ்ஷா மேத்தா",
+  "te": "ఫిరోజ్‌షా మెహతా",
+  "ml": "ഫിറോസ്ഷാ മേത്ത"
+ },
+ "tagline": "Parsi lawyer who dominated Bombay's public life for forty years, a founder of the Congress and leader of its moderates",
+ "life": "1845–1915",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "bombay"
+ ],
+ "summary": "Pherozeshah Mehta was a Parsi lawyer who led the public life of Bombay for about forty years. He shaped the city's municipal government, helped found the Bombay Presidency Association and the Indian National Congress, and presided over the Congress in 1890. As leader of the moderates he stood against Tilak and the extremists. He also founded the Bombay Chronicle and helped start the Central Bank of India.",
+ "story": [
+  {
+   "heading": "The lion of Bombay",
+   "when": "1845–1885",
+   "text": [
+    "He was born in Bombay on 4 August 1845, into a Parsi merchant family. He studied at Elphinstone College and then in London, where he became a barrister in 1868. Back in Bombay he made his name in the debates on how the growing city should be governed, and is remembered as a chief author of the municipal law of 1872, which gave ratepayers elected seats on the city corporation. He sat on the corporation for most of his life and served as its president. People called him 'the lion of Bombay'."
+   ]
+  },
+  {
+   "heading": "Founding the Congress",
+   "when": "1885–1907",
+   "text": [
+    "In January 1885 he founded the Bombay Presidency Association with Kashinath Trimbak Telang and [[person:badruddin-tyabji|Badruddin Tyabji]]: a Parsi, a Hindu and a Muslim. The association helped organise the first session of the Congress in Bombay in December 1885; read [[event:indian-national-congress-founded|how the Congress began]]. Mehta was its president at Calcutta in 1890. He sat in the Bombay and Imperial legislative councils, where he criticised government spending, and was knighted in 1904.",
+    "He believed in reform through law, petitions and debate. When [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] and the 'extremists' called for boycott and mass protest, Mehta was the moderates' strongest leader against them, and the quarrel ended in the split of the Congress at Surat in 1907. Critics saw him as autocratic; admirers saw him as the man who held the Congress to its constitution."
+   ]
+  },
+  {
+   "heading": "Bank and newspaper",
+   "when": "1908–1915",
+   "text": [
+    "In his last years he founded an English newspaper, the Bombay Chronicle, and helped start the Central Bank of India in 1911, one of the first banks run fully by Indians. He died in Bombay on 5 November 1915, nine months after his fellow moderate [[person:gopal-krishna-gokhale|Gokhale]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Bombay's elected municipal government owed much to him. With his death and Gokhale's in 1915, the age of the moderates in the Congress came to an end."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His speeches and writings, records of the Bombay municipal corporation, the councils and the Congress, and Bombay newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "How much blame he bears for the split at Surat in 1907, which each side laid on the other."
+  }
+ ],
+ "related": [
+  "badruddin-tyabji",
+  "gopal-krishna-gokhale",
+  "bal-gangadhar-tilak"
+ ],
+ "sources": [
+  {
+   "title": "Pherozeshah Mehta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pherozeshah_Mehta",
+   "unverified": true
+  },
+  {
+   "title": "H. P. Mody, Sir Pherozeshah Mehta: A Political Biography (1921)",
+   "url": "https://openlibrary.org/search?q=Sir+Pherozeshah+Mehta+Mody",
+   "unverified": true
+  },
+  {
+   "title": "Sumit Sarkar, Modern India 1885–1947 (Macmillan, 1983)",
+   "url": "https://openlibrary.org/search?q=Modern+India+1885-1947+Sumit+Sarkar",
+   "unverified": true
+  }
+ ]
+}

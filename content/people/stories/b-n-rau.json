@@ -1,0 +1,88 @@
+{
+ "id": "b-n-rau",
+ "name": "B. N. Rau",
+ "names": {
+  "hi": "बी. एन. राव",
+  "kn": "ಬಿ. ಎನ್. ರಾವ್",
+  "ta": "பி. என். ராவ்",
+  "te": "బి. ఎన్. రావు",
+  "ml": "ബി. എൻ. റാവു"
+ },
+ "tagline": "Civil servant and jurist who prepared the first draft of India's Constitution and later sat on the World Court",
+ "life": "1887–1953",
+ "regions": [
+  "south",
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "calcutta",
+  "srinagar"
+ ],
+ "summary": "Benegal Narsing Rau was a civil servant and judge who knew the constitutions of the world better than almost anyone in India. As constitutional adviser to the Constituent Assembly he wrote background studies for its members and, by October 1947, the first draft of the Constitution, which the Drafting Committee then reworked. He went on to speak for India at the United Nations and died a judge of the International Court of Justice.",
+ "story": [
+  {
+   "heading": "Civil servant and judge",
+   "when": "1887–1945",
+   "text": [
+    "He was born in 1887 into a family from the coastal district of South Canara. He studied in Madras and then at Trinity College, Cambridge, where [[person:jawaharlal-nehru|Jawaharlal Nehru]] was a fellow student. In 1909 he passed the examination for the Indian Civil Service, the only Indian to do so that year, and he served for many years in Bengal.",
+    "He became known as a skilled drafter of laws. He was one of the officials who worked on the Government of India Act of 1935, and was knighted for this work. He later sat as a judge of the Calcutta High Court. In 1941 he chaired a committee on reforming Hindu law. It proposed ending polygamy, allowing divorce on stated grounds and widening women's rights to inherit, ideas that were argued over for the next fifteen years. For a short time in the mid-1940s he was prime minister of the princely state of Jammu and Kashmir."
+   ]
+  },
+  {
+   "heading": "Adviser to the Assembly",
+   "when": "1946–1949",
+   "text": [
+    "When the Constituent Assembly met in December 1946, Rau was its constitutional adviser, in an honorary post. He sent members short studies of how other countries had answered the questions in front of them. He also travelled to the United States, where he met President Truman and Justice Felix Frankfurter of the American Supreme Court. Granville Austin's history of the Constitution records that Frankfurter warned him against giving judges a wide power to strike down laws under the words 'due process'. The Assembly later chose the words 'procedure established by law' for the article on life and liberty.",
+    "From the reports of the Assembly's committees Rau prepared a first draft, ready by October 1947, with a preamble, fundamental rights, directive principles and a division of powers. The Drafting Committee under [[person:b-r-ambedkar|B. R. Ambedkar]] worked from it. Read [[event:constitution-of-india|the making of the Constitution]]. How much of the final text was Rau's, and how much Ambedkar's and the Assembly's, is still argued over. Ambedkar himself, in his closing speech of November 1949, shared the credit with Rau."
+   ]
+  },
+  {
+   "heading": "The world stage",
+   "when": "1950–1953",
+   "text": [
+    "In 1950 he became India's representative at the United Nations in New York. In June 1950, as president of the Security Council, he called an emergency meeting after North Korea invaded South Korea, and supported the resolution that called for a withdrawal. He also put India's case on Kashmir to the Council and objected to a plan of the Canadian general McNaughton, saying that it ignored the legal and moral side of the question.",
+    "In 1952 he took his seat as a judge of the International Court of Justice at The Hague, the first Indian to do so. He died in Zurich in November 1953, aged 66, and the Lok Sabha remembered him although he had never been a member."
+   ]
+  }
+ ],
+ "legacy": [
+  "Many of the Constitution's structures were first set down in his draft, and he is remembered as one of its chief builders, though he never sat in the Assembly himself."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Rau's draft and his notes for members, printed with the committees' reports in B. Shiva Rao's collection of documents on the framing of the Constitution; the Constituent Assembly Debates; records of the United Nations."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the Constitution should be credited to Rau rather than to Ambedkar, the committees and the Assembly as a whole."
+  }
+ ],
+ "related": [
+  "b-r-ambedkar",
+  "jawaharlal-nehru",
+  "rajendra-prasad"
+ ],
+ "sources": [
+  {
+   "title": "Swapnil Tripathi, 'Sir Benegal Narsing Rau: Beyond the Constitution' (Bar & Bench)",
+   "url": "https://www.barandbench.com/columns/tryst-with-the-constitution-sir-benegal-narsing-rau-beyond-the-constitution"
+  },
+  {
+   "title": "'The life and legacy of Sir BN Rau' (Bar & Bench)",
+   "url": "https://www.barandbench.com/columns/the-life-and-legacy-of-sir-bn-rau"
+  },
+  {
+   "title": "B. Shiva Rao (ed.), The Framing of India's Constitution: Select Documents (Indian Institute of Public Administration, 1966–68)",
+   "url": "https://openlibrary.org/search?q=The+Framing+of+India%27s+Constitution+Shiva+Rao",
+   "unverified": true
+  },
+  {
+   "title": "Granville Austin, The Indian Constitution: Cornerstone of a Nation (Oxford, 1966)",
+   "url": "https://openlibrary.org/search?q=Granville+Austin+Cornerstone+of+a+Nation",
+   "unverified": true
+  }
+ ]
+}

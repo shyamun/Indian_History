@@ -1,0 +1,83 @@
+{
+ "id": "mangalesha",
+ "name": "Mangalesha",
+ "names": {
+  "hi": "मंगलेश",
+  "kn": "ಮಂಗಳೇಶ",
+  "ta": "மங்களேசன்",
+  "te": "మంగళేశుడు",
+  "ml": "മംഗളേശൻ"
+ },
+ "tagline": "Chalukya king of Badami who ruled after his brother and lost the throne, and his life, to his nephew Pulakeshin II",
+ "life": "died c. 610",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "badami",
+  "aihole"
+ ],
+ "summary": "Mangalesha was a son of Pulakeshin I, who first made Badami the Chalukya capital, and a younger brother of King Kirtivarman I. He ruled the kingdom from about 597 and fought the Kalachuris in the north and enemies on the western coast. A cave temple to Vishnu at Badami carries his inscription of 578. According to the Aihole inscription, he tried to pass the throne to his own son instead of his nephew Pulakeshin, and lost his life in the war that followed, around 610.",
+ "story": [
+  {
+   "heading": "A prince at Badami",
+   "when": "c. 578–597",
+   "text": [
+    "Mangalesha was a younger son of [[person:pulakeshin-i|Pulakeshin I]], who had fortified the hill of Vatapi, today's Badami, in 543. His elder brother Kirtivarman I became king after their father. In these years the family began to cut cave temples into the red sandstone above the lake at Badami.",
+    "One of them, the large cave dedicated to Vishnu, carries an inscription of Mangalesha dated in the Shaka year 500, that is 578 CE. It is among the earliest dated Hindu cave temples in the Deccan. A pillar inscription at Mahakuta, near Badami, set up in Mangalesha's own reign, praises his brother's conquests."
+   ]
+  },
+  {
+   "heading": "King in his nephew's place",
+   "when": "c. 597–610",
+   "text": [
+    "When Kirtivarman died, his son Pulakeshin was too young to rule, and Mangalesha took charge of the kingdom. His own inscriptions give him royal titles. Whether he saw himself as king in his own right or as a guardian for his nephew is not clear.",
+    "The Aihole inscription says that he defeated the Kalachuris, a dynasty of the northern Deccan and Malwa, and took the island of Revati on the western coast, usually placed near Goa. Grants of his reign name the defeated Kalachuri king as Buddharaja."
+   ]
+  },
+  {
+   "heading": "The civil war",
+   "when": "c. 610",
+   "text": [
+    "The only account of how his reign ended was written about twenty-five years later, for the winner, by the poet [[person:ravikirti|Ravikirti]]. Mangalesha, it says, wanted the kingdom to go to his own son. His nephew left the court, gathered support and fought him, and Mangalesha lost both his life and his attempt to secure the throne for his son.",
+    "The poem adds that the kingdom was then covered by a darkness of enemies, which suggests the war left it weak for a time. [[person:pulakeshin-ii|Pulakeshin II]] became king around 610 and went on to become the strongest ruler of the Deccan. Read more in [[event:aihole-inscription|the Aihole inscription]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He carried on his brother's work of building the Chalukya kingdom and its first cave temples, but he is remembered mainly as the uncle whom Pulakeshin II overthrew, because the only account of his end comes from Pulakeshin's side."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own records: the Badami cave inscription of 578, the Mahakuta pillar inscription and copper-plate grants of his reign, together with the Aihole inscription of 634–35."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign, whether he ruled as king or as guardian for his nephew, and whether the Aihole poem treats him fairly. No account from his side of the civil war survives."
+  }
+ ],
+ "related": [
+  "pulakeshin-ii",
+  "ravikirti",
+  "pulakeshin-i"
+ ],
+ "sources": [
+  {
+   "title": "Durga Prasad Dikshit, Political History of the Chālukyas of Badami (Abhinav, 1980)",
+   "url": "https://openlibrary.org/search?q=Political+History+of+the+Chalukyas+of+Badami+Dikshit",
+   "unverified": true
+  },
+  {
+   "title": "Aihole inscription of Pulakesin II, ed. F. Kielhorn (Epigraphia Indica VI)",
+   "url": "https://openlibrary.org/search?q=Epigraphia+Indica+volume+VI",
+   "unverified": true
+  },
+  {
+   "title": "Chalukya dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Chalukya-dynasty",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "chakrapalita",
+ "name": "Chakrapalita",
+ "names": {
+  "hi": "चक्रपालित",
+  "kn": "ಚಕ್ರಪಾಲಿತ",
+  "ta": "சக்ரபாலிதர்",
+  "te": "చక్రపాలితుడు",
+  "ml": "ചക്രപാലിതൻ"
+ },
+ "tagline": "Gupta city governor at Girnar who rebuilt the Sudarshana dam in the 450s, recorded on Ashoka's rock",
+ "life": "active c. 455–458",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "girnar"
+ ],
+ "summary": "Chakrapalita was the son of Parnadatta, the Gupta governor of Saurashtra, and was in charge of the city at the foot of Girnar hill. When the dam of the Sudarshana lake burst in heavy rain around 455, he had it rebuilt in about two months. Two years later he built a temple of Vishnu on the hill. These works are recorded in a long Sanskrit inscription on the boulder that also carries Ashoka's edicts, and that inscription is the only record of his life.",
+ "story": [
+  {
+   "heading": "Governor of the hill city",
+   "when": "c. 455",
+   "text": [
+    "Chakrapalita was appointed by his father [[person:parnadatta|Parnadatta]], whom the emperor [[person:skandagupta|Skandagupta]] had made governor of Saurashtra. The inscription praises him at length for his virtues and for ruling the city well, in the usual language of court poetry. The city itself is not named in this inscription; an older inscription on the same rock calls it Girinagara, the city on the hill."
+   ]
+  },
+  {
+   "heading": "The dam bursts again",
+   "when": "455–457",
+   "text": [
+    "The Sudarshana lake was a reservoir first made under the Mauryas. Three centuries before Chakrapalita, a storm had burst its dam, and [[person:suvishakha|Suvishakha]], the minister of the Shaka king Rudradaman, had rebuilt it, as [[event:rudradaman-girnar-inscription|Rudradaman's inscription]] records.",
+    "According to the Gupta inscription, the dam gave way again at night after very heavy rain, on the sixth day of the month Praushthapada (August–September) in the Gupta year 136, about 455–456. Chakrapalita had the breach filled and the embankment rebuilt. The work took two months and was finished in the year 137, about 456–457."
+   ]
+  },
+  {
+   "heading": "A temple on the hill",
+   "when": "c. 457–458",
+   "text": [
+    "In the year 138 Chakrapalita built a temple of Vishnu under the name Chakrabhrit, 'the bearer of the discus', on the Urjayat hill, which is Girnar, above the town. The last, damaged verse seems to mention a second temple. After this the Sudarshana lake disappears from the record."
+   ]
+  }
+ ],
+ "legacy": [
+  "His is the last recorded repair of the Sudarshana lake, which had served the land below Girnar since Maurya times, and his inscription made the Girnar rock a record of three dynasties."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One source only: the Junagadh rock inscription of Skandagupta, dated in the Gupta years 136, 137 and 138. It was first announced by James Prinsep in 1838 and edited by J. F. Fleet in 1888. Parts of the rock have peeled."
+  },
+  {
+   "label": "debated",
+   "text": "The exact conversion of the Gupta-era dates into modern years differs by about a year between scholars, and the site of the lake and of his temple is not known for certain."
+  }
+ ],
+ "related": [
+  "parnadatta",
+  "skandagupta",
+  "suvishakha"
+ ],
+ "sources": [
+  {
+   "title": "J. F. Fleet, The Gupta Inscriptions: Junagadh rock inscription of Skandagupta, the repair and the temple (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/earlyguptakings/theguptainscriptions96.html"
+  },
+  {
+   "title": "J. F. Fleet, The Gupta Inscriptions: introduction to the Junagadh rock inscription of Skandagupta (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/earlyguptakings/theguptainscriptions95.html"
+  },
+  {
+   "title": "J. F. Fleet, Corpus Inscriptionum Indicarum volume 3: Inscriptions of the Early Gupta Kings and Their Successors (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  },
+  {
+   "title": "Girnar Rock Inscriptions and the Stories They Tell (LiveHistoryIndia)",
+   "url": "https://www.livehistoryindia.com/story/monuments/girnar-rock-inscriptions",
+   "unverified": true
+  }
+ ]
+}

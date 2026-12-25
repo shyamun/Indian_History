@@ -1,0 +1,91 @@
+{
+ "id": "toramana",
+ "name": "Toramana",
+ "names": {
+  "hi": "तोरमाण",
+  "kn": "ತೋರಮಾಣ",
+  "ta": "தோரமானன்",
+  "te": "తోరమాణుడు",
+  "ml": "തോരമാണൻ"
+ },
+ "tagline": "Alchon Huna king who carried his rule from Gandhara into the Punjab and central India around 500",
+ "life": "r. c. 495–515",
+ "regions": [
+  "northwest",
+  "central",
+  "centralasia"
+ ],
+ "places": [
+  "eran",
+  "peshawar"
+ ],
+ "summary": "Toramana was a king of the Hunas, most probably of the group that historians call the Alchon, who held Gandhara. Around 500, as Gupta power weakened, he carried his rule into the Punjab and as far as Eran in central India. Inscriptions dated in his reign show Buddhist donors and local chiefs who had served the Guptas accepting him as their overlord. He met resistance in Malwa and died around 515, and his son Mihirakula followed him.",
+ "story": [
+  {
+   "heading": "From Gandhara",
+   "when": "c. 460–495",
+   "text": [
+    "From the late fourth century, groups that Indian sources call [[dynasty:hunas|Hunas]] moved from Central Asia into Bactria and across the Hindu Kush. The Alchon took over Gandhara and the Kabul valley. Their coins show kings with long, shaped skulls, and they first copied Persian silver coins before issuing coins with Indian legends in Brahmi script. [[person:skandagupta|Skandagupta]] had held them back in the 450s. Nothing is known of Toramana's birth or how he came to power."
+   ]
+  },
+  {
+   "heading": "King of kings in the Punjab and Malwa",
+   "when": "c. 495–515",
+   "text": [
+    "A stone at Kura, in the Salt Range of the Punjab, records the building of a Buddhist monastery in the reign of the great king Toramana, with the titles Shahi and Jaubla. Far to the southeast, at Eran in Madhya Pradesh, a giant stone boar of Vishnu carries an inscription dated in the first year of his reign. It was set up by [[person:dhanyavishnu|Dhanyavishnu]], a local chief who had earlier raised a pillar under the Gupta emperor Budhagupta.",
+    "Copper plates from Sanjeli in eastern Gujarat, issued by a local ruler, are also dated in his reign. His silver coins imitate those of the Guptas. Together these show a king who ruled partly through local families and whose subjects went on giving to Buddhist and Vaishnava shrines. A Jain text of 779, the Kuvalayamala, remembers him living by the Chandrabhaga (Chenab) river and honouring a Jain teacher; this is later tradition."
+   ]
+  },
+  {
+   "heading": "Resistance and death",
+   "when": "c. 510–515",
+   "text": [
+    "His hold on central India was contested. A memorial stone at Eran, dated 510–511, records a chief named Goparaja who died in a famous battle; it does not name the enemy. A stone found at Risthal near Mandsaur, dated 515, has Prakashadharma, a king of Dashapura, claim a victory over Toramana. He seems to have died about then. An inscription at Gwalior names [[person:mihirakula|Mihirakula]] as his son. Read more in [[event:toramana-and-mihirakula|Toramana and Mihirakula]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His inscriptions give an ordinary picture of Huna rule in India: a king who struck coins and received the homage of local chiefs, in whose reign people built monasteries and temples."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions dated in his reign at Kura, Eran and Sanjeli; his coins; the Risthal stone of his opponent Prakashadharma; and the Gwalior inscription of his son."
+  },
+  {
+   "label": "tradition",
+   "text": "The Jain Kuvalayamala of 779, written nearly three centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "The exact dates of his reign, how the Alchon were related to the Hephthalites and other Huna groups, and how far his real power reached."
+  }
+ ],
+ "related": [
+  "mihirakula",
+  "dhanyavishnu",
+  "skandagupta"
+ ],
+ "sources": [
+  {
+   "title": "Toramana (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Toramana",
+   "unverified": true
+  },
+  {
+   "title": "Toramana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Toramana",
+   "unverified": true
+  },
+  {
+   "title": "Hans T. Bakker, The Alkhan: A Hunnic People in South Asia (2020) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Bakker+The+Alkhan+Hunnic+People+South+Asia",
+   "unverified": true
+  },
+  {
+   "title": "J. F. Fleet, Corpus Inscriptionum Indicarum volume 3: Inscriptions of the Early Gupta Kings and Their Successors (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  }
+ ]
+}

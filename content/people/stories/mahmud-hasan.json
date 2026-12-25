@@ -1,0 +1,81 @@
+{
+ "id": "mahmud-hasan",
+ "name": "Mahmud Hasan",
+ "names": {
+  "hi": "महमूद हसन",
+  "kn": "ಮಹಮೂದ್ ಹಸನ್",
+  "ta": "மஹ்மூத் ஹசன்",
+  "te": "మహమూద్ హసన్",
+  "ml": "മഹ്മൂദ് ഹസൻ"
+ },
+ "tagline": "First student and later head of the Deoband seminary, who planned a wartime rising against British rule and came home from prison in Malta as 'Shaikh-ul-Hind'",
+ "life": "1851–1920",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "deoband",
+  "aligarh",
+  "delhi"
+ ],
+ "summary": "Mahmud Hasan was the first student of the Darul Uloom, the Islamic seminary founded at Deoband in 1866, and later its head. During the First World War he planned, with his students, to free India with help from Turkey and Afghanistan, and went to Arabia to seek Turkish support. After the 'silk letters' were discovered he was arrested in Mecca in 1916 and held by the British in Malta until 1920. He came home to support the Khilafat and non-cooperation movements and laid the foundation of the Jamia Millia Islamia weeks before he died.",
+ "story": [
+  {
+   "heading": "The first student",
+   "when": "1851–1914",
+   "text": [
+    "He was born in 1851 at Bareilly. When the Darul Uloom opened at Deoband in 1866, he became its first student, under its founder Muhammad Qasim Nanautavi. By a story told at Deoband, the school began with one teacher and one pupil, both named Mahmud, sitting under a pomegranate tree in a mosque courtyard.",
+    "He finished his studies in 1873, began teaching there in 1874 and became its principal in 1890. Many of the scholars who later led the seminary, and men such as [[person:ubaidullah-sindhi|Ubaidullah Sindhi]], were his students. Writers on him say he held that Indian Muslims should work for the freedom of India together with people of other faiths."
+   ]
+  },
+  {
+   "heading": "The silk letters",
+   "when": "1914–1920",
+   "text": [
+    "When the war began and Turkey fought on the side opposite Britain, he planned a rising with Turkish and Afghan help. In 1915 he sent Ubaidullah Sindhi to Kabul, where the exiles soon declared a Provisional Government of India, and went himself to the Hejaz in Arabia to meet Turkish officials.",
+    "In 1916 Ubaidullah wrote to him about their plans on pieces of yellow silk sewn into the lining of a coat. The letters were intercepted and reached the Punjab police. The forces of the Sharif of Mecca, who had sided with Britain, arrested Mahmud Hasan in Mecca and handed him over. He was held in Malta for more than three years with some of his students. Accounts of his life say he worked on an Urdu translation of the Quran there."
+   ]
+  },
+  {
+   "heading": "Return and Jamia",
+   "when": "1920",
+   "text": [
+    "He was released in 1920 and came back to an India stirred by the Khilafat movement and [[person:mahatma-gandhi|Gandhi]]'s call for non-cooperation. Greeted as Shaikh-ul-Hind, he issued a religious ruling in favour of non-cooperation with British rule. In October 1920, at Aligarh, he laid the foundation stone of the Jamia Millia Islamia, founded with [[person:mohammad-ali-jauhar|Mohammad Ali Jauhar]], [[person:hakim-ajmal-khan|Hakim Ajmal Khan]] and others. He died on 30 November 1920."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Jamia Millia Islamia, now a central university in Delhi, counts him among its founders, and the Darul Uloom remembers him as its first student and as a scholar who joined the freedom struggle."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British police and intelligence records of the silk letter case, the records of his detention in Malta, and the history kept by the Jamia Millia Islamia."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the school's first day under the pomegranate tree, and much of what is said about his teaching, comes from Deoband's own accounts and the memoirs of his students."
+  }
+ ],
+ "related": [
+  "ubaidullah-sindhi",
+  "mohammad-ali-jauhar",
+  "hakim-ajmal-khan"
+ ],
+ "sources": [
+  {
+   "title": "Founder: Shaikhul Hind Maulana Mahmud Hasan (Jamia Millia Islamia)",
+   "url": "https://jmi.ac.in/About-Jamia/Profile/History/History/11521/Founder"
+  },
+  {
+   "title": "Mahmud Hasan Deobandi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_Hasan_Deobandi",
+   "unverified": true
+  },
+  {
+   "title": "Barbara Daly Metcalf, Islamic Revival in British India: Deoband, 1860–1900 (Princeton, 1982)",
+   "url": "https://openlibrary.org/search?q=Islamic+Revival+in+British+India+Deoband",
+   "unverified": true
+  }
+ ]
+}

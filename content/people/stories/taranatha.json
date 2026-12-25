@@ -1,0 +1,78 @@
+{
+ "id": "taranatha",
+ "name": "Taranatha",
+ "names": {
+  "hi": "तारानाथ",
+  "kn": "ತಾರಾನಾಥ",
+  "ta": "தாரநாதர்",
+  "te": "తారానాథుడు",
+  "ml": "താരാനാഥൻ"
+ },
+ "tagline": "Tibetan monk of the Jonang school whose history of Buddhism in India, written in 1608, preserves many Indian traditions",
+ "life": "1575–1634",
+ "regions": [
+  "tibetchina",
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "vikramashila",
+  "nalanda"
+ ],
+ "summary": "Taranatha, born Kunga Nyingpo, was a Tibetan monk and scholar of the Jonang school. He learned Sanskrit and Indian traditions from Indian teachers who had come to Tibet, and in 1608 he wrote a history of Buddhism in India. That book, written many centuries after the events it describes, is still read by historians of India for the traditions it keeps about the Mauryas, the Pala kings and the great monasteries.",
+ "story": [
+  {
+   "heading": "A monk with Indian teachers",
+   "when": "1575–1608",
+   "text": [
+    "He was born in 1575 in Tibet and as a small child was recognised as the rebirth of the Jonang teacher Kunga Drolchok. When he was about fourteen, the Indian yogi Buddhaguptanatha arrived in Tibet and became one of his most important teachers; other Indian masters followed. From them he learned Sanskrit, tantric teachings and stories of India. His biography says that the Sanskrit name Taranatha, by which he is known, was given to him by an Indian teacher.",
+    "In 1608, at about thirty-four, he finished his History of Buddhism in India. He drew on Indian texts and on what his teachers told him. The book runs from the Buddha's time to the end of the great monasteries, and is full of stories. It says that [[person:chanakya|Chanakya]] and [[person:bindusara|Bindusara]] defeated the kings of sixteen cities, and it tells how [[person:gopala|Gopala]] became king of Bengal by killing a naga queen. Read [[event:gopala-and-the-palas|Gopala and the Palas]]."
+   ]
+  },
+  {
+   "heading": "Abbot and author",
+   "when": "1608–1634",
+   "text": [
+    "From 1615, with land and workers given by the ruler of Tsang, he built the monastery of Takten Damchö Ling, completed in 1628, which became his seat. He wrote more than forty volumes, on Kalachakra, on philosophy and on the lives of Indian teachers. He died in 1634.",
+    "His patrons fell soon after. In 1642 Mongol forces put the Fifth Dalai Lama in power, and according to most accounts the Jonang teachings were banned around 1650; Takten Damchö Ling was turned into a Geluk monastery in 1658. Later his line of rebirths was placed in Mongolia, in the line of the Jebtsundamba Khutughtu, which the Jonang school does not recognise."
+   ]
+  }
+ ],
+ "legacy": [
+  "His history, translated into German in 1869 and into English in 1970, is one of the few long narratives of Indian Buddhism written before modern times. Historians use it with care, as a record of tradition rather than of fact."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own works, which survive, and Tibetan biographies of him."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories in his history about Indian kings and monks, written down many centuries after the events."
+  },
+  {
+   "label": "debated",
+   "text": "How much of his history rests on lost Indian sources and how much on late hearsay."
+  }
+ ],
+ "related": [
+  "atisha-dipankara-shrijnana",
+  "gopala",
+  "bindusara"
+ ],
+ "sources": [
+  {
+   "title": "Alak Zenkar Rinpoche, A Brief Biography of Taranatha (Lotsawa House)",
+   "url": "https://www.lotsawahouse.org/tibetan-masters/alak-zenkar/brief-taranatha-biography"
+  },
+  {
+   "title": "Jetsun Taranatha (1575–1634) (Taranatha's Collected Works project)",
+   "url": "https://taranathascollectedworks.com/jetsun-taranatha/"
+  },
+  {
+   "title": "Taranatha's History of Buddhism in India, trans. Lama Chimpa and Alaka Chattopadhyaya (1970) (library search, Open Library)",
+   "url": "https://openlibrary.org/search?q=Taranatha+History+of+Buddhism+in+India",
+   "unverified": true
+  }
+ ]
+}

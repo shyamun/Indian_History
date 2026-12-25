@@ -1,0 +1,85 @@
+{
+ "id": "dahir",
+ "name": "Dahir",
+ "names": {
+  "hi": "दाहिर",
+  "kn": "ದಾಹಿರ",
+  "ta": "தாஹிர்",
+  "te": "దాహిర్",
+  "ml": "ദാഹിർ"
+ },
+ "tagline": "Last king of Sindh before the Arab conquest, killed in battle against Muhammad bin Qasim in 712",
+ "life": "died 712",
+ "regions": [
+  "northwest",
+  "west"
+ ],
+ "places": [
+  "debal",
+  "multan"
+ ],
+ "summary": "Dahir was the king of Sindh, the lower Indus valley, at the start of the eighth century. He ruled from Aror, near today's Rohri, as the son and successor of the king Chach. In 712 an Arab army under Muhammad bin Qasim invaded his kingdom, and Dahir was killed in battle near Rawar. Almost all we know about him was written by the side that defeated him.",
+ "story": [
+  {
+   "heading": "Son of Chach",
+   "when": "late 7th century",
+   "text": [
+    "According to the Chachnama, a Persian history of Sindh, Dahir's father Chach had been a Brahmin minister of the old Rai kings and took the throne when the last of them died. After Chach and his brother, Dahir became king and ruled the kingdom from Aror, while other members of the family held cities such as Brahmanabad. His land stretched from the port of Debal on the Arabian Sea up the river towards Multan. It was a land of Buddhist monasteries, Hindu temples, farming villages and herding peoples."
+   ]
+  },
+  {
+   "heading": "The quarrel with al-Hajjaj",
+   "when": "c. 708–711",
+   "text": [
+    "Arab writers say that pirates near Debal seized ships coming from Sri Lanka with gifts and the families of Muslim merchants. When [[person:al-hajjaj-ibn-yusuf|al-Hajjaj ibn Yusuf]], the Umayyad governor of Iraq, demanded their release, Dahir is said to have answered that he had no power over the pirates. Whether this was the full cause of the war, or a reason given later, is uncertain. Two small Arab expeditions against Debal failed. Then al-Hajjaj sent a large army under his young relative [[person:muhammad-bin-qasim|Muhammad bin Qasim]]."
+   ]
+  },
+  {
+   "heading": "The last battle",
+   "when": "712",
+   "text": [
+    "The Arabs took Debal and moved up the Indus. Several towns and local chiefs made terms with them. Dahir gathered his army on the eastern bank of the river, and the Arabs crossed on a bridge of boats. In the battle near Rawar, in the summer of 712, Dahir fought from an elephant and was killed. Read [[event:arab-conquest-of-sindh|the Arab conquest of Sindh]].",
+    "The Chachnama says that his widow then defended the fort of Rawar and that, when it could hold out no longer, the women burned themselves rather than be captured. It also tells that two of his daughters were sent to the caliph and took revenge on Muhammad bin Qasim. These stories are not in the earlier Arabic accounts and may be later legend. His son [[person:jaisiah|Jaisiah]] escaped and fought on."
+   ]
+  }
+ ],
+ "legacy": [
+  "In modern Sindh many remember him as a king who died defending his land, while others have seen his defeat mainly as the start of Muslim rule there. Both memories draw on the same few sources."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Al-Baladhuri's Arabic history of the conquests, written in the ninth century, which gives a short account of his death."
+  },
+  {
+   "label": "tradition",
+   "text": "The Chachnama, written in Persian by [[person:ali-kufi|Ali Kufi]] around 1216, which tells his family's story at length, with speeches and episodes that are probably partly literary."
+  },
+  {
+   "label": "debated",
+   "text": "How strong his rule was, why some towns made terms with the invaders, and how much of the Chachnama's picture of him is true."
+  }
+ ],
+ "related": [
+  "muhammad-bin-qasim",
+  "jaisiah",
+  "al-hajjaj-ibn-yusuf"
+ ],
+ "sources": [
+  {
+   "title": "Raja Dahir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raja_Dahir",
+   "unverified": true
+  },
+  {
+   "title": "Al-Baladhuri, The Origins of the Islamic State (Futuh al-Buldan), translated by F. C. Murgotten (1924), Open Library",
+   "url": "https://openlibrary.org/search?q=Origins+of+the+Islamic+State+Murgotten",
+   "unverified": true
+  },
+  {
+   "title": "Manan Ahmed Asif, A Book of Conquest: The Chachnama and Muslim Origins in South Asia (Harvard University Press, 2016)",
+   "url": "https://openlibrary.org/search?q=A+Book+of+Conquest+Chachnama+Asif",
+   "unverified": true
+  }
+ ]
+}

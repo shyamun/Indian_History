@@ -1,0 +1,84 @@
+{
+ "id": "madhav-gadgil",
+ "name": "Madhav Gadgil",
+ "names": {
+  "hi": "माधव गाडगिल",
+  "kn": "ಮಾಧವ ಗಾಡ್ಗೀಳ್",
+  "ta": "மாதவ் காட்கில்",
+  "te": "మాధవ్ గాడ్గిల్",
+  "ml": "മാധവ് ഗാഡ്ഗിൽ"
+ },
+ "tagline": "Ecologist from Pune who founded India's first centre for ecology and led the Western Ghats panel of 2011",
+ "life": "1942–2026",
+ "regions": [
+  "west",
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "pune",
+  "bengaluru"
+ ],
+ "summary": "Madhav Gadgil was a scientist who made ecology a field of study in India and argued that forests are best protected together with the people who live in them. In 2011 a panel he led advised strong protection for most of the Western Ghats; after protests, especially in Kerala, its plan was set aside. After the Kerala floods of 2018 he said its warnings had been ignored. He died in Pune in January 2026, aged 83.",
+ "story": [
+  {
+   "heading": "Pune and Harvard",
+   "when": "1942–1973",
+   "text": [
+    "He was born in Pune in 1942, the son of the economist D. R. Gadgil, who founded the Gokhale Institute of Politics and Economics and later became vice-chairman of the Planning Commission. As a boy of fourteen, reports say, he wrote to the bird scientist Salim Ali about a green bee-eater and decided to study nature in the field. He studied at Fergusson College in Pune and at Mumbai University, took a doctorate in mathematical ecology at Harvard in 1969 and taught there for two years. He came home in 1971 and worked for two years at the Agharkar Research Institute in Pune."
+   ]
+  },
+  {
+   "heading": "Ecology at Bangalore",
+   "when": "1973–2010",
+   "text": [
+    "In 1973 he joined the Indian Institute of Science in Bangalore, and in 1983 he founded its Centre for Ecological Sciences. He studied forests, wildlife and the ways villagers used them, and wrote more than two hundred papers. With his former student Ramachandra Guha he wrote three books on India's environment, among them This Fissured Land (1992). He sat on the scientific advisory council of [[person:rajiv-gandhi|Rajiv Gandhi]] from 1986 to 1990, helped plan India's first biosphere reserve in the Nilgiris, and took part in the campaign to save Kerala's Silent Valley. He pressed for village registers of plants and animals under the Biological Diversity Act of 2002, so that local knowledge would count in decisions. He received the Padma Shri in 1981 and the Padma Bhushan in 2006, and retired in 2004."
+   ]
+  },
+  {
+   "heading": "The Western Ghats report",
+   "when": "2010–2026",
+   "text": [
+    "In 2010 the environment minister, Jairam Ramesh, asked him to lead a panel on the Western Ghats. Its report of 2011, made public in 2012, advised that about three quarters of the range be treated as ecologically sensitive, in zones of different strictness, with no mining or large dams in the most fragile parts, and with village councils given a say. Farmers' groups, churches, industry and most parties in Kerala, Karnataka and Maharashtra protested that it would ruin people in the hills; he answered that he opposed only careless growth. A second panel under K. Kasturirangan proposed much smaller areas, which he called technocratic. Drafts since 2014 have proposed about 56,000 square kilometres, and no final rule had been issued when he died.",
+    "After the [[event:kerala-floods-2018|Kerala floods of 2018]] he said that quarries, many of them illegal, and building on fragile slopes had made the disaster worse, and he said the same after the Wayanad landslides of 2024. The United Nations named him a Champion of the Earth in 2024. He died at his home in Pune on 7 January 2026."
+   ]
+  }
+ ],
+ "legacy": [
+  "He trained a generation of Indian ecologists, and his Western Ghats report remains the starting point of every argument about how to protect the range."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His papers and books, the panel's published report, and obituaries by the Indian Institute of Science and newspapers in January 2026."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his plan for the Western Ghats would have reduced the damage of 2018, as he and his supporters say, or would have harmed the families who farm the hills, as his critics say."
+  }
+ ],
+ "related": [
+  "m-s-swaminathan",
+  "pinarayi-vijayan",
+  "rajiv-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Remembering Prof Madhav Gadgil (1942–2026), Indian Institute of Science",
+   "url": "https://www.iisc.ac.in/events/remembering-prof-madhav-gadgil-1942-2026/"
+  },
+  {
+   "title": "'People's scientist', champion of Western Ghats Madhav Gadgil passes away aged 83 (ThePrint, January 2026)",
+   "url": "https://theprint.in/theprint-essential/peoples-scientist-champion-of-western-ghats-madhav-gadgil-passes-away-aged-83/2821706"
+  },
+  {
+   "title": "Madhav Gadgil: ecologist, Western Ghats report and Kerala connections (Onmanorama, 8 January 2026)",
+   "url": "https://www.onmanorama.com/news/india/2026/01/08/madhav-gadgil-ecologist-western-ghats-report-iisc-kerala-connections-obituary.html"
+  },
+  {
+   "title": "Madhav Gadgil and Ramachandra Guha, This Fissured Land: An Ecological History of India (Oxford University Press, 1992)",
+   "url": "https://openlibrary.org/search?q=This+Fissured+Land+Gadgil",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "chashtana",
+ "name": "Chashtana",
+ "names": {
+  "hi": "चष्टन",
+  "kn": "ಚಷ್ಟನ",
+  "ta": "சஷ்டனர்",
+  "te": "చష్టనుడు",
+  "ml": "ചഷ്ടനൻ"
+ },
+ "tagline": "Founder of the Shaka family that ruled western India from Ujjain for nearly three centuries",
+ "life": "early 2nd century CE",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "ujjain"
+ ],
+ "summary": "Chashtana founded the Kardamaka line of the Western Kshatrapas, Shaka rulers who held Malwa, Gujarat and Saurashtra from Ujjain. He is known from his coins, from memorial pillars at Andhau in Kutch dated year 52, and probably from the Greek geographer Ptolemy, who names a 'Tiastanes' at 'Ozene'. His grandson Rudradaman made the family the strongest power in western India. Some historians think the Shaka era of 78 CE counts from his family's rise.",
+ "story": [
+  {
+   "heading": "A new family at Ujjain",
+   "when": "early 2nd century CE",
+   "text": [
+    "The [[dynasty:shakas|Shakas]] had come into India from Central Asia. Chashtana's father is named Ysamotika, and neither name is Indian. Chashtana first used the title kshatrapa, satrap, and later the higher title mahakshatrapa, great satrap. Some historians think he began as a governor for the Kushan emperors and later ruled on his own; that is a guess from his titles, not something any record says.",
+    "His silver coins follow the old Indo-Greek pattern, with his portrait and Greek letters on one side and his name in Indian scripts on the other."
+   ]
+  },
+  {
+   "heading": "Andhau and Ptolemy",
+   "when": "year 52 (about 130 CE)",
+   "text": [
+    "At Andhau in Kutch, several memorial pillars dated year 52 name Chashtana together with his grandson [[person:rudradaman-i|Rudradaman]]. Some historians read this as a joint rule of grandfather and grandson; others think the wording only names the reigning family. Ptolemy, writing in the second century, lists Ozene as the royal seat of Tiastanes, which is usually taken to mean Chashtana at Ujjain."
+   ]
+  },
+  {
+   "heading": "Rivals and an era",
+   "when": "2nd century CE",
+   "text": [
+    "His family's rivals were the other Kshatrapa family, the Kshaharatas of [[person:nahapana|Nahapana]], and the Satavahanas of the Deccan. After the Satavahana king Gautamiputra Satakarni destroyed the Kshaharatas, Chashtana's family won back much of their land.",
+    "The first datable uses of the era later called Shaka are in his family's records. That is why many historians think it counts from their rise, though this is a reconstruction. Read [[event:shaka-era|the story of the Shaka era]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His descendants ruled for about three centuries, until the Gupta king Chandragupta II took their lands around 400 CE. The era they used is today the base of India's national calendar."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, the Andhau inscriptions of year 52, and a line in Ptolemy's Geography."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he ruled jointly with Rudradaman, whether the Shaka era began with his family, and whether he started out as a Kushan governor."
+  }
+ ],
+ "related": [
+  "rudradaman-i",
+  "nahapana",
+  "gautamiputra-satakarni"
+ ],
+ "sources": [
+  {
+   "title": "Chashtana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chastana",
+   "unverified": true
+  },
+  {
+   "title": "E. J. Rapson, Catalogue of the Coins of the Andhra Dynasty, the Western Kshatrapas, the Traikutaka Dynasty and the \"Bodhi\" Dynasty (British Museum, 1908)",
+   "url": "https://openlibrary.org/search?q=Catalogue+of+the+coins+of+the+Andhra+dynasty+Rapson",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

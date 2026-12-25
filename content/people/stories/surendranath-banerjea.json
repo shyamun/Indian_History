@@ -1,0 +1,82 @@
+{
+ "id": "surendranath-banerjea",
+ "name": "Surendranath Banerjea",
+ "names": {
+  "hi": "सुरेंद्रनाथ बनर्जी",
+  "kn": "ಸುರೇಂದ್ರನಾಥ ಬ್ಯಾನರ್ಜಿ",
+  "ta": "சுரேந்திரநாத் பானர்ஜி",
+  "te": "సురేంద్రనాథ్ బెనర్జీ",
+  "ml": "സുരേന്ദ്രനാഥ ബാനർജി"
+ },
+ "tagline": "Calcutta teacher and editor who built the first all-India political campaigns and led Bengal's protest against partition",
+ "life": "1848–1925",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta",
+  "barrackpore"
+ ],
+ "summary": "Surendranath Banerjea was thrown out of the Indian Civil Service as a young man and spent the rest of his life teaching Indians to organise. He founded the Indian Association, edited The Bengalee, toured India to build public opinion and was twice president of the Congress. He led Bengal's fight against the partition of 1905, then accepted the British reforms of 1919, became a minister and lost his old popularity. People called him Rashtraguru, teacher of the nation.",
+ "story": [
+  {
+   "heading": "The dismissed civil servant",
+   "when": "1848–1876",
+   "text": [
+    "He was born in Calcutta on 10 November 1848, the son of a doctor. In 1869 he passed the Indian Civil Service examination in London, one of the very few Indians to do so. A dispute over his age had to be settled in court before he could join. He was posted to Sylhet as an assistant magistrate, but in 1874 he was dismissed over an irregularity in his work. He believed the real reason was racial prejudice. He went to England to appeal and failed.",
+    "Back in Calcutta he became a teacher of English. He founded Ripon College in Calcutta, and he took over a newspaper, The Bengalee, which he edited for decades."
+   ]
+  },
+  {
+   "heading": "Organising a nation",
+   "when": "1876–1905",
+   "text": [
+    "On 26 July 1876 he and Ananda Mohan Bose founded the Indian Association, for the educated middle class. When the government lowered the age limit for the civil service examination, he toured northern India in 1877–78 to rally opinion, one of the first all-India political campaigns. In 1883 a court jailed him for contempt over remarks in his paper about a judge, and protests followed across Bengal. That December, and again in 1885, he held a National Conference in Calcutta. In 1886 it joined the [[event:indian-national-congress-founded|Indian National Congress]].",
+    "With [[person:dadabhai-naoroji|Dadabhai Naoroji]] and others he became one of the leaders later called the Moderates, who trusted petitions, speeches and British justice. He presided over the Congress in 1895 and again in 1902."
+   ]
+  },
+  {
+   "heading": "Swadeshi, then the Liberals",
+   "when": "1905–1925",
+   "text": [
+    "When [[person:lord-curzon|Lord Curzon]]'s government divided Bengal in 1905, he led the early protest meetings and the boycott of British goods. Read [[event:partition-of-bengal-and-swadeshi|the story of the partition and swadeshi]]. On the day the partition began, he and Ananda Mohan Bose laid the foundation of a Federation Hall as a symbol of a united Bengal. In April 1906, when police broke up the Bengal conference at Barisal, he was arrested and fined. Many called him the uncrowned king of Bengal.",
+    "Younger nationalists wanted more than he did. He welcomed the reforms of 1919 and left the Congress with the Moderates, who formed their own Liberal party. He was knighted in 1921 and served as a minister for local self-government in Bengal. Many former admirers turned against him, and in 1923 he lost his seat in the Bengal council. He wrote his memoir, A Nation in Making, and died at Barrackpore on 6 August 1925."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed educated Indians how to organise across provinces, with associations, newspapers, tours and national conferences, years before the Congress existed."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His newspaper The Bengalee, Congress reports, the court record of 1883, government files and his own memoir, A Nation in Making (1925)."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was dismissed in 1874 because of racial prejudice, as he believed, or for a real fault; and whether accepting the reforms of 1919 was realism or a retreat."
+  }
+ ],
+ "related": [
+  "dadabhai-naoroji",
+  "gopal-krishna-gokhale",
+  "bal-gangadhar-tilak"
+ ],
+ "sources": [
+  {
+   "title": "Surendranath Banerjea, A Nation in Making (1925)",
+   "url": "https://openlibrary.org/search?q=A+Nation+in+Making+Banerjea",
+   "unverified": true
+  },
+  {
+   "title": "Banerjea, Surendranath (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Banerjea,_Surendranath",
+   "unverified": true
+  },
+  {
+   "title": "Surendranath Banerjee (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Surendranath_Banerjee",
+   "unverified": true
+  }
+ ]
+}

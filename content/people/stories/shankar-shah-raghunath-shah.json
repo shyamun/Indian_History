@@ -1,0 +1,77 @@
+{
+ "id": "shankar-shah-raghunath-shah",
+ "name": "Shankar Shah and Raghunath Shah",
+ "names": {
+  "hi": "शंकर शाह और रघुनाथ शाह",
+  "kn": "ಶಂಕರ್ ಷಾ ಮತ್ತು ರಘುನಾಥ್ ಷಾ",
+  "ta": "சங்கர் ஷா, ரகுநாத் ஷா",
+  "te": "శంకర్ షా, రఘునాథ్ షా",
+  "ml": "ശങ്കർ ഷായും രഘുനാഥ് ഷായും"
+ },
+ "tagline": "Heir of the old Gond kings of Garha-Mandla and his son, executed at Jabalpur in 1857",
+ "life": "died 1857",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur",
+  "mandla"
+ ],
+ "summary": "Shankar Shah was an heir of the Gond kings who had once ruled Garha-Mandla, the kingdom of Rani Durgavati. In 1857 he and his son Raghunath Shah lived near Jabalpur on a British pension. That September the British accused them of plotting a rising with the sepoys of the town, and on 18 September 1857 they were blown from the mouths of cannon. Little else about their lives is recorded, but they are among the best remembered martyrs of 1857 in Madhya Pradesh.",
+ "story": [
+  {
+   "heading": "Heirs of a fallen kingdom",
+   "when": "before 1857",
+   "text": [
+    "The [[dynasty:gonds-of-garha|Gond kings of Garha]] had ruled a large kingdom around Jabalpur and Mandla. Its best known ruler was [[person:rani-durgavati|Rani Durgavati]], who died fighting the Mughals in 1564. Later the kingdom shrank, passed under the Marathas and then under the East India Company. By the 1850s its heirs held no power. Shankar Shah, the head of the family, lived near Jabalpur on a pension from the Company, with his son Raghunath Shah. British accounts say he was still respected by the landholders and people of the area."
+   ]
+  },
+  {
+   "heading": "The plot and the cannon",
+   "when": "September 1857",
+   "text": [
+    "In the summer of 1857 the [[event:revolt-of-1857|great revolt]] spread across north and central India. At Jabalpur the Company kept the 52nd Bengal Native Infantry. In September the British accused Shankar Shah and Raghunath Shah of planning to rise with these sepoys and attack the British residents. Among their papers, the British said, was a poem in which the writer called on the goddess to destroy the foreigners. Father and son were arrested with some of their followers.",
+    "On 18 September 1857 they were tied to the mouths of cannon at Jabalpur and blown apart, a punishment the British used on rebels in 1857. Soon afterwards the men of the 52nd regiment rose in revolt. Accounts differ on how far the executions pushed them to it, and on how much real evidence of a plot there was."
+   ]
+  }
+ ],
+ "legacy": [
+  "To the Gond people and to Madhya Pradesh, father and son stand for the old kingdom of Garha and for 1857. Each year on 18 September the state marks their day of sacrifice, and its chief ministers pay tribute to them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British reports of the revolt at Jabalpur record the arrest, the charge, the poem said to be found with them and the execution on 18 September 1857."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of what is told about their character, and the words of the poem as now recited, come from later memory in the Gond country and Madhya Pradesh."
+  },
+  {
+   "label": "debated",
+   "text": "Whether there was a real plan to rise, or whether the British acted on suspicion and a poem."
+  }
+ ],
+ "related": [
+  "rani-durgavati",
+  "veer-narayan-singh",
+  "tatya-tope"
+ ],
+ "sources": [
+  {
+   "title": "Shankar Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shankar_Shah",
+   "unverified": true
+  },
+  {
+   "title": "CM pays tribute to martyred father-son on their Balidan Diwas (The Pioneer, 2023)",
+   "url": "https://www.dailypioneer.com/2023/state-editions/cm-pays-tribute-to-martyred-father-son-on-their-balidan-diwas.html",
+   "unverified": true
+  },
+  {
+   "title": "Surendra Nath Sen, Eighteen Fifty-Seven (Publications Division, Government of India, 1957)",
+   "url": "https://openlibrary.org/search?q=Eighteen+Fifty-Seven+Surendra+Nath+Sen",
+   "unverified": true
+  }
+ ]
+}

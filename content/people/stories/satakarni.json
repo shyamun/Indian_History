@@ -1,0 +1,85 @@
+{
+ "id": "satakarni",
+ "name": "Satakarni",
+ "names": {
+  "hi": "सातकर्णि",
+  "kn": "ಶಾತಕರ್ಣಿ",
+  "ta": "சாதகர்ணி",
+  "te": "శాతకర్ణి",
+  "ml": "ശാതകർണി"
+ },
+ "tagline": "Early Satavahana king of the Deccan, named in Kharavela's inscription and in his queen's record at Naneghat",
+ "life": "c. 1st century BCE",
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "places": [
+  "paithan",
+  "sanchi"
+ ],
+ "summary": "Satakarni, usually called Satakarni I, was one of the first kings of the Satavahanas, who ruled the western Deccan from Pratishthana (Paithan). His queen Naganika's inscription at the Naneghat pass lists the great Vedic sacrifices performed, among them a horse sacrifice. Kharavela of Kalinga boasts of sending an army west 'without caring for Satakarni'. Several later kings bore the same name, so which Satakarni appears in which record is often debated.",
+ "story": [
+  {
+   "heading": "An early king of the Deccan",
+   "when": "c. 1st century BCE",
+   "text": [
+    "The Puranas, which call the [[dynasty:satavahanas|Satavahanas]] Andhras, name Simuka as the founder of the line and, after Krishna (Kanha), a king called Satakarni. Most historians identify him with the Satakarni of the earliest Satavahana inscriptions. His dates are uncertain: most estimates place him in the 1st century BCE, some in the 2nd."
+   ]
+  },
+  {
+   "heading": "Naneghat",
+   "when": "c. 1st century BCE",
+   "text": [
+    "At the Naneghat pass, on an old trade road from the Deccan plateau down to the Konkan coast, a cave carries a long inscription set up by Queen Naganika (or Nayanika), the daughter of a maharathi, a great chief. It records the Vedic sacrifices performed, among them the rajasuya and a horse sacrifice (ashvamedha), with fees to the priests of thousands of cows, elephants, horses, silver pots and coins. Many words and figures are damaged and uncertain. The inscription praises her son Vedishri, and many scholars think she set it up as queen mother after Satakarni's death.",
+    "Life-size reliefs once stood at the back of the cave. They are now gone, but their labels survive, naming King Simuka Satavahana, Queen Nayanika, Siri Satakani, a maharathi called Tranakayira and three princes."
+   ]
+  },
+  {
+   "heading": "A rival of Kalinga",
+   "when": "c. 1st century BCE",
+   "text": [
+    "In the second year of his reign, [[person:kharavela|Kharavela]] of Kalinga sent a large army west 'without caring for Satakarni', as his [[event:kharavela-hathigumpha|Hathigumpha inscription]] says. Whether this was a war, a march through Satavahana lands or a show of strength is debated, and whether the Satakarni named was this king or another of the same name depends on how Kharavela is dated.",
+    "An inscription on the southern gateway of the great stupa at Sanchi records a gift by Ananda, foreman of the artisans of King Siri Satakani. Scholars disagree over whether this was Satakarni I or a later king."
+   ]
+  }
+ ],
+ "legacy": [
+  "His queen's record shows the early Satavahanas presenting themselves as great Vedic kings, at the start of the dynasty that became the first great power of the Deccan. Later kings, such as [[person:gautamiputra-satakarni|Gautamiputra Satakarni]], carried his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Queen Naganika's inscription and the labelled relief niches at Naneghat, the Hathigumpha inscription of Kharavela, and the gateway inscription at Sanchi."
+  },
+  {
+   "label": "tradition",
+   "text": "The king lists of the Puranas, which disagree with one another on names and reign lengths."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, and which Satakarni is meant in the Hathigumpha and Sanchi inscriptions."
+  }
+ ],
+ "related": [
+  "kharavela",
+  "gautamiputra-satakarni",
+  "bahasatimita"
+ ],
+ "sources": [
+  {
+   "title": "Naneghat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Naneghat"
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Satakarni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Satakarni",
+   "unverified": true
+  }
+ ]
+}

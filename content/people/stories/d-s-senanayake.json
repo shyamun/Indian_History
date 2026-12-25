@@ -1,0 +1,81 @@
+{
+ "id": "d-s-senanayake",
+ "name": "D. S. Senanayake",
+ "names": {
+  "hi": "डी. एस. सेनानायके",
+  "kn": "ಡಿ. ಎಸ್. ಸೇನಾನಾಯಕೆ",
+  "ta": "டி. எஸ். சேனநாயக்க",
+  "te": "డి. ఎస్. సేనానాయకే",
+  "ml": "ഡി. എസ്. സേനാനായകെ"
+ },
+ "tagline": "Farmer-politician who led Ceylon to independence by negotiation and was its first prime minister, 1947–1952",
+ "life": "1884–1952",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "colombo"
+ ],
+ "summary": "D. S. Senanayake came into politics through the temperance movement, spent sixteen years as Ceylon's minister of agriculture and lands, and won independence from Britain in 1948 without a struggle in the streets. As prime minister he founded the United National Party, settled farmers in the dry zone and kept close ties with Britain. His citizenship laws left most Tamil plantation workers of Indian origin without citizenship, a question that troubled relations with India for decades. Sri Lankans often call him the father of the nation.",
+ "story": [
+  {
+   "heading": "Temperance and the riots of 1915",
+   "when": "1884–1931",
+   "text": [
+    "Don Stephen Senanayake was born in October 1884 at Botale, west of the hill country, into a family that had grown rich from graphite mining and plantations. He went to St Thomas' College in Colombo and then worked on the family estates. With his elder brother F. R. Senanayake he joined the temperance movement, which campaigned against the drink trade and drew Buddhist villagers into public life.",
+    "During the riots of 1915 between Sinhala Buddhists and Muslims, the British authorities arrested the brothers under martial law and held them for some weeks without charge. They were released without trial. The episode turned many of the island's young leaders against colonial rule, though most of them, Senanayake among them, chose negotiation rather than mass protest."
+   ]
+  },
+  {
+   "heading": "The minister of the dry zone",
+   "when": "1931–1947",
+   "text": [
+    "Under the constitution of 1931 Ceylon elected a State Council by universal adult franchise, one of the first such bodies in Asia. Senanayake became minister of agriculture and lands and held the post until 1947. He restored old irrigation tanks in the dry north-central plains, such as Minneriya, and settled landless farmers there, a policy that cut the island's need to import rice. During the Second World War he led the council and bargained with Britain over the island's future. In 1946 he brought several groups together as the United National Party, and in 1947 it won the first election under the new Soulbury constitution."
+   ]
+  },
+  {
+   "heading": "Independence and the question of citizenship",
+   "when": "1948–1952",
+   "text": [
+    "On 4 February 1948, four days after Gandhi's death, Ceylon became a dominion with Senanayake as prime minister. Read [[event:gandhi-assassination-and-hyderabad|the story of those months]]. A defence agreement let Britain keep its bases at Trincomalee and Katunayake.",
+    "Later in 1948 his government passed a citizenship law, and in 1949 further laws on Indian residents and on the vote. Records show that most Tamil workers of Indian origin on the tea estates, many born on the island, could not prove the descent the law asked for, and they lost the vote. Senanayake's government said the island had to decide who belonged to it. [[person:jawaharlal-nehru|Jawaharlal Nehru]]'s government objected that people who had made Ceylon their home were its responsibility, and the dispute was settled only in part by agreements in 1964 and 1974. The Tamil Congress leader G. G. Ponnambalam joined his cabinet, but S. J. V. Chelvanayakam broke away over the citizenship laws and founded the Federal Party.",
+    "In January 1950 Colombo hosted the meeting of Commonwealth foreign ministers, attended by Nehru, at which the plan for aid to South and Southeast Asia known as the Colombo Plan was born. Senanayake also began the large Gal Oya irrigation and settlement scheme in the east. On 22 March 1952 he fell from his horse while riding on Galle Face Green in Colombo and died. His son Dudley succeeded him as prime minister."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave Sri Lanka a peaceful transfer of power, a party that governed it for much of the next half century, and a model of state-led settlement of the dry zone.",
+  "His citizenship laws created the stateless plantation Tamils, whose fate shaped Ceylon's relations with India and fed the Tamil grievances that later led to [[event:sri-lankan-civil-war|civil war]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The citizenship acts of 1948 and 1949, the independence and defence agreements, State Council and parliamentary records, and Ceylonese newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the citizenship laws were mainly about fears of Indian migration or about weakening the Tamil and left-wing vote; and whether the dry-zone settlements, especially Gal Oya, were plain development or also changed the population of Tamil-speaking areas, as Tamil leaders argued."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "sirimavo-bandaranaike",
+  "j-r-jayewardene"
+ ],
+ "sources": [
+  {
+   "title": "D. S. Senanayake (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/D._S._Senanayake",
+   "unverified": true
+  },
+  {
+   "title": "D.S. Senanayaka, the prodigious first Prime Minister of independent Ceylon (Daily Mirror, Colombo, 2015)",
+   "url": "https://dailymirror.lk/opinion/d-s-senanayaka-the-prodigious-first-prime-minister-of-independent-ceylon/172-66893"
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Penguin, revised 2005)",
+   "url": "https://openlibrary.org/search?q=K.+M.+de+Silva+A+History+of+Sri+Lanka",
+   "unverified": true
+  }
+ ]
+}

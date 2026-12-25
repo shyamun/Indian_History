@@ -1,0 +1,85 @@
+{
+ "id": "mahadev-govind-ranade",
+ "name": "Mahadev Govind Ranade",
+ "names": {
+  "hi": "महादेव गोविंद रानडे",
+  "kn": "ಮಹಾದೇವ ಗೋವಿಂದ ರಾನಡೆ",
+  "ta": "மகாதேவ் கோவிந்த் ரானடே",
+  "te": "మహాదేవ గోవింద రానడే",
+  "ml": "മഹാദേവ് ഗോവിന്ദ് റാനഡെ"
+ },
+ "tagline": "Bombay judge, economist and patient reformer who trained a generation of public men in Pune",
+ "life": "1842–1901",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "pune",
+  "bombay",
+  "nashik"
+ ],
+ "summary": "Mahadev Govind Ranade was one of the first graduates of Bombay University and rose to be a judge of the Bombay High Court. Outside the court he guided the Poona Sarvajanik Sabha, led the Prarthana Samaj and founded the Indian National Social Conference. He wrote on Indian economics and on the history of the Marathas. He believed in steady, patient reform, and his pupil Gopal Krishna Gokhale carried his methods into politics.",
+ "story": [
+  {
+   "heading": "Student and judge",
+   "when": "1842–1893",
+   "text": [
+    "He was born on 18 January 1842 at Niphad, in Nashik district. He studied at Elphinstone College in Bombay and was among the first to graduate from the new University of Bombay, in 1862; he went on to take a master's degree and a degree in law.",
+    "He joined the government's judicial service and served in several towns of the Bombay Presidency, above all in Pune, where he lived for many years. In 1893 he became a judge of the Bombay High Court."
+   ]
+  },
+  {
+   "heading": "Public life in Pune",
+   "when": "1870–1900",
+   "text": [
+    "As a government servant he could not lead political bodies openly, but he guided many from behind. He was the moving spirit of the Poona Sarvajanik Sabha, founded in 1870, which sent petitions and studied the condition of the peasants. He was a leader of the Prarthana Samaj, a reform society of western India that worshipped one God and worked for education and against caste barriers.",
+    "He attended the first session of the Congress in 1885 as an observer; read [[event:indian-national-congress-founded|how the Congress was founded]]. From 1887 he led the Indian National Social Conference, which met beside the Congress each year to discuss reforms such as the remarriage of widows and the education of women.",
+    "His essays on Indian economics argued that free trade did not suit a poor country like India and that the state should help industry grow. His book The Rise of the Maratha Power (1900) told the Maratha story as the rise of a people, not only of kings."
+   ]
+  },
+  {
+   "heading": "Reform and its limits",
+   "when": "1873–1901",
+   "text": [
+    "His own life showed how hard reform was. When his first wife died in 1873, his father pressed him to marry again at once, and he married Ramabai, then a girl of about eleven, rather than a widow. His critics held this against him. He taught his young wife to read and write, and Ramabai Ranade later became a reformer in her own right.",
+    "Others thought he was moving too fast. [[person:bal-gangadhar-tilak|Bal Gangadhar Tilak]] argued that the Congress should not be tied to social reform and that political freedom came first. In 1895 Tilak's supporters stopped the Social Conference from meeting in the Congress pavilion in Pune. Ranade's closest pupil, [[person:gopal-krishna-gokhale|Gopal Krishna Gokhale]], stood by him. Ranade died in Bombay on 16 January 1901."
+   ]
+  }
+ ],
+ "legacy": [
+  "The way of the early moderates, with careful petitions, close study of the economy and slow reform through law and persuasion, owes much to him. He is counted among the leading [[dynasty:reformers|reformers of the nineteenth century]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His essays and speeches, the records of the Sarvajanik Sabha, the Social Conference and the Congress, and Ramabai Ranade's memoir of their life together."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his patient, law-minded road to reform achieved more than the sharper methods of Jyotirao Phule on one side or Tilak on the other."
+  }
+ ],
+ "related": [
+  "gopal-krishna-gokhale",
+  "bal-gangadhar-tilak",
+  "pandita-ramabai"
+ ],
+ "sources": [
+  {
+   "title": "Richard P. Tucker, Ranade and the Roots of Indian Nationalism (University of Chicago Press, 1972)",
+   "url": "https://openlibrary.org/search?q=Ranade+and+the+Roots+of+Indian+Nationalism",
+   "unverified": true
+  },
+  {
+   "title": "M. G. Ranade, Essays on Indian Economics (1898)",
+   "url": "https://openlibrary.org/search?q=Essays+on+Indian+Economics+Ranade",
+   "unverified": true
+  },
+  {
+   "title": "Mahadev Govind Ranade (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahadev_Govind_Ranade",
+   "unverified": true
+  }
+ ]
+}

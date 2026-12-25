@@ -1,0 +1,81 @@
+{
+ "id": "eustachius-de-lannoy",
+ "name": "Eustachius De Lannoy",
+ "names": {
+  "hi": "यूस्टेकियस डी लैनॉय",
+  "kn": "ಯುಸ್ಟಾಕಿಯಸ್ ಡಿ ಲ್ಯಾನೊಯ್",
+  "ta": "யூஸ்டாக்கியஸ் டி லனோய்",
+  "te": "యూస్టాకియస్ డి లనోయ్",
+  "ml": "യൂസ്റ്റാക്കിയസ് ഡി ലനോയ്"
+ },
+ "tagline": "Flemish officer of the Dutch East India Company, captured at Colachel in 1741, who became the commander of Travancore's army",
+ "life": "c. 1715–1777",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "colachel"
+ ],
+ "summary": "Eustachius De Lannoy was a Catholic officer from the Flemish borderlands who served the Dutch East India Company in Ceylon and Kerala. Captured when the Dutch surrendered to Travancore at Colachel in 1741, he entered the service of King Marthanda Varma, trained his army in European drill and built his forts. For more than thirty years he led Travancore's troops, and his tomb still stands in the fort at Udayagiri.",
+ "story": [
+  {
+   "heading": "Prisoner at Colachel",
+   "when": "to 1741",
+   "text": [
+    "Little is known of his early life. Most accounts say that he was born in 1715 into a family from the borderlands of France and Flanders; Tamil Nadu's archaeology department calls him a Belgian. He joined the Dutch East India Company, the VOC, and is said to have reached Ceylon about 1737.",
+    "In 1741 a Dutch force landed at Colachel, on the coast near Travancore's capital, and was besieged there. In August it surrendered; read [[event:battle-of-colachel|the story of the battle of Colachel]]. De Lannoy, then a captain, was among the prisoners, with his companion Donadi."
+   ]
+  },
+  {
+   "heading": "The great captain",
+   "when": "1741–1777",
+   "text": [
+    "[[person:marthanda-varma|Marthanda Varma]] did not simply hold his prisoners. He offered De Lannoy a place in his army, and De Lannoy accepted. He trained Travancore's soldiers in European drill, organised new regiments, improved the artillery and rebuilt the fort at Udayagiri near Padmanabhapuram, where a foundry for guns was set up. With the dalawa (chief minister) [[person:ramayyan-dalawa|Ramayyan]] he led Travancore's troops against Kayamkulam, Ambalapuzha and other neighbours. People called him the Valiya Kappithan, the 'great captain'.",
+    "After Marthanda Varma died in 1758, his successor [[person:dharma-raja|Dharma Raja]] kept De Lannoy as commander. Together they built the Nedumkotta, or Travancore lines, a long wall of forts across the north of the kingdom against the growing power of Mysore. Tipu Sultan attacked these lines in 1789, twelve years after De Lannoy's death.",
+    "He died on 1 June 1777 and was buried in the chapel of the Udayagiri fort, where his wife and son also lie. The Latin epitaph on his tomb calls him commander of the army of [[dynasty:travancore|Travancore]], says that he served the king for nearly thirty-seven years, and credits him with subduing all the kingdoms from Kayamkulam to Cochin."
+   ]
+  }
+ ],
+ "legacy": [
+  "He helped turn Travancore's army into one of the best-drilled forces in the south, able to defeat its neighbours and later to stand up to Mysore. His tomb at Udayagiri is a rare memorial to a European who left a European company to serve an Indian king."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The records of the Dutch East India Company in The Hague, which describe the war and the surrender at Colachel; Travancore palace records; and the Latin and Tamil inscriptions on the tombs at Udayagiri."
+  },
+  {
+   "label": "tradition",
+   "text": "Nineteenth-century histories of Travancore, such as P. Shungoonny Menon's A History of Travancore (1878), and Catholic tradition, which links him with the conversion of the court official Devasahayam Pillai."
+  },
+  {
+   "label": "debated",
+   "text": "How much of Travancore's success was his work and how much that of the king and Ramayyan, and whether he joined Travancore freely or as a prisoner with little choice."
+  }
+ ],
+ "related": [
+  "marthanda-varma",
+  "dharma-raja",
+  "gustaaf-willem-van-imhoff"
+ ],
+ "sources": [
+  {
+   "title": "European inscriptions (Tamil Nadu State Department of Archaeology)",
+   "url": "https://tnarch.gov.in/epigraphy/european-inscriptions"
+  },
+  {
+   "title": "Travancore (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/place/Travancore",
+   "unverified": true
+  },
+  {
+   "title": "Mark de Lannoy, The Kulasekhara Perumals of Travancore: History and State Formation in Travancore from 1671 to 1758 (1997)",
+   "url": "https://openlibrary.org/search?q=Kulasekhara+Perumals+of+Travancore",
+   "unverified": true
+  },
+  {
+   "title": "Eustachius De Lannoy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eustachius_De_Lannoy"
+  }
+ ]
+}

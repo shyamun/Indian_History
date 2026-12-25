@@ -1,0 +1,73 @@
+{
+ "id": "azes-i",
+ "name": "Azes I",
+ "names": {
+  "hi": "एज़ेस प्रथम",
+  "kn": "ಒಂದನೇ ಅಜೆಸ್",
+  "ta": "முதலாம் அசெஸ்",
+  "te": "మొదటి అజెస్",
+  "ml": "അസെസ് ഒന്നാമൻ"
+ },
+ "tagline": "Shaka king of the northwest whose coins filled Gandhara and whose era was counted for generations",
+ "life": "1st century BCE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "taxila"
+ ],
+ "summary": "Azes I was a king of the Shakas, or Indo-Scythians, nomads from Central Asia who took Gandhara and the Punjab from the Indo-Greek kings in the first century BCE. He is known almost only from his coins, struck in huge numbers, and from an era named after him that Gandhara inscriptions used for more than a century. Scholars once thought this era was the same as the Vikram Samvat of 57 BCE; that link is now debated.",
+ "story": [
+  {
+   "heading": "King of kings",
+   "when": "1st century BCE",
+   "text": [
+    "The [[dynasty:shakas|Shakas]] had reached the lower Indus and Gandhara by the first century BCE, and an earlier Shaka king, Maues, ruled at Taxila. After him Azes became the most powerful ruler of the northwest. His coins usually show the king on horseback, with the Greek words 'of the great king of kings, Azes' on one side and the same title in Prakrit, in Kharoshthi script, on the other.",
+    "Numismatists report that some of his coins were struck over coins of the Indo-Greek king Hippostratos, which suggests that he took over one of the last Greek kingdoms of the region. Other coins name him together with another king, Azilises; how the two were related is not clear."
+   ]
+  },
+  {
+   "heading": "An era of his own",
+   "when": "from c. 57 or c. 47 BCE",
+   "text": [
+    "Buddhist reliquaries and other objects from Gandhara carry dates 'in the year so-and-so of Azes'. The count went on long after his death, which shows how lasting his name was.",
+    "For a long time scholars placed the start of this era in 58 or 57 BCE and identified it with the [[event:vikram-samvat|Vikram Samvat]], the era still used in many Indian calendars. In 2009 Harry Falk and Chris Bennett argued, from inscriptions that use Macedonian month names, that the Azes era began about ten years later, around 47 BCE, which would make the two different. This too is debated. The oldest Indian inscriptions of the Vikram era call it the Krita or Malava era and do not mention Azes."
+   ]
+  }
+ ],
+ "legacy": [
+  "His coin types were copied after his death and are among the commonest ancient coins of Gandhara. The question of his era lies at the heart of the long argument over where the Vikram Samvat came from."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, and inscriptions from Gandhara dated in his era. No inscription tells the story of his reign."
+  },
+  {
+   "label": "debated",
+   "text": "Older catalogues split his coins between Azes I and a later Azes II; some numismatists argue there was only one Azes. When his era began, and whether it has anything to do with the Vikram Samvat, is also debated."
+  }
+ ],
+ "related": [
+  "vikramaditya-of-ujjain",
+  "menander-i",
+  "kujula-kadphises"
+ ],
+ "sources": [
+  {
+   "title": "Azes I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Azes_I",
+   "unverified": true
+  },
+  {
+   "title": "Harry Falk and Chris Bennett, \"Macedonian intercalary months and the era of Azes\", Acta Orientalia 70 (2009)",
+   "url": "https://scholar.google.com/scholar?q=Macedonian+intercalary+months+and+the+era+of+Azes",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "amrakardava",
+ "name": "Amrakardava",
+ "names": {
+  "hi": "आम्रकार्दव",
+  "kn": "ಆಮ್ರಕಾರ್ದವ",
+  "ta": "அம்ரகார்தவர்",
+  "te": "అమ్రకార్దవుడు",
+  "ml": "ആമ്രകാർദവൻ"
+ },
+ "tagline": "Soldier of Chandragupta II, known from one gift to the Buddhist monks of Sanchi",
+ "life": "active c. 412",
+ "regions": [
+  "central",
+  "west"
+ ],
+ "places": [
+  "sanchi",
+  "vidisha"
+ ],
+ "summary": "Amrakardava was a soldier in the service of the Gupta king Chandragupta II. He is known from a single inscription on the railing of the great stupa at Sanchi, dated in the Gupta year 93 (about 412 CE). It says that he had won fame in many battles, and it records his gift of an estate and twenty-five gold coins to the Buddhist monks there. Nothing else is known of him.",
+ "story": [
+  {
+   "heading": "A soldier of the king",
+   "when": "c. 400–412",
+   "text": [
+    "The inscription calls Amrakardava the son of Undana, and says that his living came from the favour of the king's feet. It praises him as a man who had won victory and fame in many battles, but it does not give his rank. It also says that he came from the Sukuli country, a district whose place is not certain.",
+    "Historians link his battles with [[person:chandragupta-ii|Chandragupta II]]'s war against the Western Satraps of Malwa and Gujarat, which ended around 400; read [[event:chandragupta-ii-and-the-satraps|the Gupta conquest of the west]]. Sanchi lies close to Vidisha, where the Gupta court gathered during that campaign. The inscription itself does not name the enemy."
+   ]
+  },
+  {
+   "heading": "The gift at Sanchi",
+   "when": "c. 412",
+   "text": [
+    "In the Gupta year 93 he gave the community of monks at the great monastery of Kakanadabota, the old name of Sanchi, an estate called Ishvaravasaka, which he had bought with the price of three properties called palaces. He added twenty-five dinaras, gold coins, as a lasting endowment. From it five monks were to be fed, and a lamp was to burn in the 'jewel house', perhaps the stupa itself or a shrine of the Buddha, for as long as the sun and moon endure.",
+    "The gift was made for the merit of the king, who is called Devaraja here. The Gupta kings worshipped Vishnu, and this record is often cited to show that their officers also supported Buddhist monasteries."
+   ]
+  }
+ ],
+ "legacy": [
+  "His few lines help to date the end of the western war, and are one of the clearest records of a Gupta officer giving to a Buddhist monastery."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One inscription on the railing of the great stupa at Sanchi, dated in the Gupta year 93 (about 412), edited by J. F. Fleet in 1888. It is the only record that names him."
+  },
+  {
+   "label": "debated",
+   "text": "His rank, which battles he fought, what the 'jewel house' was and where the Sukuli country lay. Some scholars read his name as a sign of a Naga family background; that is a guess. Accounts also differ on the exact terms of the endowment."
+  }
+ ],
+ "related": [
+  "chandragupta-ii",
+  "virasena"
+ ],
+ "sources": [
+  {
+   "title": "Sanchi inscription of Amrakarddava, translation after J. F. Fleet (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/earlyguptakings/theguptainscriptions49.html"
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and their Successors (Corpus Inscriptionum Indicarum III, 1888)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Early+Gupta+Kings+Fleet",
+   "unverified": true
+  },
+  {
+   "title": "Amrakarddava (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Amrakarddava",
+   "unverified": true
+  }
+ ]
+}

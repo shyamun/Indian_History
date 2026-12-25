@@ -1,0 +1,78 @@
+{
+ "id": "govindaraja",
+ "name": "Govindaraja (Gobind Rai)",
+ "names": {
+  "hi": "गोविंदराज (गोबिंद राय)",
+  "kn": "ಗೋವಿಂದರಾಜ (ಗೋಬಿಂದ್ ರಾಯ್)",
+  "ta": "கோவிந்தராஜன் (கோபிந்த் ராய்)",
+  "te": "గోవిందరాజు (గోబింద్ రాయ్)",
+  "ml": "ഗോവിന്ദരാജൻ (ഗോബിന്ദ് റായ്)"
+ },
+ "tagline": "Chahamana commander and governor of Delhi who wounded Muhammad of Ghor at the first battle of Tarain and died in the second",
+ "life": "died 1192",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "tarain",
+  "delhi"
+ ],
+ "summary": "Govindaraja, whom Persian writers call Gobind Rai or Khande Rai, governed Delhi for the Chahamana (Chauhan) kings and was a brother or close relative of [[person:prithviraj-chauhan|Prithviraj Chauhan]]. At the first battle of Tarain in 1191 he fought [[person:muhammad-of-ghor|Muhammad of Ghor]] face to face and wounded him. He was killed at the second battle in 1192. Nearly all we know of him comes from Persian histories written for the winning side.",
+ "story": [
+  {
+   "heading": "Governor of Delhi",
+   "when": "before 1191",
+   "text": [
+    "The Chahamana king Vigraharaja IV had taken Delhi from the Tomaras around the middle of the twelfth century, and the Chahamanas ruled it together with their home city of Ajmer. Govindaraja held Delhi for them. Persian writers call him Prithviraj's brother; exactly how the two were related is not certain. When Muhammad captured the fort of Tabarhindah around 1190, Govindaraja marched north with Prithviraj and led part of the army."
+   ]
+  },
+  {
+   "heading": "Tarain",
+   "when": "1191–1192",
+   "text": [
+    "The armies met at Tarain, near Thanesar, in 1191. The fullest account is that of [[person:minhaj-us-siraj|Minhaj-us-Siraj]], who wrote in Delhi about seventy years later. He says that Muhammad rode at Govindaraja, who was on an elephant, and struck him in the mouth with his lance, breaking his teeth, while Govindaraja's own weapon wounded Muhammad badly in the arm. Muhammad nearly fell, and a young soldier carried him off the field. The Ghurid army fled. Read [[event:battles-of-tarain|the story of the two battles]].",
+    "A year later Muhammad came back with a larger army of mounted archers and won on the same field. Govindaraja was killed. Minhaj says his body was recognised afterwards by his broken teeth.",
+    "He should not be confused with Prithviraj's son, also named Govindaraja, whom Muhammad set up as a subordinate ruler at Ajmer after the battle, and who later moved to Ranthambore."
+   ]
+  }
+ ],
+ "legacy": [
+  "The duel in which he wounded Muhammad of Ghor is one of the few personal moments of the battles of Tarain that the early sources record."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Minhaj-us-Siraj's Tabaqat-i Nasiri, written in Delhi around 1260, is the main source for his part in both battles. It is close in time but written for the victors."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Persian histories, such as Firishta's of the early 1600s, and later bardic poems add names and details not found in the early accounts."
+  },
+  {
+   "label": "debated",
+   "text": "How he was related to Prithviraj: the Persian writers call him a brother, but the Chahamana records do not settle it."
+  }
+ ],
+ "related": [
+  "prithviraj-chauhan",
+  "muhammad-of-ghor",
+  "minhaj-us-siraj"
+ ],
+ "sources": [
+  {
+   "title": "Minhaj-us-Siraj, Tabaqat-i Nasiri, translated by H. G. Raverty (1881)",
+   "url": "https://openlibrary.org/search?q=Tabakat-i-Nasiri+Raverty",
+   "unverified": true
+  },
+  {
+   "title": "Dasharatha Sharma, Early Chauhan Dynasties (1959)",
+   "url": "https://openlibrary.org/search?q=Early+Chauhan+Dynasties+Dasharatha+Sharma",
+   "unverified": true
+  },
+  {
+   "title": "Prithviraja III (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Prithviraja-III",
+   "unverified": true
+  }
+ ]
+}

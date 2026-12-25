@@ -1,0 +1,90 @@
+{
+ "id": "mortimer-wheeler",
+ "name": "Mortimer Wheeler",
+ "names": {
+  "hi": "मॉर्टिमर व्हीलर",
+  "kn": "ಮಾರ್ಟಿಮರ್ ವೀಲರ್",
+  "ta": "மார்ட்டிமர் வீலர்",
+  "te": "మార్టిమర్ వీలర్",
+  "ml": "മോർട്ടിമർ വീലർ"
+ },
+ "tagline": "British archaeologist who headed the Archaeological Survey of India in 1944–1948, trained its next generation and dug at Harappa, Arikamedu and Brahmagiri",
+ "life": "1890–1976",
+ "regions": [
+  "northwest",
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "taxila",
+  "harappa",
+  "arikamedu"
+ ],
+ "summary": "Mortimer Wheeler was a British archaeologist and soldier who ran the Archaeological Survey of India from 1944 to 1948. He brought strict new methods of digging, started a school at Taxila that trained many of the archaeologists who led the field in India and Pakistan after 1947, and excavated at Harappa, Mohenjo-daro, Arikamedu and Brahmagiri. He is also remembered for an idea that did not last: that Aryan invaders had destroyed the Indus cities.",
+ "story": [
+  {
+   "heading": "A soldier-archaeologist",
+   "when": "1890–1943",
+   "text": [
+    "He was born in Glasgow on 10 September 1890 and grew up in England. He served as an artillery officer in the First World War, then made his name excavating Roman and Iron Age sites in Britain. With his wife Tessa he founded the Institute of Archaeology in London. He was known for careful digging in squares, or boxes, with every layer recorded, so that the date of each find could be fixed. In the Second World War he served again, in North Africa."
+   ]
+  },
+  {
+   "heading": "Director General in India",
+   "when": "1944–1948",
+   "text": [
+    "Early in 1944 he arrived in India, reported to the viceroy, [[person:lord-wavell|Lord Wavell]], and took charge of the Archaeological Survey of India on a four-year contract. In his first year he opened a training school whose first session was held at Taxila, and he started the journal Ancient India to publish the Survey's work.",
+    "His excavations set out to answer questions of date. At Arikamedu near Pondicherry he found Roman pottery and other goods, which showed the site was a trading port in touch with the Roman world about two thousand years ago. At Brahmagiri in Karnataka he dug megalithic burials and set out a sequence of cultures for the Deccan. In 1946 he dug at Harappa and found the great wall around its citadel.",
+    "He saw the [[event:independence-and-partition|Partition of 1947]] from Delhi. Reports say he helped Muslim staff of the Survey and their families escape the violence there. He left India in 1948."
+   ]
+  },
+  {
+   "heading": "Indra stands accused",
+   "when": "1946–1976",
+   "text": [
+    "Wheeler pointed to groups of skeletons in the upper levels of Mohenjo-daro and to hymns of the Rigveda in which the god Indra destroys forts. He suggested that Indo-Aryan newcomers had attacked the city, and wrote that 'Indra stands accused'. The idea became famous. From 1964 [[person:george-f-dales|George F. Dales]] and others showed that the skeletons came from different times and that there was no layer of destruction, and most archaeologists now reject it. Read about [[event:decline-of-indus-cities|the decline of the Indus cities]].",
+    "After 1948 he advised the new government of Pakistan on archaeology for a time, dug again in the Indus region in 1950, and later excavated at Charsadda near Peshawar. He wrote The Indus Civilization (1953) and, near the end of his life, My Archaeological Mission to India and Pakistan. In Britain he became well known as a broadcaster on television. He died in England in 1976."
+   ]
+  }
+ ],
+ "legacy": [
+  "The methods he taught and the archaeologists he trained at Taxila shaped the Archaeological Survey of India and Pakistan's archaeology department for decades.",
+  "His invasion theory for the end of the Indus cities has been set aside, but it still appears in older books, which is why it is worth knowing that later work did not support it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His excavation reports in Ancient India, his books and memoirs, the records of the Survey, and accounts by the archaeologists he trained."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Aryan invaders ended the Indus cities: Wheeler suggested it, but later study of the skeletons and the layers found no sign of a single massacre, and most scholars reject the idea."
+  }
+ ],
+ "related": [
+  "john-marshall",
+  "george-f-dales",
+  "lord-wavell"
+ ],
+ "sources": [
+  {
+   "title": "Mortimer Wheeler: Rebooting Indian Archaeology (Live History India)",
+   "url": "https://livehistoryindia.com/story/people/mortimer-wheeler"
+  },
+  {
+   "title": "The class of Taxila: how Mortimer Wheeler and M. N. Deshpande set up the first archaeology school (ThePrint, book excerpt)",
+   "url": "https://theprint.in/pageturner/excerpt/the-class-of-taxila-how-mortimer-wheeler-mn-deshpande-set-up-first-archaeology-school/536896",
+   "unverified": true
+  },
+  {
+   "title": "Mortimer Wheeler, My Archaeological Mission to India and Pakistan (1976)",
+   "url": "https://openlibrary.org/search?q=My+Archaeological+Mission+to+India+and+Pakistan",
+   "unverified": true
+  },
+  {
+   "title": "Mortimer Wheeler (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mortimer_Wheeler",
+   "unverified": true
+  }
+ ]
+}

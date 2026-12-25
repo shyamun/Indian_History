@@ -1,0 +1,85 @@
+{
+ "id": "ashvaghosha",
+ "name": "Ashvaghosha",
+ "names": {
+  "hi": "अश्वघोष",
+  "kn": "ಅಶ್ವಘೋಷ",
+  "ta": "அசுவகோஷர்",
+  "te": "అశ్వఘోషుడు",
+  "ml": "അശ്വഘോഷൻ"
+ },
+ "tagline": "Buddhist monk and poet who told the life of the Buddha in Sanskrit court verse",
+ "life": "c. 1st–2nd century CE",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "ayodhya",
+  "peshawar"
+ ],
+ "summary": "Ashvaghosha was a Buddhist monk and one of the first great poets of classical Sanskrit. His Buddhacharita, 'the acts of the Buddha', tells the Buddha's life in the ornate style of court poetry, and his Saundarananda tells how the Buddha won over his half-brother Nanda. Later tradition places him at the court of the Kushan emperor Kanishka, but no inscription confirms this.",
+ "story": [
+  {
+   "heading": "A monk from Saketa",
+   "when": "c. 1st–2nd century CE",
+   "text": [
+    "The closing lines of his poems describe him as a monk, a teacher, a great poet and a great debater, the son of Suvarnakshi, from Saketa, the town later known as Ayodhya. His verse shows that he knew the Vedas, the epics and Brahmin learning well. Later Buddhist stories say he was born a Brahmin and became a Buddhist after losing a debate to a Buddhist monk."
+   ]
+  },
+  {
+   "heading": "Poems for the Buddha",
+   "when": "c. 1st–2nd century CE",
+   "text": [
+    "The Buddhacharita follows the Buddha from his birth through his life as a prince, his leaving home, his awakening and his teaching. Only about half of it survives in Sanskrit; the whole poem, in 28 cantos, is known from translations into Chinese and Tibetan. It became one of the classic accounts of [[event:buddha-and-mahavira|the Buddha's life]].",
+    "The Saundarananda, in 18 cantos, survives complete. Near its end the poet says he wrote it as poetry, like bitter medicine mixed with honey, so that readers who came for pleasure would take in the teaching. Pieces of a play by him, about the Buddha's disciple Shariputra, were found among old palm-leaf manuscripts at Turfan in Central Asia; it is among the oldest Sanskrit dramas known."
+   ]
+  },
+  {
+   "heading": "At Kanishka's court?",
+   "when": "tradition",
+   "text": [
+    "Buddhist texts preserved in Chinese tell that [[person:kanishka|Kanishka]] attacked a city in the east and made peace in return for Ashvaghosha, whom he took back to his own lands. These accounts were written down centuries later and are tradition. His date rests mainly on such stories and on the style of his poems, which many scholars think [[person:kalidasa|Kalidasa]] knew and echoed.",
+    "A later work in Chinese, the Awakening of Faith in the Mahayana, is also credited to him, but most scholars think it was written much later."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed that Sanskrit court poetry could carry a religious message. The Chinese pilgrim Yijing wrote in the late seventh century that the Buddhacharita was widely read and recited, and it is still one of the best-known lives of the Buddha."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own poems, with their closing lines naming him; Sanskrit manuscripts, the Turfan fragments, and old Chinese and Tibetan translations."
+  },
+  {
+   "label": "tradition",
+   "text": "His Brahmin birth and conversion, and his link with Kanishka, come from Buddhist stories written down centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "His exact date, which Buddhist school he belonged to, and which works credited to him are really his."
+  }
+ ],
+ "related": [
+  "kanishka",
+  "kalidasa"
+ ],
+ "sources": [
+  {
+   "title": "Ashvaghosha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/A%C5%9Bvagho%E1%B9%A3a",
+   "unverified": true
+  },
+  {
+   "title": "Patrick Olivelle (translator), Life of the Buddha by Ashva·ghosha (Clay Sanskrit Library, 2008)",
+   "url": "https://openlibrary.org/search?q=Life+of+the+Buddha+Ashvaghosha+Olivelle",
+   "unverified": true
+  },
+  {
+   "title": "E. H. Johnston, The Buddhacarita, or Acts of the Buddha (1936)",
+   "url": "https://openlibrary.org/search?q=Buddhacarita+Acts+of+the+Buddha+Johnston",
+   "unverified": true
+  }
+ ]
+}

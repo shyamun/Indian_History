@@ -1,0 +1,82 @@
+{
+ "id": "mahendra-pratap",
+ "name": "Raja Mahendra Pratap",
+ "names": {
+  "hi": "राजा महेंद्र प्रताप",
+  "kn": "ರಾಜಾ ಮಹೇಂದ್ರ ಪ್ರತಾಪ್",
+  "ta": "ராஜா மகேந்திர பிரதாப்",
+  "te": "రాజా మహేంద్ర ప్రతాప్",
+  "ml": "രാജാ മഹേന്ദ്ര പ്രതാപ്"
+ },
+ "tagline": "Raja from near Hathras who founded a technical college, left India in 1914 to seek foreign help, and headed the Provisional Government of India in Kabul",
+ "life": "1886–1979",
+ "regions": [
+  "ganga",
+  "centralasia"
+ ],
+ "places": [
+  "kabul",
+  "mathura",
+  "aligarh"
+ ],
+ "summary": "Mahendra Pratap was born into the ruling family of Mursan, near Hathras, and in 1909 gave his palace at Vrindavan for one of India's first technical colleges. In 1914 he left India to seek foreign help against British rule, met the German emperor, and travelled with a German mission to Kabul, where in December 1915 he became president of a Provisional Government of India. He spent more than thirty years in exile, came home in 1946, and in 1957 was elected to the Lok Sabha from Mathura as an independent.",
+ "story": [
+  {
+   "heading": "Raja and reformer",
+   "when": "1886–1914",
+   "text": [
+    "He was born on 1 December 1886 into the Jat ruling family of Mursan, a small estate in today's Hathras district, and studied at the Muhammadan Anglo-Oriental College at Aligarh. In 1909 he gave his palace at Vrindavan to found the Prem Mahavidyalaya, a college that taught crafts and technical skills, one of the first of its kind in India."
+   ]
+  },
+  {
+   "heading": "The government in Kabul",
+   "when": "1914–1919",
+   "text": [
+    "When the First World War began he sailed for Europe to seek help for Indian freedom. In 1915 he met the German emperor, Wilhelm II, in Berlin, and then went with a German and Turkish mission across Persia to Afghanistan. With him went [[person:barkatullah|Maulana Barkatullah]], and in Kabul they were joined by Ubaidullah Sindhi, sent by the Deoband scholar Mahmud Hasan.",
+    "On 1 December 1915, his twenty-ninth birthday, they declared a Provisional Government of India, with Mahendra Pratap as president and Barkatullah as prime minister. It sent letters and envoys to Russia, Japan and Turkey. The Afghan ruler, Amir Habibullah, stayed neutral, and the government achieved little, but it was the first Indian government in exile."
+   ]
+  },
+  {
+   "heading": "Thirty years abroad",
+   "when": "1919–1979",
+   "text": [
+    "He went on to Soviet Russia, then to China and Japan, where he met [[person:rash-behari-bose|Rash Behari Bose]], and travelled widely preaching a world federation as the way to lasting peace. He lived in Japan for many years. After Japan's surrender in 1945 he was held there for a time, and in 1946 he was allowed to come home.",
+    "In the general election of 1957 he stood as an independent from Mathura and won, defeating among others the young [[person:atal-bihari-vajpayee|Atal Bihari Vajpayee]]. He died on 29 April 1979. In 2021 work began on a state university at Aligarh named after him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the president of India's first government in exile and as a raja who gave his property for education."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "German and British records of the Kabul mission, election results of 1957, and his own memoirs and writings on world federation."
+  },
+  {
+   "label": "debated",
+   "text": "How seriously the Kabul government was taken by the powers it wrote to; most historians see it as more important as an idea than for what it achieved."
+  }
+ ],
+ "related": [
+  "barkatullah",
+  "ubaidullah-sindhi",
+  "rash-behari-bose"
+ ],
+ "sources": [
+  {
+   "title": "Mahendra Pratap: Raja to Revolutionary (Live History India)",
+   "url": "https://www.livehistoryindia.com/story/people/mahendra-pratap"
+  },
+  {
+   "title": "Raja Mahendra Pratap Singh (Drishti IAS)",
+   "url": "https://www.drishtiias.com/daily-news-analysis/raja-mahendra-pratap-singh",
+   "unverified": true
+  },
+  {
+   "title": "Raja Mahendra Pratap (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahendra_Pratap",
+   "unverified": true
+  }
+ ]
+}

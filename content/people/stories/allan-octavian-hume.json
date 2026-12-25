@@ -1,0 +1,88 @@
+{
+ "id": "allan-octavian-hume",
+ "name": "Allan Octavian Hume",
+ "names": {
+  "hi": "एलन ऑक्टेवियन ह्यूम",
+  "kn": "ಅಲನ್ ಆಕ್ಟೇವಿಯನ್ ಹ್ಯೂಮ್",
+  "ta": "ஆலன் ஆக்டேவியன் ஹியூம்",
+  "te": "అలన్ ఆక్టేవియన్ హ్యూమ్",
+  "ml": "അലൻ ഒക്ടേവിയൻ ഹ്യൂം"
+ },
+ "tagline": "British civil servant and bird scholar who helped organise the first Indian National Congress in 1885",
+ "life": "1829–1912",
+ "regions": [
+  "ganga",
+  "himalaya",
+  "west"
+ ],
+ "places": [
+  "bombay",
+  "simla"
+ ],
+ "summary": "Allan Octavian Hume spent more than thirty years in the Indian civil service, from a district in the Ganga–Yamuna doab to the central government in Simla. After he retired he called on educated Indians to organise, and he did much of the work behind the first Indian National Congress in 1885. He was also one of the great students of India's birds. Why he helped found the Congress, and what the Viceroy knew of it, is still argued over.",
+ "story": [
+  {
+   "heading": "District officer",
+   "when": "1829–1870",
+   "text": [
+    "He was born on 4 June 1829, a son of Joseph Hume, a radical member of the British Parliament. He joined the Bengal Civil Service and in 1850 began work at Etawah, in today's Uttar Pradesh.",
+    "When the [[event:revolt-of-1857|revolt of 1857]] reached Etawah, Hume, then the acting collector, took refuge for a time in the fort at Agra. He raised a local force of Indian troops, and records say the district was back under British control within a year. He was made a Companion of the Bath in 1860. In Etawah he also opened free schools and, with an Indian partner, started a Hindi paper called Lokmitra in 1859."
+   ]
+  },
+  {
+   "heading": "Official and naturalist",
+   "when": "1867–1882",
+   "text": [
+    "In 1867 he became Commissioner of Customs for the North-Western Provinces, in charge of the long inland customs line that taxed salt. In 1871 he became Secretary of the central government's new Department of Revenue, Agriculture and Commerce. He pressed for help for poor cultivators and often clashed with his superiors. In 1879, under Lord Lytton, he was removed from the post and sent back to a provincial board; that year he published Agricultural Reform in India, criticising government policy. He retired at the start of 1882.",
+    "All this time he studied birds. In 1872 he founded the journal Stray Feathers, and from his house in Simla he built up a huge collection of skins and eggs. In 1885 he gave it to the British Museum in London, where about 75,000 specimens were registered. For a few years around 1880 he was also drawn to Theosophy and met Madame Blavatsky in Simla."
+   ]
+  },
+  {
+   "heading": "The Congress",
+   "when": "1883–1912",
+   "text": [
+    "In March 1883 he wrote an open letter to the graduates of Calcutta University, asking for fifty volunteers to work for the moral, social and political progress of India. During 1884 he wrote to Indian leaders in different provinces and discussed the plan with the Viceroy, Lord Dufferin. In December 1885 the [[event:indian-national-congress-founded|first Indian National Congress]] met in Bombay, with [[person:w-c-bonnerjee|W. C. Bonnerjee]] as president. Hume served as its general secretary for many years.",
+    "Officials soon came to distrust him, and he left India in 1894 for London, where he kept working for the Congress with friends such as [[person:dadabhai-naoroji|Dadabhai Naoroji]]. In 1910 he founded the South London Botanical Institute. He died in London on 31 July 1912."
+   ]
+  }
+ ],
+ "legacy": [
+  "Indian nationalists remembered him as a friend at the birth of the Congress, and in 1973 India issued a postage stamp in his honour.",
+  "Students of birds still use the names and records he left, and his collection remains in London's Natural History Museum."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records of his service, his open letter of 1883, letters between Hume, Dufferin and Indian leaders, the reports of the early Congress sessions, and his books and journal on birds."
+  },
+  {
+   "label": "tradition",
+   "text": "The idea that Hume founded the Congress as a 'safety valve' for Indian discontent, with the Viceroy's blessing, comes mainly from William Wedderburn's biography of him, published in 1913."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Congress was a British-made safety valve, or an Indian initiative that used Hume as a shield, a 'lightning conductor' in the words of historian Bipan Chandra, to avoid official suspicion."
+  }
+ ],
+ "related": [
+  "w-c-bonnerjee",
+  "dadabhai-naoroji",
+  "surendranath-banerjea"
+ ],
+ "sources": [
+  {
+   "title": "Allan Octavian Hume (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Allan_Octavian_Hume",
+   "unverified": true
+  },
+  {
+   "title": "Allan Octavian Hume (1829–1912), The Victorian Web",
+   "url": "https://victorianweb.org/history/empire/india/hume.html"
+  },
+  {
+   "title": "Bipan Chandra and others, India's Struggle for Independence (Penguin, 1989)",
+   "url": "https://openlibrary.org/search?q=India%27s+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  }
+ ]
+}

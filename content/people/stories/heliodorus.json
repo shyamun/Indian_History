@@ -1,0 +1,81 @@
+{
+ "id": "heliodorus",
+ "name": "Heliodorus",
+ "names": {
+  "hi": "हेलियोडोरस",
+  "kn": "ಹೆಲಿಯೊಡೋರಸ್",
+  "ta": "ஹெலியோடோரஸ்",
+  "te": "హెలియోడోరస్",
+  "ml": "ഹെലിയോഡോറസ്"
+ },
+ "tagline": "Greek envoy from Taxila who set up a pillar to Vasudeva at Vidisha and called himself a devotee",
+ "life": "late 2nd century BCE",
+ "regions": [
+  "central",
+  "northwest"
+ ],
+ "places": [
+  "vidisha",
+  "taxila"
+ ],
+ "summary": "Heliodorus was a Greek from Taxila, the son of a man named Dion. In the late 2nd century BCE he came as ambassador of the Indo-Greek king Antialcidas to the court of King Kasiputra Bhagabhadra at Vidisha. There he set up a stone pillar, once topped by a figure of Garuda, in honour of Vasudeva, 'god of gods', and called himself a Bhagavata, a devotee. Everything we know about him comes from the two short inscriptions on that pillar.",
+ "story": [
+  {
+   "heading": "An envoy from the northwest",
+   "when": "late 2nd century BCE",
+   "text": [
+    "After [[person:menander-i|Menander]], the Indo-Greek lands broke up into smaller kingdoms. One of their kings, Antialcidas, ruled at Taxila. He sent Heliodorus to Vidisha, the chief city of Malwa and a centre of the [[dynasty:shungas-and-kanvas|Shunga]] kingdom. The inscription calls him a Yavana envoy who came from the great king Antialcidas to King Kasiputra Bhagabhadra, the Saviour, in the fourteenth year of his reign.",
+    "Who [[person:bhagabhadra|Bhagabhadra]] was is debated. Many historians identify him with the Shunga king Bhadraka or Bhagavata of the Puranas; others think he was a local ruler of Vidisha. The pillar is usually dated to the late 2nd century BCE, often to about 113 BCE, but this depends on the uncertain dates of Antialcidas. See [[event:shunga-dynasty|the Shunga dynasty]]."
+   ]
+  },
+  {
+   "heading": "The pillar",
+   "when": "late 2nd century BCE",
+   "text": [
+    "The inscriptions are in Prakrit, in Brahmi script. The first says that this Garuda standard of Vasudeva, the god of gods, was set up here by Heliodorus the Bhagavata. The second names three steps to immortality which, when practised, lead to heaven: self-restraint, generosity and vigilance. Garuda is the bird on which Vishnu rides, and Vasudeva is Krishna worshipped as a god.",
+    "Excavations around the pillar in the 1960s found the brick foundations of an elliptical temple, with an older one beneath it. The Heliodorus pillar is the only survivor of a row of pillars that once stood there."
+   ]
+  },
+  {
+   "heading": "Found again",
+   "when": "1877–1910",
+   "text": [
+    "Alexander Cunningham saw the pillar in 1877. Local people worshipped it as Khamba Baba, and it was thickly coated with vermilion, which hid the writing. In 1909–10 a team led by H. H. Lake cleaned it and found the inscriptions, and John Marshall reported them."
+   ]
+  }
+ ],
+ "legacy": [
+  "The pillar is one of the earliest records of devotion to Vasudeva Krishna, the faith that grew into Vaishnavism, and it shows a Greek visitor taking part in it. It also shows that the Indo-Greek kings and the rulers of central India exchanged envoys, not only blows."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The two inscriptions on the pillar, which still stands at Besnagar near Vidisha. They are the only record of him; no other text names him."
+  },
+  {
+   "label": "debated",
+   "text": "Who King Bhagabhadra was, and the exact date, which depends on the uncertain dates of Antialcidas."
+  }
+ ],
+ "related": [
+  "bhagabhadra",
+  "menander-i",
+  "pushyamitra-shunga"
+ ],
+ "sources": [
+  {
+   "title": "Heliodorus pillar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar"
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Richard Salomon, Indian Epigraphy (Oxford, 1998)",
+   "url": "https://openlibrary.org/search?q=Indian+Epigraphy+Salomon",
+   "unverified": true
+  }
+ ]
+}

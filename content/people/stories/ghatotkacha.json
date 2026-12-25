@@ -1,0 +1,74 @@
+{
+ "id": "ghatotkacha",
+ "name": "Ghatotkacha",
+ "names": {
+  "hi": "घटोत्कच",
+  "kn": "ಘಟೋತ್ಕಚ",
+  "ta": "கடோத்கசர்",
+  "te": "ఘటోత్కచుడు",
+  "ml": "ഘടോത്കചൻ"
+ },
+ "tagline": "Second king of the Gupta family and father of Chandragupta I, known almost only from his descendants' records",
+ "life": "early 4th century",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "pataliputra",
+  "prayagraj"
+ ],
+ "summary": "Ghatotkacha was the son of [[person:shri-gupta|Shri Gupta]] and the father of [[person:chandragupta-i|Chandragupta I]], the king who made the Guptas a great power. Like his father he used only the modest title maharaja. Nothing he did is recorded. He is known from the family tree in his descendants' inscriptions, and his reign probably ended shortly before the Gupta era began in 319–320.",
+ "story": [
+  {
+   "heading": "Between founder and great king",
+   "when": "c. 300–319",
+   "text": [
+    "Samudragupta's Allahabad pillar inscription names Maharaja Ghatotkacha as his grandfather, between Shri Gupta and Chandragupta I. The title suggests that he, like his father, ruled a small kingdom in the middle Ganga plain, perhaps under a stronger neighbour. Historians have proposed reign dates from about 280 to 319, but these are estimates built backwards from the Gupta era, which probably marks his son's accession.",
+    "It may have been in Ghatotkacha's time that his son married the Licchavi princess [[person:kumaradevi|Kumaradevi]], the alliance that raised the family's standing. No record says who arranged it. See [[event:rise-of-the-guptas|the rise of the Guptas]]."
+   ]
+  },
+  {
+   "heading": "A name remembered",
+   "when": "5th century",
+   "text": [
+    "Some later Gupta records begin the family tree with Ghatotkacha rather than Shri Gupta. An inscription from Supia in central India, from the reign of Skandagupta, gives the line from Ghatotkacha down.",
+    "A gold coin and a clay seal with the name Ghatotkacha were once thought to be his. Scholars now give them to Ghatotkachagupta, a fifth-century prince of the same family, so no object of the early king is known."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the link between a founder known only by name and the first Gupta who called himself king of kings."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His name and title in the family tree of the Allahabad pillar inscription and later Gupta records, including the Supia inscription. Beyond this one line, nothing about his life is recorded."
+  },
+  {
+   "label": "debated",
+   "text": "When he ruled, how large his kingdom was, and whether he arranged his son's Licchavi marriage. A coin and seal once given to him are now assigned to a later prince."
+  }
+ ],
+ "related": [
+  "shri-gupta",
+  "chandragupta-i",
+  "samudragupta"
+ ],
+ "sources": [
+  {
+   "title": "Ghatotkacha (king) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ghatotkacha_(king)"
+  },
+  {
+   "title": "J. F. Fleet, Inscriptions of the Early Gupta Kings and Their Successors, Corpus Inscriptionum Indicarum volume 3 (1888) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Fleet+Gupta",
+   "unverified": true
+  },
+  {
+   "title": "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (1989) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Ashvini+Agrawal+Rise+and+Fall+of+the+Imperial+Guptas",
+   "unverified": true
+  }
+ ]
+}

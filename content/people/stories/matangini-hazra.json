@@ -1,0 +1,79 @@
+{
+ "id": "matangini-hazra",
+ "name": "Matangini Hazra",
+ "names": {
+  "hi": "मातंगिनी हाज़रा",
+  "kn": "ಮಾತಂಗಿನಿ ಹಜ್ರಾ",
+  "ta": "மாதங்கினி ஹஸ்ரா",
+  "te": "మాతంగినీ హాజ్రా",
+  "ml": "മാതംഗിനി ഹസ്ര"
+ },
+ "tagline": "Peasant widow of Midnapore, called 'Gandhi buri', who was shot dead at about seventy-three leading a march on Tamluk police station in 1942",
+ "life": "1870–1942",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "midnapore"
+ ],
+ "summary": "Matangini Hazra was a poor peasant woman from near Tamluk in Midnapore district of Bengal, married as a child and widowed at eighteen. She joined the national movement in later life, broke the salt laws and went to jail, and her devotion to Gandhi earned her the name 'Gandhi buri', old lady Gandhi. On 29 September 1942, during the Quit India movement, she led a procession towards the Tamluk police station holding the national flag. The police fired, and she was killed, still holding it.",
+ "story": [
+  {
+   "heading": "A widow of Hogla",
+   "when": "1870–1930s",
+   "text": [
+    "She was born in 1870 in the village of Hogla, near Tamluk, into a poor peasant family, and had no schooling. She was married very young and was widowed at eighteen, with no children. For most of her life she lived quietly in the village."
+   ]
+  },
+  {
+   "heading": "Gandhi buri",
+   "when": "1930s–1942",
+   "text": [
+    "In the 1930s, already past fifty, she joined the Gandhian movement. During the civil disobedience campaign she made salt in defiance of the law and was arrested; reports say she was made to walk a long way as punishment. She was arrested again for joining a protest against the chowkidari tax and spent six months in jail at Baharampur.",
+    "She spun her own thread, wore khadi and nursed people during an epidemic of smallpox. Her neighbours called her 'Gandhi buri' for her faith in [[person:mahatma-gandhi|Gandhi]]."
+   ]
+  },
+  {
+   "heading": "Tamluk",
+   "when": "September 1942",
+   "text": [
+    "During the [[event:quit-india|Quit India]] movement, Congress workers in the Tamluk and Contai areas organised huge marches on police stations and courts. On 29 September 1942, aged about seventy-three, she led a procession of thousands towards the Tamluk police station holding the national flag.",
+    "The police opened fire. Accounts say a bullet hit her arm and she called on the police not to fire on their own people; she was shot again and fell, still holding the flag and calling 'Vande Mataram'. In December 1942 Congress workers proclaimed a national government of Tamluk under [[person:satish-chandra-samanta|Satish Chandra Samanta]], which lasted until 1944."
+   ]
+  }
+ ],
+ "legacy": [
+  "A statue of her stands in Kolkata's Maidan, and a college and other places in Bengal bear her name. She is remembered as a sign of how far the Quit India movement reached into the villages."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Reports of the police firing at Tamluk on 29 September 1942 and the records of the Midnapore movement."
+  },
+  {
+   "label": "tradition",
+   "text": "Her earlier life and her last words come from local memory and later accounts; sources give her age at death as seventy-two or seventy-three."
+  }
+ ],
+ "related": [
+  "satish-chandra-samanta",
+  "birendranath-sasmal",
+  "kanaklata-barua"
+ ],
+ "sources": [
+  {
+   "title": "Hazra, Matangini (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Hazra,_Matangini"
+  },
+  {
+   "title": "Matangini Hazra (midnapore.in)",
+   "url": "https://midnapore.in/freedomfighters/matangini_hazra.html",
+   "unverified": true
+  },
+  {
+   "title": "Matangini Hazra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Matangini_Hazra",
+   "unverified": true
+  }
+ ]
+}

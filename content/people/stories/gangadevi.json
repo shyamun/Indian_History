@@ -1,0 +1,83 @@
+{
+ "id": "gangadevi",
+ "name": "Gangadevi",
+ "names": {
+  "hi": "गंगादेवी",
+  "kn": "ಗಂಗಾದೇವಿ",
+  "ta": "கங்காதேவி",
+  "te": "గంగాదేవి",
+  "ml": "ഗംഗാദേവി"
+ },
+ "tagline": "Vijayanagara queen and Sanskrit poet who told the story of her husband Kumara Kampana's march to Madurai",
+ "life": "14th century",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi",
+  "madurai",
+  "kanchipuram"
+ ],
+ "summary": "Gangadevi was a queen of Kumara Kampana, the son of Bukka I of Vijayanagara. She wrote the Madhuravijayam, 'The conquest of Madurai', a Sanskrit poem about her husband's campaigns in the Tamil country. It is one of the few works of her time written by a woman. Lost for centuries, it was found in a single palm-leaf manuscript in 1916, and historians now read it, with care, as a source on the early years of Vijayanagara.",
+ "story": [
+  {
+   "heading": "A poet at a young court",
+   "when": "14th century",
+   "text": [
+    "Almost everything we know about Gangadevi comes from her own poem. She was married to [[person:kumara-kampana|Kumara Kampana]], son of [[person:bukka-i|Bukka I]], in the first generations of the [[dynasty:vijayanagara|Vijayanagara]] kingdom. Her verse shows that she had been trained in the rules and traditions of Sanskrit court poetry. We do not know when she was born or died."
+   ]
+  },
+  {
+   "heading": "The conquest of Madurai",
+   "when": "1360s–1370s",
+   "text": [
+    "The Madhuravijayam is a mahakavya, a long poem in cantos. Nine cantos survive, with about five hundred verses, and some parts are lost. The early cantos tell of Bukka's rule and of Kampana's birth and youth. Then Kampana marches south and conquers Kanchipuram.",
+    "In the most famous part of the poem, a goddess comes to Kampana, describes how the land around Madurai is suffering and its temples stand closed, and urges him to set it free. The last cantos tell of the war against the Madurai Sultanate. In the poem Kampana kills the sultan in single combat and worship is restored in the temples, including Srirangam. Read [[event:founding-of-vijayanagara|the founding of Vijayanagara]]."
+   ]
+  },
+  {
+   "heading": "Found again",
+   "when": "1916",
+   "text": [
+    "The poem was almost forgotten. In 1916 a single manuscript of sixty-one palm leaves was found in a private library in Thiruvananthapuram, bound between two unrelated works, and it was soon printed.",
+    "Historians value it because it was written by a member of the royal family who lived through these events. But it is a poem written in praise of her husband, and it describes the sultans of Madurai only as enemies. Scholars read it alongside inscriptions, coins and the account of [[person:ibn-battuta|Ibn Battuta]], who visited Madurai in the 1340s. Literary historians have praised its clear, simple style."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her poem is one of the earliest accounts of Vijayanagara's rise, and it keeps alive the voice of a woman writer of fourteenth-century India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Madhuravijayam itself, known from a single manuscript found in 1916."
+  },
+  {
+   "label": "debated",
+   "text": "How far the poem's picture of the war and of Madurai under the sultans can be taken as history rather than praise."
+  }
+ ],
+ "related": [
+  "kumara-kampana",
+  "bukka-i",
+  "ibn-battuta"
+ ],
+ "sources": [
+  {
+   "title": "Madhura Vijayam (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Madhura_Vijayam",
+   "unverified": true
+  },
+  {
+   "title": "Gangadevi, Madhuravijayam (editions and translations)",
+   "url": "https://openlibrary.org/search?q=Madhuravijayam",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  }
+ ]
+}

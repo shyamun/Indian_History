@@ -1,0 +1,86 @@
+{
+ "id": "ranbir-singh",
+ "name": "Ranbir Singh",
+ "names": {
+  "hi": "रणबीर सिंह",
+  "kn": "ರಣಬೀರ್ ಸಿಂಗ್",
+  "ta": "ரண்பீர் சிங்",
+  "te": "రణబీర్ సింగ్",
+  "ml": "രൺബീർ സിങ്"
+ },
+ "tagline": "Second Dogra Maharaja of Jammu and Kashmir, who gave the state codes of law and a translation bureau and ruled through the famine of 1877–79",
+ "life": "1830–1885",
+ "regions": [
+  "himalaya",
+  "northwest"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Ranbir Singh was the son of [[person:gulab-singh|Gulab Singh]], the founder of the [[dynasty:dogras|Dogra]] state, and ruled Jammu and Kashmir from 1857 to 1885. He organised courts and departments, issued codes of law and set up a bureau that translated Sanskrit, Persian and Arabic books into Hindi and Dogri. His troops pushed the state's power into the mountains around Gilgit. His reign is also remembered for the famine of 1877–79, in which a large part of the people of the Kashmir valley died or fled.",
+ "story": [
+  {
+   "heading": "Heir to a new state",
+   "when": "1830–1857",
+   "text": [
+    "Records give his birth as August 1830; the trust that runs his family's temples says he was born at Ramgarh. He was the youngest son of Gulab Singh, who had risen at the Sikh court and in 1846 bought the Kashmir valley from the British under the [[event:treaty-of-amritsar|Treaty of Amritsar]]. His elder brothers died before their father, and Gulab Singh handed him the throne in 1856, a year before his own death on 30 June 1857.",
+    "That was the year of the great revolt in northern India. The state's troops helped the British at Delhi, and the friendship of the British remained the base of the family's rule."
+   ]
+  },
+  {
+   "heading": "Courts, codes and books",
+   "when": "1857–1885",
+   "text": [
+    "Ranbir Singh divided the government into civil, revenue and military departments and set up regular courts. Codes of civil, criminal and military law were issued in his name, among them a criminal code called the Ranbir Dand Vidhi. A later penal code of the state, the Ranbir Penal Code, also carried his name and stayed in force until 2019.",
+    "He was a patron of learning. A translation bureau, the Dar-ul-Tarjuma, employed pandits and maulvis to put Sanskrit, Persian and Arabic works into Hindi and Dogri, among them books on medicine and mathematics. He had the Dogri script made more regular, on the lines of Devanagari, and gave Dogri a place in his courts beside Persian. The Sanskrit manuscripts gathered in his time are kept in the library of the Raghunath temple in Jammu. He also gave money towards the founding of Punjab University at Lahore.",
+    "In the mountains, Dogra troops took Gilgit in 1860 and fought the small states around it. In 1877 he agreed to let the British post an officer at Gilgit to watch the passes, because they feared Russia's advance in Central Asia."
+   ]
+  },
+  {
+   "heading": "Famine",
+   "when": "1877–1885",
+   "text": [
+    "In 1877 unseasonal rain ruined the crops of the Kashmir valley, and famine lasted into 1879. Grain was largely in the hands of state officials and dealers, and British officers and later writers blamed them for hoarding and for slow relief. Estimates of the dead vary, but a large share of the valley's people died or left for Punjab. Afterwards the state began a cart road from Srinagar towards Rawalpindi and revised the land revenue.",
+    "The British had long wanted a Resident at his court, and he resisted. He died on 12 September 1885. Soon afterwards, under his son [[person:pratap-singh|Pratap Singh]], a British Resident was posted in Kashmir."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Jammu he is remembered as a builder of temples and a patron of Dogri and of learning; in the Kashmir valley, the famine of his reign is the darker memory."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Codes and Dogri books printed in his reign, the manuscripts in the Raghunath temple library, and the reports of British officers and travellers on Kashmir and the famine."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the famine's toll was due to the weather and how much to the state's officials and its grain policy. Jammu and the valley remember his reign differently."
+  }
+ ],
+ "related": [
+  "gulab-singh",
+  "pratap-singh",
+  "hari-singh"
+ ],
+ "sources": [
+  {
+   "title": "Ranbir Singh (Indianetzone)",
+   "url": "https://www.indianetzone.com/ranbir_singh"
+  },
+  {
+   "title": "Dogri language under Maharaja Ranbir Singh (Daily Excelsior)",
+   "url": "https://www.dailyexcelsior.com/news/archive/dogri-language-under-maharaja-ranbir-singh"
+  },
+  {
+   "title": "Maharaja Ranbir Singh Ji (J&K Dharmarth Trust)",
+   "url": "https://www.jkdharmarthtrust.org/ranbir-singh-ji.html",
+   "unverified": true
+  },
+  {
+   "title": "Walter R. Lawrence, The Valley of Kashmir (1895)",
+   "url": "https://openlibrary.org/search?q=The+Valley+of+Kashmir+Lawrence",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "tilokasundari",
+ "name": "Tilokasundari",
+ "names": {
+  "hi": "तिलोकसुंदरी",
+  "kn": "ತಿಲೋಕಸುಂದರಿ",
+  "ta": "திலோகசுந்தரி",
+  "te": "తిలోకసుందరి",
+  "ml": "തിലോകസുന്ദരി"
+ },
+ "tagline": "Princess from Kalinga who married Vijayabahu I of Sri Lanka and was the grandmother of Parakramabahu I",
+ "life": "11th century",
+ "regions": [
+  "lanka",
+  "east"
+ ],
+ "places": [
+  "polonnaruwa"
+ ],
+ "summary": "Tilokasundari was a princess from Kalinga, on India's east coast, who became a queen of [[person:vijayabahu-i|Vijayabahu I]] of Sri Lanka. She is known only from a few lines in the Sri Lankan chronicle, the Culavamsa. It names her children, among them the later king Vikramabahu I and Ratanavali, the mother of Parakramabahu I. Through her, a Kalinga royal line entered the Sinhala royal family.",
+ "story": [
+  {
+   "heading": "A queen from across the sea",
+   "when": "after c. 1070",
+   "text": [
+    "The Culavamsa says Vijayabahu brought Tilokasundari from Kalinga, describing her as a princess of the Kalinga royal family, and made her his queen. Kalinga, in today's Odisha and northern Andhra, had old ties with Sri Lanka by sea. The marriage fitted Vijayabahu's habit of building alliances across the water even while he fought the Cholas. He also had another queen, Lilavati.",
+    "The chronicle says Tilokasundari bore five daughters, Subhadda, Sumitta, Lokanatha, Ratanavali and Rupavati, and a son, Vikramabahu, who later ruled. Soothsayers, it says, foretold that only Ratanavali would bear a son. She married Manabharana, a son of Vijayabahu's sister Mitta, and her son became Parakramabahu I, the greatest king of the Polonnaruwa period. Read [[event:vijayabahu-ends-chola-rule-in-lanka|the story of Vijayabahu's reign]].",
+    "Nothing is recorded of her own words, deeds or death."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her family's link to the Sinhala throne was later used by princes of Kalinga descent to claim it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything known about her comes from a few verses of the Culavamsa, written by Buddhist monks long after her time. No inscription of hers is known."
+  },
+  {
+   "label": "debated",
+   "text": "Which Kalinga ruling family she came from is not clear from the chronicle."
+  }
+ ],
+ "related": [
+  "vijayabahu-i",
+  "kulottunga-i"
+ ],
+ "sources": [
+  {
+   "title": "H. W. Codrington, A Short History of Ceylon (1926), chapter 4",
+   "url": "https://lakdiva.org.lk/codrington/chap04.html"
+  },
+  {
+   "title": "Culavamsa, translated by Wilhelm Geiger (1929–30)",
+   "url": "https://archive.org/search?query=Culavamsa+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "Ratanavali, Dictionary of Pali Proper Names (G. P. Malalasekera)",
+   "url": "https://palikanon.com/english/pali_names/r/ratamavali.htm"
+  }
+ ]
+}

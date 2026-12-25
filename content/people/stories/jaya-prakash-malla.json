@@ -1,0 +1,83 @@
+{
+ "id": "jaya-prakash-malla",
+ "name": "Jaya Prakash Malla",
+ "names": {
+  "hi": "जय प्रकाश मल्ल",
+  "kn": "ಜಯ ಪ್ರಕಾಶ ಮಲ್ಲ",
+  "ta": "ஜெய பிரகாஷ் மல்லர்",
+  "te": "జయప్రకాశ మల్లుడు",
+  "ml": "ജയ പ്രകാശ് മല്ല"
+ },
+ "tagline": "Last Malla king of Kathmandu, the most stubborn opponent of Gorkha, who built the Kumari's house and died after the fall of Bhaktapur",
+ "life": "died 1769",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Jaya Prakash Malla was the last of [[dynasty:kings-of-nepal|the Malla kings]] of Kathmandu, one of three Newar kingdoms in the valley. He ruled from 1736, with a break of some years in the 1740s, and spent most of his reign trying to hold off Prithvi Narayan Shah of Gorkha while quarrelling with his own nobles and with the kings of Patan and Bhaktapur. He asked the East India Company for help in 1767, but its expedition failed. He lost Kathmandu in 1768 and died of wounds after the fall of Bhaktapur in 1769.",
+ "story": [
+  {
+   "heading": "A king against his court",
+   "when": "1736–1757",
+   "text": [
+    "He was the son of King Jagajjaya Malla and came to the throne in 1736. Accounts say the succession was disputed: some courtiers had favoured his younger brother Rajyaprakash, whom Jaya Prakash drove out and who was later adopted as heir by the king of Patan. Another brother was briefly set up as a rival king and defeated.",
+    "In 1744 [[person:prithvi-narayan-shah|Prithvi Narayan Shah]] of Gorkha took Nuwakot, a hill fort that guarded Kathmandu's road to Tibet. Jaya Prakash sent troops to retake it under a commander, Kashiram Thapa; they failed, and the king, suspecting treachery, had him killed. His nobles turned against him, and for a few years, until about 1750, he lost control of his throne. Later writers describe him as a determined fighter who trusted few of those around him."
+   ]
+  },
+  {
+   "heading": "The goddess and the blockade",
+   "when": "1757–1768",
+   "text": [
+    "In 1757 he built the Kumari Ghar in Kathmandu's Durbar Square, the house of the Kumari, the young girl worshipped as a living goddess. Tradition links him closely to her cult and says he began her chariot procession at the festival of Indra Jatra; some stories say he built the house to make amends for offending the goddess. These are traditions, not records. He also wrote plays on Hindu myths.",
+    "Meanwhile Gorkha closed the circle. Its forces held the passes, and trade from the plains and Tibet dried up. Kirtipur, a town of Patan, surrendered in 1767. Jaya Prakash asked the English East India Company for help, and in 1767 a small force under Captain George Kinloch marched from Bihar, but rain, malaria and Gorkha resistance turned it back near Sindhuli. The Company's records show that its main interest was the trade with Tibet that the blockade had stopped."
+   ]
+  },
+  {
+   "heading": "The fall",
+   "when": "1768–1769",
+   "text": [
+    "In late September 1768, during Indra Jatra, Gorkha troops entered Kathmandu and Jaya Prakash fled to Patan. A well-known tradition says Prithvi Narayan received that night the Kumari's blessing meant for Jaya Prakash. Patan fell weeks later, and Jaya Prakash and Tej Narsingh Malla of Patan fled to Bhaktapur, the kingdom of [[person:ranajit-malla|Ranajit Malla]]. Gorkha took Bhaktapur in November 1769. Jaya Prakash was badly wounded and died soon after; tradition says he was allowed to die at the riverside of Pashupatinath. Read [[event:gorkha-conquest-of-kathmandu|the Gorkha conquest of the valley]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the last defender of the Newar kingdoms of the valley, and the Kumari's house he built still stands, with her festival still at the heart of Kathmandu's year."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "East India Company records of the Kinloch expedition, the account of the Capuchin missionary Father Giuseppe, who was in the valley, and coins and inscriptions of the Malla kings."
+  },
+  {
+   "label": "tradition",
+   "text": "Nepali chronicles (vamshavali) written later, mostly from the Gorkha side, and the stories of the Kumari's blessing and curse."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his quarrels with his nobles or the sheer strength of Gorkha did more to lose the valley."
+  }
+ ],
+ "related": [
+  "prithvi-narayan-shah",
+  "ranajit-malla",
+  "father-giuseppe-of-rovato"
+ ],
+ "sources": [
+  {
+   "title": "Ludwig F. Stiller, The Rise of the House of Gorkha (1973)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+the+House+of+Gorkha",
+   "unverified": true
+  },
+  {
+   "title": "Kumari Ghar, Kathmandu (Sacred Destinations)",
+   "url": "https://www.sacred-destinations.com/nepal/kathmandu-kumari-ghar"
+  },
+  {
+   "title": "Jaya Prakash Malla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jaya_Prakash_Malla",
+   "unverified": true
+  }
+ ]
+}

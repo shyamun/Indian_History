@@ -1,0 +1,77 @@
+{
+ "id": "ali-kufi",
+ "name": "Ali Kufi",
+ "names": {
+  "hi": "अली कूफ़ी",
+  "kn": "ಅಲಿ ಕೂಫಿ",
+  "ta": "அலி கூஃபி",
+  "te": "అలీ కూఫీ",
+  "ml": "അലി കൂഫി"
+ },
+ "tagline": "Writer at Uch who composed the Persian Chachnama, the fullest account of the Arab conquest of Sindh, around 1216",
+ "life": "active c. 1216",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "multan",
+  "debal"
+ ],
+ "summary": "Ali Kufi wrote the Chachnama, a Persian history of Sindh and of its conquest by the Arabs in 711–712, at Uch near Multan around 1216. He said he had translated it from an older Arabic book. It is the fullest account of the conquest, but it was written about five centuries after the events. Almost all we know about him comes from what he says in his own book.",
+ "story": [
+  {
+   "heading": "A writer at Uch",
+   "when": "c. 1216",
+   "text": [
+    "In the early 13th century Uch, on the rivers south of Multan, was the seat of Nasiruddin Qabacha, a Turkish governor who ruled Sindh and Multan in his own right after the death of Muhammad of Ghor. In his preface Ali Kufi says that he came to Uch, and that during a visit to Aror and Bhakkar he found an old Arabic book on the conquest of Sindh kept by a family of judges descended from the Arab conquerors. He says he translated it into Persian and dedicated it to Qabacha's minister. A few years later, in 1228, Qabacha was defeated by [[person:iltutmish|Iltutmish]] of Delhi."
+   ]
+  },
+  {
+   "heading": "The book",
+   "when": "c. 1216",
+   "text": [
+    "The Chachnama, named after Chach, the father of King [[person:dahir|Dahir]], tells the history of Sindh before the Arabs and then the campaign of [[person:muhammad-bin-qasim|Muhammad bin Qasim]], with many speeches and letters. It describes [[event:arab-conquest-of-sindh|the conquest of Sindh]], the death of Dahir and the fall of Multan. It also tells stories not found in the earlier Arabic sources, such as how Dahir's daughters accused Muhammad bin Qasim at the caliph's court and he died sewn in a raw hide. Historians usually treat that tale as legend.",
+    "Scholars disagree about what kind of book it is. Some read it as a translation that preserves older Arabic material. Others, such as Manan Ahmed Asif, read it mainly as a 13th-century work about kingship and politics, written for the court at Uch."
+   ]
+  }
+ ],
+ "legacy": [
+  "His book shaped almost every later telling of the conquest of Sindh: as the arrival of Islam, as a heroic conquest, or as an invasion resisted by Dahir. All of these versions draw on it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Chachnama itself, whose preface gives his name, his life at Uch and how he says he came to write it. No other source tells us about him."
+  },
+  {
+   "label": "tradition",
+   "text": "His claim that he translated an older Arabic book cannot be checked, because no such book survives."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the Chachnama is old history and how much is his own composition."
+  }
+ ],
+ "related": [
+  "muhammad-bin-qasim",
+  "dahir",
+  "al-hajjaj-ibn-yusuf"
+ ],
+ "sources": [
+  {
+   "title": "Manan Ahmed Asif, A Book of Conquest: The Chachnama and Muslim Origins in South Asia (Harvard University Press, 2016)",
+   "url": "https://openlibrary.org/search?q=A+Book+of+Conquest+Chachnama",
+   "unverified": true
+  },
+  {
+   "title": "The Chachnamah, an Ancient History of Sind, translated by Mirza Kalichbeg Fredunbeg (1900)",
+   "url": "https://openlibrary.org/search?q=Chachnamah+Ancient+History+of+Sind",
+   "unverified": true
+  },
+  {
+   "title": "Chach Nama (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chach_Nama",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "rajaditya",
+ "name": "Rajaditya",
+ "names": {
+  "hi": "राजादित्य",
+  "kn": "ರಾಜಾದಿತ್ಯ",
+  "ta": "இராஜாதித்தன்",
+  "te": "రాజాదిత్యుడు",
+  "ml": "രാജാദിത്യൻ"
+ },
+ "tagline": "Eldest son of Parantaka I and commander of the Chola army, killed on his elephant at Takkolam",
+ "life": "died 949",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "kanchipuram",
+  "thanjavur"
+ ],
+ "summary": "Rajaditya was the eldest son of the Chola king Parantaka I and the heir to the throne. For several years he guarded the northern border of the Chola kingdom with a large army. In 949 he led it against the Rashtrakutas and their Ganga allies at Takkolam and was killed on the back of his war elephant. Chola records honour him as 'the lord who died on the elephant'.",
+ "story": [
+  {
+   "heading": "Guarding the north",
+   "when": "before 949",
+   "text": [
+    "His father [[person:parantaka-i|Parantaka I]] expected an attack from the Deccan, where the Rashtrakuta king [[person:krishna-iii|Krishna III]] was restoring his family's power. Chola inscriptions show Rajaditya living for several years in Tirumunaippadi, the land between the Pennai and Palar rivers, with his troops and elephants."
+   ]
+  },
+  {
+   "heading": "Death at Takkolam",
+   "when": "949",
+   "text": [
+    "In 949 the Rashtrakuta army and the Ganga troops of [[person:butuga-ii|Butuga II]] met the Cholas at [[event:battle-of-takkolam|Takkolam]], in the Palar valley north of Kanchipuram. The Atakur inscription in Karnataka, written for the winners, says that Butuga killed Rajaditya while the prince sat on his elephant, and so won the battle for Krishna. With their commander dead, the Chola army broke.",
+    "Chola records agree that he died on the elephant's back. Later inscriptions call him yanai mel tunjina devar, 'the lord who died on the elephant', as a title of honour. The larger Leiden plates of Rajaraja I, written about sixty years later, describe him as a hero who shook Krishna with his army before he was pierced by arrows and rose to heaven. His death passed the succession to his younger brothers."
+   ]
+  }
+ ],
+ "legacy": [
+  "His death ended the first great Chola expansion, and it changed the succession: the throne went to his brothers and their sons, and in time to Rajaraja I."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Chola inscriptions from the northern borderland and those that give him his title, and the Atakur inscription of 949–950. They say little about him apart from his command and his death."
+  },
+  {
+   "label": "tradition",
+   "text": "The heroic picture of his last fight in the Leiden plates, written by his family's later court."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly how he was killed. Accounts differ, and the winners' and the Cholas' records each tell it their own way."
+  }
+ ],
+ "related": [
+  "parantaka-i",
+  "butuga-ii",
+  "krishna-iii"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "Atakur inscription of Krishna III and Butuga II, A.D. 949–50, Epigraphia Indica, vol. 6",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_06/032560/69",
+   "unverified": true
+  },
+  {
+   "title": "Battle of Takkolam (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Takkolam",
+   "unverified": true
+  }
+ ]
+}

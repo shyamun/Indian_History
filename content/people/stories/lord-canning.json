@@ -1,0 +1,83 @@
+{
+ "id": "lord-canning",
+ "name": "Lord Canning",
+ "names": {
+  "hi": "लॉर्ड कैनिंग",
+  "kn": "ಲಾರ್ಡ್ ಕ್ಯಾನಿಂಗ್",
+  "ta": "கேனிங் பிரபு",
+  "te": "లార్డ్ కానింగ్",
+  "ml": "കാനിങ് പ്രഭു"
+ },
+ "tagline": "Governor-General during the revolt of 1857 and the first Viceroy, who read Queen Victoria's proclamation at Allahabad",
+ "life": "1812–1862",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "calcutta",
+  "prayagraj"
+ ],
+ "summary": "Charles Canning, son of a British prime minister, came to Calcutta in 1856 as the East India Company's Governor-General. A year later he faced the great revolt of 1857, which his government put down with great force. When the Crown took over in 1858 he became the first Viceroy. British critics called him 'Clemency Canning' for restraining revenge; Indian historians also remember the hangings, the burned villages and the confiscations that came with victory.",
+ "story": [
+  {
+   "heading": "A Company governor",
+   "when": "1812–1857",
+   "text": [
+    "He was born in London on 14 December 1812, the son of George Canning, who was briefly prime minister of Britain. He studied at Eton and Oxford, sat in Parliament and held minor offices. In 1856 he took over in Calcutta from [[person:lord-dalhousie|Lord Dalhousie]], who had just annexed Awadh.",
+    "His first year brought laws that outlasted him. In July 1856 his government passed the Hindu Widows' Remarriage Act, which [[person:ishwar-chandra-vidyasagar|Ishwar Chandra Vidyasagar]] had campaigned for. In 1857 universities were founded at Calcutta, Bombay and Madras."
+   ]
+  },
+  {
+   "heading": "The revolt",
+   "when": "1857–1858",
+   "text": [
+    "In May 1857 sepoys rose at Meerut and marched to Delhi, and [[event:revolt-of-1857|the revolt]] spread across the Ganga plain. Canning called for troops from Britain and diverted soldiers who were on their way to China. The fighting was brutal on both sides. British forces retook Delhi and Lucknow, and many rebels and villagers were hanged or shot, often without trial.",
+    "Canning tried to stop indiscriminate punishment, and British newspapers in Calcutta and London mocked him as 'Clemency Canning'. But in March 1858 he declared most land in Awadh confiscated. His superior in London, [[person:lord-ellenborough|Lord Ellenborough]], condemned the order as too harsh, and in the end Canning gave estates back to taluqdars who submitted. These great landholders became the government's firmest allies in the province."
+   ]
+  },
+  {
+   "heading": "The first Viceroy",
+   "when": "1858–1862",
+   "text": [
+    "In 1858 Parliament ended the Company's rule, and Canning became the first Viceroy. On 1 November 1858 he read [[event:crown-rule-begins|Queen Victoria's proclamation]] at Allahabad, promising religious freedom and pardon for most rebels. He gave many princes written assurances that they could adopt heirs, which ended the fear of annexation.",
+    "His government also enacted the Indian Penal Code in 1860 and introduced an income tax to pay for the war. Under the Indian Councils Act of 1861 he named three Indians, among them the Maharaja of Patiala, to his legislative council. His wife Charlotte died in Calcutta in November 1861. He left India in March 1862 and died in London on 17 June that year."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned a trading company's empire into a state of the Crown and made the princes and great landholders its allies. Whether his rule was merciful or harsh depends on whether it is measured against the calls for revenge in Britain or against what Indians suffered."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His official minutes and letters, the proclamation of 1858, the Acts passed by his council, parliamentary debates and the newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "How much his 'clemency' really restrained the punishments of 1857–1858, and whether the settlement with the princes and taluqdars helped India or only British rule."
+  }
+ ],
+ "related": [
+  "lord-dalhousie",
+  "queen-victoria",
+  "bahadur-shah-zafar"
+ ],
+ "sources": [
+  {
+   "title": "Canning, Lord (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Canning,_Lord",
+   "unverified": true
+  },
+  {
+   "title": "Charles Canning, 1st Earl Canning (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Charles_Canning,_1st_Earl_Canning",
+   "unverified": true
+  },
+  {
+   "title": "Thomas R. Metcalf, The Aftermath of Revolt: India, 1857–1870 (Princeton, 1964)",
+   "url": "https://openlibrary.org/search?q=The+Aftermath+of+Revolt+Metcalf",
+   "unverified": true
+  }
+ ]
+}

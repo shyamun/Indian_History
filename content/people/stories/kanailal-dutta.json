@@ -1,0 +1,79 @@
+{
+ "id": "kanailal-dutta",
+ "name": "Kanailal Dutta",
+ "names": {
+  "hi": "कनाईलाल दत्त",
+  "kn": "ಕನಾಯ್‌ಲಾಲ್ ದತ್ತ",
+  "ta": "கனைலால் தத்தா",
+  "te": "కనాయిలాల్ దత్తా",
+  "ml": "കനായിലാൽ ദത്ത്"
+ },
+ "tagline": "Young revolutionary of Chandannagar who shot an informer inside Alipore jail in 1908 and was hanged at twenty",
+ "life": "1888–1908",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta"
+ ],
+ "summary": "Kanailal Dutta grew up in the French town of Chandannagar near Calcutta and joined the Jugantar group of revolutionaries. Arrested after the Muzaffarpur bombing in 1908, he was held in Alipore jail with Aurobindo Ghose and others. When a fellow prisoner turned informer, Kanailal and Satyendranath Bose shot him dead inside the jail. Kanailal refused to appeal and was hanged on 10 November 1908.",
+ "story": [
+  {
+   "heading": "Chandannagar",
+   "when": "1888–1908",
+   "text": [
+    "He was born on 30 August 1888 at Chandannagar (Chandernagore), a small French settlement on the Hooghly river. His father worked as an accountant in Bombay, and Kanailal went to school there before coming back to study at Chandannagar and at Hooghly Mohsin College. During the agitation against [[event:partition-of-bengal-and-swadeshi|the partition of Bengal]], a teacher, Charu Chandra Roy, drew him into the revolutionary movement. In 1908 he moved to Calcutta and joined Jugantar, the group of [[person:barindra-kumar-ghose|Barindra Kumar Ghose]]."
+   ]
+  },
+  {
+   "heading": "Alipore jail",
+   "when": "1908",
+   "text": [
+    "On 30 April 1908 [[person:khudiram-bose|Khudiram Bose]] and Prafulla Chaki threw a bomb at Muzaffarpur. Two days later the police raided the group's garden house at Maniktala and arrested Kanailal with more than thirty others, among them Barindra and his brother [[person:aurobindo-ghose|Aurobindo Ghose]]. They were tried together in what became the Alipore bomb case.",
+    "One of the accused, Narendranath Goswami, agreed to give evidence for the government. Friends outside smuggled two revolvers into the jail. On 31 August 1908, in the jail hospital, Kanailal and Satyendranath Bose opened fire on Goswami. He ran, and, according to the record of the case, Kanailal's shot killed him."
+   ]
+  },
+  {
+   "heading": "The gallows",
+   "when": "1908",
+   "text": [
+    "On 21 October 1908 the High Court sentenced both men to death. Kanailal offered no defence and refused to appeal. He was hanged in Alipore jail early on 10 November 1908, aged twenty, and Satyendranath was hanged later that month. Kanailal's body was handed to his family, and a huge crowd followed it with flowers and cries of 'Jai Kanai' to the burning ghat at Kalighat.",
+    "Historians note that because Goswami died before he could be cross-examined, his evidence could not be used. Aurobindo was acquitted in May 1909."
+   ]
+  }
+ ],
+ "legacy": [
+  "Bengal remembers him as a martyr of the swadeshi years. When Motilal Roy published a Bengali booklet about him in French Chandannagar in 1923, the British banned it from their territory."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records of the Alipore case and of the trial for Goswami's killing, police reports, and newspaper accounts of the funeral."
+  },
+  {
+   "label": "tradition",
+   "text": "Memoirs by fellow revolutionaries and later Bengali writings add details of his calm last days that cannot all be checked."
+  }
+ ],
+ "related": [
+  "barindra-kumar-ghose",
+  "aurobindo-ghose",
+  "khudiram-bose"
+ ],
+ "sources": [
+  {
+   "title": "Kanailal Dutta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kanailal_Dutta"
+  },
+  {
+   "title": "Alipore bomb case (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alipore_bomb_case",
+   "unverified": true
+  },
+  {
+   "title": "Peter Heehs, The Bomb in Bengal: The Rise of Revolutionary Terrorism in India, 1900–1910 (Oxford University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=Heehs+The+Bomb+in+Bengal",
+   "unverified": true
+  }
+ ]
+}

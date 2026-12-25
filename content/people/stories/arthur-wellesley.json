@@ -1,0 +1,83 @@
+{
+ "id": "arthur-wellesley",
+ "name": "Arthur Wellesley",
+ "names": {
+  "hi": "आर्थर वेलेज़्ली",
+  "kn": "ಆರ್ಥರ್ ವೆಲ್ಲೆಸ್ಲಿ",
+  "ta": "ஆர்தர் வெல்லெஸ்லி",
+  "te": "ఆర్థర్ వెల్లెస్లీ",
+  "ml": "ആർതർ വെല്ലസ്ലി"
+ },
+ "tagline": "British army officer who fought Tipu Sultan and the Marathas for the East India Company, won at Assaye in 1803 and later became the Duke of Wellington",
+ "life": "1769–1852",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "srirangapatna",
+  "pune",
+  "madras"
+ ],
+ "summary": "Arthur Wellesley came to India in 1797 as a young colonel and spent eight years there, while his elder brother Richard was Governor-General. He commanded the Nizam's troops in the war of 1799 against Tipu Sultan and then governed Srirangapatna. In 1803 he defeated the armies of the Shindes and the Bhonsles at Assaye, one of the hardest battles the Company ever fought. He later won fame in Europe as the Duke of Wellington, the victor of Waterloo.",
+ "story": [
+  {
+   "heading": "Mysore",
+   "when": "1797–1802",
+   "text": [
+    "He was born in Ireland in 1769, a younger son of an Anglo-Irish noble family, and reached Calcutta with his regiment, the 33rd Foot, in 1797. The next year his brother [[person:richard-wellesley|Richard Wellesley]] arrived as Governor-General, determined to make the [[dynasty:east-india-company|Company]] supreme.",
+    "In the war of 1799 against [[person:tipu-sultan|Tipu Sultan]], General George Harris put Arthur in command of the large contingent sent by the Nizam of Hyderabad. During the siege a night attack he led on a grove outside the walls failed. After the [[event:fall-of-srirangapatna|storming of Srirangapatna]] on 4 May, he took charge of the plundered city, and some looters were hanged to restore order.",
+    "He stayed on to command in Mysore. In 1800 his forces hunted down and killed Dhondia Wagh, a former officer of Tipu who had gathered a large following."
+   ]
+  },
+  {
+   "heading": "Assaye",
+   "when": "1803–1805",
+   "text": [
+    "In 1802 the Peshwa [[person:baji-rao-ii|Baji Rao II]] accepted Company protection by the treaty of Bassein. In the spring of 1803 Arthur Wellesley marched to Pune and brought him back to his capital. The Maratha chiefs Daulat Rao Shinde (Scindia) and Raghuji Bhonsle of Nagpur saw the treaty as a surrender and went to war.",
+    "On 23 September 1803, near the village of Assaye on the Kaitna river, Wellesley attacked their much larger army with about 6,000 men engaged. Shinde's infantry, trained by European officers, and his artillery fought hard, and close to 1,600 of Wellesley's men were killed or wounded. In the end the Maratha army was driven from the field. Years later he called it \"the bloodiest for the numbers that I ever saw\".",
+    "He beat the Bhonsle army again at Argaon in November and stormed the hill fort of Gawilgarh in December. By the end of 1803 both chiefs had made peace and given up large lands. He left India in 1805."
+   ]
+  },
+  {
+   "heading": "After India",
+   "when": "1805–1852",
+   "text": [
+    "In Europe he led British armies against Napoleon in Spain and Portugal and won at Waterloo in 1815. He was made Duke of Wellington and was later prime minister of Britain. He died in 1852. Asked late in life about his best fighting, he is reported to have answered simply: \"Assaye.\""
+   ]
+  }
+ ],
+ "legacy": [
+  "His campaigns helped break the power of Mysore and of the Maratha chiefs in the Deccan and made the Company the leading power in the peninsula."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own despatches and letters, which were published in many volumes, Company records and treaties, and regimental histories. Maratha and Mysore records survive in far smaller numbers, so the story is told mostly from the British side."
+  },
+  {
+   "label": "debated",
+   "text": "Historians differ on how far Assaye was won by British skill and how far by divisions in the Maratha camp, including the desertion of some of Shinde's European officers before the war."
+  }
+ ],
+ "related": [
+  "richard-wellesley",
+  "tipu-sultan",
+  "baji-rao-ii"
+ ],
+ "sources": [
+  {
+   "title": "\"The Battle of Assaye\" (History Today)",
+   "url": "https://www.historytoday.com/archive/months-past/battle-assaye"
+  },
+  {
+   "title": "\"Indian campaign\" (Wellington archive, King's College London collections)",
+   "url": "https://kingscollections.org/exhibitions/archives/wellington/military/indian-campaign"
+  },
+  {
+   "title": "Arthur Wellesley, 1st Duke of Wellington (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+   "unverified": true
+  }
+ ]
+}

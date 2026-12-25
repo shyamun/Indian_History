@@ -1,0 +1,74 @@
+{
+ "id": "sir-thomas-smythe",
+ "name": "Sir Thomas Smythe",
+ "names": {
+  "hi": "सर थॉमस स्मिथ",
+  "kn": "ಸರ್ ಥಾಮಸ್ ಸ್ಮೈತ್",
+  "ta": "சர் தாமஸ் ஸ்மித்",
+  "te": "సర్ థామస్ స్మైత్",
+  "ml": "സർ തോമസ് സ്മിത്ത്"
+ },
+ "tagline": "London merchant who was the first governor of the East India Company and led it for most of its first twenty years",
+ "life": "c. 1558–1625",
+ "regions": [
+  "west",
+  "seasia"
+ ],
+ "places": [
+  "surat"
+ ],
+ "summary": "Sir Thomas Smythe was a rich London merchant who backed many of England's early overseas ventures. He was named first governor of the East India Company in its charter of 1600 and, with one short break, ran it from 1603 to 1621. In those years its ships went mainly to Southeast Asia, and its first trading post in India was set up at Surat. He never went to India himself.",
+ "story": [
+  {
+   "heading": "A merchant of London",
+   "when": "c. 1558–1603",
+   "text": [
+    "He was born about 1558, a son of Thomas Smythe, a customs collector for the crown known as 'Customer' Smythe. He became a member of the Haberdashers' and Skinners' companies of London, an alderman of the city, and in 1600 its sheriff.",
+    "When London merchants formed the East India Company in 1600, the charter of [[person:elizabeth-i|Elizabeth I]] named him its first governor. He held the post only a few months. Early in 1601 he was questioned about his links to the Earl of Essex, who had led a failed rising, and he was held in the Tower of London until the queen died in 1603."
+   ]
+  },
+  {
+   "heading": "Governor of the Company",
+   "when": "1603–1625",
+   "text": [
+    "James I knighted him in 1603, and he was elected governor of the Company again, a post he held, apart from a break in 1606–07, until 1621. He was also involved in the Russia trade, went to Russia as a special envoy in 1604, and from 1609 was treasurer of the Virginia Company, which founded England's first lasting colony in America. He backed voyages to find a passage to Asia round the north of America, and Smith Sound in the Arctic is named after him.",
+    "Under his governorship the Company's fleets traded mostly for pepper and spices in Sumatra, Java and the spice islands, where they met strong competition from the Dutch. In 1608 [[person:william-hawkins|William Hawkins]] brought the Hector to Surat, and in 1613 the Company won the right to keep a trading house there. From 1615 it paid part of the costs of [[person:sir-thomas-roe|Sir Thomas Roe]]'s embassy to the court of Jahangir. Read [[event:east-india-company-chartered|the story of the Company's first years]].",
+    "In 1620 he was charged with enriching himself at the Virginia Company's expense and resigned as its treasurer, and in July 1621 his long term as governor of the East India Company ended. He died in Kent in September 1625."
+   ]
+  }
+ ],
+ "legacy": [
+  "He steered the East India Company through its first two decades, when it was a small trading body that went to Asia mainly for spices and was only beginning to trade in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The charter of 1600, the minutes of the Company's court in London and its letters, now in the British Library, and English state papers on his other ventures."
+  },
+  {
+   "label": "debated",
+   "text": "How far the charges of self-enrichment made against him in the Virginia Company were fair; the inquiry was still going on when he died."
+  }
+ ],
+ "related": [
+  "elizabeth-i",
+  "william-hawkins",
+  "sir-thomas-roe"
+ ],
+ "sources": [
+  {
+   "title": "Thomas Smythe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Smythe"
+  },
+  {
+   "title": "John Keay, The Honourable Company (1991)",
+   "url": "https://openlibrary.org/search?q=The+Honourable+Company+Keay",
+   "unverified": true
+  },
+  {
+   "title": "East India Company (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/East-India-Company",
+   "unverified": true
+  }
+ ]
+}

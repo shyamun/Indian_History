@@ -1,0 +1,86 @@
+{
+ "id": "vijayabahu-i",
+ "name": "Vijayabahu I",
+ "names": {
+  "hi": "विजयबाहु प्रथम",
+  "kn": "ಒಂದನೇ ವಿಜಯಬಾಹು",
+  "ta": "முதலாம் விஜயபாகு",
+  "te": "మొదటి విజయబాహు",
+  "ml": "വിജയബാഹു ഒന്നാമൻ"
+ },
+ "tagline": "Prince of Ruhuna who drove the Cholas out of Sri Lanka and made Polonnaruwa its capital",
+ "life": "c. 1039–1110",
+ "regions": [
+  "lanka",
+  "south"
+ ],
+ "places": [
+  "polonnaruwa",
+  "anuradhapura"
+ ],
+ "summary": "Vijayabahu I, born Kitti, was a Sinhala prince of Ruhuna who fought the Cholas for about fifteen years. Around 1070, when the Chola court was in crisis, he took Polonnaruwa and ended nearly eighty years of Chola rule in the north of the island. He reunited Sri Lanka, made Polonnaruwa his capital, and restored the Buddhist order of monks with help from Burma. He ruled for about fifty-five years.",
+ "story": [
+  {
+   "heading": "A prince of Ruhuna",
+   "when": "c. 1039–1066",
+   "text": [
+    "Kitti was born around 1039 into a noble family of Ruhuna, the hilly south-east of the island, which was still free of Chola rule. The Culavamsa says he left home as a youth, defeated rival chiefs and, while still in his teens, became master of Ruhuna with the name Vijayabahu.",
+    "He then turned on the Chola province in the north. The Chola king [[person:virarajendra|Virarajendra]] sent an army against him, and both Chola inscriptions and the chronicle record a serious Sinhala defeat. An attack on Polonnaruwa around 1066 failed. Vijayabahu also sought friends abroad: he sent envoys to [[person:anawrahta|Anawrahta]], king of Pagan in Burma, and to the Western Chalukyas of the Deccan, the Cholas' enemies."
+   ]
+  },
+  {
+   "heading": "The taking of Polonnaruwa",
+   "when": "c. 1070",
+   "text": [
+    "In 1070 Virarajendra died, his successor was killed, and [[person:kulottunga-i|Kulottunga I]] took the Chola throne. Vijayabahu used the confusion. His armies took Anuradhapura and, after a siege of some weeks, Polonnaruwa. Read [[event:vijayabahu-ends-chola-rule-in-lanka|the story of how Chola rule ended]].",
+    "He was consecrated king a few years later, around 1072–73, but chose Polonnaruwa rather than old Anuradhapura as his capital."
+   ]
+  },
+  {
+   "heading": "King of all Lanka",
+   "when": "c. 1073–1110",
+   "text": [
+    "The chronicle says he brought senior monks from Burma to restore ordination, which had lapsed, and housed the Tooth Relic at Polonnaruwa. He also repaired reservoirs and gave land to monasteries.",
+    "Peace with South India did not come at once. Around 1084–85 his South Indian mercenaries, the Velaikkaras, refused to march against the Cholas and burned his palace; he put the revolt down. He married Tilokasundari, a princess from Kalinga, as well as another queen, and married his sister Mitta to a Pandya prince. Their grandson was Parakramabahu I. Vijayabahu died around 1110, and the island soon split again among rival princes."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Sri Lanka he is remembered as the king who freed the island from Chola rule and restored Buddhism; historians also stress the marriages, soldiers and trade that kept tying his kingdom to India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Culavamsa, a chronicle compiled by Buddhist monks long after his time, gives the only detailed account of his life and praises him."
+  },
+  {
+   "label": "evidence",
+   "text": "Chola inscriptions of Virarajendra and Kulottunga I, the Velaikkara inscription at Polonnaruwa, and the ruins of the city."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of the fall of Polonnaruwa and of his consecration, which depend on how the chronicle's reign lengths are counted."
+  }
+ ],
+ "related": [
+  "virarajendra",
+  "kulottunga-i",
+  "tilokasundari"
+ ],
+ "sources": [
+  {
+   "title": "H. W. Codrington, A Short History of Ceylon (1926), chapter 4",
+   "url": "https://lakdiva.org.lk/codrington/chap04.html"
+  },
+  {
+   "title": "Culavamsa, translated by Wilhelm Geiger (1929–30)",
+   "url": "https://archive.org/search?query=Culavamsa+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Hurst, 1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  }
+ ]
+}

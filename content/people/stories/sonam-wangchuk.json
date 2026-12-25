@@ -1,0 +1,84 @@
+{
+ "id": "sonam-wangchuk",
+ "name": "Sonam Wangchuk",
+ "names": {
+  "hi": "सोनम वांगचुक",
+  "kn": "ಸೋನಮ್ ವಾಂಗ್‌ಚುಕ್",
+  "ta": "சோனம் வாங்சுக்",
+  "te": "సోనమ్ వాంగ్‌చుక్",
+  "ml": "സോനം വാങ്ചുക്"
+ },
+ "tagline": "Ladakhi engineer and school reformer, inventor of the ice stupa, who became the leading voice of Ladakh's demand for statehood",
+ "life": "born 1966",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "leh",
+  "srinagar",
+  "delhi"
+ ],
+ "summary": "Sonam Wangchuk is an engineer from Ladakh who spent thirty years reforming its schools and inventing ways to live with its cold and its shrinking glaciers. In 2019 he welcomed Ladakh's separation from Jammu and Kashmir. Within a few years he was fasting and marching for statehood and for the protections of the Sixth Schedule. After deadly violence in Leh in September 2025 he was jailed for nearly six months under the National Security Act, and was freed in March 2026.",
+ "story": [
+  {
+   "heading": "Schools and glaciers",
+   "when": "1966–2018",
+   "text": [
+    "He was born in 1966 at Uleytokpo, a village about seventy kilometres from Leh, and was taught at home by his mother until he was nine. He went to school in Delhi and studied mechanical engineering at the engineering college in Srinagar, graduating in 1987.",
+    "In 1988 he and other young Ladakhis founded SECMOL, a students' movement that set out to change Ladakh's schools. He later became known for the ice stupa, a cone of frozen water that stores winter melt for spring farming, and for solar-heated tents for soldiers on the frontier. In 2018 he received the Ramon Magsaysay Award. A character in the Hindi film 3 Idiots (2009) is often said to have been inspired by him, though he has said he was not its model."
+   ]
+  },
+  {
+   "heading": "From thanks to protest",
+   "when": "2019–2025",
+   "text": [
+    "When the government ended Jammu and Kashmir's special status in [[event:article-370|August 2019]] and made Ladakh a union territory, he publicly thanked the prime minister for fulfilling Ladakh's old dream. But the new territory had no assembly and was run by officials. He soon said that Ladakh had been left with no forum of democracy, and joined Buddhist and Muslim groups from Leh and Kargil in asking for statehood and for the Sixth Schedule, which lets tribal areas govern their own land. After the [[event:galwan-clash|clash with China]] in 2020 he urged Indians to boycott Chinese goods.",
+    "In March 2024 he fasted for twenty-one days in the cold. In September 2024 he set out with about 150 supporters to walk from Leh to Delhi; police detained them at the Singhu border on 30 September and released them two days later."
+   ]
+  },
+  {
+   "heading": "Leh, jail and talks",
+   "when": "2025–2026",
+   "text": [
+    "In September 2025 he was again on hunger strike in Leh. On 24 September a crowd of young protesters set fire to the BJP office, and four people were killed when security forces opened fire. Two days later he was arrested under the National Security Act, which allows detention without trial for up to a year, and taken to a jail in Jodhpur. The authorities blamed his speeches for the violence and accused him of seeking to overthrow the government; the licences his organisations needed to receive foreign donations were cancelled. His wife, Gitanjali Angmo, challenged the detention in the Supreme Court and called it an attempt to silence him.",
+    "On 14 March 2026 the home ministry revoked the order and he was freed. In May he joined talks in Delhi for the first time as a delegate of the Leh Apex Body; the Ladakh groups said afterwards that they had reached an understanding on an elected legislature, but the government did not confirm it. In September 2026 he called a later round unproductive and announced a new march. A settlement had not been reached in the autumn of 2026."
+   ]
+  }
+ ],
+ "legacy": [
+  "His schools and ice stupas made him a model for mountain communities, and his fasts made Ladakh's demand for a voice of its own a national issue."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government orders, his own speeches and videos, statements of the Ladakh groups, and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he bore any responsibility for the violence in Leh in 2025. The authorities said his speeches incited it; he and his supporters deny it, and no court has ruled on the charge."
+  }
+ ],
+ "related": [
+  "amit-shah",
+  "omar-abdullah",
+  "narendra-modi"
+ ],
+ "sources": [
+  {
+   "title": "How Ladakh protest leader Sonam Wangchuk went from Indian hero to 'traitor' (Al Jazeera, 7 October 2025)",
+   "url": "https://www.aljazeera.com/news/2025/10/7/how-ladakh-protest-leader-sonam-wangchuk-went-from-indian-hero-to-traitor"
+  },
+  {
+   "title": "India releases Ladakh activist Sonam Wangchuk after six months in jail (Al Jazeera, 14 March 2026)",
+   "url": "https://aljazeera.com/news/2026/3/14/india-releases-ladakh-activist-sonam-wangchuk-after-six-months-in-jail"
+  },
+  {
+   "title": "Ladakh groups say in-principle deal reached with govt (The Wire, 23 May 2026)",
+   "url": "https://m.thewire.in/article/government/ladakh-groups-say-in-principle-deal-reached-with-govt-elected-legislature-cm-and-path-to-statehood"
+  },
+  {
+   "title": "No draft, no assurance: Sonam Wangchuk sets Sept 19 deadline for fresh Ladakh protest (Business Today, 13 September 2026)",
+   "url": "https://www.businesstoday.in/india/story/no-draft-no-assurance-sonam-wangchuk-sets-sept-19-deadline-for-fresh-ladakh-protest-555250-2026-09-13"
+  }
+ ]
+}

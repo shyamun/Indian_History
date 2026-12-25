@@ -1,0 +1,83 @@
+{
+ "id": "k-kelappan",
+ "name": "K. Kelappan",
+ "names": {
+  "hi": "के. केलप्पन",
+  "kn": "ಕೆ. ಕೇಳಪ್ಪನ್",
+  "ta": "கே. கேளப்பன்",
+  "te": "కె. కేళప్పన్",
+  "ml": "കെ. കേളപ്പൻ"
+ },
+ "tagline": "Teacher from Malabar who led the salt march to Payyanur and the Guruvayur temple-entry satyagraha, called 'Kerala Gandhi'",
+ "life": "1889–1971",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "payyanur",
+  "guruvayur",
+  "calicut"
+ ],
+ "summary": "K. Kelappan was a schoolteacher from north Malabar who became the leading Gandhian of Kerala. He was a founder of the Nair Service Society, a leader of the Vaikom satyagraha, and in 1930 led the salt march from Calicut to Payyanur. His fast at Guruvayur in 1932, for the right of all castes to enter the temple, made him known across India as 'Kerala Gandhi'.",
+ "story": [
+  {
+   "heading": "Teacher and reformer",
+   "when": "1889–1929",
+   "text": [
+    "Koyapalli Kelappan was born on 24 August 1889 at Muchukunnu, near Koyilandy in the Calicut district of Malabar, then part of the Madras Presidency. He studied at Calicut and Madras, graduated from the University of Madras and became a teacher. In 1914 he was one of the founders of the Nair Service Society, the reform body of the Nair community started by [[person:mannathu-padmanabhan|Mannathu Padmanabhan]], and its first president.",
+    "He joined the Congress during the non-cooperation movement and helped start the Malayalam newspaper Mathrubhumi, which he later edited for a time. In 1924 he was one of the leaders, with [[person:t-k-madhavan|T. K. Madhavan]], of the Vaikom satyagraha, the long protest for the right of lower castes to use the roads around the Vaikom temple."
+   ]
+  },
+  {
+   "heading": "Payyanur and Guruvayur",
+   "when": "1930–1932",
+   "text": [
+    "During the [[event:salt-march|salt satyagraha]] of 1930 he led a band of volunteers on foot from Calicut to Payyanur on the Malabar coast, where they made salt in defiance of the law. He was arrested, as he would be several more times.",
+    "In November 1931 he began a satyagraha to open the Guruvayur temple to all Hindus, whatever their caste. Volunteers, among them the young [[person:a-k-gopalan|A. K. Gopalan]], stood at the gates and were beaten. In September 1932 Kelappan began a fast unto death. [[person:mahatma-gandhi|Gandhi]] asked him to stop, and he ended the fast in early October. The temple was not opened to all castes until 1947, under a new law of the Madras government."
+   ]
+  },
+  {
+   "heading": "After independence",
+   "when": "1947–1971",
+   "text": [
+    "He was president of the Kerala Pradesh Congress Committee, but he left the Congress soon after independence. In 1952 he won the Ponnani seat in the first Lok Sabha for the Kisan Mazdoor Praja Party. After one term he left party politics and worked in the Sarvodaya and Bhoodan movements of Vinoba Bhave in Kerala, and he campaigned for a united Kerala state for Malayalam speakers.",
+    "In his last years he opposed the creation of Malappuram district in 1969 and led a campaign to rebuild a ruined temple at Angadippuram, beside a mosque. His admirers saw this as defence of Hindu temples; his critics saw it as a turn towards communal politics. He died on 7 October 1971."
+   ]
+  }
+ ],
+ "legacy": [
+  "He tied the freedom struggle in Malabar to the fight against untouchability, and the Guruvayur satyagraha remains one of the best known temple-entry movements in India.",
+  "India Post issued a stamp in his honour in 1990."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Congress and government records, Mathrubhumi and other newspapers, Gandhi's letters about the Guruvayur fast, and the election records of 1952."
+  },
+  {
+   "label": "debated",
+   "text": "How much the Guruvayur fast itself achieved, since the temple opened only in 1947, and how to judge the temple campaigns of his last years."
+  }
+ ],
+ "related": [
+  "t-k-madhavan",
+  "a-k-gopalan",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "K. Kelappan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/K._Kelappan",
+   "unverified": true
+  },
+  {
+   "title": "Shashi Tharoor, 'K Kelappan, the Kerala Gandhi India Has Forgotten' (The Quint, 2021)",
+   "url": "https://shashitharoor.in/writings_my_essays_details/271"
+  },
+  {
+   "title": "Who's Who, First Lok Sabha (Lok Sabha Secretariat, 1952)",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/782490/1/publications_whoswho_english_01_1952.pdf",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "king-mahendra",
+ "name": "King Mahendra",
+ "names": {
+  "hi": "राजा महेंद्र",
+  "kn": "ರಾಜ ಮಹೇಂದ್ರ",
+  "ta": "அரசர் மகேந்திரா",
+  "te": "రాజు మహేంద్ర",
+  "ml": "മഹേന്ദ്ര രാജാവ്"
+ },
+ "tagline": "King of Nepal who dismissed its first elected government in 1960, banned parties and ruled through the partyless Panchayat system",
+ "life": "1920–1972",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Mahendra succeeded his father [[person:king-tribhuvan|Tribhuvan]] in 1955. He allowed Nepal's first general election in 1959, which the Nepali Congress won, and then in December 1960 dismissed the elected government, jailed its leaders and banned political parties. Under a new constitution of 1962 he ruled through the partyless Panchayat system. He balanced Nepal between India and China, and his supporters credit him with roads, land reform and a new legal code; his critics with ending democracy for thirty years.",
+ "story": [
+  {
+   "heading": "A king takes charge",
+   "when": "1920–1959",
+   "text": [
+    "He was born in Kathmandu in 1920, the eldest son of Tribhuvan, and grew up in the years when the Rana prime ministers held power. When he became king in March 1955, the parties set free by the fall of the Ranas were still quarrelling, and he appointed and dismissed governments himself. Nepal joined the United Nations in December 1955.",
+    "In 1959 he gave Nepal a constitution under which the first general election was held. The Nepali Congress won about two-thirds of the seats, and its leader, B. P. Koirala, became the first elected prime minister."
+   ]
+  },
+  {
+   "heading": "The royal takeover",
+   "when": "1960–1962",
+   "text": [
+    "On 15 December 1960 Mahendra used his emergency powers to dismiss Koirala's government and arrest him and his colleagues; in January 1961 he banned all political parties. He said that the parties had failed the country; his opponents said that he wanted power for himself. [[person:jawaharlal-nehru|Nehru]] called the takeover a setback for democracy. Nepali Congress leaders who escaped to India began armed raids across the border, and relations with Delhi grew tense.",
+    "In 1962 a new constitution set up the Panchayat system: elected village and district councils at the bottom, a national assembly above them, and the king at the top, with no parties allowed. After the [[event:india-china-war|war between India and China]] that autumn, India eased its pressure and the Nepali Congress called off its armed campaign."
+   ]
+  },
+  {
+   "heading": "Between India and China",
+   "when": "1961–1972",
+   "text": [
+    "Mahendra made Nepal's independence his main theme. In 1961 he signed a boundary treaty with China and agreed to a Chinese-built road from Kathmandu to the Tibetan border at Kodari, which worried India. He also took aid from India, the Soviet Union, Britain and the United States, and began the highway running the length of the country from east to west. A new legal code in 1963 ended legal discrimination by caste, and a land reform law of 1964 limited the size of holdings, though both were unevenly carried out.",
+    "He died at Bharatpur, in the Chitwan valley, on 31 January 1972. His son [[person:king-birendra|Birendra]] succeeded him and kept the Panchayat system until the People's Movement of 1990."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Panchayat system he built lasted until 1990, and the east–west highway still bears his name. Royalists remember him as the maker of a modern, independent Nepal; democrats as the king who took away their first elected government."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His proclamations and the constitutions of 1959 and 1962, election results, treaties with China and India, and records of Indian and other governments."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the takeover of 1960 saved a weak state or ended a democracy that was working, and how much his reforms changed the villages."
+  }
+ ],
+ "related": [
+  "king-tribhuvan",
+  "king-birendra",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Mahendra of Nepal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahendra_of_Nepal",
+   "unverified": true
+  },
+  {
+   "title": "John Whelpton, A History of Nepal (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Nepal+Whelpton",
+   "unverified": true
+  },
+  {
+   "title": "Leo E. Rose, Nepal: Strategy for Survival (University of California Press, 1971)",
+   "url": "https://openlibrary.org/search?q=Nepal+Strategy+for+Survival+Rose",
+   "unverified": true
+  },
+  {
+   "title": "Bhuwan Lal Joshi and Leo E. Rose, Democratic Innovations in Nepal (University of California Press, 1966)",
+   "url": "https://openlibrary.org/search?q=Democratic+Innovations+in+Nepal",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "gautami-balashri",
+ "name": "Gautami Balashri",
+ "names": {
+  "hi": "गौतमी बलश्री",
+  "kn": "ಗೌತಮಿ ಬಾಲಶ್ರೀ",
+  "ta": "கௌதமி பாலஸ்ரீ",
+  "te": "గౌతమీ బాలశ్రీ",
+  "ml": "ഗൗതമി ബാലശ്രീ"
+ },
+ "tagline": "Satavahana queen mother whose Nashik cave inscription is the main record of her son Gautamiputra Satakarni",
+ "life": "2nd century CE",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "nashik",
+  "paithan"
+ ],
+ "summary": "Gautami Balashri was the mother of the Satavahana king Gautamiputra Satakarni, whose name, 'son of Gautami', comes from hers. In the nineteenth year of her grandson Vasishthiputra Pulumavi she gave a cave to Buddhist monks at Nashik and had a long Prakrit inscription carved in it, praising her son. That inscription is one of the main sources for the Satavahana dynasty, and a rare ancient record in which a royal woman speaks in her own name.",
+ "story": [
+  {
+   "heading": "The royal mother",
+   "when": "early 2nd century CE",
+   "text": [
+    "Little is known of her early life, not even her family. Kings of the [[dynasty:satavahanas|Satavahanas]] often named themselves after their mothers, and her son was known as Gautamiputra. An order carved in the Nashik caves in her son's 24th year, granting land to the monks, is usually read as issued in the names of both the king and the royal mother, 'whose son is living'. It suggests that she held a place of authority at court while her son reigned."
+   ]
+  },
+  {
+   "heading": "Her son's praise",
+   "when": "year 19 of Pulumavi",
+   "text": [
+    "In the nineteenth year of [[person:vasishthiputra-pulumavi|Vasishthiputra Pulumavi]], when her son was no longer alive, she gave a cave at Nashik to a community of Buddhist monks and had her inscription carved over it. She calls herself the mother of a great king and the grandmother of a great king, a woman devoted to truth, charity, patience and respect for life, who lived as a royal sage's wife should.",
+    "Most of the text praises [[person:gautamiputra-satakarni|Gautamiputra Satakarni]]. It names the lands he ruled, from Saurashtra and Malwa to Vidarbha, and says his horses drank the water of three oceans. It calls him the destroyer of Shakas, Yavanas and Pahlavas, who uprooted the Kshaharata family of [[person:nahapana|Nahapana]] and restored the glory of the Satavahanas. It also praises him as a guardian of the four varnas, a king who taxed justly and was kind even to enemies."
+   ]
+  }
+ ],
+ "legacy": [
+  "Her inscription gives the fullest picture we have of a Satavahana king and is quoted in almost every account of the dynasty. It also shows royal women of the Deccan as patrons of Buddhist monasteries in a family that performed Vedic sacrifices. See [[event:end-of-the-satavahanas|the end of the Satavahanas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Nashik cave inscriptions: her own, dated in the nineteenth year of Pulumavi, and the earlier land grant of her son."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the praise is literal, since such inscriptions exaggerate, and the exact years of her son and grandson."
+  }
+ ],
+ "related": [
+  "gautamiputra-satakarni",
+  "vasishthiputra-pulumavi",
+  "nahapana"
+ ],
+ "sources": [
+  {
+   "title": "E. Senart, \"The inscriptions in the caves at Nasik\", Epigraphia Indica volume 8 (1905–06)",
+   "url": "https://openlibrary.org/search?q=Epigraphia+Indica+volume+8",
+   "unverified": true
+  },
+  {
+   "title": "Nashik Caves (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nasik_Caves",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

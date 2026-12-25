@@ -1,0 +1,88 @@
+{
+ "id": "w-c-bonnerjee",
+ "name": "W. C. Bonnerjee",
+ "names": {
+  "hi": "डब्ल्यू. सी. बनर्जी",
+  "kn": "ಡಬ್ಲ್ಯು. ಸಿ. ಬ್ಯಾನರ್ಜಿ",
+  "ta": "டபிள்யூ. சி. பானர்ஜி",
+  "te": "డబ్ల్యూ. సి. బెనర్జీ",
+  "ml": "ഡബ്ല്യു. സി. ബാനർജി"
+ },
+ "tagline": "Calcutta barrister who presided over the first Indian National Congress in 1885 and stood for the British Parliament",
+ "life": "1844–1906",
+ "regions": [
+  "east",
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "calcutta",
+  "bombay",
+  "prayagraj"
+ ],
+ "summary": "Womesh Chunder Bonnerjee was one of the first Indians to make a great career at the Calcutta bar. In December 1885 he was chosen president of the first Indian National Congress in Bombay, and he presided again in 1892. He spent much of his later life in England, where he stood for Parliament as a Liberal in 1895. He died at his house in Croydon, which he had named after his birthplace in Calcutta.",
+ "story": [
+  {
+   "heading": "The barrister",
+   "when": "1844–1885",
+   "text": [
+    "He was born in 1844 at Kidderpore, Calcutta. In 1864 he won a scholarship to study law in England and was admitted to the Middle Temple in London. He was called to the bar in June 1867 and enrolled at the Calcutta High Court in November 1868.",
+    "He became one of the most successful barristers in Calcutta. Calcutta University made him president of its law faculty in 1884. While in London he had founded the London Indian Society and served as its secretary, an early meeting place for Indians in Britain."
+   ]
+  },
+  {
+   "heading": "President of the Congress",
+   "when": "1885–1895",
+   "text": [
+    "In 1885, with help from [[person:allan-octavian-hume|Allan Octavian Hume]], [[event:indian-national-congress-founded|the Indian National Congress]] met for the first time, in Bombay, with seventy-two delegates. On Hume's proposal Bonnerjee was elected president. In his address he said the Congress would bring together people working for their country in different parts of India, remove prejudices of race, creed and province, and agree on the most pressing questions. He stressed that the delegates were loyal to the Crown and wanted only better government.",
+    "The resolutions of that first session were moderate: more Indians in the councils, civil service examinations held in India as well as London, and lower military spending. He presided again at the eighth session, at Allahabad in 1892. In the mid-1890s he sat in the Bengal Legislative Council as the first representative of Calcutta University."
+   ]
+  },
+  {
+   "heading": "Life in England",
+   "when": "1895–1906",
+   "text": [
+    "Three years after [[person:dadabhai-naoroji|Dadabhai Naoroji]] won a seat in the British Parliament in 1892, Bonnerjee also tried. In the general election of 1895 he stood as the Liberal candidate at Barrow-in-Furness. Official returns show that he came second, with 2,355 votes against 3,192 for the Conservative winner.",
+    "He practised before the Privy Council in London, and from 1902 he lived mostly at his house in Croydon, which he called 'Kidderpore'. He died there on 21 July 1906."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave the early Congress its first voice: a lawyer's politics of petitions, loyalty to the Crown and steady pressure for Indians in councils and the civil service, which later nationalists both built on and rejected."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The printed report of the first Congress session and his presidential address, Middle Temple and High Court records, and the official returns of the 1895 British election."
+  },
+  {
+   "label": "debated",
+   "text": "Some details differ between accounts: Banglapedia dates his Parliament contest to 1898 and his death to January 1906, but British election records give 1895 and other biographies give July 1906."
+  }
+ ],
+ "related": [
+  "allan-octavian-hume",
+  "dadabhai-naoroji",
+  "pherozeshah-mehta"
+ ],
+ "sources": [
+  {
+   "title": "W. C. Bonnerjee (Making Britain, The Open University)",
+   "url": "https://university.open.ac.uk/research-projects/making-britain/content/w-c-bonnerjee"
+  },
+  {
+   "title": "1895 General Election, Barrow in Furness (UK Parliament election results)",
+   "url": "https://api.parliament.uk/uk-general-elections/elections/6807"
+  },
+  {
+   "title": "Bannerjee, Woomesh Chandra (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Bannerjee,_Woomesh_Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Womesh Chunder Bonnerjee (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Womesh_Chunder_Bonnerjee",
+   "unverified": true
+  }
+ ]
+}

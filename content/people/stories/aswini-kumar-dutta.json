@@ -1,0 +1,79 @@
+{
+ "id": "aswini-kumar-dutta",
+ "name": "Aswini Kumar Dutta",
+ "names": {
+  "hi": "अश्विनी कुमार दत्त",
+  "kn": "ಅಶ್ವಿನಿ ಕುಮಾರ್ ದತ್ತ",
+  "ta": "அஸ்வினி குமார் தத்தா",
+  "te": "అశ్వినీకుమార్ దత్తా",
+  "ml": "അശ്വിനീ കുമാർ ദത്ത്"
+ },
+ "tagline": "Teacher of Barisal who founded the Brajamohan school and college and made his district a stronghold of the swadeshi movement",
+ "life": "1856–1923",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "barisal",
+  "calcutta"
+ ],
+ "summary": "Aswini Kumar Dutta was a teacher and public worker of Barisal in eastern Bengal. He founded the Brajamohan school and college, named after his father, and taught there for years without pay. During the swadeshi movement his Swadesh Bandhab Samiti made Barisal one of its strongest centres. In December 1908 the government deported him without trial and held him in Lucknow until 1910.",
+ "story": [
+  {
+   "heading": "The teacher",
+   "when": "1856–1904",
+   "text": [
+    "He was born on 25 January 1856 at Batajore in Barisal district, the son of Brajamohan Dutta. He took BA and MA degrees and practised law for a short time at the Barisal court, but turned to teaching and public work. In 1882 he joined the Brahmo faith.",
+    "In 1884 he founded the Brajamohan school, and in 1889 Brajamohan College, on land he gave. Reports say he taught at the college for about twenty years without pay. He also started a girls' school in 1887, led local associations and became chairman of the Barisal municipality in 1897. He took part in the [[dynasty:congress|Congress]], and in 1898 he sat on a committee to draw up its constitution."
+   ]
+  },
+  {
+   "heading": "Swadeshi Barisal",
+   "when": "1905–1908",
+   "text": [
+    "When [[event:partition-of-bengal-and-swadeshi|Bengal was partitioned]] in 1905, Barisal fell in the new province of Eastern Bengal and Assam. Dutta's Swadesh Bandhab Samiti, with more than 160 branches, organised the boycott of foreign goods, village arbitration courts in place of British courts, relief work and national schools.",
+    "In April 1906 the Bengal Provincial Conference met at Barisal. The new provincial government had banned processions with the cry 'Bande Mataram'. Police broke up the delegates' procession, beat volunteers and arrested [[person:surendranath-banerjea|Surendranath Banerjea]], and the conference was broken up the next day. Reports of the beatings spread across India and strengthened the movement."
+   ]
+  },
+  {
+   "heading": "Deportation and after",
+   "when": "1908–1923",
+   "text": [
+    "In December 1908 the government banned the Samiti and deported Dutta, with other Bengal leaders, under an old regulation of 1818 that allowed detention without trial. He was held in Lucknow. In April 1909 members of the British Parliament asked about his detention, and his wife petitioned for the reasons, but none were given. He was released in 1910.",
+    "He later supported non-cooperation. He wrote books in Bengali on religion and patriotism, among them Bhaktiyoga and Karmayoga. He died in Calcutta on 7 November 1923."
+   ]
+  }
+ ],
+ "legacy": [
+  "Barisal's people called him their 'uncrowned king', and the college he founded still bears his father's name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records of the deportations of 1908, questions in the British Parliament in 1909, newspaper reports of the Barisal conference, and his own Bengali writings."
+  },
+  {
+   "label": "tradition",
+   "text": "His reputation for honesty and care for the poor rests largely on Bengali memoirs and local memory."
+  }
+ ],
+ "related": [
+  "surendranath-banerjea",
+  "bipin-chandra-pal"
+ ],
+ "sources": [
+  {
+   "title": "Datta, Aswini Kumar (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Datta,_Aswini_Kumar"
+  },
+  {
+   "title": "Mr. Aswini Dutt (Imprisonment), House of Commons, 27 April 1909 (Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1909/apr/27/mr-aswini-dutt-imprisonment"
+  },
+  {
+   "title": "Sumit Sarkar, The Swadeshi Movement in Bengal, 1903–1908 (1973)",
+   "url": "https://openlibrary.org/search?q=Sumit+Sarkar+Swadeshi+Movement+in+Bengal",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "bhagwanlal-indraji",
+ "name": "Bhagwanlal Indraji",
+ "names": {
+  "hi": "भगवानलाल इंद्रजी",
+  "kn": "ಭಗವಾನ್‌ಲಾಲ್ ಇಂದ್ರಜೀ",
+  "ta": "பகவான்லால் இந்திரஜி",
+  "te": "భగవాన్‌లాల్ ఇంద్రజీ",
+  "ml": "ഭഗവാൻലാൽ ഇന്ദ്രജി"
+ },
+ "tagline": "Self-taught Gujarati scholar who read the inscriptions of Rudradaman, Kharavela and the western Indian caves",
+ "life": "1839–1888",
+ "regions": [
+  "west",
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "girnar",
+  "bombay",
+  "udayagiri_odisha"
+ ],
+ "summary": "Bhagwanlal Indraji was born in Junagadh in 1839 and learned Sanskrit from his father, but had little English and no university training. Starting with the inscriptions on the Girnar rock near his home, he became one of the leading readers of early Indian inscriptions and coins of his time. He copied and read inscriptions across India, excavated the stupa at Sopara near Bombay, and published the first reliable reading of Kharavela's Hathigumpha inscription. Leiden University gave him an honorary doctorate in 1884.",
+ "story": [
+  {
+   "heading": "The boy at Girnar",
+   "when": "1839–1861",
+   "text": [
+    "As a young man he spent time at Girnar, where one great boulder carries the edicts of Ashoka, the Sanskrit inscription of [[person:rudradaman-i|Rudradaman I]] and a record of Skandagupta. [[person:james-prinsep|James Prinsep]] had recently worked out the Brahmi script and published a first reading of these texts. Using a copy of Prinsep's alphabet, Bhagwanlal made a new and better transcript of Rudradaman's inscription; Prinsep had misread some names in it. Read [[event:rudradaman-girnar-inscription|the story of the inscription]].",
+    "The British official Alexander Kinloch Forbes introduced him to Bhau Daji Lad, a Bombay doctor and collector of antiquities. In October 1861 Bhau Daji invited him to Bombay. He worked with Bhau Daji until Bhau Daji's death in 1874, and many of the older scholar's papers rested on his research."
+   ]
+  },
+  {
+   "heading": "Journeys and finds",
+   "when": "1861–1888",
+   "text": [
+    "In 1863 Bhau Daji sent him to Ajanta as a draftsman, and he went on to transcribe inscriptions at Nashik, Karla, Bhaja, Junnar, Nanaghat and other cave sites of western India. In long journeys, some with his wife Gangaben, he travelled through Rajasthan, the Ganga plain, Odisha, Kashmir, Nepal and the northwest. At Mathura in 1868–69 he dug up the inscribed lion capital of the Shaka satraps, which he later left in his will to the British Museum, with his collection of coins.",
+    "In 1882 he excavated the Buddhist stupa at Sopara, north of Bombay, and found its relic caskets; he is often called the first Indian to excavate a site and publish a report on it. He supplied most of the inscriptions for James Burgess's volumes on the cave temples of western India, worked out the family tree of the Western Kshatrapas from their coins, and prepared an edition of the Kama Sutra with a Gujarati translation."
+   ]
+  },
+  {
+   "heading": "Kharavela",
+   "when": "1880s",
+   "text": [
+    "The Hathigumpha inscription of [[person:kharavela|Kharavela]], king of Kalinga, near Bhubaneswar, is weathered and broken, and earlier attempts, including Prinsep's, had left much of it unclear. Bhagwanlal's edition, published in 1885, was the first reliable reading, and he read the king's name correctly. Later scholars improved it, and its readings are still argued over. Read [[event:kharavela-hathigumpha|the story of Kharavela]].",
+    "The Royal Asiatic Society made him an honorary member in 1877, and Bombay University a fellow in 1882. He died on 16 March 1888, after a long illness. His manuscripts went to the Royal Asiatic Society in Bombay."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed that an Indian scholar trained in the traditional way could lead the new science of epigraphy, and his readings of Girnar, Hathigumpha and the western caves were the base for later work.",
+  "The Mathura lion capital and the Sopara relics, which he found, are still key objects for the history of early India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own published editions and reports, the records of the Royal Asiatic Society in Bombay, which keeps his papers, and the British Museum's record of his bequest."
+  },
+  {
+   "label": "evidence",
+   "text": "A modern biography by Virchand Dharamsey and accounts of his life in Indian and British scholarly journals."
+  }
+ ],
+ "related": [
+  "james-prinsep",
+  "kharavela",
+  "rudradaman-i"
+ ],
+ "sources": [
+  {
+   "title": "Pandit Bhagvanlal Indraji (British Museum, people behind the collection)",
+   "url": "https://www.britishmuseum.org/about-us/british-museum-story/people-behind-collection/pandit-bhagvanlal-indraji"
+  },
+  {
+   "title": "Indraji, Bhagwanlal, 1839–1888, Pandit (Royal Asiatic Society Archives)",
+   "url": "https://royalasiaticarchives.org/index.php/indraji-bhagwanlal-1839-1888-pandit"
+  },
+  {
+   "title": "Gujarati archaeologist Bhagvanlal, with little English and a lot of Sanskrit, helped the British read edicts (ThePrint)",
+   "url": "https://theprint.in/opinion/gujarat-giants/gujarati-archaeologist-bhagvanlal-with-little-english-lot-of-sanskrit-helped-british-read-edicts/1778153"
+  },
+  {
+   "title": "Sopara relics (The Asiatic Society of Mumbai)",
+   "url": "https://asiaticsociety.org.in/index.php/holdings/sopara-relics"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "sainapati",
+ "name": "Sainapati",
+ "names": {
+  "hi": "सैनापति",
+  "kn": "ಸೈನಾಪತಿ",
+  "ta": "சைனாபதி",
+  "te": "సేనాపతి",
+  "ml": "സേനാപതി"
+ },
+ "tagline": "Poet of Guru Gobind Singh's circle who wrote Sri Gur Sobha, an early life of the Guru",
+ "life": "active c. 1700–1711",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "anandpur",
+  "lahore"
+ ],
+ "summary": "Sainapati was a poet in the circle of Guru Gobind Singh. His Sri Gur Sobha, a life of the Guru in Braj verse, is one of the earliest descriptions of the founding of the Khalsa and the end of the masands. Almost all we know of him comes from his own writings and a few later notes. It is not even certain when he finished his book.",
+ "story": [
+  {
+   "heading": "A poet of Lahore",
+   "when": "late 1600s",
+   "text": [
+    "Sikh sources say his name was Chandra Sain and that Sainapati was the name he wrote under. He was the son of Bal Chand of Lahore and learned his craft from a teacher named Devi Das. He is counted among the poets whom [[person:guru-gobind-singh|Guru Gobind Singh]] gathered at Anandpur. He rendered the Chanakya Niti, a Sanskrit work on statecraft, into Hindi verse, and for a time lived at Wazirabad, where he put a Sanskrit medical work into verse for a physician friend."
+   ]
+  },
+  {
+   "heading": "Sri Gur Sobha",
+   "when": "c. 1701–1711",
+   "text": [
+    "His main work, Sri Gur Sobha ('the radiance of the Guru'), runs to twenty chapters in Braj with some Punjabi, written in the Gurmukhi script. The first chapter honours the earlier Gurus and the death of [[person:guru-tegh-bahadur|Guru Tegh Bahadur]]; the rest tells the life of Guru Gobind Singh. It describes his battles, the creation of the Khalsa and the end of the masands, the agents who had stood between the Guru and his followers (read [[event:founding-of-the-khalsa|the founding of the Khalsa]]), the loss of Anandpur and the Guru's death at Nanded in 1708. It ends with the teaching that the scripture and the community together carry the Guru's authority.",
+    "Many scholars date its completion to 1711. One recent study suggests it was written between 1701 and 1708 and finished soon after the Guru's death; others argue for a later date. Either way it was written by someone who knew the Guru's court, and it is much older than the fuller Sikh histories of the late eighteenth century."
+   ]
+  }
+ ],
+ "legacy": [
+  "Historians use Sri Gur Sobha as the earliest Sikh account of 1699, and as a check on the many stories added by later writers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Sri Gur Sobha itself, which survives in manuscripts and has been edited and translated; his other verse works are known from manuscripts too."
+  },
+  {
+   "label": "tradition",
+   "text": "His name, family and place among the Guru's fifty-two poets come from later Sikh writers."
+  },
+  {
+   "label": "debated",
+   "text": "The date of Sri Gur Sobha, and so how close to the events it was written."
+  }
+ ],
+ "related": [
+  "guru-gobind-singh",
+  "guru-tegh-bahadur",
+  "mata-sahib-kaur"
+ ],
+ "sources": [
+  {
+   "title": "Chandra Sain Sainapati (The Sikh Encyclopedia)",
+   "url": "https://www.thesikhencyclopedia.com/sikh-mystics-and-traditional-scholars/chandra-sain-sainapati"
+  },
+  {
+   "title": "Ami P. Shah, In Praise of the Guru: A Translation and Study of Sainapati's Sri Gursobha (dissertation abstract, UC Santa Barbara)",
+   "url": "https://punjab.global.ucsb.edu/sites/secure.lsit.ucsb.edu.gisp.d7_sp/files/sitefiles/research/dissertations/AmiShahDissertationAbstract.pdf"
+  },
+  {
+   "title": "Sri Gur Sobha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sri_Gur_Sobha",
+   "unverified": true
+  }
+ ]
+}

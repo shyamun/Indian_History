@@ -1,0 +1,78 @@
+{
+ "id": "james-john-berkley",
+ "name": "James John Berkley",
+ "names": {
+  "hi": "जेम्स जॉन बर्कले",
+  "kn": "ಜೇಮ್ಸ್ ಜಾನ್ ಬರ್ಕ್ಲಿ",
+  "ta": "ஜேம்ஸ் ஜான் பெர்க்லி",
+  "te": "జేమ్స్ జాన్ బర్క్లీ",
+  "ml": "ജെയിംസ് ജോൺ ബെർക്‌ലി"
+ },
+ "tagline": "British engineer who built India's first passenger railway, from Bombay to Thane, and planned the lines up the Western Ghats",
+ "life": "1819–1862",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "bombay",
+  "thane",
+  "pune"
+ ],
+ "summary": "James John Berkley was the chief resident engineer of the Great Indian Peninsula Railway (GIPR) from 1850. He was in charge of building the line from Bombay to Thane, over which India's first passenger train ran in 1853. He then planned the two great inclines that took the railway up the Western Ghats, the Bhor Ghat and the Thal Ghat. Worn out by illness, he died in England in 1862, a year before the Bhor Ghat line opened.",
+ "story": [
+  {
+   "heading": "Stephenson's pupil",
+   "when": "1819–1849",
+   "text": [
+    "He was born in London in October 1819 and studied at King's College London. From 1839 he worked under Robert Stephenson, one of the leading railway engineers of Britain, who became his close friend. He later served as chief resident engineer of railways in the English Midlands. At the end of 1849, on Stephenson's recommendation, the East India Company's directors made him chief resident engineer of the new GIPR, and he sailed for India in January 1850."
+   ]
+  },
+  {
+   "heading": "The first line",
+   "when": "1850–1854",
+   "text": [
+    "His first task was a short line north from Bombay. The route ran from Bori Bunder across Bombay island and the creek at Sion to Thane, and was almost flat. The engineers were British, but thousands of Indian labourers, men and women, did the digging and track-laying; their names are almost never recorded. On 16 April 1853 the line opened with [[event:first-passenger-train|the first passenger train in India]]. It was extended to Kalyan in 1854."
+   ]
+  },
+  {
+   "heading": "Up the Ghats",
+   "when": "1852–1862",
+   "text": [
+    "The real challenge was the Western Ghats, the mountain wall between the coast and the Deccan. Surveys began in 1852, and about four years were spent on the Bhor Ghat alone. Berkley designed two inclines, the Bhor Ghat towards Poona and the Thal Ghat towards Nashik, each climbing about 2,000 feet. His plan formed part of a network of about 1,237 miles meant to link Bombay with Madras, Nagpur and the lines to Calcutta and the north, in line with [[person:lord-dalhousie|Lord Dalhousie]]'s plan for trunk railways.",
+    "He also served Bombay as a magistrate, as a commissioner of its municipal board and as a member of the Senate of the new University of Bombay. His health failed, and in 1861 he left India for good. He died in England in August 1862, aged 42. The Bhor Ghat incline opened in 1863. Many labourers died in its building, from accidents and from cholera and other diseases; reliable totals are not known."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Bhor and Thal Ghat lines he planned still carry trains from Mumbai to Pune and Nashik, and they let the cotton of the Deccan reach Bombay's port."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Obituaries published by the Institution of Civil Engineers in 1862 and 1863, the Dictionary of National Biography, his own paper 'On Indian Railways' read to the Institution, and the records of the GIPR."
+  },
+  {
+   "label": "evidence",
+   "text": "A monument to him, paid for by public subscription, in Camberwell Old Cemetery in London, whose inscription names the Bhor and Thal Ghat inclines."
+  }
+ ],
+ "related": [
+  "lord-dalhousie",
+  "jagannath-shankarshet",
+  "sir-jamsetjee-jejeebhoy"
+ ],
+ "sources": [
+  {
+   "title": "James John Berkley (Grace's Guide to British Industrial History, with ICE obituaries)",
+   "url": "https://www.gracesguide.co.uk/James_John_Berkley"
+  },
+  {
+   "title": "James John Berkley (FIBIS Wiki, Families in British India Society)",
+   "url": "https://wiki.fibis.org/w/James_John_Berkley"
+  },
+  {
+   "title": "Monument to James John Berkley, Camberwell Old Cemetery (The Victorian Web)",
+   "url": "https://victorianweb.org/victorian/sculpture/funerary/30.html"
+  }
+ ]
+}

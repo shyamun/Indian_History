@@ -1,0 +1,73 @@
+{
+ "id": "tiruppur-kumaran",
+ "name": "Tiruppur Kumaran",
+ "names": {
+  "hi": "तिरुप्पूर कुमरन",
+  "kn": "ತಿರುಪ್ಪೂರ್ ಕುಮರನ್",
+  "ta": "திருப்பூர் குமரன்",
+  "te": "తిరుప్పూర్ కుమరన్",
+  "ml": "തിരുപ്പൂർ കുമരൻ"
+ },
+ "tagline": "Young weaver of Tiruppur who died of police blows in January 1932 still holding the banned national flag, 'Kodi Kaatha Kumaran'",
+ "life": "1904–1932",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "tiruppur",
+  "erode"
+ ],
+ "summary": "Kumaran was a weaver's son from Chennimalai who worked in Tiruppur and led a nationalist youth group there. When civil disobedience began again in January 1932, the government banned the Congress and its flag. Kumaran marched through Tiruppur with the flag, was beaten by the police and died the next day, still holding it. Tamil Nadu remembers him as 'Kodi Kaatha Kumaran', Kumaran who saved the flag.",
+ "story": [
+  {
+   "heading": "Weaver and Gandhian",
+   "when": "1904–1931",
+   "text": [
+    "He was born on 4 October 1904 at Chennimalai, near Erode, into a family of handloom weavers. He left school after the fifth class and began weaving as a boy. In 1922 he moved to Tiruppur and worked in a cotton mill, and so became known as 'Tiruppur' Kumaran.",
+    "He took to khadi and the Gandhi cap and was active in the Desabandhu Youth Association of Tiruppur. Reports say he met [[person:mahatma-gandhi|Gandhi]] in 1925. During the [[event:salt-march|salt satyagraha]] of 1930 he wanted to join [[person:c-rajagopalachari|C. Rajagopalachari]]'s march to Vedaranyam, but his family stopped him."
+   ]
+  },
+  {
+   "heading": "The flag on the Noyyal",
+   "when": "January 1932",
+   "text": [
+    "In early January 1932 Gandhi was arrested after he announced that civil disobedience would begin again, and the government banned the Congress and its flag. On 10 January 1932, by the account in The Hindu, the Desabandhu Youth Association, led by Kumaran, held a small procession along the Noyyal river in Tiruppur, carrying the national flag.",
+    "The police broke it up with lathis. Kumaran's skull was fractured, but he did not let go of the flag. He died of his injuries in the hospital at Tiruppur on 11 January 1932. He was twenty-seven."
+   ]
+  }
+ ],
+ "legacy": [
+  "A memorial to him stands near Tiruppur railway station, and another marks the place where he was beaten. India Post issued a stamp for his hundredth birth anniversary in 2004."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Newspaper reports of January 1932, government records of the ban on the Congress, and the accounts of other marchers and his family."
+  },
+  {
+   "label": "debated",
+   "text": "Accounts differ on the date of the march: most give 10 January 1932 and his death on 11 January, but some put the march on 11 January."
+  }
+ ],
+ "related": [
+  "c-rajagopalachari",
+  "v-o-chidambaram-pillai",
+  "subramania-bharati"
+ ],
+ "sources": [
+  {
+   "title": "N. Sai Charan, Kodi Kaatha Kumaran, the man who held the flag aloft (The Hindu, via inkl)",
+   "url": "https://www.inkl.com/news/kodi-kaatha-kumaran-the-man-who-held-the-flag-aloft"
+  },
+  {
+   "title": "Tiruppur Kumaran (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tiruppur_Kumaran",
+   "unverified": true
+  },
+  {
+   "title": "PM pays tribute to Tiruppur Kumaran and Subramaniya Siva (PM India)",
+   "url": "https://pmindia.gov.in/en/news_updates/pm-pays-tribute-to-tiruppur-kumaran-and-subramaniya-siva-on-their-remembrance-day/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "barindra-kumar-ghose",
+ "name": "Barindra Kumar Ghose",
+ "names": {
+  "hi": "बारींद्र कुमार घोष",
+  "kn": "ಬಾರೀಂದ್ರ ಕುಮಾರ್ ಘೋಷ್",
+  "ta": "பாரீந்திர குமார் கோஷ்",
+  "te": "బారీంద్ర కుమార్ ఘోష్",
+  "ml": "ബാരീന്ദ്രകുമാർ ഘോഷ്"
+ },
+ "tagline": "Aurobindo's younger brother, who ran the Jugantar group and its bomb workshop at Maniktala and spent eleven years in the Andamans",
+ "life": "1880–1959",
+ "regions": [
+  "east",
+  "seasia"
+ ],
+ "places": [
+  "calcutta",
+  "portblair"
+ ],
+ "summary": "Barindra Kumar Ghose, the younger brother of Aurobindo Ghose, gathered young men in Calcutta into a secret group named after his weekly paper, Jugantar, and set up a bomb workshop at a garden house in Maniktala. After the Muzaffarpur bombing of 1908 he was arrested and sentenced to death in the Alipore bomb case. The sentence was changed to transportation for life, and he spent eleven years in the Cellular Jail in the Andaman Islands. Freed in 1920, he became a writer and journalist.",
+ "story": [
+  {
+   "heading": "Calcutta and Jugantar",
+   "when": "1880–1908",
+   "text": [
+    "He was born near London on 5 January 1880, the youngest son of Dr Krishnadhan Ghose, and grew up in Bengal. He went to school at Deoghar and in 1901 joined Patna College for a time. He then spent time at Baroda with his elder brother [[person:aurobindo-ghose|Aurobindo]], who served the maharaja there, and came to Calcutta to organise young revolutionaries.",
+    "During the protests against the [[event:partition-of-bengal-and-swadeshi|partition of Bengal]] he started the Bengali weekly Jugantar in 1906, and its inner circle took the paper's name. At a garden house in Maniktala, on the edge of Calcutta, the group stored arms and made bombs. Its early attempts on officials failed."
+   ]
+  },
+  {
+   "heading": "Alipore and the Andamans",
+   "when": "1908–1920",
+   "text": [
+    "On 30 April 1908 two members, [[person:khudiram-bose|Khudiram Bose]] and [[person:prafulla-chaki|Prafulla Chaki]], threw a bomb at Muzaffarpur. On 2 May the police raided Maniktala and arrested Barindra with more than thirty others, among them Aurobindo and [[person:kanailal-dutta|Kanailal Dutta]]. Barindra made a statement to the police admitting his part.",
+    "In the Alipore bomb case he was sentenced to death in 1909. On appeal the sentence was changed to transportation for life, while Aurobindo was acquitted. Barindra was sent to the Cellular Jail at Port Blair, where he stayed until a general release of prisoners in 1920. He described those years in a memoir, published in English as The Tale of My Exile."
+   ]
+  },
+  {
+   "heading": "Writer and editor",
+   "when": "1920–1959",
+   "text": [
+    "From 1923 to 1929 he lived at his brother's ashram in Pondicherry. Then he returned to Calcutta and to journalism. In 1933 he started an English weekly, The Dawn of India, wrote for The Statesman, and in 1950 became editor of the Bengali daily Dainik Basumati. He died on 18 April 1959."
+   ]
+  }
+ ],
+ "legacy": [
+  "He built one of the first organised revolutionary groups in Bengal; the Jugantar name lived on in the movement for two more decades."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Alipore bomb case, police reports, his own memoir and newspapers of the time."
+  },
+  {
+   "label": "debated",
+   "text": "How much Aurobindo directed his brother's group. The court acquitted Aurobindo, and historians still differ on his role."
+  }
+ ],
+ "related": [
+  "aurobindo-ghose",
+  "khudiram-bose",
+  "kanailal-dutta"
+ ],
+ "sources": [
+  {
+   "title": "Barindra Kumar Ghose, Indian freedom fighter (Indianetzone)",
+   "url": "https://www.indianetzone.com/37/barindra_kumar_ghose_indian_freedom_fighter.htm"
+  },
+  {
+   "title": "Peter Heehs, The Bomb in Bengal: The Rise of Revolutionary Terrorism in India, 1900–1910 (Oxford University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Bomb+in+Bengal+Heehs",
+   "unverified": true
+  },
+  {
+   "title": "Barindra Kumar Ghosh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Barindra_Kumar_Ghosh",
+   "unverified": true
+  }
+ ]
+}

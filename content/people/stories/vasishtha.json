@@ -1,0 +1,82 @@
+{
+ "id": "vasishtha",
+ "name": "Vasishtha",
+ "names": {
+  "hi": "वसिष्ठ",
+  "kn": "ವಸಿಷ್ಠ",
+  "ta": "வசிஷ்டர்",
+  "te": "వసిష్ఠుడు",
+  "ml": "വസിഷ്ഠൻ"
+ },
+ "tagline": "Vedic seer to whom tradition gives book 7 of the Rigveda, priest of King Sudas",
+ "life": "c. 1400–1200 BCE (dates debated)",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore"
+ ],
+ "summary": "Vasishtha was a poet and priest of the Rigvedic age, and the seventh book of [[event:rigveda|the Rigveda]] is linked by tradition to him and his family. In its hymns he is the priest of King [[person:sudas|Sudas]] of the Bharatas at the battle of the ten kings on the Ravi. Later Sanskrit texts made him one of the greatest of all sages: one of the seven seers, the family priest of the kings of Ayodhya and the teacher of Rama.",
+ "story": [
+  {
+   "heading": "The poet of book 7",
+   "when": "c. 1400–1200 BCE",
+   "text": [
+    "Book 7 holds the hymns of the Vasishtha family. Some of them are prayers to Varuna, the guardian of cosmic order, asking forgiveness for wrongs the poet does not know he has done. One hymn, 7.33, tells of his birth from the gods Mitra and Varuna and the nymph Urvashi; it is myth, but it shows how highly his family ranked him.",
+    "In hymns 7.18, 7.33 and 7.83 the Vasishthas are the priests of Sudas. They say that their prayers won Indra's help when ten kings joined against him on the Parushni, the Ravi. The poet ends one hymn by praising the cows, horses and chariots that Sudas gave him."
+   ]
+  },
+  {
+   "heading": "Rival of Vishvamitra?",
+   "when": "debated",
+   "text": [
+    "Hymns in book 3 show [[person:vishvamitra|Vishvamitra]] and his family serving Sudas too. Many scholars think Vishvamitra was Sudas's priest first and that Vasishtha later took his place. The hymns themselves do not tell that story, and this reading is debated."
+   ]
+  },
+  {
+   "heading": "The sage of later stories",
+   "when": "tradition",
+   "text": [
+    "In the epics and Puranas, written down many centuries later, Vasishtha is the family priest of the Ikshvaku kings of Ayodhya and the guru of Rama. The Ramayana tells how King Vishvamitra tried to take his wonderful cow by force, was defeated by his spiritual power, and set out to become a sage himself. A long philosophical work, the Yoga Vasishtha, is cast as his teaching to Rama. He is counted among the seven seers, and a star of the Great Bear carries his name, with a faint companion named for his wife Arundhati."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Vasishtha gotra, a family line traced back to him, is still named by many Hindu families, and his hymns are still recited."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The hymns of book 7 of the Rigveda, composed by his family and passed down by memory. They are poems, not histories."
+  },
+  {
+   "label": "tradition",
+   "text": "His role at Ayodhya, his quarrel with Vishvamitra and his teaching to Rama come from the epics and Puranas, composed long after the Rigveda."
+  },
+  {
+   "label": "debated",
+   "text": "Whether one man or a whole family stands behind the name, and when he lived."
+  }
+ ],
+ "related": [
+  "sudas",
+  "vishvamitra"
+ ],
+ "sources": [
+  {
+   "title": "Vasishtha (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Vasishtha",
+   "unverified": true
+  },
+  {
+   "title": "Ralph T. H. Griffith (translator), The Hymns of the Rigveda (1896), book 7 (sacred-texts.com)",
+   "url": "https://sacred-texts.com/hin/rigveda/rv07000.htm",
+   "unverified": true
+  },
+  {
+   "title": "Stephanie W. Jamison and Joel P. Brereton (translators), The Rigveda: The Earliest Religious Poetry of India (Oxford, 2014)",
+   "url": "https://openlibrary.org/search?q=Rigveda+Jamison+Brereton",
+   "unverified": true
+  }
+ ]
+}

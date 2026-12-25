@@ -1,0 +1,83 @@
+{
+ "id": "saadat-khan",
+ "name": "Saadat Khan (Burhan-ul-Mulk)",
+ "names": {
+  "hi": "सआदत ख़ाँ (बुरहान-उल-मुल्क)",
+  "kn": "ಸಾದತ್ ಖಾನ್ (ಬುರ್ಹಾನ್-ಉಲ್-ಮುಲ್ಕ್)",
+  "ta": "சாதத் கான் (புர்ஹான்-உல்-முல்க்)",
+  "te": "సాదత్ ఖాన్ (బుర్హాన్-ఉల్-ముల్క్)",
+  "ml": "സആദത്ത് ഖാൻ (ബുർഹാൻ-ഉൽ-മുൽക്ക്)"
+ },
+ "tagline": "Iranian noble who became Mughal governor of Awadh in 1722 and founded its line of nawabs; captured by Nadir Shah at Karnal",
+ "life": "c. 1680–1739",
+ "regions": [
+  "ganga",
+  "iran"
+ ],
+ "places": [
+  "delhi",
+  "ayodhya",
+  "lucknow"
+ ],
+ "summary": "Saadat Khan, born Mir Muhammad Amin at Nishapur in Iran, rose in Mughal service and was made governor of Awadh in 1722. He turned the province into the base of a family that ruled it as the Nawabs of Awadh until 1856. In 1739 he was taken prisoner when [[person:nadir-shah|Nadir Shah]] of Iran defeated the Mughal army at Karnal, and he died in Delhi soon after. Whether he helped turn Nadir towards Delhi is still argued.",
+ "story": [
+  {
+   "heading": "From Nishapur to the Mughal court",
+   "when": "c. 1680–1722",
+   "text": [
+    "He was born around 1680 at Nishapur in Khorasan, into a Shia family; his father, Mir Muhammad Nasir, had come to India before him. Records of his early years are thin. He rose as a military officer in the troubled years after Aurangzeb's death.",
+    "In 1720 he was among the nobles who moved against the Sayyid brothers, the king-makers of the court. The emperor Muhammad Shah rewarded him with a high rank, the title Burhan-ul-Mulk and the governorship of Agra, where he struggled to control the Jats. In 1722 he was moved to Awadh."
+   ]
+  },
+  {
+   "heading": "Building Awadh",
+   "when": "1722–1739",
+   "text": [
+    "Awadh was rich but hard to rule. Local chiefs and zamindars, among them the Shaikhzadas of Lucknow, had long resisted Mughal officers. Saadat Khan brought them under control by force and by bargaining, sent his own agents to assess the harvests, and took more of the revenue into his own hands. He kept his headquarters near Ayodhya, where the town of Faizabad later grew. Like the other great governors of the age, he still honoured the emperor but ruled much as he chose; the app's page on the [[dynasty:nawabs-and-nizams|nawabs and nizams]] tells their wider story.",
+    "He remained a power at court too. In 1737 his troops beat back a Maratha force in the Doab, but the Peshwa [[person:baji-rao-i|Baji Rao I]] slipped past and rode to the outskirts of Delhi."
+   ]
+  },
+  {
+   "heading": "Karnal and the end",
+   "when": "1739",
+   "text": [
+    "When Nadir Shah invaded in 1739, Saadat Khan hurried from Awadh to join the emperor at Karnal. The battle began when he rode out to save his baggage; he was drawn into a trap and taken prisoner. Several contemporary accounts say that, angry at losing the post of army chief to Nizam-ul-Mulk, he told Nadir that far greater riches lay in Delhi. Others think later writers blamed him and the Nizam for a defeat the whole court shared. He died in Delhi on 19 March 1739, the day before Nadir entered the city; some writers say he took poison, others that he died of illness. Read [[event:nadir-shah-sacks-delhi|Nadir Shah's sack of Delhi]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His nephew and son-in-law Safdar Jang succeeded him, and his family ruled Awadh until the British annexed it in 1856, making Lucknow a centre of Urdu poetry, music and building."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories and newsletters of Muhammad Shah's reign, accounts of Nadir Shah's invasion by Indian and Iranian writers, and later histories of the Awadh nawabs."
+  },
+  {
+   "label": "debated",
+   "text": "His part in turning Nadir towards Delhi, and whether he died by poison or illness."
+  }
+ ],
+ "related": [
+  "nadir-shah",
+  "muhammad-shah",
+  "nizam-ul-mulk-asaf-jah-i"
+ ],
+ "sources": [
+  {
+   "title": "Saadat Ali Khan I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Saadat_Ali_Khan_I",
+   "unverified": true
+  },
+  {
+   "title": "Ashirbadi Lal Srivastava, The First Two Nawabs of Awadh (1933)",
+   "url": "https://openlibrary.org/search?q=The+First+Two+Nawabs+of+Awadh+Srivastava",
+   "unverified": true
+  },
+  {
+   "title": "Muzaffar Alam, The Crisis of Empire in Mughal North India: Awadh and the Punjab, 1707–1748 (Oxford, 1986)",
+   "url": "https://openlibrary.org/search?q=The+Crisis+of+Empire+in+Mughal+North+India+Muzaffar+Alam",
+   "unverified": true
+  }
+ ]
+}

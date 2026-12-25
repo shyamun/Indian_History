@@ -1,0 +1,77 @@
+{
+ "id": "dasharatha",
+ "name": "Dasharatha",
+ "names": {
+  "hi": "दशरथ",
+  "kn": "ದಶರಥ",
+  "ta": "தசரதன்",
+  "te": "దశరథుడు",
+  "ml": "ദശരഥൻ"
+ },
+ "tagline": "Grandson of Ashoka and the only later Mauryan king known from his own inscriptions",
+ "life": "late 3rd century BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Dasharatha ruled the [[dynasty:mauryas|Mauryan]] empire, or part of it, some time after the death of [[person:ashoka|Ashoka]], and is usually taken to be his grandson. He is the only one of Ashoka's successors whose own inscriptions survive: three caves in the Nagarjuni hills of Bihar that he gave to the Ajivika ascetics. Beyond that, little is known of his reign.",
+ "story": [
+  {
+   "heading": "The caves of the Nagarjuni hills",
+   "when": "late 3rd century BCE",
+   "text": [
+    "The Nagarjuni hills stand close to the Barabar hills, north of Gaya, where Ashoka had already given caves cut into hard granite to the Ajivikas, a sect of ascetics. Three caves in the Nagarjuni hills carry short inscriptions in Brahmi script. Each says that the cave was given to the Ajivikas by Dasharatha, Beloved of the Gods, immediately after his consecration.",
+    "Devanampiya, Beloved of the Gods, is the title that Ashoka used in his edicts, so the inscriptions tie Dasharatha to his family. They also show that the royal family went on supporting more than one religious order, as Ashoka had done."
+   ]
+  },
+  {
+   "heading": "A king in the lists",
+   "when": "c. 232–200 BCE",
+   "text": [
+    "The Puranas, Sanskrit texts with lists of kings, name Dasharatha among Ashoka's successors, but the lists disagree on the order and on how long each king ruled. Read about [[event:death-of-ashoka|who came after Ashoka]].",
+    "Jain tradition remembers another grandson, [[person:samprati|Samprati]], as a great king. Some historians suggest the empire was divided after Ashoka's death, with Dasharatha ruling in the east around Magadha and Samprati in the west; others think the two ruled one after the other. The evidence does not settle it. Within fifty years the empire had shrunk back towards Magadha, and the last Maurya was [[event:end-of-the-mauryas|killed by his general]] around 185 BCE."
+   ]
+  }
+ ],
+ "legacy": [
+  "His cave inscriptions are the last royal Mauryan inscriptions we have, and the firmest evidence that Ashoka's dynasty went on after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Three short cave inscriptions in the Nagarjuni hills, Bihar, giving caves to the Ajivikas in Dasharatha's name."
+  },
+  {
+   "label": "tradition",
+   "text": "The king lists of the Puranas, which include his name but differ on the order and length of the later Mauryan reigns."
+  },
+  {
+   "label": "debated",
+   "text": "Whose son he was, when exactly he ruled, how long, and whether he held the whole empire or only its eastern part."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "samprati",
+  "kunala"
+ ],
+ "sources": [
+  {
+   "title": "Romila Thapar, Asoka and the Decline of the Mauryas (1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "E. Hultzsch, Inscriptions of Asoka, Corpus Inscriptionum Indicarum volume 1 (1925) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Corpus+Inscriptionum+Indicarum+Hultzsch+Asoka",
+   "unverified": true
+  },
+  {
+   "title": "Dasharatha Maurya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dasharatha_Maurya",
+   "unverified": true
+  }
+ ]
+}

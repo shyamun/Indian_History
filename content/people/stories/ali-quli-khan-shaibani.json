@@ -1,0 +1,81 @@
+{
+ "id": "ali-quli-khan-shaibani",
+ "name": "Ali Quli Khan Shaibani (Khan Zaman)",
+ "names": {
+  "hi": "अली क़ुली ख़ाँ शैबानी (ख़ान ज़मान)",
+  "kn": "ಅಲಿ ಕುಲಿ ಖಾನ್ ಶೈಬಾನಿ (ಖಾನ್ ಜಮಾನ್)",
+  "ta": "அலி குலி கான் ஷைபானி (கான் ஜமான்)",
+  "te": "అలీ కులీ ఖాన్ షైబానీ (ఖాన్ జమాన్)",
+  "ml": "അലി ഖുലി ഖാൻ ഷൈബാനി (ഖാൻ സമാൻ)"
+ },
+ "tagline": "Uzbek commander of Humayun and Akbar who captured Hemu's guns before Panipat and later rebelled",
+ "life": "died 1567",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "panipat",
+  "jaunpur"
+ ],
+ "summary": "Ali Quli Khan was an Uzbek noble who served the Mughals, known by his title Khan Zaman. Before the second battle of Panipat in 1556 he led the advance guard that captured Hemu's artillery, a loss that badly weakened Hemu's army. He then governed lands in the east for Akbar and fought the Afghans there. In the 1560s he rebelled against Akbar, and he was killed in battle in 1567.",
+ "story": [
+  {
+   "heading": "An Uzbek in Mughal service",
+   "when": "before 1556",
+   "text": [
+    "Ali Quli belonged to the Shaibani clan of Uzbeks, the same clan whose rulers had driven [[person:babur|Babur]] out of Central Asia. His father, Haidar Sultan, joined [[person:humayun|Humayun]] during his exile in Iran, and Ali Quli and his brother Bahadur Khan fought for Humayun when he won back north India in 1555."
+   ]
+  },
+  {
+   "heading": "The lost guns of Panipat",
+   "when": "November 1556",
+   "text": [
+    "After Humayun's death, Hemu took Agra and Delhi for the Sur king Adil Shah. The Mughal army under [[person:bairam-khan|Bairam Khan]] marched from the Punjab to meet him. A few days before the battle, Hemu's artillery train was moving ahead with a small guard. The Mughal advance guard under Ali Quli attacked and captured it. Hemu still had more men and many elephants, but he had lost his guns.",
+    "Ali Quli then fought at Panipat on 5 November 1556, where [[person:hemu|Hemu]] was wounded by an arrow and his army broke. Read [[event:second-battle-of-panipat|the second battle of Panipat]]. Ali Quli was honoured with the title Khan Zaman."
+   ]
+  },
+  {
+   "heading": "Governor and rebel",
+   "when": "1557–1567",
+   "text": [
+    "In the following years he held lands in the east, with Jaunpur as his main centre, and fought the Afghan chiefs who still resisted the Mughals there. He and other Uzbek nobles grew powerful and wealthy, and in the mid-1560s they rose against [[person:akbar|Akbar]], who was now taking power into his own hands. Akbar marched east against them and pardoned them once. When they rebelled again in 1567, Akbar met them in battle near Manikpur on the Ganga. Ali Quli was killed, and his brother was captured and put to death."
+   ]
+  }
+ ],
+ "legacy": [
+  "His capture of Hemu's guns helped decide Panipat; his revolt was one of the last great challenges by nobles to the young Akbar."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Abul Fazl's Akbarnama and other histories of Akbar's reign, such as Nizamuddin Ahmad's Tabaqat-i Akbari and Badauni's Muntakhab-ut-Tawarikh. All were written at Akbar's court, so his revolt is told from Akbar's side."
+  },
+  {
+   "label": "debated",
+   "text": "Why the Uzbek nobles rebelled: Mughal writers call it ingratitude, while modern historians see a struggle between Akbar and powerful nobles over how much independence they would keep."
+  }
+ ],
+ "related": [
+  "akbar",
+  "bairam-khan",
+  "hemu"
+ ],
+ "sources": [
+  {
+   "title": "Abul Fazl, The Akbarnama, translated by H. Beveridge",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "John F. Richards, The Mughal Empire (The New Cambridge History of India, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Mughal+Empire+Richards",
+   "unverified": true
+  },
+  {
+   "title": "Ali Quli Khan Zaman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ali_Quli_Khan_Zaman",
+   "unverified": true
+  }
+ ]
+}

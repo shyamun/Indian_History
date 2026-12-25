@@ -1,0 +1,82 @@
+{
+ "id": "nandivarman-iii",
+ "name": "Nandivarman III",
+ "names": {
+  "hi": "नंदिवर्मन तृतीय",
+  "kn": "ಮೂರನೇ ನಂದಿವರ್ಮ",
+  "ta": "மூன்றாம் நந்திவர்மன்",
+  "te": "మూడవ నందివర్మ",
+  "ml": "നന്ദിവർമൻ മൂന്നാമൻ"
+ },
+ "tagline": "Pallava king of Kanchipuram in the 9th century who beat the Pandyas at Tellaru and was praised in Tamil poetry",
+ "life": "9th century (dates debated)",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "kanchipuram"
+ ],
+ "summary": "Nandivarman III was a Pallava king of Kanchipuram in the ninth century, when the Pallavas and the Pandyas of Madurai were fighting over the Kaveri delta. He won a battle against the Pandyas at Tellaru, but the Pandya king Srimara Srivallabha recovered. He is remembered as a patron of Tamil poets, and a Tamil inscription in Thailand names a tank after one of his titles.",
+ "story": [
+  {
+   "heading": "Heir of Kanchi",
+   "when": "9th century",
+   "text": [
+    "He was the son of the Pallava king Dantivarman and a grandson of [[person:nandivarman-ii-pallavamalla|Nandivarman II Pallavamalla]]. He married Shankha, a Rashtrakuta princess, probably a daughter of Amoghavarsha I, and their son Nripatunga later ruled after him. Historians date his reign differently: many give about 846–869, while others place it earlier in the century."
+   ]
+  },
+  {
+   "heading": "Tellaru",
+   "when": "9th century",
+   "text": [
+    "His best-known victory was over the Pandyas at Tellaru, in the northern Tamil country, and later inscriptions call him 'Nandivarman who fought at Tellaru'. He is said to have pursued the retreating army as far as the Vaigai river. But the Pandya king Srimara Srivallabha stayed strong, and Pandya records claim a victory over the Pallavas near Kumbakonam.",
+    "Between the two kingdoms, local chiefs changed sides to gain land. In these years [[person:vijayalaya-chola|Vijayalaya]], a Chola chief whose family was probably subordinate to the Pallavas, took Thanjavur. Read [[event:vijayalaya-takes-thanjavur|Vijayalaya takes Thanjavur]]."
+   ]
+  },
+  {
+   "heading": "Poets and traders",
+   "when": "9th century",
+   "text": [
+    "A Tamil poem by an unknown poet, the Nandikkalambakam, praises him, and the poet Perundevanar is said to have put the Mahabharata into Tamil under his patronage. Across the Bay of Bengal, a damaged Tamil inscription at Takua Pa in southern Thailand names a tank Avaninaranam, probably after his title Avaninaranan, and says it was for the benefit of the Manigramam merchant guild and others. It shows Tamil traders settled overseas in his time."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was one of the last strong Pallava kings. After him his sons seem to have shared the kingdom, and within a few decades the Cholas under [[person:aditya-i|Aditya I]] took the Pallava lands."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Pallava copper plates and stone inscriptions, Pandya records of the same wars, and the Takua Pa inscription in Thailand."
+  },
+  {
+   "label": "tradition",
+   "text": "The Nandikkalambakam and later stories told about him."
+  },
+  {
+   "label": "debated",
+   "text": "The years of his reign and of the battle of Tellaru, and how far his power reached overseas."
+  }
+ ],
+ "related": [
+  "nandivarman-ii-pallavamalla",
+  "vijayalaya-chola",
+  "amoghavarsha-i"
+ ],
+ "sources": [
+  {
+   "title": "Takua Pa tank inscription, edited by Emmanuel Francis (DHARMA project, Pallava epigraphy)",
+   "url": "https://erc-dharma.github.io/tfa-pallava-epigraphy/texts/htmloutput/DHARMA_INSPallava00148.html"
+  },
+  {
+   "title": "R. Gopalan, History of the Pallavas of Kanchi (University of Madras, 1928)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Pallavas+of+Kanchi+Gopalan",
+   "unverified": true
+  },
+  {
+   "title": "Nandivarman III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nandivarman_III",
+   "unverified": true
+  }
+ ]
+}

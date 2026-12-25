@@ -1,0 +1,74 @@
+{
+ "id": "devabhuti",
+ "name": "Devabhuti",
+ "names": {
+  "hi": "देवभूति",
+  "kn": "ದೇವಭೂತಿ",
+  "ta": "தேவபூதி",
+  "te": "దేవభూతి",
+  "ml": "ദേവഭൂതി"
+ },
+ "tagline": "Last king of the Shunga dynasty, killed in a plot by his minister around 73 BCE",
+ "life": "died c. 73 BCE",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "pataliputra",
+  "vidisha"
+ ],
+ "summary": "Devabhuti was the last of the ten Shunga kings who, by the Puranas' count, ruled the Ganga plain and Malwa after Pushyamitra. The Puranas say he was overthrown by his minister Vasudeva, who founded the Kanva dynasty. A much later writer, Banabhatta, tells of a king killed by a slave girl in disguise. Almost nothing else is known about him.",
+ "story": [
+  {
+   "heading": "The tenth Shunga",
+   "when": "c. 83–73 BCE",
+   "text": [
+    "The [[dynasty:shungas-and-kanvas|Shunga]] kings are known mostly from the king lists of the Puranas, which name ten rulers over 112 years, beginning with [[person:pushyamitra-shunga|Pushyamitra]] around 185 BCE. Devabhuti comes last. The lists give him a reign of about ten years, which places him around 83 to 73 BCE, but names and figures differ between manuscripts. No inscription or coin is known that can be firmly tied to him."
+   ]
+  },
+  {
+   "heading": "A plot at court",
+   "when": "c. 73 BCE",
+   "text": [
+    "The Puranas say that his minister, [[person:vasudeva-kanva|Vasudeva]], overthrew him and took the throne, founding the Kanva dynasty, which lasted about 45 years. Some seven centuries later, Banabhatta's Harshacharita, a life of King Harsha, adds a story: the pleasure-loving Devabhuti, it says, was killed by a slave girl disguised as the queen, at the bidding of Vasudeva. This is a moral tale told long after, but it agrees with the Puranas that the minister was behind his fall. Read [[event:shunga-dynasty|the Shunga dynasty]].",
+    "Some historians think that Shunga princes kept ruling around Vidisha for a time after losing Pataliputra."
+   ]
+  }
+ ],
+ "legacy": [
+  "His fall ended the line that Pushyamitra had founded, itself by a coup, about 112 years before."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The king lists of the Puranas, and the story in Banabhatta's Harshacharita, written in the 7th century CE. Both were written long after his time."
+  },
+  {
+   "label": "debated",
+   "text": "The length and dates of his reign, which vary between Purana manuscripts, and whether Shunga rule went on in Vidisha after him. The record of his life is very thin."
+  }
+ ],
+ "related": [
+  "pushyamitra-shunga",
+  "vasudeva-kanva",
+  "bhagabhadra"
+ ],
+ "sources": [
+  {
+   "title": "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (1913)",
+   "url": "https://archive.org/search?query=Purana+Text+of+the+Dynasties+of+the+Kali+Age",
+   "unverified": true
+  },
+  {
+   "title": "The Harsa-carita of Bana, trans. E. B. Cowell and F. W. Thomas (1897)",
+   "url": "https://archive.org/search?query=Harsa-carita+Cowell+Thomas",
+   "unverified": true
+  },
+  {
+   "title": "Shunga Empire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shunga_Empire",
+   "unverified": true
+  }
+ ]
+}

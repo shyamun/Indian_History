@@ -1,0 +1,86 @@
+{
+ "id": "purandar-singha",
+ "name": "Purandar Singha",
+ "names": {
+  "hi": "पुरंदर सिंह",
+  "kn": "ಪುರಂದರ ಸಿಂಹ",
+  "ta": "புரந்தர் சிங்கர்",
+  "te": "పురందర్ సింఘ",
+  "ml": "പുരന്ദർ സിംഹ"
+ },
+ "tagline": "Last king of the Ahom dynasty of Assam: a boy king in 1818, then the Company's tributary ruler of Upper Assam from 1833 to 1838",
+ "life": "died 1846",
+ "regions": [
+  "northeast",
+  "east"
+ ],
+ "places": [
+  "jorhat",
+  "guwahati"
+ ],
+ "summary": "Purandar Singha was the last king of the Ahom dynasty, which had ruled the Brahmaputra valley for nearly six hundred years. A faction of ministers put him on the throne as a boy in 1818, but a Burmese invasion drove him out the next year and he spent years in exile in Company territory. After the Burmese war the Company made him tributary ruler of Upper Assam in 1833. In 1838 it removed him and annexed his lands, and Ahom rule came to an end.",
+ "story": [
+  {
+   "heading": "A boy king in a broken kingdom",
+   "when": "1818–1826",
+   "text": [
+    "He came from a branch of the Ahom royal family that lived in exile at Silmari, in Company-ruled Bengal. Little is recorded of his early life, and his year of birth is uncertain. In early 1818 the powerful minister Ruchinath Burhagohain, who had turned against King Chandrakanta Singha, brought Purandar to Jorhat and had him proclaimed king. He was still a boy, and his father Brajanath and Ruchinath held the real power.",
+    "In 1819 a Burmese army returned to Assam, defeated his forces and put Chandrakanta back on the throne. Purandar fled to Guwahati and then to Bengal. He asked the Company for help, which it refused, and raised troops of his own, but his attempts to win back the throne failed. By about 1821 the Burmese ruled Assam directly. They were driven out only by the Company's war of 1824–26, which ended with [[event:treaty-of-yandabo|the treaty of Yandabo]]."
+   ]
+  },
+  {
+   "heading": "The Company's king",
+   "when": "1833–1838",
+   "text": [
+    "The treaty left Assam in Company hands. Its agent [[person:david-scott|David Scott]] governed it at first, and Lower Assam, around Guwahati, stayed under direct Company rule. In 1833 the Company chose Purandar, rather than the older claimant Chandrakanta, as ruler of Upper Assam, without Sadiya and the Matak country in the far east. Records show that he held his court at Jorhat, with a Company detachment stationed there, and was to pay a tribute of 50,000 rupees a year. Among his officials was the young Maniram Dutta Barua, later known as [[person:maniram-dewan|Maniram Dewan]].",
+    "Within a few years he fell behind with the tribute and asked for it to be reduced, saying the country had not recovered from the Burmese years. An inquiry by the Company's commissioner, Francis Jenkins, reported misgovernment and corruption. In 1838 the Company removed him and annexed Upper Assam, and the [[dynasty:ahoms|Ahom]] kingdom came to an end."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1838–1846",
+   "text": [
+    "Reports say he refused a pension of 1,000 rupees a month, because he hoped to be restored, but his petitions to the Governor-General were turned down. He died at Jorhat in 1846 and was buried in a maidam, a royal burial mound, there. In 1857 Maniram Dewan planned to restore the monarchy under Purandar's grandson, Kandarpeswar Singha; the plot was discovered and Maniram was hanged."
+   ]
+  }
+ ],
+ "legacy": [
+  "His removal ended Ahom rule and brought the whole Brahmaputra valley under the Company, which soon turned Upper Assam into tea country."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company records: the reports of David Scott and his successors, the agreement of 1833 and Francis Jenkins's inquiry before the annexation."
+  },
+  {
+   "label": "tradition",
+   "text": "Assamese buranjis (chronicles), which describe the court of his reigns and remember him as a ruler too fond of wealth."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he failed through his own misrule, as Company officials reported, or because the tribute was too heavy for a land ruined by war, as he argued."
+  }
+ ],
+ "related": [
+  "david-scott",
+  "maniram-dewan",
+  "gambhir-singh"
+ ],
+ "sources": [
+  {
+   "title": "Edward Gait, A History of Assam (1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "S. L. Baruah, A Comprehensive History of Assam (1985)",
+   "url": "https://openlibrary.org/search?q=A+Comprehensive+History+of+Assam+Baruah",
+   "unverified": true
+  },
+  {
+   "title": "Purandar Singha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Purandar_Singha",
+   "unverified": true
+  }
+ ]
+}

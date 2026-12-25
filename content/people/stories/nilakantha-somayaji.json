@@ -1,0 +1,78 @@
+{
+ "id": "nilakantha-somayaji",
+ "name": "Nilakantha Somayaji",
+ "names": {
+  "hi": "नीलकंठ सोमयाजी",
+  "kn": "ನೀಲಕಂಠ ಸೋಮಯಾಜಿ",
+  "ta": "நீலகண்ட சோமயாஜி",
+  "te": "నీలకంఠ సోమయాజి",
+  "ml": "നീലകണ്ഠ സോമയാജി"
+ },
+ "tagline": "Kerala astronomer who reworked the planetary models so that the planets circle the sun",
+ "life": "1444–c. 1545",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "tirurangadi"
+ ],
+ "summary": "Nilakantha Somayaji was a Nambudiri Brahmin astronomer from the Nila river country of Kerala, the best known member of the Kerala school after its founder Madhava. Around 1500 he wrote the Tantrasangraha, in which he changed the old planetary model so that the five planets move around the sun while the sun moves around the earth. In old age he wrote the fullest of all commentaries on Aryabhata. He also used and improved the Kerala school's infinite series for pi.",
+ "story": [
+  {
+   "heading": "Trikkandiyur",
+   "when": "1444–c. 1500",
+   "text": [
+    "He tells us in his own writings that he was born in June 1444, in a house called Kelallur at Trikkandiyur near Tirur. His father was Jatavedas. The title Somayaji shows that he performed the Soma sacrifice of the Vedas. He learned Vedanta and astronomy from a teacher named Ravi, and followed Damodara, son of the astronomer Parameshvara, who is said to have studied with [[person:madhava-of-sangamagrama|Madhava of Sangamagrama]]. He recorded eclipses that he watched in 1467 and 1501, and insisted that methods be tested against what was seen in the sky."
+   ]
+  },
+  {
+   "heading": "The Tantrasangraha",
+   "when": "c. 1500",
+   "text": [
+    "His main book, the Tantrasangraha, has 432 verses in eight chapters. In it he corrected the old rules for Mercury and Venus. In his later writings he made clear what this meant: all five planets, Mercury, Venus, Mars, Jupiter and Saturn, go round the sun in eccentric orbits, while the sun goes round the earth. The Danish astronomer Tycho Brahe put forward a similar picture in Europe in 1588, nearly a century later. Nobody has shown that either knew of the other."
+   ]
+  },
+  {
+   "heading": "A commentary on Aryabhata",
+   "when": "after 1500",
+   "text": [
+    "Late in life he wrote his commentary on [[person:aryabhata|Aryabhata]]'s book of 499, the longest ever written on it, with discussion of eclipses, planetary models and even questions of physics. Read [[event:aryabhatiya|the story of the Aryabhatiya]]. Explaining why Aryabhata had called his value of pi approximate, he argued that the exact ratio of a circle's circumference to its diameter can never be stated. He also gave Madhava's series for pi and a version that adds up much faster. Other works include the Golasara and the Siddhantadarpana."
+   ]
+  }
+ ],
+ "legacy": [
+  "Around 1530 Jyeshthadeva wrote the Yuktibhasha in Malayalam, which explains and proves the results of Madhava and Nilakantha, and the Tantrasangraha was still being studied in Kerala centuries later. Read about the [[dynasty:cheras-and-zamorins|Kerala coast]] where this school worked."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own works, which give his birth date, family and teachers, the Tantrasangraha with its later commentaries, and the Yuktibhasha."
+  },
+  {
+   "label": "debated",
+   "text": "The year of his death, which is known only roughly, and whether his model should be called partly heliocentric, since the earth stays at the centre."
+  }
+ ],
+ "related": [
+  "aryabhata",
+  "madhava-of-sangamagrama",
+  "bhaskara-i"
+ ],
+ "sources": [
+  {
+   "title": "Nilakantha Somayaji (MacTutor History of Mathematics, University of St Andrews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Nilakantha/",
+   "unverified": true
+  },
+  {
+   "title": "K. Ramasubramanian and M. S. Sriram (translators), Tantrasaṅgraha of Nīlakaṇṭha Somayājī (Hindustan Book Agency and Springer, 2011)",
+   "url": "https://www.ms.uky.edu/~sohum/ma330/files/chennai_talks/Tantrasangraha%20%20-%20Ramasubramanian_Sriram%20(2011).pdf",
+   "unverified": true
+  },
+  {
+   "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "ranajit-malla",
+ "name": "Ranajit Malla",
+ "names": {
+  "hi": "रणजीत मल्ल",
+  "kn": "ರಣಜಿತ್ ಮಲ್ಲ",
+  "ta": "ரணஜித் மல்லர்",
+  "te": "రణజిత్ మల్లుడు",
+  "ml": "രണജിത് മല്ല"
+ },
+ "tagline": "Last Malla king of Bhaktapur, the final Newar kingdom of the Kathmandu valley to fall to Gorkha",
+ "life": "reigned 1722–1769",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Ranajit Malla ruled Bhaktapur, one of the three Newar kingdoms of the Kathmandu valley, for about 47 years from 1722. His kingdom was the last to fall to Prithvi Narayan Shah of Gorkha, in November 1769. The old king was allowed to leave for Varanasi, where he spent his last years. Little is recorded about his long reign beyond his buildings and its end.",
+ "story": [
+  {
+   "heading": "King of Bhaktapur",
+   "when": "1722–1768",
+   "text": [
+    "He was the son of Bhupatindra Malla, the builder of Bhaktapur's palace of fifty-five windows and the Nyatapola temple, and came to the throne in 1722. He was one of [[dynasty:kings-of-nepal|the Malla kings]] who divided the valley between them. Local histories credit him with the gilded gate of his palace, known as the Golden Gate, and with a bell at the Vatsala Durga temple beside it. Bhaktapur, like the other valley towns, lived largely on trade with Tibet.",
+    "The three Malla kingdoms were often at war with each other and sometimes called in hill rulers as allies. Some Nepali writers say the young [[person:prithvi-narayan-shah|Prithvi Narayan Shah]] spent time at Ranajit's court before he became king of Gorkha in 1743."
+   ]
+  },
+  {
+   "heading": "The last to fall",
+   "when": "1768–1769",
+   "text": [
+    "Gorkha troops took Kathmandu in September 1768 and Patan soon after. Their kings, [[person:jaya-prakash-malla|Jaya Prakash Malla]] and Tej Narsingh Malla, fled to Bhaktapur, now the last independent kingdom of the valley. Gorkha forces attacked in 1769 and took the city in November. Read [[event:gorkha-conquest-of-kathmandu|the Gorkha conquest of Kathmandu]].",
+    "Ranajit Malla, by then an old man, was allowed to leave for Varanasi. A tradition says that from the pass of Chandragiri he looked back at the valley and sang a song of sorrow. He died in Varanasi; the year is not certain."
+   ]
+  }
+ ],
+ "legacy": [
+  "With his departure the rule of the Malla kings in the Kathmandu valley, more than five centuries old, came to an end."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions and buildings in Bhaktapur, Newar chronicles, and the account of the Capuchin missionaries who were in the valley."
+  },
+  {
+   "label": "tradition",
+   "text": "His song at Chandragiri and stories of the young Prithvi Narayan at his court."
+  }
+ ],
+ "related": [
+  "prithvi-narayan-shah",
+  "jaya-prakash-malla"
+ ],
+ "sources": [
+  {
+   "title": "Malla kings of Bhaktapur (bhaktapur.com)",
+   "url": "https://www.bhaktapur.com/malla-kings-of-bhaktapur/"
+  },
+  {
+   "title": "Mary Shepherd Slusser, Nepal Mandala: A Cultural Study of the Kathmandu Valley (Princeton, 1982)",
+   "url": "https://openlibrary.org/search?q=Nepal+Mandala+Slusser",
+   "unverified": true
+  },
+  {
+   "title": "Ludwig F. Stiller, The Rise of the House of Gorkha (1973)",
+   "url": "https://openlibrary.org/search?q=Rise+of+the+House+of+Gorkha+Stiller",
+   "unverified": true
+  }
+ ]
+}

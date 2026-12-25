@@ -1,0 +1,93 @@
+{
+ "id": "nagabhata-ii",
+ "name": "Nagabhata II",
+ "names": {
+  "hi": "नागभट द्वितीय",
+  "kn": "ಎರಡನೇ ನಾಗಭಟ",
+  "ta": "இரண்டாம் நாகபட்டர்",
+  "te": "రెండవ నాగభటుడు",
+  "ml": "നാഗഭടൻ രണ്ടാമൻ"
+ },
+ "tagline": "Gurjara-Pratihara king who took Kannauj from a Pala-backed ruler and brought his family to the Ganga plain, early 800s",
+ "life": "r. c. 795–833",
+ "regions": [
+  "ganga",
+  "west",
+  "central"
+ ],
+ "places": [
+  "kannauj",
+  "gwalior"
+ ],
+ "summary": "Nagabhata II was the king who brought the Gurjara-Pratiharas from Rajasthan and Malwa to the Ganga plain. He drove out Chakrayudha, the Pala-backed king of Kannauj, defeated the Pala king Dharmapala near Munger in Bihar, and seems to have made Kannauj his capital. He was also beaten by the Rashtrakuta king Govinda III, and historians still argue about the order of these wars. His grandson Mihira Bhoja built on what he had won.",
+ "story": [
+  {
+   "heading": "Heir to a fighting family",
+   "when": "c. 795",
+   "text": [
+    "He was the son of [[person:vatsaraja|Vatsaraja]], the Pratihara king who first pushed east towards the Ganga and was defeated there by the Rashtrakuta king Dhruva. The family's own praise-poem, set up at Gwalior in his grandson's time, traces its line back to Lakshmana, the brother of Rama, and lists Nagabhata's deeds after those of Nagabhata I and Vatsaraja.",
+    "When he came to the throne, probably in the 790s, his family held lands in Rajasthan and Malwa but had lost the first round of the contest for Kannauj, the old imperial city of the north."
+   ]
+  },
+  {
+   "heading": "The contest for Kannauj",
+   "when": "c. 800–815",
+   "text": [
+    "Kannauj was then ruled by Chakrayudha, a king installed by the Pala king [[person:dharmapala|Dharmapala]] of Bengal. Nagabhata defeated Chakrayudha and took the city. He then met Dharmapala's army near Munger (Monghyr) in Bihar and won. After this he used the titles of an overlord, such as maharajadhiraja, 'great king of kings'.",
+    "He did not hold the field alone. The Rashtrakuta king [[person:govinda-iii|Govinda III]] marched north from the Deccan and defeated him, and Rashtrakuta records say that Dharmapala and Chakrayudha also submitted to Govinda. Some historians place Govinda's campaign around 800, before Nagabhata took Kannauj; others put Nagabhata's victories first. Either way, the Rashtrakutas went home and the Pratiharas stayed.",
+    "The Gwalior praise-poem claims much more: that he overcame the kings of Andhra, Sindh, Vidarbha and Kalinga, took hill forts in Anarta (north Gujarat), Malwa and other lands, and beat people it calls Turushkas, usually understood as Arab forces in the west. Lists like this are royal praise and cannot all be checked."
+   ]
+  },
+  {
+   "heading": "The wider kingdom",
+   "when": "c. 815–833",
+   "text": [
+    "A few records of his reign survive. A stone inscription at Buchkala, near Jodhpur in Rajasthan, is dated in a year that corresponds to 815; it records a temple built by a local queen in his time. Years later his grandson [[person:mihira-bhoja|Mihira Bhoja]] renewed a grant of land in Gurjaratra, in Rajasthan, that Nagabhata and his father had made, and historians read another of Bhoja's grants, from Barah in the Ganga plain, as restoring Nagabhata's arrangements there.",
+    "His son Ramabhadra ruled only a few years after him. A Jain tradition written down centuries later tells of a king called Ama who died in 833, and some historians identify Ama with Nagabhata II; others reject this and think he died some years earlier."
+   ]
+  }
+ ],
+ "legacy": [
+  "He brought his family to Kannauj. Whether or not he made it his capital, his grandson ruled the north from there for half a century. Read [[event:mihira-bhoja|the story of Mihira Bhoja]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Gwalior praise-poem of his grandson's reign, the Buchkala inscription of 815, later grants that renew his gifts, and the records of the Palas and Rashtrakutas, which describe the same wars from their side."
+  },
+  {
+   "label": "tradition",
+   "text": "Jain stories, written centuries later, of a king Ama of Kannauj, whom some historians identify with him."
+  },
+  {
+   "label": "debated",
+   "text": "The order of his wars with the Palas and with Govinda III, whether Kannauj became the Pratihara capital under him or only under Bhoja, and the year of his death."
+  }
+ ],
+ "related": [
+  "vatsaraja",
+  "mihira-bhoja",
+  "govinda-iii"
+ ],
+ "sources": [
+  {
+   "title": "Nagabhata II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nagabhata_II",
+   "unverified": true
+  },
+  {
+   "title": "Epigraphia Indica, volume 9 (Archaeological Survey of India): the Buchkala inscription, dated Vikrama 872 (815 CE)",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_09/032563/260"
+  },
+  {
+   "title": "Rama Shankar Tripathi, History of Kanauj to the Moslem Conquest (Indian Book Shop, 1937)",
+   "url": "https://openlibrary.org/search?q=History+of+Kanauj+to+the+Moslem+Conquest+Tripathi",
+   "unverified": true
+  },
+  {
+   "title": "B. N. Puri, The History of the Gurjara-Pratihāras (Hind Kitabs, 1957)",
+   "url": "https://openlibrary.org/search?q=The+History+of+the+Gurjara-Pratiharas+Puri",
+   "unverified": true
+  }
+ ]
+}

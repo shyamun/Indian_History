@@ -1,0 +1,87 @@
+{
+ "id": "zhou-enlai",
+ "name": "Zhou Enlai",
+ "names": {
+  "hi": "झोउ एनलाई",
+  "kn": "ಜೌ ಎನ್‌ಲೈ",
+  "ta": "சூ என்லாய்",
+  "te": "చౌ ఎన్‌లై",
+  "ml": "ചൗ എൻലായ്"
+ },
+ "tagline": "Premier of China from 1949 to 1976, who agreed Panchsheel with Nehru, failed to settle the border in 1960 and offered terms during the war of 1962",
+ "life": "1898–1976",
+ "regions": [
+  "tibetchina",
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "phy_tibet"
+ ],
+ "summary": "Zhou Enlai ran the government of the People's Republic of China for its first twenty-six years and was its chief diplomat. To Indians he was first the smiling face of 'Hindi-Chini bhai bhai': in 1954 he came to Delhi and agreed the five principles of Panchsheel with Nehru. By 1960 the two countries were quarrelling over their border, and his talks in Delhi failed. In 1962 he proposed terms in the middle of the war, and China then declared a ceasefire on its own.",
+ "story": [
+  {
+   "heading": "The diplomat",
+   "when": "1898–1954",
+   "text": [
+    "He was born in 1898 in Jiangsu, in eastern China, studied in Japan and France, and joined the Chinese Communist Party in the early 1920s. He stood beside Mao Zedong through the long civil war, and when the People's Republic was founded in October 1949 he became its premier and, until 1958, its foreign minister. India was among the first countries to recognise the new state, and it stayed friendly when Chinese forces entered Tibet in 1950. In April 1954 the two countries signed an agreement on trade with Tibet, and in June Zhou came to Delhi. He and [[person:jawaharlal-nehru|Nehru]] issued a joint statement that named the five principles of peaceful coexistence, Panchsheel, as the basis of their relations."
+   ]
+  },
+  {
+   "heading": "Friends who drew different maps",
+   "when": "1955–1960",
+   "text": [
+    "In April 1955 both men attended the conference of Asian and African states at Bandung in Indonesia, and Zhou toured India again at the end of 1956. But the two governments drew the border differently. In a letter of January 1959 Zhou wrote that the boundary had never been formally settled and that China did not accept the McMahon Line. That year the Dalai Lama fled to India, and Indian police were killed in a clash near the Kongka Pass.",
+    "In April 1960 Zhou came to Delhi for a week of talks with Nehru. Many historians say he hinted at a trade: China would accept the McMahon Line in the east if India accepted China's hold on Aksai Chin in the west. Nehru, under pressure from Parliament and the press, would not agree. Officials of both sides then wrote separate reports that reached opposite conclusions."
+   ]
+  },
+  {
+   "heading": "War and after",
+   "when": "1961–1976",
+   "text": [
+    "From late 1961 India placed small posts in the disputed areas. On 20 October 1962 Chinese forces attacked in both sectors. Read [[event:india-china-war|the war of 1962]]. On 24 October Zhou proposed that both sides pull back twenty kilometres from the 'line of actual control' and negotiate; India refused. On 21 November China declared a ceasefire on its own, pulled back in the east and kept Aksai Chin. It did not fully accept the proposals for a settlement made at Colombo that December.",
+    "China then drew closer to Pakistan. In 1963 Zhou's government signed a border agreement with Pakistan over land in the north of Kashmir that India claims. In July 1971 he received the American envoy Henry Kissinger, who had flown secretly to Beijing from Pakistan, months before the [[event:bangladesh-liberation-war|war over Bangladesh]]. He died in Beijing on 8 January 1976."
+   ]
+  }
+ ],
+ "legacy": [
+  "The words 'line of actual control', which he used in his proposals of 1959 and 1962, still name the border that India and China have never agreed."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The letters between Nehru and Zhou, which India published in White Papers from 1959; records of their meetings; the reports of the officials in 1960; and Chinese documents opened later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Zhou really offered an east-for-west trade in 1960 and India missed a settlement, and whether China's attack of 1962 was a planned blow or an answer to India's forward posts."
+  }
+ ],
+ "related": [
+  "jawaharlal-nehru",
+  "v-k-krishna-menon",
+  "sirimavo-bandaranaike"
+ ],
+ "sources": [
+  {
+   "title": "Panchsheel (Ministry of External Affairs, Government of India)",
+   "url": "https://mea.gov.in/Uploads/PublicationDocs/191_panchsheel.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Minutes of the second meeting between Premier Zhou Enlai and Nehru (Wilson Center Digital Archive)",
+   "url": "https://digitalarchive.umd.edu/document/minutes-second-meeting-between-premier-zhou-enlai-and-nehru",
+   "unverified": true
+  },
+  {
+   "title": "Ameya Pratap Singh, Would you care for a 'package deal'? The future of a territorial swap on the disputed Sino-Indian boundary (Asia Research Institute, NUS)",
+   "url": "https://ari.nus.edu.sg/app-essay-ameya-pratap-singh"
+  },
+  {
+   "title": "Chen Jian, Zhou Enlai: A Life (Harvard University Press, 2024)",
+   "url": "https://openlibrary.org/search?q=Chen+Jian+Zhou+Enlai+A+Life",
+   "unverified": true
+  }
+ ]
+}

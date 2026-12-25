@@ -1,0 +1,74 @@
+{
+ "id": "chimasaheb",
+ "name": "Chimasaheb",
+ "names": {
+  "hi": "चिमासाहेब",
+  "kn": "ಚಿಮಾಸಾಹೇಬ್",
+  "ta": "சிமாசாகேப்",
+  "te": "చిమాసాహెబ్",
+  "ml": "ചിമാസാഹേബ്"
+ },
+ "tagline": "Younger brother of the Raja of Kolhapur, suspected by the British of backing the risings there in 1857 and exiled to Karachi",
+ "life": "died 1869",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "kolhapur",
+  "karachi"
+ ],
+ "summary": "Chimasaheb was the younger brother of the Raja of Kolhapur, a Maratha state in the southern Maratha country. In 1857 a sepoy regiment at Kolhapur rose, and in December a plot to seize the town was uncovered. The British suspected Chimasaheb of being behind these plans. They deported him to Karachi in Sindh, where he died in exile in 1869.",
+ "story": [
+  {
+   "heading": "Kolhapur in 1857",
+   "when": "1857",
+   "text": [
+    "Kolhapur was ruled by a branch of Shivaji's family, the line founded by [[person:tarabai|Tarabai]] in the early eighteenth century; read [[dynasty:marathas|the Marathas]]. In 1857 its raja, Chimasaheb's elder brother, stayed loyal to the British, who later honoured him.",
+    "The [[event:revolt-of-1857|revolt of 1857]] reached the Bombay army too. On 31 July 1857 part of the 27th Bombay Native Infantry at Kolhapur rose, killed some of its British officers and left the station. Most of the men were caught in the following weeks, and many were executed in public. In December a second plot was found in Kolhapur town, where armed men tried to seize the town gates; a British force under Colonel George Le Grand Jacob put it down."
+   ]
+  },
+  {
+   "heading": "Suspicion and exile",
+   "when": "1857–1869",
+   "text": [
+    "The British came to believe that Chimasaheb had encouraged both risings and had been in touch with agents of [[person:nana-sahib|Nana Sahib]] and with discontented men in other Maratha towns. He was arrested and sent far from home, to Karachi in Sindh, where he was kept under guard. He died there in 1869. In 1858 the chief of Nargund, [[person:bhaskar-rao-bhave|Bhaskar Rao Bhave]], rose not far away; with Kolhapur, such risings showed that 1857 was not only a northern revolt."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Kolhapur as a patriot of 1857 who paid for it with exile."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British reports of the Kolhapur mutiny and the December plot, including the memoir of Colonel Le Grand Jacob, Western India before and during the Mutinies (1871)."
+  },
+  {
+   "label": "debated",
+   "text": "The record of what he actually did is thin and comes almost entirely from the British side, which suspected him; how far he planned or led the risings is not clear."
+  }
+ ],
+ "related": [
+  "tarabai",
+  "bhaskar-rao-bhave",
+  "nana-sahib"
+ ],
+ "sources": [
+  {
+   "title": "George Le Grand Jacob, Western India before and during the Mutinies (1871)",
+   "url": "https://openlibrary.org/search?q=Western+India+before+and+during+the+Mutinies+Jacob",
+   "unverified": true
+  },
+  {
+   "title": "Kaye and Malleson, History of the Indian Mutiny, vol. 5, book 14, chapter 4",
+   "url": "https://ibiblio.org/britishraj/KayeMalleson5/bk14ch04.html",
+   "unverified": true
+  },
+  {
+   "title": "Kolhapur-Savantvadi Revolts against British Rule (GKToday)",
+   "url": "https://www.gktoday.in/kolhapur-savantvadi-revolts-against-british-rule/",
+   "unverified": true
+  }
+ ]
+}

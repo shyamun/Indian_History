@@ -1,0 +1,79 @@
+{
+ "id": "appa-sahib-bhonsle",
+ "name": "Appa Sahib Bhonsle",
+ "names": {
+  "hi": "अप्पा साहब भोंसले",
+  "kn": "ಅಪ್ಪಾ ಸಾಹೇಬ ಭೋಸ್ಲೆ",
+  "ta": "அப்பா சாகிப் போன்ஸ்லே",
+  "te": "అప్పా సాహెబ్ భోంస్లే",
+  "ml": "അപ്പാ സാഹിബ് ഭോൺസ്ലെ"
+ },
+ "tagline": "Bhonsle raja of Nagpur (Mudhoji II) who signed a treaty with the Company, turned on it in 1817, lost his throne and died a fugitive",
+ "life": "died 1840",
+ "regions": [
+  "central",
+  "deccan"
+ ],
+ "places": [
+  "nagpur"
+ ],
+ "summary": "Appa Sahib, who ruled as Mudhoji II, was a member of the Bhonsle family that governed Nagpur within [[dynasty:marathas|the Maratha confederacy]]. He became regent in 1816, signed a subsidiary alliance with the East India Company, and in 1817 took the throne after the death of his cousin, which British inquiries blamed on him. In November 1817 he joined the Peshwa's war on the Company and was beaten at Sitabuldi. Deposed and sent away under guard, he escaped and spent more than twenty years in exile.",
+ "story": [
+  {
+   "heading": "Regent and raja",
+   "when": "1816–1817",
+   "text": [
+    "He was the son of Vyankoji (Venkaji) Bhonsle, a brother of Raghoji II, the raja of Nagpur. When Raghoji died in March 1816, his only son Parsoji was unable to rule, and Appa Sahib was chosen regent against some opposition at court. To make himself secure he asked the British resident, Richard Jenkins, for the defensive alliance the Company had first offered to Raghoji, and a treaty was signed on 27 May 1816: Nagpur would pay for a Company force and keep troops of its own.",
+    "On 1 February 1817 Parsoji was found dead. The British historian James Grant Duff, writing in 1826, said Appa Sahib had him strangled at night, and British inquiries at the time reached the same finding. Appa Sahib took the throne. Even British writers said that, once raja, he wanted above all to escape his dependence on the Company, as the Peshwa was trying to do at Pune."
+   ]
+  },
+  {
+   "heading": "Sitabuldi",
+   "when": "November 1817 – May 1818",
+   "text": [
+    "When the Peshwa [[person:baji-rao-ii|Baji Rao II]] rose against the Company in November 1817, Appa Sahib took his side. On 24 November he accepted a robe of honour and a title from the Peshwa's envoy, and his troops attacked the residency on the Sitabuldi hills on 26–27 November. British accounts say the small garrison held out for about eighteen hours until a cavalry charge turned the fight. After a second defeat outside Nagpur in December he submitted. Read [[event:end-of-the-maratha-wars|how the last Maratha war ended]].",
+    "[[person:lord-hastings|Lord Hastings]], the governor-general, wanted him deposed, but at first agreed to restore him with reduced powers and lands in January 1818. British officials soon said he was writing to the Peshwa and to hill chiefs and holding back his forts. He was arrested and sent under guard towards Allahabad, and a young grandson of Raghoji II, Raghoji III, was placed on the throne."
+   ]
+  },
+  {
+   "heading": "Fugitive",
+   "when": "1818–1840",
+   "text": [
+    "On the way, in May 1818, he bribed his guards and escaped. He took refuge in the Mahadeo hills, where, British accounts say, he sought support among the hill chiefs and the Pindari leader Chitu, and he later went on to the Punjab and to Jodhpur. Maharaja Man Singh of Jodhpur sheltered him and refused to hand him over to the Company. Accounts of his end differ: one nineteenth-century British history says he died at Lahore as a pensioner of [[person:ranjit-singh|Ranjit Singh]], while most later accounts say he died at Jodhpur in July 1840."
+   ]
+  }
+ ],
+ "legacy": [
+  "After 1818 Nagpur survived only as a dependent state, ruled for years by the British resident, and in 1854 the Company annexed it when Raghoji III died without a natural heir."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The treaty of 1816 and the reports of the resident Richard Jenkins, used by James Grant Duff and later British historians such as J. C. Marshman."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he ordered Parsoji's death, which rests on British inquiries, and where he died."
+  }
+ ],
+ "related": [
+  "baji-rao-ii",
+  "lord-hastings",
+  "ranjit-singh"
+ ],
+ "sources": [
+  {
+   "title": "James Grant Duff, History of the Mahrattas, vol. 3 (1826), chapter 17",
+   "url": "https://www.ibiblio.org/britishraj/Duff3/chapter17.html"
+  },
+  {
+   "title": "John Clark Marshman, The History of India, vol. 2, chapter 28",
+   "url": "https://ibiblio.org/britishraj/Marshman2/chapter28.html"
+  },
+  {
+   "title": "Mudhoji II of Nagpur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mudhoji_II_of_Nagpur",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "sadashivrao-bhau",
+ "name": "Sadashivrao Bhau",
+ "names": {
+  "hi": "सदाशिवराव भाऊ",
+  "kn": "ಸದಾಶಿವರಾವ್ ಭಾವು",
+  "ta": "சதாசிவராவ் பாவ்",
+  "te": "సదాశివరావు భావ్",
+  "ml": "സദാശിവറാവു ഭാവു"
+ },
+ "tagline": "Cousin of the Peshwa who ran Maratha finances, beat the Nizam at Udgir and died leading the Maratha army at Panipat",
+ "life": "1730–1761",
+ "regions": [
+  "deccan",
+  "ganga"
+ ],
+ "places": [
+  "pune",
+  "panipat",
+  "delhi"
+ ],
+ "summary": "Sadashivrao Bhau, son of Chimaji Appa and cousin of the Peshwa Balaji Bajirao, managed the Peshwa's government in Pune and beat the Nizam at Udgir in 1760. That year he led the largest Maratha army ever sent north, against Ahmad Shah Durrani. He was killed at Panipat on 14 January 1761, with the Peshwa's heir and tens of thousands of others. Maratha ballads remember his courage; many historians, then and now, question his strategy.",
+ "story": [
+  {
+   "heading": "The cousin in Pune",
+   "when": "1730–1759",
+   "text": [
+    "He was born in 1730, the son of Chimaji Appa, the younger brother and general of the Peshwa Baji Rao I. He grew up in the Peshwa's household with his cousin [[person:balaji-baji-rao|Balaji Bajirao]], who became Peshwa in 1740. In 1747 he led an army into the Karnataka country.",
+    "According to C. A. Kincaid and D. B. Parasnis, he wanted the post of the Peshwa's diwan, the officer who ran the government. When Balaji refused, he began to correspond with the Kolhapur branch of the Maratha royal family, which offered him land and forts. The quarrel ended when the post fell vacant and the Peshwa gave it to him. In early 1760 he defeated the Nizam at Udgir and won large lands in the Deccan."
+   ]
+  },
+  {
+   "heading": "The march to Panipat",
+   "when": "1760–1761",
+   "text": [
+    "In March 1760 he led a great army north to drive out [[person:ahmad-shah-durrani|Ahmad Shah Durrani]]. With him went the Peshwa's young son [[person:vishwasrao|Vishwasrao]] as nominal commander, the trained infantry and guns of [[person:ibrahim-khan-gardi|Ibrahim Khan Gardi]], and a huge crowd of servants, traders and pilgrims. Suraj Mal of Bharatpur joined him and then left after quarrels over strategy and over Delhi. In August Bhau took Delhi and, short of money, melted the silver ceiling of the Diwan-i-Khas for coin. In October he stormed Kunjpura.",
+    "Then Ahmad Shah crossed the Yamuna behind him and cut his road south. For two months his camp at Panipat starved. On 14 January 1761 the Marathas attacked. By midday they seemed to be winning, but the Afghan reserves turned the battle. Vishwasrao was killed, and Bhau fought on and was not seen again; a headless body later identified as his was found among the dead. Read [[event:third-battle-of-panipat|the third battle of Panipat]]."
+   ]
+  },
+  {
+   "heading": "Hero or blunderer?",
+   "when": "after 1761",
+   "text": [
+    "Marathi chronicles such as the Bhausahebanchi Bakhar and ballads honour his courage. His critics, among them some Maratha chiefs of the time and later historians, blame him for the crowded camp, for losing his allies and for fighting a set battle instead of the mobile warfare the Marathas knew best. His defenders say he was trapped by hunger and by a lack of allies he could not control. Because his death was never fully certain, at least one man later claimed to be the lost Bhau and was treated as an impostor."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Maharashtra his name, with Panipat, stands for both disaster and sacrifice, and his strategy is still argued over."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Letters from the Maratha camp in the Peshwa's archives, the Persian account of Kashiraj Pandit from the Afghan side, and Persian and Afghan histories."
+  },
+  {
+   "label": "tradition",
+   "text": "Marathi bakhars and powadas written after the battle."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was a reckless commander or a capable one trapped by circumstances."
+  }
+ ],
+ "related": [
+  "balaji-baji-rao",
+  "vishwasrao",
+  "ahmad-shah-durrani"
+ ],
+ "sources": [
+  {
+   "title": "C. A. Kincaid and D. B. Parasnis, A History of the Maratha People, vol. 3 (Oxford, 1925)",
+   "url": "https://archive.org/stream/historyofmaratha03kincuoft/historyofmaratha03kincuoft_djvu.txt"
+  },
+  {
+   "title": "T. S. Shejwalkar, Panipat 1761 (Deccan College, 1946)",
+   "url": "https://openlibrary.org/search?q=Panipat+1761+Shejwalkar",
+   "unverified": true
+  },
+  {
+   "title": "Uday S. Kulkarni, Solstice at Panipat (2011)",
+   "url": "https://openlibrary.org/search?q=Solstice+at+Panipat",
+   "unverified": true
+  }
+ ]
+}

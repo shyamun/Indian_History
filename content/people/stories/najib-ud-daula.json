@@ -1,0 +1,82 @@
+{
+ "id": "najib-ud-daula",
+ "name": "Najib-ud-daula (Najib Khan)",
+ "names": {
+  "hi": "नजीबुद्दौला (नजीब ख़ाँ)",
+  "kn": "ನಜೀಬ್-ಉದ್-ದೌಲ (ನಜೀಬ್ ಖಾನ್)",
+  "ta": "நஜீப்-உத்-தௌலா (நஜீப் கான்)",
+  "te": "నజీబ్-ఉద్-దౌలా (నజీబ్ ఖాన్)",
+  "ml": "നജീബ്-ഉദ്-ദൗള (നജീബ് ഖാൻ)"
+ },
+ "tagline": "Afghan soldier who rose to rule the upper doab and Delhi, and was Ahmad Shah Durrani's chief Indian ally at Panipat",
+ "life": "died 1770",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "delhi",
+  "panipat"
+ ],
+ "summary": "Najib Khan was a Yusufzai Afghan who came to India in the 1740s as a soldier, served the Rohilla chiefs and built up lands of his own in the upper Ganga-Yamuna doab. He became the chief Indian ally of Ahmad Shah Durrani, fought beside him at Panipat in 1761, and then ruled Delhi for most of the 1760s on behalf of the absent emperor. Maratha writers and many later historians saw him as the man who brought the Afghans back to India; accounts by his own followers present him as a shrewd and capable ruler.",
+ "story": [
+  {
+   "heading": "From soldier to lord of the doab",
+   "when": "1740s–1757",
+   "text": [
+    "He came from the Yusufzai Afghans of the country near Peshawar and arrived in India in the early 1740s, one of many Afghans who sought service in the north. He served under Ali Muhammad Khan, the Rohilla chief of the lands east of the Ganga, later called Rohilkhand. He gained lands of his own around Saharanpur and founded the town of Najibabad. In the civil war at the Mughal court in 1753 he fought for the emperor's party against the wazir Safdar Jang and rose in rank. Persian writers call him by his title, Najib-ud-daula."
+   ]
+  },
+  {
+   "heading": "Ally of the Afghans",
+   "when": "1757–1761",
+   "text": [
+    "When [[person:ahmad-shah-durrani|Ahmad Shah Durrani]] invaded in 1757 and sacked Delhi, Najib went over to him, and the Afghan king made him mir bakhshi, the chief military officer of the empire. Later that year a Maratha army under Raghunathrao drove him out of Delhi. In 1759 the Maratha general Dattaji Shinde besieged him at Shukratal on the Ganga, until Ahmad Shah's return relieved him. Maratha letters and many later historians say that Najib, along with others such as the scholar Shah Waliullah, called Ahmad Shah back to India; others stress that the Afghan king had reasons of his own to come.",
+    "At Panipat he was Ahmad Shah's chief Indian ally. He persuaded [[person:shuja-ud-daula|Shuja-ud-daula]] of Awadh to join the Afghan side, and on 14 January 1761 his Rohilla troops held part of the Afghan line, where they suffered heavily from Ibrahim Khan Gardi's guns. Read [[event:third-battle-of-panipat|the story of the third battle of Panipat]]."
+   ]
+  },
+  {
+   "heading": "Master of Delhi",
+   "when": "1761–1770",
+   "text": [
+    "When Ahmad Shah went home, he recognised [[person:shah-alam-ii|Shah Alam II]] as emperor and left Najib as the real power in Delhi. Shah Alam stayed away in the east, and for most of the 1760s Najib governed the capital in his name. It was a hard task. The treasury was empty; the Jats of Bharatpur under Suraj Mal threatened Delhi, until Suraj Mal was killed in a fight with Najib's forces near the city in 1763; and Sikh bands raided his lands in the doab again and again.",
+    "He died in October 1770 and was buried at Najibabad. His son Zabita Khan inherited his lands. Soon afterwards the Marathas under Mahadji Shinde returned to Delhi, and in 1772 they brought Shah Alam back to his capital."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the strongest of the Afghan chiefs who settled in north India, and for a decade after Panipat he kept Delhi out of Maratha hands."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories of the time, Maratha letters from the north, and Kashiraj Pandit's eyewitness account of Panipat."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was the main force calling Ahmad Shah to India, and how to judge him: Maratha accounts portray him as their chief enemy and schemer, while writers close to him praise his skill and caution as a ruler."
+  }
+ ],
+ "related": [
+  "ahmad-shah-durrani",
+  "shuja-ud-daula",
+  "shah-alam-ii"
+ ],
+ "sources": [
+  {
+   "title": "Najib ad-Dawlah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Najib_ad-Dawlah",
+   "unverified": true
+  },
+  {
+   "title": "Jadunath Sarkar, Fall of the Mughal Empire, volume 2 (1934)",
+   "url": "https://openlibrary.org/search?q=Fall+of+the+Mughal+Empire+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Battles of Panipat (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battles-of-Panipat",
+   "unverified": true
+  }
+ ]
+}

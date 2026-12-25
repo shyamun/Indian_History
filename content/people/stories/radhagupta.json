@@ -1,0 +1,76 @@
+{
+ "id": "radhagupta",
+ "name": "Radhagupta",
+ "names": {
+  "hi": "राधागुप्त",
+  "kn": "ರಾಧಗುಪ್ತ",
+  "ta": "ராதாகுப்தர்",
+  "te": "రాధగుప్తుడు",
+  "ml": "രാധാഗുപ്തൻ"
+ },
+ "tagline": "Chief minister who, in the Buddhist legend of Ashoka, helped him win the throne",
+ "life": "3rd century BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Radhagupta is known only from the Ashokavadana, a Sanskrit collection of Buddhist legends about [[person:ashoka|Ashoka]] put together in northern India centuries after his time. There he is Ashoka's chief minister, who backs him against his elder half-brother [[person:susima|Susima]] and sets the trap in which Susima dies. No inscription names him, and nothing outside the legend is known of his life.",
+ "story": [
+  {
+   "heading": "The minister in the legend",
+   "when": "c. 273–268 BCE",
+   "text": [
+    "In the Ashokavadana, the ministers of the old king [[person:bindusara|Bindusara]] turn against Susima, the heir he favoured, and support Ashoka instead. Radhagupta is the minister who stands closest to Ashoka, and Ashoka later makes him his chief minister. When Bindusara dies and Susima marches on Pataliputra to claim the throne, Radhagupta guards the city for Ashoka. In the story he has a pit filled with burning coals and covered over at one of the gates, and Susima falls into it and dies. Read [[event:ashoka-becomes-king|how Ashoka became king]].",
+    "The Sri Lankan chronicles, which tell a different version of the struggle, do not name him."
+   ]
+  },
+  {
+   "heading": "Friend in a past life",
+   "when": "in the legend",
+   "text": [
+    "The Ashokavadana ties Radhagupta to Ashoka by a story of rebirth. In an earlier life, it says, Ashoka was a small boy who playfully offered a handful of dust to the Buddha, and the friend beside him, who joined his hands in respect, was reborn as Radhagupta. In the tale of the king's last days, when his ministers stop his gifts to the monks, it is Radhagupta whom the old Ashoka asks who is now the lord of the earth."
+   ]
+  }
+ ],
+ "legacy": [
+  "He stands for the ministers and the army who, in a time with no fixed rule of succession, could decide which prince became king."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "One text only: the Ashokavadana, written down centuries after Ashoka with a religious purpose. Everything said about Radhagupta, including his part in Susima's death, comes from it."
+  },
+  {
+   "label": "evidence",
+   "text": "No inscription or coin names him. Ashoka's own edicts say nothing about how he came to the throne."
+  },
+  {
+   "label": "debated",
+   "text": "Whether a real chief minister lies behind the figure, or whether he is a character of the legend."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "susima",
+  "bindusara"
+ ],
+ "sources": [
+  {
+   "title": "John S. Strong, The Legend of King Asoka: A Study and Translation of the Asokavadana (Princeton, 1983)",
+   "url": "https://openlibrary.org/search?q=The+Legend+of+King+Asoka+Strong",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Asoka and the Decline of the Mauryas (1961; revised 1997)",
+   "url": "https://openlibrary.org/search?q=Asoka+and+the+Decline+of+the+Mauryas+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Radhagupta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Radhagupta",
+   "unverified": true
+  }
+ ]
+}

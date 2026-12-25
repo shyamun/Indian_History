@@ -1,0 +1,80 @@
+{
+ "id": "nandivarman-ii-pallavamalla",
+ "name": "Nandivarman II Pallavamalla",
+ "names": {
+  "hi": "नंदिवर्मन द्वितीय पल्लवमल्ल",
+  "kn": "ಇಮ್ಮಡಿ ನಂದಿವರ್ಮ ಪಲ್ಲವಮಲ್ಲ",
+  "ta": "இரண்டாம் நந்திவர்மன் பல்லவமல்லன்",
+  "te": "రెండవ నందివర్మ పల్లవమల్ల",
+  "ml": "നന്ദിവർമൻ രണ്ടാമൻ പല്ലവമല്ലൻ"
+ },
+ "tagline": "Pallava king chosen as a boy, who lost Kanchi for a time to the Chalukyas and went on to rule for more than sixty years",
+ "life": "reigned c. 731–796",
+ "regions": [
+  "south",
+  "deccan"
+ ],
+ "places": [
+  "kanchipuram"
+ ],
+ "summary": "Nandivarman II, also called Pallavamalla, was chosen as king of the Pallavas of Kanchipuram as a boy of about twelve, from a distant branch of the royal family. Around 740 the Chalukya king Vikramaditya II defeated him and entered his capital, but he survived and kept his throne. He went on to rule for more than sixty years, fighting the Pandyas and making an alliance with the new Rashtrakuta power. He built the Vaikuntha Perumal temple at Kanchipuram, whose sculpted panels seem to tell the story of his family.",
+ "story": [
+  {
+   "heading": "A boy chosen as king",
+   "when": "c. 731",
+   "text": [
+    "After the great builder king [[person:narasimhavarman-ii|Narasimhavarman II]], called Rajasimha, the main Pallava line ended within a few years. Around 731 King Parameshvaravarman II died, apparently with no adult heir. Later Pallava inscriptions and the labelled panels of the Vaikuntha Perumal temple suggest that officials and leading men of the kingdom chose a prince of about twelve from a branch of the family descended from a distant ancestor. Not everyone accepted him, and an inscription remembers his general Udayachandra fighting rivals on his behalf."
+   ]
+  },
+  {
+   "heading": "Defeat and survival",
+   "when": "c. 740",
+   "text": [
+    "His weakness gave the Chalukyas their chance. Around 740 [[person:vikramaditya-ii|Vikramaditya II]] of Badami [[event:chalukyas-take-kanchipuram|defeated him and entered Kanchipuram]]. The Chalukya grants say the young king fled, but that the victor spared the city and returned treasure to its temples. Pallava records say nothing of this defeat, which is normal, since kings rarely recorded their losses. Nandivarman survived and kept his throne, and the Chalukyas themselves were overthrown about ten years later."
+   ]
+  },
+  {
+   "heading": "A long reign",
+   "when": "c. 740–796",
+   "text": [
+    "For the rest of his reign he faced the Pandyas of Madurai, who were growing stronger in the far south, and the Rashtrakutas, who replaced the Chalukyas in the Deccan. With the Rashtrakuta [[person:dantidurga|Dantidurga]] he seems to have made peace: inscriptions suggest that he married a Rashtrakuta princess named Reva, often said to be Dantidurga's daughter, and that their son Dantivarman succeeded him. Dantivarman's son, [[person:nandivarman-iii|Nandivarman III]], ruled at Kanchi in the next century.",
+    "He built the Vaikuntha Perumal temple to Vishnu at Kanchipuram. Its sculpted panels, with short labels, show scenes from the history of the Pallava kings, including what seems to be his own choice as king."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kanchi remained a great city of temples and learning under him. The Vaikuntha Perumal temple, with its carved story of the dynasty, is one of the few places where an Indian royal family told its history in sculpture."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Pallava copper-plate grants and inscriptions of his reign and later, the labelled panels of the Vaikuntha Perumal temple, and the grants of his Chalukya enemies, which describe his defeat."
+  },
+  {
+   "label": "debated",
+   "text": "How exactly he was chosen, how the temple panels should be read, and whether his queen Reva was really Dantidurga's daughter."
+  }
+ ],
+ "related": [
+  "vikramaditya-ii",
+  "narasimhavarman-ii",
+  "dantidurga"
+ ],
+ "sources": [
+  {
+   "title": "Pallava dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Pallava-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "C. Minakshi, Administration and Social Life under the Pallavas (University of Madras, 1938)",
+   "url": "https://openlibrary.org/search?q=Administration+and+Social+Life+under+the+Pallavas",
+   "unverified": true
+  },
+  {
+   "title": "Nandivarman II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nandivarman_II",
+   "unverified": true
+  }
+ ]
+}

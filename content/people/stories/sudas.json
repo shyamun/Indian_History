@@ -1,0 +1,72 @@
+{
+ "id": "sudas",
+ "name": "Sudas",
+ "names": {
+  "hi": "सुदास",
+  "kn": "ಸುದಾಸ",
+  "ta": "சுதாஸ்",
+  "te": "సుదాసుడు",
+  "ml": "സുദാസ്"
+ },
+ "tagline": "King of the Bharata tribe who, the Rigveda says, defeated an alliance of ten kings on the Ravi",
+ "life": "c. 1400–1200 BCE (dates debated)",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore"
+ ],
+ "summary": "Sudas was a chief of the Bharatas, one of the tribes of the Punjab in the age of [[event:rigveda|the Rigveda]]. Hymns in its seventh book say that he defeated a coalition of ten kings beside the Parushni, the river now called the Ravi, with the seer [[person:vasishtha|Vasishtha]] as his priest. He is one of the very few rulers in the hymns whose deeds are told in any detail. Everything we know of him comes from a handful of poems.",
+ "story": [
+  {
+   "heading": "Son of Pijavana",
+   "when": "c. 1400–1200 BCE",
+   "text": [
+    "The hymns call him Paijavana, the son or descendant of Pijavana, and link him with Divodasa, an earlier Bharata chief praised in the sixth book. The Bharatas were cattle herders who moved with their herds and fought their neighbours for cows and pasture. Their chief was a rajan, a leader of his clan rather than a king with a capital and officials.",
+    "Two families of poets served him. Hymns in the third book link [[person:vishvamitra|Vishvamitra]] and his family, the Kushikas, with Sudas and the Bharatas. Hymns in the seventh book give that role to Vasishtha and his family."
+   ]
+  },
+  {
+   "heading": "The battle of the ten kings",
+   "when": "c. 1400–1200 BCE",
+   "text": [
+    "The main account is hymn 7.18, with shorter mentions in 7.33 and 7.83. Ten kings joined against Sudas. The poet names tribes such as the Purus, Turvashas, Anus and Druhyus, and some smaller peoples. The battle was fought on the Parushni, the Ravi, the river that flows past Lahore today. The hymn says the enemies tried to cross the river or turn its waters, and were drowned or routed, and that Indra gave the victory because of Vasishtha's prayers.",
+    "The same hymn tells of another victory, over a leader named Bheda beside the Yamuna, and ends with Vasishtha praising the gifts of cows, horses and chariots that Sudas gave him. Such praise of a patron's generosity is common at the end of Vedic hymns."
+   ]
+  }
+ ],
+ "legacy": [
+  "His victory may explain why the Bharatas became the leading tribe of the Punjab. They later joined the Purus to form the Kurus of the later Vedic age, and the name Bharata came in time to stand for India itself."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A few hymns of the Rigveda, mainly 7.18, 7.33 and 7.83, composed by poets of his own time or soon after and passed down by memory. No inscription or object names him."
+  },
+  {
+   "label": "debated",
+   "text": "His date, where exactly the battle took place, and how far a poem of praise can be read as a record of a real war. Historians accept that it remembers a real conflict among the tribes of the Punjab, but the details are poetic."
+  }
+ ],
+ "related": [
+  "vasishtha",
+  "vishvamitra"
+ ],
+ "sources": [
+  {
+   "title": "Battle of the Ten Kings (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ten_Kings",
+   "unverified": true
+  },
+  {
+   "title": "Ralph T. H. Griffith (translator), The Hymns of the Rigveda (1896), book 7 (sacred-texts.com)",
+   "url": "https://sacred-texts.com/hin/rigveda/rv07000.htm",
+   "unverified": true
+  },
+  {
+   "title": "Stephanie W. Jamison and Joel P. Brereton (translators), The Rigveda: The Earliest Religious Poetry of India (Oxford, 2014)",
+   "url": "https://openlibrary.org/search?q=Rigveda+Jamison+Brereton",
+   "unverified": true
+  }
+ ]
+}

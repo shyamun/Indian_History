@@ -1,0 +1,77 @@
+{
+ "id": "phuntsog-namgyal",
+ "name": "Phuntsog Namgyal",
+ "names": {
+  "hi": "फुंत्सोग नामग्याल",
+  "kn": "ಫುಂತ್ಸೋಗ್ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "புன்ட்சோக் நம்கியால்",
+  "te": "ఫుంత్సోగ్ నామ్‌గ్యాల్",
+  "ml": "ഫുന്ത്സോഗ് നംഗ്യാൽ"
+ },
+ "tagline": "First Chogyal of Sikkim, crowned by three lamas at Yuksom in 1642",
+ "life": "c. 1604–1670",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "gangtok"
+ ],
+ "summary": "Phuntsog Namgyal was the first Chogyal, the 'righteous king', of Sikkim. Tradition says that three Tibetan lamas crowned him at Yuksom in 1642, and his family went on to rule Sikkim until 1975. He is remembered for bringing the Lepchas, Bhutias and Limbus together under one throne and for making Buddhism the faith of the court. Nearly all we know of him comes from the royal family's history and from Buddhist tradition.",
+ "story": [
+  {
+   "heading": "The king the lamas found",
+   "when": "c. 1604–1642",
+   "text": [
+    "Family histories say he was born in about 1604, the son of Guru Tenzing, and that he descended in the fifth generation from Khye Bumsa, a prince from Kham in eastern Tibet. Khye Bumsa is said to have sworn brotherhood with the Lepcha chief Thekong Tek, which the royal family later saw as the start of its bond with the people of the valleys.",
+    "The best-known story of the founding is told by Buddhist tradition. Three lamas, coming from the north, the west and the south, met at Yuksom in the hills of west Sikkim. Following a prophecy credited to Guru Rinpoche, that a man named Phuntsog would come from the east to be king, they sent out a search. They found Phuntsog near present-day Gangtok, churning milk, and he gave them food and shelter. Taking him to be the chosen one, they crowned him in 1642 on a stone seat at Norbugang near Yuksom, sprinkling him with water from a sacred urn."
+   ]
+  },
+  {
+   "heading": "Building a kingdom",
+   "when": "1642–1670",
+   "text": [
+    "Yuksom became the first capital. The royal history says that Phuntsog divided the land into twelve districts, each under a Lepcha governor, and set up a council of ministers. With the lamas he spread Buddhism of the Nyingma school among the Lepchas. The idea of the three peoples of Sikkim, Lepcha, Bhutia and Limbu, living as one, is credited to his reign, and the royal history speaks of a written agreement among them in 1663.",
+    "The same history says his kingdom reached into the Chumbi valley of Tibet, the hills that are now Darjeeling, and parts of eastern Nepal. He died in 1670 and his son [[person:tensung-namgyal|Tensung Namgyal]] followed him. The line he founded is told on the page of [[dynasty:kingdom-of-sikkim|the Kingdom of Sikkim]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The stone coronation seat at Norbugang, near Yuksom, is still shown as the place where Sikkim's kingdom began, and the three peoples he is said to have united remain at the heart of Sikkim's sense of itself."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The crowning by three lamas, the prophecy and the scene of milk-churning come from Buddhist tradition and the royal family's own history."
+  },
+  {
+   "label": "evidence",
+   "text": "The record is thin. The main written account is the history of Sikkim compiled in 1908 by [[person:thutob-namgyal|Thutob Namgyal]] and his queen, more than 250 years after his reign; his birth year and the agreement of 1663 are known only from such family histories."
+  },
+  {
+   "label": "debated",
+   "text": "How far his kingdom really reached, and how the agreement among the three peoples should be read."
+  }
+ ],
+ "related": [
+  "tensung-namgyal",
+  "thutob-namgyal",
+  "palden-thondup-namgyal"
+ ],
+ "sources": [
+  {
+   "title": "Phuntsog Namgyal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Phuntsog_Namgyal",
+   "unverified": true
+  },
+  {
+   "title": "Rabdentse Ruins (Ministry of Tourism, Government of India)",
+   "url": "https://rural.tourism.gov.in/Rabdentse-Ruins-attraction.html",
+   "unverified": true
+  },
+  {
+   "title": "Andrew Duff, Sikkim: Requiem for a Himalayan Kingdom (2015)",
+   "url": "https://openlibrary.org/search?q=Sikkim+Requiem+for+a+Himalayan+Kingdom+Duff",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "pratap-singh",
+ "name": "Pratap Singh",
+ "names": {
+  "hi": "प्रताप सिंह",
+  "kn": "ಪ್ರತಾಪ್ ಸಿಂಗ್",
+  "ta": "பிரதாப் சிங்",
+  "te": "ప్రతాప్ సింగ్",
+  "ml": "പ്രതാപ് സിങ്"
+ },
+ "tagline": "Maharaja of Jammu and Kashmir for forty years, who lost his powers to a British-led council and saw roads, a railway and colleges built",
+ "life": "1848–1925",
+ "regions": [
+  "himalaya",
+  "northwest"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Pratap Singh, grandson of [[person:gulab-singh|Gulab Singh]], ruled Jammu and Kashmir from 1885 to 1925. From his first days the British placed a Resident at his court, and in 1889 they took his powers away on a charge of secret dealings with Russia, which he denied. Under the council that ruled in his place, and later under him, the state got a land settlement, cart roads, its first railway, electricity and colleges.",
+ "story": [
+  {
+   "heading": "A Resident at court",
+   "when": "1848–1889",
+   "text": [
+    "He was born in Jammu in July 1848, the eldest son of Maharaja [[person:ranbir-singh|Ranbir Singh]]. His father had wished his younger son Amar Singh to succeed, but when Ranbir died in September 1885 the British chose Pratap. At the same moment they turned their officer at Srinagar into a full Resident, something the earlier Maharajas had long resisted.",
+    "The British were worried about Russia's advance in Central Asia and wanted a firm hold on the northern frontier. In 1889 the Resident produced letters said to show that the Maharaja had been in secret touch with Russia. Pratap Singh was removed from power. He denied writing the letters, and the case was raised in the British Parliament, but a council headed by the Resident, with his brothers Amar Singh and Ram Singh, ran the state for the next sixteen years. Around the same time the British set up their own Gilgit Agency on the state's northern frontier."
+   ]
+  },
+  {
+   "heading": "Roads, fields and schools",
+   "when": "1889–1925",
+   "text": [
+    "In those years Walter Lawrence, a British settlement officer, surveyed the land of the valley. His settlement fixed what peasants owed and gave them secure hereditary rights to their fields, though not ownership. The Jhelum Valley cart road from Rawalpindi reached Srinagar in the 1890s, a railway joined Jammu to Sialkot in 1890, a hydroelectric plant began work at Mohora in 1907, and the Banihal cart road joined Jammu and Srinagar in 1922. Sri Pratap College opened in Srinagar in 1905 and the Prince of Wales College in Jammu in 1907.",
+    "In 1905 the council was wound up and Pratap Singh got back much of his authority, though he still had to consult the Resident on major matters. The state's troops served the British on the frontier in the 1890s and in large numbers in the First World War. Life for the valley's Muslim majority, most of them poor tenants and artisans, remained hard, and their grievances would burst out a few years after his death.",
+    "He had no surviving son. When he died in September 1925, his nephew [[person:hari-singh|Hari Singh]] succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Much of the state's first modern road, rail, power and college network was built in his reign, much of it under British direction."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Residency and Government of India records, Walter Lawrence's book The Valley of Kashmir (1895), debates in the British Parliament and the state's own administration reports."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Russian letters of 1889 were genuine, and how much of the progress of his reign was his own work rather than the Resident's."
+  }
+ ],
+ "related": [
+  "ranbir-singh",
+  "hari-singh",
+  "gulab-singh"
+ ],
+ "sources": [
+  {
+   "title": "Partap Singh's British Rule (Kashmir Life)",
+   "url": "https://kashmirlife.net/partap-singhs-british-rule-56245/"
+  },
+  {
+   "title": "Pratap Singh of Jammu and Kashmir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pratap_Singh_of_Jammu_and_Kashmir",
+   "unverified": true
+  },
+  {
+   "title": "Mridu Rai, Hindu Rulers, Muslim Subjects: Islam, Rights, and the History of Kashmir (Hurst, 2004)",
+   "url": "https://openlibrary.org/search?q=Hindu+Rulers+Muslim+Subjects+Mridu+Rai",
+   "unverified": true
+  },
+  {
+   "title": "Walter R. Lawrence, The Valley of Kashmir (Henry Frowde, 1895)",
+   "url": "https://openlibrary.org/search?q=The+Valley+of+Kashmir+Lawrence",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "pandita-ramabai",
+ "name": "Pandita Ramabai",
+ "names": {
+  "hi": "पंडिता रमाबाई",
+  "kn": "ಪಂಡಿತಾ ರಮಾಬಾಯಿ",
+  "ta": "பண்டிதா ரமாபாய்",
+  "te": "పండిత రమాబాయి",
+  "ml": "പണ്ഡിത രമാബായി"
+ },
+ "tagline": "Sanskrit scholar and young widow who opened homes and schools for widows in Bombay, Pune and Kedgaon",
+ "life": "1858–1922",
+ "regions": [
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "pune",
+  "bombay",
+  "calcutta"
+ ],
+ "summary": "Pandita Ramabai learned Sanskrit from her father, which was rare for a girl in her time, and was honoured by scholars in Calcutta with the title Pandita. Widowed young with a small daughter, she spoke for the education of women in Pune, travelled to England and America and became a Christian. In 1889 she opened a home and school for widows, the Sharada Sadan, and later the Mukti mission at Kedgaon near Pune. She was one of the most admired and most attacked [[dynasty:reformers|reformers]] of her age.",
+ "story": [
+  {
+   "heading": "A wandering scholar",
+   "when": "1858–1882",
+   "text": [
+    "She was born Rama Dongre in 1858 in a Marathi Brahmin family. Her father, Anant Shastri Dongre, believed that women could learn Sanskrit and taught his wife and daughter. The family lived as wandering reciters of the epics and Puranas. Her parents died in a famine in the 1870s, and Ramabai and her brother travelled on across India. In 1878 they reached Calcutta, where scholars gave her the titles Pandita and Sarasvati.",
+    "In 1880 she married Bipin Behari Medhvi, a Bengali lawyer of a lower caste, against the rules of caste. Their daughter Manorama was born in 1881, and her husband died of cholera soon afterwards."
+   ]
+  },
+  {
+   "heading": "Pune, England and America",
+   "when": "1882–1889",
+   "text": [
+    "Ramabai moved to Pune, where reformers such as [[person:mahadev-govind-ranade|M. G. Ranade]] welcomed her. She founded the Arya Mahila Samaj, a society of women, and told the Hunter Commission on education in 1882 that India needed women teachers and women doctors. In 1883 she went to England hoping to study medicine, which her deafness made impossible. There, at Wantage, she was baptised a Christian.",
+    "In 1886 she went to America, where Anandibai Joshi was graduating as a doctor. Her book The High-Caste Hindu Woman (1887) described the lives of child brides and widows, and its sales and her lectures raised money for a school."
+   ]
+  },
+  {
+   "heading": "Homes for widows",
+   "when": "1889–1922",
+   "text": [
+    "In 1889 she opened the Sharada Sadan, a home and school for widows, in Bombay; it soon moved to Pune. She said it would not try to convert anyone. But when some of the women chose to become Christians, orthodox Hindus and newspapers such as [[person:bal-gangadhar-tilak|Tilak]]'s Kesari attacked her, and some reformers withdrew their support. [[person:jyotirao-phule|Jyotirao Phule]] had been among the few to defend her right to change her faith.",
+    "In the famines of the late 1890s she brought girls and women from the stricken districts to land she had bought at Kedgaon, near Pune. There she built the Mukti ('freedom') mission, with homes, schools, workshops and farms. In her last years she translated the Bible into simple Marathi. She died at Kedgaon on 5 April 1922, a year after her daughter."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Mukti mission still works at Kedgaon. Historians now read her as one of the first Indian women to write about women's lives from the inside, while many of her contemporaries saw her conversions as a betrayal."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her own books and letters, the reports of the societies in America that funded her, Marathi newspapers of the time and the records of her mission."
+  },
+  {
+   "label": "debated",
+   "text": "Her conversion and the conversions at her homes were fiercely argued over in her lifetime; historians still weigh her religious mission against her work for women differently."
+  }
+ ],
+ "related": [
+  "mahadev-govind-ranade",
+  "jyotirao-phule",
+  "bal-gangadhar-tilak"
+ ],
+ "sources": [
+  {
+   "title": "Ramabai, Dongre Medhavi (Boston University, History of Missiology)",
+   "url": "https://www.bu.edu/missiology/ramabai-dongre-medhavi"
+  },
+  {
+   "title": "Pandita Ramabai (Making Britain, The Open University)",
+   "url": "https://university.open.ac.uk/research-projects/making-britain/content/pandita-ramabai",
+   "unverified": true
+  },
+  {
+   "title": "Meera Kosambi (ed.), Pandita Ramabai Through Her Own Words (Oxford University Press, 2000)",
+   "url": "https://openlibrary.org/search?q=Pandita+Ramabai+Through+Her+Own+Words",
+   "unverified": true
+  }
+ ]
+}

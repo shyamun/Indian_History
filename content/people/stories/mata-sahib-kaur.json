@@ -1,0 +1,90 @@
+{
+ "id": "mata-sahib-kaur",
+ "name": "Mata Sahib Kaur",
+ "names": {
+  "hi": "माता साहिब कौर",
+  "kn": "ಮಾತಾ ಸಾಹಿಬ್ ಕೌರ್",
+  "ta": "மாதா சாஹிப் கௌர்",
+  "te": "మాతా సాహిబ్ కౌర్",
+  "ml": "മാതാ സാഹിബ് കൗർ"
+ },
+ "tagline": "Wife of Guru Gobind Singh, honoured by Sikhs as the mother of the Khalsa",
+ "life": "c. 1681–c. 1747",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "anandpur",
+  "delhi"
+ ],
+ "summary": "Mata Sahib Kaur, born Sahib Devan at Rohtas in northern Punjab, married Guru Gobind Singh at Anandpur, according to Sikh accounts in 1700. Sikhs honour her as the mother of the Khalsa: those who take the Khalsa initiation are told that the Guru is their father and she their mother. She went through the years of war after the fall of Anandpur, and after the Guru's death lived in Delhi, where letters issued under her seal guided Sikh congregations.",
+ "story": [
+  {
+   "heading": "From Rohtas to Anandpur",
+   "when": "c. 1681–1700",
+   "text": [
+    "She was born at Rohtas, in the Jhelum district of today's Pakistan, the daughter of Bhai Ramu (Har Bhagwan), a Khatri follower of the Gurus. Sikh accounts say her parents vowed from her childhood to offer her in marriage to [[person:guru-gobind-singh|Guru Gobind Singh]]. The Guru, already married, at first declined. The marriage took place at Anandpur, by the usual account in April 1700. Sikh tradition holds that it was a spiritual union, and that the Guru gave her the Khalsa as her children."
+   ]
+  },
+  {
+   "heading": "The sweets in the amrit",
+   "when": "1699",
+   "text": [
+    "In most Sikh accounts she added sugar sweets to the water stirred with a sword at the first Khalsa initiation, at Vaisakhi 1699. Read [[event:founding-of-the-khalsa|the founding of the Khalsa]]. Some accounts, noticing that her marriage is dated a year later, give this act to the Guru's wife Mata Jito. The question remains open, but for Sikhs her place as mother of the Khalsa is settled."
+   ]
+  },
+  {
+   "heading": "War and travel",
+   "when": "1704–1708",
+   "text": [
+    "When Anandpur was given up in December 1704 (some accounts say 1705), she and Mata Sundari, another of the Guru's wives, were separated from him and taken to Delhi by Sikh escorts. Sikh accounts say she rejoined the Guru at Talwandi Sabo, and was with him in the Deccan in 1708. Shortly before his death at Nanded, he sent her back to Delhi."
+   ]
+  },
+  {
+   "heading": "Mother of the Khalsa in Delhi",
+   "when": "1708–c. 1747",
+   "text": [
+    "In Delhi she lived with Mata Sundari, and the two widows became a centre for the scattered Sikh community. Several hukamnamas, letters of instruction to congregations, survive under her seal from the years between about 1726 and 1734. She died in Delhi; the date is not certain, and 1747 is often given. Her memorial stands beside Mata Sundari's at Gurdwara Bala Sahib."
+   ]
+  }
+ ],
+ "legacy": [
+  "Every Khalsa initiation still names her as the spiritual mother of the initiate, and she is remembered as a woman who helped hold the [[dynasty:sikhs|Sikh]] community together after the last human Guru."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her own hukamnamas of the 1720s and 1730s, which show her issuing instructions to Sikh congregations."
+  },
+  {
+   "label": "tradition",
+   "text": "Her birth, marriage and travels with the Guru are known from later Sikh histories of the eighteenth and nineteenth centuries."
+  },
+  {
+   "label": "debated",
+   "text": "Whether she or Mata Jito added the sweets at the first initiation, and the dates of her marriage and death."
+  }
+ ],
+ "related": [
+  "guru-gobind-singh",
+  "sainapati",
+  "banda-singh-bahadur"
+ ],
+ "sources": [
+  {
+   "title": "Sahib Devan (The Sikh Encyclopedia)",
+   "url": "https://www.thesikhencyclopedia.com/sahib-devan"
+  },
+  {
+   "title": "Khushwant Singh, A History of the Sikhs, volume 1 (1963)",
+   "url": "https://openlibrary.org/search?q=A+History+of+the+Sikhs+Khushwant+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Mata Sahib Kaur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mata_Sahib_Kaur",
+   "unverified": true
+  }
+ ]
+}

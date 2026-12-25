@@ -1,0 +1,86 @@
+{
+ "id": "rajyavardhana",
+ "name": "Rajyavardhana",
+ "names": {
+  "hi": "राज्यवर्धन",
+  "kn": "ರಾಜ್ಯವರ್ಧನ",
+  "ta": "ராஜ்யவர்த்தனர்",
+  "te": "రాజ్యవర్ధనుడు",
+  "ml": "രാജ്യവർധനൻ"
+ },
+ "tagline": "Crown prince of Thanesar who fought the Hunas, defeated the king of Malava and was killed by Shashanka of Gauda",
+ "life": "died 606",
+ "regions": [
+  "ganga",
+  "himalaya"
+ ],
+ "places": [
+  "thanesar",
+  "kannauj"
+ ],
+ "summary": "Rajyavardhana was the elder son of King Prabhakaravardhana of Thanesar and the brother of Harsha and Rajyashri. In 605 he led his father's army against the Hunas, and came home to find his father dead. He then marched on Kannauj and defeated the king of Malava, who had killed his sister's husband, but was himself killed by Shashanka, the king of Gauda, in 606. His death brought his younger brother Harsha to the throne.",
+ "story": [
+  {
+   "heading": "The crown prince",
+   "when": "605",
+   "text": [
+    "Rajyavardhana was the heir of the Pushyabhuti, or Vardhana, family of Thanesar. In 605 his father [[person:prabhakaravardhana|Prabhakaravardhana]] sent him with an army against the Hunas in the north, towards the Himalayan foothills. His brother [[person:harsha|Harsha]], about fifteen, rode with him part of the way.",
+    "While they were away the old king fell gravely ill. Harsha hurried back to Thanesar. By the time Rajyavardhana returned, wounded, their father had died and their mother had chosen to die in the fire. The court poet Bana says that, grieving, he at first wanted to give up the throne and become an ascetic."
+   ]
+  },
+  {
+   "heading": "The march on Kannauj",
+   "when": "605–606",
+   "text": [
+    "Then news came that the king of Malava had attacked Kannauj, killed Grahavarman, the husband of his sister [[person:rajyashri|Rajyashri]], and imprisoned her. Rajyavardhana set out at once with a force of cavalry, leaving Harsha in Thanesar, and defeated the Malava army easily. Harsha's copper plates say he curbed Devagupta and other kings like unruly horses; Devagupta is usually taken to be the king of Malava."
+   ]
+  },
+  {
+   "heading": "Death in the enemy's camp",
+   "when": "606",
+   "text": [
+    "[[person:shashanka|Shashanka]] of Gauda, who had been advancing towards Kannauj, then killed him. Every account comes from Harsha's side. Bana says Rajyavardhana was lured by false friendliness and killed while alone and unarmed in his enemy's quarters. Harsha's Banskhera copper plate says he gave up his life in the house of his enemy because he kept his word. Xuanzang, who heard the story at Harsha's court, says Shashanka invited him to a meeting and murdered him. No account from Shashanka's side survives.",
+    "Harsha's grants remember Rajyavardhana as a devout follower of the Buddha, while they call their father a worshipper of the Sun and Harsha a devotee of Shiva. Read more in [[event:harsha-comes-to-power|Harsha comes to power]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His death made the sixteen-year-old Harsha king and began the long enmity between Kannauj and Gauda."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Harsha's copper-plate grants from Banskhera and Madhuban and his seals, which confirm that Rajyavardhana defeated Devagupta and died at an enemy's hands."
+  },
+  {
+   "label": "evidence",
+   "text": "Bana's Harshacharita and Xuanzang's record, both written from Harsha's side."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was killed by treachery, as Harsha's side says, or in a fight or failed negotiation that Shashanka's side might describe differently."
+  }
+ ],
+ "related": [
+  "harsha",
+  "shashanka",
+  "rajyashri"
+ ],
+ "sources": [
+  {
+   "title": "E. B. Cowell and F. W. Thomas (translators), The Harsa-carita of Bana (Royal Asiatic Society, 1897)",
+   "url": "https://openlibrary.org/search?q=Harsa-carita+of+Bana+Cowell+Thomas",
+   "unverified": true
+  },
+  {
+   "title": "D. Devahuti, Harsha: A Political Study (Oxford, 1970)",
+   "url": "https://openlibrary.org/search?q=Harsha+A+Political+Study+Devahuti",
+   "unverified": true
+  },
+  {
+   "title": "Harsha (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Harsha",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "sidhu-and-kanhu-murmu",
+ "name": "Sidhu and Kanhu Murmu",
+ "names": {
+  "hi": "सिदो और कान्हू मुर्मू",
+  "kn": "ಸಿಧು ಮತ್ತು ಕಾನ್ಹು ಮುರ್ಮು",
+  "ta": "சித்து, கான்ஹு முர்மு",
+  "te": "సిద్ధూ, కాన్హూ ముర్ము",
+  "ml": "സിധു, കാൻഹു മുർമു"
+ },
+ "tagline": "Santhal brothers of Bhognadih who led the Hul of 1855 against moneylenders, landlords and the Company",
+ "life": "died 1855 and 1856",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "bhognadih"
+ ],
+ "summary": "Sidhu and Kanhu Murmu were Santhal brothers from the village of Bhognadih, in the hills of today's Jharkhand. In 1855 they said that their god had called them to free the Santhals from moneylenders, landlords and Company officials, and on 30 June about ten thousand people gathered at Bhognadih to begin the Hul, the rising. The Company crushed it with troops and martial law, and perhaps fifteen thousand Santhals died. Sidhu was killed in 1855 and Kanhu in 1856, but the rising forced the British to give the Santhal country its own district and, later, laws to protect its land.",
+ "story": [
+  {
+   "heading": "The call at Bhognadih",
+   "when": "before June 1855",
+   "text": [
+    "In the early nineteenth century many Santhal families moved into the Damin-i-koh, the forested foot of the Rajmahal hills, and cleared it for farming. Traders, moneylenders and landlords from the plains followed, whom the Santhals called dikus. Debts at high interest took their crops and land, and the police and courts sided with the creditors.",
+    "Sidhu and Kanhu were brothers in a family of Bhognadih, with two more brothers, Chand and Bhairav, and two sisters, Phulo and Jhano. In 1855 Sidhu and Kanhu said that Thakur, the great spirit, had told them to drive out the outsiders and set up Santhal rule. Messages were sent from village to village."
+   ]
+  },
+  {
+   "heading": "The Hul",
+   "when": "1855–1856",
+   "text": [
+    "On 30 June 1855 about ten thousand Santhals met at Bhognadih and declared their own rule. Bands armed mostly with bows and axes attacked moneylenders, landlords and police posts, and for a time held much of the country between Bhagalpur and Birbhum. The Company sent troops. In November it declared martial law, and soldiers burned villages. British and Indian accounts agree that the dead ran into thousands; a common estimate is about fifteen thousand Santhals.",
+    "Sidhu was captured and killed in August 1855, betrayed, reports say, by people he had trusted. Kanhu, Chand and Bhairav fought on and were caught late in 1855, and Kanhu was executed in early 1856. Accounts differ on the exact dates."
+   ]
+  },
+  {
+   "heading": "What the rising changed",
+   "when": "1855 onwards",
+   "text": [
+    "Even before the fighting ended, the British passed an act in 1855 that made the Santhal Parganas a separate district, run from Dumka under simpler rules than the ordinary courts of Bengal. In 1876 a tenancy law limited the sale of Santhal land to outsiders. The Hul was the largest of the [[dynasty:adivasi-risings|Adivasi risings]] before [[person:birsa-munda|Birsa Munda]]'s Ulgulan of 1899, and Karl Marx noted it in his notes on Indian history."
+   ]
+  }
+ ],
+ "legacy": [
+  "30 June is kept as Hul Diwas, above all in Jharkhand, and the brothers are among the most honoured Adivasi heroes in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British official reports, military despatches and letters from 1855–56, the acts that created the Santhal Parganas, and Santhal accounts written down later in the century."
+  },
+  {
+   "label": "tradition",
+   "text": "Santhal songs and family memory keep much of the story, including the divine call and the roles of Phulo and Jhano."
+  },
+  {
+   "label": "debated",
+   "text": "The number of dead, and the exact dates and manner of the brothers' deaths, differ from source to source."
+  }
+ ],
+ "related": [
+  "birsa-munda",
+  "tilka-manjhi",
+  "droupadi-murmu"
+ ],
+ "sources": [
+  {
+   "title": "Santal rebellion (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Santal_rebellion",
+   "unverified": true
+  },
+  {
+   "title": "Remembering Santal Hul, a 19th Century Struggle Against Imperialism (The Wire)",
+   "url": "https://cms.thewire.in/politics/rights/santal-hul-revolution",
+   "unverified": true
+  },
+  {
+   "title": "Ranajit Guha, Elementary Aspects of Peasant Insurgency in Colonial India (Oxford University Press, 1983)",
+   "url": "https://openlibrary.org/search?q=Elementary+Aspects+of+Peasant+Insurgency",
+   "unverified": true
+  }
+ ]
+}

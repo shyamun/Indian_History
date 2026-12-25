@@ -1,0 +1,79 @@
+{
+ "id": "mohammad-ali-jauhar",
+ "name": "Mohammad Ali Jauhar",
+ "names": {
+  "hi": "मोहम्मद अली जौहर",
+  "kn": "ಮೊಹಮ್ಮದ್ ಅಲಿ ಜೌಹರ್",
+  "ta": "முகமது அலி ஜௌஹர்",
+  "te": "మొహమ్మద్ అలీ జౌహర్",
+  "ml": "മുഹമ്മദ് അലി ജൗഹർ"
+ },
+ "tagline": "Journalist from Rampur who led the Khilafat movement with his brother Shaukat Ali and was president of the Congress in 1923",
+ "life": "1878–1931",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "aligarh"
+ ],
+ "summary": "Mohammad Ali, who wrote as 'Jauhar', was a journalist and orator educated at Aligarh and Oxford. Interned for most of the First World War for his sympathy with Turkey, he and his brother Shaukat Ali then led the Khilafat movement and became Gandhi's partners in non-cooperation. He was president of the Congress in 1923, but later drifted away from it. He died in London in 1931 during the Round Table Conference and was buried in Jerusalem.",
+ "story": [
+  {
+   "heading": "Aligarh, Oxford and the Comrade",
+   "when": "1878–1914",
+   "text": [
+    "He was born in Rampur on 10 December 1878. He studied at the Muhammadan Anglo-Oriental College at Aligarh, founded by [[person:syed-ahmad-khan|Syed Ahmad Khan]], and then at Oxford, and worked for the princely states of Rampur and Baroda. Reports say he was at the meeting in Dhaka in 1906 that founded the [[dynasty:muslim-league|Muslim League]]. In 1911 he started the English weekly Comrade in Calcutta and moved it to Delhi, the new capital, in 1912; in 1913 he added the Urdu daily Hamdard."
+   ]
+  },
+  {
+   "heading": "Khilafat and non-cooperation",
+   "when": "1914–1923",
+   "text": [
+    "When the First World War began he wrote in support of Turkey. The Comrade was closed, and from 1915 to 1919 he and his brother [[person:shaukat-ali|Shaukat Ali]] were interned. Many Indian Muslims saw the Ottoman sultan as the khalifa, the spiritual head of Muslims, and feared for him after Turkey's defeat. In 1919 the brothers, with [[person:abul-kalam-azad|Abul Kalam Azad]] and others, formed the Khilafat Committee, and in 1920 it joined [[person:mahatma-gandhi|Gandhi]]'s non-cooperation. For two years Hindus and Muslims worked together on a scale never seen before.",
+    "In 1920 he helped found Jamia Millia Islamia at Aligarh. In 1921, at a Khilafat conference in Karachi, he declared it wrong for Muslims to serve in the British army; he was tried and sentenced to two years in prison. Released in 1923, he presided over the Congress at Cocanada that December."
+   ]
+  },
+  {
+   "heading": "Parting ways",
+   "when": "1924–1931",
+   "text": [
+    "Turkey abolished the caliphate in 1924, and riots between Hindus and Muslims grew. He drifted away from the Congress and Gandhi, and opposed the Nehru Report of 1928, saying it did not protect Muslims enough. Though seriously ill, he went to London for the first Round Table Conference in 1930, and reports say he declared that he would not go back to a country that was not free. He died there on 4 January 1931 and was buried in Jerusalem, near the Al-Aqsa mosque."
+   ]
+  }
+ ],
+ "legacy": [
+  "Jamia Millia Islamia, now a university in Delhi, counts him among its founders. Many in Pakistan honour him as a forerunner; in India he is remembered as a leader of the Khilafat years of Hindu–Muslim unity."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His newspapers, speeches and letters, the record of his trial at Karachi, Congress and Khilafat records, and government files on his internment."
+  },
+  {
+   "label": "debated",
+   "text": "Historians differ on whether the Khilafat movement brought Hindus and Muslims together or, by joining religion to politics, sharpened their differences later."
+  }
+ ],
+ "related": [
+  "shaukat-ali",
+  "mahatma-gandhi",
+  "abul-kalam-azad"
+ ],
+ "sources": [
+  {
+   "title": "Mohammad Ali Jauhar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohammad_Ali_Jauhar",
+   "unverified": true
+  },
+  {
+   "title": "Mohammad Ali Jauhar and Khilafat Movement (GKToday)",
+   "url": "https://www.gktoday.in/mohammad-ali-jauhar-and-khilafat-movement/"
+  },
+  {
+   "title": "Gail Minault, The Khilafat Movement: Religious Symbolism and Political Mobilization in India (Columbia, 1982)",
+   "url": "https://openlibrary.org/search?q=Khilafat+Movement+Minault",
+   "unverified": true
+  }
+ ]
+}

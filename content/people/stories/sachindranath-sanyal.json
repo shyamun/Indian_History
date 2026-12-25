@@ -1,0 +1,83 @@
+{
+ "id": "sachindranath-sanyal",
+ "name": "Sachindranath Sanyal",
+ "names": {
+  "hi": "शचींद्रनाथ सान्याल",
+  "kn": "ಸಚೀಂದ್ರನಾಥ ಸಾನ್ಯಾಲ್",
+  "ta": "சச்சீந்திரநாத் சன்யால்",
+  "te": "శచీంద్రనాథ్ సన్యాల్",
+  "ml": "ശചീന്ദ്രനാഥ് സന്യാൽ"
+ },
+ "tagline": "Revolutionary from Benares who was twice transported for life, wrote Bandi Jiwan and founded the Hindustan Republican Association",
+ "life": "1893–1942",
+ "regions": [
+  "ganga",
+  "east",
+  "seasia"
+ ],
+ "places": [
+  "kanpur",
+  "portblair"
+ ],
+ "summary": "Sachindranath Sanyal was a revolutionary from Benares who spent much of his adult life in prison. He took part in the plans of 1915 for a rising of Indian soldiers, was transported to the Andaman Islands, and wrote Bandi Jiwan, a prison memoir that many young revolutionaries read. In 1924 he helped found the Hindustan Republican Association and wrote its manifesto. He died of tuberculosis in 1942.",
+ "story": [
+  {
+   "heading": "A young revolutionary",
+   "when": "1893–1915",
+   "text": [
+    "He was born in 1893 in Benares (Varanasi), in a Bengali family. As a young man he was drawn to the Anushilan Samiti, a secret society that began in Bengal and trained young men for an armed struggle against British rule, and he built up groups of young revolutionaries for it in north India.",
+    "During the First World War, revolutionaries hoped to win over Indian soldiers while Britain was busy fighting. Sanyal worked with [[person:rash-behari-bose|Rash Behari Bose]], who used Benares as a base, on a plan for a rising of soldiers across northern India in February 1915. The plan was betrayed and failed, and most of those involved were arrested."
+   ]
+  },
+  {
+   "heading": "The Andamans and Bandi Jiwan",
+   "when": "1915–1923",
+   "text": [
+    "Sanyal was tried in the Benares conspiracy case and sentenced to transportation for life. He was sent to the Cellular Jail at Port Blair in the Andaman Islands. He was freed in 1920 in a general amnesty after the war.",
+    "He then wrote Bandi Jiwan (A Prisoner's Life), a memoir in Bengali that came out in the early 1920s. It was translated into most Indian languages and was widely read by young revolutionaries. A reviewer of a recent English translation notes that it says less about his suffering in jail than about his ideas."
+   ]
+  },
+  {
+   "heading": "The republican association",
+   "when": "1924–1942",
+   "text": [
+    "After non-cooperation was called off in 1922, many young men looked for another path. In October 1924 at Kanpur, Sanyal, [[person:ram-prasad-bismil|Ram Prasad Bismil]], Jogesh Chandra Chatterjee and others founded the Hindustan Republican Association. Its manifesto, The Revolutionary, which Sanyal wrote, called for a federal republic of the United States of India, to be won by an organised armed revolution, with no exploitation of one person by another.",
+    "To raise money for arms, the association robbed a train carrying government funds at Kakori in August 1925. Its leaders were tried in the Kakori conspiracy case. Sanyal was again sentenced to transportation for life, and four of his comrades, Bismil among them, were hanged in 1927. The survivors, led by [[person:chandrashekhar-azad|Chandrashekhar Azad]], rebuilt the group in 1928 as the Hindustan Socialist Republican Association.",
+    "Sanyal was released in 1937. He was confined again during the Second World War, fell ill with tuberculosis, and died at Gorakhpur on 7 February 1942."
+   ]
+  }
+ ],
+ "legacy": [
+  "He linked the revolutionaries of Bengal with those of north India, and his memoir and manifesto shaped the ideas of the young revolutionaries of the 1920s."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Benares conspiracy and Kakori cases, the manifesto The Revolutionary, and his own memoir Bandi Jiwan."
+  },
+  {
+   "label": "debated",
+   "text": "Accounts differ on details of his early work, such as where he first set up a branch of the Anushilan Samiti (Benares or Patna), and on exactly how many years he spent in the Andamans."
+  }
+ ],
+ "related": [
+  "ram-prasad-bismil",
+  "rash-behari-bose",
+  "chandrashekhar-azad"
+ ],
+ "sources": [
+  {
+   "title": "Bandi Jeevan: A Life in Chains by Sachindra Nath Sanyal (book review, The Tribune)",
+   "url": "https://www.tribuneindia.com/news/book-reviews/bandi-jeevan-a-life-in-chains-by-sachindra-nath-sanyal-travails-of-a-revolutionary-563813"
+  },
+  {
+   "title": "Sachindra Nath Sanyal, Revolutionary, HRA Leader and Freedom Fighter (Vajiram & Ravi)",
+   "url": "https://vajiramandravi.com/current-affairs/sachindra-nath-sanyal/"
+  },
+  {
+   "title": "Sachindra Nath Sanyal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sachindra_Nath_Sanyal",
+   "unverified": true
+  }
+ ]
+}

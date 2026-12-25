@@ -1,0 +1,86 @@
+{
+ "id": "harihara-i",
+ "name": "Harihara I",
+ "names": {
+  "hi": "हरिहर प्रथम",
+  "kn": "ಒಂದನೇ ಹರಿಹರ",
+  "ta": "முதலாம் ஹரிஹரர்",
+  "te": "మొదటి హరిహరుడు",
+  "ml": "ഹരിഹരൻ ഒന്നാമൻ"
+ },
+ "tagline": "Eldest of the Sangama brothers and the first ruler of Vijayanagara",
+ "life": "died c. 1356",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi",
+  "dwarasamudra"
+ ],
+ "summary": "Harihara I was the eldest of the sons of Sangama, the brothers who built a new state on the Tungabhadra river in the 1330s. He ruled first from Anegondi and then from a new city across the river, Vijayanagara, at Hampi; tradition dates the founding to 1336. After the Hoysala king Ballala III was killed in 1343, the Hoysala lands passed to Harihara and his brothers. He ruled together with them rather than as an all-powerful king, and his brother Bukka succeeded him around 1356.",
+ "story": [
+  {
+   "heading": "Before the kingdom",
+   "when": "before 1336",
+   "text": [
+    "No record from the 1330s says who Harihara was before he ruled, and historians tell two stories. In one, found in later chronicles, he and his brother Bukka were officers of the Kakatiya king and then of the king of Kampili. When Kampili fell they were taken to Delhi, became Muslims and were sent back to govern for the sultan, then returned to their old faith with the help of the sage [[person:vidyaranya|Vidyaranya]] and declared themselves independent.",
+    "In the other, argued from Kannada inscriptions, the brothers were local commanders of the Hoysala king [[person:ballala-iii|Ballala III]], guarding his northern frontier. Many historians think the evidence cannot settle the question."
+   ]
+  },
+  {
+   "heading": "City of victory",
+   "when": "c. 1336",
+   "text": [
+    "The brothers' first centre seems to have been Anegondi, on the north bank of the Tungabhadra. Across the river, among granite hills near the old shrine of Virupaksha at Hampi, they built their capital and called it Vijayanagara, 'city of victory'. A famous legend says they chose the spot after seeing a hare turn and chase their hunting dogs. The traditional date of 18 April 1336 comes from later records that some historians doubt. Read [[event:founding-of-vijayanagara|the founding of Vijayanagara]]."
+   ]
+  },
+  {
+   "heading": "Lord of the Hoysala lands",
+   "when": "1343–1356",
+   "text": [
+    "Harihara did not at first take grand royal titles; his early records call him a lord, and each brother had his own area. He spread his rule across northern Karnataka from coast to coast. When Ballala III was killed fighting the sultan of Madurai in 1343, and his son did not long survive him, the Hoysala kingdom passed to the brothers almost without a fight.",
+    "An inscription of 1346 at Sringeri records the five brothers, Harihara, Kampana, Bukka, Marappa and Muddappa, celebrating their conquests with a grant to the monastery there. In 1347 a new rival appeared across the Krishna, the [[event:bahmani-sultanate-founded|Bahmani Sultanate]]. Harihara died around 1356 and [[person:bukka-i|Bukka I]] followed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He began the Sangama dynasty, the first of four that ruled Vijayanagara for more than three centuries; both Kannada and Telugu speakers claim him today."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Early Sangama inscriptions in Kannada and Sanskrit, above all the 1346 Sringeri record of the five brothers, and the ruins of Anegondi and Hampi."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories of the brothers' capture and conversion, of Vidyaranya's guidance and of the hare, found in later chronicles and Sringeri texts."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he began as a Kakatiya, Kampili or Hoysala officer, and the exact founding date."
+  }
+ ],
+ "related": [
+  "bukka-i",
+  "vidyaranya",
+  "ballala-iii"
+ ],
+ "sources": [
+  {
+   "title": "Harihara I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harihara_I",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

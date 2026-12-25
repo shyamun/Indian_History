@@ -1,0 +1,76 @@
+{
+ "id": "karkaraja",
+ "name": "Karkaraja (Karka II)",
+ "names": {
+  "hi": "कर्कराज (कर्क द्वितीय)",
+  "kn": "ಕರ್ಕರಾಜ (ಇಮ್ಮಡಿ ಕರ್ಕ)",
+  "ta": "கர்க்கராஜன் (இரண்டாம் கர்க்கன்)",
+  "te": "కర్కరాజు (రెండవ కర్కుడు)",
+  "ml": "കർക്കരാജൻ (കർക്കൻ രണ്ടാമൻ)"
+ },
+ "tagline": "Rashtrakuta governor of Gujarat whose grant of 812 names Krishna I as the maker of the Kailasa temple, and who restored his young cousin to the throne",
+ "life": "9th century",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "surat",
+  "ellora"
+ ],
+ "summary": "Karkaraja, called Suvarnavarsha in his grants, ruled Lata, central and southern Gujarat, for the Rashtrakutas from about 812. His Baroda copper plate of 812 contains the verse that credits Krishna I with the wonderful Shiva temple at Ellora, and says that he guarded Malwa against the Gurjara king. When his cousin Amoghavarsha I lost the throne as a boy, a later grant says that Karkaraja put him back on it.",
+ "story": [
+  {
+   "heading": "Governor of Lata",
+   "when": "812–824",
+   "text": [
+    "His father Indra was a brother of the emperor [[person:govinda-iii|Govinda III]], who took Lata and gave it to Indra to rule. Karkaraja followed his father there. Five of his copper-plate grants are known, dated between 812 and about 824. Four of them give land to brahmanas; the Surat plates of 821 record the gift of a field to a Jain teacher.",
+    "The first, found at Baroda (Vadodara), was issued in 812 and grants the village of Vatapadraka, the old name of Baroda itself, to a brahmana from Valabhi. Like other grants, it begins with a history of the family. It says that Govinda III made Karkaraja's arm the bolt on the door of Malwa against the king of the Gurjaras, probably the Pratihara [[person:nagabhata-ii|Nagabhata II]]. About [[person:krishna-i|Krishna I]] it says that he had a temple of Shiva made on the hill at Elapura so wonderful that the gods flying overhead wondered whether it was the work of men. This verse is the best evidence for who made the [[event:kailasa-temple-ellora|Kailasa temple at Ellora]]."
+   ]
+  },
+  {
+   "heading": "The loyal cousin",
+   "when": "c. 814–821",
+   "text": [
+    "Govinda III died around 814, and his son [[person:amoghavarsha-i|Amoghavarsha I]] was still a boy. Relatives and vassals rose against him and for a time drove him from the throne. Karkaraja's Surat grant of 821 credits him with putting his cousin back on the imperial throne, and the scholar who edited it thought Karkaraja may have governed for the boy. The Sanjan plates of Amoghavarsha give the credit to someone called Patalamalla; some historians think this was a title of Karkaraja, but no record yet proves it."
+   ]
+  }
+ ],
+ "legacy": [
+  "Without his grant of 812 we would not know for certain who made the Kailasa temple at Ellora."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His copper-plate grants, especially the Baroda plates of 812 and the Surat plates of 821, published in Epigraphia Indica and the Indian Antiquary. Almost everything known about him comes from these grants."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he acted as regent for Amoghavarsha, and whether Patalamalla of the Sanjan plates was Karkaraja. Historians also number the Rashtrakuta rulers of Gujarat differently, and the name Karka II is used for more than one person."
+  }
+ ],
+ "related": [
+  "govinda-iii",
+  "amoghavarsha-i",
+  "krishna-i"
+ ],
+ "sources": [
+  {
+   "title": "Chronology of Gujarat, section on the Rashtrakutas of Gujarat (scan at jainqq.org)",
+   "url": "https://jainqq.org/pagetext/Chronology_of_Gujarat/006799/359"
+  },
+  {
+   "title": "Chronology of Gujarat, list of the grants of Karka Suvarnavarsha (scan at jainqq.org)",
+   "url": "https://jainqq.org/pagetext/Chronology_of_Gujarat/006799/361"
+  },
+  {
+   "title": "Epigraphia Indica, vol. 21, on Karkka Suvarnavarsha and the reinstatement of Amoghavarsha I (scan at jainqq.org)",
+   "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_21/032575/169"
+  },
+  {
+   "title": "A. S. Altekar, The Rashtrakutas and Their Times (1934)",
+   "url": "https://openlibrary.org/search?q=Rashtrakutas+and+their+times+Altekar",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "king-birendra",
+ "name": "King Birendra",
+ "names": {
+  "hi": "राजा बीरेंद्र",
+  "kn": "ರಾಜ ಬೀರೇಂದ್ರ",
+  "ta": "அரசர் பீரேந்திரா",
+  "te": "రాజు బీరేంద్ర",
+  "ml": "ബീരേന്ദ്ര രാജാവ്"
+ },
+ "tagline": "King of Nepal, 1972–2001, who kept the partyless panchayat system, accepted democracy in 1990 and was killed in the palace massacre",
+ "life": "1945–2001",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Birendra Bir Bikram Shah, educated in Darjeeling, at Eton and at Harvard, became king of Nepal in 1972 and kept his father's partyless panchayat system for eighteen years. He tried to steer Nepal between India and China and asked the world to declare it a zone of peace. A trade crisis with India in 1989 and a popular movement in 1990 made him accept multiparty democracy and a constitutional role. He was shot dead with most of his family in the palace on 1 June 2001; an official inquiry found that the crown prince fired the shots.",
+ "story": [
+  {
+   "heading": "The panchayat king",
+   "when": "1945–1980",
+   "text": [
+    "He was born in Kathmandu on 28 December 1945, the eldest son of [[person:king-mahendra|King Mahendra]] of the [[dynasty:kings-of-nepal|Shah dynasty]]. He studied at St Joseph's College in Darjeeling, at Eton in England, in Tokyo and at Harvard. He became king on 31 January 1972 and was crowned in 1975. At his coronation he proposed that Nepal be recognised as a zone of peace; many countries backed the idea, but India never endorsed it. After student protests he announced in May 1979 a referendum on the panchayat system, the first time a king of Nepal had put such a question to his people. In 1980 the system won 54.7 per cent of the vote against 45.3 for multiparty government, and he kept it with some reforms."
+   ]
+  },
+  {
+   "heading": "Blockade and democracy",
+   "when": "1989–1991",
+   "text": [
+    "Relations with India worsened in the late 1980s. When the trade and transit treaties with India ran out in March 1989, India closed all but two of the border crossings. Fuel and goods ran short and growth fell sharply. In early 1990 the banned parties, students and professionals launched the Jana Andolan, the people's movement. After weeks of protests, in which police shot demonstrators, the king lifted the ban on parties in April 1990, and in November he proclaimed a new constitution that made him a constitutional monarch. In 1991 [[person:girija-prasad-koirala|Girija Prasad Koirala]] of the Nepali Congress became prime minister."
+   ]
+  },
+  {
+   "heading": "The palace",
+   "when": "1996–2001",
+   "text": [
+    "In 1996 the Maoists began a war in the hills. On the night of 1 June 2001, at a family gathering in Narayanhiti Palace in Kathmandu, Birendra, Queen Aishwarya and seven other members of the royal family were shot dead. The official inquiry concluded that Crown Prince Dipendra fired the shots and then shot himself; he died three days later. Many Nepalis did not accept that account. The king's brother [[person:gyanendra-shah|Gyanendra]] took the throne. Read [[event:nepal-becomes-a-republic|the end of the monarchy]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His concession of 1990 gave Nepal multiparty democracy after thirty years, and his violent death so weakened the crown that the monarchy ended seven years later."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The referendum results of 1980, the constitution of 1990, Indian and Nepali government statements, and the report of the inquiry into the palace killings."
+  },
+  {
+   "label": "debated",
+   "text": "Who was behind the killings of 2001: the inquiry named the crown prince, but many Nepalis doubted it."
+  }
+ ],
+ "related": [
+  "king-mahendra",
+  "gyanendra-shah",
+  "girija-prasad-koirala"
+ ],
+ "sources": [
+  {
+   "title": "Nepal: King Birendra (Library of Congress Country Studies)",
+   "url": "https://countrystudies.us/nepal/20.htm"
+  },
+  {
+   "title": "Birendra of Nepal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Birendra_of_Nepal",
+   "unverified": true
+  },
+  {
+   "title": "John Whelpton, A History of Nepal (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=Whelpton+A+History+of+Nepal",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "herodotus",
+ "name": "Herodotus",
+ "names": {
+  "hi": "हेरोडोटस",
+  "kn": "ಹೆರೊಡೊಟಸ್",
+  "ta": "ஹெரோடோட்டஸ்",
+  "te": "హెరొడోటస్",
+  "ml": "ഹെറൊഡോട്ടസ്"
+ },
+ "tagline": "Greek historian whose Histories give the earliest Greek account of India and its place in the Persian empire",
+ "life": "c. 484–425 BCE",
+ "regions": [
+  "iran",
+  "northwest"
+ ],
+ "places": [
+  "taxila",
+  "peshawar"
+ ],
+ "summary": "Herodotus was a Greek writer from Halicarnassus, on the coast of today's Turkey, who wrote the Histories, a long account of the wars between the Greeks and the Persian empire. Along the way he described the peoples of the empire, among them the Indians of the Indus lands. He never went to India, and he mixed solid reports with tall tales. Still, his book is the earliest surviving Greek description of India.",
+ "story": [
+  {
+   "heading": "A traveller and storyteller",
+   "when": "c. 484–425 BCE",
+   "text": [
+    "He was born around 484 BCE at Halicarnassus, a Greek city then under Persian rule. He travelled widely, to Egypt, the Black Sea and other lands, collecting stories, and later lived in Athens and in a Greek colony in southern Italy. His Histories set out to explain how the Greeks and Persians came to fight. The Roman writer Cicero later called him the father of history."
+   ]
+  },
+  {
+   "heading": "India in the Histories",
+   "when": "5th century BCE",
+   "text": [
+    "Herodotus tells how [[person:darius-i|Darius I]] sent the Greek captain [[person:scylax-of-caryanda|Scylax]] down the Indus to the sea, and then conquered the Indians. In his list of the empire's provinces, the Indians are the most numerous people known to him, and their province pays the largest tribute, 360 talents of gold dust a year. He says that the Indians are many peoples with different languages, some living on the river and some in the wilds, and that they grow a wool on trees better than sheep's wool, which was cotton.",
+    "He also says that Indian soldiers dressed in cotton, with bows of cane and iron-tipped arrows, marched with Xerxes into Greece in 480 BCE. Read [[event:persian-rule-in-indus-lands|the story of Persian rule in the Indus lands]].",
+    "Some of his India is marvel. He tells of ants, smaller than dogs but bigger than foxes, that dig up gold-bearing sand in the desert, and of Indians who carry it off on camels. Some modern writers have suggested that the tale preserves a garbled memory of marmots or of gold-bearing sands in the high mountains; no one knows. In another story, Darius asks some Greeks and some Indians about their funeral customs, and each is horrified by the other's. Herodotus uses it to show that every people thinks its own customs best."
+   ]
+  }
+ ],
+ "legacy": [
+  "He set the pattern for Greek writing about India: real knowledge gathered through the Persian empire, mixed with wonders. Later Greek writers on India, among them Ctesias and [[person:megasthenes|Megasthenes]], wrote in his shadow."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own Histories, which survive complete. His statements about India can be compared with Persian royal inscriptions that list Gandhara and Hindush among the lands of Darius."
+  },
+  {
+   "label": "debated",
+   "text": "How reliable his figures are, such as the 360 talents of gold, and what lies behind stories like the gold-digging ants. He got his information about India second-hand, probably from Persian and Greek informants."
+  }
+ ],
+ "related": [
+  "darius-i",
+  "scylax-of-caryanda",
+  "megasthenes"
+ ],
+ "sources": [
+  {
+   "title": "Herodotus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Herodotus",
+   "unverified": true
+  },
+  {
+   "title": "Herodotus, The Histories, translated by Aubrey de Sélincourt (Penguin Classics)",
+   "url": "https://openlibrary.org/search?q=Herodotus+Histories+de+Selincourt",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar, The Classical Accounts of India (Firma KLM, 1960)",
+   "url": "https://openlibrary.org/search?q=The+Classical+Accounts+of+India+Majumdar",
+   "unverified": true
+  }
+ ]
+}

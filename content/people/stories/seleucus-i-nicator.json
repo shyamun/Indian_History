@@ -1,0 +1,88 @@
+{
+ "id": "seleucus-i-nicator",
+ "name": "Seleucus I Nicator",
+ "names": {
+  "hi": "सेल्यूकस प्रथम निकेटर",
+  "kn": "ಒಂದನೇ ಸೆಲ್ಯೂಕಸ್ ನಿಕೇಟರ್",
+  "ta": "முதலாம் செலூகஸ் நிக்கேட்டர்",
+  "te": "మొదటి సెల్యూకస్ నికేటర్",
+  "ml": "സെല്യൂക്കസ് ഒന്നാമൻ നിക്കേറ്റർ"
+ },
+ "tagline": "Macedonian general who founded the Seleucid kingdom, met Chandragupta Maurya on the Indus and gave up the lands west of it for 500 war elephants",
+ "life": "c. 358–281 BCE",
+ "regions": [
+  "iran",
+  "northwest"
+ ],
+ "places": [
+  "kandahar",
+  "kabul"
+ ],
+ "summary": "Seleucus was one of Alexander's officers who, after the conqueror's death, built a kingdom stretching from Syria to Bactria. Around 305 BCE he crossed the Indus to win back Alexander's Indian lands, but the campaign ended in a treaty with [[person:chandragupta-maurya|Chandragupta Maurya]]. He gave up the lands around Kabul and Kandahar and received, Greek writers say, 500 war elephants, which helped him win the battle of Ipsus in 301 BCE. He also sent [[person:megasthenes|Megasthenes]] to the Maurya court, and the friendship between the two houses lasted for generations.",
+ "story": [
+  {
+   "heading": "With Alexander in India",
+   "when": "c. 358–323 BCE",
+   "text": [
+    "He was born in Macedonia around 358 BCE. He went east with [[person:alexander-of-macedon|Alexander]] and, according to the historian Arrian, commanded part of the royal foot guards at the battle against Porus on the Jhelum in 326 BCE. At Susa in 324 BCE, when Alexander married his officers to Iranian noblewomen, Seleucus married Apama, daughter of the Sogdian leader Spitamenes. Unlike most of the officers, he kept his Iranian wife, and their son Antiochus later succeeded him."
+   ]
+  },
+  {
+   "heading": "Building a kingdom",
+   "when": "323–305 BCE",
+   "text": [
+    "After Alexander died in 323 BCE, his generals fought over his empire. Seleucus became governor of Babylon, lost it to his rival Antigonus in 316 BCE and won it back in 312 BCE; his dynasty later counted its years from that return. Over the next years he took Iran and the eastern provinces as far as Bactria, and then turned to the lands beyond the Hindu Kush that Alexander had claimed."
+   ]
+  },
+  {
+   "heading": "Across the Indus",
+   "when": "c. 305–301 BCE",
+   "text": [
+    "Around 305 BCE he crossed the Indus. Appian says he fought Androcottus, king of the Indians, until the two reached an understanding and a marriage alliance; no source describes a battle. Under the [[event:treaty-with-seleucus|treaty]], Strabo says, he gave Chandragupta the lands along the Indus that had belonged to the Persians, and received 500 elephants. Most historians count the regions around Kabul and Kandahar and part of Balochistan. The Greek word for the marriage terms can mean a royal wedding or a right of intermarriage, and no source names a bride.",
+    "He took the elephants west. In 301 BCE at Ipsus in Anatolia, he and his allies defeated Antigonus, who was killed, and Greek writers say the elephants cut off the enemy cavalry. Elephants then became a symbol of his dynasty on its coins."
+   ]
+  },
+  {
+   "heading": "Envoys and the end",
+   "when": "c. 300–281 BCE",
+   "text": [
+    "Seleucus sent Megasthenes as ambassador to Pataliputra, and Athenaeus tells that Chandragupta sent him gifts of powerful drugs. He founded new cities, among them Antioch in Syria and Seleucia on the Tigris. In 281 BCE, after defeating his last rival, Lysimachus, he crossed into Europe and was murdered by Ptolemy Keraunos, a son of the king of Egypt. His son Antiochus I kept up the ties with India and sent the envoy [[person:deimachus|Deimachus]] to Bindusara."
+   ]
+  }
+ ],
+ "legacy": [
+  "His treaty with Chandragupta fixed the frontier on the Hindu Kush for most of the third century BCE, and matching the Greek 'Sandrokottos' with Chandragupta became an anchor for dating ancient Indian history."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Greek and Roman historians (Appian, Strabo, Plutarch, Justin, Arrian, Diodorus), Babylonian records and Seleucid coins. The accounts of the Indian campaign are all short and written centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether there was a real war in India and who had the upper hand, exactly which lands changed hands, and what the marriage clause meant."
+  }
+ ],
+ "related": [
+  "chandragupta-maurya",
+  "megasthenes",
+  "alexander-of-macedon"
+ ],
+ "sources": [
+  {
+   "title": "Seleucus I Nicator (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Seleucus-I-Nicator",
+   "unverified": true
+  },
+  {
+   "title": "Paul J. Kosmin, The Land of the Elephant Kings (Harvard, 2014)",
+   "url": "https://openlibrary.org/search?q=The+Land+of+the+Elephant+Kings+Kosmin",
+   "unverified": true
+  },
+  {
+   "title": "Seleucus I Nicator (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Seleucus_I_Nicator",
+   "unverified": true
+  }
+ ]
+}

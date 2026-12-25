@@ -1,0 +1,83 @@
+{
+ "id": "sayana",
+ "name": "Sayana",
+ "names": {
+  "hi": "सायण",
+  "kn": "ಸಾಯಣ",
+  "ta": "சாயணர்",
+  "te": "సాయణుడు",
+  "ml": "സായണൻ"
+ },
+ "tagline": "Scholar and minister at the early Vijayanagara court whose commentary on the Vedas shaped how the Rigveda was read",
+ "life": "died 1387",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "hampi"
+ ],
+ "summary": "Sayana was a Sanskrit scholar and minister of the early Vijayanagara kings in the fourteenth century. Under their patronage he directed a vast commentary on the Vedas, the Vedartha Prakasha, which explains the Rigveda verse by verse. For centuries it was the standard Indian guide to the text, and in the nineteenth century Max Müller printed it alongside the Rigveda itself. Much of it was probably written by a team working under his name.",
+ "story": [
+  {
+   "heading": "A family of scholars",
+   "when": "14th century",
+   "text": [
+    "Sayana came from a brahmin family of the Bharadvaja gotra that followed the Taittiriya school of the Yajurveda. His father was Mayana and his mother Shrimati. His elder brother was Madhava, whom tradition identifies with the sage [[person:vidyaranya|Vidyaranya]] of Sringeri; some historians doubt this. He also had a younger brother, Bhoganatha.",
+    "The family served the Sangama kings of [[dynasty:vijayanagara|Vijayanagara]], the new kingdom founded on the Tungabhadra in the 1330s or 1340s (read [[event:founding-of-vijayanagara|the founding of Vijayanagara]]). Records attached to his works say that Sayana served as a minister of [[person:bukka-i|Bukka I]] and later of his son Harihara II."
+   ]
+  },
+  {
+   "heading": "The great commentary",
+   "when": "c. 1360–1387",
+   "text": [
+    "His best-known work is the Vedartha Prakasha, 'light on the meaning of the Veda', begun, its own verses say, at the request of Bukka I. It covers the Rigveda and the other Vedic collections, and also the Brahmanas and Aranyakas. For each verse it explains the words, the grammar and the ritual in which the verse was used, drawing on older commentators and on the tradition of Vedic ritual.",
+    "More than a hundred works go under his name, including handbooks on law, expiation, poetics, grammar, medicine and music. No one man could have written them all. Scholars think Sayana led a group of pupils and colleagues, among them perhaps his brother Madhava, and that 'Sayana' now stands for that whole body of work. He died in 1387."
+   ]
+  },
+  {
+   "heading": "Read in Europe",
+   "when": "19th century",
+   "text": [
+    "When European scholars began to study the Rigveda, Sayana's commentary was their main guide. [[person:max-muller|Max Müller]] printed it in full with the text between 1849 and 1874, and H. H. Wilson's English translation leaned heavily on it. Others, such as Rudolf Roth, argued that Sayana lived more than two thousand years after the hymns and read them through the eyes of later ritual, so comparison with other Indo-European languages was a better guide. Most scholars today use him with care: he is a precious witness to the tradition, but not the last word on the oldest hymns."
+   ]
+  }
+ ],
+ "legacy": [
+  "His commentary kept the meaning of the Vedas within reach of later readers and is still the starting point for any traditional reading of the Rigveda."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The commentaries themselves, with introductory verses naming his family and patrons, and Vijayanagara inscriptions of the period."
+  },
+  {
+   "label": "tradition",
+   "text": "That his brother Madhava was the sage Vidyaranya comes from later Sringeri tradition."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the work under his name he wrote himself, and how far his readings reflect the original sense of the hymns."
+  }
+ ],
+ "related": [
+  "vidyaranya",
+  "bukka-i",
+  "max-muller"
+ ],
+ "sources": [
+  {
+   "title": "Sāyaṇa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/S%C4%81ya%E1%B9%87a"
+  },
+  {
+   "title": "Sayana (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Sayana",
+   "unverified": true
+  },
+  {
+   "title": "Rigveda-Samhita with the Commentary of Sayanacharya, Vaidika Samshodhana Mandala, Pune (from 1933)",
+   "url": "https://archive.org/search?query=Rigveda+Samhita+Sayana+Vaidika+Samshodhana+Mandala",
+   "unverified": true
+  }
+ ]
+}

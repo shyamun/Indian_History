@@ -1,0 +1,77 @@
+{
+ "id": "yaksha-malla",
+ "name": "Yaksha Malla",
+ "names": {
+  "hi": "यक्ष मल्ल",
+  "kn": "ಯಕ್ಷ ಮಲ್ಲ",
+  "ta": "யக்ஷ மல்லர்",
+  "te": "యక్ష మల్లుడు",
+  "ml": "യക്ഷ മല്ലൻ"
+ },
+ "tagline": "Malla king of Bhaktapur in the fifteenth century, the last to rule the whole Kathmandu valley before it split into rival kingdoms",
+ "life": "died 1482",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu"
+ ],
+ "summary": "Yaksha Malla, a grandson of [[person:jayasthiti-malla|Jayasthiti Malla]], ruled the Kathmandu valley from Bhaktapur for about half a century, from around 1428 to 1482. Chronicles say he led armies far beyond the valley, and he built temples in Bhaktapur. He was the last king to hold the whole valley: after his death his sons divided it, and in time it became three rival kingdoms, Kathmandu, Patan and Bhaktapur.",
+ "story": [
+  {
+   "heading": "A long reign",
+   "when": "c. 1428–1482",
+   "text": [
+    "He was the son of Jyotir Malla, one of Jayasthiti's three sons, and ruled from Bhaktapur, then the main royal seat of [[dynasty:kings-of-nepal|the Malla kings]]. Later chronicles say his armies reached south into Mithila, east towards Morang and west and north into the hills; how much of this was lasting rule and how much raiding or boasting is not clear.",
+    "In Bhaktapur's Durbar Square the temple of Yaksheshvara, a Shiva temple in the style of Pashupatinath, is credited to him. One tradition also says that he arranged for priests from south India to serve at Pashupatinath, as they still do; others give that role to earlier figures, and it cannot be checked."
+   ]
+  },
+  {
+   "heading": "One valley becomes three",
+   "when": "1482 onward",
+   "text": [
+    "He died in 1482, and his sons did not stay together. His son Ratna Malla took Kathmandu and made it a separate kingdom, while Raya Malla kept Bhaktapur. Patan later became a third kingdom of its own.",
+    "For almost three centuries the three cities competed in palaces, temples and festivals, which gave the valley much of the art that visitors see today. Their rivalry also left them open to a hill king from Gorkha. Read [[event:gorkha-conquest-of-kathmandu|the Gorkha conquest of the valley]], which ended the reigns of [[person:jaya-prakash-malla|Jaya Prakash Malla]] and the other last Malla kings in 1768–69."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the last king of an undivided valley; the split among his heirs shaped the three royal cities, and their squares, that still stand."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions and manuscripts dated in his reign, which fix its length."
+  },
+  {
+   "label": "tradition",
+   "text": "Later chronicles (vamshavali), the source of his wide conquests, and the story of the south Indian priests at Pashupatinath."
+  },
+  {
+   "label": "debated",
+   "text": "How far his power really reached beyond the valley, and exactly how and when the kingdom split after him."
+  }
+ ],
+ "related": [
+  "jayasthiti-malla",
+  "jaya-prakash-malla",
+  "prithvi-narayan-shah"
+ ],
+ "sources": [
+  {
+   "title": "Yaksha Malla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yaksha_Malla",
+   "unverified": true
+  },
+  {
+   "title": "Luciano Petech, Medieval History of Nepal (c. 750–1482), 2nd ed. (IsMEO, Rome, 1984)",
+   "url": "https://openlibrary.org/search?q=Medieval+History+of+Nepal+Petech",
+   "unverified": true
+  },
+  {
+   "title": "John Whelpton, A History of Nepal (Cambridge University Press, 2005)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Nepal+Whelpton",
+   "unverified": true
+  }
+ ]
+}

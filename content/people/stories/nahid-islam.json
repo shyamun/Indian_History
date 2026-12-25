@@ -1,0 +1,82 @@
+{
+ "id": "nahid-islam",
+ "name": "Nahid Islam",
+ "names": {
+  "hi": "नाहिद इस्लाम",
+  "kn": "ನಾಹಿದ್ ಇಸ್ಲಾಂ",
+  "ta": "நாஹித் இஸ்லாம்",
+  "te": "నహీద్ ఇస్లాం",
+  "ml": "നാഹിദ് ഇസ്ലാം"
+ },
+ "tagline": "Sociology student who became the best-known face of Bangladesh's July uprising of 2024, then a minister, a party founder and a member of Parliament",
+ "life": "born 1998",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "dhaka"
+ ],
+ "summary": "Nahid Islam was a twenty-six-year-old sociology student in Dhaka when he became one of the coordinators of the protests against job quotas in July 2024. He was picked up and beaten, and after his release he announced the single demand that Sheikh Hasina must go. He served for six months as a minister in Muhammad Yunus's interim government, then left to lead the National Citizen Party. In the election of February 2026 his party won six seats, and he won his own seat in Dhaka.",
+ "story": [
+  {
+   "heading": "The coordinator",
+   "when": "1998–July 2024",
+   "text": [
+    "He was born in Dhaka in 1998; his father is a teacher. He studied sociology at Dhaka University. In the summer of 2024 he was one of the coordinators of Students Against Discrimination, the movement against the rule that kept thirty per cent of government jobs for descendants of the fighters of 1971. The students chose several coordinators so that no single face could be bought or arrested.",
+    "When the police began to shoot in July, he became a target. His family told Reuters that police picked him up in the middle of the month, beat him until he lost consciousness and left him on a road. Later the detective branch took him and five other coordinators from hospital beds and homes, and put out a video in which they called off the protests. Released on 1 August, they said they had spoken under pressure."
+   ]
+  },
+  {
+   "heading": "One demand",
+   "when": "August 2024–February 2025",
+   "text": [
+    "On 3 August, at the monument to the language martyrs in Dhaka, Nahid Islam told a vast crowd that only one demand was left: the government had to go. Two days later [[person:sheikh-hasina|Sheikh Hasina]] fled to India by helicopter. Read [[event:bangladesh-uprising-2024|about the July uprising]].",
+    "The students asked [[person:muhammad-yunus|Muhammad Yunus]] to lead an interim government, and Nahid Islam joined it as adviser, the title used for ministers, for posts, telecommunications and information technology, and later also for information and broadcasting. On 25 February 2025 he resigned, saying that he could do more outside the government, and pointing to slow officials, a demoralised police force and trials of the killings of July that had not yet been held."
+   ]
+  },
+  {
+   "heading": "Party leader",
+   "when": "2025–2026",
+   "text": [
+    "At the end of February he became convener of a new party of the uprising, the National Citizen Party. For the election of 12 February 2026 it joined an alliance led by the Islamist Jamaat-e-Islami as a junior partner and contested 30 of the 300 seats. Hasina's party was barred from the election, and the Bangladesh Nationalist Party of [[person:tarique-rahman|Tarique Rahman]] won a large majority. The National Citizen Party won six seats. Nahid Islam won the Dhaka-11 seat by about two thousand votes, according to the preliminary count, and became chief whip of the opposition alliance.",
+    "The party's spokesman called six seats a good result for a party only eleven months old, though it had hoped for more, and said that the deal with the Jamaat was not a merger. Some who had left the party, and some political scientists, doubted that it could stay independent of its larger partner; others called its entry into Parliament a positive beginning."
+   ]
+  }
+ ],
+ "legacy": [
+  "He embodied the hope of the July uprising that young people could remake Bangladesh's politics, and also the limits of that hope at the ballot box."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "News reports from the uprising, the report of the UN human rights office of February 2025, government notices, election results."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the National Citizen Party can become a lasting force, and what its alliance with the Jamaat means for it."
+  }
+ ],
+ "related": [
+  "sheikh-hasina",
+  "muhammad-yunus",
+  "tarique-rahman"
+ ],
+ "sources": [
+  {
+   "title": "Who is Nahid Islam, student leader of campaign to oust PM Sheikh Hasina? (Reuters, via The Kathmandu Post, 6 August 2024)",
+   "url": "https://kathmandupost.com/world/2024/08/06/who-is-nahid-islam-student-leader-of-campaign-to-oust-pm-sheikh-hasina"
+  },
+  {
+   "title": "Nahid resigns as adviser to interim government (bdnews24.com, 25 February 2025)",
+   "url": "https://bdnews24.com/politics/84fa680a140a"
+  },
+  {
+   "title": "Six seats, big goals: What's next for Bangladesh's student-led NCP party? (Al Jazeera, 26 February 2026)",
+   "url": "https://www.aljazeera.com/news/2026/2/26/six-seats-big-goals-whats-next-for-bangladeshs-student-led-ncp-party"
+  },
+  {
+   "title": "Nahid Islam wins Dhaka-11 seat (Dhaka Tribune, 13 February 2026)",
+   "url": "https://www.dhakatribune.com/bangladesh/403226/nahid-islam-wins-dhaka-11-seat"
+  }
+ ]
+}

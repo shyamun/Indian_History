@@ -1,0 +1,80 @@
+{
+ "id": "swami-sahajanand-saraswati",
+ "name": "Swami Sahajanand Saraswati",
+ "names": {
+  "hi": "स्वामी सहजानंद सरस्वती",
+  "kn": "ಸ್ವಾಮಿ ಸಹಜಾನಂದ ಸರಸ್ವತಿ",
+  "ta": "சுவாமி சகஜானந்த சரஸ்வதி",
+  "te": "స్వామి సహజానంద సరస్వతి",
+  "ml": "സ്വാമി സഹജാനന്ദ് സരസ്വതി"
+ },
+ "tagline": "Monk and scholar from Ghazipur who built the peasant movement of Bihar and was the first president of the All India Kisan Sabha",
+ "life": "1889–1950",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "patna"
+ ],
+ "summary": "Swami Sahajanand Saraswati was a sannyasi, a monk, who joined the national movement in 1920 and then turned to the tenants of Bihar, who lived under the power of zamindars. He founded the Bihar Provincial Kisan Sabha in 1929 and became the first president of the All India Kisan Sabha in 1936, calling for the abolition of zamindari. He quarrelled with the Congress, worked with Subhas Chandra Bose, was jailed in the war years, and wrote an autobiography that is a key record of the peasant movement.",
+ "story": [
+  {
+   "heading": "From Naurang Rai to Sahajanand",
+   "when": "1889–1927",
+   "text": [
+    "He was born Naurang Rai on 22 February 1889 at Deva, a village in Ghazipur district of the United Provinces, in a family of the Bhumihar Brahmin caste. He became a sannyasi when young and took the name Sahajanand Saraswati. His early writings were about religion and about the standing of his caste in Hindu society.",
+    "In 1920 he joined the non-cooperation movement led by [[person:mahatma-gandhi|Gandhi]]. He made his base at an ashram at Bihta, near Patna, and from there he worked in the villages of the province."
+   ]
+  },
+  {
+   "heading": "The Kisan Sabha",
+   "when": "1927–1939",
+   "text": [
+    "In the villages he saw tenants evicted, overtaxed and made to work for the zamindars. In 1929 he founded the Bihar Provincial Kisan Sabha. In April 1936, at Lucknow, he was chosen as the first president of the All India Kisan Sabha, with [[person:n-g-ranga|N. G. Ranga]] of Andhra among its founders. Its manifesto of August 1936 demanded the abolition of zamindari, lower rents and the cancellation of debts.",
+    "After the Congress formed a government in Bihar in 1937 under [[person:sri-krishna-sinha|Sri Krishna Sinha]], the Kisan Sabha led struggles in 1937–38 over 'bakasht' land, which landlords had taken from tenants. The Swami thought the government's tenancy laws favoured the landlords, and he drew further away from the Congress leaders."
+   ]
+  },
+  {
+   "heading": "With the left",
+   "when": "1939–1950",
+   "text": [
+    "In March 1940 he chaired the reception committee of the Anti-Compromise Conference at Ramgarh, called by [[person:subhas-chandra-bose|Subhas Chandra Bose]] to oppose any deal with the British. He was jailed during the war; Bose's Forward Bloc held protest days for him, and in Hazaribagh jail he wrote 'Khet Mazdoor', on the landless labourers. He wrote his autobiography, 'Mera Jivan Sangharsh' (The Struggle of My Life). He died at Muzaffarpur on 26 June 1950, as Bihar was preparing the laws that abolished zamindari."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the founder of the organised peasant movement in India. The demand he pressed, the abolition of zamindari, became law in Bihar soon after his death."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His autobiography and many pamphlets in Hindi, the records of the Kisan Sabha, police reports and newspapers, much of it studied and translated by the historian Walter Hauser."
+  },
+  {
+   "label": "debated",
+   "text": "Historians differ on how far his movement spoke for the poorest tenants and labourers, and how far for middle peasants."
+  }
+ ],
+ "related": [
+  "n-g-ranga",
+  "sri-krishna-sinha",
+  "subhas-chandra-bose"
+ ],
+ "sources": [
+  {
+   "title": "Sahajanand Saraswati (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sahajanand_Saraswati",
+   "unverified": true
+  },
+  {
+   "title": "Swami Sahajanand Saraswati, The Struggle of My Life, translated by Ramchandra Pradhan (Oxford University Press, 2018)",
+   "url": "https://openlibrary.org/search?q=Sahajanand+Struggle+of+My+Life",
+   "unverified": true
+  },
+  {
+   "title": "Walter Hauser, The Bihar Provincial Kisan Sabha, 1929–1942 (Manohar, 1994)",
+   "url": "https://openlibrary.org/search?q=Bihar+Provincial+Kisan+Sabha+Hauser",
+   "unverified": true
+  }
+ ]
+}

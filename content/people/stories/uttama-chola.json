@@ -1,0 +1,69 @@
+{
+ "id": "uttama-chola",
+ "name": "Uttama Chola (Madhurantaka)",
+ "names": {
+  "hi": "उत्तम चोल (मधुरांतक)",
+  "kn": "ಉತ್ತಮ ಚೋಳ (ಮಧುರಾಂತಕ)",
+  "ta": "உத்தம சோழன் (மதுராந்தகன்)",
+  "te": "ఉత్తమ చోళుడు (మధురాంతకుడు)",
+  "ml": "ഉത്തമചോളൻ (മധുരാന്തകൻ)"
+ },
+ "tagline": "Chola king at Thanjavur between the murder of a crown prince and the accession of Rajaraja I",
+ "life": "died 985",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur",
+  "kanchipuram"
+ ],
+ "summary": "Uttama Chola, also called Madhurantaka, was the son of the Chola king Gandaraditya and the temple-builder queen Sembiyan Mahadevi. Passed over as a child, he became king around 970, after the murder of the crown prince Aditya II and the death of Sundara Chola, and ruled for about fifteen years. In his reign the Cholas recovered from their defeat at Takkolam, and the throne then passed to Rajaraja I. How he came to rule is one of the open questions of Chola history.",
+ "story": [
+  {
+   "heading": "A prince passed over",
+   "when": "before 970",
+   "text": [
+    "He was a grandson of [[person:parantaka-i|Parantaka I]], whose eldest son had been killed at [[event:battle-of-takkolam|Takkolam]] in 949. His father Gandaraditya, remembered more as a poet of Shiva than as a warrior, ruled next. When Gandaraditya died, Madhurantaka was still young, and the crown went to Gandaraditya's brother Arinjaya and then to Arinjaya's son, Sundara Chola. Sundara Chola's elder son, Aditya II, was made heir, but around 969 he was murdered."
+   ]
+  },
+  {
+   "heading": "King",
+   "when": "c. 970–985",
+   "text": [
+    "When Sundara Chola died around 970, Madhurantaka became king as Uttama Chola. The Tiruvalangadu copper plates, written in the reign of Rajaraja's son, say that the people wanted Sundara Chola's younger son, Arunmozhi, to be king, but that Arunmozhi would not rule while his uncle desired the throne, and was made heir instead. This is the dynasty's own account, written decades later.",
+    "Copper plates from Uttama's reign, now in the Government Museum in Chennai, record temple and village affairs at Kanchipuram, which shows that the lands lost after Takkolam were again in Chola hands. His mother Sembiyan Mahadevi went on rebuilding temples in stone in these years. At Konerirajapuram, near Kumbakonam, a temple rebuilt in her husband's name carries a carved panel of Gandaraditya worshipping Shiva. Little is known of any wars he fought.",
+    "He died in 985, and Arunmozhi came to the throne as [[person:rajaraja-i|Rajaraja I]]. Read [[event:rajaraja-becomes-king|how Rajaraja became king]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His quiet reign was the bridge between the losses after Takkolam and the conquests of Rajaraja I."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own copper plates and temple inscriptions, the Tiruvalangadu plates of Rajendra I, and an inscription of Rajaraja's second year at Udaiyargudi that punishes the men held responsible for Aditya II's murder."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his accession was a peaceful arrangement, as the Tiruvalangadu plates say, or the result of a struggle linked to Aditya II's murder. K. A. Nilakanta Sastri thought the evidence pointed towards Uttama; other historians reject this. The exact first year of his reign is also uncertain."
+  }
+ ],
+ "related": [
+  "rajaraja-i",
+  "parantaka-i",
+  "kundavai"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, The Colas (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Nilakanta+Sastri+The+Colas",
+   "unverified": true
+  },
+  {
+   "title": "Uttama Chola (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Uttama_Chola",
+   "unverified": true
+  }
+ ]
+}

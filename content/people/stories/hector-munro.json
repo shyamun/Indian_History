@@ -1,0 +1,86 @@
+{
+ "id": "hector-munro",
+ "name": "Hector Munro",
+ "names": {
+  "hi": "हेक्टर मुनरो",
+  "kn": "ಹೆಕ್ಟರ್ ಮನ್ರೋ",
+  "ta": "ஹெக்டர் மன்றோ",
+  "te": "హెక్టర్ మన్రో",
+  "ml": "ഹെക്ടർ മൺറോ"
+ },
+ "tagline": "Scottish officer who won the battle of Buxar for the East India Company in 1764 and later led its Madras army against Hyder Ali",
+ "life": "1726–1805",
+ "regions": [
+  "ganga",
+  "east",
+  "south"
+ ],
+ "places": [
+  "buxar",
+  "pondicherry",
+  "nagapattinam"
+ ],
+ "summary": "Hector Munro was a Scottish army officer who came to India with a royal regiment in 1761. In 1764 he took command of the East India Company's restless army in Bihar, crushed a sepoy mutiny with great cruelty, and in October defeated the allied armies of Mir Qasim, Shuja-ud-daula and Shah Alam II at Buxar. He returned in 1778 as commander of the Company's army at Madras and took Pondicherry from the French, but in 1780 he failed to save a Company force that Hyder Ali destroyed at Pollilur.",
+ "story": [
+  {
+   "heading": "From the Highlands to Bengal",
+   "when": "1726–1764",
+   "text": [
+    "He was born about 1726 into a landed family of Ross-shire in the Scottish Highlands, the Munros of Novar. As a major in the 89th regiment of the British army he reached Bombay late in 1761. In 1764 he went to Bengal, where [[dynasty:east-india-company|the East India Company]] was at war with the deposed nawab [[person:mir-qasim|Mir Qasim]] and his allies."
+   ]
+  },
+  {
+   "heading": "Buxar",
+   "when": "1764",
+   "text": [
+    "The Company's sepoys, the Indian soldiers who made up most of its army, were owed pay and promised rewards, and some of them mutinied; some European soldiers deserted. In August 1764 Munro took command. He had the ringleaders of a sepoy mutiny tied to the mouths of cannon and blown apart in front of the army, about twenty men by most accounts. Order was restored by fear.",
+    "He then advanced up the Ganga with about 7,000 men against a much larger army. On 22 October (some accounts say 23 October) he met the allies outside [[event:battle-of-buxar|Buxar]]. For about three hours the fighting was hard, and his left wing was at one point in danger, but the sepoy battalions and the guns held, and the allied army broke. The emperor Shah Alam II wrote to Munro within days. [[person:shuja-ud-daula|Shuja-ud-daula]] fought on into 1765, and Mir Qasim fled west. In 1765 the emperor granted the Company the diwani of Bengal, Bihar and Orissa."
+   ]
+  },
+  {
+   "heading": "Parliament and Madras",
+   "when": "1765–1805",
+   "text": [
+    "Munro went home to Scotland, and from 1768 he sat in the British Parliament for the Inverness burghs for more than thirty years. In 1778 he came back to India as commander of the Company's Madras army, and that year, with Britain and France again at war, he took the French settlement of Pondicherry.",
+    "In 1780 [[person:hyder-ali|Hyder Ali]] of Mysore invaded the Carnatic. In September a Company force under Colonel William Baillie, marching to join Munro's main army, was destroyed by Hyder and his son Tipu at Pollilur, near Kanchipuram. Munro did not reach it in time and fell back towards Madras. Critics at the time and since have blamed him for the disaster; Mysore celebrated it as a great victory. Under Sir Eyre Coote he commanded a division at Porto Novo in 1781, and that November he took Negapatam (Nagapattinam) from the Dutch. He returned to Scotland in 1782, rose to the rank of general, and died at Novar in December 1805."
+   ]
+  }
+ ],
+ "legacy": [
+  "Buxar, more than Plassey, showed that the Company's sepoy army could defeat the great armies of north India, and it led directly to the grant of the diwani in 1765. Pollilur, in his second Indian career, was one of the worst defeats the Company suffered in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company letters, council minutes and military reports; Ghulam Husain Khan's Persian history Siyar-ul-Mutakherin, which describes Buxar from the Indian side; and the records of the British Parliament."
+  },
+  {
+   "label": "evidence",
+   "text": "A wall painting at Tipu Sultan's summer palace at Srirangapatna, which shows the victory at Pollilur as Mysore remembered it."
+  },
+  {
+   "label": "debated",
+   "text": "The exact date of Buxar (22 or 23 October), the sizes of the armies, and how far Munro was to blame for the loss of Baillie's force in 1780."
+  }
+ ],
+ "related": [
+  "shuja-ud-daula",
+  "mir-qasim",
+  "hyder-ali"
+ ],
+ "sources": [
+  {
+   "title": "Battle of Buxar (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battle-of-Buxar",
+   "unverified": true
+  },
+  {
+   "title": "General Sir Hector Munro KB (British Empire: forces)",
+   "url": "https://www.britishempire.co.uk/forces/armyunits/britishinfantry/42ndblackwatchhectormunro.htm"
+  },
+  {
+   "title": "Hector Munro, 8th Laird of Novar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hector_Munro,_8th_Laird_of_Novar"
+  }
+ ]
+}

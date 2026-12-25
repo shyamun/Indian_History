@@ -1,0 +1,81 @@
+{
+ "id": "al-hajjaj-ibn-yusuf",
+ "name": "Al-Hajjaj ibn Yusuf",
+ "names": {
+  "hi": "अल-हज्जाज इब्न यूसुफ़",
+  "kn": "ಅಲ್-ಹಜ್ಜಾಜ್ ಇಬ್ನ್ ಯೂಸುಫ್",
+  "ta": "அல்-ஹஜ்ஜாஜ் இப்னு யூசுஃப்",
+  "te": "అల్-హజ్జాజ్ ఇబ్న్ యూసుఫ్",
+  "ml": "അൽ-ഹജ്ജാജ് ഇബ്ൻ യൂസുഫ്"
+ },
+ "tagline": "Umayyad governor of Iraq and the east who planned the Arab conquest of Sindh in 711–712",
+ "life": "c. 661–714",
+ "regions": [
+  "iran",
+  "northwest",
+  "west"
+ ],
+ "places": [
+  "debal",
+  "multan"
+ ],
+ "summary": "Al-Hajjaj ibn Yusuf was the most powerful official of the Umayyad caliphs in the east. From his seat in Iraq he governed Iran and the lands beyond it for about twenty years, crushing revolts and reorganising government. He planned the conquest of Sindh, chose his young relative Muhammad bin Qasim to lead it, and according to the sources directed the campaign by letter. He died in 714, and his death soon brought down the conqueror of Sindh as well.",
+ "story": [
+  {
+   "heading": "A loyal enforcer",
+   "when": "c. 661–705",
+   "text": [
+    "He was born around 661 at Ta'if in Arabia, into the clan of Thaqif. Arab historians say he began as a teacher before he joined the army of the Umayyad caliph Abd al-Malik. In 692 he led the siege of Mecca that ended the rival caliphate of Abd Allah ibn al-Zubayr.",
+    "In 694 the caliph made him governor of Iraq, a land full of soldiers and factions that had often risen against Umayyad rule. Later the eastern provinces, including Khurasan and Sistan, were put under him as well. He was known for harsh discipline, and he put down a great rebellion led by Ibn al-Ash'ath around 700–701. He built a new garrison city, Wasit, between Kufa and Basra, as his capital. His time is also linked with reforms that made Arabic the language of government records."
+   ]
+  },
+  {
+   "heading": "Sindh",
+   "when": "c. 708–714",
+   "text": [
+    "Under the caliph al-Walid I, who came to the throne in 705, al-Hajjaj sent armies to the far ends of the east. According to the Arab historians, pirates near the port of Debal seized ships carrying gifts and the families of Muslim merchants from Sri Lanka. When [[person:dahir|Dahir]], the king of Sindh, said he could not control the pirates, al-Hajjaj sent two small expeditions, and both failed. Historians debate whether this story was the real reason for the war, or a justification for a campaign the Umayyad state wanted anyway.",
+    "He then prepared a much larger army and gave command to [[person:muhammad-bin-qasim|Muhammad bin Qasim]], a young member of his own clan. In 711–712 that army [[event:arab-conquest-of-sindh|took Debal, killed Dahir and conquered Sindh]] as far as Multan. The 9th-century historian al-Baladhuri reports that al-Hajjaj approved the settlement at Brahmanabad, under which temples were left standing and their people paid a tax in return for protection. The later Chachnama shows him sending orders and advice in a stream of letters, but whether those letters are real copies is debated.",
+    "Al-Hajjaj died at Wasit in 714. The next caliph, Sulayman, was hostile to him and his family. Muhammad bin Qasim was recalled from Sindh and died in prison in Iraq, probably in 715."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sindh became a province of the caliphate because of the campaign he planned, and it remained under Arab rulers for about three centuries. In the subcontinent he is remembered mainly through this one war, which later writers told in very different ways."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Al-Baladhuri's Futuh al-Buldan, written in Iraq in the 9th century, and the general Arabic histories of the Umayyad period, which describe his career in Iraq."
+  },
+  {
+   "label": "tradition",
+   "text": "The Chachnama, a Persian history written about 1216, gives many letters between him and Muhammad bin Qasim. They may preserve older material, but they are probably partly literary."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the seizure of the ships was the real cause of the war, and how closely he directed the campaign from Iraq."
+  }
+ ],
+ "related": [
+  "muhammad-bin-qasim",
+  "dahir",
+  "ali-kufi"
+ ],
+ "sources": [
+  {
+   "title": "al-Hajjaj (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/al-Hajjaj",
+   "unverified": true
+  },
+  {
+   "title": "Al-Hajjaj ibn Yusuf (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Al-Hajjaj_ibn_Yusuf",
+   "unverified": true
+  },
+  {
+   "title": "Derryl N. MacLean, Religion and Society in Arab Sind (Brill, 1989)",
+   "url": "https://openlibrary.org/search?q=Religion+and+Society+in+Arab+Sind",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "veer-narayan-singh",
+ "name": "Veer Narayan Singh",
+ "names": {
+  "hi": "वीर नारायण सिंह",
+  "kn": "ವೀರ ನಾರಾಯಣ ಸಿಂಗ್",
+  "ta": "வீர் நாராயண் சிங்",
+  "te": "వీర్ నారాయణ్ సింగ్",
+  "ml": "വീർ നാരായൺ സിംഗ്"
+ },
+ "tagline": "Zamindar of Sonakhan who shared out a merchant's grain in a famine and was hanged at Raipur in 1857",
+ "life": "1795–1857",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "raipur"
+ ],
+ "summary": "Narayan Singh was the zamindar of Sonakhan, a forest estate in today's Chhattisgarh. In the famine of 1856 he gave a merchant's stored grain to hungry villagers, and the British jailed him for it. In 1857 he escaped from Raipur jail, gathered armed men and fought the Company's troops, until he was captured and hanged at Raipur on 10 December 1857. Chhattisgarh honours him as its first martyr of the freedom struggle.",
+ "story": [
+  {
+   "heading": "The zamindar of Sonakhan",
+   "when": "1795–1856",
+   "text": [
+    "He was born in 1795. His father, Ram Rai, held the zamindari of Sonakhan, in the hills and forests east of Raipur, and Narayan Singh took it over at about the age of 35. The area came under the East India Company after the Maratha state of Nagpur fell to it in 1854.",
+    "In 1856 the harvest failed and there was famine. Accounts say a merchant would not share the grain in his store, so Narayan Singh had it opened and given to the villagers. The British called this looting. He was arrested and held in jail at Raipur."
+   ]
+  },
+  {
+   "heading": "Rising and death",
+   "when": "1857",
+   "text": [
+    "When the [[event:revolt-of-1857|revolt of 1857]] reached central India, he escaped from Raipur jail, reportedly with the help of Indian soldiers. Back at Sonakhan he raised a band of about five hundred men. The British sent a force under a Captain Smith against him, and after some fighting in the forest he was taken.",
+    "He was hanged at Raipur on 10 December 1857, at the spot now called Jaistambh Chowk. Less than three months earlier, the British had blown the Gond heirs [[person:shankar-shah-raghunath-shah|Shankar Shah and Raghunath Shah]] from cannon at Jabalpur, to the north-west."
+   ]
+  }
+ ],
+ "legacy": [
+  "Chhattisgarh keeps 10 December as his day of sacrifice. Raipur's international cricket stadium bears his name, and India issued a stamp for him in 1987."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British records of the famine and of the rising in the Raipur area, and the record of his execution in December 1857."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the grain store is told mainly from local memory, and details differ between tellings."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his rising was planned as part of the wider revolt, or began as a local fight over the famine and his arrest."
+  }
+ ],
+ "related": [
+  "shankar-shah-raghunath-shah",
+  "birsa-munda",
+  "kunwar-singh"
+ ],
+ "sources": [
+  {
+   "title": "Veer Narayan Singh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Veer_Narayan_Singh",
+   "unverified": true
+  },
+  {
+   "title": "P. Sainath, Sonakhan: when Veer Narayan died twice (People's Archive of Rural India)",
+   "url": "https://ruralindiaonline.org/articles/sonakhan:-when-veer-narayan-died-twice",
+   "unverified": true
+  }
+ ]
+}

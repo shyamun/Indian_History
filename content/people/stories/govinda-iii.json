@@ -1,0 +1,82 @@
+{
+ "id": "govinda-iii",
+ "name": "Govinda III",
+ "names": {
+  "hi": "गोविंद तृतीय",
+  "kn": "ಮುಮ್ಮಡಿ ಗೋವಿಂದ",
+  "ta": "மூன்றாம் கோவிந்தன்",
+  "te": "మూడవ గోవిందుడు",
+  "ml": "ഗോവിന്ദൻ മൂന്നാമൻ"
+ },
+ "tagline": "Rashtrakuta emperor who led armies from the Deccan to the Ganga and claimed to have watered his horses in the Himalaya",
+ "life": "died c. 814",
+ "regions": [
+  "deccan",
+  "ganga",
+  "south",
+  "central"
+ ],
+ "places": [
+  "kannauj",
+  "kanchipuram"
+ ],
+ "summary": "Govinda III, grandson of Krishna I, brought the Rashtrakutas to the peak of their power. He beat a rebellion by his elder brother, marched north around 800 and defeated the Pratihara Nagabhata II, while the Pala king Dharmapala and his protégé at Kannauj submitted to him. In the south the Pallavas, Pandyas and Gangas had to accept his power. He did not try to rule the Ganga plain, and his son Amoghavarsha I inherited a kingdom centred on the Deccan.",
+ "story": [
+  {
+   "heading": "A disputed succession",
+   "when": "c. 793–795",
+   "text": [
+    "He was a son of the Rashtrakuta king Dhruva, who chose him as heir over his elder brother Stambha. When Govinda came to the throne around 793, Stambha rose against him with the support of other chiefs and kings. Govinda defeated them and captured his brother, but then pardoned him and let him go on governing the Ganga country in southern Karnataka. Later he gave Lata, southern Gujarat, to another brother, Indra, the father of [[person:karkaraja|Karkaraja]]."
+   ]
+  },
+  {
+   "heading": "To the Himalaya",
+   "when": "c. 800",
+   "text": [
+    "His father had already raided the Ganga plain. Around 800 Govinda marched north too. He defeated the Pratihara king [[person:nagabhata-ii|Nagabhata II]], and the Pala king [[person:dharmapala|Dharmapala]] and Chakrayudha, the king Dharmapala had placed at Kannauj, submitted to him. The Sanjan plates of his son say that his horses drank from the streams of the Himalaya. That is the language of court poets, and the raids did not lead to lasting rule in the north, but they made the Rashtrakutas one of the three powers in the contest for Kannauj. Read [[event:rise-of-the-rashtrakutas|the rise of the Rashtrakutas]]."
+   ]
+  },
+  {
+   "heading": "South and home",
+   "when": "c. 800–814",
+   "text": [
+    "In the south his armies reached Kanchipuram, and Rashtrakuta records list the Pallavas, Pandyas, Cholas, Keralas and Gangas among those who paid tribute. His son [[person:amoghavarsha-i|Amoghavarsha I]] was born in a camp during these wars. Govinda died around 814, when Amoghavarsha was still a boy, and relatives and vassals soon rebelled against the young king."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him a Deccan kingdom reached from the Vindhyas to Kanchi and struck the Ganga plain, the high point of Rashtrakuta power."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Rashtrakuta copper-plate grants of his reign and later, especially the Sanjan plates of Amoghavarsha I (871) and the Baroda plates of Karkaraja (812), and the records of the Palas and Pratiharas."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the long lists of conquered kings describes real conquest, and the exact order and dates of his northern and southern campaigns."
+  }
+ ],
+ "related": [
+  "amoghavarsha-i",
+  "nagabhata-ii",
+  "dharmapala"
+ ],
+ "sources": [
+  {
+   "title": "Rashtrakuta dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Rashtrakuta-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Govinda III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Govinda_III",
+   "unverified": true
+  }
+ ]
+}

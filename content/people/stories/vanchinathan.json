@@ -1,0 +1,67 @@
+{
+ "id": "vanchinathan",
+ "name": "Vanchinathan",
+ "names": {
+  "hi": "वांचिनाथन",
+  "kn": "ವಾಂಚಿನಾಥನ್",
+  "ta": "வாஞ்சிநாதன்",
+  "te": "వాంచినాథన్",
+  "ml": "വാഞ്ചിനാഥൻ"
+ },
+ "tagline": "Young Travancore forest employee who shot the collector of Tirunelveli in 1911, the first such killing in the south",
+ "life": "1886–1911",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "maniyachi",
+  "tuticorin"
+ ],
+ "summary": "Vanchinathan, called Vanchi, was a young man from Sengottai who worked in the forest department of Travancore. On 17 June 1911 he shot dead Robert Ashe, the British collector of Tirunelveli, at Maniyachi railway station, and then shot himself. He belonged to a small secret group linked to revolutionaries in Pondicherry. Historians describe it as the first and last killing of a British officer by revolutionaries in the south.",
+ "story": [
+  {
+   "heading": "Tirunelveli in turmoil",
+   "when": "1886–1911",
+   "text": [
+    "He was born in 1886 at Sengottai, then in Travancore, and worked in the Travancore forest department. In 1908 the Tirunelveli country was in uproar. The swadeshi leader [[person:v-o-chidambaram-pillai|V. O. Chidambaram Pillai]], who had started an Indian shipping company at Tuticorin, was arrested and jailed, and the police fired on rioting crowds. Ashe, then a senior official in the district, was seen by nationalists as an enemy of the swadeshi company.",
+    "Vanchi joined a small secret group, the Bharata Matha Association, influenced by the revolutionaries who had taken refuge in French Pondicherry. A report in The Hindu says that its leader Nilakanta Brahmachari wrote that Vanchi went to Pondicherry, and that [[person:v-v-s-aiyar|V. V. S. Aiyar]] reportedly trained him with a pistol. Read about [[dynasty:revolutionaries|the revolutionaries]]."
+   ]
+  },
+  {
+   "heading": "Maniyachi",
+   "when": "17 June 1911",
+   "text": [
+    "On the morning of 17 June 1911 Ashe was travelling by train with his wife. At Maniyachi junction Vanchi shot him and then shot himself. A letter in Tamil was found in his pocket. It declared that he had acted against foreign rule; it spoke of defending sanatana dharma, the old Hindu order, and attacked King George V, whose coronation was days away, in insulting words. He was twenty-five. Several members of his group were tried afterwards in the Tinnevelly conspiracy case."
+   ]
+  }
+ ],
+ "legacy": [
+  "The station is now called Vanchi Maniyachi. In 2011 a descendant of Ashe wrote a letter of reconciliation to Vanchi's family, The Hindu reports."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records of the conspiracy case, the letter found on him, and newspaper reports."
+  },
+  {
+   "label": "debated",
+   "text": "Why he acted. Some critics have called the act casteist because of the language of his letter and stories about Ashe; the historian A. Sivasubramanian says he found no records for those stories and that the killing was political. A. R. Venkatachalapathy notes that the wider conspiracy was never proven."
+  }
+ ],
+ "related": [
+  "v-v-s-aiyar",
+  "v-o-chidambaram-pillai",
+  "subramania-bharati"
+ ],
+ "sources": [
+  {
+   "title": "The freedom movement's first political assassination in south India (B. Kolappan, The Hindu, via inkl)",
+   "url": "https://inkl.com/news/the-freedom-movement-s-first-political-assassination-in-south-india"
+  },
+  {
+   "title": "Vanchinathan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vanchinathan",
+   "unverified": true
+  }
+ ]
+}

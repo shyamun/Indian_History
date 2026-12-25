@@ -1,0 +1,77 @@
+{
+ "id": "sada-kaur",
+ "name": "Sada Kaur",
+ "names": {
+  "hi": "सदा कौर",
+  "kn": "ಸದಾ ಕೌರ್",
+  "ta": "சதா கௌர்",
+  "te": "సదా కౌర్",
+  "ml": "സദാ കൗർ"
+ },
+ "tagline": "Widowed head of the Kanhaiya misl whose soldiers and advice helped her son-in-law Ranjit Singh take Lahore",
+ "life": "1762–1832",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore",
+  "amritsar"
+ ],
+ "summary": "Sada Kaur, the widow of the heir of the Kanhaiya misl, became one of the strongest Sikh chiefs of the late eighteenth century. She married her daughter to the young Ranjit Singh, son of the chief whose army had killed her husband, and her troops helped him take Lahore in 1799. Later they quarrelled. In 1821 he took over her lands, and she died in confinement at Lahore in 1832.",
+ "story": [
+  {
+   "heading": "Widow of the Kanhaiyas",
+   "when": "1762–1796",
+   "text": [
+    "She was born in 1762, the daughter of Dasaundha Singh Gill, and married Gurbaksh Singh, son of Jai Singh, leader of the Kanhaiya misl, one of the [[dynasty:sikhs|Sikh misls]] that shared out the Punjab as Mughal and Afghan power faded. Its seat was near Batala. In 1785 Mahan Singh of the Sukerchakia misl and his allies attacked Jai Singh at Achal near Batala, and Gurbaksh Singh was killed.",
+    "According to the Encyclopaedia of Sikhism, Sada Kaur persuaded her father-in-law to make peace by offering her daughter, Mehtab Kaur, in marriage to Mahan Singh's young son. The marriage took place in 1796. After Jai Singh's death she led the misl herself."
+   ]
+  },
+  {
+   "heading": "Taking Lahore",
+   "when": "1796–1801",
+   "text": [
+    "[[person:ranjit-singh|Ranjit Singh]] was still young, and Sada Kaur became one of the people who guided him, with his mother and his family's minister. She gave him money and soldiers. On 7 July 1799 their joint forces entered Lahore, held by three chiefs of the Bhangi misl. Read [[event:fall-of-srirangapatna|the events of 1799]]. She fought beside him in later campaigns, including those at Amritsar, Kasur and Kangra. In 1801 he was proclaimed Maharaja of the Punjab."
+   ]
+  },
+  {
+   "heading": "The break",
+   "when": "1801–1832",
+   "text": [
+    "Their partnership soured after a son born to another of Ranjit Singh's wives became his heir. When he demanded control of her estates, she refused and threatened to seek British protection. In 1821 he took her lands into his own government. She was brought to Lahore and kept under watch; she tried to escape in a covered litter but was caught, and her treasure at Atalgarh near Mukerian was seized. She died in confinement in December 1832. Her lands later went to her grandson Sher Singh, who became Maharaja in 1841."
+   ]
+  }
+ ],
+ "legacy": [
+  "Punjabi and Sikh writers remember her as the woman who made Ranjit Singh's rise possible, and as one of the few women to lead a misl."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Persian court chronicle Umdat-ut-Tawarikh of Sohan Lal Suri, and British records and histories such as Lepel Griffin's Ranjit Singh (1892)."
+  },
+  {
+   "label": "debated",
+   "text": "Whether she was Ranjit Singh's loyal patron who was wronged, or a rival who hoped to rule through him; the court chronicle tells the story from his side."
+  }
+ ],
+ "related": [
+  "ranjit-singh",
+  "maharani-jind-kaur"
+ ],
+ "sources": [
+  {
+   "title": "Rajinder Singh, 'Sada Kaur, Sardarni (1762–1832)', Encyclopaedia of Sikhism (Punjabi University)",
+   "url": "https://eos.learnpunjabi.org/SADA%20KAUR%20SARDARNI%20(1762-1832)%20.html"
+  },
+  {
+   "title": "Haroon Khalid, 'How a valiant Sikh woman ruler helped Ranjit Singh rise', Dawn (3 July 2018)",
+   "url": "https://www.dawn.com/news/1417686/how-a-valiant-sikh-woman-ruler-helped-ranjit-singh-rise-from-a-chieftain-to-the-maharaja-of-punjab"
+  },
+  {
+   "title": "Lepel Griffin, Ranjit Singh (Oxford, 1892)",
+   "url": "https://openlibrary.org/search?q=Ranjit+Singh+Lepel+Griffin",
+   "unverified": true
+  }
+ ]
+}

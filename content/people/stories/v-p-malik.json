@@ -1,0 +1,87 @@
+{
+ "id": "v-p-malik",
+ "name": "V. P. Malik",
+ "names": {
+  "hi": "वी. पी. मलिक",
+  "kn": "ವಿ. ಪಿ. ಮಲಿಕ್",
+  "ta": "வி. பி. மாலிக்",
+  "te": "వి. పి. మాలిక్",
+  "ml": "വി. പി. മാലിക്"
+ },
+ "tagline": "Chief of India's army during the Kargil war of 1999",
+ "life": "born 1939",
+ "regions": [
+  "himalaya",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "kargil",
+  "delhi"
+ ],
+ "summary": "Ved Prakash Malik, born in a frontier town that is now in Pakistan, joined the army in 1959 and fought in Ladakh in 1962. He became army chief in 1997, and two years later led the army in clearing Pakistani troops from the heights above Kargil. After he retired he wrote the best-known Indian account of that war, and he was still speaking about its lessons in 2026.",
+ "story": [
+  {
+   "heading": "Frontier to Army House",
+   "when": "1939–1997",
+   "text": [
+    "He was born on 1 November 1939 in Dera Ismail Khan, then in the North-West Frontier Province of British India. He was commissioned into the Sikh Light Infantry on 7 June 1959, and in [[event:india-china-war|the war with China in 1962]] he served in Ladakh. Later he fought insurgents in Nagaland and in Jammu and Kashmir.",
+    "As a deputy director of military operations he helped oversee the Indian force in Sri Lanka and Operation Cactus, India's rescue of the Maldives government from an attempted coup in 1988. He commanded a division, a corps in Punjab and Southern Command, became vice chief and, on 30 September 1997, chief of the army staff. From 1 January 1999 he also chaired the committee of the three service chiefs."
+   ]
+  },
+  {
+   "heading": "Kargil",
+   "when": "May–July 1999",
+   "text": [
+    "In early May 1999 shepherds reported armed men on the ridges above Kargil. At first the army underestimated how many there were; it soon found Pakistani soldiers dug in along more than a hundred kilometres, able to fire on the road to Leh. Malik directed Operation Vijay together with the air force. The government of [[person:atal-bihari-vajpayee|Atal Bihari Vajpayee]] ordered that no soldier or aircraft cross the line of control, which made the fighting harder but helped India's case abroad.",
+    "Infantry climbed the heights at night under fire. Tololing fell on 13 June and Tiger Hill in early July. After Nawaz Sharif agreed in Washington on 4 July to restore the line, Pakistani forces withdrew, and on 26 July India announced that all positions were clear. Read [[event:kargil-war|the story of the Kargil war]]."
+   ]
+  },
+  {
+   "heading": "The account",
+   "when": "2000–2026",
+   "text": [
+    "He retired on 30 September 2000 and served for two years on the National Security Advisory Board. In Kargil: From Surprise to Victory (2006) he told the army's story of the war and also discussed the failures of intelligence and preparation that let the intrusion happen. His version and that of [[person:pervez-musharraf|Pervez Musharraf]], who planned the operation, sometimes contradict each other. He later wrote a book on Operation Cactus.",
+    "In July 2026, before the twenty-seventh anniversary of the war, he told an interviewer that its lessons about shortages of equipment, gaps in intelligence and the need to make arms at home had shaped the forces that fought [[event:operation-sindoor|Operation Sindoor]] in May 2025, and that the soldier mattered more than the weapon."
+   ]
+  }
+ ],
+ "legacy": [
+  "He led the army through the first war that Indians followed almost daily on television, and his book is one of the main accounts of it from the Indian side."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Army records, the report of the Kargil Review Committee, Malik's own book and interviews, and the memoirs of Pakistani leaders."
+  },
+  {
+   "label": "debated",
+   "text": "Why the intrusion was not spotted earlier, and whether the army or the intelligence services bore more of the blame."
+  }
+ ],
+ "related": [
+  "atal-bihari-vajpayee",
+  "pervez-musharraf",
+  "vikram-batra"
+ ],
+ "sources": [
+  {
+   "title": "General V. P. Malik (Bharat Rakshak)",
+   "url": "https://bharat-rakshak.com/ARMY/personnel/chiefs/160-vp-malik.html"
+  },
+  {
+   "title": "Kargil war lessons transformed defence capabilities, shaped Operation Sindoor: former army chief Gen VP Malik (WION, 26 July 2026)",
+   "url": "https://www.wionews.com/india-news/kargil-war-lessons-transformed-defence-capabilities-shaped-operation-sindoor-former-army-chief-gen-vp-malik-1785063420394"
+  },
+  {
+   "title": "V. P. Malik, Kargil: From Surprise to Victory (HarperCollins, 2006)",
+   "url": "https://openlibrary.org/search?q=Kargil+From+Surprise+to+Victory+Malik",
+   "unverified": true
+  },
+  {
+   "title": "Ved Prakash Malik (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ved_Prakash_Malik",
+   "unverified": true
+  }
+ ]
+}

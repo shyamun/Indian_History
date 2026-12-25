@@ -1,0 +1,82 @@
+{
+ "id": "lal-singh",
+ "name": "Lal Singh",
+ "names": {
+  "hi": "लाल सिंह",
+  "kn": "ಲಾಲ್ ಸಿಂಗ್",
+  "ta": "லால் சிங்",
+  "te": "లాల్ సింగ్",
+  "ml": "ലാൽ സിംഗ്"
+ },
+ "tagline": "Courtier who became chief minister of the Sikh kingdom at Lahore, accused of betraying its army, and exiled in 1846",
+ "life": "died 1866",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "lahore",
+  "srinagar",
+  "dehradun"
+ ],
+ "summary": "Raja Lal Singh rose from a clerk in the treasury of the Sikh court to chief minister (wazir) at Lahore in 1845. He commanded part of the Khalsa army in the first Anglo-Sikh war, and many at the time and since have accused him of betraying it to the British. After the war he lost British support when it emerged that he had told the governor of Kashmir to resist its handover to Gulab Singh. He was removed in 1846 and lived the rest of his life in exile.",
+ "story": [
+  {
+   "heading": "Rise at court",
+   "when": "1832–1845",
+   "text": [
+    "He was a Brahmin, the son of a shopkeeper from Sanghoi in the Jhelum district. In 1832 he entered the service of the Sikh court as a writer in the treasury. With the backing of the Dogra minister Dhian Singh, he became head of the toshakhana, the store of the state's jewels and valuables, in 1839.",
+    "After [[person:ranjit-singh|Ranjit Singh]]'s death the court was torn by murders and coups. Under the minister Hira Singh, Lal Singh was made a raja and became a tutor to the boy Maharaja [[person:maharaja-duleep-singh|Duleep Singh]]. He then joined the boy's mother, [[person:maharani-jind-kaur|Maharani Jind Kaur]], and her brother Jawahar Singh against Hira Singh. He sat on the council of regency from December 1844, and on 8 November 1845, after Jawahar Singh had been killed, he became wazir."
+   ]
+  },
+  {
+   "heading": "The war on the Sutlej",
+   "when": "1845–1846",
+   "text": [
+    "In December 1845 the Khalsa army crossed the Sutlej, and [[event:treaty-of-amritsar|the war on the Sutlej]] began. Lal Singh led part of it, and he and the general Tej Singh were later accused of betraying their own soldiers. The Encyclopaedia of Sikhism says that he passed military information to a British officer, Captain Peter Nicolson, at Ferozepur, and that his divisions stayed in their trenches at Ferozeshah instead of attacking Ferozepur. Before Sobraon he is alleged to have sent the British a plan of the Sikh defences and to have kept his guns and cavalry away from the battle.",
+    "Many in Punjab believed these charges then, and many still do. After the war the British resident, Henry Lawrence, kept him on as wazir."
+   ]
+  },
+  {
+   "heading": "Kashmir and exile",
+   "when": "1846–1866",
+   "text": [
+    "The peace had given Kashmir to [[person:gulab-singh|Gulab Singh]] of Jammu. The Sikh governor of the valley, Sheikh Imam-ud-din, refused to hand it over. When he gave up in November 1846, he produced letters showing that Lal Singh had told him to resist.",
+    "A court of inquiry at Lahore found Lal Singh guilty. He was removed from office and sent out of Punjab with a pension of 12,000 rupees a year, first to Agra and then to Dehra Dun. He died at Dehra Dun in 1866."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Sikh memory his name, with Tej Singh's, stands for the betrayal that many believe cost the Khalsa army the war of 1845–46."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Lahore government, including the proceedings of his trial, British despatches, and the letters that Imam-ud-din produced."
+  },
+  {
+   "label": "debated",
+   "text": "How far he deliberately betrayed the Sikh army, and how far its defeat came from British strength and the divisions in the Sikh command."
+  }
+ ],
+ "related": [
+  "maharani-jind-kaur",
+  "gulab-singh",
+  "sheikh-imam-ud-din"
+ ],
+ "sources": [
+  {
+   "title": "Lal Singh, Raja (d. 1866), The Encyclopaedia of Sikhism (Punjabi University, Patiala)",
+   "url": "https://eos.learnpunjabi.org/LAL SINGH RAJA (D. 1866).html"
+  },
+  {
+   "title": "First Sikh War (National Army Museum)",
+   "url": "https://www.nam.ac.uk/explore/first-sikh-war",
+   "unverified": true
+  },
+  {
+   "title": "Khushwant Singh, A History of the Sikhs, vol. 2 (Oxford)",
+   "url": "https://openlibrary.org/search?q=Khushwant+Singh+History+of+the+Sikhs",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "shah-nawaz-khan",
+ "name": "Shah Nawaz Khan",
+ "names": {
+  "hi": "शाहनवाज़ ख़ान",
+  "kn": "ಷಾ ನವಾಜ್ ಖಾನ್",
+  "ta": "ஷா நவாஸ் கான்",
+  "te": "షా నవాజ్ ఖాన్",
+  "ml": "ഷാ നവാസ് ഖാൻ"
+ },
+ "tagline": "Punjabi officer who commanded Indian National Army troops near Imphal, was tried at the Red Fort, and later served India as a Congress minister",
+ "life": "1914–1983",
+ "regions": [
+  "northwest",
+  "northeast",
+  "seasia"
+ ],
+ "places": [
+  "delhi",
+  "imphal",
+  "meerut"
+ ],
+ "summary": "Shah Nawaz Khan came from a family of soldiers near Rawalpindi and became an officer of the British Indian army. Taken prisoner when Singapore fell in 1942, he joined the Indian National Army and led its troops in the hills on the Burma–India border in 1944. His trial at the Red Fort in 1945, beside a Hindu and a Sikh officer, made him a national hero. After independence he chose India, sat in Parliament for Meerut and headed the first official inquiry into the death of Subhas Chandra Bose.",
+ "story": [
+  {
+   "heading": "A soldier's son",
+   "when": "1914–1942",
+   "text": [
+    "He was born on 24 January 1914 in Rawalpindi district, in a family with a long record of service in the army. His father was also an officer of the British Indian army. Shah Nawaz followed him, and reports say he was commissioned in 1935. He was a captain serving in Malaya when Japan attacked at the end of 1941.",
+    "When Singapore surrendered in February 1942, he was one of tens of thousands of Indian soldiers who became prisoners of the Japanese."
+   ]
+  },
+  {
+   "heading": "In the Indian National Army",
+   "when": "1943–1945",
+   "text": [
+    "After [[person:subhas-chandra-bose|Subhas Chandra Bose]] took charge of the [[dynasty:ina|Indian National Army]] in 1943, Shah Nawaz joined it and became one of its senior officers. In 1944, during the Japanese drive on Imphal, he commanded battalions of the Subhas Regiment in the Chin Hills. Like the rest of the INA, his men suffered from hunger, disease and the monsoon, and the campaign failed.",
+    "In 1945 he commanded INA troops again as the British and Indian armies pushed through Burma. In May 1945 he and a small group surrendered to British forces near Pegu."
+   ]
+  },
+  {
+   "heading": "The Red Fort",
+   "when": "1945–1946",
+   "text": [
+    "In November 1945 the British put him on trial in the Red Fort in Delhi with [[person:prem-kumar-sahgal|Prem Kumar Sahgal]] and [[person:gurbaksh-singh-dhillon|Gurbaksh Singh Dhillon]]. The charges included waging war against the King. Because the three were a Muslim, a Hindu and a Sikh, the trial became a symbol of unity, and protests spread across India. The Congress, led in court by [[person:bhulabhai-desai|Bhulabhai Desai]], defended them. All three were found guilty, but the commander-in-chief remitted their sentences, and they were released early in 1946 to cheering crowds."
+   ]
+  },
+  {
+   "heading": "In free India",
+   "when": "1947–1983",
+   "text": [
+    "At partition much of his home district went to Pakistan, but he chose India. He joined the Congress and was elected to the first Lok Sabha from Meerut in 1952. Reports say he was deputy minister of railways for many years and later held posts in the labour, food and agriculture ministries. He lost elections in 1967 and 1977.",
+    "In 1956 the government made him head of a committee to inquire into Bose's death. It concluded that Bose had died after the air crash in Taiwan in August 1945, but Bose's elder brother Suresh Chandra Bose, a member of the committee, disagreed. Shah Nawaz Khan died in 1983."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the Muslim officer among the three men of the Red Fort trial, and his choice to stay in India after partition became part of how the INA story is told."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Red Fort trial, British army and intelligence files, parliamentary records and the report of the 1956 committee."
+  },
+  {
+   "label": "evidence",
+   "text": "His own memoir of the INA years, and newspaper reports of the trial and of his later career."
+  },
+  {
+   "label": "debated",
+   "text": "The findings of his 1956 committee on Bose's death were disputed from the start, and later inquiries reached different conclusions."
+  }
+ ],
+ "related": [
+  "prem-kumar-sahgal",
+  "gurbaksh-singh-dhillon",
+  "subhas-chandra-bose"
+ ],
+ "sources": [
+  {
+   "title": "General Shahnawaz: Hero of the INA (LiveHistory India)",
+   "url": "https://livehistoryindia.com/story/people/general-shahnawaz-hero-of-the-ina"
+  },
+  {
+   "title": "Shah Nawaz Khan (general) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shah_Nawaz_Khan_(general)",
+   "unverified": true
+  },
+  {
+   "title": "Peter Ward Fay, The Forgotten Army: India's Armed Struggle for Independence, 1942–1945 (University of Michigan Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Forgotten+Army+Peter+Ward+Fay",
+   "unverified": true
+  }
+ ]
+}

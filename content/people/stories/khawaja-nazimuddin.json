@@ -1,0 +1,83 @@
+{
+ "id": "khawaja-nazimuddin",
+ "name": "Khawaja Nazimuddin",
+ "names": {
+  "hi": "ख़्वाजा नज़ीमुद्दीन",
+  "kn": "ಖ್ವಾಜಾ ನಜೀಮುದ್ದೀನ್",
+  "ta": "குவாஜா நசிமுதீன்",
+  "te": "ఖ్వాజా నజీముద్దీన్",
+  "ml": "ഖ്വാജ നസിമുദ്ദീൻ"
+ },
+ "tagline": "Dhaka nobleman and Muslim League leader who was premier of Bengal during the famine of 1943, then Governor-General and Prime Minister of Pakistan",
+ "life": "1894–1964",
+ "regions": [
+  "east",
+  "northwest"
+ ],
+ "places": [
+  "dhaka",
+  "calcutta",
+  "karachi"
+ ],
+ "summary": "Khawaja Nazimuddin came from the Nawab family of Dhaka and rose through Bengal's councils to lead the province for the Muslim League from 1943 to 1945, the years of the great famine. After Partition he became chief minister of East Bengal, then Governor-General of Pakistan after Jinnah's death, and Prime Minister after Liaquat Ali Khan's murder. His insistence in 1952 that Urdu alone should be Pakistan's state language set off the protests in Dhaka that Bangladesh still remembers. In 1953 he was dismissed.",
+ "story": [
+  {
+   "heading": "Dhaka and Calcutta",
+   "when": "1894–1942",
+   "text": [
+    "He was born in Dhaka on 19 July 1894 into its leading Muslim landed family; his mother's father was Nawab Khwaja Ahsanullah. He studied at Aligarh and at Trinity Hall, Cambridge, and qualified as a barrister. From 1922 to 1929 he was chairman of the Dhaka municipality.",
+    "He entered the Bengal legislature in 1923. As education minister from 1929 to 1934 he helped pass a law for compulsory primary education in 1930. In 1937 he became home minister in the coalition of A. K. Fazlul Huq, but left it in December 1941 when Huq broke with [[person:muhammad-ali-jinnah|Jinnah]] and the Muslim League."
+   ]
+  },
+  {
+   "heading": "Premier in the famine",
+   "when": "1943–1945",
+   "text": [
+    "When Huq's ministry fell in March 1943, Nazimuddin formed a Muslim League ministry on 24 April, with H. S. Suhrawardy in charge of civil supplies. Bengal was already sliding into the [[event:bengal-famine|famine of 1943]]. The new ministry at first insisted that there was enough food in the province and blamed hoarders. Relief grew only later in the year, after the new Viceroy, [[person:lord-wavell|Lord Wavell]], sent in the army.",
+    "On 29 March 1945 the assembly defeated one of the ministry's budget demands, by 106 votes to 97. The Speaker treated it as a vote of no confidence, and the Governor took over the province himself."
+   ]
+  },
+  {
+   "heading": "Pakistan",
+   "when": "1947–1964",
+   "text": [
+    "At [[event:independence-and-partition|Partition]] in 1947 he won the leadership of the League in East Bengal against Suhrawardy and became the province's first chief minister. In March 1948 he signed an agreement with the leaders of the language movement to work for Bengali as a state language. After Jinnah died in September 1948 he became Governor-General, and when [[person:liaquat-ali-khan|Liaquat Ali Khan]] was assassinated in October 1951 he became Prime Minister.",
+    "In January 1952, speaking in Dhaka, he declared that Urdu alone would be the state language. Protests followed, and on 21 February 1952 police fired on students in Dhaka and several were killed. That day is now marked as Bangladesh's Language Martyrs' Day and, around the world, as International Mother Language Day. In 1953 violent agitation against the Ahmadiyya community in Punjab led to martial law in Lahore. On 17 April 1953 the Governor-General, Ghulam Muhammad, dismissed him, though he still had a majority in the assembly. He died in Dhaka on 22 October 1964 and lies there in the Mausoleum of Three Leaders, beside Fazlul Huq and Suhrawardy."
+   ]
+  }
+ ],
+ "legacy": [
+  "His dismissal in 1953 set a pattern in which Pakistan's heads of state, and later its army, removed prime ministers who still had the support of the assembly; in Bangladesh he is remembered above all for his stand on Urdu in 1952."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Bengal legislature, the report of the Famine Inquiry Commission (1945), newspapers of Calcutta, Dhaka and Karachi, and official papers of Pakistan's first years."
+  },
+  {
+   "label": "debated",
+   "text": "How much blame for the famine belongs to his ministry, and how much to the Governor, the Government of India and the War Cabinet in London."
+  }
+ ],
+ "related": [
+  "muhammad-ali-jinnah",
+  "liaquat-ali-khan",
+  "sheikh-mujibur-rahman"
+ ],
+ "sources": [
+  {
+   "title": "Nazimuddin, Khwaja (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Nazimuddin%2C_Khwaja"
+  },
+  {
+   "title": "Khawaja Nazimuddin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khwaja_Nazimuddin",
+   "unverified": true
+  },
+  {
+   "title": "Ayesha Jalal, The State of Martial Rule (Cambridge, 1990)",
+   "url": "https://openlibrary.org/search?q=The+State+of+Martial+Rule+Jalal",
+   "unverified": true
+  }
+ ]
+}

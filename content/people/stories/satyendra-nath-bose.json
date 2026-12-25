@@ -1,0 +1,82 @@
+{
+ "id": "satyendra-nath-bose",
+ "name": "Satyendra Nath Bose",
+ "names": {
+  "hi": "सत्येंद्र नाथ बोस",
+  "kn": "ಸತ್ಯೇಂದ್ರನಾಥ ಬೋಸ್",
+  "ta": "சத்யேந்திர நாத் போஸ்",
+  "te": "సత్యేంద్రనాథ్ బోస్",
+  "ml": "സത്യേന്ദ്രനാഥ് ബോസ്"
+ },
+ "tagline": "Physicist of Calcutta and Dhaka whose 1924 paper, sent to Einstein, gave his name to the boson",
+ "life": "1894–1974",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "calcutta",
+  "dhaka"
+ ],
+ "summary": "Satyendra Nath Bose was a physicist who taught at Calcutta and Dhaka, one of the [[dynasty:scientists|scientists of modern India]]. In 1924 he found a new way to count particles of light and sent his short paper to Albert Einstein, who translated it into German and had it published. Einstein extended the idea to atoms, and the method became Bose–Einstein statistics; the particles that follow it are called bosons after him. He spent the rest of his life teaching, building institutions and arguing that science should be taught in Bengali.",
+ "story": [
+  {
+   "heading": "A Calcutta student",
+   "when": "1894–1921",
+   "text": [
+    "He was born in Calcutta on 1 January 1894. He studied at the Hindu School and from 1909 at Presidency College, where his classmates included [[person:meghnad-saha|Meghnad Saha]] and his teachers included [[person:jagadish-chandra-bose|Jagadish Chandra Bose]] and Prafulla Chandra Ray. He took his master's degree in 1915 at the top of his class.",
+    "In 1917 he began teaching at the new University College of Science in Calcutta. With Saha he read the newest physics from Europe, much of it in German and French, and the two translated Einstein's papers on relativity into English."
+   ]
+  },
+  {
+   "heading": "A letter to Einstein",
+   "when": "1921–1926",
+   "text": [
+    "In 1921 he joined the new University of Dhaka as a reader in physics. There, in 1924, he worked out Planck's law for the radiation of heat from a fresh start. He treated light as a gas of identical particles and counted their possible states in a new way. Reports say a British journal had not taken the paper, so he sent it to Einstein in Berlin.",
+    "Einstein translated it into German and recommended it to the journal Zeitschrift für Physik, where it appeared that year. He then applied the same counting to atoms and predicted that, when very cold, they would crowd into a single state. That Bose–Einstein condensate was first made in a laboratory in 1995. The physicist Paul Dirac named the particles that obey the rule bosons; the others, such as electrons, are called fermions.",
+    "Given two years' leave, Bose went to Europe in 1924. He worked in Paris and met Einstein in Berlin in 1925."
+   ]
+  },
+  {
+   "heading": "Teacher and builder",
+   "when": "1926–1974",
+   "text": [
+    "Back in Dhaka he became professor and head of physics in 1927 and stayed until 1945, when he moved to Calcutta University. He spoke and wrote for teaching science in Bengali, and in 1948 he helped found a society, the Bangiya Bijnan Parishad, to publish science in the language.",
+    "Honours followed. He received the Padma Vibhushan in 1954, sat in the Rajya Sabha, served as vice-chancellor of Visva-Bharati at Santiniketan, became a Fellow of the Royal Society in 1958 and was made a National Professor. He never received a Nobel Prize, though later prizes went for work built on his idea, which is often remarked on in India. He died in Calcutta on 4 February 1974."
+   ]
+  }
+ ],
+ "legacy": [
+  "The S. N. Bose National Centre for Basic Sciences in Kolkata carries his name, and so does every boson, from the photon of light to the Higgs boson."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His 1924 paper, Einstein's papers and letters, the records of the universities of Calcutta and Dhaka, and the archive kept by the S. N. Bose National Centre."
+  },
+  {
+   "label": "tradition",
+   "text": "How the paper came to be sent to Einstein, and which journal turned it down, is known mainly from Bose's own later recollections and those of his students, and the details differ."
+  }
+ ],
+ "related": [
+  "meghnad-saha",
+  "c-v-raman",
+  "jagadish-chandra-bose"
+ ],
+ "sources": [
+  {
+   "title": "Satyendranath Bose (MacTutor History of Mathematics, University of St Andrews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bose/"
+  },
+  {
+   "title": "The man behind Bose statistics (Physics Today)",
+   "url": "https://physicstoday.aip.org/features/the-man-behind-bose-statistics",
+   "unverified": true
+  },
+  {
+   "title": "Prof. S. N. Bose Archive (S. N. Bose National Centre for Basic Sciences)",
+   "url": "https://www.bose.res.in/Prof.S.N.Bose-Archive/",
+   "unverified": true
+  }
+ ]
+}

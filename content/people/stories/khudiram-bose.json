@@ -1,0 +1,83 @@
+{
+ "id": "khudiram-bose",
+ "name": "Khudiram Bose",
+ "names": {
+  "hi": "ख़ुदीराम बोस",
+  "kn": "ಖುದಿರಾಮ್ ಬೋಸ್",
+  "ta": "குதிராம் போஸ்",
+  "te": "ఖుదీరామ్ బోస్",
+  "ml": "ഖുദിറാം ബോസ്"
+ },
+ "tagline": "Midnapore schoolboy revolutionary who threw the Muzaffarpur bomb in 1908 and was hanged at eighteen",
+ "life": "1889–1908",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "midnapore",
+  "muzaffarpur"
+ ],
+ "summary": "Khudiram Bose joined the revolutionaries of Bengal as a schoolboy in Midnapore. In 1908 he and Prafulla Chaki were sent to Muzaffarpur to kill Douglas Kingsford, a British judge hated for his sentences on swadeshi protesters. The bomb they threw on 30 April killed two British women instead. He was hanged on 11 August 1908, aged eighteen, and became one of the best-loved martyrs of the freedom struggle.",
+ "story": [
+  {
+   "heading": "Midnapore",
+   "when": "1889–1908",
+   "text": [
+    "He was born on 3 December 1889 at Habibpur, near Midnapore. His mother died when he was about six and his father soon after, and an elder sister brought him up. At school in Midnapore he came under the influence of Satyendranath Bose and other local leaders of the secret societies that grew during the [[event:partition-of-bengal-and-swadeshi|swadeshi movement]].",
+    "In 1906 he was caught handing out a banned pamphlet, Sonar Bangla. Reports say he was let off because of his age. He trained with the group in the use of sticks, knives and revolvers."
+   ]
+  },
+  {
+   "heading": "Muzaffarpur",
+   "when": "1908",
+   "text": [
+    "Douglas Kingsford had been chief magistrate in Calcutta, where he gave harsh sentences to young protesters, and had since been moved to Muzaffarpur in Bihar as a judge. The Jugantar group of [[person:barindra-kumar-ghose|Barindra Kumar Ghose]] chose Khudiram and [[person:prafulla-chaki|Prafulla Chaki]] to kill him.",
+    "On the night of 30 April 1908 they threw a bomb at a carriage leaving the European Club, believing it was Kingsford's. It carried the wife and daughter of a barrister, Pringle Kennedy, and both women died. Kingsford was unhurt. The two young men fled separately. Khudiram was caught the next morning at Waini station, about twenty kilometres away. Reports say he took full responsibility and expressed regret for the deaths."
+   ]
+  },
+  {
+   "heading": "The gallows",
+   "when": "1908",
+   "text": [
+    "He was tried at Muzaffarpur and sentenced to death, and an appeal to the High Court failed. He was hanged in Muzaffarpur jail on 11 August 1908. Newspapers reported that he went to the scaffold calmly, and crowds covered his body with flowers.",
+    "In Bengal he became a hero almost at once. A folk song, 'Ekbar biday de ma', bade farewell in his voice, and weavers wove his name into the borders of saris."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered across India as one of the youngest martyrs of the [[dynasty:revolutionaries|revolutionary movement]], while historians also recall the two women who were not its target."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The court record of his trial, police reports and newspapers of 1908."
+  },
+  {
+   "label": "tradition",
+   "text": "The songs and stories about his last days were made by others after his death."
+  }
+ ],
+ "related": [
+  "prafulla-chaki",
+  "barindra-kumar-ghose",
+  "kanailal-dutta"
+ ],
+ "sources": [
+  {
+   "title": "Aurobindo-inspired Bengali patriot Khudiram Bose (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/aurobindo-inspired-bengali-patriot-khudiram-bose-to-shake-british-raj-foundations/1076600",
+   "unverified": true
+  },
+  {
+   "title": "Peter Heehs, The Bomb in Bengal: The Rise of Revolutionary Terrorism in India, 1900–1910 (Oxford University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Bomb+in+Bengal+Heehs",
+   "unverified": true
+  },
+  {
+   "title": "Khudiram Bose (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khudiram_Bose",
+   "unverified": true
+  }
+ ]
+}

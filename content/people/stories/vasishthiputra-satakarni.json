@@ -1,0 +1,79 @@
+{
+ "id": "vasishthiputra-satakarni",
+ "name": "Vasishthiputra Satakarni",
+ "names": {
+  "hi": "वासिष्ठीपुत्र सातकर्णि",
+  "kn": "ವಾಸಿಷ್ಠೀಪುತ್ರ ಶಾತಕರ್ಣಿ",
+  "ta": "வாசிஷ்டிபுத்திர சதகர்ணி",
+  "te": "వాసిష్ఠీపుత్ర శాతకర్ణి",
+  "ml": "വാസിഷ്ഠീപുത്ര ശാതകർണി"
+ },
+ "tagline": "Satavahana king of the Deccan whose queen was the daughter of a Shaka great satrap, probably Rudradaman",
+ "life": "2nd century CE",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "bombay",
+  "paithan"
+ ],
+ "summary": "Vasishthiputra Satakarni was a [[dynasty:satavahanas|Satavahana]] king of the second century CE. He is known mainly from one short, damaged inscription at the Kanheri caves near Mumbai, which names his queen as a princess of the Kardamaka family of Shaka rulers and the daughter of a great satrap whose name begins Ru-. Most historians take this to mean Rudradaman I of Ujjain, the Satavahanas' great rival. He may be the Satakarni whom Rudradaman says he twice defeated but spared.",
+ "story": [
+  {
+   "heading": "A marriage between rivals",
+   "when": "mid-2nd century CE",
+   "text": [
+    "In the second century the Satavahanas of the Deccan and the Shaka Kshatrapas of western India fought for the western ports and farmland. [[person:gautamiputra-satakarni|Gautamiputra Satakarni]] had destroyed one Kshatrapa family, but the Kardamaka family of Ujjain won much of the land back under [[person:rudradaman-i|Rudradaman I]].",
+    "At Kanheri, a Buddhist cave monastery on Salsette island, a short Prakrit inscription records a water vessel or cistern given as a pious gift. The donor seems to have been Shateraka, a trusted minister, who names his link to the queen of Vasishthiputra Shri Satakarni. The queen, it says, came from the Kardamaka royal line and was the daughter of the mahakshatrapa Ru[dra...]. Her own name is lost in a broken part of the stone. Most scholars restore her father's name as Rudradaman. If they are right, the two enemy houses were joined by marriage."
+   ]
+  },
+  {
+   "heading": "The spared king",
+   "when": "c. 150 CE",
+   "text": [
+    "Rudradaman's inscription at Girnar, of about 150 CE, says he twice defeated Satakarni, lord of the Deccan, in fair fight, but did not destroy him because they were closely related. Many historians think this Satakarni was his son-in-law, Vasishthiputra Satakarni. Others think the defeated king was another Satavahana, such as [[person:vasishthiputra-pulumavi|Vasishthiputra Pulumavi]]. Read [[event:rudradaman-girnar-inscription|the story of the inscription]].",
+    "Coins in the name of a Vasishthiputra Satakarni are also known. Where he fits in the order of Satavahana kings, and for how long he ruled, are not settled. Some scholars think he ruled in the 150s or 160s, before Yajna Shri Satakarni."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Kanheri inscription is the clearest sign that wars between Indian and Shaka kings did not rule out alliances between them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A short, damaged Prakrit inscription at Kanheri naming the queen of Vasishthiputra Shri Satakarni as a Kardamaka princess, daughter of a mahakshatrapa Ru[dra]; and coins bearing his name."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the queen's father was Rudradaman; whether this king was the Satakarni of the Girnar inscription; and his place and dates in the Satavahana line. The record is very thin."
+  }
+ ],
+ "related": [
+  "rudradaman-i",
+  "vasishthiputra-pulumavi",
+  "yajna-shri-satakarni"
+ ],
+ "sources": [
+  {
+   "title": "Kanheri inscription of the minister Shateraka, text, translation and notes (Dharmalekha)",
+   "url": "https://dharmalekha.info/texts/INSKI00016"
+  },
+  {
+   "title": "Vashishtiputra Satakarni (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vashishtiputra_Satakarni",
+   "unverified": true
+  },
+  {
+   "title": "James Burgess and Georg Bühler, Report on the Elura Cave Temples and the Brahmanical and Jaina Caves in Western India (1883) (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Burgess+Report+on+the+Elura+Cave+Temples",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

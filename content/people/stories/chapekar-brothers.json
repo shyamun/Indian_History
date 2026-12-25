@@ -1,0 +1,80 @@
+{
+ "id": "chapekar-brothers",
+ "name": "The Chapekar brothers",
+ "names": {
+  "hi": "चापेकर बंधु",
+  "kn": "ಚಾಪೇಕರ್ ಸಹೋದರರು",
+  "ta": "சாபேகர் சகோதரர்கள்",
+  "te": "చాపేకర్ సోదరులు",
+  "ml": "ചാപേക്കർ സഹോദരന്മാർ"
+ },
+ "tagline": "Three brothers from Chinchwad near Pune who shot the plague officer W. C. Rand in 1897 and were hanged for it",
+ "life": "1869–1899",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "pune"
+ ],
+ "summary": "Damodar, Balkrishna and Vasudeo Chapekar were brothers from a Brahmin family of Chinchwad, near Pune. Angered by British rule and by the harsh way plague was fought in Pune in 1897, Damodar and Balkrishna shot the plague commissioner W. C. Rand and Lieutenant Ayerst on 22 June 1897. All three brothers were hanged, the youngest after he killed the men who had informed on them. They were among the first revolutionaries of the freedom struggle to be executed.",
+ "story": [
+  {
+   "heading": "A club at Chinchwad",
+   "when": "1869–1896",
+   "text": [
+    "Damodar Hari Chapekar was born on 25 June 1869, Balkrishna in about 1873 and Vasudeo in about 1880. Their father was a kirtan singer, who told religious stories in song. The brothers started a club where young men trained in exercise, wrestling and the use of weapons. They admired the Maratha past and resented British rule.",
+    "Damodar later wrote an account of his life in prison. It shows a young man who wanted to act rather than petition, and who saw himself as defending his religion against foreign rule."
+   ]
+  },
+  {
+   "heading": "Plague and the shooting of Rand",
+   "when": "1897",
+   "text": [
+    "Bubonic plague reached Bombay in 1896 and Pune early in 1897. The government set up a Special Plague Committee in Pune under W. C. Rand. Soldiers searched houses, took the sick and those suspected of being sick to hospitals and camps, destroyed belongings and inspected people, including women. Many in the city found this humiliating, and newspapers such as [[person:bal-gangadhar-tilak|Tilak]]'s Kesari attacked it.",
+    "On the night of 22 June 1897, as celebrations of Queen Victoria's Diamond Jubilee ended at Government House, Damodar and Balkrishna shot at Rand's carriage and at the officer behind him. Lieutenant Ayerst died on the spot. Rand died of his wounds on 3 July. The government suspected that writings in the press had stirred the killers. Tilak was tried for sedition later that year and jailed, but no court found him part of the plot."
+   ]
+  },
+  {
+   "heading": "The informers and the gallows",
+   "when": "1897–1899",
+   "text": [
+    "Damodar was arrested in October 1897 after informers gave him away, and he confessed. He was hanged on 18 April 1898. Balkrishna hid for more than a year and was caught in January 1899.",
+    "The informers were two brothers named Dravid. In February 1899 Vasudeo and two friends, Mahadev Vinayak Ranade and Khando Vishnu Sathe, shot them dead. Vasudeo was hanged on 8 May 1899, Ranade on 10 May and Balkrishna on 12 May. Sathe, who was still a boy, was sent to prison instead."
+   ]
+  }
+ ],
+ "legacy": [
+  "Their act opened the story of armed revolution told on the page on [[dynasty:revolutionaries|the revolutionaries]]. Later revolutionaries, among them [[person:vinayak-damodar-savarkar|Vinayak Savarkar]], looked back to them, and Chinchwad keeps a memorial to the brothers."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Court records of the trials, government reports on the plague measures, newspapers of 1897–1899 and Damodar's own account written in prison."
+  },
+  {
+   "label": "debated",
+   "text": "How far the press, and Tilak in particular, encouraged the killing. The government believed it did; Tilak's supporters denied any link, and no court tied him to the plot."
+  },
+  {
+   "label": "tradition",
+   "text": "Savarkar later said that, as a boy, he vowed to fight for freedom when he heard of the hangings. This rests on his own account."
+  }
+ ],
+ "related": [
+  "bal-gangadhar-tilak",
+  "vinayak-damodar-savarkar",
+  "vasudev-balwant-phadke"
+ ],
+ "sources": [
+  {
+   "title": "Chapekar brothers (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chapekar_brothers",
+   "unverified": true
+  },
+  {
+   "title": "Stanley A. Wolpert, Tilak and Gokhale: Revolution and Reform in the Making of Modern India (University of California Press, 1962)",
+   "url": "https://openlibrary.org/search?q=Tilak+and+Gokhale+Wolpert",
+   "unverified": true
+  }
+ ]
+}

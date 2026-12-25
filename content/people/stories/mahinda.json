@@ -1,0 +1,93 @@
+{
+ "id": "mahinda",
+ "name": "Mahinda",
+ "names": {
+  "hi": "महिंद",
+  "kn": "ಮಹಿಂದ",
+  "ta": "மகிந்தர்",
+  "te": "మహేంద్రుడు (మహింద)",
+  "ml": "മഹിന്ദൻ"
+ },
+ "tagline": "Buddhist monk who, in Sri Lankan tradition, was Ashoka's son and brought Buddhism to Sri Lanka",
+ "life": "3rd century BCE",
+ "regions": [
+  "ganga",
+  "central",
+  "lanka"
+ ],
+ "places": [
+  "vidisha",
+  "pataliputra",
+  "anuradhapura"
+ ],
+ "summary": "Mahinda is remembered in Sri Lanka as the monk who brought the Buddha's teaching to the island in the 3rd century BCE. The island's chronicles make him the son of the Mauryan emperor [[person:ashoka|Ashoka]] and of Devi of Vidisha, ordained under the elder Moggaliputta Tissa and sent to Lanka after a Buddhist council at Pataliputra. There he is said to have converted King Devanampiya Tissa and founded the Mahavihara at Anuradhapura. No inscription of Ashoka names him, and North Indian sources remember him differently.",
+ "story": [
+  {
+   "heading": "A prince becomes a monk",
+   "when": "3rd century BCE",
+   "text": [
+    "The Dipavamsa and the Mahavamsa, chronicles written by Sri Lankan monks in the 4th to 6th centuries CE, say that Ashoka married Devi, a merchant's daughter of Vidisha, while he was governor at Ujjain, and that she bore him a son, Mahinda, and a daughter, [[person:sanghamitta|Sanghamitta]].",
+    "When Ashoka asked how he could become a true kinsman of the Buddha's teaching, the chronicles say, he was told to give a son or daughter to the order. Mahinda, then twenty, became a monk, with [[person:moggaliputta-tissa|Moggaliputta Tissa]] as his preceptor, and his sister became a nun."
+   ]
+  },
+  {
+   "heading": "The mission to Lanka",
+   "when": "c. 250–247 BCE",
+   "text": [
+    "After the council that the chronicles place at Pataliputra, elders were sent to nine regions, and Mahinda was chosen for Lanka. Read [[event:third-buddhist-council|the story of the council and the missions]]. Before leaving he is said to have stayed with his mother at Vidisha, near Sanchi.",
+    "He went with four other monks, a young novice who was his nephew, and a lay follower. The chronicles say they flew through the air and came down on the hill of Mihintale, near Anuradhapura, where King [[person:devanampiya-tissa|Devanampiya Tissa]] was hunting. Mahinda tested the king with a riddle about mango trees, then taught him, and the king and his court became Buddhists. The king gave a royal park in Anuradhapura, where the Mahavihara monastery was founded."
+   ]
+  },
+  {
+   "heading": "Later years",
+   "when": "later 3rd century BCE",
+   "text": [
+    "Mahinda asked for his sister to come and ordain women, and she brought a branch of the Bodhi tree. Theravada tradition also says he brought the commentaries on the Buddha's teaching to the island, where they were kept in Sinhala. The chronicles say he died in old age during the reign of Uttiya, Devanampiya Tissa's brother and successor, and was cremated with great honour."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sri Lanka remembers him as the founder of its Buddhist order. The Poson festival, at the full moon of June, marks his arrival, and pilgrims climb Mihintale for it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "His life is told in the Sri Lankan chronicles, the Dipavamsa and the Mahavamsa, written six or seven centuries later by monks of the Mahavihara, the monastery that claimed him as its founder. The flight through the air and other wonders are part of that tradition."
+  },
+  {
+   "label": "evidence",
+   "text": "Ashoka's inscriptions do not name him. Early Brahmi cave inscriptions in Sri Lanka, recording gifts of caves to monks, show that Buddhist monks lived on the island from about the 3rd or 2nd century BCE."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was Ashoka's son, as the Sri Lankan chronicles say, or his younger brother, as the Chinese traveller Xuanzang and some North Indian sources report."
+  }
+ ],
+ "related": [
+  "ashoka",
+  "sanghamitta",
+  "devanampiya-tissa"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (trans.), The Mahavamsa or the Great Chronicle of Ceylon (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "Richard Gombrich, Theravada Buddhism: A Social History from Ancient Benares to Modern Colombo (1988)",
+   "url": "https://openlibrary.org/search?q=Theravada+Buddhism+Social+History+Gombrich",
+   "unverified": true
+  },
+  {
+   "title": "Sacred City of Anuradhapura (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/200",
+   "unverified": true
+  },
+  {
+   "title": "Mahinda (Buddhist monk) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "azimullah-khan",
+ "name": "Azimullah Khan",
+ "names": {
+  "hi": "अज़ीमुल्ला ख़ान",
+  "kn": "ಅಜೀಮುಲ್ಲಾ ಖಾನ್",
+  "ta": "அசிமுல்லா கான்",
+  "te": "అజీముల్లా ఖాన్",
+  "ml": "അസീമുള്ള ഖാൻ"
+ },
+ "tagline": "Kanpur secretary and adviser of Nana Sahib who argued his case in London and stood beside him in 1857",
+ "life": "1830–1859",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "kanpur"
+ ],
+ "summary": "Azimullah Khan rose from a poor childhood in Kanpur to become the secretary and closest adviser of Nana Sahib, the adopted son of the last Peshwa. In 1853–55 he went to London to plead for Nana Sahib's pension and failed. In 1857 he was at Nana Sahib's side at Kanpur, and many British writers blamed him for planning the revolt, though the evidence is thin. He is believed to have died in the Nepal Terai in 1859.",
+ "story": [
+  {
+   "heading": "From Kanpur to London",
+   "when": "1830–1855",
+   "text": [
+    "He was born in 1830 and grew up poor in Kanpur. Accounts say that after a famine in the late 1830s he and his mother found shelter with Christian missionaries in the town, where he learned English and French. He worked as a teacher and as a secretary to British officers, and then entered the service of [[person:nana-sahib|Nana Sahib]] at Bithur.",
+    "When [[person:baji-rao-ii|Baji Rao II]] died in 1851, the Company refused to continue his large pension to his adopted son. Nana Sahib sent Azimullah to London to argue the case before the Company's directors. He stayed for about two years and made a mark in London society, but the appeal failed. On the way home he went to Constantinople and, by some accounts, to the Crimea, where the British army was struggling in the war against Russia. The British journalist William Howard Russell met him on this journey and later wrote about him."
+   ]
+  },
+  {
+   "heading": "The revolt at Kanpur",
+   "when": "1857–1859",
+   "text": [
+    "When the [[event:revolt-of-1857|revolt of 1857]] reached Kanpur in June, Azimullah was among Nana Sahib's advisers. Reports say he took part in the talks that led the besieged British garrison to surrender on the promise of safe passage by river; at Satichaura Ghat the boats were fired on and most of the men were killed. Many British writers made him the clever mind behind the whole revolt, saying he had planned it after seeing British weakness abroad. Historians have found little proof of such a plan.",
+    "He stayed with Nana Sahib after the British retook Kanpur and moved with him as the revolt failed. He is believed to have died in the Nepal Terai in 1859, probably of fever, but no record settles where or how."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as one of the few leaders of 1857 who had seen Europe for himself. A song of the revolt, 'Hum hain iske malik, Hindustan hamara' (We are its owners, India is ours), published in the paper Payam-e-Azadi, is often attributed to him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Letters and records of his London mission, British accounts of Kanpur in 1857, and the diary and writings of William Howard Russell."
+  },
+  {
+   "label": "debated",
+   "text": "How large a part he played in planning the revolt, whether he wrote the song credited to him, and how and where he died."
+  }
+ ],
+ "related": [
+  "nana-sahib",
+  "tatya-tope",
+  "baji-rao-ii"
+ ],
+ "sources": [
+  {
+   "title": "Surendra Nath Sen, Eighteen Fifty-Seven (Publications Division, Government of India, 1957)",
+   "url": "https://openlibrary.org/search?q=Eighteen+Fifty-Seven+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Rudrangshu Mukherjee, Spectre of Violence: The 1857 Kanpur Massacres (Penguin, 1998)",
+   "url": "https://openlibrary.org/search?q=Spectre+of+Violence+Kanpur+Massacres+Mukherjee",
+   "unverified": true
+  },
+  {
+   "title": "Azimullah Khan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Azimullah_Khan",
+   "unverified": true
+  }
+ ]
+}

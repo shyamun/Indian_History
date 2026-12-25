@@ -1,0 +1,86 @@
+{
+ "id": "variyamkunnath-kunjahammed-haji",
+ "name": "Variyamkunnath Kunjahammed Haji",
+ "names": {
+  "hi": "वारियंकुन्नत्त कुञ्ञहम्मद हाजी",
+  "kn": "ವಾರಿಯಂಕುನ್ನತ್ ಕುಞ್ಞಹಮ್ಮದ್ ಹಾಜಿ",
+  "ta": "வாரியங்குன்னத் குஞ்சஹம்மது ஹாஜி",
+  "te": "వారియంకున్నత్ కుంజహమ్మద్ హాజీ",
+  "ml": "വാരിയംകുന്നത്ത് കുഞ്ഞഹമ്മദ് ഹാജി"
+ },
+ "tagline": "Mappila leader of the Malabar rising of 1921 who proclaimed his own rule in Eranad and was shot by the British",
+ "life": "died 1922",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "tirurangadi"
+ ],
+ "summary": "Variyamkunnath Kunjahammed Haji came from a Mappila family of Eranad in Malabar with a history of revolt against landlords and the British. When the rising of August 1921 broke out, he became one of its main commanders and declared his own government over a large area, with its own taxes and passes. He was captured in January 1922 and shot by a British firing squad at Malappuram. A hundred years later he is still remembered in very different ways: as a fighter against colonial rule, or as a leader responsible for violence against Hindus.",
+ "story": [
+  {
+   "heading": "Eranad",
+   "when": "c. 1875–1920",
+   "text": [
+    "He was born at Nellikuth near Manjeri, probably between 1875 and 1877. Accounts say his father was sent to the Andaman Islands for his part in a rising of 1894, and that the boy grew up in his mother's family. Around the turn of the century he left for Mecca to escape trouble with the authorities, and he spent some years there and in Bombay before settling again in Malabar.",
+    "In 1920 the Khilafat campaign of [[person:mahatma-gandhi|Gandhi]] and the Ali brothers, [[person:shaukat-ali|Shaukat Ali]] and [[person:mohammad-ali-jauhar|Mohammad Ali]], reached Malabar. A Congress conference at Manjeri that year joined the Khilafat cause to the grievances of tenants against their landlords. Some historians describe Haji as a local leader of these meetings rather than a central figure of the Khilafat movement."
+   ]
+  },
+  {
+   "heading": "The rising of 1921",
+   "when": "1921–1922",
+   "text": [
+    "On 20 August 1921 police and troops tried to arrest Khilafat leaders at Tirurangadi, and firing there set off a rising across Eranad and Valluvanad. Haji became one of its chief commanders. Within days he proclaimed his own rule over a large area, with officers, taxes and passes; supporters call it the 'Malayala Rajyam'. His men attacked police stations and the houses of landlords and of people who sided with the government. The British answered with troops and martial law, and the rising was crushed by the end of the year.",
+    "Many Hindus were killed or forcibly converted during the rising. In a letter to the newspaper The Hindu in October 1921, Haji denied that his men had done this and blamed police and loyalists posing as rebels; accounts also say he ordered punishment for forced conversion. His critics, then and now, hold him responsible for violence against Hindus in areas under his command. He was captured in early January 1922 and shot by a firing squad at Malappuram on 20 January 1922. His body was burned by the British."
+   ]
+  },
+  {
+   "heading": "A disputed memory",
+   "when": "2021–2022",
+   "text": [
+    "At the centenary of the rising, in 2021, a panel of the Indian Council of Historical Research recommended removing his name and 386 others from its Dictionary of Martyrs of India's Freedom Struggle, saying the rising had been communal. Leaders in Kerala and several historians objected that it had been a revolt against landlords and the British. In March 2022 reports said the council had approved removing many of the names; whether the printed dictionary has since been changed is not clear from the reports."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured by many in Kerala as a leader of an anti-colonial and agrarian revolt, and blamed by others for the suffering of Hindus in 1921; the argument shapes how the rising is taught and remembered."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military and court records, newspapers of 1921 including his letter to The Hindu, and accounts written by people who lived through the rising."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the rising was mainly a peasant revolt against landlords and the British or a communal attack on Hindus, and how far Haji himself ordered or tried to stop the violence. Historians disagree, and the same documents are read in different ways."
+  },
+  {
+   "label": "tradition",
+   "text": "Details of his early life, his years in Mecca and his last words come from family memory and later biographies."
+  }
+ ],
+ "related": [
+  "shaukat-ali",
+  "mohammad-ali-jauhar",
+  "mahatma-gandhi"
+ ],
+ "sources": [
+  {
+   "title": "Variyankunnath Kunjahammad Haji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Variyankunnath_Kunjahammad_Haji"
+  },
+  {
+   "title": "Row in India over government move to erase colonial-era 'martyrs' (Al Jazeera, 7 September 2021)",
+   "url": "https://www.aljazeera.com/news/2021/9/7/india-kerala-ichr-dictionary-mappila-martyrs-malabar-rebellion-bjp-rss"
+  },
+  {
+   "title": "ICHR removes names of Malabar rebellion heroes (Onmanorama, 28 March 2022)",
+   "url": "https://www.onmanorama.com/news/kerala/2022/03/28/ichr-removes-names-of-malabar-rebellion-heroes.html"
+  },
+  {
+   "title": "K. N. Panikkar, Against Lord and State: Religion and Peasant Uprisings in Malabar, 1836–1921 (Oxford, 1989)",
+   "url": "https://openlibrary.org/search?q=Against+Lord+and+State+Panikkar",
+   "unverified": true
+  }
+ ]
+}

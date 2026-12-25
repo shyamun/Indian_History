@@ -1,0 +1,89 @@
+{
+ "id": "bapu-gokhale",
+ "name": "Bapu Gokhale",
+ "names": {
+  "hi": "बापू गोखले",
+  "kn": "ಬಾಪು ಗೋಖಲೆ",
+  "ta": "பாபு கோகலே",
+  "te": "బాపూ గోఖలే",
+  "ml": "ബാപ്പു ഗോഖലെ"
+ },
+ "tagline": "Maratha general who commanded the last Peshwa's army in the war of 1817–1818 and was killed fighting at Ashti",
+ "life": "c. 1777–1818",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "pune"
+ ],
+ "summary": "Narhar Ganesh Gokhale, known as Bapu Gokhale, came from a Chitpavan Brahmin family of soldiers who served the Peshwas on their southern frontier. As a young man he rode with Company troops against the freebooter Dhondia Wagh, but in 1817 he led the army of the Peshwa Baji Rao II against the Company at Khadki and Koregaon. He was killed at Ashti in February 1818, and with him went the Peshwa's last real hope of holding out.",
+ "story": [
+  {
+   "heading": "A soldier of the southern frontier",
+   "when": "c. 1777–1812",
+   "text": [
+    "He was born about 1777. Much of what we know of his early years comes from James Grant Duff, a British officer who served in the Maratha country and wrote the first full history of the Marathas. Duff tells how Bapu's uncle Dhondopant Gokhale, a commander of the Peshwa in the southern Maratha country, was ambushed and killed by the freebooter Dhondia Wagh in 1800. Another nephew died with him, and Bapu lost an eye.",
+    "When [[person:arthur-wellesley|Arthur Wellesley]] hunted Dhondia down later that year, Bapu Gokhale rode with him among the Maratha auxiliaries, though Duff thought they were of little use. In 1803, on the Peshwa's orders, he was among the southern chiefs who joined Wellesley's army on the Krishna as it marched to restore [[person:baji-rao-ii|Baji Rao II]] to Pune."
+   ]
+  },
+  {
+   "heading": "Commander of the last war",
+   "when": "1812–1818",
+   "text": [
+    "In the following years he rose to be the Peshwa's senapati, the commander of his army; by some accounts his command dates from about 1812. In June 1817 the British resident, [[person:mountstuart-elphinstone|Mountstuart Elphinstone]], forced the humiliating Treaty of Poona on Baji Rao, and the Peshwa began quietly to gather an army. Gokhale is remembered as one of those who urged him to fight.",
+    "On 5 November 1817 the Peshwa's army, led by Gokhale, attacked the Company's troops at Khadki, just outside Pune. The British residency was burned, but the Company's smaller force held its ground, and twelve days later its troops entered Pune. On 1 January 1818 Gokhale was among the commanders of the large army that fought a few hundred Company soldiers at Koregaon all day before withdrawing. Read [[event:end-of-the-maratha-wars|the story of the end of the Maratha wars]]."
+   ]
+  },
+  {
+   "heading": "Ashti",
+   "when": "February 1818",
+   "text": [
+    "Baji Rao kept moving, with Company columns close behind. On 20 February 1818 (some accounts say 19 February) a Company force under General Lionel Smith caught his army at Ashti, in today's Solapur district. Later accounts say that Gokhale stayed to cover the Peshwa's escape and charged the British cavalry with a small band of horsemen. He was killed in the fighting, sword in hand. Pratap Singh, the Chhatrapati of Satara, who had been travelling in the Peshwa's camp, came into Company hands.",
+    "Without his general, Baji Rao's army melted away, and in June he surrendered. Marathi ballads and family histories remember Bapu Gokhale as the last great general of [[dynasty:marathas|the Peshwas' state]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Maharashtra as the general who fought to the end for the last Peshwa. His death at Ashti marked the practical end of the Maratha state's armed resistance to the Company."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Peshwa Daftar, the Marathi state papers in Pune; Company despatches and the papers of Elphinstone; and James Grant Duff's A History of the Mahrattas (1826), by a British officer who took part in the war of 1817–1818."
+  },
+  {
+   "label": "tradition",
+   "text": "Marathi ballads (powadas), bakhars and the Gokhale family history, which describe his last charge at Ashti."
+  },
+  {
+   "label": "debated",
+   "text": "The exact date of Ashti (19 or 20 February), how large a part he played at Koregaon, and whether better co-operation among the Maratha chiefs would have changed the outcome."
+  }
+ ],
+ "related": [
+  "baji-rao-ii",
+  "mountstuart-elphinstone",
+  "arthur-wellesley"
+ ],
+ "sources": [
+  {
+   "title": "James Grant Duff, A History of the Mahrattas, vol. 3, chapter 10 (1826; text at ibiblio)",
+   "url": "https://ibiblio.org/britishraj/Duff3/chapter10.html"
+  },
+  {
+   "title": "James Grant Duff, A History of the Mahrattas, vol. 3, chapter 12 (1826; text at ibiblio)",
+   "url": "https://ibiblio.org/britishraj/Duff3/chapter12.html"
+  },
+  {
+   "title": "Maratha Wars (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Maratha-Wars",
+   "unverified": true
+  },
+  {
+   "title": "Bapu Gokhale (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bapu_Gokhale",
+   "unverified": true
+  }
+ ]
+}

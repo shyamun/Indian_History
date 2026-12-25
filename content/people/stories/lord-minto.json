@@ -1,0 +1,81 @@
+{
+ "id": "lord-minto",
+ "name": "Lord Minto",
+ "names": {
+  "hi": "लॉर्ड मिंटो",
+  "kn": "ಲಾರ್ಡ್ ಮಿಂಟೋ",
+  "ta": "மின்டோ பிரபு",
+  "te": "లార్డ్ మింటో",
+  "ml": "മിന്റോ പ്രഭു"
+ },
+ "tagline": "Viceroy of India, 1905–1910, who met the Simla deputation, put down the swadeshi radicals and shaped the reforms of 1909 that brought separate electorates",
+ "life": "1845–1914",
+ "regions": [
+  "east",
+  "ganga",
+  "himalaya"
+ ],
+ "places": [
+  "calcutta",
+  "simla"
+ ],
+ "summary": "Gilbert Elliot, fourth Earl of Minto, came to India in November 1905, just after the partition of Bengal, and ruled through five years of protest, bombs and arrests. He answered with two hands: new laws against the press and meetings, and, with the Secretary of State John Morley, the reforms of 1909 that enlarged the councils. Those reforms gave Muslims separate electorates, which historians still argue over.",
+ "story": [
+  {
+   "heading": "Soldier and governor",
+   "when": "1845–1905",
+   "text": [
+    "He was born in London on 9 July 1845, the great-grandson of an earlier Lord Minto who had been Governor-General of India from 1807 to 1813. As a young man he served in the Scots Guards, reported on wars in Spain and Turkey, and rode with Lord Roberts in the Afghan war of 1878–79. From 1898 to 1904 he was Governor General of Canada."
+   ]
+  },
+  {
+   "heading": "A troubled province",
+   "when": "1905–1909",
+   "text": [
+    "He took over from [[person:lord-curzon|Lord Curzon]] on 18 November 1905. Bengal had just been divided, and [[event:partition-of-bengal-and-swadeshi|the swadeshi movement]] was boycotting British goods. Minto's government met it with prosecutions, bans on meetings and new laws on the press and explosives. In 1907 Lala Lajpat Rai and Ajit Singh were deported to Mandalay without trial, and in 1908 [[person:bal-gangadhar-tilak|Tilak]] was jailed for six years for sedition. Some young men turned to secret societies and bombs; in November 1909 two bombs were thrown at the carriage of Minto and his wife in Ahmedabad; neither of them was hurt."
+   ]
+  },
+  {
+   "heading": "The deputation and the reforms",
+   "when": "1906–1910",
+   "text": [
+    "On 1 October 1906 a deputation of Muslim leaders led by the [[person:aga-khan-iii|Aga Khan]] met him at Simla and asked for separate representation. Minto's reply was sympathetic: he said that Muslims could be sure their political rights and interests as a community would be safeguarded, and the deputation took this as a promise. In December the [[event:muslim-league-founded|All-India Muslim League]] was founded at Dacca.",
+    "With Morley in London he worked out the Indian Councils Act of 1909, the Morley–Minto reforms. It enlarged the legislative councils, brought in limited, indirect elections, and reserved seats for Muslims to be chosen by Muslim voters alone. The Congress, at its Lahore session in December 1909, objected to the share of seats given to Muslims. In 1910 a new Indian Press Act let the government fine newspapers and seize presses for what it called seditious writing. In these years Satyendra Prasanna Sinha became the first Indian member of the Viceroy's executive council. Minto left India in November 1910 and died at his home in Scotland on 1 March 1914."
+   ]
+  }
+ ],
+ "legacy": [
+  "Separate electorates lasted, in one form or another, until 1947. Some see them as a fair safeguard for a minority; others as a step that hardened the divide between Hindus and Muslims and led towards Partition."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The printed address of the Simla deputation and Minto's reply, the Indian Councils Act of 1909, the laws and court cases of his years, and the private letters of Minto and Morley, kept in archives in Britain and India."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Simla deputation was a real voice of Muslim opinion or a 'command performance' arranged with official help, and whether Minto's policy was a deliberate attempt to divide Indians or a response to genuine Muslim concerns. Many historians think it was something of both."
+  }
+ ],
+ "related": [
+  "lord-curzon",
+  "aga-khan-iii",
+  "bal-gangadhar-tilak"
+ ],
+ "sources": [
+  {
+   "title": "Gilbert Elliot-Murray-Kynynmound, 4th Earl of Minto (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/4th_Earl_of_Minto",
+   "unverified": true
+  },
+  {
+   "title": "Minto, Lord (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Minto,_Lord2"
+  },
+  {
+   "title": "Sumit Sarkar, Modern India 1885–1947 (Macmillan, 1983)",
+   "url": "https://openlibrary.org/search?q=Modern+India+1885-1947+Sumit+Sarkar",
+   "unverified": true
+  }
+ ]
+}

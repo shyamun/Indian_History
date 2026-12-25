@@ -1,0 +1,84 @@
+{
+ "id": "hemant-karkare",
+ "name": "Hemant Karkare",
+ "names": {
+  "hi": "हेमंत करकरे",
+  "kn": "ಹೇಮಂತ್ ಕರ್ಕರೆ",
+  "ta": "ஹேமந்த் கர்கரே",
+  "te": "హేమంత్ కర్కరే",
+  "ml": "ഹേമന്ത് കർക്കരെ"
+ },
+ "tagline": "Mumbai police officer and head of Maharashtra's anti-terrorism squad, killed in the attacks of November 2008",
+ "life": "1954–2008",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "bombay",
+  "nagpur"
+ ],
+ "summary": "Hemant Karkare was an engineer from Nagpur who joined the Indian Police Service in 1982 and in January 2008 became chief of Maharashtra's Anti-Terrorism Squad. His squad's inquiry into a bombing at Malegaon led to the arrest of Hindu extremists and made him the centre of a political storm. On the night of 26 November 2008 he was shot dead by two of the gunmen who had attacked Mumbai. Claims of a conspiracy behind his death followed, which courts declined to take up.",
+ "story": [
+  {
+   "heading": "Engineer and policeman",
+   "when": "1954–2007",
+   "text": [
+    "He was born in Nagpur on 12 December 1954 and went to school in Wardha and Nagpur. In 1975 he graduated in mechanical engineering from the regional engineering college in Nagpur, and he worked for the National Productivity Council and for Hindustan Lever before joining the Indian Police Service in 1982, in the Maharashtra cadre.",
+    "He spent about seven years with the Research and Analysis Wing, India's foreign intelligence service, including a posting in Vienna. At home he was superintendent of police in Chandrapur, a district hit by Maoist violence, and served in Mumbai's crime branch and its anti-narcotics cell."
+   ]
+  },
+  {
+   "heading": "The squad and Malegaon",
+   "when": "2008–2025",
+   "text": [
+    "In January 2008 he took charge of the Anti-Terrorism Squad. On 29 September 2008 a bomb on a motorcycle exploded near a mosque in Malegaon, killing six people. The squad said the bombing was the work of Hindu extremists, and in October and November it arrested Pragya Singh Thakur, an army officer, Lieutenant Colonel Prasad Purohit, and others. Some political leaders praised the inquiry; others accused the squad of bias.",
+    "The National Investigation Agency took over the case in 2011. On 31 July 2025 a special court in Mumbai acquitted all seven accused. It said the evidence was not reliable enough to prove the charges and pointed to shortcomings in the investigation. The families of the dead appealed, and in September 2025 the Bombay High Court admitted their appeal."
+   ]
+  },
+  {
+   "heading": "26 November",
+   "when": "2008",
+   "text": [
+    "On the night of [[event:mumbai-attacks-2008|the Mumbai attacks]] Karkare went out to face the gunmen. In a lane near the Cama hospital, two of them, [[person:ajmal-kasab|Ajmal Kasab]] and Abu Ismail, met the jeep carrying Karkare, the additional commissioner Ashok Kamte and the inspector Vijay Salaskar, and shot all three. The gunmen drove off in the jeep and later seized a car, which police stopped at Girgaum Chowpatty, where [[person:tukaram-omble|Tukaram Omble]] died holding Kasab.",
+    "On 26 January 2009 Karkare was awarded the Ashoka Chakra after his death. Because he had been leading the Malegaon inquiry, some people claimed that he had been killed by others than the gunmen. The court that tried Kasab found him guilty of the killings. In January 2018 the Bombay High Court closed a petition that asked for a new inquiry, and in July 2018 the Supreme Court refused to reopen the case."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as one of the senior officers who died facing the attackers of 26/11, and his name is in the martyrs' gallery of the national police academy."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of Kasab's trial, police and inquiry reports, the court orders of 2018 and the Malegaon judgment of 2025."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the squad's Malegaon investigation was sound: its supporters say it uncovered a real plot, the court of 2025 found the evidence too weak to convict, and the victims' families blame the later handling of the case."
+  }
+ ],
+ "related": [
+  "tukaram-omble",
+  "ajmal-kasab",
+  "manmohan-singh"
+ ],
+ "sources": [
+  {
+   "title": "'Hemant Karkare: IPS officer profile' (Indian Masterminds)",
+   "url": "https://indianmasterminds.com/news/hemant-karkare-ips-officer-profile-257761/"
+  },
+  {
+   "title": "'SC Rejects Plea To Probe Conspiracy Angle Into ATS Chief Hemant Karkare's Death' (LiveLaw, July 2018)",
+   "url": "https://www.livelaw.in/sc-rejects-plea-to-probe-conspiracy-angle-into-ats-chief-hemant-karkares-death"
+  },
+  {
+   "title": "'Explained: Why NIA court acquitted all 7 in 2008 Malegaon blast case' (Business Standard, July 2025)",
+   "url": "https://www.business-standard.com/india-news/explained-why-nia-court-acquitted-all-7-in-2008-malegaon-blast-case-125073100745_1.html"
+  },
+  {
+   "title": "'Bombay HC issues notices to NIA, 7 accused after victims' families appeal in Malegaon blasts case' (ThePrint, September 2025)",
+   "url": "https://theprint.in/india/bombay-hc-issues-notices-to-nia-7-accused-after-victims-families-appeal-in-malegaon-blasts-case/2746497"
+  }
+ ]
+}

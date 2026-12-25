@@ -1,0 +1,77 @@
+{
+ "id": "venkatappa-nayaka",
+ "name": "Raja Venkatappa Nayaka",
+ "names": {
+  "hi": "राजा वेंकटप्पा नायक",
+  "kn": "ರಾಜಾ ವೆಂಕಟಪ್ಪ ನಾಯಕ",
+  "ta": "ராஜா வெங்கடப்ப நாயக்கர்",
+  "te": "రాజా వెంకటప్ప నాయక",
+  "ml": "രാജാ വെങ്കടപ്പ നായക"
+ },
+ "tagline": "Young raja of Surapur in north Karnataka, raised under a British guardian, who took up arms in 1858 and died a prisoner",
+ "life": "c. 1834–1858",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "shorapur",
+  "hyderabad"
+ ],
+ "summary": "Venkatappa Nayaka was the raja of Surapur (Shorapur), a small hill state in the north of today's Karnataka. He lost his father as a small boy and grew up while a British officer, Meadows Taylor, ran his state and taught him. As a young ruler he resented British control, and in February 1858 his men fought a British force near Surapur. He fled to Hyderabad, was handed over and sentenced, and died of a gunshot wound on the way to prison in 1858.",
+ "story": [
+  {
+   "heading": "A boy raja and his guardian",
+   "when": "c. 1834–1853",
+   "text": [
+    "Surapur was ruled by a family of Bedar (Nayaka) chiefs, in hilly country between the Krishna and Bhima rivers, under the Nizam of Hyderabad. Venkatappa was born around 1834. When his father, Krishnappa Nayaka, died in 1841, the boy was about seven, and the state was in debt and torn by quarrels at court.",
+    "Meadows Taylor, a British officer in the Nizam's service, was sent to Surapur as political agent. For about twelve years Taylor ran the state for the young raja. He reformed its revenue and police, built tanks and schools, and taught the boy English; in his memoir he wrote of him with affection. In 1853, at about nineteen, Venkatappa took over the government himself, and Taylor left."
+   ]
+  },
+  {
+   "heading": "1858",
+   "when": "1857–1858",
+   "text": [
+    "The young raja found British supervision hard to bear. Reports say that during the [[event:revolt-of-1857|revolt of 1857]] he sent agents to [[person:nana-sahib|Nana Sahib]] and was in touch with other chiefs of the region, and that he hired Arab and Rohilla soldiers. The British accused him of preparing a rising and sent troops to Surapur. On 7 February 1858 his men attacked the British camp near the town, and a British officer was killed. The next day stronger British forces attacked Surapur and took it.",
+    "Venkatappa escaped to Hyderabad to seek help, but Salar Jung, the Nizam's minister, had him arrested and handed him to the British Resident. He was tried and sentenced to death; the sentence was reduced to imprisonment for life, and Taylor, who pleaded for him, helped have it cut to a few years of confinement in a fort. On the way there he died of a gunshot wound. The British said he had shot himself with a guard's pistol; many in Surapur believe he was killed. In May 1858, at Nargund, [[person:bhaskar-rao-bhave|Bhaskar Rao Bhave]] also took up arms, and was hanged. Surapur was taken over."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured in Karnataka as one of the state's fighters of 1857, and Meadows Taylor's account keeps a rare close picture of a young Indian ruler of that time."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Meadows Taylor's memoir, The Story of My Life (1878), British military and political reports from Hyderabad, and the record of his trial."
+  },
+  {
+   "label": "tradition",
+   "text": "Surapur tradition holds that he was murdered rather than that he took his own life, and tells of wider plans with other chiefs."
+  },
+  {
+   "label": "debated",
+   "text": "His exact age, how far he planned a rising rather than being pushed into one, and how he died."
+  }
+ ],
+ "related": [
+  "bhaskar-rao-bhave",
+  "turrebaz-khan",
+  "nana-sahib"
+ ],
+ "sources": [
+  {
+   "title": "Philip Meadows Taylor, The Story of My Life (1878)",
+   "url": "https://openlibrary.org/search?q=The+Story+of+My+Life+Meadows+Taylor",
+   "unverified": true
+  },
+  {
+   "title": "Meadows Taylor, an almost local British officer of Surpur (inkl / The Hindu)",
+   "url": "https://inkl.com/news/meadows-taylor-an-almost-local-british-officer-of-surpur"
+  },
+  {
+   "title": "A martyrdom in Surapura preceded by valiant fight against British (Deccan Herald)",
+   "url": "https://www.deccanherald.com/india/karnataka/a-martyrdom-in-surapura-preceded-by-valiant-fight-against-british-1134955.html",
+   "unverified": true
+  }
+ ]
+}

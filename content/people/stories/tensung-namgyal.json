@@ -1,0 +1,72 @@
+{
+ "id": "tensung-namgyal",
+ "name": "Tensung Namgyal",
+ "names": {
+  "hi": "तेनसुंग नामग्याल",
+  "kn": "ತೆನ್ಸುಂಗ್ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "டென்சுங் நம்கியால்",
+  "te": "తెన్సుంగ్ నామ్‌గ్యాల్",
+  "ml": "തെൻസുങ് നംഗ്യാൽ"
+ },
+ "tagline": "Second Chogyal of Sikkim, who moved the capital from Yuksom to Rabdentse",
+ "life": "c. 1644–1700",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "gangtok"
+ ],
+ "summary": "Tensung Namgyal, son of the first Chogyal, ruled Sikkim from 1670 to 1700. He moved the capital from Yuksom to Rabdentse, a ridge in west Sikkim, which stayed the seat of the kings for well over a century. Beyond that, little is known of him for certain; most of what is told comes from the royal family's history.",
+ "story": [
+  {
+   "heading": "The second king",
+   "when": "1670–1700",
+   "text": [
+    "Family histories say he was born in about 1644 and succeeded his father [[person:phuntsog-namgyal|Phuntsog Namgyal]] in 1670. In that same year he built a new palace at Rabdentse, close to the monastery of Pemayangtse, and made it his capital.",
+    "The royal history says he married three wives: one from Bhutan, one from Tibet and one from a Limbu family. The marriages tied the young kingdom to its neighbours and to one of its own peoples. A well-known story says that the Limbu queen called the new palace 'Su Khyim', the new house, and that this is the origin of the name Sikkim; it is a popular explanation, not a proven one.",
+    "He died in 1700 and his son Chakdor Namgyal followed him. Soon afterwards a quarrel in the family over the succession drew Bhutanese troops into Sikkim."
+   ]
+  },
+  {
+   "heading": "The ruins at Rabdentse",
+   "when": "1670–today",
+   "text": [
+    "Rabdentse remained the capital until the kingdom's wars with the Gorkhas of Nepal, whose army destroyed it; the capital later moved to Tumlong, as told on the page of [[dynasty:kingdom-of-sikkim|the Kingdom of Sikkim]]. Only the walls of the palace and some chortens survive. The Archaeological Survey of India has declared the site to be of national importance, and its excavations have traced the king's quarters and courtyards."
+   ]
+  }
+ ],
+ "legacy": [
+  "The ruins of his capital at Rabdentse, near Pelling, are a protected monument and one of the oldest royal sites in Sikkim."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The ruins of Rabdentse and their excavation, and a short account in the history of Sikkim compiled in 1908 by [[person:thutob-namgyal|Thutob Namgyal]] and his queen. The written record of his reign is very thin."
+  },
+  {
+   "label": "tradition",
+   "text": "His marriages, the naming of the palace and the story of the name Sikkim come from family histories and popular tradition."
+  }
+ ],
+ "related": [
+  "phuntsog-namgyal",
+  "thutob-namgyal",
+  "tashi-namgyal-of-sikkim"
+ ],
+ "sources": [
+  {
+   "title": "Rabdentse Ruins (Ministry of Tourism, Government of India)",
+   "url": "https://rural.tourism.gov.in/Rabdentse-Ruins-attraction.html"
+  },
+  {
+   "title": "Rabdentse Ruins (Incredible India, Ministry of Tourism)",
+   "url": "https://incredibleindia.gov.in/en/sikkim/pelling/rabdentse-ruins",
+   "unverified": true
+  },
+  {
+   "title": "Tensung Namgyal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tensung_Namgyal",
+   "unverified": true
+  }
+ ]
+}

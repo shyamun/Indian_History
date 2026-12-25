@@ -1,0 +1,72 @@
+{
+ "id": "yaduraya",
+ "name": "Yaduraya",
+ "names": {
+  "hi": "यदुराय",
+  "kn": "ಯದುರಾಯ",
+  "ta": "யதுராயர்",
+  "te": "యదురాయ",
+  "ml": "യദുരായൻ"
+ },
+ "tagline": "Legendary founder of the Wodeyar family of Mysore, said to have come from Dwarka in 1399",
+ "life": "from 1399 (by tradition)",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "srirangapatna"
+ ],
+ "summary": "Yaduraya is the man the Wodeyar kings of Mysore named as the founder of their family. Their court poets told how he and his brother came from Dwarka in 1399, saved a local princess and married her. No record from his own time names him, so his story is family tradition rather than proven history.",
+ "story": [
+  {
+   "heading": "The founding story",
+   "when": "1399, by tradition",
+   "text": [
+    "The story was written down by poets at the Mysore court in the 1600s, more than two centuries after the date it gives. Two brothers, Yaduraya (also called Vijaya) and Krishnaraya, of the Yadava line of Krishna, came south from Dwarka. In 1399, the story goes, they reached the Mysore country, where the local chief had died leaving a widow and a daughter but no son. An army commander, Maranayaka, was trying to take power and force a marriage on the princess.",
+    "The brothers killed Maranayaka. Yaduraya married the princess, called Chikkadevarasi in one version, and became chief, taking the title Wodeyar, 'lord'. Later versions add that the goddess Chamundeshwari of the hill above Mysore protected the family. By tradition he ruled until about 1423."
+   ]
+  },
+  {
+   "heading": "What historians say",
+   "when": "",
+   "text": [
+    "Mysore itself first appears in Kannada writing of the early 1500s, and the family's earliest surviving inscriptions date from about 1551, when its chiefs held only a handful of villages under [[dynasty:vijayanagara|Vijayanagara]]. Many historians think the Wodeyars were local landholders who later took up the Dwarka story to give their line a link to Krishna. Others accept that some newcomers may have founded the family. The question is open. The family's rise to real power came only with [[person:raja-wodeyar-i|Raja Wodeyar I]] two centuries later."
+   ]
+  }
+ ],
+ "legacy": [
+  "Every later ruler of [[dynasty:mysore|Mysore]] counted descent from Yaduraya, and the Wodeyar family still tells his story."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The whole story comes from family chronicles and court poems of the 1600s and later, by poets such as Govinda Vaidya and Tirumalarya. No inscription or document from 1399 names Yaduraya."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the founders came from outside or were local chiefs who adopted a legend of descent from Krishna."
+  }
+ ],
+ "related": [
+  "raja-wodeyar-i",
+  "chikka-devaraja"
+ ],
+ "sources": [
+  {
+   "title": "Origin of the kingdom of Mysore (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Origin_of_the_kingdom_of_Mysore",
+   "unverified": true
+  },
+  {
+   "title": "C. Hayavadana Rao, History of Mysore (1399–1799), 3 volumes (Government Press, Bangalore, 1943–1946)",
+   "url": "https://openlibrary.org/search?q=History+of+Mysore+Hayavadana+Rao",
+   "unverified": true
+  },
+  {
+   "title": "Aya Ikegame, Princely India Re-imagined: A Historical Anthropology of Mysore from 1799 to the Present (Routledge, 2013)",
+   "url": "https://openlibrary.org/search?q=Princely+India+Re-imagined+Ikegame",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "bhima-i",
+ "name": "Bhima I",
+ "names": {
+  "hi": "भीम प्रथम",
+  "kn": "ಒಂದನೇ ಭೀಮ",
+  "ta": "முதலாம் பீமர்",
+  "te": "మొదటి భీముడు",
+  "ml": "ഭീമൻ ഒന്നാമൻ"
+ },
+ "tagline": "Chaulukya king of Gujarat who withdrew before Mahmud of Ghazni, then rebuilt and presided over a great age of temple building",
+ "life": "ruled c. 1022–1064",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "somnath",
+  "mountabu"
+ ],
+ "summary": "Bhima I ruled Gujarat from the Chaulukya (Solanki) capital of Anahilapataka, today's Patan, for about forty years. Early in his reign Mahmud of Ghazni crossed the desert, passed through his capital and sacked the temple of Somnath in 1026. Bhima withdrew rather than fight, recovered quickly, and is probably the king who rebuilt Somnath in stone. His reign saw the Sun temple at Modhera, the Jain temple of his minister Vimala at Mount Abu and, by tradition, his queen's great stepwell at Patan.",
+ "story": [
+  {
+   "heading": "A new king",
+   "when": "c. 1022",
+   "text": [
+    "Bhima was the son of Nagaraja, of the Chaulukya family that had ruled north Gujarat since the tenth century. His uncles Vallabharaja and Durlabharaja ruled before him and had no sons. The Jain scholar Hemachandra, writing in the twelfth century, says Durlabharaja chose Bhima as his heir. He came to the throne around 1022."
+   ]
+  },
+  {
+   "heading": "Mahmud's raid",
+   "when": "1025–1026",
+   "text": [
+    "In 1025 [[person:mahmud-of-ghazni|Mahmud of Ghazni]] crossed the Thar desert and reached Anahilapataka. The Persian writers say that Bhima, whom they call Bhim, left the city and withdrew without a battle, taking refuge in a fort; some historians identify it with Kanthkot in Kutch. Chaulukya sources do not describe these events. His withdrawal may have been a choice to save his army against a fast-moving raider. In January 1026 Mahmud attacked Somnath and broke its linga. Read [[event:sack-of-somnath|the story of Somnath]].",
+    "The chroniclers say that on the way home Mahmud avoided a ruler they call Parama Dev. Some historians think this was Bhima; others think it was the Paramara king [[person:bhoja|Bhoja]] of Malwa."
+   ]
+  },
+  {
+   "heading": "Rebuilding and building",
+   "when": "1026–1064",
+   "text": [
+    "A Sanskrit inscription of 1169 at Prabhas Patan, set up by the priest [[person:bhava-brihaspati|Bhava Brihaspati]], says the Somnath temple was built in stone by Bhimadeva. Most historians take this to be Bhima I, rebuilding after the raid. The Sun temple at Modhera, begun around 1026–27, also belongs to his reign. In 1031 his minister Vimala, whom he had placed in charge of Abu after a revolt by its Paramara chief, built the marble Jain temple now called the Vimala Vasahi. Tradition credits his queen Udayamati with the stepwell at Patan known as Rani ki Vav.",
+    "He fought his neighbours: the Chahamanas of Naddula, who claim victories over him in their own inscriptions, and Bhoja of Malwa. Around 1055 he joined the Kalachuri king Lakshmikarna in an attack on Bhoja's kingdom from two sides, in the years when Bhoja died. The chronicles of Gujarat and of the Kalachuris tell this story differently. His son Karna succeeded him around 1064."
+   ]
+  }
+ ],
+ "legacy": [
+  "Gujarat recovered quickly from Mahmud's raid. The temples of his reign, at Modhera, Mount Abu and Somnath, began more than two centuries of Chaulukya building that made Gujarat one of the richest centres of temple art in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, including the 1169 Somnath inscription and the records of his neighbours; the buildings of his reign; and the Persian and Arab accounts of Mahmud's raid by Gardizi, Ibn al-Athir and others."
+  },
+  {
+   "label": "tradition",
+   "text": "Jain chronicles written later, Hemachandra's Dvyashraya in the twelfth century and Merutunga's Prabandhachintamani in the fourteenth, which give his family story and his wars, partly as legend. The link of Rani ki Vav to Udayamati is tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was the 'Parama Dev' of the chronicles, and how large his part was in Bhoja's fall."
+  }
+ ],
+ "related": [
+  "mahmud-of-ghazni",
+  "bhoja",
+  "bhava-brihaspati"
+ ],
+ "sources": [
+  {
+   "title": "A. K. Majumdar, Chaulukyas of Gujarat (Bharatiya Vidya Bhavan, 1956)",
+   "url": "https://openlibrary.org/search?q=Chaulukyas+of+Gujarat+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Somanatha: The Many Voices of a History (Penguin, 2004)",
+   "url": "https://openlibrary.org/search?q=Somanatha+The+Many+Voices+of+a+History",
+   "unverified": true
+  },
+  {
+   "title": "Rani-ki-Vav (the Queen's Stepwell) at Patan, Gujarat (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/922/",
+   "unverified": true
+  },
+  {
+   "title": "Bhima I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhima_I",
+   "unverified": true
+  }
+ ]
+}

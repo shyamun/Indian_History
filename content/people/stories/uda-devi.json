@@ -1,0 +1,76 @@
+{
+ "id": "uda-devi",
+ "name": "Uda Devi",
+ "names": {
+  "hi": "ऊदा देवी",
+  "kn": "ಉದಾ ದೇವಿ",
+  "ta": "உதா தேவி",
+  "te": "ఉదా దేవి",
+  "ml": "ഉദാ ദേവി"
+ },
+ "tagline": "Woman of the Pasi community remembered as the sniper who fought to the death at the Sikandar Bagh in Lucknow",
+ "life": "died 1857",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "lucknow"
+ ],
+ "summary": "Uda Devi is the name later tradition gives to a woman who fought for the rebels in Lucknow in November 1857. British soldiers who stormed the Sikandar Bagh wrote of a sniper hidden in a pipal tree who shot several of them before being killed, and who turned out to be a woman. Tradition says she was a Pasi woman whose husband had also fought for Awadh. She is honoured today by Dalit communities in Uttar Pradesh.",
+ "story": [
+  {
+   "heading": "The fight at the Sikandar Bagh",
+   "when": "16 November 1857",
+   "text": [
+    "In November 1857, during the [[event:revolt-of-1857|revolt]], a British army under Sir Colin Campbell advanced on Lucknow to relieve the besieged British Residency. On 16 November it stormed the Sikandar Bagh, a walled garden held by the rebels, and very many of its defenders were killed.",
+    "Some British soldiers who were there later wrote about a sniper hidden in the branches of a large pipal tree, who shot a number of the attackers before being shot down. When the body was examined, it was found to be a woman, armed with pistols. William Forbes-Mitchell, a soldier of the 93rd Highlanders, told the story in his reminiscences of the war. The accounts do not agree on how many men she killed, and they do not give her name."
+   ]
+  },
+  {
+   "heading": "Who she was",
+   "when": "later tradition",
+   "text": [
+    "Later tradition, especially among the Pasi community of Awadh, identifies the woman as Uda Devi. It says that her husband, Makka Pasi, was a soldier who was killed fighting the British, and that she joined the forces of [[person:begum-hazrat-mahal|Begum Hazrat Mahal]] and helped to form a band of women fighters. These details are not found in the British accounts of 1857."
+   ]
+  }
+ ],
+ "legacy": [
+  "Like [[person:jhalkari-bai|Jhalkari Bai]], she has become a symbol of the part Dalit women played in 1857. A statue of her stands near the Sikandar Bagh, and people gather there each year on 16 November to remember her."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British eyewitness accounts of the storming of the Sikandar Bagh describe a woman sniper in a tree, but do not name her."
+  },
+  {
+   "label": "tradition",
+   "text": "Her name, her community, her husband and her link with Begum Hazrat Mahal come from later oral tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the woman in the British accounts was Uda Devi, and how many men she killed."
+  }
+ ],
+ "related": [
+  "begum-hazrat-mahal",
+  "jhalkari-bai",
+  "maulvi-ahmadullah-shah"
+ ],
+ "sources": [
+  {
+   "title": "Uda Devi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Uda_Devi",
+   "unverified": true
+  },
+  {
+   "title": "Don't remember the 1857 mutiny with Rani of Jhansi alone, you're missing out on Uda Devi (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/dont-remember-the-1857-mutiny-with-rani-of-jhansi-alone-youre-missing-out-on-uda-devi/920357",
+   "unverified": true
+  },
+  {
+   "title": "William Forbes-Mitchell, Reminiscences of the Great Mutiny, 1857–59 (London, 1893)",
+   "url": "https://openlibrary.org/search?q=Forbes-Mitchell+Reminiscences+of+the+Great+Mutiny",
+   "unverified": true
+  }
+ ]
+}

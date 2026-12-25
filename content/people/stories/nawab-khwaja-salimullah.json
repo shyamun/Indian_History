@@ -1,0 +1,82 @@
+{
+ "id": "nawab-khwaja-salimullah",
+ "name": "Nawab Khwaja Salimullah",
+ "names": {
+  "hi": "नवाब ख़्वाजा सलीमुल्लाह",
+  "kn": "ನವಾಬ ಖ್ವಾಜಾ ಸಲೀಮುಲ್ಲಾ",
+  "ta": "நவாப் குவாஜா சலிமுல்லா",
+  "te": "నవాబ్ ఖ్వాజా సలీముల్లా",
+  "ml": "നവാബ് ഖ്വാജ സലീമുള്ള"
+ },
+ "tagline": "Nawab of Dacca who backed the new province of Eastern Bengal and Assam and hosted the founding of the Muslim League",
+ "life": "1871–1915",
+ "regions": [
+  "east",
+  "northeast"
+ ],
+ "places": [
+  "dhaka",
+  "calcutta"
+ ],
+ "summary": "Khwaja Salimullah was head of the Nawab family of Dacca, the leading Muslim landholders of eastern Bengal. He supported the partition of Bengal in 1905, which made Dacca a provincial capital, and in December 1906 he hosted the meeting at which the All-India Muslim League was founded. When the partition was undone in 1911, he pressed the government for a university in Dacca. He died in 1915, deep in debt from his spending on politics and public works.",
+ "story": [
+  {
+   "heading": "Heir of Ahsan Manzil",
+   "when": "1871–1904",
+   "text": [
+    "He was born on 7 June 1871 at Ahsan Manzil, the family palace in Dacca (Dhaka), the son of Nawab Khwaja Ahsanullah. He was taught at home in Urdu, Arabic, Persian and English. He served for a time as a deputy magistrate and then went into business, and in 1901, after his father's death, he became head of the family estate and Nawab. In 1902 he gave a large sum towards an engineering school in Dacca, the forerunner of today's Bangladesh University of Engineering and Technology."
+   ]
+  },
+  {
+   "heading": "The new province and the League",
+   "when": "1904–1911",
+   "text": [
+    "When the government planned to divide Bengal, Salimullah at first objected to parts of the plan. In February 1904 he hosted the Viceroy, [[person:lord-curzon|Lord Curzon]], in Dacca, and their talks led to changes. Under the final plan Dacca became the capital of Eastern Bengal and Assam in October 1905, and Salimullah worked to build support for the new province. Many Muslims of the east welcomed it for the posts, schools and influence it promised; the swadeshi movement in Calcutta fought it. Read [[event:partition-of-bengal-and-swadeshi|the story of the partition]].",
+    "In December 1906 he paid for and hosted the Muhammadan Educational Conference at Shahbagh in Dacca. At a meeting at its end, chaired by [[person:nawab-viqar-ul-mulk|Nawab Viqar-ul-Mulk]], he moved the resolution that created the All-India Muslim League. He became one of its vice-presidents and later led its branches in Bengal. See [[event:muslim-league-founded|the founding of the Muslim League]]."
+   ]
+  },
+  {
+   "heading": "After the reunion",
+   "when": "1911–1915",
+   "text": [
+    "On 12 December 1911, at the Delhi Durbar, the King announced that Bengal would be reunited. Reports say Salimullah was deeply shocked. He sent the new Viceroy, Lord Hardinge, a list of demands to protect Muslim interests, and in January 1912 Hardinge promised a university at Dacca. The University of Dhaka opened in 1921, after his death. He sat in the provincial and imperial legislative councils, raised money for Turkish Muslims in the Balkan wars, and supported Britain when war came in 1914. He died in Calcutta on 16 January 1915 and was buried in Dacca."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Bangladesh he is remembered as a founder of modern education in Dhaka, and a medical college and a hall of the University of Dhaka carry his name.",
+  "His role in founding the Muslim League makes him part of the long story that led to the partition of 1947."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records of the partition, the proceedings of the Dacca conference of 1906, newspapers, and the papers of the Nawab estate."
+  },
+  {
+   "label": "debated",
+   "text": "Opponents of the partition said he had been won over by government favours and divided Bengal's politics; his admirers say he defended the interests of a poorer, Muslim-majority east."
+  }
+ ],
+ "related": [
+  "nawab-viqar-ul-mulk",
+  "lord-curzon",
+  "aga-khan-iii"
+ ],
+ "sources": [
+  {
+   "title": "Salimullah, Khwaja (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Salimullah,_Khwaja",
+   "unverified": true
+  },
+  {
+   "title": "Nawab Family of Dhaka (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Nawab_Family_of_Dhaka",
+   "unverified": true
+  },
+  {
+   "title": "Khwaja Salimullah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khwaja_Salimullah",
+   "unverified": true
+  }
+ ]
+}

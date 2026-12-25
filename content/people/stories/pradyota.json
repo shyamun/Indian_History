@@ -1,0 +1,84 @@
+{
+ "id": "pradyota",
+ "name": "Pradyota",
+ "names": {
+  "hi": "प्रद्योत",
+  "kn": "ಪ್ರದ್ಯೋತ",
+  "ta": "பிரத்யோதர்",
+  "te": "ప్రద్యోతుడు",
+  "ml": "പ്രദ്യോതൻ"
+ },
+ "tagline": "King of Avanti at Ujjain, remembered in Buddhist and Jain stories as fierce and powerful",
+ "life": "6th century BCE (dates uncertain)",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "ujjain",
+  "kausambi"
+ ],
+ "summary": "Pradyota ruled Avanti, in today's Malwa, from its capital Ujjayini (Ujjain) in the age of [[person:the-buddha|the Buddha]]. Pali texts call him Chanda Pajjota, 'Pajjota the fierce', for his temper. Buddhist and Jain stories show him as a rival of Magadha and of Vatsa, and as the father of Vasavadatta, who married King [[person:udayana|Udayana]] of Kaushambi. No inscription or coin names him; all we know comes from religious stories and later literature.",
+ "story": [
+  {
+   "heading": "The fierce king of Ujjain",
+   "when": "6th century BCE",
+   "text": [
+    "Avanti was one of the great realms in the Buddhist list of [[event:mahajanapadas|sixteen mahajanapadas]], and the strongest power of the west. Its capital stood on the road that ran from the Ganga plain towards the Deccan and the western coast.",
+    "The Pali Vinaya tells that when Pradyota fell ill with jaundice, he borrowed the physician Jivaka from [[person:bimbisara|Bimbisara]] of Magadha. The cure was ghee, which the king hated, so Jivaka hid it in a brew and escaped on the king's swift she-elephant before he could find out. The story ends with the king cured and sending Jivaka rich gifts."
+   ]
+  },
+  {
+   "heading": "Rivals and in-laws",
+   "when": "6th–5th century BCE",
+   "text": [
+    "Pali commentaries say he was Bimbisara's friend. A sutta of the Majjhima Nikaya says that after Bimbisara's death his son [[person:ajatashatru|Ajatashatru]] strengthened the walls of Rajagriha because he feared an attack by Pradyota, though no attack is recorded.",
+    "The best-known story links him with Vatsa. Udayana of Kaushambi was famous for taming elephants, and Pradyota used this to take him captive. At Ujjain Udayana fell in love with the king's daughter Vasavadatta and escaped with her. Buddhist commentaries tell the story briefly; later Sanskrit plays and tales tell it at length. Jain stories add that Pradyota once laid siege to Kaushambi."
+   ]
+  },
+  {
+   "heading": "The Buddha's teaching in Avanti",
+   "when": "tradition",
+   "text": [
+    "Pali tradition says that Mahakaccana, son of the royal chaplain, was sent by Pradyota to invite the Buddha to Ujjain. He became a monk and returned to teach in Avanti himself, and the commentaries say the king, who had favoured animal sacrifices, then changed his ways. The Puranas say his father, a minister named Pulika, killed his own master to put Pradyota on the throne, and that the Shishunaga kings of Magadha later ended his family's power."
+   ]
+  }
+ ],
+ "legacy": [
+  "Avanti remained Magadha's great rival in the west until the Shishunaga kings defeated it, and Ujjain stayed one of India's leading cities for many centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything about him comes from the Buddhist Pali canon and its commentaries, Jain texts and the Puranas, all written down long after his time, and from later Sanskrit plays and story collections."
+  },
+  {
+   "label": "evidence",
+   "text": "Excavations at Ujjain have found early ramparts of the city he is said to have ruled, but nothing that names him."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, and how much of the Udayana story is history rather than romance."
+  }
+ ],
+ "related": [
+  "udayana",
+  "bimbisara",
+  "ajatashatru"
+ ],
+ "sources": [
+  {
+   "title": "Candappajjota, in G. P. Malalasekera, Dictionary of Pali Proper Names (1937), online edition",
+   "url": "https://www.aimwell.org/DPPN/candappajjota.html"
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Mahajanapadas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahajanapadas",
+   "unverified": true
+  }
+ ]
+}

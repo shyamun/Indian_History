@@ -1,0 +1,81 @@
+{
+ "id": "pulin-behari-das",
+ "name": "Pulin Behari Das",
+ "names": {
+  "hi": "पुलिनबिहारी दास",
+  "kn": "ಪುಲಿನ್ ಬಿಹಾರಿ ದಾಸ್",
+  "ta": "புலின் பிஹாரி தாஸ்",
+  "te": "పులిన్ బిహారీ దాస్",
+  "ml": "പുലിൻ ബിഹാരി ദാസ്"
+ },
+ "tagline": "Dhaka teacher and master of lathi and sword who founded the Dhaka Anushilan Samiti and was transported to the Andamans",
+ "life": "1877–1949",
+ "regions": [
+  "east",
+  "seasia"
+ ],
+ "places": [
+  "dhaka",
+  "portblair",
+  "calcutta"
+ ],
+ "summary": "Pulin Behari Das, a laboratory assistant at Dhaka College and a master of stick and sword fighting, founded the Dhaka Anushilan Samiti in 1906. Its clubs, where young men trained in exercise and arms, grew into the largest revolutionary network in eastern Bengal. He was held without trial in 1908, then sentenced in the Dhaka conspiracy case to transportation for life and sent to the Andaman Islands. After his release he ran societies for physical training in Calcutta.",
+ "story": [
+  {
+   "heading": "The akhara",
+   "when": "1877–1908",
+   "text": [
+    "He was born on 24 January 1877 in Faridpur district, in eastern Bengal. He finished school at Faridpur in 1894 and went on to Dhaka College, where he worked as a laboratory assistant. In 1903 he opened an akhara, a training ground, at Tikatuli in Dhaka, and became known for his skill with the lathi and the sword.",
+    "During the protests against the [[event:partition-of-bengal-and-swadeshi|partition of Bengal]] he founded the Dhaka Anushilan Samiti in 1906 and became its leader. Reports say it grew to some five hundred branches. Members trained in drill and with sticks and swords, and an inner circle collected guns and planned attacks and robberies to raise money."
+   ]
+  },
+  {
+   "heading": "Prison and the Andamans",
+   "when": "1908–1919",
+   "text": [
+    "In 1908 he was deported without trial and held in Montgomery jail in Punjab. Soon after his release in 1910 he was arrested again with dozens of others in what became the Dhaka conspiracy case, and sentenced to transportation for life. In the Cellular Jail at Port Blair he was held with other revolutionaries, among them [[person:vinayak-damodar-savarkar|V. D. Savarkar]] and [[person:barindra-kumar-ghose|Barindra Kumar Ghose]]. He was released in 1918 and kept under restriction until 1919."
+   ]
+  },
+  {
+   "heading": "Later life",
+   "when": "1919–1949",
+   "text": [
+    "In 1920 he founded the Bharat Sevak Sangha, and he published papers of his own. In 1928 he started the Bangiya Byayam Samiti, a physical culture society, in Calcutta, and he wrote on the traditional martial arts of Bengal. He died in Calcutta on 17 August 1949."
+   ]
+  }
+ ],
+ "legacy": [
+  "The clubs he built made Dhaka a centre of the [[dynasty:revolutionaries|revolutionary movement]], and many later leaders of eastern Bengal first trained in them."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police reports and the record of the Dhaka conspiracy case, government reports on the secret societies, and his own writings."
+  },
+  {
+   "label": "debated",
+   "text": "The size of the Samiti. Figures for its branches and members come from police estimates and later memoirs and vary widely."
+  }
+ ],
+ "related": [
+  "barindra-kumar-ghose",
+  "aurobindo-ghose",
+  "vinayak-damodar-savarkar"
+ ],
+ "sources": [
+  {
+   "title": "Pulin Behari Das (Indianetzone)",
+   "url": "https://www.indianetzone.com/62/pulin_behari_das.htm"
+  },
+  {
+   "title": "Peter Heehs, The Bomb in Bengal: The Rise of Revolutionary Terrorism in India, 1900–1910 (Oxford University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Bomb+in+Bengal+Heehs",
+   "unverified": true
+  },
+  {
+   "title": "Pulin Behari Das (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pulin_Behari_Das",
+   "unverified": true
+  }
+ ]
+}

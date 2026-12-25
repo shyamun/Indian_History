@@ -1,0 +1,85 @@
+{
+ "id": "palden-thondup-namgyal",
+ "name": "Palden Thondup Namgyal",
+ "names": {
+  "hi": "पाल्देन थोंडुप नामग्याल",
+  "kn": "ಪಾಲ್ದೆನ್ ಥೋಂಡುಪ್ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "பால்டென் தோண்டுப் நம்கியால்",
+  "te": "పాల్డెన్ థోండుప్ నామ్‌గ్యాల్",
+  "ml": "പാൽഡെൻ തോണ്ടുപ് നംഗ്യാൽ"
+ },
+ "tagline": "Last Chogyal of Sikkim, who sought more freedom from India and lost his throne when Sikkim became India's 22nd state in 1975",
+ "life": "1923–1982",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "gangtok",
+  "delhi"
+ ],
+ "summary": "Palden Thondup Namgyal was the twelfth and last Chogyal of Sikkim. As crown prince he led his state's talks with India in 1949–50, and as king from 1963 he tried to win Sikkim a stronger identity of its own. In 1973 protests against him led to an agreement under which India took over the administration, and in April 1975 the elected assembly abolished the monarchy and a referendum approved union with India. He died in New York in 1982.",
+ "story": [
+  {
+   "heading": "A monk who became heir",
+   "when": "1923–1963",
+   "text": [
+    "He was born in Gangtok on 23 May 1923, the second son of [[person:tashi-namgyal-of-sikkim|Tashi Namgyal]]. As a boy he was trained to become a monk, and he was recognised as the reincarnation of a lama. In 1941 his elder brother, the crown prince, was killed in an air crash while serving in the air force, and Palden became heir. He finished school at Bishop Cotton School in Shimla and trained for the Indian Civil Service at Dehradun.",
+    "He became his father's adviser and led Sikkim's side in the talks that ended in the treaty of 1950 with India. In 1963 he married Hope Cooke, an American, and that December his father died. He was crowned on 4 April 1965."
+   ]
+  },
+  {
+   "heading": "A protectorate's king",
+   "when": "1963–1973",
+   "text": [
+    "As Chogyal he wanted the treaty of 1950 revised and Sikkim recognised as a state with its own place in the world. He also leaned on the old Bhutia and Lepcha nobility, while most of his people were of Nepali origin and wanted a larger say. To India, which had fought China in 1962 and faced Chinese troops at Nathu La in 1967, his ambitions on a sensitive border were unwelcome."
+   ]
+  },
+  {
+   "heading": "The end of the kingdom",
+   "when": "1973–1982",
+   "text": [
+    "In April 1973, after an election that opposition parties called rigged, large protests broke out against him. At his request India took charge of law and order, and on 8 May 1973 the Chogyal, the Indian government and the parties signed an agreement that put the administration under an Indian chief executive and promised an elected assembly. The Sikkim Congress of Kazi Lhendup Dorjee won 31 of 32 seats in 1974, and India made Sikkim an 'associate state'.",
+    "On 9 April 1975 Indian soldiers disarmed the palace guard. The next day the assembly voted to abolish the monarchy, and on 14 April a referendum approved the change by 59,637 votes to 1,496. On 16 May 1975, under [[person:indira-gandhi|Indira Gandhi]]'s government, Sikkim became the 22nd state of India. The Chogyal called it an annexation; India and the Sikkimese parties called it the people's own choice. He lived on in Gangtok as a private man and died of cancer in New York on 29 January 1982."
+   ]
+  }
+ ],
+ "legacy": [
+  "He was the last of a line of kings that began in 1642; how his kingdom ended is still argued over, in Sikkim and outside it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The tripartite agreement of 1973, the results of the 1974 election and the 1975 referendum, India's constitutional amendments, and the accounts of Indian officials and journalists of the time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the merger of 1975 was a free choice or an annexation; Sunanda K. Datta-Ray's book and the account of the Indian chief executive B. S. Das tell it in very different ways."
+  }
+ ],
+ "related": [
+  "tashi-namgyal-of-sikkim",
+  "indira-gandhi",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Palden Thondup Namgyal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Palden_Thondup_Namgyal"
+  },
+  {
+   "title": "Andrew Duff, Sikkim: Requiem for a Himalayan Kingdom (Birlinn, 2015)",
+   "url": "https://openlibrary.org/search?q=Sikkim+Requiem+for+a+Himalayan+Kingdom+Duff",
+   "unverified": true
+  },
+  {
+   "title": "Sunanda K. Datta-Ray, Smash and Grab: Annexation of Sikkim (Vikas, 1984)",
+   "url": "https://openlibrary.org/search?q=Smash+and+Grab+Annexation+of+Sikkim",
+   "unverified": true
+  },
+  {
+   "title": "B. S. Das, The Sikkim Saga (Vikas, 1983)",
+   "url": "https://openlibrary.org/search?q=The+Sikkim+Saga+Das",
+   "unverified": true
+  }
+ ]
+}

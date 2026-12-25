@@ -1,0 +1,92 @@
+{
+ "id": "mir-jafar",
+ "name": "Mir Jafar",
+ "names": {
+  "hi": "मीर जाफ़र",
+  "kn": "ಮೀರ್ ಜಾಫರ್",
+  "ta": "மீர் ஜாபர்",
+  "te": "మీర్ జాఫర్",
+  "ml": "മീർ ജാഫർ"
+ },
+ "tagline": "Commander of Bengal's army who made a secret pact with the East India Company, stood aside at Plassey and became the first nawab it put on the throne",
+ "life": "c. 1691–1765",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "murshidabad",
+  "plassey",
+  "calcutta"
+ ],
+ "summary": "Mir Jafar was a senior commander of the Nawabs of Bengal. In 1757 he signed a secret agreement with the East India Company, kept his troops out of the fighting at Plassey, and was placed on the throne after Siraj-ud-daulah's fall. He paid the Company and its officers huge sums, was replaced by his son-in-law Mir Qasim in 1760 and restored in 1763, and died as nawab in 1765. In Bengali his name became a byword for a traitor; historians still argue over how far he led the plot and how far he was used by it.",
+ "story": [
+  {
+   "heading": "In Alivardi Khan's service",
+   "when": "c. 1691–1756",
+   "text": [
+    "Little is recorded of his early life. He is usually said to have been born about 1691, in a family that had come to India from Najaf in Iraq. He was related by marriage to Alivardi Khan, who became nawab of Bengal in 1740, and he rose as a commander of [[dynasty:nawabs-and-nizams|the nawabs]] in the wars against Maratha raiders in the 1740s. Persian histories say that Alivardi once removed him in disgrace after he pulled back his troops during a Maratha invasion, but he regained favour. By 1757 he was the bakhshi, the paymaster and commander of much of the army.",
+    "In 1756 Alivardi's young grandson [[person:siraj-ud-daulah|Siraj-ud-daulah]] became nawab. He distrusted many of the old nobles, and several of them, among them Mir Jafar, turned against him."
+   ]
+  },
+  {
+   "heading": "Plassey",
+   "when": "1757",
+   "text": [
+    "The leaders of the plot were Mir Jafar, the bankers of the Jagat Seth house, the official Rai Durlabh and the merchant Amir Chand. The Company's agent at Murshidabad carried messages between them and [[person:robert-clive|Robert Clive]]. In early June 1757 Mir Jafar signed a secret treaty: if he became nawab, he would confirm the Company's privileges, give it land south of Calcutta and pay very large sums.",
+    "On 23 June, at [[event:battle-of-plassey|Plassey]], the large divisions under Mir Jafar and Rai Durlabh stood aside. When the nawab's cavalry commander Mir Madan was killed, Siraj-ud-daulah asked Mir Jafar for advice, and Mir Jafar told him to pull his troops back and fight again the next day. The army broke up. On 29 June Clive led Mir Jafar to the throne at Murshidabad. On 2 July the captured Siraj-ud-daulah was killed on the orders of Mir Jafar's son Miran."
+   ]
+  },
+  {
+   "heading": "A nawab who could not pay",
+   "when": "1757–1765",
+   "text": [
+    "Mir Jafar paid the Company and its officers sums worth millions of pounds and gave it the zamindari of the Twenty-Four Parganas, while Company servants traded privately without paying duties. His treasury was soon empty, and he struggled to pay his own army. In 1759 he encouraged the Dutch at Chinsurah to challenge the English, but the Dutch were defeated that November.",
+    "In 1760 the Company replaced him with his son-in-law [[person:mir-qasim|Mir Qasim]], who gave it the revenue of three rich districts. When Mir Qasim went to war with the Company in 1763, the Company declared Mir Jafar nawab again, and he held the title through the war that ended at Buxar. He died at Murshidabad in February 1765, and his young son became nawab with even less power than he had had."
+   ]
+  }
+ ],
+ "legacy": [
+  "Plassey, which his pact made possible, began the East India Company's rise to power in India. In Bengal and beyond, 'Mir Jafar' is still used to mean a traitor."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The secret treaty of 1757, Company letters and council records, Clive's own letters, and Ghulam Husain Khan's Persian history Siyar-ul-Mutakherin, written in the 1780s by a noble who knew many of the people involved."
+  },
+  {
+   "label": "tradition",
+   "text": "Bengali poems, plays and popular stories that made Siraj-ud-daulah a tragic hero and Mir Jafar the villain."
+  },
+  {
+   "label": "debated",
+   "text": "Who started the conspiracy. Some historians, such as Sushil Chaudhury, argue that the Company drew the Murshidabad nobles into a plot to serve its own trade; others, such as P. J. Marshall, stress the nobles' and bankers' own quarrels with Siraj-ud-daulah, which the Company used."
+  }
+ ],
+ "related": [
+  "siraj-ud-daulah",
+  "robert-clive",
+  "mir-qasim"
+ ],
+ "sources": [
+  {
+   "title": "Battle of Plassey (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/event/Battle-of-Plassey",
+   "unverified": true
+  },
+  {
+   "title": "P. J. Marshall, Bengal: The British Bridgehead, Eastern India 1740–1828 (Cambridge, 1987)",
+   "url": "https://openlibrary.org/search?q=Bengal+The+British+Bridgehead+Marshall",
+   "unverified": true
+  },
+  {
+   "title": "Sushil Chaudhury, The Prelude to Empire: Plassey Revolution of 1757 (2000)",
+   "url": "https://openlibrary.org/search?q=Prelude+to+Empire+Plassey+Revolution+Chaudhury",
+   "unverified": true
+  },
+  {
+   "title": "Mir Jafar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mir_Jafar",
+   "unverified": true
+  }
+ ]
+}

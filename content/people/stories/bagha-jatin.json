@@ -1,0 +1,73 @@
+{
+ "id": "bagha-jatin",
+ "name": "Bagha Jatin",
+ "names": {
+  "hi": "बाघा जतिन",
+  "kn": "ಬಾಘಾ ಜತಿನ್",
+  "ta": "பாகா ஜதீன்",
+  "te": "బాఘా జతిన్",
+  "ml": "ബാഘാ ജതിൻ"
+ },
+ "tagline": "Bengal revolutionary leader, called Bagha (tiger), who planned a rising with German arms and died after a gunfight near Balasore",
+ "life": "1879–1915",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "balasore",
+  "calcutta"
+ ],
+ "summary": "Jatindranath Mukherjee, known as Bagha Jatin, was a Bengal government stenographer who secretly led the revolutionary groups of the Jugantar network. During the First World War he tried to bring in German arms for an uprising. The plan was discovered, and on 9 September 1915 he and four comrades fought police and troops near Balasore in Odisha. He was badly wounded and died the next day.",
+ "story": [
+  {
+   "heading": "The tiger",
+   "when": "1879–1910",
+   "text": [
+    "He was born on 7 December 1879 in Kushtia, then in Nadia district of Bengal and now in Bangladesh. He studied in Calcutta and took a job as a stenographer in the Bengal government. He was known for his physical strength. His nickname, Bagha, tiger, comes from the story that he killed a tiger with a dagger when it attacked him.",
+    "After [[event:partition-of-bengal-and-swadeshi|the partition of Bengal]] in 1905, the secret societies grew fast. An official government magazine says that [[person:aurobindo-ghose|Aurobindo Ghose]] asked him to build a secret group. In 1910 he was arrested in the Howrah conspiracy case, but the case failed and he was freed."
+   ]
+  },
+  {
+   "heading": "The German plan",
+   "when": "1910–1915",
+   "text": [
+    "He became the leader of the network known as Jugantar. Its members robbed money to buy arms and killed police officers and informers. When war broke out in 1914, Germany offered help to Indian revolutionaries. Jatin sent a young comrade, Naren Bhattacharya, later known as M. N. Roy, to the Dutch East Indies to arrange shipments of arms to the Bengal and Odisha coasts. He went into hiding in the forests of Mayurbhanj to wait for them. Read about [[dynasty:revolutionaries|the revolutionaries]].",
+    "The arms never came, and British intelligence learned of the plan. On 9 September 1915 police and troops found him and four comrades near Balasore. They fought from a trench for some time. Chittapriya Ray Chaudhuri was killed, Jatin was badly wounded, and the others were captured. He died in Balasore hospital on 10 September 1915. Two of his comrades were later hanged."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured in Bengal and Odisha as one of the boldest of the early revolutionaries. The freedom-struggle accounts say that a British police officer who fought him later spoke with respect of his courage."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and intelligence records of the war years, the trial of his surviving comrades, and the British inquiries into the German plots."
+  },
+  {
+   "label": "tradition",
+   "text": "The tiger story and many tales of his strength come from family, comrades and later biographies."
+  }
+ ],
+ "related": [
+  "aurobindo-ghose",
+  "rash-behari-bose",
+  "barindra-kumar-ghose"
+ ],
+ "sources": [
+  {
+   "title": "Bagha Jatin (New India Samachar, 1–15 December 2022, p. 41, Press Information Bureau)",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2022/Dec/1st/English/files/basic-html/page41.html"
+  },
+  {
+   "title": "Bagha Jatin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bagha_Jatin",
+   "unverified": true
+  },
+  {
+   "title": "Peter Heehs, The Bomb in Bengal (Oxford University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Bomb+in+Bengal+Heehs",
+   "unverified": true
+  }
+ ]
+}

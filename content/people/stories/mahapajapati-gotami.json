@@ -1,0 +1,86 @@
+{
+ "id": "mahapajapati-gotami",
+ "name": "Mahapajapati Gotami",
+ "names": {
+  "hi": "महाप्रजापति गौतमी",
+  "kn": "ಮಹಾಪಜಾಪತಿ ಗೋತಮಿ",
+  "ta": "மகாபஜாபதி கோதமி",
+  "te": "మహాప్రజాపతి గౌతమి",
+  "ml": "മഹാപ്രജാപതി ഗോതമി"
+ },
+ "tagline": "The Buddha's aunt and foster mother, remembered as the first Buddhist nun",
+ "life": "5th century BCE (dates debated)",
+ "regions": [
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "lumbini",
+  "vaishali"
+ ],
+ "summary": "Mahapajapati Gotami was a Shakya noblewoman, the sister of the Buddha's mother Maya. When Maya died soon after giving birth, she brought up the boy as her own. Buddhist tradition says that years later she asked the Buddha to let women leave home as he had, and that after much pleading she became the first Buddhist nun. Verses said to be hers survive in the Therigatha, the songs of the early nuns.",
+ "story": [
+  {
+   "heading": "Foster mother",
+   "when": "5th century BCE",
+   "text": [
+    "Buddhist texts say that she and her sister Maya were both married to Suddhodana, a leader of the Shakyas of Kapilavastu. Tradition says Maya died soon after Siddhartha was born, and Mahapajapati raised him at Kapilavastu. She had children of her own, among them a son, Nanda, who later also became a monk; the poet [[person:ashvaghosha|Ashvaghosha]] told his story in the Saundarananda.",
+    "One sermon says that she wove a robe with her own hands and offered it to [[person:the-buddha|the Buddha]], who asked her to give it to the whole community of monks instead, saying that a gift to the community is greater."
+   ]
+  },
+  {
+   "heading": "The walk to Vaishali",
+   "when": "5th century BCE",
+   "text": [
+    "According to the monastic rules of the Pali canon, after her husband's death she asked the Buddha at Kapilavastu to allow women to go forth, and three times he refused. She then shaved her head, put on the yellow robe and walked with a group of Shakya women to Vaishali, where the Buddha was staying. She stood outside the gate with swollen feet, covered in dust and in tears.",
+    "The Buddha's attendant [[person:ananda|Ananda]] took up her cause. He asked whether women could reach awakening, and the Buddha said they could. The Buddha then allowed women to be ordained, on condition that they accept eight special rules that placed nuns under monks. Mahapajapati accepted them and became the first nun. Read [[event:buddha-and-mahavira|the story of the Buddha and Mahavira]]."
+   ]
+  },
+  {
+   "heading": "Leader of the nuns",
+   "when": "5th century BCE",
+   "text": [
+    "She led the new order of nuns, and the texts say she reached full awakening. Short poems in the Therigatha are given to her, in which she gives thanks to the Buddha for freeing her from suffering. A later Pali work tells of her peaceful death at Vaishali."
+   ]
+  }
+ ],
+ "legacy": [
+  "The order of nuns that tradition says she founded spread with Buddhism to Sri Lanka and East Asia. In modern times, women seeking full ordination in traditions where the nuns' line had died out have looked to her example."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Buddhist texts: the monastic rules of the Pali canon and its parallels in other Buddhist schools, the sermon on her gift of a robe, the Therigatha and later works. All were written down centuries after her time."
+  },
+  {
+   "label": "debated",
+   "text": "Scholars disagree about whether the eight special rules, and a saying that admitting women would shorten the life of the teaching, go back to the Buddha or were added by later monks."
+  },
+  {
+   "label": "evidence",
+   "text": "No inscription or other outside record names her. The story of her life is known only from Buddhist tradition."
+  }
+ ],
+ "related": [
+  "the-buddha",
+  "ananda",
+  "ashvaghosha"
+ ],
+ "sources": [
+  {
+   "title": "Mahapajapati Gotami (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mah%C4%81paj%C4%81pat%C4%AB_Gotam%C4%AB",
+   "unverified": true
+  },
+  {
+   "title": "Charles Hallisey (translator), Therigatha: Poems of the First Buddhist Women (Murty Classical Library of India, 2015)",
+   "url": "https://openlibrary.org/search?q=Therigatha+Poems+of+the+First+Buddhist+Women+Hallisey",
+   "unverified": true
+  },
+  {
+   "title": "Nyanaponika Thera and Hellmuth Hecker, Great Disciples of the Buddha (Wisdom, 1997)",
+   "url": "https://openlibrary.org/search?q=Great+Disciples+of+the+Buddha+Nyanaponika+Hecker",
+   "unverified": true
+  }
+ ]
+}

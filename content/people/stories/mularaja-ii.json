@@ -1,0 +1,84 @@
+{
+ "id": "mularaja-ii",
+ "name": "Mularaja II",
+ "names": {
+  "hi": "मूलराज द्वितीय",
+  "kn": "ಎರಡನೇ ಮೂಲರಾಜ",
+  "ta": "இரண்டாம் மூலராஜர்",
+  "te": "రెండవ మూలరాజు",
+  "ml": "മൂലരാജൻ രണ്ടാമൻ"
+ },
+ "tagline": "Boy king of Gujarat in whose name the Chaulukya army defeated Muhammad of Ghor near Mount Abu in 1178",
+ "life": "died 1178",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "mountabu"
+ ],
+ "summary": "Mularaja II was a Chaulukya (Solanki) king of Gujarat who came to the throne as a child, about 1175, after his father Ajayapala was killed. In 1178 the army of his kingdom, with allied chiefs from the hills around Mount Abu, defeated Muhammad of Ghor at Kasahrada. Mularaja died the same year, still young, and his younger brother Bhima II succeeded him. Almost everything we know of him concerns this one battle.",
+ "story": [
+  {
+   "heading": "A child on the throne",
+   "when": "c. 1175–1178",
+   "text": [
+    "He was the son of Ajayapala, who succeeded the powerful king Kumarapala in 1172 and ruled only a few years before he was killed, around 1175. The boy became king at Anahilapataka (Anhilwara, today's Patan in north Gujarat), the capital of a rich kingdom of ports, temples and trade. He bore the name of Mularaja, who had founded the dynasty about 940.",
+    "He was too young to rule. The Jain writer Merutunga, writing in 1305, says that his mother [[person:naikidevi|Naikidevi]] took charge of the government. How the kingdom was really run in these years, by the queen mother, by ministers or by both, the sources do not say."
+   ]
+  },
+  {
+   "heading": "Victory at Kasahrada",
+   "when": "1178",
+   "text": [
+    "In 1178 [[person:muhammad-of-ghor|Muhammad of Ghor]], the new ruler of Ghazni, marched from Multan across the Thar desert to invade Gujarat. The Chaulukya army, joined by chiefs from the lands around Mount Abu such as the Chahamana prince [[person:kirtipala|Kirtipala]], met him at Kasahrada near the mountain and defeated him. Muhammad escaped with difficulty. It was his first great defeat in India, and he never tried the desert road again. Read [[event:battle-of-kasahrada|the story of the battle]].",
+    "The army fought in the boy king's name. Gujarati poets of the next century, such as Someshvara in his Kirtikaumudi, praise Mularaja II as the king who defeated the army of the lord of Ghazni. The Persian historian [[person:minhaj-us-siraj|Minhaj-us-Siraj]], writing in Delhi around 1260, records the defeat, but he names the ruler of Nahrwala (Anhilwara) as Bhimdev, the name of Mularaja's brother, who became king later that year."
+   ]
+  },
+  {
+   "heading": "An early death",
+   "when": "1178",
+   "text": [
+    "Mularaja II died later in 1178. The sources do not say how. His younger brother Bhima II became king and ruled Gujarat for about sixty years. In 1197 Qutb-ud-din Aibak defeated a Chaulukya army near Abu and sacked Anhilwara, but the kingdom recovered and stayed independent until 1299."
+   ]
+  }
+ ],
+ "legacy": [
+  "The victory won in his name pushed Muhammad of Ghor away from Gujarat and towards Punjab, and so towards Tarain and Delhi. Gujarati writers remembered his short reign as the moment their kingdom turned back the Turks."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Minhaj-us-Siraj's Tabaqat-i Nasiri (c. 1260), which records the Ghurid defeat in Gujarat, and Gujarati Sanskrit works of the thirteenth century, such as Someshvara's Kirtikaumudi, which credit Mularaja II with the victory."
+  },
+  {
+   "label": "tradition",
+   "text": "Merutunga's Prabandhachintamani (1305), which tells of his mother's regency and her part in the battle."
+  },
+  {
+   "label": "debated",
+   "text": "His age, the exact years of his reign, and who really led the army in his name."
+  }
+ ],
+ "related": [
+  "naikidevi",
+  "kirtipala",
+  "muhammad-of-ghor"
+ ],
+ "sources": [
+  {
+   "title": "A. K. Majumdar, Chaulukyas of Gujarat (1956)",
+   "url": "https://openlibrary.org/search?q=Chaulukyas+of+Gujarat+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Merutunga, Prabandhacintamani, translated by C. H. Tawney (1901)",
+   "url": "https://openlibrary.org/search?q=Prabandhacintamani+Tawney",
+   "unverified": true
+  },
+  {
+   "title": "Muʿizz al-Dīn Muḥammad ibn Sām (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Muizz-al-Din-Muhammad-ibn-Sam",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "pushyamitra-shunga",
+ "name": "Pushyamitra Shunga",
+ "names": {
+  "hi": "पुष्यमित्र शुंग",
+  "kn": "ಪುಷ್ಯಮಿತ್ರ ಶುಂಗ",
+  "ta": "புஷ்யமித்திர சுங்கன்",
+  "te": "పుష్యమిత్ర శుంగుడు",
+  "ml": "പുഷ്യമിത്ര ശുംഗൻ"
+ },
+ "tagline": "Commander of the last Maurya king's army, who killed him and founded the Shunga dynasty",
+ "life": "r. c. 185–149 BCE",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "pataliputra",
+  "vidisha",
+  "ayodhya"
+ ],
+ "summary": "Pushyamitra was the commander of the army under Brihadratha, the last Maurya king. Around 185 BCE, according to a much later account, he killed the king during a review of the troops and took the throne at Pataliputra. He founded the Shunga dynasty, performed Vedic horse sacrifices and ruled, the Puranas say, for thirty-six years. Buddhist texts remember him as a persecutor of monks, but Buddhist stupas in central India kept growing in his time, and historians still argue over the charge.",
+ "story": [
+  {
+   "heading": "The general",
+   "when": "before c. 185 BCE",
+   "text": [
+    "By the early 2nd century BCE the Maurya empire had shrunk to Magadha, the middle Ganga plain and perhaps Malwa. Greek kings from Bactria were taking Gandhara and the Punjab. In this smaller kingdom the commander of the army, the senapati, was one of the most powerful men. Pushyamitra held that post under [[person:brihadratha|Brihadratha]].",
+    "His origins are not clear. Most sources treat the Shungas as a brahmana family; a few later Buddhist texts wrongly make him a descendant of the Mauryas."
+   ]
+  },
+  {
+   "heading": "The coup at the review",
+   "when": "c. 185 BCE",
+   "text": [
+    "The only account of how he took power comes from the Harshacharita, written by the poet Banabhatta in the 7th century CE, more than eight hundred years later. Bana says the general killed his master Brihadratha, whom he calls weak in keeping his vows, after having the whole army shown to him on the pretext of a review. The Puranas agree that the general Pushyamitra would uproot Brihadratha and rule. Read [[event:end-of-the-mauryas|the story of the end of the Mauryas]].",
+    "No source says whether there was fighting in Pataliputra. The Maurya dynasty simply drops out of the record, and Pushyamitra appears as king."
+   ]
+  },
+  {
+   "heading": "King and sacrificer",
+   "when": "c. 185–149 BCE",
+   "text": [
+    "He founded the [[event:shunga-dynasty|Shunga dynasty]] and ruled from Pataliputra, while his son [[person:agnimitra|Agnimitra]] governed Vidisha in Malwa. An inscription found at Ayodhya, set up much later by a ruler named Dhanadeva, calls him 'senapati Pushyamitra, who performed two horse sacrifices'. He seems to have kept the title of general even as king; historians are not sure why.",
+    "The horse sacrifice was an old Vedic ritual meant to show that no rival could challenge the king. The grammarian [[person:patanjali|Patanjali]] gives the sentence 'Here we perform sacrifices for Pushyamitra' as an example, which suggests that he knew of such a ritual. Kalidasa's play Malavikagnimitra, written centuries later, has the old king write to Agnimitra that his grandson Vasumitra, guarding the sacrificial horse, beat off a band of Yavanas (Greeks) on the banks of the Sindhu. Patanjali and the Yuga Purana also hint at Greek raids deep into the Ganga plain in these years."
+   ]
+  },
+  {
+   "heading": "A disputed memory",
+   "when": "remembered later",
+   "text": [
+    "The Ashokavadana, a Buddhist text written down long after his time, says Pushyamitra wanted to be as famous as Ashoka and chose to win fame by destroying what Ashoka had built. It says he attacked monasteries, offered a hundred dinaras for each monk's head as far as Shakala (Sialkot), and was killed by a supernatural guardian. The coin name dinara, taken from the Roman denarius, shows that the story was written down late.",
+    "The ground tells a more mixed story. At Sanchi, near Vidisha, the Great Stupa was enlarged and cased in stone in the 2nd century BCE, and at Bharhut a gateway was made 'in the reign of the Shungas'. Some historians think he did withdraw royal support from Buddhist monasteries, perhaps for political as much as religious reasons. Others think the stories were exaggerated by writers who saw the end of Ashoka's line as a disaster for their faith."
+   ]
+  }
+ ],
+ "legacy": [
+  "He ended the first empire of the subcontinent and began a smaller kingdom of the Ganga plain and Malwa that lasted, by the Puranas' count, about 112 years. His horse sacrifices brought Vedic ritual back to the centre of royal display."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Ayodhya inscription of Dhanadeva, which names senapati Pushyamitra and his two horse sacrifices, and Patanjali's grammar, which mentions a sacrifice for him. No inscription or coin of his own is known."
+  },
+  {
+   "label": "tradition",
+   "text": "The Puranas (a reign of thirty-six years), Banabhatta's account of the coup, Kalidasa's play and the Buddhist Ashokavadana, all written long after him."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he really persecuted Buddhists, and how far his rule reached beyond the Ganga plain and Malwa."
+  }
+ ],
+ "related": [
+  "brihadratha",
+  "agnimitra",
+  "patanjali"
+ ],
+ "sources": [
+  {
+   "title": "Pushyamitra Shunga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pushyamitra_Shunga",
+   "unverified": true
+  },
+  {
+   "title": "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin, 2002)",
+   "url": "https://openlibrary.org/search?q=Early+India+Romila+Thapar",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

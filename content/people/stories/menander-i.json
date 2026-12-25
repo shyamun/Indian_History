@@ -1,0 +1,95 @@
+{
+ "id": "menander-i",
+ "name": "Menander I (Milinda)",
+ "names": {
+  "hi": "मिनांडर प्रथम (मिलिंद)",
+  "kn": "ಒಂದನೇ ಮಿನಾಂಡರ್ (ಮಿಲಿಂದ)",
+  "ta": "முதலாம் மெனாண்டர் (மிலிந்தர்)",
+  "te": "మొదటి మినాండర్ (మిళిందుడు)",
+  "ml": "മിനാൻഡർ ഒന്നാമൻ (മിലിന്ദൻ)"
+ },
+ "tagline": "Indo-Greek king of Sagala, remembered in Buddhist tradition as King Milinda",
+ "life": "r. c. 165–130 BCE",
+ "regions": [
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "sagala",
+  "taxila",
+  "kabul"
+ ],
+ "summary": "Menander was the most powerful of the Indo-Greek kings, Greek rulers who crossed the Hindu Kush from Bactria into the Kabul valley, Gandhara and the Punjab. He ruled from Sagala, today's Sialkot, from about 165 to 130 BCE, and issued more coins than any other Indo-Greek king, in Greek and in Prakrit. Greek writers say he went further into India than Alexander. Indian Buddhists remembered him as Milinda, the king who questions the monk Nagasena in the Milindapanha.",
+ "story": [
+  {
+   "heading": "A king of the Greek frontier",
+   "when": "before c. 165 BCE",
+   "text": [
+    "Little is known of where he came from. His coins do not claim descent from the family of [[person:demetrius-i|Demetrius I]], the Bactrian king who first led the Greeks across the mountains. The Milindapanha says he was born in a village called Kalasi in Alasanda, usually taken to be one of the Alexandrias of Afghanistan. How he came to power is unknown; when his coins begin he already held the Kabul valley, Gandhara and the Punjab."
+   ]
+  },
+  {
+   "heading": "Sagala and the campaigns east",
+   "when": "c. 165–150 BCE",
+   "text": [
+    "The Milindapanha describes his capital Sagala as a rich city of parks, tanks, strong walls, wide streets and busy shops. This is a literary picture; little has been excavated there.",
+    "Strabo, quoting the earlier historian [[person:apollodorus-of-artemita|Apollodorus of Artemita]], says Menander conquered more peoples than Alexander, if he really crossed the Hypanis (the Beas) to the east. Indian texts of the period speak of Yavana raids on Saketa, Madhyamika, Mathura and even Pataliputra. Many historians link some of these raids with Menander; others credit Demetrius or other kings. It is not known whether he held land in the Ganga plain for long. Read [[event:menander-of-sagala|the story of Menander of Sagala]]."
+   ]
+  },
+  {
+   "heading": "Coins in two languages",
+   "when": "c. 165–130 BCE",
+   "text": [
+    "His coins are found in large numbers across the northwest. Many show his portrait with a diadem or a crested helmet and, on the other side, the goddess Athena throwing a thunderbolt. The Greek legend 'of King Menander the Saviour' is repeated in Prakrit in Kharoshthi script: 'Maharajasa tratarasa Menamdrasa'. Some bronze coins show a wheel, read by some as the Buddhist wheel of dharma and by others as a royal sign. In the 1st century CE a Greek guide to Indian Ocean trade, the Periplus, says his old silver drachmas were still in use at Barygaza (Bharuch)."
+   ]
+  },
+  {
+   "heading": "King Milinda",
+   "when": "remembered later",
+   "text": [
+    "In the Milindapanha the king questions the monk [[person:nagasena|Nagasena]]. Asked his name, Nagasena says it is only a name with no lasting self behind it, and compares a person to a chariot, which is only a name for pole, axle, wheels and frame together. The text ends with Milinda handing his kingdom to his son and becoming a monk, but no other source supports this.",
+    "Plutarch, writing more than two centuries later, says that when Menander died in camp, the cities of his kingdom quarrelled over his ashes and agreed to share them and build monuments over them, much as the Buddha's relics were divided. Coins after him name Queen [[person:agathokleia|Agathokleia]] ruling with or for a young king, Strato I. She is often thought to be his widow, but this is not proven."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is the only Indo-Greek king remembered in an Indian text. The Milindapanha, kept in Pali in Sri Lanka and Southeast Asia, made a Greek king a familiar figure in Buddhist teaching.",
+  "His bilingual coins show a Greek ruler speaking to Indian subjects in their own language and script."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His many coins, and Greek and Roman writers: Strabo quoting Apollodorus, the summaries of Pompeius Trogus, Plutarch and the Periplus."
+  },
+  {
+   "label": "tradition",
+   "text": "The Milindapanha, a Buddhist dialogue composed later in north India and kept in Pali and in an early Chinese version."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates, how far east he went, and whether he became a Buddhist."
+  }
+ ],
+ "related": [
+  "demetrius-i",
+  "nagasena",
+  "agathokleia"
+ ],
+ "sources": [
+  {
+   "title": "The Questions of King Milinda, part 1, trans. T. W. Rhys Davids (Sacred Books of the East, vol. 35)",
+   "url": "https://www.sacred-texts.com/bud/sbe35/index.htm",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Narain, The Indo-Greeks (Oxford, 1957)",
+   "url": "https://search.worldcat.org/search?q=The+Indo-Greeks+Narain",
+   "unverified": true
+  },
+  {
+   "title": "Menander I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Menander_I",
+   "unverified": true
+  }
+ ]
+}

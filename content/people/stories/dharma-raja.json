@@ -1,0 +1,85 @@
+{
+ "id": "dharma-raja",
+ "name": "Dharma Raja",
+ "names": {
+  "hi": "धर्म राजा",
+  "kn": "ಧರ್ಮ ರಾಜ",
+  "ta": "தர்ம ராஜா",
+  "te": "ధర్మ రాజా",
+  "ml": "ധർമരാജ"
+ },
+ "tagline": "King of Travancore for forty years, who held the northern lines against Mysore and took in refugees from Malabar",
+ "life": "1724–1798",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "trivandrum",
+  "alappuzha"
+ ],
+ "summary": "Karthika Thirunal Rama Varma, remembered as Dharma Raja, followed his uncle Marthanda Varma as king of Travancore in 1758 and ruled until his death in 1798. He kept his uncle's commander De Lannoy, fortified the northern border and gave shelter to families fleeing the wars of Mysore in Malabar. When Tipu Sultan broke through his lines in 1790, the British alliance saved the kingdom. He was also a patron and writer of Kathakali plays.",
+ "story": [
+  {
+   "heading": "The heir of Marthanda Varma",
+   "when": "1724–1758",
+   "text": [
+    "He was born in 1724, the son of the senior Rani of Attingal. In [[dynasty:travancore|the house of Travancore]] the crown passed to a king's sister's son, so he was the heir of his uncle [[person:marthanda-varma|Marthanda Varma]]. He grew up during the wars in which his uncle broke the nobles and built the state, and became king when Marthanda Varma died in 1758."
+   ]
+  },
+  {
+   "heading": "Wars on the northern border",
+   "when": "1758–1792",
+   "text": [
+    "With his ministers and [[person:eustachius-de-lannoy|De Lannoy]], who had trained the army since the battle of Colachel, he helped the raja of Cochin against the Zamorin of Calicut in the early 1760s. They built a long line of walls and forts across the north of the kingdom, the Nedumkotta or Travancore lines, against the rising power of Mysore. When [[person:hyder-ali|Hyder Ali]] demanded money and elephants in 1766, he refused.",
+    "In the late 1780s Tipu Sultan's campaigns in Malabar drove many families south. Local histories say that princes, priests and ordinary people, Hindu and Christian, found refuge in Travancore. In December 1789 Tipu attacked the northern lines and was beaten back. In 1790 he broke through and devastated the north, but floods and a British attack on Mysore forced him to withdraw. The war that followed ended with Tipu losing half his kingdom; see [[event:fall-of-srirangapatna|the fall of Srirangapatna]]."
+   ]
+  },
+  {
+   "heading": "Minister, capital and stage",
+   "when": "1789–1798",
+   "text": [
+    "His dewan in these years, Raja Kesavadas, strengthened the defences and is remembered for building up the port of Alappuzha and the markets and roads of Thiruvananthapuram, which became the capital in place of Padmanabhapuram. In 1795 the king signed a treaty that tied Travancore more closely to the East India Company.",
+    "Tradition credits him with seven plays for Kathakali, the dance-drama of Kerala, among them Narakasuravadham and Kalyanasougandhikam, and with shaping how the form was taught. He died on 17 February 1798."
+   ]
+  }
+ ],
+ "legacy": [
+  "His people called him Dharma Raja, the just king, for keeping to the law books and for sheltering refugees. His alliance with the Company kept Travancore alive, but at the price of the British Resident and tribute that his successors had to bear."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Palm-leaf records of the state and the temple, the treaties with the East India Company and British accounts of the war with Tipu, gathered in the state manuals of the 1870s to 1900s."
+  },
+  {
+   "label": "tradition",
+   "text": "The reasons for his name, and the authorship of the Kathakali plays, come from family and court tradition."
+  },
+  {
+   "label": "debated",
+   "text": "Why the refugees fled Malabar. Kerala histories stress Tipu's forced conversions; other historians stress war, taxes and the flight of the landed chiefs. All agree that many came to Travancore."
+  }
+ ],
+ "related": [
+  "marthanda-varma",
+  "eustachius-de-lannoy",
+  "tipu-sultan"
+ ],
+ "sources": [
+  {
+   "title": "Dharma Raja (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dharma_Raja",
+   "unverified": true
+  },
+  {
+   "title": "P. Shungoonny Menon, A History of Travancore from the Earliest Times (Higginbotham, 1878)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Travancore+from+the+Earliest+Times+Menon",
+   "unverified": true
+  },
+  {
+   "title": "Manu S. Pillai, The Ivory Throne: Chronicles of the House of Travancore (HarperCollins India, 2015)",
+   "url": "https://openlibrary.org/search?q=The+Ivory+Throne+Chronicles+of+the+House+of+Travancore",
+   "unverified": true
+  }
+ ]
+}

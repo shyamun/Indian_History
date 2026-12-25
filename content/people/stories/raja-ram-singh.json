@@ -1,0 +1,93 @@
+{
+ "id": "raja-ram-singh",
+ "name": "Raja Ram Singh",
+ "names": {
+  "hi": "राजा राम सिंह",
+  "kn": "ರಾಜಾ ರಾಮ್ ಸಿಂಗ್",
+  "ta": "ராஜா ராம் சிங்",
+  "te": "రాజా రామ్ సింగ్",
+  "ml": "രാജാ റാം സിംഗ്"
+ },
+ "tagline": "Kachhwaha raja of Amber who guarded Shivaji at Agra and led the Mughal army defeated at Saraighat",
+ "life": "c. 1629–1688",
+ "regions": [
+  "west",
+  "northeast",
+  "ganga"
+ ],
+ "places": [
+  "agra",
+  "guwahati",
+  "delhi"
+ ],
+ "summary": "Ram Singh, son of the Mughal general Mirza Raja Jai Singh, was the Kachhwaha ruler of Amber from 1667 to 1688 and a senior noble of the emperor Aurangzeb. In 1666 he was responsible for guarding Shivaji at Agra when Shivaji escaped. He then led the long Mughal campaign in Assam, which ended in defeat by the Ahoms at Saraighat in 1671. Sikh tradition remembers his friendship with Guru Tegh Bahadur, who travelled with his army to Assam.",
+ "story": [
+  {
+   "heading": "A prince at the Mughal court",
+   "when": "to 1666",
+   "text": [
+    "Ram Singh grew up as the heir of Amber, near today's Jaipur, while his father Jai Singh served the Mughals as one of their greatest generals. As a prince he lived much at court. Sikh accounts say that the child Guru Har Krishan stayed at his house in Delhi in 1664 and died there of smallpox; Gurdwara Bangla Sahib marks the place. They also say that in 1665 he helped to secure the release of [[person:guru-tegh-bahadur|Guru Tegh Bahadur]], who had been arrested and brought to Delhi."
+   ]
+  },
+  {
+   "heading": "Shivaji at Agra",
+   "when": "1666",
+   "text": [
+    "In 1665 Jai Singh forced [[person:shivaji|Shivaji]] to make peace and persuaded him to visit [[person:aurangzeb|Aurangzeb]]. At Agra in May 1666 Shivaji felt slighted at court and was placed under guard. Ram Singh, whose father had promised Shivaji his safety, was made responsible for him. In August Shivaji escaped. Ram Singh was suspected of helping him, was kept away from court for a time and lost rank. Letters sent from Agra to the Amber court in these months describe the visit."
+   ]
+  },
+  {
+   "heading": "The Assam campaign",
+   "when": "1667–1676",
+   "text": [
+    "Jai Singh died in 1667 and Ram Singh became raja. At the end of that year Aurangzeb ordered him to recover Guwahati from the Ahoms. It is often said that this distant posting was a punishment for Shivaji's escape; historians are not sure. Sikh tradition says Guru Tegh Bahadur went with him. He reached the Assam frontier at Rangamati early in 1669.",
+    "In August 1669 his cavalry defeated an Ahom force in the open at Alaboi, but the Ahoms then stayed behind their ramparts. For more than a year there were skirmishes and letters, and the Ahom chronicles say he tried to turn the Ahom king against his commander, [[person:lachit-borphukan|Lachit Borphukan]]. In March 1671 his fleet was destroyed at [[event:battle-of-saraighat|Saraighat]]. He fell back towards the old frontier and stayed in the east for some years, until he was allowed to return in 1676."
+   ]
+  },
+  {
+   "heading": "The northwest",
+   "when": "1676–1688",
+   "text": [
+    "He was later sent to the northwest frontier, where the Mughals were fighting Afghan tribes. He died there, at Kohat, in 1688, and his grandson Bishan Singh succeeded him at Amber."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered less for his own victories than for two failures that mattered: Shivaji's escape from Agra and the Mughal defeat at Saraighat, which kept Assam independent."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories of Aurangzeb's reign, letters from Agra preserved in the Amber court's papers, and the Ahom buranjis, which give the Assam war from the other side."
+  },
+  {
+   "label": "tradition",
+   "text": "Sikh accounts of his links with Guru Har Krishan and Guru Tegh Bahadur, and an Assamese saying in which, going home, he praised the Ahom soldiers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Assam command was a punishment for Shivaji's escape, and how far he was to blame for it."
+  }
+ ],
+ "related": [
+  "shivaji",
+  "lachit-borphukan",
+  "guru-tegh-bahadur"
+ ],
+ "sources": [
+  {
+   "title": "Raja Ram Singh (The Sikh Encyclopedia)",
+   "url": "https://www.thesikhencyclopedia.com/ram-singh-raja"
+  },
+  {
+   "title": "Jadunath Sarkar, History of Aurangzib (1912–1924)",
+   "url": "https://openlibrary.org/search?q=History+of+Aurangzib+Sarkar",
+   "unverified": true
+  },
+  {
+   "title": "Ram Singh I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ram_Singh_I",
+   "unverified": true
+  }
+ ]
+}

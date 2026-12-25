@@ -1,0 +1,83 @@
+{
+ "id": "gyanendra-shah",
+ "name": "Gyanendra Shah",
+ "names": {
+  "hi": "ज्ञानेंद्र शाह",
+  "kn": "ಜ್ಞಾನೇಂದ್ರ ಶಾ",
+  "ta": "ஞானேந்திரா ஷா",
+  "te": "జ్ఞానేంద్ర షా",
+  "ml": "ജ്ഞാനേന്ദ്ര ഷാ"
+ },
+ "tagline": "Last king of Nepal, who came to the throne after the palace massacre of 2001 and lost it when Nepal became a republic in 2008",
+ "life": "born 1947",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "kathmandu",
+  "delhi"
+ ],
+ "summary": "Gyanendra Shah was twice king of Nepal: for a few weeks as a small boy in 1950–51, and from 2001, after his brother King Birendra and most of the royal family were shot dead in the palace. In 2005 he took full power to fight the Maoist rebels, which drove the parties and the Maoists together in talks held in New Delhi. A mass movement forced him to give way in 2006, and in 2008 Nepal abolished the monarchy. He stayed on in Nepal as a private citizen, and royalists still rally in his name.",
+ "story": [
+  {
+   "heading": "A boy king",
+   "when": "1947–2001",
+   "text": [
+    "He was born in Kathmandu on 7 July 1947, the second son of the future King Mahendra. In November 1950 his grandfather, [[person:king-tribhuvan|King Tribhuvan]], escaped Rana rule by taking refuge in the Indian embassy and flying to Delhi with most of the family. Three-year-old Gyanendra was left behind, and the Rana government put him on the throne, but India and most other countries did not recognise him. Tribhuvan returned in 1951, after a settlement made in Delhi, and the boy's reign ended. Under his father and his brother, the kings of the [[dynasty:kings-of-nepal|Shah dynasty]], he grew up as a prince and ran business and conservation work."
+   ]
+  },
+  {
+   "heading": "King again",
+   "when": "2001–2006",
+   "text": [
+    "On 1 June 2001 [[person:king-birendra|King Birendra]], Queen Aishwarya and several others were shot dead in Narayanhiti Palace. An official inquiry found that Crown Prince Dipendra had fired the shots and then shot himself. Gyanendra, who was away from the capital that night, became king. Many Nepalis did not accept the official account.",
+    "The war with the Maoists grew bloodier. In October 2002 he dismissed the elected prime minister and began appointing prime ministers himself, and on 1 February 2005 he took full power, cut telephone lines and detained party leaders and journalists. India, which had long backed a constitutional king alongside multiparty democracy, moved away from him. In November 2005 the seven main parties and the Maoists of [[person:pushpa-kamal-dahal|Prachanda]] agreed a 12-point understanding in New Delhi. In April 2006 nineteen days of strikes and protests filled the streets, and on the night of 24 April he restored the parliament he had dissolved."
+   ]
+  },
+  {
+   "heading": "Citizen Gyanendra",
+   "when": "2008–2026",
+   "text": [
+    "On 28 May 2008 the new Constituent Assembly voted to abolish the monarchy. On 11 June he left Narayanhiti, which became a museum. Read [[event:nepal-becomes-a-republic|how Nepal became a republic]].",
+    "He stayed in Nepal and kept a public presence. In March 2025 a rally of his supporters in Kathmandu calling for the return of the monarchy turned violent, and two people were killed. In February 2026, after the [[event:nepal-uprising-2025|uprising of 2025]], he urged in a video message that the coming election be put off; it went ahead in March. In April 2026, in a New Year message, he welcomed the rise of younger leaders but called the republic only a superficial change."
+   ]
+  }
+ ],
+ "legacy": [
+  "His seizure of power in 2005 united the parties and the Maoists against the crown, and so ended about 240 years of Shah rule and the world's only Hindu kingdom."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The official inquiry into the palace massacre, the texts of the 12-point understanding and the Assembly's resolution of 2008, his own royal proclamations and video messages, and Nepali and international newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "What really happened in the palace on 1 June 2001, and how far India's change of position decided his fall."
+  }
+ ],
+ "related": [
+  "king-birendra",
+  "girija-prasad-koirala",
+  "pushpa-kamal-dahal"
+ ],
+ "sources": [
+  {
+   "title": "Gyanendra of Nepal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gyanendra_of_Nepal",
+   "unverified": true
+  },
+  {
+   "title": "Al Jazeera, Nepal election: Is the monarchy still a force, two decades after ouster? (4 March 2026)",
+   "url": "https://www.aljazeera.com/features/2026/3/4/nepal-election-is-the-monarchy-still-a-force-two-decades-after-ouster"
+  },
+  {
+   "title": "Kathmandu Post, Ex-king says March polls won't solve nation's crisis (19 February 2026)",
+   "url": "https://kathmandupost.com/politics/2026/02/19/ex-king-says-march-polls-won-t-solve-nation-s-crisis"
+  },
+  {
+   "title": "Ratopati, Gyanendra Shah's intriguing political pivot (14 April 2026)",
+   "url": "https://english.ratopati.com/story/59006"
+  }
+ ]
+}

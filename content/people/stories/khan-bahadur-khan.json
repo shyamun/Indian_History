@@ -1,0 +1,78 @@
+{
+ "id": "khan-bahadur-khan",
+ "name": "Khan Bahadur Khan",
+ "names": {
+  "hi": "ख़ान बहादुर ख़ान",
+  "kn": "ಖಾನ್ ಬಹಾದ್ದೂರ್ ಖಾನ್",
+  "ta": "கான் பகதூர் கான்",
+  "te": "ఖాన్ బహదూర్ ఖాన్",
+  "ml": "ഖാൻ ബഹാദൂർ ഖാൻ"
+ },
+ "tagline": "Grandson of the Rohilla chief Hafiz Rahmat Khan who ruled Rohilkhand from Bareilly in the emperor's name in 1857–58 and was hanged there in 1860",
+ "life": "1781–1860",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "bareilly"
+ ],
+ "summary": "Khan Bahadur Khan was a grandson of Hafiz Rahmat Khan, the Rohilla chief whose state the British and the Nawab of Awadh had destroyed in 1774. He served the Company as a judicial officer and retired on a pension. When the sepoys at Bareilly rose in May 1857, the old man took charge of Rohilkhand as governor for the Mughal emperor and ran it for almost a year. After the British retook Bareilly he fled to Nepal, was handed over, and was hanged at Bareilly in 1860.",
+ "story": [
+  {
+   "heading": "A Rohilla in Company service",
+   "when": "1781–1857",
+   "text": [
+    "He was born in 1781 into the family of the Rohilla Afghan chiefs who had ruled Rohilkhand, the land around Bareilly, in the eighteenth century. His grandfather Hafiz Rahmat Khan was killed in 1774, when a Company army fighting for the Nawab of Awadh conquered the region. Khan Bahadur Khan later served the Company itself as a judicial officer in Bareilly and retired with a pension. Many Rohillas still looked to his family with respect."
+   ]
+  },
+  {
+   "heading": "Governor of Rohilkhand",
+   "when": "1857–1858",
+   "text": [
+    "On 31 May 1857 the regiments at Bareilly rose, and British officers and officials fled or were killed. The soldiers chose Khan Bahadur Khan as their leader. He declared himself governor of Rohilkhand in the name of [[person:bahadur-shah-zafar|Bahadur Shah Zafar]], whom the [[event:revolt-of-1857|revolt]] had made its leader at Delhi, and issued orders and coins in the emperor's name. The soldiers' commander, [[person:bakht-khan|Bakht Khan]], marched the brigade to Delhi.",
+    "Khan Bahadur Khan set up a government with a council, and records show he made a Hindu official, Sobha Ram, his diwan, or chief minister of revenue. Reports say he banned cow slaughter at festival times to keep peace between Hindus and Muslims. He collected revenue, raised troops and sent them against British forces in the region. For about eleven months Bareilly was one of the main centres of the revolt, and many rebels from Awadh and Delhi fell back on it."
+   ]
+  },
+  {
+   "heading": "Fall and death",
+   "when": "1858–1860",
+   "text": [
+    "In May 1858 the British commander Sir Colin Campbell defeated the rebels outside Bareilly and entered the city. Khan Bahadur Khan escaped to the forests of the Terai and into Nepal, where [[person:begum-hazrat-mahal|Begum Hazrat Mahal]] and other leaders had also gone. The government of Nepal, which was helping the British, handed him over. He was tried and hanged at Bareilly on 24 March 1860, aged about 78."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Bareilly, where his grave stands, as the leader who ruled Rohilkhand for the emperor during the revolt."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British reports and the record of his trial, his own proclamations and orders as governor, and the coins issued in Bareilly in 1857–58."
+  },
+  {
+   "label": "debated",
+   "text": "Accounts differ on details such as the exact place of his hanging in Bareilly and how far he controlled the soldiers who had chosen him."
+  }
+ ],
+ "related": [
+  "bakht-khan",
+  "bahadur-shah-zafar",
+  "begum-hazrat-mahal"
+ ],
+ "sources": [
+  {
+   "title": "Surendra Nath Sen, Eighteen Fifty-Seven (Publications Division, Government of India, 1957)",
+   "url": "https://openlibrary.org/search?q=Eighteen+Fifty-Seven+Sen",
+   "unverified": true
+  },
+  {
+   "title": "Bareilly and Rohilkhand during the Revolt (GKToday)",
+   "url": "https://www.gktoday.in/bareilly-and-rohilkhand-during-the-revolt/"
+  },
+  {
+   "title": "Khan Bahadur Khan Rohilla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khan_Bahadur_Khan_Rohilla",
+   "unverified": true
+  }
+ ]
+}

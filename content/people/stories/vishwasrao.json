@@ -1,0 +1,79 @@
+{
+ "id": "vishwasrao",
+ "name": "Vishwasrao",
+ "names": {
+  "hi": "विश्वासराव",
+  "kn": "ವಿಶ್ವಾಸರಾವ್",
+  "ta": "விஸ்வாசராவ்",
+  "te": "విశ్వాసరావు",
+  "ml": "വിശ്വാസറാവു"
+ },
+ "tagline": "Eldest son and heir of the Peshwa Balaji Bajirao, the nominal commander of the Maratha army, killed at Panipat at eighteen",
+ "life": "c. 1742–1761",
+ "regions": [
+  "deccan",
+  "ganga"
+ ],
+ "places": [
+  "pune",
+  "panipat"
+ ],
+ "summary": "Vishwasrao was the eldest son of the Peshwa Balaji Bajirao (Nanasaheb) and the heir to the most powerful office in [[dynasty:marathas|the Maratha state]]. In 1760, at about seventeen, he went north as the formal head of the great army led by his father's cousin Sadashivrao Bhau. He was killed in the afternoon of 14 January 1761 at Panipat, and his death helped to break the Maratha line. In Maharashtra his loss, with Bhau's, became the symbol of the disaster.",
+ "story": [
+  {
+   "heading": "The Peshwa's heir",
+   "when": "1742–1760",
+   "text": [
+    "He was born in about 1742, the eldest son of [[person:balaji-baji-rao|Balaji Bajirao]]; some accounts give 27 July 1742 and place his birth at Supe near Pune. As heir he was trained in administration and war from boyhood. According to Maratha accounts he first saw fighting in the campaigns against the Nizam in the late 1750s.",
+    "In 1760 the Peshwa decided to send a large army north against the Afghan ruler Ahmad Shah Durrani. The real commander was [[person:sadashivrao-bhau|Sadashivrao Bhau]], who had just beaten the Nizam at Udgir. Vishwasrao, about seventeen, went with him as the nominal commander and the Peshwa's representative."
+   ]
+  },
+  {
+   "heading": "Panipat",
+   "when": "1760–1761",
+   "text": [
+    "The army took Delhi in August 1760 and stormed Kunjpura in October, but then found itself cut off at Panipat. For two months the camp starved. Some writers of the time said the Marathas meant to place Vishwasrao on the throne of Delhi; historians treat this as a rumour, and there is no firm evidence that it was the plan.",
+    "Early on 14 January 1761 the Marathas attacked. In the centre Bhau and Vishwasrao led the household cavalry against the Afghan centre and drove it back. In the early afternoon Vishwasrao was struck by a bullet and killed. The English historian H. G. Keene, writing in 1887, said he was wounded between two and three o'clock, fell from his horse, was placed on an elephant, and was soon slain. As the news spread, the Maratha line broke. Read [[event:third-battle-of-panipat|the story of the battle]].",
+    "Keene adds that his body and Bhau's were given Hindu cremation at the request of [[person:shuja-ud-daula|Shuja-ud-daula]], the Nawab of Awadh, who had fought on the Afghan side. A well-known story says the news reached the Peshwa in code: two pearls dissolved, gold coins lost and silver and copper beyond counting. The words may be a later retelling. The Peshwa died a few months later."
+   ]
+  }
+ ],
+ "legacy": [
+  "Marathi ballads, novels and films remember him as the young prince who died at the front, and the loss of the Peshwa's heir became the shorthand for everything that was lost at Panipat."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Kashiraj Pandit's Persian account of the battle, translated into English in 1791, letters from the Maratha camp kept in the Peshwa's archives, and Persian and Afghan histories."
+  },
+  {
+   "label": "tradition",
+   "text": "Marathi chronicles (bakhars) and ballads, and the coded message of the pearls."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Marathas really planned to make him emperor, and how far his death, rather than hunger and the Afghan reserves, decided the battle."
+  }
+ ],
+ "related": [
+  "balaji-baji-rao",
+  "sadashivrao-bhau",
+  "ahmad-shah-durrani"
+ ],
+ "sources": [
+  {
+   "title": "H. G. Keene, The Fall of the Moghul Empire of Hindustan (1887), Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/1470/pg1470.html"
+  },
+  {
+   "title": "T. S. Shejwalkar, Panipat 1761 (Deccan College, Poona, 1946)",
+   "url": "https://openlibrary.org/search?q=Panipat+1761+Shejwalkar",
+   "unverified": true
+  },
+  {
+   "title": "Vishwasrao (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vishwasrao",
+   "unverified": true
+  }
+ ]
+}

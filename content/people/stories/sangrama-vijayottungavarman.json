@@ -1,0 +1,78 @@
+{
+ "id": "sangrama-vijayottungavarman",
+ "name": "Sangrama Vijayottungavarman",
+ "names": {
+  "hi": "संग्राम विजयोत्तुंगवर्मन",
+  "kn": "ಸಂಗ್ರಾಮ ವಿಜಯೋತ್ತುಂಗವರ್ಮ",
+  "ta": "சங்கிராம விஜயோத்துங்கவர்மன்",
+  "te": "సంగ్రామ విజయోత్తుంగవర్మ",
+  "ml": "സംഗ്രാമ വിജയോത്തുംഗവർമൻ"
+ },
+ "tagline": "King of Srivijaya and Kadaram, captured in the Chola raid across the Bay of Bengal around 1025",
+ "life": "active c. 1025",
+ "regions": [
+  "seasia"
+ ],
+ "places": [
+  "phy_bay",
+  "nagapattinam"
+ ],
+ "summary": "Sangrama Vijayottungavarman was the king of Srivijaya and Kadaram, the trading kingdom that controlled the straits between the Indian Ocean and the South China Sea, around 1025. He is known almost only from the inscriptions of his enemy, the Chola king Rajendra I. They say that Chola forces captured him with the elephants of his army and took his treasure and the jewelled gate of his city. What happened to him afterwards is not recorded.",
+ "story": [
+  {
+   "heading": "A king of the straits",
+   "when": "early 1000s",
+   "text": [
+    "Srivijaya, based at Palembang in southern Sumatra, had controlled the sea lanes to China since about the seventh century. Kadaram, usually identified with Kedah on the Malay peninsula, was one of its main ports. Its kings were Buddhists. For a long time they were on good terms with the Cholas: copper plates now kept in Leiden record that an earlier king of Srivijaya and Kadaram built a Buddhist monastery at Nagapattinam on the Chola coast, and that the Chola kings gave a village to support it.",
+    "One of the earlier kings named in those plates, Maravijayottungavarman, had a very similar name. Many historians therefore think Sangrama Vijayottungavarman belonged to the same royal line, but no record states how he was related to him, or when his reign began."
+   ]
+  },
+  {
+   "heading": "Captured by the Cholas",
+   "when": "c. 1025",
+   "text": [
+    "Around 1025 [[person:rajendra-i|Rajendra I]] sent a fleet across the Bay of Bengal. His meykirti, the list of deeds that opens his inscriptions, says that his forces caught Sangrama Vijayottungavarman, the king of Kadaram, together with the elephants of his army. They took the great heap of treasure the king had gathered, and the Vidyadhara-torana, the jewelled 'war gate' of his capital. The list then names ports in Sumatra, the Malay peninsula and the Nicobar Islands. Read [[event:chola-raid-on-srivijaya|the story of the raid]].",
+    "The raid was not a conquest. No Chola governor is known in Srivijaya, and its kings went on ruling and sending missions to China. Whether this king was taken to India, set free, or went back to his throne, the sources do not say."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the king whose capture stood at the centre of the most famous overseas expedition by any Indian kingdom before modern times."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Rajendra I's Tamil meykirti, carved in his inscriptions from about 1025, which gives his name and says he was captured. It is the account of the victor, written to praise Rajendra."
+  },
+  {
+   "label": "evidence",
+   "text": "The Leiden copper plates, which name earlier kings of Srivijaya and Kadaram and show the friendly ties before the raid."
+  },
+  {
+   "label": "debated",
+   "text": "How he was related to the earlier kings, and what became of him after the raid. The record is very thin: almost nothing is known of him beyond one passage in his enemy's inscriptions."
+  }
+ ],
+ "related": [
+  "rajendra-i",
+  "rajaraja-i",
+  "virarajendra"
+ ],
+ "sources": [
+  {
+   "title": "Hermann Kulke, K. Kesavapany and Vijay Sakhuja (editors), Nagapattinam to Suvarnadwipa: Reflections on the Chola Naval Expeditions to Southeast Asia (ISEAS, 2009)",
+   "url": "https://openlibrary.org/search?q=Nagapattinam+to+Suvarnadwipa",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras, 1935; second edition 1955)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Srivijaya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Srivijaya",
+   "unverified": true
+  }
+ ]
+}

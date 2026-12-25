@@ -1,0 +1,87 @@
+{
+ "id": "ashraf-ghani",
+ "name": "Ashraf Ghani",
+ "names": {
+  "hi": "अशरफ़ ग़नी",
+  "kn": "ಅಶ್ರಫ್ ಘನಿ",
+  "ta": "அஷ்ரஃப் கனி",
+  "te": "అష్రఫ్ ఘనీ",
+  "ml": "അഷ്റഫ് ഘനി"
+ },
+ "tagline": "Scholar of failed states who became president of Afghanistan in 2014, drew close to India, and fled Kabul as the Taliban entered it in 2021",
+ "life": "born 1949",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "kabul",
+  "amritsar",
+  "delhi"
+ ],
+ "summary": "Ashraf Ghani spent most of his working life abroad as an anthropologist and World Bank official, came home after 2001 to rebuild Afghanistan's finances, and was elected president in 2014. He opened his term by courting Pakistan, then turned to India, whose dam, parliament building and trade routes became symbols of the friendship. On 15 August 2021, as the Taliban reached Kabul, he flew out of the country; he said he left to prevent bloodshed.",
+ "story": [
+  {
+   "heading": "The professor",
+   "when": "1949–2014",
+   "text": [
+    "He was born in 1949 in Logar province, south of Kabul, into a Pashtun family. He studied at the American University of Beirut and took a doctorate in anthropology at Columbia University in New York, taught in America and from 1991 worked at the World Bank. For much of the Soviet war and the civil war that followed he lived abroad.",
+    "After the Taliban were driven out in 2001 he came home, served as finance minister under Hamid Karzai from 2002 to 2004, introducing a new currency, and then ran Kabul University. With Clare Lockhart he wrote Fixing Failed States (2008), a book on how broken countries can be rebuilt. He ran for president in 2009 and did badly; in 2014 he reached a run-off against Abdullah Abdullah. Both sides alleged fraud, and the United States brokered a deal by which Ghani became president in September 2014 and Abdullah took a new post of chief executive."
+   ]
+  },
+  {
+   "heading": "Looking east, then to India",
+   "when": "2014–2019",
+   "text": [
+    "Ghani first hoped that Pakistan would push the Taliban to make peace, and he went to Islamabad and Beijing before Delhi. When bombings in Kabul went on, he turned towards India, which he visited in April 2015. In December 2015 [[person:narendra-modi|Narendra Modi]] came to Kabul to open the new parliament building that India had built, and in June 2016 the two leaders opened a dam near Herat that was renamed the Afghan-India Friendship Dam.",
+    "At the Heart of Asia conference in Amritsar on 4 December 2016 Ghani said, beside Modi, that some countries still gave terrorists sanctuary, quoted a Taliban figure saying they would not last a month without their bases in Pakistan, and told Pakistan that the 500 million dollars it had pledged for Afghanistan could be spent containing extremism instead. India's help, he said, came with no strings attached. In 2017 an air cargo corridor began to carry Afghan fruit to India, avoiding the land route through Pakistan."
+   ]
+  },
+  {
+   "heading": "The fall",
+   "when": "2019–2021",
+   "text": [
+    "He won a second election, held in 2019 and again disputed; the result was declared in February 2020. That same month the United States signed a deal with the Taliban in Doha without his government at the table, and he was pressed to free five thousand Taliban prisoners. As American troops left in 2021 his army collapsed, and on the afternoon of 15 August he flew out of Kabul. Read [[event:taliban-return-2021|the story of the Taliban's return]].",
+    "He said he had left to prevent 'a flood of bloodshed' in the capital. On 18 August the United Arab Emirates said that it had taken him and his family in on humanitarian grounds. Russia's embassy claimed he had fled with cars and a helicopter full of cash; he denied it. Many Afghans, and some of his own former ministers, blamed his sudden departure for the speed of the collapse."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him India's aid to Afghanistan reached its height, and its projects outlasted his government.",
+  "His flight remains one of the most argued-over moments of the end of the republic."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His speeches and statements, the records of the elections of 2014 and 2019, reports of the American inspector general for Afghanistan, and newspapers."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his departure on 15 August 2021 saved Kabul from a battle, as he says, or sped the collapse, as his critics say."
+  }
+ ],
+ "related": [
+  "narendra-modi",
+  "hibatullah-akhundzada",
+  "mahbouba-seraj"
+ ],
+ "sources": [
+  {
+   "title": "Ghani, Modi lash out at Pakistan on terrorism at Heart of Asia moot in Amritsar (Dawn, 4 December 2016)",
+   "url": "https://www.dawn.com/news/1300452"
+  },
+  {
+   "title": "UAE says hosting Ashraf Ghani, his family 'on humanitarian grounds' (Dawn, 18 August 2021)",
+   "url": "https://www.dawn.com/news/1641387"
+  },
+  {
+   "title": "Ashraf Ghani and Clare Lockhart, Fixing Failed States (Oxford University Press, 2008)",
+   "url": "https://openlibrary.org/search?q=Fixing+Failed+States+Ghani",
+   "unverified": true
+  },
+  {
+   "title": "Carter Malkasian, The American War in Afghanistan: A History (Oxford University Press, 2021)",
+   "url": "https://openlibrary.org/search?q=The+American+War+in+Afghanistan+Malkasian",
+   "unverified": true
+  }
+ ]
+}

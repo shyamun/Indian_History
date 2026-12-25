@@ -1,0 +1,82 @@
+{
+ "id": "shaukat-ali",
+ "name": "Shaukat Ali",
+ "names": {
+  "hi": "शौकत अली",
+  "kn": "ಶೌಕತ್ ಅಲಿ",
+  "ta": "ஷௌகத் அலி",
+  "te": "షౌకత్ అలీ",
+  "ml": "ഷൗക്കത്ത് അലി"
+ },
+ "tagline": "Elder of the 'Ali brothers', organiser of the Khilafat movement with Gandhi, who later joined the Muslim League",
+ "life": "1873–1938",
+ "regions": [
+  "ganga",
+  "west"
+ ],
+ "places": [
+  "aligarh",
+  "bombay",
+  "delhi"
+ ],
+ "summary": "Shaukat Ali and his younger brother Mohammad Ali, the 'Ali brothers', were the best-known Muslim leaders of the Khilafat movement of 1919–1922, which joined Gandhi's non-cooperation. A big, forceful man who had once captained the Aligarh cricket team, Shaukat Ali was its chief organiser and toured India with Gandhi. He was interned during the First World War and jailed again in 1921. In later years he broke with the Congress and joined the Muslim League.",
+ "story": [
+  {
+   "heading": "Aligarh and the war",
+   "when": "1873–1919",
+   "text": [
+    "He was born on 10 March 1873 in Rampur state. His mother, Abadi Bano Begum, known as Bi Amma, was herself later active in the Khilafat movement. He studied at the Muhammadan Anglo-Oriental College at Aligarh, where he captained the cricket team, and then served for about seventeen years in the government of the United Provinces.",
+    "Before and during the First World War he and his brother [[person:mohammad-ali-jauhar|Mohammad Ali]] took the side of the Ottoman Turks, whose sultan was also caliph, the head of the Muslim community for many Sunni Muslims. In 1915 the government interned both brothers for their pro-Turkish views, and they were not set free until the end of 1919."
+   ]
+  },
+  {
+   "heading": "Khilafat",
+   "when": "1919–1923",
+   "text": [
+    "After the war Britain and its allies broke up the Ottoman empire. Indian Muslims formed Khilafat committees to protest, and Shaukat Ali became their leading organiser. [[person:mahatma-gandhi|Gandhi]] joined the cause, and in 1920–21 he and the Ali brothers travelled together across India to launch non-cooperation. For a few years Hindus and Muslims marched and went to jail side by side.",
+    "In July 1921 a Khilafat conference at Karachi declared that it was forbidden for Muslims to serve in the British army. The brothers and others, among them [[person:saifuddin-kitchlew|Saifuddin Kitchlew]], were tried for sedition at Karachi and in November 1921 sentenced to two years in prison. When he came out in 1923, the movement had collapsed: Gandhi had called off non-cooperation, and in 1924 Turkey itself abolished the caliphate."
+   ]
+  },
+  {
+   "heading": "Parting ways",
+   "when": "1924–1938",
+   "text": [
+    "In the years of riots that followed, Shaukat Ali drifted away from the Congress. In 1928 he opposed the Nehru Report's plan for a constitution, which dropped separate electorates for Muslims. He attended the Round Table Conferences in London in 1930–31. After his brother died in London in January 1931 and was buried in Jerusalem, he helped organise a world Muslim conference there that year. He sat in the Central Legislative Assembly from 1934, and in 1936 joined the [[dynasty:muslim-league|Muslim League]] and became an ally of [[person:muhammad-ali-jinnah|Muhammad Ali Jinnah]]. He died in Delhi on 26 November 1938 and was buried near the Jama Masjid."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Ali brothers stood for the brief years when Hindu and Muslim politics moved together under Gandhi; Shaukat Ali's later path to the Muslim League showed how that unity came apart."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government records of his internment and trial, newspapers of the time, the speeches and letters of the Khilafat leaders, and Gandhi's writings."
+  },
+  {
+   "label": "debated",
+   "text": "Historians still argue over the Khilafat alliance: whether it built lasting Hindu–Muslim unity or brought religion into politics in a way that later deepened the divide."
+  }
+ ],
+ "related": [
+  "mohammad-ali-jauhar",
+  "mahatma-gandhi",
+  "muhammad-ali-jinnah"
+ ],
+ "sources": [
+  {
+   "title": "Shaukat Ali (politician) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shaukat_Ali_(politician)",
+   "unverified": true
+  },
+  {
+   "title": "The Spectator, 5 November 1921: the Ali brothers and Dr Kitchlew convicted of sedition at Karachi",
+   "url": "https://archive.spectator.co.uk/article/5th-november-1921/1/the-brothers-all-and-dr-kitchlew-the-three-leaders"
+  },
+  {
+   "title": "Gail Minault, The Khilafat Movement: Religious Symbolism and Political Mobilization in India (Columbia, 1982)",
+   "url": "https://openlibrary.org/search?q=Minault+Khilafat+Movement",
+   "unverified": true
+  }
+ ]
+}

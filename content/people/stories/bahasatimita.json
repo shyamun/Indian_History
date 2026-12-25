@@ -1,0 +1,72 @@
+{
+ "id": "bahasatimita",
+ "name": "Bahasatimita (Brihaspatimitra)",
+ "names": {
+  "hi": "बहसतिमित (बृहस्पतिमित्र)",
+  "kn": "ಬಹಸತಿಮಿತ (ಬೃಹಸ್ಪತಿಮಿತ್ರ)",
+  "ta": "பகசதிமித (பிருகஸ்பதிமித்திரர்)",
+  "te": "బహసతిమిత (బృహస్పతిమిత్ర)",
+  "ml": "ബഹസതിമിതൻ (ബൃഹസ്പതിമിത്രൻ)"
+ },
+ "tagline": "King of Magadha who, by Kharavela's inscription, was made to bow to the king of Kalinga",
+ "life": "c. 1st century BCE",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "pataliputra",
+  "kausambi"
+ ],
+ "summary": "Bahasatimita is the king of Magadha named in the twelfth year of Kharavela's Hathigumpha inscription, made to bow at the feet of the king of Kalinga. That one line is all that is certain about him. A king of the same name, in its Sanskrit form Brihaspatimitra, is known from coins and inscriptions in the region of Kausambi, and historians still argue whether they are the same man.",
+ "story": [
+  {
+   "heading": "In Kharavela's record",
+   "when": "Kharavela's 12th year",
+   "text": [
+    "The [[event:kharavela-hathigumpha|Hathigumpha inscription]] near Bhubaneswar tells the reign of [[person:kharavela|Kharavela]] of Kalinga year by year. In the twelfth year, it says, he struck terror into the kings of the north, made his elephants drink in the Ganga and made Bahasatimita, king of Magadha, bow at his feet. He then carried home a Jain image, the 'Kalinga Jina', that a Nanda king had once taken from Kalinga, with treasures from Anga and Magadha.",
+    "The inscription is a praise text, so this is Kharavela's side of the story. No record from Magadha survives to tell Bahasatimita's."
+   ]
+  },
+  {
+   "heading": "Who was he?",
+   "when": "modern scholarship",
+   "text": [
+    "Bahasatimita is the Prakrit form of Brihaspatimitra. Coins of a king Brihaspatimitra are known from the Kausambi region, and a cave inscription at Pabhosa, near Kausambi, was made by Ashadhasena, who calls himself the maternal uncle of King Bahasatimita, son of Gopali. Some scholars think this is the king of Kharavela's record; others doubt it.",
+    "Early scholars also suggested that Bahasatimita was another name for the Shunga founder [[person:pushyamitra-shunga|Pushyamitra]]. Most historians now reject this, because the coins of Brihaspatimitra belong with the local series of Kausambi. Since Kharavela's own date is uncertain, so is Bahasatimita's."
+   ]
+  }
+ ],
+ "legacy": [
+  "His single appearance in the Hathigumpha inscription is one of the clues historians use to date Kharavela."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One line of the Hathigumpha inscription. Coins of a Brihaspatimitra from the Kausambi region, and the Pabhosa cave inscription naming a King Bahasatimita, may or may not refer to the same king."
+  },
+  {
+   "label": "debated",
+   "text": "Who he was, where he really ruled and when. The record is very thin, and much depends on how damaged words are read."
+  }
+ ],
+ "related": [
+  "kharavela",
+  "pushyamitra-shunga",
+  "satakarni"
+ ],
+ "sources": [
+  {
+   "title": "Political History of Ancient India, page on the Pabhosa inscriptions (scan on jainqq.org)",
+   "url": "https://jainqq.org/pagetext/Political_History_Of_Ancient_India/032292/422"
+  },
+  {
+   "title": "Early History of Orissa, page on Brihaspatimitra (scan on jainqq.org)",
+   "url": "https://jainqq.org/pagetext/Early_History_of_Orissa/006922/297"
+  },
+  {
+   "title": "Hathigumpha inscription (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hathigumpha_inscription",
+   "unverified": true
+  }
+ ]
+}

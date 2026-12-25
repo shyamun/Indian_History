@@ -1,0 +1,84 @@
+{
+ "id": "lord-curzon",
+ "name": "Lord Curzon",
+ "names": {
+  "hi": "लॉर्ड कर्ज़न",
+  "kn": "ಲಾರ್ಡ್ ಕರ್ಜನ್",
+  "ta": "கர்சன் பிரபு",
+  "te": "లార్డ్ కర్జన్",
+  "ml": "കഴ്സൺ പ്രഭു"
+ },
+ "tagline": "Viceroy of India from 1899 to 1905, an energetic reformer and restorer of monuments whose partition of Bengal set off the swadeshi movement",
+ "life": "1859–1925",
+ "regions": [
+  "east",
+  "northeast",
+  "northwest"
+ ],
+ "places": [
+  "calcutta",
+  "dhaka",
+  "simla"
+ ],
+ "summary": "George Nathaniel Curzon came to India as viceroy at 39, sure that firm and efficient British rule was good for India. He reorganised the north-west frontier, restored ancient monuments such as the Taj Mahal, and tightened government control over Calcutta's corporation and India's universities. In 1905 his government divided Bengal, and the protest grew into the swadeshi movement. He left India that year after losing a quarrel with his army commander, and the partition was reversed six years later.",
+ "story": [
+  {
+   "heading": "The young viceroy",
+   "when": "1859–1899",
+   "text": [
+    "He was born on 11 January 1859 at Kedleston in Derbyshire and studied at Eton and Oxford. He entered Parliament as a Conservative in 1886, travelled widely in Asia, wrote books on Persia and on Russia in Central Asia, and served as under-secretary of state for India in 1891–92. In January 1899 he took office in Calcutta as viceroy, one of the youngest ever."
+   ]
+  },
+  {
+   "heading": "Efficiency",
+   "when": "1899–1904",
+   "text": [
+    "A severe famine struck western and central India in 1899–1900, and his government ran relief works; whether that relief was enough is still argued. In 1901 he made a new North-West Frontier Province out of the frontier districts of Punjab. In 1903 he held a great durbar at Delhi for the coronation of King Edward VII, and sent a military mission under Francis Younghusband into Tibet, which reached Lhasa in 1904.",
+    "He cared deeply about India's old buildings. The Ancient Monuments Preservation Act of 1904 gave the state power to protect them, the Archaeological Survey was revived under John Marshall, and he ordered a large restoration of the [[event:taj-mahal|Taj Mahal]]. But his Calcutta Corporation Act of 1899, which cut the number of elected members, and his Universities Act of 1904, which increased government control, angered Bengal's educated class. He had little sympathy for the Congress."
+   ]
+  },
+  {
+   "heading": "Partition",
+   "when": "1903–1925",
+   "text": [
+    "In December 1903 his government published proposals to join parts of eastern Bengal to Assam. Officials said Bengal was too large to govern. Critics pointed to private official notes about weakening a united Bengal, and to his own speech at Dacca in 1904 telling Muslims that the new province would give them a unity they had long lacked. On 16 October 1905 [[event:partition-of-bengal-and-swadeshi|the partition took effect]]; people fasted and tied rakhis, as [[person:rabindranath-tagore|Rabindranath Tagore]] proposed, and boycotted British goods.",
+    "By then Curzon had lost a struggle with Lord Kitchener, the commander-in-chief, over control of the army. London backed Kitchener, and Curzon resigned and left India in November 1905; [[person:lord-minto|Lord Minto]] succeeded him. The partition was reversed in 1911. Curzon later served as Britain's foreign secretary from 1919 to 1924 and died on 20 March 1925."
+   ]
+  }
+ ],
+ "legacy": [
+  "The monuments he protected, from the Taj Mahal to forts and temples across India, and the Victoria Memorial he proposed still stand. The partition he carried out taught a generation of Indians to organise boycott and mass protest."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government resolutions on the partition, Herbert Risley's note of 1904, Curzon's speeches and letters, Bengali newspapers, and the records of the Archaeological Survey."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the partition was mainly an administrative measure or a deliberate attempt to divide Bengal politically and to separate Hindus from Muslims; his Dacca speech and his officials' private notes are the main evidence for the second view."
+  }
+ ],
+ "related": [
+  "lord-minto",
+  "rabindranath-tagore",
+  "queen-victoria"
+ ],
+ "sources": [
+  {
+   "title": "George Curzon, 1st Marquess Curzon of Kedleston (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/George_Curzon,_1st_Marquess_Curzon_of_Kedleston",
+   "unverified": true
+  },
+  {
+   "title": "David Gilmour, Curzon: Imperial Statesman (John Murray, 1994)",
+   "url": "https://openlibrary.org/search?q=David+Gilmour+Curzon+Imperial+Statesman",
+   "unverified": true
+  },
+  {
+   "title": "Sumit Sarkar, The Swadeshi Movement in Bengal, 1903–1908 (People's Publishing House, 1973)",
+   "url": "https://openlibrary.org/search?q=Sumit+Sarkar+Swadeshi+Movement+in+Bengal",
+   "unverified": true
+  }
+ ]
+}

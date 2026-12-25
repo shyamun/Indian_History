@@ -1,0 +1,80 @@
+{
+ "id": "jamal-ud-din-yaqut",
+ "name": "Jamal-ud-din Yaqut",
+ "names": {
+  "hi": "जमालुद्दीन याक़ूत",
+  "kn": "ಜಮಾಲುದ್ದೀನ್ ಯಾಕೂತ್",
+  "ta": "ஜமாலுத்தீன் யாகூத்",
+  "te": "జమాలుద్దీన్ యాకూత్",
+  "ml": "ജമാലുദ്ദീൻ യാഖൂത്ത്"
+ },
+ "tagline": "Abyssinian officer whom Razia made master of the stables, and whose rise angered the Turkish nobles of Delhi",
+ "life": "died 1240",
+ "regions": [
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "delhi"
+ ],
+ "summary": "Jamal-ud-din Yaqut was an Abyssinian (Habshi) officer at the court of Delhi whom Sultan Razia made master of the stables, an important post close to the ruler. The Turkish nobles resented his rise, and their anger fed the revolts that brought her down. He was killed in 1240, when the nobles in her army turned against her on the march to Tabarhindh. Later writers and modern films made him her lover, but the earliest account says nothing of the kind.",
+ "story": [
+  {
+   "heading": "A Habshi at the Delhi court",
+   "when": "before 1236",
+   "text": [
+    "Little is known of his early life. He was a Habshi, a man of Abyssinian (Ethiopian) origin. Africans had come to India across the Arabian Sea for centuries, and many Habshis of this time came as enslaved soldiers or servants; the sources do not tell us how Yaqut came. The court he served was itself led by men of slave origin: the sultan [[person:iltutmish|Iltutmish]] and many of his nobles had begun as Turkish slave-soldiers."
+   ]
+  },
+  {
+   "heading": "Master of the stables",
+   "when": "1236–1240",
+   "text": [
+    "After [[person:razia-sultan|Razia]] took the throne in 1236, she tried to build a circle of officers loyal to herself rather than to the old Turkish nobles, the group later known as the Forty. She gave Yaqut the post of amir-i akhur, master of the stables. The stables held the horses on which the army depended, and their master was often close to the ruler.",
+    "Minhaj-us-Siraj, who lived in Delhi at the time, says that Yaqut won favour in attendance on the sultan and that the Turkish nobles took offence. His rise came as Razia broke with custom in other ways too: she put aside women's dress, held court in public and rode at the head of her army."
+   ]
+  },
+  {
+   "heading": "Death on the march",
+   "when": "1240",
+   "text": [
+    "In 1240 the governor of Tabarhindh, today's Bathinda, [[person:malik-altunia|Malik Altunia]], rebelled with the secret support of nobles in Delhi. Razia marched against him with Yaqut at her side. On the way the nobles in her own army turned on her. Yaqut was killed, and Razia was taken prisoner and handed over to Altunia. Within months she too was dead. Read [[event:razia-sultan|the story of Razia Sultan]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered through Razia's story. To the nobles he stood for a sultan who chose her own men; to later storytellers, novelists and film-makers, for a romance that the earliest source does not record."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Tabaqat-i Nasiri of Minhaj-us-Siraj, who lived through Razia's reign, names Yaqut, his post and the resentment of the nobles."
+  },
+  {
+   "label": "debated",
+   "text": "Why the nobles resented him so much: because he was an outsider and not a Turk, because his post gave him weight with the army, or because his favour showed Razia ruling without them. Writers of the next century added personal details, which historians treat with caution."
+  }
+ ],
+ "related": [
+  "razia-sultan",
+  "malik-altunia",
+  "minhaj-us-siraj"
+ ],
+ "sources": [
+  {
+   "title": "Minhaj-us-Siraj, Tabaqat-i Nasiri, translated by H. G. Raverty (1881)",
+   "url": "https://openlibrary.org/works/OL36917869W",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+Peter+Jackson",
+   "unverified": true
+  },
+  {
+   "title": "Jamal-ud-Din Yaqut (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jamal-ud-Din_Yaqut",
+   "unverified": true
+  }
+ ]
+}

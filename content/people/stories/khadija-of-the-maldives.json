@@ -1,0 +1,82 @@
+{
+ "id": "khadija-of-the-maldives",
+ "name": "Khadija of the Maldives",
+ "names": {
+  "hi": "मालदीव की ख़दीजा",
+  "kn": "ಮಾಲ್ಡೀವ್ಸ್‌ನ ಖದೀಜಾ",
+  "ta": "மாலத்தீவின் கதீஜா",
+  "te": "మాల్దీవుల ఖదీజా",
+  "ml": "മാലദ്വീപിലെ ഖദീജ"
+ },
+ "tagline": "Queen of the Maldives three times in the 14th century, whose court Ibn Battuta described",
+ "life": "died c. 1380",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "male"
+ ],
+ "summary": "Khadija, the daughter of a sultan, ruled the Maldives three times in the 14th century, for about thirty years in all. The traveller Ibn Battuta, who lived in the islands in 1343–1344, found her on the throne and wrote about her court. The island chronicle says she lost the throne twice to her husbands and took it back each time. After her, two of her half-sisters also reigned.",
+ "story": [
+  {
+   "heading": "Daughter of a sultan",
+   "when": "14th century",
+   "text": [
+    "She was the eldest daughter of Sultan Omar I, of the royal house that traced its line back to [[person:muhammad-al-adil|Dhovemi]], the first sultan. Her brother Ahmed Shihabuddin succeeded their father. The chronicle, written much later, says she had her brother killed and took the throne in 1347. Ibn Battuta, however, found her ruling in 1343, so the chronicle's dates seem to be off by some years."
+   ]
+  },
+  {
+   "heading": "Ibn Battuta's queen",
+   "when": "1343–1344",
+   "text": [
+    "[[person:ibn-battuta|Ibn Battuta]] came to the islands after leaving Delhi. He found it strange, he wrote, that the islands were ruled by a woman. He describes her husband, a preacher named Jamal al-Din, as her chief minister. The court made Ibn Battuta its chief judge. He married a noblewoman related to the queen, and then other wives from powerful families, and tried to enforce strict religious law, ordering that men who missed Friday prayer be whipped. He quarrelled with the ministers and left after about nine months. His account is the only description of her by someone who saw her court."
+   ]
+  },
+  {
+   "heading": "Three reigns",
+   "when": "1363–1380",
+   "text": [
+    "The chronicle says her first husband, Mohamed el-Jameel (Jamal al-Din), took the throne for himself in 1363 but lost it within a year, and she ruled again. Later she married Abdullah, who reigned from 1374 to 1376; then she took the throne a third time and kept it until she died, in about 1380. Later accounts say that both husbands died violently when she took power back. Her half-sisters Raadhafathi and Dhaain reigned after her, as told on the page of [[dynasty:maldives-sultanate|the Sultanate of the Maldives]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "She was the first of three queens who ruled the Maldives in turn, an unusual run of women rulers in the Muslim world of her time."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Ibn Battuta's eyewitness account in his Rihla, dictated in Morocco some years later."
+  },
+  {
+   "label": "tradition",
+   "text": "Her three reigns, her husbands and the violence around them come from the Maldivian royal chronicle, written long afterwards."
+  },
+  {
+   "label": "debated",
+   "text": "The dates: the chronicle puts her first accession in 1347, but Ibn Battuta saw her ruling in 1343–1344."
+  }
+ ],
+ "related": [
+  "ibn-battuta",
+  "muhammad-al-adil",
+  "muhammad-thakurufaanu"
+ ],
+ "sources": [
+  {
+   "title": "Escape from Delhi to the Maldive Islands and Sri Lanka: 1341–1344 (ORIAS, University of California, Berkeley)",
+   "url": "https://orias.berkeley.edu/node/172",
+   "unverified": true
+  },
+  {
+   "title": "Ibn Battuta, The Travels of Ibn Battuta, translated by H. A. R. Gibb",
+   "url": "https://openlibrary.org/search?q=Travels+of+Ibn+Battuta+Gibb",
+   "unverified": true
+  },
+  {
+   "title": "Khadijah of the Maldives (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khadijah_of_the_Maldives",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "ramayyan-dalawa",
+ "name": "Ramayyan Dalawa",
+ "names": {
+  "hi": "रामय्यन दलवा",
+  "kn": "ರಾಮಯ್ಯನ್ ದಳವಾ",
+  "ta": "ராமய்யன் தளவாய்",
+  "te": "రామయ్యన్ దళవా",
+  "ml": "രാമയ്യൻ ദളവ"
+ },
+ "tagline": "Tamil brahmana who rose from a servant boy to be Marthanda Varma's chief minister and general, and led the wars that made Travancore",
+ "life": "died 1756",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "colachel"
+ ],
+ "summary": "Ramayyan, a Tamil brahmana who began as a servant, became the dalawa, chief minister and army commander, of Marthanda Varma of Travancore in 1737. For almost twenty years he led the campaigns that joined the small kingdoms of southern Kerala into one state, fought in the war with the Dutch that ended at Colachel and negotiated the peace of 1753. He died at Mavelikkara in 1756. Most of what we know about him comes from Travancore's own later histories.",
+ "story": [
+  {
+   "heading": "From the lamp to the council",
+   "when": "before 1737",
+   "text": [
+    "According to V. Nagam Aiya's Travancore State Manual (1906), his family came from a village in the Tirunelveli country and moved to Travancore when he was about six, settling near Thiruvattar. Left an orphan, he worked as a servant boy in a brahmana household at Vanchiyur. A well-known story says that [[person:marthanda-varma|Marthanda Varma]] noticed the boy trimming a lamp wick and took him into the palace. Other versions tell his rise differently. He became a palace clerk, then the palace secretary, and in 1737 the king made him dalawa."
+   ]
+  },
+  {
+   "heading": "The wars of Travancore",
+   "when": "1737–1756",
+   "text": [
+    "Under [[dynasty:travancore|the Travancore king]], Ramayyan directed the long war with Kayamkulam, which ended with its annexation in 1746, and the taking of Quilon. He led the attack on the chief of Ambalappuzha, whose capture ended that kingdom, and fought a coalition led by Cochin at Purakkad. The Manual also records a failure: when Chanda Sahib, a relative of the Nawab of Arcot, raided Nagercoil and Suchindram, Ramayyan could not drive him out and paid him to leave.",
+    "When the Dutch landed in 1741 he was fighting in the north. The king called him back, and he came south with his whole force before the Dutch lost heart; some modern writers say he led the final attack. Read [[event:battle-of-colachel|the battle of Colachel]]. Among the prisoners was [[person:eustachius-de-lannoy|Eustachius De Lannoy]], who trained the army he commanded. Ramayyan then negotiated with the Dutch at Mavelikkara, and his terms became the basis of the treaty ratified in 1753. He fell ill at his residence in Mavelikkara and died there in 1756, two years before the king."
+   ]
+  }
+ ],
+ "legacy": [
+  "Travancore's histories remember him as the minister and general who did much of the fighting and organising behind Marthanda Varma's new state."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Dutch and English trading companies on the coast, and Travancore's own records as used by its later historians, P. Shungoonny Menon (1878) and V. Nagam Aiya (1906)."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories of how a servant boy came to the king's notice."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the credit for Travancore's wars belongs to Ramayyan rather than to the king or to De Lannoy."
+  }
+ ],
+ "related": [
+  "marthanda-varma",
+  "eustachius-de-lannoy"
+ ],
+ "sources": [
+  {
+   "title": "V. Nagam Aiya, The Travancore State Manual, vol. 1 (1906), reign of Marthanda Varma",
+   "url": "https://victoriainstitutions.com/tra/56"
+  },
+  {
+   "title": "Ullekh NP, 'The Heroes of Colachel', Open magazine (2024)",
+   "url": "https://openthemagazine.com/cover-stories/the-heroes-of-colachel"
+  },
+  {
+   "title": "A. P. Ibrahim Kunju, Rise of Travancore: A Study of the Life and Times of Marthanda Varma (1976)",
+   "url": "https://openlibrary.org/search?q=Rise+of+Travancore+Ibrahim+Kunju",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "minhaj-us-siraj",
+ "name": "Minhaj-us-Siraj",
+ "names": {
+  "hi": "मिनहाज-उस-सिराज",
+  "kn": "ಮಿನ್ಹಾಜ್-ಉಸ್-ಸಿರಾಜ್",
+  "ta": "மின்ஹாஜ்-உஸ்-சிராஜ்",
+  "te": "మిన్హాజ్-ఉస్-సిరాజ్",
+  "ml": "മിൻഹാജുസ്സിറാജ്"
+ },
+ "tagline": "Persian historian and judge from Ghor whose Tabaqat-i Nasiri is the main early history of the Delhi Sultanate",
+ "life": "c. 1193–after 1260",
+ "regions": [
+  "centralasia",
+  "northwest",
+  "ganga"
+ ],
+ "places": [
+  "delhi",
+  "gwalior",
+  "gaur"
+ ],
+ "summary": "Minhaj-us-Siraj Juzjani was a scholar and judge born in Ghor, in today's Afghanistan, who fled the Mongol wars and served the sultans of Delhi for more than thirty years. Around 1260 he finished the Tabaqat-i Nasiri, a Persian history of the Muslim dynasties that ends with the Ghurids and the early sultans of Delhi. Much of what we know about Tarain, Bakhtiyar Khalji and Razia comes from his pages. He wrote for the court that employed him, and historians read him with that in mind.",
+ "story": [
+  {
+   "heading": "From Ghor to Uch",
+   "when": "c. 1193–1227",
+   "text": [
+    "He was born in Ghor in about 1193, into a family from Juzjan, in the north of today's Afghanistan, known for learning in religion and law. His father was a judge in the service of the Ghurid rulers, the family of [[person:muhammad-of-ghor|Muhammad of Ghor]].",
+    "When the Mongol armies overran Khorasan around 1220, Minhaj was in Ghor, and he later wrote that he helped defend the fort of Tulak against them. Like many scholars of the eastern Islamic lands, he then moved to the safety of north-west India. He reached Uch, near Multan, in 1227. Its ruler, Nasir-ud-din Qubacha, put him in charge of a college and made him judge of the army."
+   ]
+  },
+  {
+   "heading": "Judge in Delhi",
+   "when": "1228–1260",
+   "text": [
+    "In 1228 he entered the service of [[person:iltutmish|Iltutmish]] at Delhi, and in 1233 he became judge and prayer leader at Gwalior. Under [[person:razia-sultan|Razia]] he became head of the Nasiriya college in Delhi, and he watched her short reign from close by.",
+    "In about 1241 he became chief judge of Delhi, but court intrigues soon drove him away, and he spent about two years at Lakhnauti in Bengal. There he heard the story of Bakhtiyar Khalji's march towards Tibet from men who had survived it. Back in Delhi under Sultan Nasir-ud-din Mahmud, he rose again and received the title Sadr-i Jahan, though he lost his offices for a time in the upheavals of those years. The powerful noble Ulugh Khan, later Sultan Balban, was his patron."
+   ]
+  },
+  {
+   "heading": "The book",
+   "when": "c. 1260",
+   "text": [
+    "He named his history after Sultan Nasir-ud-din Mahmud and brought it down to 1260. The Tabaqat-i Nasiri, 'the Nasirid generations', is arranged by dynasties, from the early caliphs and the kings of Iran to the Ghaznavids, the Ghurids and the slave-officers who founded the Delhi Sultanate. Its last part describes the Mongols and their conquests.",
+    "For India, his chapters on Muhammad of Ghor's wars, including his defeat in Gujarat at [[event:battle-of-kasahrada|Kasahrada]] in 1178 and the two battles of Tarain, and on the reigns of Iltutmish and Razia, are the fullest early accounts we have. He is thought to have died in Delhi later in the thirteenth century, probably in Balban's reign."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Tabaqat-i Nasiri remains the starting point for the history of the Ghurid conquest and the first decades of the Delhi Sultanate. Almost every later account of Tarain, Bakhtiyar Khalji or Razia goes back to it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Minhaj tells his own story in the Tabaqat-i Nasiri, which gives the dates of his appointments and travels."
+  },
+  {
+   "label": "debated",
+   "text": "How far to trust him. He wrote for the sultans who paid him and was hostile to their enemies, yet he also records Ghurid defeats plainly. Where other early writers survive, such as Hasan Nizami on the death of Prithviraj, they sometimes disagree with him."
+  }
+ ],
+ "related": [
+  "muhammad-bin-bakhtiyar-khalji",
+  "razia-sultan",
+  "iltutmish"
+ ],
+ "sources": [
+  {
+   "title": "Menhaj-e Seraj (Encyclopaedia Iranica)",
+   "url": "https://iranicaonline.org/articles/menhaj-seraj"
+  },
+  {
+   "title": "Minhaj-us-Siraj, Tabaqat-i Nasiri, translated by H. G. Raverty (1881)",
+   "url": "https://openlibrary.org/works/OL36917869W",
+   "unverified": true
+  },
+  {
+   "title": "H. M. Elliot and J. Dowson, The History of India as Told by Its Own Historians, volume 2 (1869)",
+   "url": "https://openlibrary.org/search?q=History+of+India+as+told+by+its+own+historians+Elliot+Dowson",
+   "unverified": true
+  }
+ ]
+}

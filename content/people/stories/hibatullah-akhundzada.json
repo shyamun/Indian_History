@@ -1,0 +1,84 @@
+{
+ "id": "hibatullah-akhundzada",
+ "name": "Hibatullah Akhundzada",
+ "names": {
+  "hi": "हिबतुल्लाह अख़ुंदज़ादा",
+  "kn": "ಹಿಬತುಲ್ಲಾ ಅಖುಂದ್‌ಜಾದಾ",
+  "ta": "ஹிபத்துல்லா அகுந்த்சாதா",
+  "te": "హిబతుల్లా అఖుంద్‌జాదా",
+  "ml": "ഹിബത്തുല്ല അഖുന്ദ്സാദ"
+ },
+ "tagline": "Religious judge from Kandahar who has led the Taliban since 2016 and ruled Afghanistan from behind closed doors since 2021",
+ "life": "born c. 1960",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "kandahar",
+  "kabul"
+ ],
+ "summary": "Hibatullah Akhundzada was a scholar and judge of the Taliban's courts, not a field commander, when he was chosen to lead the movement in 2016. Five years later his fighters took Kabul. From Kandahar, almost never seen in public, he has issued the decrees that shut girls out of secondary school and university and women out of most work. In 2025 the International Criminal Court issued a warrant for his arrest; India, meanwhile, has slowly rebuilt ties with the government he leads.",
+ "story": [
+  {
+   "heading": "Scholar and judge",
+   "when": "c. 1960–2016",
+   "text": [
+    "Little about his early life is certain. He comes from Kandahar province in the south of Afghanistan and was probably born around 1960; reports in 2016 described him as a man in his fifties. He trained as a religious scholar, and reports say he spent the years of the Soviet occupation in Pakistan.",
+    "During the Taliban's first rule, from 1996 to 2001, he served as a senior judge and issued many of its rulings. After the Americans drove the Taliban from power he became the head of the movement's courts and one of the two deputies of its leader, Akhtar Mansour."
+   ]
+  },
+  {
+   "heading": "Leader in war",
+   "when": "2016–2021",
+   "text": [
+    "On 21 May 2016 an American drone killed Mansour in Pakistan. Four days later the Taliban named Hibatullah their new leader. He was known as a scholar rather than a soldier, and one Pakistani analyst said he had been chosen to avoid a quarrel over the succession.",
+    "Under his leadership the Taliban kept fighting while their envoys talked with the United States in Doha. The deal they signed in February 2020 led to the American withdrawal, and in August 2021 the Taliban took Kabul almost without a fight. Read [[event:taliban-return-2021|the story of their return]]."
+   ]
+  },
+  {
+   "heading": "The supreme leader",
+   "when": "2021–2026",
+   "text": [
+    "He did not move to Kabul. From Kandahar he appoints ministers and governors and issues decrees, sometimes against the wishes of ministers in the capital. Girls' secondary schools stayed shut from March 2022, women were barred from universities in December 2022, and a law of 2024 forbade women's voices to be heard in public. Activists who stayed, such as [[person:mahbouba-seraj|Mahbouba Seraj]], watched their shelters and schools close.",
+    "On 8 July 2025 judges of the International Criminal Court issued warrants for his arrest and for the Taliban's chief justice, finding reasonable grounds to suspect them of persecuting women and girls since August 2021, a crime against humanity. The Taliban called the warrants nonsense and said they did not recognise the court. In 2026 he issued further decrees on punishments and on obedience to the government, and United Nations monitors reported that he remained firmly in charge.",
+    "India has dealt with his government without recognising it. In October 2025 his foreign minister, Amir Khan Muttaqi, visited Delhi, and [[person:s-jaishankar|S. Jaishankar]] announced that India's small mission in Kabul would become an embassy again. For India the aim was to keep a foothold in Afghanistan and make sure that groups hostile to it found no base there."
+   ]
+  }
+ ],
+ "legacy": [
+  "He has made Afghanistan the only country in the world that forbids girls to study beyond primary school."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His published decrees, the warrant of the International Criminal Court, reports of the United Nations, and statements of the Taliban and of the Indian government."
+  },
+  {
+   "label": "debated",
+   "text": "His date and place of birth and much of his early life; only one or two photographs of him are known to be public."
+  }
+ ],
+ "related": [
+  "ashraf-ghani",
+  "mahbouba-seraj",
+  "s-jaishankar"
+ ],
+ "sources": [
+  {
+   "title": "New Taliban chief Mullah Haibatullah a scholar, not a soldier (Dawn, 25 May 2016)",
+   "url": "https://www.dawn.com/news/1260584"
+  },
+  {
+   "title": "ICC issues arrest warrants for Taliban supremo and chief justice over persecution of women (Dawn, 9 July 2025)",
+   "url": "https://www.dawn.com/news/1922932"
+  },
+  {
+   "title": "Taliban emir consolidates power as Afghanistan's economic challenges mount (FDD's Long War Journal, 7 December 2026)",
+   "url": "https://www.longwarjournal.org/archives/2026/12/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount.php"
+  },
+  {
+   "title": "India to reopen its embassy in Kabul, foreign minister says (Dawn, 10 October 2025)",
+   "url": "https://www.dawn.com/news/1947882/india-to-reopen-its-embassy-in-kabul-foreign-minister-says"
+  }
+ ]
+}

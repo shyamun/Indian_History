@@ -1,0 +1,79 @@
+{
+ "id": "saifuddin-kitchlew",
+ "name": "Saifuddin Kitchlew",
+ "names": {
+  "hi": "सैफ़ुद्दीन किचलू",
+  "kn": "ಸೈಫುದ್ದೀನ್ ಕಿಚ್ಲೂ",
+  "ta": "சைஃபுதீன் கிச்லு",
+  "te": "సైఫుద్దీన్ కిచ్లూ",
+  "ml": "സൈഫുദ്ദീൻ കിച്ച്ലു"
+ },
+ "tagline": "Amritsar lawyer whose arrest in April 1919 led to Jallianwala Bagh, later a Congress leader who opposed partition",
+ "life": "1888–1963",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "amritsar",
+  "delhi"
+ ],
+ "summary": "Saifuddin Kitchlew was a Cambridge-educated lawyer of Amritsar who, with Dr Satyapal, led the city's protests against the Rowlatt Act in 1919. Their arrest and removal on 10 April set off the riots and the gathering that ended in the massacre at Jallianwala Bagh. He went on to lead the Khilafat and Congress movements in Punjab and spent many years in jail. He opposed partition, lost his home in the riots of 1947 and spent his last years in Delhi working for the peace movement.",
+ "story": [
+  {
+   "heading": "A lawyer in Amritsar",
+   "when": "1888–1919",
+   "text": [
+    "He was born in Amritsar on 15 January 1888 into a family of Kashmiri origin; his father traded in pashmina wool and saffron. He went to Islamia High School in Amritsar, took a degree at Cambridge and a doctorate in Germany, and came home to practise law in his city."
+   ]
+  },
+  {
+   "heading": "April 1919",
+   "when": "1919",
+   "text": [
+    "In March 1919 the government passed the Rowlatt Act, which allowed detention without trial. In Amritsar Kitchlew, a Muslim lawyer, and Satyapal, a Hindu physician, organised the protests and stood for Hindu–Muslim unity; on 9 April the city's Hindus and Muslims celebrated Ram Navami together. On the morning of 10 April the deputy commissioner called the two men to his house, arrested them and sent them secretly out of the district, reportedly to Dharamsala. The government of [[person:michael-o-dwyer|Michael O'Dwyer]] had approved their removal.",
+    "When the news spread, crowds marched to demand their release. Troops fired and several people were killed; in the violence that followed, five Europeans were killed. On 13 April troops under [[person:reginald-dyer|Reginald Dyer]] fired on a crowd at the [[event:jallianwala-bagh|Jallianwala Bagh]], a meeting held partly to protest the arrests."
+   ]
+  },
+  {
+   "heading": "Khilafat, Congress and peace",
+   "when": "1920–1963",
+   "text": [
+    "Kitchlew gave up his practice and joined the Khilafat movement and Gandhi's non-cooperation. In November 1921 he was convicted of sedition at Karachi with the Ali brothers, among them [[person:shaukat-ali|Shaukat Ali]], and sentenced to two years in prison. He helped found the Swaraj Ashram in Amritsar and was a member of the committee that founded the Jamia Millia Islamia in 1920. He led the Punjab Congress, became a general secretary of the All India Congress Committee in 1924 and chaired the reception committee of the Lahore Congress of 1929. He was a leader of the Naujawan Bharat Sabha, a youth movement.",
+    "He opposed the partition of India and criticised the Congress for accepting it in 1947. That year his house in Amritsar was burned in the riots, and he moved to Delhi. In independent India he founded the All-India Peace Council and became a vice-president of the World Peace Council; in 1952 he received the Soviet Union's Stalin Peace Prize. He died in Delhi on 9 October 1963."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name is tied for ever to Jallianwala Bagh, and he is remembered in Punjab as a Muslim leader who worked for Hindu–Muslim unity and stayed in India after partition."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The report of the Disorders Inquiry Committee (Hunter Committee) of 1920 and the Congress inquiry into the Punjab disturbances, newspapers of 1919 and 1921, and Congress records."
+  },
+  {
+   "label": "tradition",
+   "text": "Some details of his family and education come from later biographies and family accounts."
+  }
+ ],
+ "related": [
+  "michael-o-dwyer",
+  "reginald-dyer",
+  "shaukat-ali"
+ ],
+ "sources": [
+  {
+   "title": "Saifuddin Kitchlew (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Saifuddin_Kitchlew"
+  },
+  {
+   "title": "The Spectator, 5 November 1921: the Ali brothers and Dr Kitchlew convicted of sedition at Karachi",
+   "url": "https://archive.spectator.co.uk/article/5th-november-1921/1/the-brothers-all-and-dr-kitchlew-the-three-leaders"
+  },
+  {
+   "title": "Kim A. Wagner, Amritsar 1919: An Empire of Fear and the Making of a Massacre (Yale, 2019)",
+   "url": "https://openlibrary.org/search?q=Kim+Wagner+Amritsar+1919",
+   "unverified": true
+  }
+ ]
+}

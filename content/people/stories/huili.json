@@ -1,0 +1,86 @@
+{
+ "id": "huili",
+ "name": "Huili",
+ "names": {
+  "hi": "हुइली",
+  "kn": "ಹುಯಿಲಿ",
+  "ta": "ஹுய்லி",
+  "te": "హుయిలీ",
+  "ml": "ഹുയിലി"
+ },
+ "tagline": "Chinese monk who worked with Xuanzang and began the biography of his teacher, a main source for seventh-century India",
+ "life": "7th century",
+ "regions": [
+  "tibetchina",
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "nalanda",
+  "kannauj"
+ ],
+ "summary": "Huili was a Buddhist monk in Tang China who worked with the pilgrim Xuanzang after his return from India. He wrote the first part of a biography of his teacher, which another monk, Yancong, completed in 688. The biography adds many personal stories to Xuanzang's own record of his travels, including scenes at Nalanda and at Harsha's court, and is one of the main sources for India in the seventh century. Little is known of Huili's own life.",
+ "story": [
+  {
+   "heading": "A disciple in China",
+   "when": "645–664",
+   "text": [
+    "Huili never travelled to India. He was one of the monks who worked with [[person:xuanzang|Xuanzang]] in China after the pilgrim came home in 645 with hundreds of Sanskrit texts, and spent the rest of his life translating them. Chinese records give few details about Huili himself."
+   ]
+  },
+  {
+   "heading": "The biography",
+   "when": "to 688",
+   "text": [
+    "Huili wrote an account of his teacher's early life and journey in five books. According to the preface by Yancong, Huili kept the manuscript hidden, and it came to light only around the time of his death. Yancong edited it and added five more books on Xuanzang's later life, finishing in 688. The work is usually called the Biography of the Tripitaka Master of the Great Ci'en Monastery. Samuel Beal translated it into English in 1888 as The Life of Hiuen-Tsiang."
+   ]
+  },
+  {
+   "heading": "What it tells about India",
+   "when": "c. 630–645",
+   "text": [
+    "The biography is more personal and more dramatic than Xuanzang's own record. It tells of river pirates on the Ganga who meant to sacrifice Xuanzang to the goddess Durga until a storm frightened them, of his years of study under Shilabhadra at Nalanda, and of his meetings with [[person:harsha|Harsha]] and with Bhaskaravarman of Kamarupa. It shows Harsha's sister [[person:rajyashri|Rajyashri]] listening to Xuanzang at court.",
+    "It gives the number of monks at Nalanda as ten thousand; many historians think this too high, and the monk Yijing, who studied there later, gives a little over three thousand. Historians use the book with care: it was written to honour a revered teacher, and its miracle stories are best read as tradition. Read more in [[event:xuanzang-in-india|Xuanzang in India]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Without his book much of what we know about Nalanda and Harsha's court in the 630s and 640s would be lost."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The biography itself and Yancong's preface, which explains how it was written and completed."
+  },
+  {
+   "label": "tradition",
+   "text": "The book retells what Xuanzang and others remembered years later; its miracle stories, such as the storm that saved him from the pirates, are tradition, and some of its figures are probably too large."
+  },
+  {
+   "label": "evidence",
+   "text": "Huili's own dates and career are thinly recorded; he is known almost only as the author of this book."
+  }
+ ],
+ "related": [
+  "xuanzang",
+  "harsha",
+  "shilabhadra"
+ ],
+ "sources": [
+  {
+   "title": "Samuel Beal (translator), The Life of Hiuen-Tsiang by the Shaman Hwui Li (Trübner, 1888)",
+   "url": "https://openlibrary.org/search?q=Life+of+Hiuen-Tsiang+Hwui+Li+Beal",
+   "unverified": true
+  },
+  {
+   "title": "Li Rongxi (translator), A Biography of the Tripiṭaka Master of the Great Ci'en Monastery of the Great Tang Dynasty (Numata Center, 1995)",
+   "url": "https://openlibrary.org/search?q=Biography+of+the+Tripitaka+Master+of+the+Great+Ci'en+Monastery+Li+Rongxi",
+   "unverified": true
+  },
+  {
+   "title": "Xuanzang (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Xuanzang",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "suhungmung",
+ "name": "Suhungmung (Dihingia Raja)",
+ "names": {
+  "hi": "सुहुंगमुंग (दिहिंगिया राजा)",
+  "kn": "ಸುಹುಂಗ್‌ಮುಂಗ್ (ದಿಹಿಂಗಿಯಾ ರಾಜ)",
+  "ta": "சுஹுங்முங் (திஹிங்கியா ராஜா)",
+  "te": "సుహుంగ్‌ముంగ్ (దిహింగియా రాజు)",
+  "ml": "സുഹുങ്മുങ് (ദിഹിംഗിയ രാജ)"
+ },
+ "tagline": "Ahom king (1497–1539), called Dihingia Raja, who annexed the Chutiya kingdom, beat back the Kacharis and the armies of Bengal, and was the first Ahom ruler to take a Hindu title",
+ "life": "died 1539",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "sivasagar"
+ ],
+ "summary": "Suhungmung ruled the Ahom kingdom of the upper Brahmaputra valley for more than forty years. He is called Dihingia Raja because he made his capital at Bakata on the Dihing river. He took over the Chutiya kingdom in the east, defeated the Kacharis and turned back invasions from the Bengal Sultanate. He was also the first Ahom king known to take a Hindu title, Swarganarayan.",
+ "story": [
+  {
+   "heading": "A growing kingdom",
+   "when": "1497–1524",
+   "text": [
+    "He came to the throne in 1497, more than two centuries after [[person:sukaphaa|Sukaphaa]] founded the [[dynasty:ahoms|Ahom]] state. The buranjis, the Ahom court chronicles, say that in 1510 he had the adult men of the kingdom counted, with their clans and crafts, to organise their service to the state.",
+    "His great rival was the Chutiya kingdom around Sadiya in the east. After years of war, including a Chutiya attack in 1520, the Ahoms annexed the kingdom in 1523–24, taking Sadiya. He created a new governor, the Sadiyakhowa Gohain, to rule it, and in 1527 a third great minister, the Borpatrogohain, beside the two older ones. Read [[event:ahom-kingdom-founded|the story of the Ahom kingdom]]."
+   ]
+  },
+  {
+   "heading": "Kacharis and Bengal",
+   "when": "1526–1533",
+   "text": [
+    "He then turned on the Kacharis (Dimasa) to the south. In 1531 their army was defeated and pursued to their capital at Dimapur, and the chronicles say the Kachari rulers later moved their capital to Maibong.",
+    "From 1527 armies of the Bengal Sultanate invaded the valley several times. The largest, under a commander the chronicles call Turbak, came in 1532 and won a first battle. In 1533 the Ahoms defeated his fleet, and in a final battle Turbak was killed and his army was chased far to the west. In the same years the Koch kingdom of [[person:biswa-singha|Biswa Singha]] was rising in the western valley."
+   ]
+  },
+  {
+   "heading": "Swarganarayan",
+   "when": "to 1539",
+   "text": [
+    "He took the Hindu name Swarganarayan, a sign of the growing place of Hindu priests and customs at the Ahom court. Later Ahom kings were called Swargadeo. In 1539 he was killed in his sleep by a servant; the chronicles connect the murder to a plot at court. His son Suklenmung succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He greatly enlarged the Ahom kingdom and gave it new offices, such as the Borpatrogohain, that lasted for centuries; the struggle with Bengal in his reign foreshadowed the later wars with the Mughals."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The buranjis, Ahom chronicles in Tai Ahom and later Assamese, which give his reign year by year, though the surviving copies are later."
+  },
+  {
+   "label": "tradition",
+   "text": "Details such as the size of armies and the story of the plot against him come from the chronicles alone and cannot be checked elsewhere."
+  }
+ ],
+ "related": [
+  "sukaphaa",
+  "biswa-singha",
+  "lachit-borphukan"
+ ],
+ "sources": [
+  {
+   "title": "Edward Gait, A History of Assam (1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "S. L. Baruah, A Comprehensive History of Assam (1985)",
+   "url": "https://openlibrary.org/search?q=A+Comprehensive+History+of+Assam+Baruah",
+   "unverified": true
+  },
+  {
+   "title": "Suhungmung (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Suhungmung",
+   "unverified": true
+  }
+ ]
+}

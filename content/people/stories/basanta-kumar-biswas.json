@@ -1,0 +1,77 @@
+{
+ "id": "basanta-kumar-biswas",
+ "name": "Basanta Kumar Biswas",
+ "names": {
+  "hi": "बसंत कुमार बिस्वास",
+  "kn": "ಬಸಂತ ಕುಮಾರ್ ಬಿಸ್ವಾಸ್",
+  "ta": "பசந்த குமார் பிஸ்வாஸ்",
+  "te": "బసంత కుమార్ బిశ్వాస్",
+  "ml": "ബസന്ത കുമാർ ബിശ്വാസ്"
+ },
+ "tagline": "Teenage revolutionary from Nadia, believed to have thrown the bomb at the viceroy in Delhi in 1912, and hanged at Ambala in 1915",
+ "life": "1895–1915",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "delhi",
+  "krishnanagar",
+  "dehradun"
+ ],
+ "summary": "Basanta Kumar Biswas was born in Nadia district of Bengal and joined [[person:rash-behari-bose|Rash Behari Bose]]'s revolutionary group as a teenager. He is believed to have thrown the bomb at the viceroy, Lord Hardinge, in Chandni Chowk in Delhi on 23 December 1912, disguised as a woman among the spectators. Arrested in 1914 and tried in the Delhi conspiracy case, he was first sentenced to life imprisonment, then to death on appeal. He was hanged at Ambala in May 1915, one of the youngest of [[dynasty:revolutionaries|the revolutionaries]] to die on the gallows.",
+ "story": [
+  {
+   "heading": "A boy from Nadia",
+   "when": "1895–1912",
+   "text": [
+    "He was born on 6 February 1895 at Poragachha in Nadia district. While still a boy he was drawn into the secret societies of Bengal through Amarendranath Chattopadhyay of the Jugantar group, and was sent to work with Rash Behari Bose, then a clerk at the Forest Research Institute in Dehradun. Accounts say he stayed with Bose as a household helper while being trained."
+   ]
+  },
+  {
+   "heading": "The bomb in Chandni Chowk",
+   "when": "1912",
+   "text": [
+    "In 1912 the capital of British India moved from Calcutta to Delhi. On 23 December the viceroy, Lord Hardinge, rode into the city on an elephant in a state procession. As it passed through Chandni Chowk, a bomb was thrown at his howdah. Hardinge was badly wounded and the attendant behind him was killed.",
+    "The attack had been planned by Rash Behari Bose with associates in Delhi and Lahore. Basanta Kumar Biswas, dressed as a woman among the spectators, is believed to have thrown it. No one was caught on the day."
+   ]
+  },
+  {
+   "heading": "Trial and death",
+   "when": "1914–1915",
+   "text": [
+    "He was arrested on 26 February 1914 at Krishnanagar, while performing the last rites for his father. He was tried in Delhi with others in the Delhi conspiracy case, and on 5 October 1914 was sentenced to life imprisonment. The government appealed to the Lahore High Court, which sentenced him to death.",
+    "He was hanged in Ambala jail on 11 May 1915. Amir Chand, Avadh Behari and Bal Mukund were hanged in the same case. Rash Behari Bose escaped and in 1915 fled to Japan."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is honoured in Bengal, and especially in Nadia, as one of the youngest martyrs of the freedom struggle."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record of the Delhi conspiracy trial and the appeal, police reports, and newspapers of 1912–1915."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly who threw the bomb was never fully settled. Sources also differ on his age at death, given as nineteen or twenty, and Banglapedia reports a claim that jail records were altered to make him older."
+  }
+ ],
+ "related": [
+  "rash-behari-bose",
+  "bagha-jatin",
+  "khudiram-bose"
+ ],
+ "sources": [
+  {
+   "title": "Biswas, Basanta Kumar (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Biswas,_Basanta_Kumar"
+  },
+  {
+   "title": "Basanta Kumar Biswas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Basanta_Kumar_Biswas",
+   "unverified": true
+  }
+ ]
+}

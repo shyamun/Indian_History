@@ -1,0 +1,77 @@
+{
+ "id": "vasishthiputra-chamtamula",
+ "name": "Vasishthiputra Chamtamula",
+ "names": {
+  "hi": "वासिष्ठीपुत्र चाम्तमूल",
+  "kn": "ವಾಸಿಷ್ಠೀಪುತ್ರ ಚಾಂತಮೂಲ",
+  "ta": "வாசிஷ்டிபுத்திர சாந்தமூலன்",
+  "te": "వాసిష్ఠీపుత్ర చాంతమూలుడు",
+  "ml": "വാസിഷ്ഠീപുത്ര ചാംതമൂലൻ"
+ },
+ "tagline": "Founder of the Ikshvaku kingdom of the Krishna valley, remembered for his Vedic sacrifices",
+ "life": "3rd century CE",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "nagarjunakonda"
+ ],
+ "summary": "Vasishthiputra Chamtamula (also read Santamula) was the first king of the Ikshvakus, who ruled the lower Krishna valley in the third century CE, after the [[dynasty:satavahanas|Satavahanas]]. Two short inscriptions of his own reign survive, and the records of his son's reign at Nagarjunakonda describe him as a performer of great Vedic sacrifices, including the horse sacrifice. The women of his family were great donors to the Buddhist monasteries of the capital, Vijayapuri.",
+ "story": [
+  {
+   "heading": "A new kingdom in the Krishna valley",
+   "when": "c. 225–250 CE",
+   "text": [
+    "As the Satavahana kingdom broke up in the early third century, families that had served it as officers and governors took power in different regions. In the lower Krishna valley, in today's Andhra Pradesh and Telangana, this was the Ikshvaku family. Its first known king was Chamtamula. Like the Satavahanas, he was called by his mother's name, Vasishthiputra, 'son of Vasishthi'. Read [[event:end-of-the-satavahanas|the story of the end of the Satavahanas]].",
+    "Two inscriptions are dated in his own reign: one of his fifth year at Rentala, and one of his thirteenth year at Kesanapalli, which names him as the founder of the line. Historians place his reign roughly between 210 and 250 CE; the dates are uncertain."
+   ]
+  },
+  {
+   "heading": "Sacrifices and gifts",
+   "when": "3rd century CE",
+   "text": [
+    "Inscriptions set up in the reign of his son, Mathariputra Virapurushadatta, at Vijayapuri (today's Nagarjunakonda) describe Chamtamula as a performer of the agnihotra, agnishtoma, vajapeya and ashvamedha sacrifices, and as a giver of gold, cows and ploughs in great numbers. Such sacrifices were a way for a new king to claim the rank of an ancient royal house. The family bore the name of the Ikshvakus, the solar dynasty of the Ramayana, perhaps as a claim to ancient descent.",
+    "The women of the family followed another path. His sister Chamtisiri gave generously to the great stupa and monasteries of Vijayapuri, and other royal women did the same. Virapurushadatta married his cousins, the daughters of his father's sisters, and also a princess from the Shaka house of Ujjain. Excavations at Nagarjunakonda before the valley was flooded by a dam revealed a planned city with Brahmanical temples and more than two dozen Buddhist monasteries.",
+    "A record of Virapurushadatta's twentieth year mentions Chamtamula's death; scholars disagree whether he had stepped down earlier or whether the record marks an anniversary."
+   ]
+  }
+ ],
+ "legacy": [
+  "The kingdom he founded made Nagarjunakonda one of the great Buddhist centres of early India, while its kings kept the Vedic rites of the old royal houses."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Two short inscriptions of his own reign, at Rentala and Kesanapalli, and the inscriptions of his son's reign excavated at Nagarjunakonda."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates; how the dynasty rose from Satavahana service; and how to read the record of his death."
+  }
+ ],
+ "related": [
+  "yajna-shri-satakarni",
+  "ishvarasena",
+  "vindhyashakti"
+ ],
+ "sources": [
+  {
+   "title": "The Ikshavakus: Myth Meets History in Andhra (Live History India)",
+   "url": "https://livehistoryindia.com/story/eras/ikshavakus"
+  },
+  {
+   "title": "Andhra Ikshvaku (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Andhra_Ikshvaku"
+  },
+  {
+   "title": "J. Ph. Vogel, Prakrit inscriptions from a Buddhist site at Nagarjunikonda, Epigraphia Indica volume 20 (library search, WorldCat)",
+   "url": "https://search.worldcat.org/search?q=Epigraphia+Indica+volume+20",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+   "url": "https://openlibrary.org/search?q=History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  }
+ ]
+}

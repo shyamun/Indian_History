@@ -1,0 +1,84 @@
+{
+ "id": "lord-gough",
+ "name": "Lord Gough",
+ "names": {
+  "hi": "लॉर्ड गफ़",
+  "kn": "ಲಾರ್ಡ್ ಗಫ್",
+  "ta": "காஃப் பிரபு",
+  "te": "లార్డ్ గఫ్",
+  "ml": "ഗഫ് പ്രഭു"
+ },
+ "tagline": "Irish-born British general who led the Company's armies against Gwalior and in both Anglo-Sikh wars, and won the Punjab at a heavy cost in lives",
+ "life": "1779–1869",
+ "regions": [
+  "northwest",
+  "central"
+ ],
+ "places": [
+  "lahore",
+  "multan",
+  "gwalior"
+ ],
+ "summary": "Hugh Gough was commander-in-chief of the East India Company's armies from 1843 to 1849. He defeated the army of Gwalior in 1843 and the Sikh army in the wars of 1845–46 and 1848–49. His habit of attacking head-on brought very heavy losses, above all at Chillianwala in January 1849, and he was ordered to be replaced. He won the battle of Gujrat before his successor arrived, and the Punjab was annexed.",
+ "story": [
+  {
+   "heading": "Before India",
+   "when": "1779–1843",
+   "text": [
+    "He was born on 3 November 1779 in County Limerick in Ireland and joined the army as a boy. He fought in Spain and Portugal against Napoleon's armies and was wounded there. In 1841–42 he commanded the British troops in the First Opium War in China, which ended with China opening ports to British trade and giving up Hong Kong. In 1843 he became commander-in-chief in India."
+   ]
+  },
+  {
+   "heading": "Gwalior and the Sutlej",
+   "when": "1843–1846",
+   "text": [
+    "At the end of 1843 the Governor-General, [[person:lord-ellenborough|Lord Ellenborough]], sent troops into the Maratha state of Gwalior after a struggle for power at its court. Gough defeated the Gwalior army at Maharajpur on 29 December 1843, and the state was made to accept a larger Company force.",
+    "Two years later he led the Company's army in the First Anglo-Sikh War. The Sikh army fought him at Mudki and Ferozeshah in December 1845 and at Sobraon in February 1846. At Ferozeshah the British came close to defeat. Some Sikh commanders, among them [[person:lal-singh|Lal Singh]], were later accused of betraying their own army. The Governor-General, [[person:sir-henry-hardinge|Sir Henry Hardinge]], served under Gough in this campaign, and their relations were strained. After the war Gough was made a baron."
+   ]
+  },
+  {
+   "heading": "Chillianwala and Gujrat",
+   "when": "1848–1849",
+   "text": [
+    "In 1848 a revolt at Multan under [[person:diwan-mulraj|Diwan Mulraj]] spread into the Second Anglo-Sikh War. Gough and the new Governor-General, Lord Dalhousie, waited for the cooler season before sending a large army; some historians argue they let the revolt grow so that it would justify annexation, while others see only military caution.",
+    "Gough's army crossed into the Punjab in November 1848. On 13 January 1849 it met the Sikh army under Sher Singh at Chillianwala, late in the day and in thick scrub. The Sikh artillery was well handled, both sides claimed the field, and the Company lost over 2,000 killed and wounded. The news caused alarm in Britain, and Gough was ordered to be replaced. But at Gujrat on 21 February 1849 he began with a long artillery bombardment, and the Sikh army was broken. Its commanders surrendered in March, and [[event:annexation-of-punjab|the Punjab was annexed]].",
+    "He was made a viscount in 1849 and left India. He became a field marshal in 1862 and died in Ireland on 2 March 1869."
+   ]
+  }
+ ],
+ "legacy": [
+  "He won every major battle he fought in India, and in six years the Company's rule reached the Khyber. His critics, then and later, said he wasted soldiers' lives in frontal attacks; his admirers said his men trusted him. In Sikh memory Chillianwala stands as a battle in which the Khalsa held its own."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Gough's dispatches, Dalhousie's letters and minutes, British parliamentary papers, and accounts by officers who fought on both sides."
+  },
+  {
+   "label": "debated",
+   "text": "How much of the cost of his victories was due to his tactics, and whether he and Dalhousie delayed on purpose in 1848."
+  }
+ ],
+ "related": [
+  "sir-henry-hardinge",
+  "lord-dalhousie",
+  "diwan-mulraj"
+ ],
+ "sources": [
+  {
+   "title": "Hugh Gough, 1st Viscount Gough (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hugh_Gough,_1st_Viscount_Gough",
+   "unverified": true
+  },
+  {
+   "title": "Hugh Gough, 1st Viscount Gough (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Hugh-Gough-1st-Viscount-Gough",
+   "unverified": true
+  },
+  {
+   "title": "Robert S. Rait, The Life and Campaigns of Hugh, First Viscount Gough, Field-Marshal (1903)",
+   "url": "https://openlibrary.org/search?q=Life+and+Campaigns+of+Hugh+First+Viscount+Gough",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "muhammad-bin-qasim",
+ "name": "Muhammad bin Qasim",
+ "names": {
+  "hi": "मुहम्मद बिन क़ासिम",
+  "kn": "ಮುಹಮ್ಮದ್ ಬಿನ್ ಕಾಸಿಂ",
+  "ta": "முகமது பின் காசிம்",
+  "te": "మహమ్మద్ బిన్ ఖాసిం",
+  "ml": "മുഹമ്മദ് ബിൻ ഖാസിം"
+ },
+ "tagline": "Young Arab commander who conquered Sindh and Multan for the Umayyad caliphate in 711–713",
+ "life": "c. 695–715",
+ "regions": [
+  "northwest",
+  "west",
+  "iran"
+ ],
+ "places": [
+  "debal",
+  "multan",
+  "hyderabad_sindh"
+ ],
+ "summary": "Muhammad bin Qasim was a young Arab commander from the clan of al-Hajjaj ibn Yusuf, the Umayyad governor of Iraq. In 711–713 he led the army that took the port of Debal, defeated and killed King Dahir, and conquered Sindh and Multan. He set up the first Arab government in the Indus valley. After his patron died he was recalled to Iraq and died in prison, probably in 715.",
+ "story": [
+  {
+   "heading": "A commander at seventeen",
+   "when": "c. 695–711",
+   "text": [
+    "He came from Ta'if in Arabia and belonged to the Thaqif, the clan of [[person:al-hajjaj-ibn-yusuf|al-Hajjaj ibn Yusuf]], who ruled the eastern half of the caliphate from Iraq. After two smaller expeditions against Debal failed, al-Hajjaj chose him to lead a much larger army. Later tradition says he was only about seventeen; his exact age is not certain. The army gathered at Shiraz in Iran and marched along the coast through Makran, with siege engines sent by sea."
+   ]
+  },
+  {
+   "heading": "The conquest of Sindh",
+   "when": "711–713",
+   "text": [
+    "He took Debal after a siege; al-Baladhuri says a great catapult brought down the banner of its temple. He moved up the Indus, where some towns and chiefs made terms and others resisted. In 712 his army crossed the river and defeated [[person:dahir|Dahir]], who was killed. Brahmanabad and Aror fell, and Multan, with its famous sun temple, probably in 713. Read [[event:arab-conquest-of-sindh|the Arab conquest of Sindh]].",
+    "The sources describe killings of defenders, many captives and treasure sent to Iraq. They also describe a settlement. Al-Baladhuri reports that, with al-Hajjaj's approval, he let the people of Brahmanabad keep their temples, treated like the churches and fire temples of other protected peoples, in return for paying the jizya tax, and kept local officials and Brahmins in their roles. This became a model for Arab rule in Sindh. He is said to have planned campaigns towards Kannauj, but they never happened. Dahir's son [[person:jaisiah|Jaisiah]] kept up resistance."
+   ]
+  },
+  {
+   "heading": "Recall and death",
+   "when": "714–715",
+   "text": [
+    "Al-Hajjaj died in 714 and the caliph al-Walid in 715. The new caliph, Sulayman, was hostile to al-Hajjaj's family. Muhammad bin Qasim was recalled and imprisoned in Iraq. Al-Baladhuri says he was tortured to death at Wasit by an official who had a feud with al-Hajjaj's family. The Chachnama, written by [[person:ali-kufi|Ali Kufi]] about five centuries later, tells instead that Dahir's daughters falsely accused him and that he died sewn into a raw hide; this is usually treated as legend."
+   ]
+  }
+ ],
+ "legacy": [
+  "In Pakistan he has often been honoured as the man who brought Islam to South Asia, and Port Qasim near Karachi is named after him; others, in India and in Sindh, remember him mainly as a foreign conqueror. Historians point out that Arab traders had settled on India's coasts before him and that Islam spread in Sindh slowly, over centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Al-Baladhuri's Futuh al-Buldan, written in Iraq in the ninth century, the earliest detailed account; excavations at Banbhore near Karachi, often identified with Debal."
+  },
+  {
+   "label": "tradition",
+   "text": "The Persian Chachnama of about 1216, with letters between him and al-Hajjaj and the story of his death in a hide, much of which may be literary."
+  },
+  {
+   "label": "debated",
+   "text": "His age, how the conquest treated the people of Sindh, and how his story has been used in modern Indian and Pakistani memory."
+  }
+ ],
+ "related": [
+  "al-hajjaj-ibn-yusuf",
+  "dahir",
+  "jaisiah"
+ ],
+ "sources": [
+  {
+   "title": "Muhammad ibn Qasim (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/biography/Muhammad-ibn-Qasim",
+   "unverified": true
+  },
+  {
+   "title": "Muhammad ibn al-Qasim (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim",
+   "unverified": true
+  },
+  {
+   "title": "Manan Ahmed Asif, A Book of Conquest: The Chachnama and Muslim Origins in South Asia (Harvard University Press, 2016)",
+   "url": "https://openlibrary.org/search?q=A+Book+of+Conquest+Chachnama+Asif",
+   "unverified": true
+  }
+ ]
+}

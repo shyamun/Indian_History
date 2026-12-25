@@ -1,0 +1,88 @@
+{
+ "id": "bukka-i",
+ "name": "Bukka I",
+ "names": {
+  "hi": "बुक्का प्रथम",
+  "kn": "ಒಂದನೇ ಬುಕ್ಕ",
+  "ta": "முதலாம் புக்கர்",
+  "te": "మొదటి బుక్కరాయలు",
+  "ml": "ബുക്കൻ ഒന്നാമൻ"
+ },
+ "tagline": "Co-founder and second king of Vijayanagara, who carried its rule into the Tamil country",
+ "life": "died 1377",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "hampi",
+  "shravanabelagola",
+  "madurai"
+ ],
+ "summary": "Bukka I was one of the five sons of Sangama who founded Vijayanagara on the Tungabhadra, and he ruled it after his brother Harihara I, from about 1356 to 1377. Under him the kingdom spread into the Tamil country and began its long wars with the Bahmani Sultanate. He is remembered for a ruling of 1368 that protected both Jains and Srivaishnavas, and for an embassy to Ming China.",
+ "story": [
+  {
+   "heading": "One of five brothers",
+   "when": "before 1356",
+   "text": [
+    "Bukka and his elder brother [[person:harihara-i|Harihara I]] are the best known of the sons of Sangama. Where they came from is debated. Later chronicles say they served the Kakatiya king and the king of Kampili, were taken to Delhi and were sent back to govern for the sultan; other historians link them to the Hoysala king Ballala III. Read [[event:founding-of-vijayanagara|the founding of Vijayanagara]].",
+    "At first the brothers ruled together, each with his own area. An inscription of 1346 at Sringeri records all five, Harihara, Kampana, Bukka, Marappa and Muddappa, celebrating their conquests and making a grant to the matha there. By then the Hoysala lands had passed to them, after Ballala III was killed in 1343."
+   ]
+  },
+  {
+   "heading": "King of Vijayanagara",
+   "when": "c. 1356–1377",
+   "text": [
+    "Bukka succeeded Harihara around 1356. His son [[person:kumara-kampana|Kumara Kampana]] marched into the Tamil country, defeated the Sambuvaraya rulers near Kanchipuram and attacked the sultanate of Madurai, which was finally ended around 1378, just after Bukka's death. Kampana's queen Gangadevi told of the campaign in a Sanskrit poem, the Madhuravijayam.",
+    "To the north lay the new Bahmani Sultanate. From the 1360s Bukka fought its second sultan, Muhammad Shah I, for the Raichur doab between the Krishna and the Tungabhadra, in wars with great loss of life among soldiers and civilians. Later chronicles say that the two sides at last agreed to spare people who were not fighting. Chinese records mention an embassy from Bukka to the Ming court in 1374."
+   ]
+  },
+  {
+   "heading": "Two faiths, one kingdom",
+   "when": "1368",
+   "text": [
+    "A record of 1368 at Shravanabelagola says that the Jains complained of harm by followers of the Srivaishnava tradition. Bukka called leaders of both sides, joined their hands, and declared that both faiths should be protected equally, and the ruling was cut in stone.",
+    "His court also supported Sanskrit learning, and the great commentary on the Vedas by [[person:sayana|Sayana]] and his fellow scholars is linked with his patronage. When Bukka died in 1377, his son Harihara II succeeded him and took full imperial titles."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned a frontier state on the Tungabhadra into the main power of the south, and his ruling at Shravanabelagola is often cited as an early royal pledge to protect more than one faith."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions such as the 1346 record of the five brothers at Sringeri and the 1368 ruling at Shravanabelagola; Gangadevi's Madhuravijayam; Chinese records of the embassy of 1374."
+  },
+  {
+   "label": "tradition",
+   "text": "Firishta's account of the wars with the Bahmanis, written around 1600, and later chronicles of the brothers' service to Delhi."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the brothers came from the Telugu or the Kannada country, and whether they had served the Kakatiyas, Kampili or the Hoysalas."
+  }
+ ],
+ "related": [
+  "harihara-i",
+  "kumara-kampana",
+  "gangadevi"
+ ],
+ "sources": [
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire (Vijayanagar) (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/ebooks/3310",
+   "unverified": true
+  },
+  {
+   "title": "Bukka Raya I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bukka_Raya_I",
+   "unverified": true
+  }
+ ]
+}

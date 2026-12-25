@@ -1,0 +1,74 @@
+{
+ "id": "bhikaiji-cama",
+ "name": "Bhikaiji Cama",
+ "names": {
+  "hi": "भीकाजी कामा",
+  "kn": "ಭಿಕಾಜಿ ಕಾಮಾ",
+  "ta": "பிகாய்ஜி காமா",
+  "te": "భికాజీ కామా",
+  "ml": "ഭിക്കാജി കാമ"
+ },
+ "tagline": "Bombay Parsi woman who raised a flag of Indian independence at Stuttgart in 1907 and spent three decades in exile in Europe",
+ "life": "1861–1936",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "bombay"
+ ],
+ "summary": "Bhikaiji Cama, born into a wealthy Parsi family of Bombay, went to Europe for treatment after falling ill while nursing plague victims, and stayed there for more than thirty years. On 22 August 1907, at the International Socialist Congress in Stuttgart, she unfurled a flag of Indian independence and asked the delegates to support India's freedom. From Paris she published revolutionary papers and helped send pamphlets and arms to India. She was allowed home only in 1935 and died in Bombay the next year.",
+ "story": [
+  {
+   "heading": "Bombay",
+   "when": "1861–1902",
+   "text": [
+    "She was born in Bombay in 1861 into the Patel family, wealthy Parsi merchants. In 1885 she married Rustom Cama, a Bombay lawyer. When plague struck Bombay in 1896 she worked among the sick and fell ill herself. In 1902 she was sent to Europe to recover."
+   ]
+  },
+  {
+   "heading": "Stuttgart",
+   "when": "1902–1909",
+   "text": [
+    "In London she worked for [[person:dadabhai-naoroji|Dadabhai Naoroji]]'s campaign to enter the British Parliament in 1906, and came to know [[person:shyamji-krishna-varma|Shyamji Krishna Varma]] and the young men of India House, whose politics were more radical than Naoroji's.",
+    "On 22 August 1907 she spoke at the International Socialist Congress in Stuttgart, in Germany, and raised a flag of green, saffron and red stripes with the words 'Vande Mataram' across the middle. It is often called the first Indian national flag shown abroad, and it was one of the models for later flags."
+   ]
+  },
+  {
+   "heading": "Paris",
+   "when": "1909–1936",
+   "text": [
+    "She made her home in Paris, which became a meeting place for Indian exiles. After 1909 she brought out a monthly paper, Bande Mataram, and helped smuggle pamphlets and arms into India. She was close to [[person:vinayak-damodar-savarkar|V. D. Savarkar]] and worked for his cause after his arrest in 1910. During the First World War the French authorities restricted her movements.",
+    "The British refused to let her return unless she gave up her political work. In November 1935, old and ill, she came back to Bombay. She died there on 13 August 1936."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is remembered as one of the first Indian women to speak for independence on a world stage, and her Stuttgart flag as a forerunner of the national flag."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Reports of the Stuttgart congress, her papers, British intelligence files on Indian exiles in Europe, and letters."
+  },
+  {
+   "label": "tradition",
+   "text": "Details of the Stuttgart speech and of the flag's design are told in slightly different ways in later accounts."
+  }
+ ],
+ "related": [
+  "dadabhai-naoroji",
+  "shyamji-krishna-varma",
+  "vinayak-damodar-savarkar"
+ ],
+ "sources": [
+  {
+   "title": "Madame Cama (Making Britain, The Open University)",
+   "url": "https://university.open.ac.uk/research-projects/making-britain/content/madame-cama"
+  },
+  {
+   "title": "Bhikaiji Cama (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhikaiji_Cama",
+   "unverified": true
+  }
+ ]
+}

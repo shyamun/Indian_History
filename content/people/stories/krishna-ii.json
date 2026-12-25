@@ -1,0 +1,75 @@
+{
+ "id": "krishna-ii",
+ "name": "Krishna II",
+ "names": {
+  "hi": "कृष्ण द्वितीय",
+  "kn": "ಎರಡನೇ ಕೃಷ್ಣ",
+  "ta": "இரண்டாம் கிருஷ்ணர்",
+  "te": "రెండవ కృష్ణుడు",
+  "ml": "കൃഷ്ണൻ രണ്ടാമൻ"
+ },
+ "tagline": "Rashtrakuta king at Manyakheta, c. 878–914, who fought the Pratiharas, the Eastern Chalukyas and the Cholas",
+ "life": "r. c. 878–914",
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "places": [
+  "manyakheta",
+  "ujjain"
+ ],
+ "summary": "Krishna II, son of Amoghavarsha I, ruled the Rashtrakuta kingdom from Manyakheta in the Deccan for more than thirty years. He fought the Pratihara king Mihira Bhoja around Malwa and the Narmada, the Eastern Chalukyas of Vengi in the east, and the Cholas in the south, where he tried to see his grandson on the throne. Most of these wars brought no lasting gains, but he kept his father's kingdom together. His grandson Indra III succeeded him.",
+ "story": [
+  {
+   "heading": "Son of Amoghavarsha",
+   "when": "c. 878",
+   "text": [
+    "He was the son of [[person:amoghavarsha-i|Amoghavarsha I]], whose long reign was remembered for peace and learning. Krishna may already have taken over the work of government in his father's last years. He used the title Akalavarsha. He married a princess of the Haihaya family of Chedi in central India. Like his father, he gave grants to Jain teachers and temples, as well as to Hindu ones."
+   ]
+  },
+  {
+   "heading": "Wars on three sides",
+   "when": "c. 878–914",
+   "text": [
+    "In the north he fought [[person:mihira-bhoja|Mihira Bhoja]] of Kannauj around Malwa and the Narmada. Both sides claimed victory, Ujjain was threatened more than once, and the Narmada stayed roughly the frontier. Read [[event:mihira-bhoja|the wars of Mihira Bhoja]].",
+    "In the east, the Eastern Chalukyas of Vengi, in the deltas of the Godavari and the Krishna, were old rivals. Early in his reign their king Vijayaditya III drove deep into Rashtrakuta lands. After Vijayaditya's death, around 892, Krishna's armies defeated his successor Bhima I and took him prisoner for a time. Bhima escaped, recovered Vengi and later beat the Rashtrakutas again.",
+    "In the south, Krishna's daughter married the Chola king [[person:aditya-i|Aditya I]]. When Aditya died, the throne went to [[person:parantaka-i|Parantaka I]] rather than to Kannaradeva, Aditya's son by the Rashtrakuta princess and Krishna's grandson. Krishna invaded the Chola country with allied chiefs, but Chola records say that Parantaka defeated the Rashtrakuta army at Vallala."
+   ]
+  }
+ ],
+ "legacy": [
+  "He held the kingdom together through long and costly wars. His grandson Indra III went on to sack Kannauj around 916."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Rashtrakuta copper plates and stone inscriptions, and the records of his enemies: the Pratiharas, the Eastern Chalukyas and the Cholas."
+  },
+  {
+   "label": "debated",
+   "text": "Who won his many battles. Each dynasty's records claim victories over the others, and they rarely give places or dates."
+  }
+ ],
+ "related": [
+  "amoghavarsha-i",
+  "mihira-bhoja",
+  "indra-iii"
+ ],
+ "sources": [
+  {
+   "title": "A. S. Altekar, The Rashtrakutas and Their Times (Oriental Book Agency, 1934)",
+   "url": "https://openlibrary.org/search?q=The+Rashtrakutas+and+Their+Times+Altekar",
+   "unverified": true
+  },
+  {
+   "title": "Rashtrakuta dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Rashtrakuta-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Krishna II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Krishna_II",
+   "unverified": true
+  }
+ ]
+}

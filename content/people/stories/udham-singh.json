@@ -1,0 +1,88 @@
+{
+ "id": "udham-singh",
+ "name": "Udham Singh",
+ "names": {
+  "hi": "ऊधम सिंह",
+  "kn": "ಉಧಮ್ ಸಿಂಗ್",
+  "ta": "உதம் சிங்",
+  "te": "ఉధమ్ సింగ్",
+  "ml": "ഉധം സിങ്"
+ },
+ "tagline": "Punjabi revolutionary who shot Sir Michael O'Dwyer in London in 1940 to avenge Jallianwala Bagh, and was hanged for it",
+ "life": "1899–1940",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "amritsar"
+ ],
+ "summary": "Udham Singh grew up in an orphanage in Amritsar and was marked for life by the massacre at Jallianwala Bagh in 1919. He worked abroad, came into contact with the Ghadar revolutionaries and spent about four years in jail in Punjab for keeping arms. On 13 March 1940, in London, he shot dead Sir Michael O'Dwyer, who had governed Punjab in 1919. He was hanged at Pentonville prison that July, and in India he is honoured as a martyr.",
+ "story": [
+  {
+   "heading": "Amritsar",
+   "when": "1899–1927",
+   "text": [
+    "He was born at Sunam in Punjab on 26 December 1899 and named Sher Singh. He lost his parents young and grew up in the Central Khalsa Orphanage in Amritsar, where he took the name Udham Singh. He was in Amritsar in April 1919, when troops under [[person:reginald-dyer|General Dyer]] fired on a crowd at [[event:jallianwala-bagh|Jallianwala Bagh]]. Tradition says he was in the Bagh that day; this cannot be confirmed. He is said to have vowed to avenge the dead.",
+    "In the early 1920s he went abroad. Records show he worked in the United States, for a time in Detroit, and in California he came into contact with the Ghadar Party, which wanted to end British rule by force."
+   ]
+  },
+  {
+   "heading": "Prison and London",
+   "when": "1927–1940",
+   "text": [
+    "He came back to India in 1927 and was arrested in Punjab for keeping arms without a licence. He was sentenced to five years and released in October 1931. In 1934 he reached London. He lived by odd jobs: as a pedlar, as an extra in films and as a carpenter."
+   ]
+  },
+  {
+   "heading": "Caxton Hall",
+   "when": "1940",
+   "text": [
+    "On 13 March 1940 he went to a meeting of the East India Association and the Royal Central Asian Society at Caxton Hall in London. Among the speakers was [[person:michael-o-dwyer|Sir Michael O'Dwyer]], who had been lieutenant-governor of Punjab in 1919 and had approved Dyer's action. Udham Singh fired a revolver, killing O'Dwyer and wounding Lord Zetland, the Secretary of State for India, and two others. He did not try to escape.",
+    "In Brixton prison he went on hunger strike for weeks and was force-fed. At his trial at the Old Bailey on 4 and 5 June 1940, with [[person:v-k-krishna-menon|V. K. Krishna Menon]] among his lawyers, he called himself Ram Mohammad Singh Azad, a name joining Hinduism, Islam and Sikhism. He did not deny the killing. He was sentenced to death and hanged at Pentonville on 31 July 1940.",
+    "In India the killing was celebrated by some and disowned by Gandhi and Nehru. In 1974, at the Indian government's request, his remains were brought back and cremated at Sunam. A district of Uttarakhand, Udham Singh Nagar, is named after him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered in Punjab and across India as the man who made the ruler of 1919 answer for Jallianwala Bagh, and his chosen name as a sign of unity between faiths."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Police and court records of 1940, reports of the trial, debates in Parliament, and Indian and British newspapers."
+  },
+  {
+   "label": "tradition",
+   "text": "That he was in the Bagh on 13 April 1919 and vowed revenge there."
+  },
+  {
+   "label": "debated",
+   "text": "How to judge the killing: an act of political justice to his admirers, a murder to his British judges and an act Gandhi and Nehru would not approve."
+  }
+ ],
+ "related": [
+  "michael-o-dwyer",
+  "reginald-dyer",
+  "bhagat-singh"
+ ],
+ "sources": [
+  {
+   "title": "Udham Singh (Making Britain, The Open University)",
+   "url": "https://www5.open.ac.uk/research-projects/making-britain/content/udham-singh"
+  },
+  {
+   "title": "Udham Singh: Avenger of the Amritsar Massacre (UCLA South Asia)",
+   "url": "https://southasia.ucla.edu/history-politics/british-india/udham-singh-avenger-amritsar-massacre"
+  },
+  {
+   "title": "Sir Michael O'Dwyer (Assassination), House of Commons, 14 March 1940 (Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1940/mar/14/sir-michael-odwyer-assassination",
+   "unverified": true
+  },
+  {
+   "title": "Anita Anand, The Patient Assassin (2019)",
+   "url": "https://openlibrary.org/search?q=The+Patient+Assassin+Anand",
+   "unverified": true
+  }
+ ]
+}
