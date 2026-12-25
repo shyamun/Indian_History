@@ -1,0 +1,82 @@
+{
+ "id": "ganesh-shankar-vidyarthi",
+ "name": "Ganesh Shankar Vidyarthi",
+ "names": {
+  "hi": "गणेश शंकर विद्यार्थी",
+  "kn": "ಗಣೇಶ ಶಂಕರ ವಿದ್ಯಾರ್ಥಿ",
+  "ta": "கணேஷ் சங்கர் வித்யார்த்தி",
+  "te": "గణేశ్ శంకర్ విద్యార్థి",
+  "ml": "ഗണേഷ് ശങ്കർ വിദ്യാർഥി"
+ },
+ "tagline": "Kanpur editor of the Hindi weekly Pratap, Congress leader and friend of young revolutionaries, killed while rescuing people in the riots of 1931",
+ "life": "1890–1931",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "kanpur",
+  "prayagraj"
+ ],
+ "summary": "Ganesh Shankar Vidyarthi founded the Hindi paper Pratap in Kanpur in 1913 and made it a voice for peasants, mill workers and the freedom movement. He was jailed five times, led the Congress in the United Provinces and sheltered young revolutionaries, among them Bhagat Singh. In March 1931, when riots broke out in Kanpur, he went into the streets to rescue people of both communities and was killed by a mob.",
+ "story": [
+  {
+   "heading": "The young journalist",
+   "when": "1890–1913",
+   "text": [
+    "He was born on 26 October 1890 at Allahabad. His father, Jai Narayan, was a poor schoolteacher at Mungaoli in Gwalior state, where Ganesh grew up. He passed the high school examination in 1907 but could not afford college, and worked as a clerk and a teacher. He took the pen-name 'Vidyarthi', student.",
+    "He wrote for nationalist papers, and in 1911 became an assistant to Mahavir Prasad Dwivedi on the Hindi monthly Saraswati in Allahabad, then joined the political weekly Abhyudaya."
+   ]
+  },
+  {
+   "heading": "Pratap",
+   "when": "1913–1930",
+   "text": [
+    "In 1913 he started the weekly Pratap in Kanpur. It took up the causes of the peasants of Rae Bareli, the textile workers of Kanpur and the people of the princely states, and it brought him many prosecutions, fines and five prison sentences. In 1920 he began a daily edition and was given two years' rigorous imprisonment for his writing on the Rae Bareli peasants.",
+    "He supported young revolutionaries, and [[person:bhagat-singh|Bhagat Singh]] worked at Pratap for a time under a false name. He helped organise the Congress session at Kanpur in 1925, presided over by [[person:sarojini-naidu|Sarojini Naidu]], sat in the United Provinces Legislative Council for the Swaraj Party from 1925 to 1929, and founded a workers' union in Kanpur. In 1929 he became president of the provincial Congress, and in 1930 he led the civil disobedience campaign in the province until he was arrested. He was released in March 1931 under the Gandhi–Irwin pact."
+   ]
+  },
+  {
+   "heading": "Death in the riots",
+   "when": "March 1931",
+   "text": [
+    "Bhagat Singh was hanged on 23 March 1931. Soon after, a protest strike in Kanpur turned into riots between Hindus and Muslims. Vidyarthi was due to go to the Congress session at Karachi, but stayed and went into the riot-hit lanes to rescue people of both communities. On 25 March 1931 he was attacked by a mob and killed; his body was found some days later.",
+    "[[person:mahatma-gandhi|Gandhi]] wrote in Young India that his death was one to be envied by all, and hoped his blood would bind the two communities together. The Congress appointed a committee to inquire into the riots, and its report remains one of the main records of them."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as a model of brave, independent Hindi journalism and of a death given for communal peace. Kanpur's airport, renamed in 2017, and its government medical college carry his name, and the President of India gives a journalism award in his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The files of Pratap, court and police records of his prosecutions, the Congress inquiry report on the Kanpur riots of 1931, and Gandhi's writings."
+  },
+  {
+   "label": "tradition",
+   "text": "Details of whom he saved in his last hours come from eyewitnesses and family accounts, which differ in places."
+  }
+ ],
+ "related": [
+  "bhagat-singh",
+  "mahatma-gandhi",
+  "sarojini-naidu"
+ ],
+ "sources": [
+  {
+   "title": "Ganesh Shankar Vidyarthi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ganesh_Shankar_Vidyarthi",
+   "unverified": true
+  },
+  {
+   "title": "N. Gerald Barrier (editor), Roots of Communal Politics (report of the Kanpur Riots Enquiry Committee, 1931; reprinted 1976)",
+   "url": "https://openlibrary.org/search?q=Roots+of+Communal+Politics+Barrier",
+   "unverified": true
+  },
+  {
+   "title": "Bipan Chandra and others, India’s Struggle for Independence (Penguin, 1989)",
+   "url": "https://openlibrary.org/search?q=India%27s+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  }
+ ]
+}

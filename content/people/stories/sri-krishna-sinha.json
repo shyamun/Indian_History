@@ -1,0 +1,80 @@
+{
+ "id": "sri-krishna-sinha",
+ "name": "Sri Krishna Sinha",
+ "names": {
+  "hi": "श्रीकृष्ण सिन्हा",
+  "kn": "ಶ್ರೀಕೃಷ್ಣ ಸಿನ್ಹಾ",
+  "ta": "ஸ்ரீகிருஷ்ண சின்ஹா",
+  "te": "శ్రీకృష్ణ సిన్హా",
+  "ml": "ശ്രീകൃഷ്ണ സിൻഹ"
+ },
+ "tagline": "Munger lawyer and Congress leader, 'Bihar Kesari', who was premier of Bihar in 1937 and its chief minister from 1946 until his death",
+ "life": "1887–1961",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "patna"
+ ],
+ "summary": "Sri Krishna Sinha, known in Bihar as 'Shri Babu', gave up a law practice in Munger to join non-cooperation in 1921 and became the leading Congress figure of the province. He was jailed again and again, and in 1937 he became Bihar's first premier. From 1946 until his death in 1961 he led the government of Bihar, which under him was the first state to abolish zamindari.",
+ "story": [
+  {
+   "heading": "Lawyer to satyagrahi",
+   "when": "1887–1936",
+   "text": [
+    "He was born on 21 October 1887 at Maur, near Barbigha in Munger district. He studied at Patna College and took degrees from Calcutta University, and began practising law at Munger in 1915. Records say he first met [[person:mahatma-gandhi|Gandhi]] in 1916 at the Central Hindu College in Benares.",
+    "In 1921 he gave up his practice to join the non-cooperation movement, and he was first arrested in 1922. In the [[event:salt-march|salt satyagraha]] of 1930 he made salt at Garhpura and was badly scalded when the police arrested him. He spent much of the early 1930s in jail, including Hazaribagh jail. His speeches earned him the name 'Bihar Kesari', the lion of Bihar."
+   ]
+  },
+  {
+   "heading": "Premier of Bihar",
+   "when": "1937–1946",
+   "text": [
+    "When the [[dynasty:congress|Congress]] won the provincial elections of 1937, he became premier of Bihar on 20 July, with Anugrah Narayan Sinha as his closest colleague. The two resigned for a time when the governor refused to release political prisoners, and returned when the dispute was settled. In 1939 he resigned with the other Congress ministries when Britain took India into the Second World War without asking Indians.",
+    "Gandhi chose him as the first satyagrahi of Bihar in the individual satyagraha of 1940, and he was jailed for nine months. He was arrested again on 10 August 1942, at the start of [[event:quit-india|Quit India]], and released in 1944."
+   ]
+  },
+  {
+   "heading": "Chief minister",
+   "when": "1946–1961",
+   "text": [
+    "He became premier again in 1946 and stayed on as chief minister after independence. His government passed the laws that abolished zamindari, and Bihar was the first state to do so, though landlords challenged the laws in the courts. Big projects of these years included the Sindri fertiliser factory, the Damodar Valley Corporation, which he supported, and the Rajendra Setu, the rail and road bridge over the Ganga at Mokama, finished in 1959. In 1953 he led Dalits into the Baidyanath temple at Deoghar. He died in office in Patna on 31 January 1961."
+   ]
+  }
+ ],
+ "legacy": [
+  "He led Bihar for more than fifteen years and is remembered for abolishing zamindari and for the factories and bridges of the first five-year plans."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Government and legislature records of Bihar, the land reform laws and court cases on them, newspaper reports, and Gandhi's writings of 1940."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories of his courage at Garhpura and the origin of the name 'Bihar Kesari' are told mainly in biographies written by admirers."
+  }
+ ],
+ "related": [
+  "rajendra-prasad",
+  "jayaprakash-narayan",
+  "swami-sahajanand-saraswati"
+ ],
+ "sources": [
+  {
+   "title": "Shri Krishna Sinha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shri_Krishna_Sinha",
+   "unverified": true
+  },
+  {
+   "title": "Bipan Chandra and others, India’s Struggle for Independence (Penguin, 1989)",
+   "url": "https://openlibrary.org/search?q=India%27s+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  },
+  {
+   "title": "Walter Hauser, The Bihar Provincial Kisan Sabha, 1929–1942 (Manohar, 1994)",
+   "url": "https://openlibrary.org/search?q=Bihar+Provincial+Kisan+Sabha+Hauser",
+   "unverified": true
+  }
+ ]
+}

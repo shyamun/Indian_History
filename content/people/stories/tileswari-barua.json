@@ -1,0 +1,72 @@
+{
+ "id": "tileswari-barua",
+ "name": "Tileswari Barua",
+ "names": {
+  "hi": "तिलेश्वरी बरुआ",
+  "kn": "ತಿಲೇಶ್ವರಿ ಬರುವಾ",
+  "ta": "திலேஸ்வரி பருவா",
+  "te": "తిలేశ్వరి బరువా",
+  "ml": "തിലേശ്വരി ബറുവ"
+ },
+ "tagline": "Twelve-year-old girl shot at Dhekiajuli in Assam on 20 September 1942, often called the youngest martyr of the freedom struggle",
+ "life": "c. 1930–1942",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "dhekiajuli"
+ ],
+ "summary": "Tileswari Barua was a girl of about twelve from a village near Dhekiajuli, in Darrang district of Assam. On 20 September 1942 she joined a procession of villagers marching on the Dhekiajuli police station to hoist the national flag. The police fired; she was shot and is counted among the dozen or more people who died. Her story was little known outside Assam until a book about the Dhekiajuli firing appeared in recent years.",
+ "story": [
+  {
+   "heading": "The march on Dhekiajuli",
+   "when": "20 September 1942",
+   "text": [
+    "She was the only daughter of Bhabakanta Barua, a small farmer of Nij Bargaon village near Dhekiajuli. Accounts say she was moved by the patriotic songs of the Assamese poet Jyotiprasad Agarwala.",
+    "In September 1942 volunteers of the [[event:quit-india|Quit India movement]] in Assam marched on police stations to raise the national flag. On 20 September, the same day that [[person:kanaklata-barua|Kanaklata Barua]] was shot at Gohpur in the same district, several hundred people marched on the Dhekiajuli police station. The police opened fire. Peasants, women and tea-garden workers were among the dead.",
+    "Tileswari was hit. According to the account collected by the writer Samudra Gupta Kashyap, volunteers carried her out and a relative tried to take her to safety, but men said to have been hired by the police attacked them on the way. She was then taken away in a police truck and never returned, alive or dead, so where and how she died is not known."
+   ]
+  },
+  {
+   "heading": "Remembered",
+   "when": "1942–2021",
+   "text": [
+    "Local chroniclers counted about fourteen or fifteen people killed at Dhekiajuli, and Kashyap counted more who died of their wounds later. The day is kept as Martyrs' Day in Dhekiajuli. His book, Dhekiajuli 1942: The Untold Story, brought her story to wider notice, and in February 2021 Prime Minister [[person:narendra-modi|Narendra Modi]] paid tribute to the martyrs of Dhekiajuli, Tileswari among them, during a visit to the town."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is often called the youngest martyr of India's freedom struggle, and her name stands beside those of Kanaklata Barua and [[person:bhogeswari-phukanani|Bhogeswari Phukanani]] among the women of Assam killed in 1942."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Records of the Dhekiajuli firing and lists of the dead, gathered by local chroniclers and in Samudra Gupta Kashyap's book; news reports of 2021."
+  },
+  {
+   "label": "debated",
+   "text": "The number killed at Dhekiajuli differs between accounts, and her exact age, the place of her death and even the spelling of her name in official lists are uncertain."
+  }
+ ],
+ "related": [
+  "kanaklata-barua",
+  "bhogeswari-phukanani",
+  "kushal-konwar"
+ ],
+ "sources": [
+  {
+   "title": "PM recognises India's youngest martyr Tileswari Barua after eight decades (The Sentinel, 8 February 2021)",
+   "url": "https://www.sentinelassam.com/topheadlines/pm-recognises-indias-youngest-martyr-tileswari-barua-after-eight-decades-523847"
+  },
+  {
+   "title": "Samudra Gupta Kashyap, Dhekiajuli 1942: The Untold Story",
+   "url": "https://openlibrary.org/search?q=Dhekiajuli+1942+The+Untold+Story",
+   "unverified": true
+  },
+  {
+   "title": "Tileswari Barua (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tileswari_Barua",
+   "unverified": true
+  }
+ ]
+}

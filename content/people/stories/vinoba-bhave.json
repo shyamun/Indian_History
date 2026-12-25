@@ -1,0 +1,82 @@
+{
+ "id": "vinoba-bhave",
+ "name": "Vinoba Bhave",
+ "names": {
+  "hi": "विनोबा भावे",
+  "kn": "ವಿನೋಬಾ ಭಾವೆ",
+  "ta": "வினோபா பாவே",
+  "te": "వినోబా భావే",
+  "ml": "വിനോബാ ഭാവെ"
+ },
+ "tagline": "Gandhi's disciple, the first individual satyagrahi of 1940, who later walked across India asking landowners to give land to the landless",
+ "life": "1895–1982",
+ "regions": [
+  "central",
+  "west",
+  "deccan"
+ ],
+ "places": [
+  "wardha",
+  "nalgonda"
+ ],
+ "summary": "Vinoba Bhave left his studies in 1916 to join Gandhi and became one of his closest followers, known for his learning and his simple life. In October 1940 Gandhi chose him as the first person to court arrest in the individual satyagraha against the war. After independence he walked across India for years asking landowners to give land to the landless, the Bhoodan movement, which began in Telangana in 1951. His words in support of the Emergency in 1975 were held against him by many.",
+ "story": [
+  {
+   "heading": "The disciple",
+   "when": "1895–1940",
+   "text": [
+    "He was born on 11 September 1895 at Gagode, a village in the Konkan in Maharashtra. In 1916 he left his studies and, in June, joined [[person:mahatma-gandhi|Gandhi]] at the Kochrab ashram in Ahmedabad. He learned Sanskrit and several Indian languages, spun and worked with his hands, and Gandhi sent him to run the ashram at Wardha. He took part in the flag satyagraha in Nagpur in 1923 and was jailed several times."
+   ]
+  },
+  {
+   "heading": "The first satyagrahi",
+   "when": "1940–1947",
+   "text": [
+    "When Britain declared India at war in 1939 without asking Indian leaders, Gandhi chose a limited protest. Selected people would, one by one, make a speech against the war and court arrest. On 17 October 1940 Vinoba was the first, near Wardha; [[person:jawaharlal-nehru|Jawaharlal Nehru]] was the second. He was jailed again during the [[event:quit-india|Quit India]] years."
+   ]
+  },
+  {
+   "heading": "Gift of land",
+   "when": "1951–1982",
+   "text": [
+    "In April 1951 he was walking through Telangana, where communist-led peasants had been fighting landlords. At Pochampalli, in Nalgonda district, landless families asked for land, and a landowner offered a hundred acres. From this began Bhoodan, the 'gift of land'. For more than a decade Vinoba walked from village to village across India, asking landowners to give a share of their land, and later whole villages to hold land in common, which he called Gramdan. Millions of acres were pledged; reports say that only a part of it, often poor land, was ever handed over to the landless. In 1958 he received the first Ramon Magsaysay Award.",
+    "When [[event:the-emergency|the Emergency]] was declared in 1975, he described it as an 'anushasan parva', a time of discipline. The government used his words to support its rule, and critics called him a 'government saint'; his followers said his words were misread. [[person:jayaprakash-narayan|Jayaprakash Narayan]], who had once joined his land campaign, was then in jail. Vinoba lived his last years at his ashram at Paunar near Wardha, where he refused food and medicine at the end and died on 15 November 1982. He was given the Bharat Ratna after his death, in 1983."
+   ]
+  }
+ ],
+ "legacy": [
+  "Bhoodan was the largest attempt in independent India to change who owns land by asking rather than by law or force; its results are still argued over."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own talks and writings, Gandhi's letters, records of the individual satyagraha, and reports of the Bhoodan movement and of the land actually given."
+  },
+  {
+   "label": "debated",
+   "text": "How much land Bhoodan really transferred, and what he meant by his remark on the Emergency."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "jayaprakash-narayan",
+  "jawaharlal-nehru"
+ ],
+ "sources": [
+  {
+   "title": "Vinoba Bhave convinced landowners to donate 15 lakh acres (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/vinoba-bhave-convinced-landowners-donate-15-lakh-acres-emergency-made-sarkari-sant/2357389",
+   "unverified": true
+  },
+  {
+   "title": "Vinoba Bhave (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+   "unverified": true
+  },
+  {
+   "title": "Bipan Chandra and others, India's Struggle for Independence, 1857–1947 (Penguin, 1988)",
+   "url": "https://openlibrary.org/search?q=India%27s+Struggle+for+Independence+Bipan+Chandra",
+   "unverified": true
+  }
+ ]
+}

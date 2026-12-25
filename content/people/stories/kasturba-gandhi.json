@@ -1,0 +1,82 @@
+{
+ "id": "kasturba-gandhi",
+ "name": "Kasturba Gandhi",
+ "names": {
+  "hi": "कस्तूरबा गांधी",
+  "kn": "ಕಸ್ತೂರಬಾ ಗಾಂಧಿ",
+  "ta": "கஸ்தூர்பா காந்தி",
+  "te": "కస్తూర్బా గాంధీ",
+  "ml": "കസ്തൂർബാ ഗാന്ധി"
+ },
+ "tagline": "Wife of Mahatma Gandhi, called 'Ba', who went to jail in South Africa and India and died a prisoner in the Aga Khan Palace in 1944",
+ "life": "1869–1944",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "pune",
+  "champaran",
+  "rajkot"
+ ],
+ "summary": "Kasturba Kapadia was married to Mohandas Gandhi at thirteen and shared his life for more than sixty years, in South Africa and in India. She ran the households of his ashrams, worked among village women, and went to jail herself, first in South Africa in 1913 and then several times in India. Arrested in August 1942, she was held with Gandhi in the Aga Khan Palace at Poona, where she died on 22 February 1944. People called her 'Ba', mother.",
+ "story": [
+  {
+   "heading": "Porbandar and South Africa",
+   "when": "1869–1914",
+   "text": [
+    "She was born on 11 April 1869 at Porbandar in Kathiawar, the daughter of a merchant, Gokuldas Makhanji. She was engaged as a child and in 1882, at thirteen, was married to [[person:mahatma-gandhi|Mohandas Gandhi]], who was the same age. They had four sons: Harilal, Manilal, Ramdas and Devdas.",
+    "In the 1890s she joined Gandhi in South Africa, where they lived for many years, later at the Phoenix settlement near Durban and at Tolstoy Farm near Johannesburg. Gandhi's own autobiography admits that he was a jealous and demanding husband in their early years, and he later said that her quiet refusals had taught him about resistance without violence. In 1913 a court ruling refused to recognise Hindu and Muslim marriages. She joined the women who crossed into the Transvaal in protest and was jailed for three months with hard labour."
+   ]
+  },
+  {
+   "heading": "The ashrams and the jails",
+   "when": "1915–1942",
+   "text": [
+    "Back in India she ran the large shared households of Gandhi's ashrams, first at Sabarmati and later at Sevagram near Wardha. In 1917 she went with him to Champaran in Bihar, where she taught village women about health and cleanliness and helped start schools.",
+    "She took part in the national campaigns herself and was jailed several times. In 1939, during the people's movement in the princely state of Rajkot, where Gandhi's father had once been dewan, she was among those arrested."
+   ]
+  },
+  {
+   "heading": "The Aga Khan Palace",
+   "when": "1942–1944",
+   "text": [
+    "When the [[event:quit-india|Quit India]] movement began in August 1942, the government arrested Gandhi and the whole Congress leadership. Kasturba was arrested too and held with him in the Aga Khan Palace at Poona. There, within days, Gandhi's secretary Mahadev Desai died.",
+    "Her health failed in prison. She died on 22 February 1944, with her head in Gandhi's lap. She was cremated in the palace grounds, where her memorial stands. The government released Gandhi a few months later."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is remembered as Ba, and many hospitals, schools and women's institutions in India are named after her. Her life with Gandhi, full of disagreement as well as devotion, is now often told as a story in its own right."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Gandhi's autobiography and letters, the records of the South African campaign of 1913, and the government's records of the detention at the Aga Khan Palace."
+  },
+  {
+   "label": "tradition",
+   "text": "She wrote little herself, so most of what we know of her thoughts comes from Gandhi and from the memoirs of people around them."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "rajkumari-amrit-kaur",
+  "sarojini-naidu"
+ ],
+ "sources": [
+  {
+   "title": "Biography of Kasturba Gandhi (mkgandhi.org, Gandhi Book Centre)",
+   "url": "https://www.mkgandhi.org/ebks/biography-of-kasturba-gandhi.pdf"
+  },
+  {
+   "title": "Kasturba Gandhi (South African History Online)",
+   "url": "https://sahistory.org.za/people/kasturba-gandhi",
+   "unverified": true
+  },
+  {
+   "title": "Kasturba Gandhi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kasturba_Gandhi",
+   "unverified": true
+  }
+ ]
+}

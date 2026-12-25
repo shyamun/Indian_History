@@ -1,0 +1,71 @@
+{
+ "id": "hemu-kalani",
+ "name": "Hemu Kalani",
+ "names": {
+  "hi": "हेमू कालाणी",
+  "kn": "ಹೇಮು ಕಲಾನಿ",
+  "ta": "ஹேமு கலானி",
+  "te": "హేము కలానీ",
+  "ml": "ഹേമു കലാനി"
+ },
+ "tagline": "Nineteen-year-old student of Sukkur in Sindh who was hanged in 1943 for trying to derail a military train during the Quit India movement",
+ "life": "1923–1943",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "sukkur"
+ ],
+ "summary": "Hemu Kalani was a student from Sukkur in Sindh and a leader of the youth group Swaraj Sena. In October 1942, during the Quit India movement, he tried with friends to derail a train carrying troops and arms by loosening the rails. He was caught, refused to name his companions, and was sentenced to death under martial law. He was hanged on 21 January 1943, aged nineteen, and is remembered in India as one of the youngest martyrs of the movement.",
+ "story": [
+  {
+   "heading": "A boy of Sukkur",
+   "when": "1923–1942",
+   "text": [
+    "Hemandas Kalani was born in Sukkur, on the Indus, to a Sindhi Hindu family; his father was a contractor. Most accounts give his birth date as 23 March 1923, though a school register gives 1922. An uncle was a Congress leader in the town. At school he was known for wrestling and for swimming in the Indus.",
+    "He joined the Swaraj Sena, a group of young people linked to the Congress, and became one of its leaders. Reports say that by 1942 he and his friends had come to believe that protest alone would not drive the British out."
+   ]
+  },
+  {
+   "heading": "The train and the gallows",
+   "when": "October 1942–January 1943",
+   "text": [
+    "During the [[event:quit-india|Quit India]] movement, in October 1942, he learned that a military train carrying troops and arms would pass through Sukkur. With friends he tried to derail it by removing the fishplates and bolts that held the rails together. He was caught in the act; his companions escaped. Reports say he refused, even when beaten, to name them, and in court he admitted what he had done.",
+    "Accounts of the trial say that a martial law court first gave him a prison sentence, and that the martial law authorities in Sindh raised it to death. Leading figures in Sindh appealed for clemency; reports say he would not sign a petition himself. He was hanged on the morning of 21 January 1943. Pakistani and Indian news reports say this was in Sukkur jail. [[person:jawaharlal-nehru|Jawaharlal Nehru]] spoke of his death soon after, and later visited his mother in Sukkur."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered especially by Sindhi communities in India. India issued a postage stamp in his honour in 1983, and a statue of him was unveiled in the Parliament complex in 2003. Many roads and colleges in India bear his name. In Sukkur, a park once named after him was later renamed."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Newspaper reports of 1942–43, the record of his trial under martial law and Nehru's public statement after his death."
+  },
+  {
+   "label": "tradition",
+   "text": "His words and bearing before his death, and many details of his boyhood, come from the memories of family and friends, collected later in Sindhi books. Sources differ on his birth date and on where he was hanged."
+  }
+ ],
+ "related": [
+  "kushal-konwar",
+  "pir-pagaro",
+  "bhagat-singh"
+ ],
+ "sources": [
+  {
+   "title": "Hemu Kalani (Dawn, Karachi)",
+   "url": "https://www.dawn.com/news/1744135"
+  },
+  {
+   "title": "Remembering Hemu Kalani (Outlook India)",
+   "url": "https://www.outlookindia.com/national/remembering-hemu-kalani-the-sindhi-hindu-freedom-fighter-who-is-honoured-in-india-but-forgotten-in-his-native-pakistan-news-255412"
+  },
+  {
+   "title": "Hemu Kalani (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hemu_Kalani",
+   "unverified": true
+  }
+ ]
+}
