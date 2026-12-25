@@ -1,0 +1,72 @@
+{
+ "id": "kadungon",
+ "name": "Kadungon",
+ "names": {
+  "hi": "कडुंगोन",
+  "kn": "ಕಡುಂಗೋನ್",
+  "ta": "கடுங்கோன்",
+  "te": "కడుంగోన్",
+  "ml": "കടുങ്കോൻ"
+ },
+ "tagline": "Pandya king of Madurai who, later copper plates say, drove out the Kalabhras in the late sixth century",
+ "life": "r. c. 560–590",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Kadungon is remembered as the king who brought the Pandyas back to power in Madurai after the time of the Kalabhras. Almost all we know of him comes from one passage in a copper-plate grant written about two centuries later. It says that a Kalabhra king had seized the land until Kadungon rose like the sun and drove the Kalabhras out. The Pandya kings who ruled the far south until the Cholas took Madurai in the tenth century counted their line from him.",
+ "story": [
+  {
+   "heading": "The Velvikudi grant",
+   "when": "c. 560–590",
+   "text": [
+    "In the eighth century the Pandya king Nedunjadaiyan issued a grant on copper plates that gave the village of Velvikudi back to a Brahmin family. The grant tells a story. Long before, an early Pandya king had given the village to a Brahmin. Then a Kalabhra king overran the land, put down its rulers and took back such gifts. After that, the grant says, the Pandya Kadungon rose like the sun from the sea and destroyed the [[dynasty:kalabhras|Kalabhras]].",
+    "Historians place this in the second half of the sixth century, by counting the generations between Kadungon and Nedunjadaiyan. In the same years the Pallava king [[person:simhavishnu|Simhavishnu]] also claimed to have beaten the Kalabhras in the north of the Tamil country, so the two royal houses seem to have risen at about the same time."
+   ]
+  },
+  {
+   "heading": "The line that followed",
+   "when": "c. 590–770",
+   "text": [
+    "The grant names his son Maravarman Avanishulamani and then a line of kings, each the son of the one before. Under them the [[dynasty:pandyas|Pandyas]] fought the Pallavas of Kanchipuram for two centuries, and one of Kadungon's descendants, [[person:maravarman-rajasimha-i|Maravarman Rajasimha I]], carried the war to the Kaveri and beyond. Of Kadungon's own wars, buildings or family, nothing more is recorded."
+   ]
+  }
+ ],
+ "legacy": [
+  "Most histories of the south mark the end of the Kalabhra period with his name, and the Pandya kings of the next three centuries traced their power to him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One passage of the Velvikudi copper plates of Nedunjadaiyan, written in the eighth century, and the list of kings in the later Sinnamanur plates. Nothing written in his own reign is known."
+  },
+  {
+   "label": "debated",
+   "text": "His dates come from counting generations back from later kings and could be off by decades. The picture of the Kalabhras as usurpers comes from the families who replaced them, and historians debate how fair it is."
+  }
+ ],
+ "related": [
+  "simhavishnu",
+  "maravarman-rajasimha-i",
+  "varaguna-ii"
+ ],
+ "sources": [
+  {
+   "title": "Kadungon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kadungon",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Pāṇḍyan Kingdom (Luzac, 1929)",
+   "url": "https://openlibrary.org/search?q=The+Pandyan+Kingdom+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Noboru Karashima (editor), A Concise History of South India (Oxford University Press, 2014)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+South+India+Karashima",
+   "unverified": true
+  }
+ ]
+}

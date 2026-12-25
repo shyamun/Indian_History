@@ -1,0 +1,72 @@
+{
+ "id": "maravarman-rajasimha-i",
+ "name": "Maravarman Rajasimha I",
+ "names": {
+  "hi": "मारवर्मन राजसिंह प्रथम",
+  "kn": "ಮಾರವರ್ಮ ರಾಜಸಿಂಹ I",
+  "ta": "முதலாம் மாறவர்மன் ராஜசிம்மன்",
+  "te": "మొదటి మారవర్మ రాజసింహ",
+  "ml": "ഒന്നാം മാറവർമൻ രാജസിംഹൻ"
+ },
+ "tagline": "Pandya king of the eighth century who fought the Pallavas and carried Pandya arms into the Kongu country",
+ "life": "r. c. 735–765",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Maravarman Rajasimha I ruled the Pandya kingdom of Madurai in the middle of the eighth century. His son's copper plates describe a reign of war against the Pallava king Nandivarman II, a march into the Kongu country of the west, and a marriage with a princess of the Western Gangas of southern Karnataka. These claims come from his own family's records, and we have only the Pandya side of the story.",
+ "story": [
+  {
+   "heading": "Wars with the Pallavas",
+   "when": "c. 735–765",
+   "text": [
+    "He was the son of the Pandya king Kochadaiyan Ranadhira and a descendant of [[person:kadungon|Kadungon]]. In his time the Pallavas of Kanchipuram were ruled by [[person:nandivarman-ii-pallavamalla|Nandivarman II Pallavamalla]], who had come to the throne as a boy and was also attacked from the north by the Chalukyas, who [[event:chalukyas-take-kanchipuram|took Kanchipuram]] around 740.",
+    "The Velvikudi grant, issued by Rajasimha's son, lists battles in which, it says, the Pandya king defeated Pallavamalla; historians have tried to place them in the Kaveri country, not always with certainty. The grant also says that he crossed the Kaveri and went to worship at Kodumudi in the Kongu country, today's western Tamil Nadu, and that he married a princess of the Western Ganga family."
+   ]
+  },
+  {
+   "heading": "His son",
+   "when": "c. 765",
+   "text": [
+    "He was followed by his son Nedunjadaiyan, also called Jatila Parantaka, who is credited with bringing the Kongu country fully under Pandya rule. It was Nedunjadaiyan who issued the Velvikudi grant, with its list of [[dynasty:pandyas|Pandya]] kings back to Kadungon, and that grant is the main reason Rajasimha's reign is known at all."
+   ]
+  }
+ ],
+ "legacy": [
+  "He carried the Pandya wars with the Pallavas north of the Kaveri and west into Kongu, ground on which his son built the largest Pandya kingdom of the period."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Velvikudi copper plates issued by his son, and the list of kings in the later Sinnamanur plates. Many of the places named in their lists of battles cannot be identified with certainty."
+  },
+  {
+   "label": "debated",
+   "text": "His exact years: some historians begin his reign around 730. The grants are a family's praise of its own kings, and how much of the fighting he won is uncertain."
+  }
+ ],
+ "related": [
+  "kadungon",
+  "nandivarman-ii-pallavamalla",
+  "varaguna-ii"
+ ],
+ "sources": [
+  {
+   "title": "Maravarman Rajasimha I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maravarman_Rajasimha_I",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Pāṇḍyan Kingdom (Luzac, 1929)",
+   "url": "https://openlibrary.org/search?q=The+Pandyan+Kingdom+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Noboru Karashima (editor), A Concise History of South India (Oxford University Press, 2014)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+South+India+Karashima",
+   "unverified": true
+  }
+ ]
+}
