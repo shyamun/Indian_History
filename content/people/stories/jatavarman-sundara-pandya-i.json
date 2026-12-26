@@ -1,0 +1,75 @@
+{
+ "id": "jatavarman-sundara-pandya-i",
+ "name": "Jatavarman Sundara Pandya I",
+ "names": {
+  "hi": "जटावर्मन सुंदर पांड्य प्रथम",
+  "kn": "ಜಟಾವರ್ಮ ಸುಂದರ ಪಾಂಡ್ಯ I",
+  "ta": "முதலாம் ஜடாவர்மன் சுந்தர பாண்டியன்",
+  "te": "మొదటి జటావర్మ సుందర పాండ్యుడు",
+  "ml": "ഒന്നാം ജടാവർമൻ സുന്ദര പാണ്ഡ്യൻ"
+ },
+ "tagline": "Pandya king who made Madurai the leading power of the south and covered the Srirangam temple with gold",
+ "life": "r. 1251–c. 1268",
+ "regions": [
+  "south",
+  "lanka"
+ ],
+ "places": [
+  "madurai",
+  "kanchipuram"
+ ],
+ "summary": "Jatavarman Sundara Pandya I came to the throne of Madurai in 1251 and in about seventeen years made the Pandyas masters of the south. His armies humbled the last Chola king, drove the Hoysalas out of the Tamil country, beat the Kakatiyas near Nellore and, his records say, made the king of Sri Lanka pay tribute. He spent much of the treasure on temples, above all the temple of Vishnu at Srirangam, whose shrine he covered with gold.",
+ "story": [
+  {
+   "heading": "Conqueror",
+   "when": "1251–1268",
+   "text": [
+    "He belonged to the revived Pandya line that rose as the [[dynasty:cholas|Cholas]] weakened. Like other Pandyas of his time he shared power with princes of his family, who ruled beside him and issued their own records, so the history of these years is hard to untangle.",
+    "His inscriptions claim victories on every side. The Chola king [[person:rajendra-iii|Rajendra III]] became his subordinate. The [[dynasty:hoysalas|Hoysalas]], who kept a base at Kannanur near Srirangam, were defeated, and the Hoysala king Someshvara was killed in battle around 1262. In the north he defeated the Kakatiya king [[person:ganapatideva|Ganapatideva]] and took Nellore, where he held a ceremony of victory. A prince of his family fought in Sri Lanka. His records call him the king who took every land."
+   ]
+  },
+  {
+   "heading": "Gold for the gods",
+   "when": "1251–1268",
+   "text": [
+    "He gave rich gifts to the temples of Srirangam and Chidambaram. Inscriptions at Srirangam list them: he covered the roof of the inner shrine with gold, and was remembered as the king who roofed it with gold. He also weighed himself against gold, which went to the temple.",
+    "He died around 1268. [[person:maravarman-kulasekhara|Maravarman Kulasekhara]] followed him, and under him the kingdom grew richer still."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him the Pandya kingdom was the strongest state south of the Krishna, and the last great Tamil kingdom before the armies of Delhi came."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Many inscriptions in Tamil and Sanskrit, especially at Srirangam and Chidambaram, and the records of the Hoysalas and Kakatiyas who fought him."
+  },
+  {
+   "label": "debated",
+   "text": "Because several Pandya princes ruled at once, historians do not always agree which victories belong to him and which to his co-rulers, or exactly when his reign ended."
+  }
+ ],
+ "related": [
+  "rajendra-iii",
+  "ganapatideva",
+  "maravarman-kulasekhara"
+ ],
+ "sources": [
+  {
+   "title": "Jatavarman Sundara Pandyan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jatavarman_Sundara_Pandyan",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Pāṇḍyan Kingdom (Luzac, 1929)",
+   "url": "https://openlibrary.org/search?q=The+Pandyan+Kingdom+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Noboru Karashima (editor), A Concise History of South India (Oxford University Press, 2014)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+South+India+Karashima",
+   "unverified": true
+  }
+ ]
+}

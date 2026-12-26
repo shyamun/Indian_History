@@ -1,0 +1,89 @@
+{
+ "id": "pamheiba",
+ "name": "Pamheiba (Garib Niwaz)",
+ "names": {
+  "hi": "पामहेइबा (ग़रीब निवाज़)",
+  "kn": "ಪಾಮ್‌ಹೈಬಾ (ಗರೀಬ್ ನಿವಾಜ್)",
+  "ta": "பாம்ஹெய்பா (கரீப் நிவாஸ்)",
+  "te": "పాంహైబా (గరీబ్ నివాజ్)",
+  "ml": "പാംഹൈബ (ഗരീബ് നിവാസ്)"
+ },
+ "tagline": "Meitei king of Manipur who raided deep into Burma, made Vaishnavism the faith of the court and gave the kingdom its name",
+ "life": "1690–c. 1751",
+ "regions": [
+  "northeast",
+  "seasia"
+ ],
+ "places": [
+  "imphal"
+ ],
+ "summary": "Pamheiba, better known by his later name Garib Niwaz, ruled the Meitei kingdom in the Manipur valley from 1709 to 1748. He adopted Gaudiya Vaishnavism, the devotion to Krishna taught by Chaitanya's followers in Bengal, made it the religion of the state and pressed his people to follow. His cavalry beat back Burmese and Tripuri attacks and in 1738 raided as far as Ava, the Burmese capital. He lost his throne to his own son and was killed a few years later.",
+ "story": [
+  {
+   "heading": "A king with a hidden childhood",
+   "when": "1690–1717",
+   "text": [
+    "He was born in 1690, a son of King Charairongba, and was crowned in August 1709. Stories about his childhood differ. One says his mother hid him as a baby and had him raised in a Naga village, because of a danger at court; British writers later wrote that he was a Naga by birth. What the records agree on is that he became king of the [[dynasty:manipur-tripura-dimasa|Meitei kingdom]] in a valley ringed by hills, with Burma to the east and Cachar and Tripura to the west.",
+    "Vaishnava teachers from Sylhet in Bengal, Shantidas Adhikari and Gopal Das, came to his court and initiated him in the tradition of [[person:chaitanya|Chaitanya]]. Accounts give different years for this, from 1710 to 1717. He took the Persian-style name Garib Niwaz, and in 1724 the kingdom, called Kangleipak, began to be called Manipur."
+   ]
+  },
+  {
+   "heading": "Faith by order",
+   "when": "1717–1738",
+   "text": [
+    "He made Vaishnavism the religion of the state and pressed the Meitei to adopt it. The court chronicle and later histories say that images of the old clan gods were broken and buried, that beef-eating was punished and that Brahmins were invited from Bengal. Tradition says he also had the old sacred books of the Meitei, the puyas, burned, an event called Puya Meithaba; many Meitei today remember it with bitterness, though historians debate how much was destroyed. Bengali script came into wider use at court."
+   ]
+  },
+  {
+   "heading": "Raids into Burma",
+   "when": "1717–1748",
+   "text": [
+    "In 1717, when a Burmese prince came to take a Meitei bride, Pamheiba's horsemen ambushed his party. Raids into the Burmese plains followed almost every dry season. Manipur drove back a joint Burmese and Tripuri attack in 1723, and in 1734 its army overran part of Tripura. In 1738 his cavalry crossed the Chindwin, burned villages up to the walls of Ava and stormed a stockade at the Kaunghmudaw pagoda near Sagaing. Historians count this as the high point of Manipur's power.",
+    "His reign ended in 1748, when his son Chitsai took the throne. Accounts agree that Pamheiba and his eldest son were later killed while returning from Burma, reportedly on the orders of Chitsai; some give the year as 1751. Within ten years of his fall, Burma's new Konbaung kings began to strike back at Manipur."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made Manipur a Vaishnava kingdom, which led directly to the Ras Lila of his grandson [[person:bhagyachandra|Bhagyachandra]]. In recent years some Meitei have turned back to the older faith, Sanamahi, and remember him for the burning of the puyas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Cheitharol Kumbaba, the Meitei court chronicle, and Burmese records of the raids."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories of his birth and childhood, and the details of the burning of the puyas, come from later tradition."
+  },
+  {
+   "label": "debated",
+   "text": "How far his religious changes were forced on the people, how much of the old literature was lost, and the year of his death."
+  }
+ ],
+ "related": [
+  "bhagyachandra",
+  "gambhir-singh",
+  "chaitanya"
+ ],
+ "sources": [
+  {
+   "title": "Anirudh Kanisetti, Manipur's imperial moment: when king Gharib Nawaz spread Hinduism, conquered Burma (ThePrint, 8 June 2023)",
+   "url": "https://theprint.in/opinion/manipurs-imperial-moment-when-king-gharib-nawaz-spread-hinduism-conquered-burma/1616786"
+  },
+  {
+   "title": "Saroj Nalini Arambam Parratt, The Court Chronicle of the Kings of Manipur: The Cheitharon Kumpapa (Routledge, 2005)",
+   "url": "https://openlibrary.org/search?q=The+Court+Chronicle+of+the+Kings+of+Manipur+Parratt",
+   "unverified": true
+  },
+  {
+   "title": "Gangmumei Kamei, History of Manipur: Pre-colonial Period (2015)",
+   "url": "https://openlibrary.org/search?q=History+of+Manipur+Pre-colonial+Period+Kamei",
+   "unverified": true
+  },
+  {
+   "title": "Gharib Niwaz (Manipur) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gharib_Niwaz_(Manipur)",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "yusuf-shah-chak",
+ "name": "Yusuf Shah Chak",
+ "names": {
+  "hi": "यूसुफ़ शाह चक",
+  "kn": "ಯೂಸುಫ್ ಶಾ ಚಕ್",
+  "ta": "யூசுப் ஷா சக்",
+  "te": "యూసుఫ్ షా చక్",
+  "ml": "യൂസുഫ് ഷാ ചക്ക്"
+ },
+ "tagline": "Chak sultan of Kashmir, 1579–1586, the last king of the valley before Akbar's conquest, who died in exile in Bihar",
+ "life": "died 1592",
+ "regions": [
+  "himalaya",
+  "ganga"
+ ],
+ "places": [
+  "srinagar",
+  "fatehpursikri",
+  "nalanda"
+ ],
+ "summary": "Yusuf Shah Chak was the last of Kashmir's own kings to rule before the Mughals. He lost his throne to rival nobles, won it back in 1580 after seeking Akbar's support, and was then pressed to submit to him. In 1586 he went to the Mughal camp to make peace, was held prisoner, and Kashmir became part of the Mughal empire. He died in Bihar in 1592; Kashmiris remember him, and the poet Habba Khatun whom tradition makes his wife, with sorrow.",
+ "story": [
+  {
+   "heading": "Lost and won back",
+   "when": "1579–1580",
+   "text": [
+    "Yusuf was the son of Ali Shah of the Chaks, a clan of soldiers who had taken the throne from the Shah Mir sultans in 1561. He succeeded his father but was soon driven out by rival nobles, and Lohar Chak took the throne. In January 1580 Yusuf went to [[person:akbar|Akbar]] at Fatehpur Sikri and asked for help. Akbar gave orders to his officers in the Punjab to assist him; with that backing Yusuf won supporters, and in November 1580 he defeated and captured Lohar Chak near Sopore and became king again."
+   ]
+  },
+  {
+   "heading": "Akbar's price",
+   "when": "1580–1586",
+   "text": [
+    "Akbar now treated him as a vassal and asked him to come to court. Yusuf, fearing for his freedom, sent his son Yaqub instead in 1584. In 1585 a Mughal army under Raja Bhagwan Das marched on Kashmir. The Kashmiris held the mountain passes, and the raja made peace on Yusuf's promise to appear before the emperor. Yusuf came in 1586, but Akbar refused to accept the treaty and kept him prisoner. Yaqub fought on in the hills, but Mughal troops entered Srinagar later that year, and in 1589 Yaqub too submitted. See [[dynasty:mughals|the Mughals]]."
+   ]
+  },
+  {
+   "heading": "Exile in Bihar",
+   "when": "1587–1592",
+   "text": [
+    "After about a year Yusuf was released and given a rank of five hundred horse and land in Bihar, and he served under [[person:man-singh|Man Singh]] in the east. He died in 1592 and was buried at Biswak, in today's Nalanda district, where his grave stands beside a settlement still called Kashmir Chak."
+   ]
+  }
+ ],
+ "legacy": [
+  "Many Kashmiris see 1586 as the end of their own rule, and Yusuf's arrest as a betrayal. Songs credited to Habba Khatun, lamenting a lost lover, are among the best loved in Kashmiri. See [[dynasty:kings-of-kashmir|the kings and sultans of Kashmir]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Mughal histories such as the Akbarnama, Kashmiri Persian chronicles, and his grave at Biswak."
+  },
+  {
+   "label": "tradition",
+   "text": "Habba Khatun as his queen and the songs of their love and parting come from Kashmiri oral tradition; the chronicles of his time do not mention her."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Akbar meant from the start to break the treaty; and whether Yusuf or his son Yaqub should be called the last independent king."
+  }
+ ],
+ "related": [
+  "akbar",
+  "zain-ul-abidin",
+  "shah-mir"
+ ],
+ "sources": [
+  {
+   "title": "Mohibbul Hasan, Kashmir under the Sultans (Iran Society, 1959)",
+   "url": "https://openlibrary.org/search?q=Kashmir+under+the+Sultans+Mohibbul+Hasan",
+   "unverified": true
+  },
+  {
+   "title": "Grave of exiled Kashmiri king Yusuf Shah Chuk lies in ruins in Bihar (Kashmir Life)",
+   "url": "https://kashmirlife.net/grave-of-exiled-kashmiri-king-yusuf-shah-chuk-lies-in-ruins-in-bihar-198724/"
+  },
+  {
+   "title": "The last Chak (Search Kashmir)",
+   "url": "https://searchkashmir.org/last-chak/",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "yayati-ii",
+ "name": "Yayati II",
+ "names": {
+  "hi": "ययाति द्वितीय",
+  "kn": "ಎರಡನೆಯ ಯಯಾತಿ",
+  "ta": "இரண்டாம் யயாதி",
+  "te": "రెండో యయాతి",
+  "ml": "യയാതി രണ്ടാമൻ"
+ },
+ "tagline": "Somavamshi king, also called Chandihara, who was chosen by ministers and ruled Kosala and Utkala together",
+ "life": "ruled c. 1025–1040",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "puri",
+  "cuttack"
+ ],
+ "summary": "Yayati II, also called Chandihara, came to the throne of the [[dynasty:somavamshis-of-odisha|Somavamshis]] after years of trouble, when, an inscription says, the ministers chose him by common agreement. He ruled both South Kosala in the west and Utkala on the coast. The Puri temple chronicle remembers a king Yayati Keshari who brought Brahmins and built temples, and historians link him, with caution, to Yayati II.",
+ "story": [
+  {
+   "heading": "Chosen by the ministers",
+   "when": "c. 1025",
+   "text": [
+    "The Brahmeshvara temple inscription, carved in the reign of his son, tells the family story. After the line of Yayati I, a king named Dharmaratha died without heirs and the kingdom was attacked. Chandihara, son of Abhimanyu and grandson of Vichitravira, a descendant of [[person:janamejaya-i|Janamejaya I]], was then made king 'by unanimous agreement of the ministers'.",
+    "The troubles before him were real. Inscriptions of the Chola king [[person:rajendra-i|Rajendra I]] claim a victory over a king of Odisha called Indraratha around 1021, and Indraratha is usually taken to be one of the Somavamshi kings just before Chandihara."
+   ]
+  },
+  {
+   "heading": "Two lands joined",
+   "when": "c. 1025–1040",
+   "text": [
+    "As the Bhauma-Kara kings of the coast faded, Yayati II took their land. A grant of his 3rd year, issued from Suvarnapura (Sonepur), calls him lord of Kalinga, Kosala and Utkala. His records also claim victories over far-off peoples such as the Gurjaras and Latas of western India; historians treat these as poetic boasts."
+   ]
+  },
+  {
+   "heading": "Yayati Keshari of Puri",
+   "text": [
+    "The Madala Panji, the chronicle of the Jagannatha temple at Puri, written down centuries later, tells of a king Yayati Keshari who brought learned Brahmins from the north and built temples. Many historians think this memory goes back to Yayati II, but it cannot be proved from his own records. Some also credit him with beginning the great Lingaraja temple at Bhubaneswar, which others date later."
+   ]
+  }
+ ],
+ "legacy": [
+  "Under him the hill kingdom of Kosala and the coast of Utkala became one realm, the setting for the temple building of his son [[person:udyotakeshari|Udyotakeshari]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own grant from Suvarnapura and the Brahmeshvara temple inscription of his son's 18th year, which gives his family story."
+  },
+  {
+   "label": "tradition",
+   "text": "The Madala Panji of Puri on Yayati Keshari, which is much later and mixes history with legend."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he is the Yayati Keshari of tradition, and what part, if any, he had in the Lingaraja temple."
+  }
+ ],
+ "related": [
+  "udyotakeshari",
+  "janamejaya-i",
+  "rajendra-i"
+ ],
+ "sources": [
+  {
+   "title": "Brahmeśvara temple inscription of the time of Uddyotakeśarin, year 18, ed. Amandine Wattelier-Bricout (DHARMA project)",
+   "url": "https://erc-dharma.github.io/tfb-somavamsin-epigraphy/workflow-output/html/DHARMA_INSSomavamsin00030.html"
+  },
+  {
+   "title": "The Somavamsis (History of Odisha)",
+   "url": "https://historyofodisha.in/?p=3332"
+  },
+  {
+   "title": "Somavamshi dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Somavamshi_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "K. C. Panigrahi, History of Orissa: Hindu Period (1981)",
+   "url": "https://openlibrary.org/search?q=History+of+Orissa+Hindu+Period+Panigrahi",
+   "unverified": true
+  }
+ ]
+}

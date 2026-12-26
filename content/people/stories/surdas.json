@@ -1,0 +1,81 @@
+{
+ "id": "surdas",
+ "name": "Surdas",
+ "names": {
+  "hi": "सूरदास",
+  "kn": "ಸೂರದಾಸ",
+  "ta": "சூர்தாஸ்",
+  "te": "సూర్‌దాస్",
+  "ml": "സൂർദാസ്"
+ },
+ "tagline": "Braj poet of Krishna, blind by tradition, whose songs gathered into the Sursagar, the 'ocean of Sur'",
+ "life": "16th century",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "mathura",
+  "agra"
+ ],
+ "summary": "Surdas was a singer of the sixteenth century from the Braj country around Mathura and Agra. His songs in Braj Bhasha, collected as the Sursagar, picture Krishna as a mischievous child, a lover, and an absent god whom the cowherd women long for. Tradition says he was blind and a disciple of the teacher Vallabhacharya, but these stories were written down long after him. The oldest dated manuscript of his poems is from 1582, while he may still have been alive.",
+ "story": [
+  {
+   "heading": "What the tradition says",
+   "text": [
+    "The best-known life of Surdas is in a book of the Vallabha sect, the Chaurasi Vaishnavan ki Varta, the 'accounts of eighty-four Vaishnavas', put together about a century after his time. It says he was born blind, sang as a holy man at a ghat on the Yamuna between Agra and Mathura, and met Vallabhacharya, who taught him to sing of Krishna's play. Surdas then sang in the temple of Shrinathji at Govardhan, and the sect counts him as the first of its eight great poets. Later stories say [[person:akbar|Akbar]] met him. A court singer called Surdas, son of Ramdas, is listed among Akbar's musicians, and the two may have been mixed up."
+   ]
+  },
+  {
+   "heading": "The ocean of Sur",
+   "text": [
+    "The Sursagar grew over time. The oldest dated manuscript, copied at Fatehpur in Rajasthan in 1582, holds a few hundred poems with the signature 'Sur'. Printed collections of the nineteenth century hold several thousand, most of them by later singers who used his name. Scholars who have studied the early manuscripts find that they give much space to poems of longing for the absent Krishna and of humble prayer.",
+    "Later Sur became best loved for Krishna's childhood: the boy who steals butter, who tells his mother Yashoda he did not, who wants the moon as a toy. Mothers in north India still sing these poems, and they are a mainstay of Hindustani devotional music."
+   ]
+  },
+  {
+   "heading": "Blind or not",
+   "text": [
+    "Was he blind? Some early poems mention blindness, but they may speak of spiritual blindness, and nothing early says he was born so. For his followers the picture of the blind singer who sees Krishna more clearly than anyone is part of who he is."
+   ]
+  }
+ ],
+ "legacy": [
+  "With [[person:tulsidas|Tulsidas]] and [[person:mirabai|Mirabai]], he is one of the three great voices of Krishna and Rama devotion in Hindi, and Braj Bhasha became the language of devotional song across north India largely through the poems sung in his name."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Manuscripts of his poems, the oldest dated 1582, and the mention of a court singer named Surdas in Abul Fazl's Ain-i-Akbari."
+  },
+  {
+   "label": "tradition",
+   "text": "His blindness, his birth and his meeting with Vallabhacharya come from sectarian lives written about a century later."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, whether he was blind from birth, whether he was really Vallabha's disciple, and which of the thousands of poems are his."
+  }
+ ],
+ "related": [
+  "tulsidas",
+  "mirabai",
+  "kabir"
+ ],
+ "sources": [
+  {
+   "title": "Surdas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Surdas",
+   "unverified": true
+  },
+  {
+   "title": "John Stratton Hawley, Sur Das: Poet, Singer, Saint (University of Washington Press, 1984)",
+   "url": "https://openlibrary.org/search?q=Sur+Das+Poet+Singer+Saint+Hawley",
+   "unverified": true
+  },
+  {
+   "title": "Kenneth E. Bryant and John Stratton Hawley, Sur's Ocean (Murty Classical Library of India, Harvard, 2015)",
+   "url": "https://openlibrary.org/search?q=Sur's+Ocean+Bryant+Hawley",
+   "unverified": true
+  }
+ ]
+}

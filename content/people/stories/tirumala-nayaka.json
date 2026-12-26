@@ -1,0 +1,72 @@
+{
+ "id": "tirumala-nayaka",
+ "name": "Tirumala Nayaka",
+ "names": {
+  "hi": "तिरुमल नायक",
+  "kn": "ತಿರುಮಲ ನಾಯಕ",
+  "ta": "திருமலை நாயக்கர்",
+  "te": "తిరుమల నాయకుడు",
+  "ml": "തിരുമല നായക്കർ"
+ },
+ "tagline": "Nayaka king of Madurai who built its great palace, shaped the Chithirai festival and broke away from Vijayanagara",
+ "life": "died 1659",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Tirumala Nayaka ruled Madurai from 1623 to 1659, the best-known king of its [[dynasty:nayakas|Nayaka]] line. He moved the capital back to Madurai, built the palace that still bears his name, and added halls and towers to its temples. He threw off the last authority of Vijayanagara, and spent much of his reign at war with Mysore, Ramnad and the Deccan sultanates.",
+ "story": [
+  {
+   "heading": "Back to Madurai",
+   "when": "1623–1640",
+   "text": [
+    "He came to the throne in 1623 after his brother Muttu Virappa (some lists give 1627). His brother had moved the court to Tiruchirappalli, and in the 1630s Tirumala moved it back to Madurai; one story says a dream told him to, and historians point also to the danger from Mysore.",
+    "In 1636, records of the Tamil Nadu archaeology department say, he began his palace in Madurai, with huge round pillars and domes that mixed Tamil, Persian and European ideas; an Italian architect may have helped. The palace that survives is about a quarter of what he built. The great temple tank at Vandiyur and the Pudhu Mandapam hall beside the Meenakshi temple are also credited to him. He is said to have joined two festivals, the wedding of the goddess Meenakshi and the river journey of Vishnu as Kallazhagar, into the single Chithirai festival that now draws vast crowds every spring."
+   ]
+  },
+  {
+   "heading": "Wars on every side",
+   "when": "1630s–1659",
+   "text": [
+    "He fought a war with Mysore early in his reign, and stepped into a quarrel over the throne of Ramnad, whose rulers, the Sethupatis, guarded the coast. He also stopped obeying the last [[dynasty:vijayanagara|Vijayanagara]] emperor, Sriranga III. As that empire broke up in the 1640s, armies of the sultanates of Bijapur and Golconda came south, and Madurai had to pay them.",
+    "In his last years Mysore, under [[person:kanthirava-narasaraja-i|Kanthirava Narasaraja]], invaded again. Chronicles say that in this war both sides cut off the noses of their prisoners. In his time the Italian Jesuit Robert de Nobili also lived and taught in Madurai. Tirumala died in February 1659."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Tirumala Nayak palace, the Vandiyur tank and the Chithirai festival are still at the centre of Madurai's life."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His buildings, temple inscriptions, and letters of the Jesuit missionaries in Madurai."
+  },
+  {
+   "label": "tradition",
+   "text": "The dream that brought him back to Madurai, his part in the Chithirai festival and the 'war of noses' come from later chronicles and local tradition."
+  }
+ ],
+ "related": [
+  "viswanatha-nayaka",
+  "rani-mangammal",
+  "kanthirava-narasaraja-i"
+ ],
+ "sources": [
+  {
+   "title": "Tirumalai Nayak Mahal Site Museum, Madurai (Tamil Nadu Department of Archaeology)",
+   "url": "https://tnarch.gov.in/node/295"
+  },
+  {
+   "title": "R. Sathyanatha Aiyar, History of the Nayaks of Madura (Oxford University Press, 1924)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Nayaks+of+Madura+Sathyanatha+Aiyar",
+   "unverified": true
+  },
+  {
+   "title": "Thirumalai Nayak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Thirumalai_Nayak",
+   "unverified": true
+  }
+ ]
+}

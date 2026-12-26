@@ -1,0 +1,69 @@
+{
+ "id": "rudra-singha",
+ "name": "Rudra Singha",
+ "names": {
+  "hi": "रुद्र सिंह",
+  "kn": "ರುದ್ರ ಸಿಂಹ",
+  "ta": "ருத்ர சிங்கா",
+  "te": "రుద్ర సింఘ",
+  "ml": "രുദ്ര സിംഹ"
+ },
+ "tagline": "Ahom king under whom the kingdom reached its height; builder of Rangpur and the Joysagar tank",
+ "life": "died 1714",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "sivasagar",
+  "guwahati"
+ ],
+ "summary": "Rudra Singha, whose Ahom name was Sukhrungphaa, ruled the Ahom kingdom from 1696 to 1714, when it was at its height. He built a new capital at Rangpur, near today's Sivasagar, and dug the great Joysagar tank in memory of his mother Joymoti. He made the Dimasa and Jaintia kings accept his lead, and was gathering a great army to march west when he died at Guwahati.",
+ "story": [
+  {
+   "heading": "Bricks and water",
+   "when": "1696–1705",
+   "text": [
+    "He was the elder son of [[person:gadadhar-singha|Gadadhar Singha]] and was called Lai before he became king of the [[dynasty:ahoms|Ahoms]] in 1696. He ended his father's persecution of the Vaishnava satras and brought their leaders back. He made his capital at Rangpur and brought in builders from outside to raise palaces and temples of brick.",
+    "In memory of his mother, Joymoti, who had died under torture rather than betray his father, he had the Joysagar tank dug; with its banks it covers more than 300 acres, and temples were built beside it."
+   ]
+  },
+  {
+   "heading": "Lord of the hills",
+   "when": "1706–1714",
+   "text": [
+    "In 1706 his armies defeated the Dimasa (Kachari) kingdom to the south, and the Dimasa and Jaintia kings had to accept Ahom overlordship. He sent envoys to courts across India, created officers for dealing with neighbouring rulers and sent men to Delhi to learn music.",
+    "He leaned more and more towards Shakta worship of the goddess and meant to take initiation, but died first. He told his sons to take as their guru Krishnaram Bhattacharya, a priest from Bengal. Near the end he planned to push the frontier west to the Karatoya river, the old western edge of Kamarupa, which meant war with the [[dynasty:mughals|Mughals]] in Bengal. He gathered a large army and fleet at Guwahati, with troops from the Dimasa and Jaintia kingdoms, but died there on 27 August 1714, before it marched. His son Siva Singha followed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Many of the brick temples, palaces and tanks around Sivasagar date from his reign and his sons'. The favour he and his sons showed to Shakta priests sharpened the quarrel with the Vaishnava satras that later broke out in the Moamaria revolt."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The buranjis, the Ahom court chronicles; the tanks and buildings around Sivasagar; and coins struck in his name."
+  },
+  {
+   "label": "debated",
+   "text": "How serious and how large his planned war in Bengal was; the chronicles give big numbers for his army."
+  }
+ ],
+ "related": [
+  "gadadhar-singha",
+  "pratap-singha",
+  "purandar-singha"
+ ],
+ "sources": [
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "Sukhrungphaa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sukhrungphaa",
+   "unverified": true
+  }
+ ]
+}

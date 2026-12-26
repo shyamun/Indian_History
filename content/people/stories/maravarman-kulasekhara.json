@@ -1,0 +1,85 @@
+{
+ "id": "maravarman-kulasekhara",
+ "name": "Maravarman Kulasekhara",
+ "names": {
+  "hi": "मारवर्मन कुलशेखर",
+  "kn": "ಮಾರವರ್ಮ ಕುಲಶೇಖರ",
+  "ta": "மாறவர்மன் குலசேகரன்",
+  "te": "మారవర్మ కులశేఖరుడు",
+  "ml": "മാറവർമൻ കുലശേഖരൻ"
+ },
+ "tagline": "Pandya king whose wealth from pearls and horses amazed foreign visitors, and whose murder by his son split the kingdom",
+ "life": "died c. 1310",
+ "regions": [
+  "south",
+  "lanka"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Maravarman Kulasekhara ruled the Pandya kingdom from 1268 for about forty years, at the height of its power and wealth. He ended the last Chola king's rule, sent an army to Sri Lanka that carried off the Buddha's tooth relic, and grew rich on the pearl banks and the sea trade in horses. Marco Polo and the Persian historian Wassaf both describe his country. Around 1310 he was killed by his son Sundara, and the war between his sons let Malik Kafur's army march into Madurai.",
+ "story": [
+  {
+   "heading": "The last of the Cholas",
+   "when": "1268–1284",
+   "text": [
+    "He came to the throne in 1268, after [[person:jatavarman-sundara-pandya-i|Jatavarman Sundara Pandya I]]. In 1279 he defeated the Hoysala king Ramanatha, who held lands in the Tamil country, and [[person:rajendra-iii|Rajendra III]], the last Chola king; after this no Chola king appears in the records. His inscriptions also call him the conqueror of Kollam, on the Kerala coast.",
+    "Around 1284, when Sri Lanka was weakened by famine and the death of its king, the Sri Lankan chronicle says that his general Aryacakravarti invaded the island and took the Buddha's tooth relic, the sacred emblem of its kings, to the Pandya court. King Parakramabahu III later got it back by negotiation."
+   ]
+  },
+  {
+   "heading": "Pearls and horses",
+   "when": "c. 1280–1310",
+   "text": [
+    "His kingdom held the pearl banks of the Gulf of Mannar and the ports of the southeast coast, which Arab and Persian writers called Ma'bar. [[person:marco-polo|Marco Polo]], who came around 1292, described the pearl divers. He and Wassaf both say that thousands of horses were shipped in every year from Arabia and Iran, and that most soon died. Wassaf, who calls the king Kales Dewar, says merchants from the Persian Gulf ran the trade, and he tells of the king's huge treasure. Embassies from Ma'bar also reached the court of Kublai Khan in China."
+   ]
+  },
+  {
+   "heading": "Murder and war",
+   "when": "c. 1310",
+   "text": [
+    "Wassaf says the king had two sons: Sundara Pandya, the heir, and Vira Pandya, born of a lesser wife, whom he favoured. Around 1310 Sundara killed his father and seized Madurai, and Vira Pandya fought back. Persian writers say Sundara later sought help from Delhi. In 1311 [[person:malik-kafur|Malik Kafur]] marched into the divided kingdom and reached Madurai. Read [[event:malik-kafur-in-the-south|Malik Kafur's campaigns in the south]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign was the high point of Pandya wealth, and the quarrel over his throne helped bring the armies of Delhi into the far south."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Pandya inscriptions, the Sri Lankan chronicle Culavamsa, Marco Polo's book, the Persian history of Wassaf, and Chinese records of embassies from Ma'bar."
+  },
+  {
+   "label": "debated",
+   "text": "The year of his death, given as 1308 to 1310, and how the co-ruling princes of the time shared power. Foreign writers' figures for horses and treasure may be exaggerated."
+  }
+ ],
+ "related": [
+  "jatavarman-sundara-pandya-i",
+  "marco-polo",
+  "malik-kafur"
+ ],
+ "sources": [
+  {
+   "title": "Maravarman Kulasekara Pandyan I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Pāṇḍyan Kingdom (Luzac, 1929)",
+   "url": "https://openlibrary.org/search?q=The+Pandyan+Kingdom+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "H. M. Elliot and John Dowson, The History of India as Told by Its Own Historians, vol. 3 (extracts from Wassaf)",
+   "url": "https://openlibrary.org/search?q=History+of+India+as+told+by+its+own+historians+Elliot+Dowson",
+   "unverified": true
+  },
+  {
+   "title": "Noboru Karashima (editor), A Concise History of South India (Oxford University Press, 2014)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+South+India+Karashima",
+   "unverified": true
+  }
+ ]
+}

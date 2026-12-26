@@ -1,0 +1,85 @@
+{
+ "id": "vikramaditya-vi",
+ "name": "Vikramaditya VI",
+ "names": {
+  "hi": "विक्रमादित्य षष्ठ",
+  "kn": "ವಿಕ್ರಮಾದಿತ್ಯ VI",
+  "ta": "ஆறாம் விக்கிரமாதித்தன்",
+  "te": "ఆరవ విక్రమాదిత్యుడు",
+  "ml": "ആറാം വിക്രമാദിത്യൻ"
+ },
+ "tagline": "Chalukya emperor of Kalyani who ruled the western Deccan for fifty years, began an era of his own and was the hero of Bilhana's poem",
+ "life": "r. 1076–1126",
+ "regions": [
+  "deccan",
+  "south",
+  "central"
+ ],
+ "places": [
+  "kalyani"
+ ],
+ "summary": "Vikramaditya VI pushed his elder brother off the Chalukya throne in 1076 and ruled from Kalyani for fifty years, the height of the later Chalukya kingdom. He started a new count of years, the Chalukya-Vikrama era, from his own accession. He fought the Cholas for most of his life and kept the Hoysalas in check. At his court the Kashmiri poet Bilhana wrote his life in verse and the jurist Vijnaneshwara wrote the Mitakshara.",
+ "story": [
+  {
+   "heading": "A prince between two kingdoms",
+   "when": "1068–1076",
+   "text": [
+    "He was a son of the [[dynasty:chalukyas|Chalukya]] king Someshvara I. When his father died in 1068 his elder brother Someshvara II became king. The brothers fell out, and Vikramaditya ruled the southern part of the kingdom on his own. He made peace with the Chola king [[person:virarajendra|Virarajendra]], who recognised him and gave him his daughter in marriage.",
+    "When Virarajendra died in 1070, Bilhana says, Vikramaditya hurried to the Chola country to secure the throne for his wife's brother, Adhirajendra. The young king was killed within months, and the Eastern Chalukya prince [[person:kulottunga-i|Kulottunga I]] took the Chola crown. In 1076 Vikramaditya, with the support of many Chalukya vassals, deposed his brother and became king."
+   ]
+  },
+  {
+   "heading": "Fifty years at Kalyani",
+   "when": "1076–1126",
+   "text": [
+    "He dropped the old Shaka count of years in his records and began the Chalukya-Vikrama era from 1076. He and Kulottunga were rivals for decades, and afterwards the Tungabhadra stayed the frontier between them; late in his reign his records claim Vengi on the east coast too. Around 1122 his chief Achugi defeated the Hoysala king [[person:vishnuvardhana-hoysala|Vishnuvardhana]], who accepted Chalukya overlordship again.",
+    "Inscriptions show his queens taking part in government. Chandaladevi, a Shilahara princess from Karad, is the heroine of Bilhana's poem, which tells how she chose him at a swayamvara. Other queens administered districts and villages. More Kannada inscriptions come from his reign than from that of any earlier king."
+   ]
+  },
+  {
+   "heading": "Poet and lawyer",
+   "when": "late 11th–early 12th century",
+   "text": [
+    "Bilhana, who had left Kashmir to seek patrons, wrote the Vikramankadevacharita, a Sanskrit poem in praise of the king. It is one of the few Indian poems about a living ruler, and it must be read as praise. Vijnaneshwara wrote the Mitakshara, a commentary on the law book of Yajnavalkya, at Kalyani. Its rules on family property were used by Indian courts into modern times. Vikramaditya died in 1126 and his son Someshvara III succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Within sixty years of his death the Chalukya lands were divided among their former vassals, the [[dynasty:hoysalas|Hoysalas]], the Kakatiyas and the Yadavas. The Mitakshara outlived them all."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Hundreds of inscriptions, many in Kannada, and Chola inscriptions that tell the wars from the other side."
+  },
+  {
+   "label": "tradition",
+   "text": "Bilhana's poem gives the court's own story, including the swayamvara and the events of 1070; it praises the king and leaves out what did not suit him."
+  },
+  {
+   "label": "debated",
+   "text": "How he came to power: Chalukya records present his brother as unfit, while others see a simple seizure of the throne. Who won the Chola-Chalukya battles also depends on whose records are read."
+  }
+ ],
+ "related": [
+  "virarajendra",
+  "kulottunga-i",
+  "vishnuvardhana-hoysala"
+ ],
+ "sources": [
+  {
+   "title": "Western Calukya dynasty (EBSCO Research Starters)",
+   "url": "https://www.ebsco.com/research-starters/history/western-calukya-dynasty"
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press, 1955)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "Vikramaditya VI (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vikramaditya_VI",
+   "unverified": true
+  }
+ ]
+}

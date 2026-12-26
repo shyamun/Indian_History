@@ -1,0 +1,83 @@
+{
+ "id": "hoshang-shah",
+ "name": "Hoshang Shah",
+ "names": {
+  "hi": "होशंग शाह",
+  "kn": "ಹೋಶಾಂಗ್ ಶಾ",
+  "ta": "ஹோஷங் ஷா",
+  "te": "హోషంగ్ షా",
+  "ml": "ഹോഷങ് ഷാ"
+ },
+ "tagline": "Sultan of Malwa, 1406–1435, who moved his capital to the hill plateau of Mandu and was buried there in India's first great marble tomb",
+ "life": "died 1435",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "dhar"
+ ],
+ "summary": "Hoshang Shah was the son of Dilawar Khan, the Delhi governor who made Malwa independent after Timur's raid. He succeeded his father around 1406, was soon captured by the sultan of Gujarat, and came back to rule for almost thirty years. He moved the capital from Dhar to the fortified plateau of Mandu, began its great mosque, and fought nearly all his neighbours. His marble tomb at Mandu is one of the finest buildings of its age.",
+ "story": [
+  {
+   "heading": "A prisoner in Gujarat",
+   "when": "1405–1408",
+   "text": [
+    "His name as a prince was Alp Khan. His father Dilawar Khan Ghuri had received the fleeing [[person:nasir-ud-din-mahmud-shah-tughlaq|Sultan Mahmud Tughlaq]] at Dhar after [[event:timur-sacks-delhi|Timur's sack of Delhi]], and soon after took royal titles himself. When Dilawar died, Alp Khan became sultan as Hoshang Shah.",
+    "Zafar Khan, the new sultan of Gujarat, invaded Malwa in 1407, saying he came to avenge Dilawar, whom some claimed Hoshang had poisoned. He defeated Hoshang near Dhar and carried him off a prisoner. Within about a year Hoshang was released and back on his throne."
+   ]
+  },
+  {
+   "heading": "Mandu",
+   "when": "1408–1435",
+   "text": [
+    "He made Mandu his capital, a plateau ringed by ravines with walls and gates around its edge. He began the Jami Masjid there, which his successor Mahmud Khalji finished in 1454. The town of Hoshangabad on the Narmada, now Narmadapuram, is said to be named after him.",
+    "His reign was full of war. [[person:ahmad-shah-i|Ahmad Shah I]] of Gujarat attacked Malwa several times and besieged Mandu in the early 1420s. Hoshang fought the Sharqi sultan [[person:ibrahim-shah-sharqi|Ibrahim]] of Jaunpur for the fort of Kalpi on the Yamuna, and clashed with the Sayyid sultans of Delhi and with the Bahmanis of the Deccan over Kherla. Later histories tell that he once rode to Jajnagar in Odisha disguised as a horse trader to seize war elephants; this is a good story rather than a record."
+   ]
+  },
+  {
+   "heading": "The marble tomb",
+   "when": "1435",
+   "text": [
+    "He died in 1435. His son reigned only briefly before the minister Mahmud Khalji took the throne. Hoshang's tomb behind the Jami Masjid, a square hall with a marble dome on a marble platform, is believed to be the earliest marble tomb in India. An inscription on its door records that architects sent by the Mughal emperor Shah Jahan came to study it in 1659. Read more about [[dynasty:sultans-of-the-regions|the sultans of Malwa]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Mandu, the city he made, grew into one of the most beautiful ruined capitals of India, and his tomb became a model for later builders."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His buildings at Mandu and their inscriptions, his coins, and the Persian histories of Gujarat and Malwa."
+  },
+  {
+   "label": "tradition",
+   "text": "The rumour that he poisoned his father, and the elephant raid to Jajnagar, come from later histories such as Firishta's of about 1600."
+  },
+  {
+   "label": "debated",
+   "text": "The exact year he came to the throne: 1405 or 1406."
+  }
+ ],
+ "related": [
+  "ahmad-shah-i",
+  "ibrahim-shah-sharqi",
+  "baz-bahadur"
+ ],
+ "sources": [
+  {
+   "title": "Monuments at Mandu (UNESCO World Heritage Centre, Tentative List)",
+   "url": "https://whc.unesco.org/en/tentativelists/1095"
+  },
+  {
+   "title": "G. Yazdani, Mandu: The City of Joy (Oxford, 1929)",
+   "url": "https://openlibrary.org/search?q=Mandu+City+of+Joy+Yazdani",
+   "unverified": true
+  },
+  {
+   "title": "Hoshang Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hoshang_Shah",
+   "unverified": true
+  }
+ ]
+}

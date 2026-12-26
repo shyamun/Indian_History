@@ -1,0 +1,72 @@
+{
+ "id": "madhava-of-sangamagrama",
+ "name": "Madhava of Sangamagrama",
+ "names": {
+  "hi": "संगमग्राम के माधव",
+  "kn": "ಸಂಗಮಗ್ರಾಮದ ಮಾಧವ",
+  "ta": "சங்கமகிராம மாதவர்",
+  "te": "సంగమగ్రామ మాధవుడు",
+  "ml": "സംഗമഗ്രാമ മാധവൻ"
+ },
+ "tagline": "Kerala astronomer who found endless sums for pi and the sine, long before Europe",
+ "life": "c. 1340–1425",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "muziris"
+ ],
+ "summary": "Madhava of Sangamagrama was an astronomer and mathematician of Kerala who lived around 1400 and founded what historians call the Kerala school. Later writers of that school credit him with series, sums that go on for ever, for pi and for the sine, cosine and arctangent, results that Europe found only in the seventeenth century. A few of his astronomical works survive; his mathematics is known through his pupils and their pupils.",
+ "story": [
+  {
+   "heading": "Master of the sphere",
+   "when": "c. 1340–1425",
+   "text": [
+    "Madhava was a Brahmin whose house was called Ilanhippalli, at Sangamagrama, 'the village at the confluence'. Most scholars place it at Irinjalakuda, near Thrissur, whose temple god is Sangameshvara; some recent work looks for it on the Nila river instead. His dates come from his own works: the Venvaroha, on the moon's position, is built around a date in 1402, and another work seems to have been finished soon after 1418. Later astronomers called him Golavid, the master of the sphere.",
+    "His best known pupil was Parameshvara, whose son Damodara taught [[person:nilakantha-somayaji|Nilakantha Somayaji]]. This chain of teachers and pupils, working in the villages of central Kerala for two hundred years, built on the work of [[person:aryabhata|Aryabhata]]. Read [[event:aryabhatiya|the story of his book]]."
+   ]
+  },
+  {
+   "heading": "Sums that never end",
+   "when": "c. 1400",
+   "text": [
+    "Indian astronomers needed sines for their tables. Madhava, his followers report, showed that the sine and cosine of an angle can be written as endless sums of terms, each smaller than the last, and that a quarter of pi equals 1 − 1/3 + 1/5 − 1/7 and so on for ever. Because that sum creeps very slowly towards its answer, he also found correction terms that make it arrive much faster. He is quoted giving a value of pi correct to about ten decimal places.",
+    "These results are known from later books: Nilakantha's works around 1500, the Yuktibhasha written in Malayalam by Jyeshthadeva around 1530, which gives proofs, and other commentaries. In Europe James Gregory, Isaac Newton and Gottfried Leibniz found the same series in the 1660s and 1670s, and some books now call them the Madhava–Leibniz and Madhava–Gregory series."
+   ]
+  }
+ ],
+ "legacy": [
+  "The idea of an endless sum, and the care to make it reach its answer quickly, appeared in Kerala long before Europe. Read about [[dynasty:mathematicians|India's astronomers and mathematicians]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Some of his astronomical works, such as the Venvaroha, survive. His mathematical results are known only from later Kerala authors, who name him as their source."
+  },
+  {
+   "label": "debated",
+   "text": "Which results are truly his and which belong to his followers is not always clear. Where Sangamagrama was is debated, and so is whether Kerala's series reached Europe through Jesuits in Kerala; nobody has shown that they did."
+  }
+ ],
+ "related": [
+  "nilakantha-somayaji",
+  "aryabhata",
+  "bhaskara-ii"
+ ],
+ "sources": [
+  {
+   "title": "Madhava of Sangamagrama (MacTutor History of Mathematics, University of St Andrews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/",
+   "unverified": true
+  },
+  {
+   "title": "Saṅgamagrāma Mādhava: An Updated Biography (arXiv, 2024)",
+   "url": "https://arxiv.org/html/2408.12096v1"
+  },
+  {
+   "title": "Kim Plofker, Mathematics in India (Princeton University Press, 2009)",
+   "url": "https://openlibrary.org/search?q=Mathematics+in+India+Plofker",
+   "unverified": true
+  }
+ ]
+}

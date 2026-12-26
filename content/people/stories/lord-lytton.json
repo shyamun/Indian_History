@@ -1,0 +1,90 @@
+{
+ "id": "lord-lytton",
+ "name": "Lord Lytton",
+ "names": {
+  "hi": "लॉर्ड लिटन",
+  "kn": "ಲಾರ್ಡ್ ಲಿಟ್ಟನ್",
+  "ta": "லிட்டன் பிரபு",
+  "te": "లార్డ్ లిట్టన్",
+  "ml": "ലിറ്റൺ പ്രഭു"
+ },
+ "tagline": "Poet and viceroy of India, 1876–1880, who proclaimed Queen Victoria Empress of India in the middle of a great famine and led Britain into the second Afghan war",
+ "life": "1831–1891",
+ "regions": [
+  "ganga",
+  "northwest",
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "delhi",
+  "simla",
+  "kabul"
+ ],
+ "summary": "Robert Bulwer-Lytton was a British diplomat and poet, the son of the novelist Edward Bulwer-Lytton, whom Disraeli's government sent to India as viceroy in 1876. On 1 January 1877 he held a great assemblage at Delhi to proclaim Queen Victoria Empress of India, while a terrible famine was killing millions in the south and the Deccan. His government curbed newspapers in Indian languages and sent an army into Afghanistan. Indian critics remembered his years as harsh, and the protests against his measures helped Indians learn to act together.",
+ "story": [
+  {
+   "heading": "The poet-diplomat",
+   "when": "1831–1876",
+   "text": [
+    "He was born in London in 1831 and spent his early career in the British diplomatic service in European capitals. He also published poetry under the name 'Owen Meredith'. In 1875 the Conservative prime minister Benjamin Disraeli offered him India, and he took office as viceroy and governor-general in 1876."
+   ]
+  },
+  {
+   "heading": "Durbar and famine",
+   "when": "1876–1878",
+   "text": [
+    "Parliament had just passed a law giving [[person:queen-victoria|Queen Victoria]] the title Empress of India. On 1 January 1877 Lytton gathered princes and officials at Delhi to proclaim it with great ceremony. Read [[event:crown-rule-begins|how the Crown took over India]].",
+    "At the same time the monsoon had failed, and famine spread through the Madras and Bombay presidencies, Mysore and Hyderabad. His government held to the belief that markets should be left alone: grain kept leaving the country, and relief was kept to a minimum. Official estimates put the deaths in British India at about five and a half million; others give much higher figures. Indian critics, and British writers such as William Digby, pointed to the contrast between the durbar and the famine. A Famine Commission reported in 1880 and drew up famine codes for the future."
+   ]
+  },
+  {
+   "heading": "Press, guns and Afghanistan",
+   "when": "1878–1891",
+   "text": [
+    "In March 1878 his government passed the Vernacular Press Act, which let officials demand bonds from newspapers in Indian languages and seize their presses; papers in English were not covered. An Arms Act the same year required Indians, but not Europeans, to hold licences for weapons. The lowering of the age limit for the civil service examination to 19, decided in London in 1876, made it harder for Indians to compete, and [[person:surendranath-banerjea|Surendranath Banerjea]] toured India to protest. In 1879 Lytton overruled most of his own council to remove import duties on some British cotton cloth; Indian critics said this served the mills of Lancashire.",
+    "Abroad he pursued a 'forward' policy. When the Afghan ruler Sher Ali received a Russian mission in 1878 and turned back a British one, Lytton sent troops into Afghanistan, beginning the second Anglo-Afghan war. A treaty in 1879 put a British envoy in Kabul, but within months the envoy and his escort were killed and the fighting began again. When Gladstone's Liberals won the British election in 1880, Lytton resigned. His successor, [[person:lord-ripon|Lord Ripon]], ended the war and repealed the press act. Lytton later became British ambassador in Paris, where he died in 1891."
+   ]
+  }
+ ],
+ "legacy": [
+  "The contrast between his Delhi durbar and the famine, and his press law, became lasting grievances of early Indian nationalists. The famine codes drawn up after his time shaped famine relief in India for decades."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The acts of his government, the report of the Famine Commission of 1880, official papers, Indian newspapers of the time, and his letters, published by his daughter Lady Betty Balfour in 1899."
+  },
+  {
+   "label": "debated",
+   "text": "How far his government's policies turned drought into mass death. Some historians, such as Mike Davis, argue that they did so directly; others stress the scale of the drought and the limits of what governments then did anywhere."
+  }
+ ],
+ "related": [
+  "queen-victoria",
+  "lord-ripon",
+  "surendranath-banerjea"
+ ],
+ "sources": [
+  {
+   "title": "Lytton, Edward Robert Bulwer-Lytton, 1st Earl (Oxford Dictionary of British History, via Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lytton-edward-robert-bulwer-lytton-1st-earl",
+   "unverified": true
+  },
+  {
+   "title": "Lady Betty Balfour, The History of Lord Lytton's Indian Administration, 1876 to 1880 (Longmans, 1899)",
+   "url": "https://openlibrary.org/search?q=History+of+Lord+Lytton%27s+Indian+Administration",
+   "unverified": true
+  },
+  {
+   "title": "Mike Davis, Late Victorian Holocausts (Verso, 2001)",
+   "url": "https://openlibrary.org/search?q=Late+Victorian+Holocausts+Mike+Davis",
+   "unverified": true
+  },
+  {
+   "title": "Robert Bulwer-Lytton, 1st Earl of Lytton (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Robert_Bulwer-Lytton,_1st_Earl_of_Lytton",
+   "unverified": true
+  }
+ ]
+}

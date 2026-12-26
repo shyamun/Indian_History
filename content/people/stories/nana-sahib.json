@@ -1,0 +1,82 @@
+{
+ "id": "nana-sahib",
+ "name": "Nana Sahib",
+ "names": {
+  "hi": "नाना साहब",
+  "kn": "ನಾನಾ ಸಾಹೇಬ್",
+  "ta": "நானா சாஹிப்",
+  "te": "నానా సాహెబ్",
+  "ml": "നാനാ സാഹിബ്"
+ },
+ "tagline": "Adopted son of the last Peshwa, who led the rising at Kanpur in 1857 and vanished into the Nepal terai",
+ "life": "1824–c. 1859",
+ "regions": [
+  "ganga",
+  "central"
+ ],
+ "places": [
+  "kanpur",
+  "gwalior"
+ ],
+ "summary": "Dhondu Pant, known as Nana Sahib, grew up at Bithur near Kanpur as the adopted son of the last Peshwa, Baji Rao II. When the East India Company refused to continue the Peshwa's pension to him, he sent an envoy to London, without success. In June 1857 the sepoys at Kanpur turned to him, and he led the siege of the British entrenchment there. His name was tied to the killings that followed; after Kanpur was retaken he fought on, and in 1859 he disappeared into the forests of Nepal.",
+ "story": [
+  {
+   "heading": "The Peshwa's heir in exile",
+   "when": "1824–1857",
+   "text": [
+    "He was born in 1824, into a Brahmin family from the Deccan. In 1827 [[person:baji-rao-ii|Baji Rao II]], the last Peshwa of the [[dynasty:marathas|Marathas]], who had surrendered to the British in 1818 and lived on a large pension at Bithur on the Ganga, adopted him as his son.",
+    "Baji Rao died in 1851. The Company, under Lord Dalhousie, kept to the rule that the pension had been personal and stopped it. Nana Sahib kept the estate at Bithur but lost the yearly payment and the title. He sent his secretary [[person:azimullah-khan|Azimullah Khan]] to London to plead his case. The plea failed, and the loss became one of the grievances listed in accounts of the revolt."
+   ]
+  },
+  {
+   "heading": "Kanpur",
+   "when": "June–July 1857",
+   "text": [
+    "In early June 1857 the sepoys at Kanpur rose and turned to Nana Sahib as their leader. For three weeks his forces besieged General Wheeler's poorly built entrenchment, where British soldiers, officials and their families held out in great heat. On 27 June the garrison surrendered on a promise of safe passage down the river. At Satichaura Ghat, as they boarded the boats, firing broke out and most of the men were killed. On 1 July Nana Sahib was proclaimed Peshwa at Bithur.",
+    "In mid-July, as a British column under Havelock approached, the surviving women and children held in a house called the Bibighar were killed. British accounts held Nana Sahib responsible, and the killings were used to justify savage reprisals. Historians still debate how far he planned or ordered what happened at the ghat and at the Bibighar. Read [[event:revolt-of-1857|the story of the revolt of 1857]]."
+   ]
+  },
+  {
+   "heading": "Fighting on, and disappearing",
+   "when": "1857–1859",
+   "text": [
+    "Kanpur was retaken in July 1857. His general [[person:tatya-tope|Tatya Tope]] carried on the war, joined Rani Lakshmibai and in June 1858 took Gwalior, where the rebels again proclaimed Nana Sahib as Peshwa. As the British closed in, Nana Sahib, with Begum Hazrat Mahal and others, withdrew into the Nepal terai in 1859. He is believed to have died there, perhaps of fever, but no grave or record proves it, and rumours that he was alive somewhere in India lasted for decades."
+   ]
+  }
+ ],
+ "legacy": [
+  "To the British of his time he was the villain of Kanpur; to later Indian nationalists he was a leader of the first war of independence. A large park in Kanpur, Nana Rao Park, is named after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British military and government records, the depositions taken after Kanpur was retaken, letters and accounts by survivors, and the proclamations issued in his name."
+  },
+  {
+   "label": "debated",
+   "text": "How far he ordered the killings at Satichaura Ghat and the Bibighar, and when and where he died."
+  }
+ ],
+ "related": [
+  "tatya-tope",
+  "azimullah-khan",
+  "baji-rao-ii"
+ ],
+ "sources": [
+  {
+   "title": "Nana Saheb Peshwa II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nana_Saheb_Peshwa_II",
+   "unverified": true
+  },
+  {
+   "title": "Rudrangshu Mukherjee, Spectre of Violence: The 1857 Kanpur Massacres (Penguin, 1998)",
+   "url": "https://openlibrary.org/search?q=Spectre+of+Violence+Kanpur+Mukherjee",
+   "unverified": true
+  },
+  {
+   "title": "Andrew Ward, Our Bones Are Scattered: The Cawnpore Massacres and the Indian Mutiny of 1857 (1996)",
+   "url": "https://openlibrary.org/search?q=Our+Bones+Are+Scattered+Ward",
+   "unverified": true
+  }
+ ]
+}

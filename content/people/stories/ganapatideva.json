@@ -1,0 +1,87 @@
+{
+ "id": "ganapatideva",
+ "name": "Ganapatideva",
+ "names": {
+  "hi": "गणपतिदेव",
+  "kn": "ಗಣಪತಿದೇವ",
+  "ta": "கணபதிதேவன்",
+  "te": "గణపతిదేవుడు",
+  "ml": "ഗണപതിദേവൻ"
+ },
+ "tagline": "Kakatiya king of Warangal who ruled for sixty years, brought the Telugu lands under one crown and made his daughter Rudrama his heir",
+ "life": "r. 1199–1262",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "warangal"
+ ],
+ "summary": "Ganapatideva, or Ganapati, ruled the Kakatiya kingdom for about sixty years and made it the leading power of the eastern Deccan. He began his reign as a captive of the Yadavas, then brought the dry Telangana uplands and the rich coastal deltas under one rule for the first time. His officers dug tanks and built temples such as Ramappa, and his inscription at Motupalli promised safety to sea traders. Having no son, he made his daughter [[person:rudrama-devi|Rudrama Devi]] his heir.",
+ "story": [
+  {
+   "heading": "A captive heir",
+   "when": "c. 1195–1199",
+   "text": [
+    "His uncle [[person:rudradeva-kakatiya|Rudradeva]] and his father Mahadeva were both killed fighting the Yadavas of Devagiri. Records say that Ganapati himself was taken prisoner by the Yadavas, and was later set free for reasons of policy. While he was away, the general Recherla Rudra held the kingdom together and put down rebels."
+   ]
+  },
+  {
+   "heading": "One Telugu kingdom",
+   "when": "1199–1250s",
+   "text": [
+    "Back on the throne, Ganapati subdued the chiefs of Velanadu on the coast, the Telugu Cholas of Nellore and other lords, and for the first time the uplands and the delta of the Krishna and Godavari, all who spoke Telugu, answered to one king. He held off the Yadava king Simhana when he tried to push into Kakatiya lands. The court moved from Hanamkonda to the new fortified city of Warangal nearby.",
+    "His nobles built on a large scale. In 1213 his general Recherla Rudra began the Ramappa temple at Palampet, beside a great tank; it became a World Heritage site in 2021. His commander of elephants, Jayapa, wrote a Sanskrit book on dance, the Nritta Ratnavali.",
+    "At Motupalli, a port on the coast, his inscription of 1244 promised sea merchants that if their ships were wrecked, the king would not seize their goods, as earlier rulers had done. Marco Polo later landed at the same port."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1250s–1262",
+   "text": [
+    "Near the end of his reign the Pandya king [[person:jatavarman-sundara-pandya-i|Jatavarman Sundara Pandya]] defeated him and took Nellore. Ganapati had daughters but no son. He trained his daughter Rudrama, shared the government with her in his last years, and from about 1262 she ruled. Some records suggest that he lived on for a few more years."
+   ]
+  }
+ ],
+ "legacy": [
+  "The tanks and temples of his time still water and mark the Telangana countryside, and the kingdom he united was the base from which his daughter and grandson Prataparudra ruled. Read [[dynasty:kakatiyas|the story of the Kakatiyas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Many inscriptions of the king and his nobles, including the Motupalli record and the Ramappa temple inscription of 1213, and the temples and tanks themselves."
+  },
+  {
+   "label": "tradition",
+   "text": "The Telugu Prataparudra Charitramu, written in the sixteenth century, adds stories about the family that cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "Exactly when he handed power to Rudrama and when he died: some books say 1259 or 1262, and a few records suggest he was alive until about 1269."
+  }
+ ],
+ "related": [
+  "rudrama-devi",
+  "jatavarman-sundara-pandya-i",
+  "simhana"
+ ],
+ "sources": [
+  {
+   "title": "The Kakatiyas, king list (The History Files)",
+   "url": "https://www.historyfiles.co.uk/KingListsFarEast/IndiaKakatiyas.htm"
+  },
+  {
+   "title": "Kakatiya Rudreshwara (Ramappa) Temple, Telangana (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1570/"
+  },
+  {
+   "title": "Cynthia Talbot, Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra (Oxford University Press, 2001)",
+   "url": "https://openlibrary.org/search?q=Precolonial+India+in+Practice+Talbot",
+   "unverified": true
+  },
+  {
+   "title": "Ganapati (Kakatiya dynasty) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ganapati_(Kakatiya_dynasty)",
+   "unverified": true
+  }
+ ]
+}

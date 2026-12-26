@@ -1,0 +1,78 @@
+{
+ "id": "gadadhar-singha",
+ "name": "Gadadhar Singha",
+ "names": {
+  "hi": "गदाधर सिंह",
+  "kn": "ಗದಾಧರ ಸಿಂಹ",
+  "ta": "கதாதர் சிங்கா",
+  "te": "గదాధర్ సింఘ",
+  "ml": "ഗദാധർ സിംഹ"
+ },
+ "tagline": "Ahom king who came back from hiding, took Guwahati in 1682 and fixed the border with the Mughals for good",
+ "life": "died 1696",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "sivasagar",
+  "guwahati"
+ ],
+ "summary": "Gadadhar Singha, whose Ahom name was Supatphaa, ruled the Ahom kingdom from 1681 to 1696. Before he became king he hid in the hills from nobles who were maiming princes, and his wife Joymoti died under torture rather than say where he was. As king he restored order, took Guwahati back from the Mughals in 1682 and made the Manas river the lasting frontier. He was harsh to the Vaishnava monasteries and began a survey of the kingdom's land.",
+ "story": [
+  {
+   "heading": "Prince in hiding",
+   "when": "to 1681",
+   "text": [
+    "He was known as Gadapani, son of Gobar, a prince who was king for about twenty days in 1675. After the victory at [[event:battle-of-saraighat|Saraighat]] in 1671 the [[dynasty:ahoms|Ahom]] court fell into feuds, and rival ministers set up and pulled down kings. In 1679 the commander Laluk Sola Borphukan, who had handed Guwahati to the Mughals, had [[person:atan-burhagohain|Atan Burhagohain]] killed and put a boy on the throne. Princes who might claim it were maimed, because a man with a blemish could not be king. Gadapani fled to the Naga hills.",
+    "His wife Joymoti stayed behind. The chronicles and later tradition say she was seized and tortured to make her tell where he was, and died without telling. In Assam she is remembered as Sati Joymoti."
+   ]
+  },
+  {
+   "heading": "King",
+   "when": "1681–1696",
+   "text": [
+    "In 1681 the nobles turned against Laluk Sola's party, and Gadapani came back to be made king as Gadadhar Singha. In 1682 his army beat the [[dynasty:mughals|Mughals]] at Itakhuli and took back Guwahati. From then on the Manas river was the border between Mughal Bengal and the Ahom kingdom, ending some eighty years of war.",
+    "He made marriage alliances with Naga chiefs, built the long road called the Dhodar Ali and had the Umananda temple built on an island in the Brahmaputra at Guwahati. He ordered a survey of the land on the Mughal model, with surveyors from Koch Behar and Bengal; it was finished only after his death. A worshipper of Shiva, he turned against the Vaishnava monasteries, the satras, which remember him as a persecutor. He died in 1696 and was followed by his son [[person:rudra-singha|Rudra Singha]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The border he won at Itakhuli held until the British came. His son dug the Joysagar tank in memory of Joymoti, and the first Assamese film, Joymoti (1935), told her story."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The buranjis, the Ahom court chronicles, describe his rise and reign, and Mughal records confirm the loss of Guwahati in 1682."
+  },
+  {
+   "label": "tradition",
+   "text": "Joymoti's suffering and his years among the Nagas are told in tradition with much detail that cannot be checked."
+  },
+  {
+   "label": "debated",
+   "text": "Why he turned so sharply against the satras."
+  }
+ ],
+ "related": [
+  "atan-burhagohain",
+  "lachit-borphukan",
+  "rudra-singha"
+ ],
+ "sources": [
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  },
+  {
+   "title": "Supatphaa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Supatphaa",
+   "unverified": true
+  },
+  {
+   "title": "Joymoti Konwari (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joymoti_Konwari",
+   "unverified": true
+  }
+ ]
+}

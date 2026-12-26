@@ -1,0 +1,73 @@
+{
+ "id": "ishanavarman-maukhari",
+ "name": "Ishanavarman Maukhari",
+ "names": {
+  "hi": "ईशानवर्मन मौखरि",
+  "kn": "ಈಶಾನವರ್ಮನ್ ಮೌಖರಿ",
+  "ta": "ஈசானவர்மன் மௌகரி",
+  "te": "ఈశానవర్మ మౌఖరి",
+  "ml": "ഈശാനവർമൻ മൗഖരി"
+ },
+ "tagline": "Maukhari king of the mid-sixth century, the first of his family to call himself great king of kings",
+ "life": "r. c. 550",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "kannauj"
+ ],
+ "summary": "Ishanavarman led the Maukharis of the central Ganga plain in the middle of the sixth century, as the Gupta empire fell apart. An inscription dated to about 554 says he defeated the Andhras, the Shulikas and the Gaudas. He was the first of his family to take the title maharajadhiraja, 'great king of kings'. His wars with the Later Guptas began a rivalry that lasted until Harsha's time.",
+ "story": [
+  {
+   "heading": "Out of the Gupta shadow",
+   "when": "c. 550",
+   "text": [
+    "The Maukharis were an old family. Before Ishanavarman, his forefathers ruled with the lesser title maharaja, probably under the [[dynasty:guptas|Guptas]]. His father was Ishvaravarman. Ishanavarman was the first to claim the full imperial title.",
+    "Most of what we know comes from one stone, found at Haraha in today's Barabanki district of Uttar Pradesh. It records the repair of a temple of Shiva by his son Suryavarman, and is dated in a year usually read as 554 CE. It praises Ishanavarman as the conqueror of the king of the Andhras, with his thousands of elephants, of the Shulikas, whom historians have not firmly identified, and of the Gaudas of Bengal, whom it says he drove to the sea."
+   ]
+  },
+  {
+   "heading": "Rival of the Later Guptas",
+   "when": "c. 550–575",
+   "text": [
+    "The other side tells a different story. An inscription of the Later Gupta kings, from Aphsad in Bihar, says their king Kumaragupta churned the ocean of Ishanavarman's army. Each family claimed the victory, and the Ganga plain stayed divided.",
+    "His son Sarvavarman followed him. Two generations later a Maukhari king, Grahavarman, married [[person:rajyashri|Rajyashri]] of Thanesar, and when he was killed his kingdom passed to her brother [[person:harsha|Harsha]]. See [[dynasty:house-of-thanesar|the houses of Thanesar and Kannauj]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned the Maukharis from Gupta vassals into one of the leading powers of the north."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Haraha inscription of his son's time, the Aphsad inscription of the rival Later Guptas, and Maukhari coins and seals. The record is thin, and both inscriptions are boasts."
+  },
+  {
+   "label": "debated",
+   "text": "Who the Shulikas were, whether the Maukhari capital was already at Kannauj in his time, and whether his wars won any land."
+  }
+ ],
+ "related": [
+  "rajyashri",
+  "harsha"
+ ],
+ "sources": [
+  {
+   "title": "Maukhari Dynasty (World History Encyclopedia)",
+   "url": "https://www.worldhistory.org/Maukhari_Dynasty/",
+   "unverified": true
+  },
+  {
+   "title": "Maukhari dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maukhari_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Rama Shankar Tripathi, History of Kanauj to the Moslem Conquest (1937)",
+   "url": "https://openlibrary.org/search?q=History+of+Kanauj+Tripathi",
+   "unverified": true
+  }
+ ]
+}

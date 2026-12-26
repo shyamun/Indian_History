@@ -1,0 +1,76 @@
+{
+ "id": "narasimha-iii-hoysala",
+ "name": "Narasimha III Hoysala",
+ "names": {
+  "hi": "नरसिंह तृतीय होयसल",
+  "kn": "ನರಸಿಂಹ III ಹೊಯ್ಸಳ",
+  "ta": "மூன்றாம் நரசிம்ம ஹொய்சாளன்",
+  "te": "మూడవ నరసింహ హొయసళ",
+  "ml": "നരസിംഹൻ മൂന്നാമൻ ഹൊയ്സളൻ"
+ },
+ "tagline": "Hoysala king of the northern half of a divided kingdom, in whose reign the temple of Somanathapura was built",
+ "life": "died c. 1291",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "dwarasamudra"
+ ],
+ "summary": "Narasimha III ruled the Hoysala heartland from Dwarasamudra (Halebidu) for nearly forty years, from about 1254. His father Someshvara had split the kingdom between him and his brother Ramanatha, who held the Tamil lands and the east, and the brothers often fought. He drove back a Yadava army that reached his capital. In 1268 his officer Somanatha built the Keshava temple at Somanathapura, the best preserved of all Hoysala temples.",
+ "story": [
+  {
+   "heading": "A divided kingdom",
+   "when": "c. 1254–1291",
+   "text": [
+    "In 1254 King Someshvara divided the Hoysala lands between his two sons. Narasimha III received the larger share, the old homeland of southern Karnataka, with the capital at Dwarasamudra. His brother Ramanatha received the Kolar country and the Hoysala conquests in the Tamil land, ruling from Kannanur near Srirangam. Someshvara himself stayed at Kannanur, and was killed there around 1262 in war with the Pandya king [[person:jatavarman-sundara-pandya-i|Jatavarman Sundara Pandya I]].",
+    "The two brothers clashed often, and records suggest that Ramanatha, unhappy with his share, was usually the one who attacked. In the north the [[dynasty:yadavas-of-devagiri|Yadavas of Devagiri]] were the danger. In the 1270s an army sent by [[person:ramachandra-yadava|Ramachandra Yadava]] marched as far as Dwarasamudra; Hoysala records say Narasimha drove it back."
+   ]
+  },
+  {
+   "heading": "Somanathapura",
+   "when": "1268",
+   "text": [
+    "In 1268 Somanatha, a senior officer of Narasimha's government, built the Keshava temple at Somanathapura, near the Kaveri east of Mysore. It has three shrines on a star-shaped platform, for Keshava, Janardhana and Venugopala; the original Keshava image is lost. The historian S. Settar counted the signatures of about twenty sculptors on its walls; the name Mallitamma appears most often.",
+    "Narasimha III died around 1291. His son [[person:ballala-iii|Ballala III]] succeeded him and later reunited the two halves of the kingdom."
+   ]
+  }
+ ],
+ "legacy": [
+  "Somanathapura, the last great Hoysala temple, became part of a World Heritage site in 2023. About twenty years after his death, his capital was plundered by [[event:malik-kafur-in-the-south|Malik Kafur]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Hoysala inscriptions, including the foundation record of the Somanathapura temple, and the temple itself. Beyond these, little is known of his own life."
+  },
+  {
+   "label": "debated",
+   "text": "The dates of his reign differ between sources: some count it from the division of 1254, others from his father's death around 1263. The details of the Yadava raid come mostly from the boasts of each side."
+  }
+ ],
+ "related": [
+  "ballala-iii",
+  "jatavarman-sundara-pandya-i",
+  "ramachandra-yadava"
+ ],
+ "sources": [
+  {
+   "title": "The stunner at Somanathapura (Deccan Herald)",
+   "url": "https://www.deccanherald.com/india/karnataka/the-stunner-at-somanathapura-769399.html"
+  },
+  {
+   "title": "Veera Ramanatha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Veera_Ramanatha"
+  },
+  {
+   "title": "Sacred Ensembles of the Hoysalas (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1670/"
+  },
+  {
+   "title": "Narasimha III (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Narasimha_III",
+   "unverified": true
+  }
+ ]
+}

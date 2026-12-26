@@ -1,0 +1,81 @@
+{
+ "id": "marco-polo",
+ "name": "Marco Polo",
+ "names": {
+  "hi": "मार्को पोलो",
+  "kn": "ಮಾರ್ಕೊ ಪೋಲೊ",
+  "ta": "மார்க்கோ போலோ",
+  "te": "మార్కో పోలో",
+  "ml": "മാർക്കോ പോളോ"
+ },
+ "tagline": "Venetian traveller who sailed home from China along India's coasts around 1292 and described the pearl fishers and horse trade of the Pandya country",
+ "life": "1254–1324",
+ "regions": [
+  "south",
+  "west"
+ ],
+ "places": [
+  "tuticorin",
+  "madras"
+ ],
+ "summary": "Marco Polo of Venice spent many years in the service of the Mongol emperor Kublai Khan in China. On his voyage home, around 1292–1293, his ships touched Sri Lanka and the coasts of south and west India. His book, dictated in a prison in Genoa, describes the pearl fishery of the Pandya coast, the warhorses brought by sea, a just queen in the Telugu country and the tomb of Saint Thomas.",
+ "story": [
+  {
+   "heading": "Home by sea",
+   "when": "c. 1292–1295",
+   "text": [
+    "Marco Polo went east as a young man with his father and uncle, Venetian merchants, and by his own account served Kublai Khan for many years. Around 1292 the family were sent home by sea, escorting a Mongol princess to the ruler of Iran. The fleet sailed by way of Sumatra and Sri Lanka and along the Indian coast, and he gathered what he saw and heard there into a long section of his book."
+   ]
+  },
+  {
+   "heading": "The richest province",
+   "when": "c. 1292",
+   "text": [
+    "He calls the Coromandel coast Maabar and says it was the richest and noblest province in the world. It was the land of the [[dynasty:pandyas|Pandyas]]. He describes the pearl banks in the gulf between India and Sri Lanka, the divers and the Brahmins who charmed the sharks, a king who wore little more than a loincloth and a fortune in jewels, and five royal brothers. The kings, he says, bought thousands of horses every year from Arabian and Persian ports, and most of them soon died because nobody knew how to keep them. He also describes the tomb of Saint Thomas at Mylapore, in today's Chennai.",
+    "Further north, in the land he calls Mutfili, he heard of a widowed queen who had ruled for forty years and loved justice and peace; historians identify her with [[person:rudrama-devi|Rudrama Devi]] of the Kakatiyas. He tells the old tale of diamonds fetched by eagles from valleys full of snakes. On the west coast he names Quilon, Malabar, Thana, Cambay and Somnath."
+   ]
+  },
+  {
+   "heading": "The book",
+   "when": "1298–1324",
+   "text": [
+    "Back in Venice he was captured in a war with Genoa, and in prison in 1298 he told his story to a writer of romances, Rustichello of Pisa. The book spread across Europe in many versions. He died in Venice in 1324."
+   ]
+  }
+ ],
+ "legacy": [
+  "His chapters on south India are among the few outside views of the Pandya and Kakatiya lands before [[event:malik-kafur-in-the-south|the raids from Delhi]] after 1310."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His book, which survives in many manuscripts that differ from one another. Persian writers of his time, such as Wassaf, confirm the horse trade and the wealth of the Pandya coast."
+  },
+  {
+   "label": "debated",
+   "text": "Some scholars have argued that he never reached China and copied from others; most still accept that he travelled. His route along India's coast has gaps, and some places he may only have heard of."
+  }
+ ],
+ "related": [
+  "rudrama-devi",
+  "ibn-battuta",
+  "abdur-razzaq"
+ ],
+ "sources": [
+  {
+   "title": "Marco Polo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo",
+   "unverified": true
+  },
+  {
+   "title": "Henry Yule and Henri Cordier (translators), The Book of Ser Marco Polo, volume 2 (John Murray, 1903) (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/ebooks/12410",
+   "unverified": true
+  },
+  {
+   "title": "Frances Wood, Did Marco Polo Go to China? (Secker & Warburg, 1995)",
+   "url": "https://openlibrary.org/search?q=Did+Marco+Polo+Go+to+China+Wood",
+   "unverified": true
+  }
+ ]
+}

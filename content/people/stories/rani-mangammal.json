@@ -1,0 +1,79 @@
+{
+ "id": "rani-mangammal",
+ "name": "Rani Mangammal",
+ "names": {
+  "hi": "रानी मंगम्मल",
+  "kn": "ರಾಣಿ ಮಂಗಮ್ಮಾಳ್",
+  "ta": "ராணி மங்கம்மாள்",
+  "te": "రాణి మంగమ్మాళ్",
+  "ml": "റാണി മങ്കമ്മാൾ"
+ },
+ "tagline": "Queen regent of Madurai who kept peace by paying the Mughals and built roads, inns and tanks",
+ "life": "died c. 1705",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Rani Mangammal ruled the Nayaka kingdom of Madurai as regent for her infant grandson from 1689 until about 1705. She chose to pay and bargain rather than fight the Mughal armies then sweeping south, and used the peace to build roads, rest-houses and water tanks. She is one of the few women rulers of the south whose works are still pointed out by name.",
+ "story": [
+  {
+   "heading": "Regent for a baby",
+   "when": "1682–1689",
+   "text": [
+    "Mangammal was the wife of Chokkanatha Nayaka of Madurai, who ruled from 1659 to 1682, and the mother of his successor, Muttu Virappa. In 1689 her son died young while his wife was expecting a child. The baby, Vijaya Ranga Chokkanatha, was made king, and accounts say his mother then died by sati. Mangammal took charge of the [[dynasty:nayakas|kingdom]] for him."
+   ]
+  },
+  {
+   "heading": "Paying for peace",
+   "when": "1689–1705",
+   "text": [
+    "These were the years when [[person:aurangzeb|Aurangzeb]]'s armies were conquering the south. Mangammal accepted Mughal overlordship and paid tribute. She helped the Mughal general Zulfikar Khan in his long siege of Gingee, where the Maratha king Rajaram held out until 1698. Records say Mughal support helped her win back land from Thanjavur. Her armies also fought Travancore and the Sethupati of Ramnad, with mixed results.",
+    "She is remembered above all for public works. Under her the road south from Madurai towards Kanyakumari was built or rebuilt, lined with shade trees and inns for travellers, and canals and tanks were repaired. Her summer palace at Tamukkam in Madurai now houses the Gandhi Memorial Museum. She let Jesuit missionaries preach, and began the swing festival in the month of Ani at the Meenakshi temple."
+   ]
+  },
+  {
+   "heading": "The end of the regency",
+   "when": "c. 1705",
+   "text": [
+    "When her grandson came of age she seems to have been unwilling to hand over power. Later accounts say she and her minister were overthrown and that she died in confinement, about 1705 or 1706, but they disagree on how."
+   ]
+  }
+ ],
+ "legacy": [
+  "Rest-houses and roads across southern Tamil Nadu are still named after her, and her Tamukkam palace is a museum."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions recording her gifts and buildings, the letters of Jesuit missionaries in Madurai, and the Tamukkam palace."
+  },
+  {
+   "label": "tradition",
+   "text": "The stories of her daughter-in-law's sati and of her own end come from later chronicles and are not certain."
+  }
+ ],
+ "related": [
+  "tirumala-nayaka",
+  "rani-meenakshi",
+  "aurangzeb"
+ ],
+ "sources": [
+  {
+   "title": "R. Sathyanatha Aiyar, History of the Nayaks of Madura (Oxford University Press, 1924)",
+   "url": "https://openlibrary.org/search?q=History+of+the+Nayaks+of+Madura+Sathyanatha+Aiyar",
+   "unverified": true
+  },
+  {
+   "title": "Gandhi Memorial Museum, Madurai (Tamil Nadu Tourism)",
+   "url": "https://tamilnadutourism.tn.gov.in/destinations/gandhi-memorial-museum",
+   "unverified": true
+  },
+  {
+   "title": "Mangammal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mangammal",
+   "unverified": true
+  }
+ ]
+}

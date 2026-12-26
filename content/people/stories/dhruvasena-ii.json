@@ -1,0 +1,76 @@
+{
+ "id": "dhruvasena-ii",
+ "name": "Dhruvasena II",
+ "names": {
+  "hi": "ध्रुवसेन द्वितीय",
+  "kn": "ಎರಡನೆಯ ಧ್ರುವಸೇನ",
+  "ta": "இரண்டாம் துருவசேனன்",
+  "te": "రెండో ధ్రువసేనుడు",
+  "ml": "ധ്രുവസേനൻ രണ്ടാമൻ"
+ },
+ "tagline": "Maitraka king of Valabhi, c. 627–641, who fought Harsha, married into his family and was described by Xuanzang",
+ "life": "r. c. 627–641",
+ "regions": [
+  "west"
+ ],
+ "places": [
+  "valabhi"
+ ],
+ "summary": "Dhruvasena II, also called Baladitya, ruled the Maitraka kingdom of Valabhi in the time of Harsha. Records say Harsha overpowered him and that he found protection with a neighbouring king; afterwards the two houses were joined by marriage. The Chinese pilgrim Xuanzang, who came to Valabhi around 640, left a sharp portrait of him and of his city of a hundred monasteries.",
+ "story": [
+  {
+   "heading": "Baladitya",
+   "when": "c. 627–638",
+   "text": [
+    "He was the younger son of Kharagraha I and followed his elder brother Dharasena III on the throne. His grants call him Baladitya, the rising sun, and praise him as skilled in statecraft and in grammar. One grant of 629, issued from Valabhi, gives a village to a Buddhist monastery in the city. His dated grants run from 629 to 638."
+   ]
+  },
+  {
+   "heading": "Harsha's war and Harsha's daughter",
+   "when": "c. 630s",
+   "text": [
+    "[[person:harsha|Harsha]] of Kannauj wanted the west too. A later grant of the Gurjara kings of Bharuch says that their ancestor Dadda protected the lord of Valabhi when he had been overpowered by Harshadeva. Historians take this lord to be Dhruvasena II. Peace followed, and the two families were joined by marriage. Xuanzang calls the king of Valabhi the son-in-law of the son of Harsha; since Harsha is not known to have had a son, many historians think he was Harsha's own son-in-law. See [[event:harsha-comes-to-power|Harsha comes to power]]."
+   ]
+  },
+  {
+   "heading": "The pilgrim's portrait",
+   "when": "c. 640",
+   "text": [
+    "[[person:xuanzang|Xuanzang]] calls the king Dhruvapata. He writes that he was lively and hasty, that his wisdom and statecraft were shallow, but that he had recently become a sincere believer in the Buddha's teaching. Every year he held a great assembly for seven days, giving monks jewels, food, robes and medicines. Xuanzang counted about a hundred monasteries at Valabhi with about six thousand monks, most of the Sammatiya school, and several hundred temples of other faiths.",
+    "His son Dharasena IV took the full titles of an emperor. A grant of 648 was issued from his victory camp at Bharuch, showing the [[dynasty:maitrakas-of-valabhi|Maitrakas]] at their widest."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through his marriage alliance and Xuanzang's account, he is the Maitraka king we can see most clearly, and his reign shows Valabhi at its height as a city of monks."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His copper-plate grants, the Bharuch Gurjara grant that tells of Harsha's attack, and Xuanzang's Record of the Western Regions."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was Harsha's son-in-law or, as Xuanzang's text literally says, the son-in-law of Harsha's son; and whether the lord of Valabhi in the Gurjara grant was he or a relative."
+  }
+ ],
+ "related": [
+  "harsha",
+  "xuanzang",
+  "shiladitya-i"
+ ],
+ "sources": [
+  {
+   "title": "Samuel Beal (trans.), Buddhist Records of the Western World: Xuanzang on Valabhi",
+   "url": "https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220274.html"
+  },
+  {
+   "title": "H. G. Shastri, Chronology of Gujarat: Dhruvasena II and Dharasena IV",
+   "url": "https://jainqq.org/pagetext/Chronology_of_Gujarat/006799/253"
+  },
+  {
+   "title": "H. G. Shastri, Chronology of Gujarat: Dharasena III, Dhruvasena II and Harsha",
+   "url": "https://jainqq.org/pagetext/Chronology_of_Gujarat/006799/252"
+  }
+ ]
+}

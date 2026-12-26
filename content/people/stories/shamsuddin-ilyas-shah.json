@@ -1,0 +1,83 @@
+{
+ "id": "shamsuddin-ilyas-shah",
+ "name": "Shamsuddin Ilyas Shah",
+ "names": {
+  "hi": "शम्सुद्दीन इलियास शाह",
+  "kn": "ಶಮ್ಸುದ್ದೀನ್ ಇಲ್ಯಾಸ್ ಶಾ",
+  "ta": "ஷம்சுதீன் இலியாஸ் ஷா",
+  "te": "షంసుద్దీన్ ఇలియాస్ షా",
+  "ml": "ഷംസുദ്ദീൻ ഇല്യാസ് ഷാ"
+ },
+ "tagline": "Officer from eastern Iran who joined the three parts of Bengal into one independent sultanate and held off the sultan of Delhi",
+ "life": "died 1358",
+ "regions": [
+  "east",
+  "himalaya"
+ ],
+ "places": [
+  "gaur",
+  "kathmandu"
+ ],
+ "summary": "Shamsuddin Ilyas Shah was a soldier of fortune who made himself sultan of Lakhnauti in western Bengal in 1342 and, by taking Sonargaon in the east in 1352, became master of all Bengal. A writer at the Delhi court called him Shah-i-Bangalah, the king of Bengal. He raided as far as Nepal and Odisha, and when Sultan Firuz Shah Tughlaq marched against him he shut himself in the fort of Ekdala and outlasted the siege. His family ruled Bengal, with one break, for most of the next century and a half.",
+ "story": [
+  {
+   "heading": "From Sijistan to Satgaon",
+   "when": "before 1342",
+   "text": [
+    "Bengal's own historians say that he came from Sijistan, in eastern Iran, served under a noble named Malik Firuz in Delhi and then fled east. In Bengal he entered the service of Izzuddin Yahya, the Delhi sultan's governor of Satgaon in the southwest of the delta, and rose to the rank of malik.",
+    "At that time Bengal was split into three provinces, Lakhnauti, Satgaon and Sonargaon, and their governors fought one another while Delhi was busy elsewhere. When Yahya died around 1338, Ilyas took Satgaon. After some years of war with Alauddin Ali Shah, the ruler of Lakhnauti, he took that throne in 1342 as Sultan Shamsuddin Ilyas Shah."
+   ]
+  },
+  {
+   "heading": "One Bengal",
+   "when": "1342–1358",
+   "text": [
+    "He spent the next years at war. Records say he occupied Tirhut in 1344, crossed the Terai into the Kathmandu valley around 1350 and came home with plunder, and raided south into Odisha as far as the Chilika lake. In 1352 he defeated Ikhtiyaruddin Ghazi Shah of Sonargaon. For the first time the whole delta was one independent state, which came to be called Bangalah.",
+    "This alarmed Delhi. In 1353–1354 [[person:firuz-shah-tughlaq|Firuz Shah Tughlaq]] marched into Bengal. Ilyas withdrew into Ekdala, a fort protected by mud walls, rivers and marsh, whose exact place is still argued over. Firuz could not take it and went home. Envoys and gifts passed between the two courts in the following years, and Delhi in effect accepted that Bengal had gone its own way.",
+    "Ilyas died in 1358. His son Sikandar Shah faced Firuz's second invasion in the same fort and also held out. The family's rule was broken around 1414 by the noble [[person:raja-ganesha|Raja Ganesha]] and restored in the 1430s. Read more about [[dynasty:sultans-of-the-regions|the sultans of Bengal, Gujarat, Malwa and Jaunpur]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made Bengal a single kingdom with a name of its own, Bangalah, which ruled itself for more than two hundred years until the Mughals came."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins, and the Persian histories written at the Delhi court, above all Shams Siraj Afif's account of Firuz Shah's campaigns, which speaks of him from the enemy's side."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of his early life comes from much later Bengal histories such as the Riyaz-us-Salatin of the 1780s."
+  },
+  {
+   "label": "debated",
+   "text": "Where the fort of Ekdala stood, and the exact dates of his raids into Nepal and Odisha."
+  }
+ ],
+ "related": [
+  "firuz-shah-tughlaq",
+  "raja-ganesha",
+  "alauddin-husain-shah"
+ ],
+ "sources": [
+  {
+   "title": "Iliyas Shah (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Iliyas_Shah"
+  },
+  {
+   "title": "Ekdala (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Ekdala"
+  },
+  {
+   "title": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204–1760 (University of California Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+Islam+and+the+Bengal+Frontier",
+   "unverified": true
+  },
+  {
+   "title": "Shamsuddin Ilyas Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shamsuddin_Ilyas_Shah",
+   "unverified": true
+  }
+ ]
+}

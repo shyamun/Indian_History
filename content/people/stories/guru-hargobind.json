@@ -1,0 +1,91 @@
+{
+ "id": "guru-hargobind",
+ "name": "Guru Hargobind",
+ "names": {
+  "hi": "गुरु हरगोबिंद",
+  "kn": "ಗುರು ಹರಗೋವಿಂದ್",
+  "ta": "குரு ஹர்கோவிந்த்",
+  "te": "గురు హర్‌గోవింద్",
+  "ml": "ഗുരു ഹർഗോബിന്ദ്"
+ },
+ "tagline": "Sixth Sikh Guru, who wore two swords for spiritual and worldly authority, built the Akal Takht and fought the Mughals",
+ "life": "1595–1644",
+ "regions": [
+  "northwest",
+  "himalaya"
+ ],
+ "places": [
+  "amritsar",
+  "gwalior"
+ ],
+ "summary": "Hargobind became the sixth Sikh Guru at the age of eleven, after his father, Guru Arjan, died in Mughal custody at Lahore in 1606. He wore two swords, one for spiritual authority (piri) and one for worldly power (miri), raised armed followers and built the Akal Takht facing the Harmandir at Amritsar. He was held for a time in Gwalior fort by Jahangir, and under Shah Jahan he fought several clashes with Mughal forces. He spent his last years at Kiratpur in the Shivalik hills, where he died in 1644.",
+ "story": [
+  {
+   "heading": "The boy Guru",
+   "when": "1595–1606",
+   "text": [
+    "He was born in 1595 at Wadali near Amritsar, the only son of [[person:guru-arjan|Guru Arjan]] and Mata Ganga. Sikh tradition says that his father's elder brother, Prithi Chand, who had hoped to be Guru himself, tried more than once to have the child killed.",
+    "In 1606 [[person:jahangir|Jahangir]] summoned Guru Arjan to Lahore, where he died in Mughal custody. Before he left he named Hargobind, then eleven, as his successor, and the old disciple Bhai Buddha installed him."
+   ]
+  },
+  {
+   "heading": "Two swords",
+   "when": "1606–c. 1620",
+   "text": [
+    "At his installation, the tradition says, he put on two swords: piri, for the spiritual authority of the Gurus before him, and miri, for worldly power. He asked followers to bring horses and weapons as offerings, trained soldiers, and built a small fort, Lohgarh, at Amritsar. Facing the Harmandir he raised a platform, the Akal Takht, the 'throne of the Timeless', where he held court and from where orders to the community were issued. It is still the seat of Sikh authority.",
+    "Jahangir had him held in the fort of Gwalior for a time. Sources disagree on when and for how long. Sikh tradition says that when he was freed he refused to leave without fifty-two hill rajas imprisoned with him, and led them out holding on to his cloak. Sikhs remember this release as Bandi Chhor Divas, which they keep at Diwali. Later his relations with Jahangir seem to have been peaceful."
+   ]
+  },
+  {
+   "heading": "Battles and the hills",
+   "when": "c. 1628–1644",
+   "text": [
+    "Under [[person:shah-jahan|Shah Jahan]] there was open fighting. Between about 1628 and 1635 the Guru's men fought Mughal forces in several engagements, at Amritsar, in the Malwa country of the Punjab and at Kartarpur near Jalandhar; the Sikh sources count them as victories. Tradition says that his youngest son, the future [[person:guru-tegh-bahadur|Guru Tegh Bahadur]], fought beside him at Kartarpur in 1635.",
+    "Afterwards he withdrew to Kiratpur, in the foothills by the Sutlej. He spent his last years there and died on 3 March 1644. His eldest son, Gurditta, had died before him, so he named Gurditta's son Har Rai as the seventh Guru."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned the Sikh community towards armed self-defence while keeping it a religious fellowship. The Akal Takht he built and the idea of miri and piri still shape Sikh life.",
+  "He added no hymns of his own to the Sikh scripture; his legacy lies in institutions and in the community's way of life."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "A Persian account of religions, the Dabistan-i Mazahib, whose author knew the Sikhs of his time; Jahangir's memoir on the death of Guru Arjan; and the Akal Takht itself."
+  },
+  {
+   "label": "tradition",
+   "text": "Most details of his life, including the release of the fifty-two rajas, come from Sikh writings set down long afterwards, such as the Gurbilas literature."
+  },
+  {
+   "label": "debated",
+   "text": "The dates and length of his imprisonment at Gwalior, and the number and dates of his battles."
+  }
+ ],
+ "related": [
+  "guru-arjan",
+  "guru-tegh-bahadur",
+  "jahangir"
+ ],
+ "sources": [
+  {
+   "title": "Guru Hargobind: the sixth Guru credited for spearheading militarisation of Sikhs (ThePrint)",
+   "url": "https://theprint.in/theprint-profile/guru-hargobind-the-sixth-guru-credited-for-spearheading-militarisation-of-sikhs/374024"
+  },
+  {
+   "title": "Hargobind, Guru (Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/hargobind-guru"
+  },
+  {
+   "title": "J. S. Grewal, The Sikhs of the Punjab (The New Cambridge History of India, Cambridge University Press, 1990)",
+   "url": "https://openlibrary.org/search?q=The+Sikhs+of+the+Punjab+Grewal",
+   "unverified": true
+  },
+  {
+   "title": "Guru Hargobind (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guru_Hargobind",
+   "unverified": true
+  }
+ ]
+}

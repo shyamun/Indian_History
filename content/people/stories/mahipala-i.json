@@ -1,0 +1,83 @@
+{
+ "id": "mahipala-i",
+ "name": "Mahipala I",
+ "names": {
+  "hi": "महीपाल प्रथम",
+  "kn": "ಮಹೀಪಾಲ I",
+  "ta": "முதலாம் மகிபாலன்",
+  "te": "మొదటి మహీపాలుడు",
+  "ml": "ഒന്നാം മഹീപാലൻ"
+ },
+ "tagline": "Pala king who won back his family's lost Bengal homeland and faced a Chola army from the far south",
+ "life": "r. c. 988–1038",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "paharpur",
+  "sarnath"
+ ],
+ "summary": "Mahipala I came to the throne when the Pala kingdom of Bengal and Bihar had shrunk and outsiders held its heartland. His copper plates say that he recovered his father's kingdom from people who had no right to it, and historians call him the second founder of the dynasty. During his long reign a Chola army from the Tamil country marched up the east coast and fought him. Bengal still remembers him in place names and in an old saying about the songs of Mahipala.",
+ "story": [
+  {
+   "heading": "Winning back the homeland",
+   "when": "c. 988–1000",
+   "text": [
+    "After the great days of [[person:devapala|Devapala]] the [[dynasty:palas-and-senas|Pala]] kingdom lost ground. By Mahipala's time a family called the Kambojas, who took the title lord of Gauda, held much of north and west Bengal. Mahipala's copper plates from Belwa and Bangarh say that he regained his paternal kingdom, which had been taken by people with no claim to it. Historians see this as the start of a Pala revival in Bengal and Bihar. Read [[event:gopala-and-the-palas|the story of the Palas]]."
+   ]
+  },
+  {
+   "heading": "Builder and patron",
+   "when": "c. 1000–1038",
+   "text": [
+    "Like the other Pala kings he supported Buddhism. Records show repairs in his reign at the shrine of Tara at Somapura (Paharpur). An inscription at Sarnath, near Varanasi, dated to the year 1026, records religious building at that old Buddhist site in his time, though it does not prove that he ruled Varanasi. Two inscriptions from Imadpur in Bihar are dated in his forty-eighth year, so his reign was long."
+   ]
+  },
+  {
+   "heading": "The Chola army",
+   "when": "c. 1021–1024",
+   "text": [
+    "In the early 1020s an army sent by the Chola emperor [[person:rajendra-i|Rajendra I]] marched up the east coast through Odisha. Rajendra's Tirumalai inscription lists the kings it met, among them Mahipala, whom it fought in northern Radha, in western Bengal. The Chola records claim victory, and Rajendra took the title Gangaikonda, he who took the Ganga. The raid did not lead to Chola rule in Bengal, and Mahipala's kingdom lasted."
+   ]
+  }
+ ],
+ "legacy": [
+  "A large tank called Mahipaldighi in Dinajpur and several towns carry his name. A sixteenth-century Bengali text says people loved songs about Mahipala, and the rural proverb about singing Mahipala's songs while husking rice is still heard."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own copper plates and dated inscriptions on images and buildings, and the Chola inscriptions that describe the march to the Ganga."
+  },
+  {
+   "label": "tradition",
+   "text": "The songs about him are lost; only the memory of them survives in later texts and proverbs."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates (some books give about 995–1043) and how far east and west his rule reached."
+  }
+ ],
+ "related": [
+  "rajendra-i",
+  "devapala",
+  "ramapala"
+ ],
+ "sources": [
+  {
+   "title": "Mahipala I (Banglapedia, Asiatic Society of Bangladesh)",
+   "url": "https://en.banglapedia.org/index.php/Mahipala_I"
+  },
+  {
+   "title": "R. C. Majumdar (editor), The History of Bengal, volume I (University of Dacca, 1943)",
+   "url": "https://openlibrary.org/search?q=The+History+of+Bengal+volume+I+Majumdar",
+   "unverified": true
+  },
+  {
+   "title": "Mahipala I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahipala_I",
+   "unverified": true
+  }
+ ]
+}

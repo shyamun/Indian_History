@@ -1,0 +1,84 @@
+{
+ "id": "jnaneshwar",
+ "name": "Jnaneshwar",
+ "names": {
+  "hi": "ज्ञानेश्वर",
+  "kn": "ಜ್ಞಾನೇಶ್ವರ",
+  "ta": "ஞானேஸ்வர்",
+  "te": "జ్ఞానేశ్వర్",
+  "ml": "ജ്ഞാനേശ്വർ"
+ },
+ "tagline": "Outcaste Brahmin youth who explained the Bhagavad Gita in Marathi in 1290 and died at about twenty-one",
+ "life": "c. 1275–1296",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "paithan",
+  "devagiri"
+ ],
+ "summary": "Jnaneshwar, also called Jnanadev or Dnyaneshwar, was the son of a Brahmin family that had been thrown out of caste. In 1290, while still in his teens, he explained the Bhagavad Gita in about nine thousand Marathi verses, the Jnaneshwari, one of the first great books of the Marathi language. He died at Alandi in about 1296, and the Varkari pilgrims of Maharashtra honour him as their first teacher. His family's story is known only from tradition.",
+ "story": [
+  {
+   "heading": "Children of a sannyasi",
+   "when": "c. 1275–1290",
+   "text": [
+    "Tradition says that his father, Vitthalpant, left his wife to become a sannyasi, a renouncer, and then came home again at his teacher's order. For a renouncer to return to family life broke the rules, so the Brahmins of Alandi cast the family out. Four children were born: Nivrittinath, Jnaneshwar, Sopan and their sister Muktabai. The stories say the parents gave up their lives as a penance, hoping the children would be forgiven.",
+    "The children went to the Brahmins of Paithan to ask to be taken back, and legends say Jnaneshwar made a buffalo recite the Veda to shame the scholars. His elder brother Nivrittinath, who belonged to the Nath line of yogis, became his teacher."
+   ]
+  },
+  {
+   "heading": "The Gita in Marathi",
+   "when": "1290",
+   "text": [
+    "At Nevasa, on the Pravara river, the young Jnaneshwar explained the Gita verse by verse in Marathi, with images from village life. The work, called the Bhavarthadipika and known as the Jnaneshwari, says it was made in 1290, in the reign of [[person:ramachandra-yadava|Ramachandra]] of the [[dynasty:yadavas-of-devagiri|Yadavas of Devagiri]]. It opened the Gita, until then kept in Sanskrit, to people who knew only their own tongue. He also wrote the Amritanubhava, a short work on the oneness of God and the world, and many devotional songs to Vithoba of Pandharpur are credited to him."
+   ]
+  },
+  {
+   "heading": "Alandi",
+   "when": "c. 1296",
+   "text": [
+    "Tradition says that in about 1296, at the age of about twenty-one, he entered a chamber at Alandi near Pune and sat in meditation until death, and that his brothers and sister died within the next year. Varkari tradition makes [[person:namdev|Namdev]] his companion in these last years. The same year, 1296, Alauddin Khalji raided Devagiri, the first blow to the Yadava kingdom."
+   ]
+  }
+ ],
+ "legacy": [
+  "Every year his palanquin is carried from Alandi to Pandharpur by hundreds of thousands of pilgrims, beside that of [[person:tukaram|Tukaram]]. Marathi writers still call the Jnaneshwari the foundation of their literature."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Jnaneshwari itself gives the year 1290, the place and the king's name. The text was copied for centuries; in the sixteenth century the saint Eknath prepared a corrected edition."
+  },
+  {
+   "label": "tradition",
+   "text": "The outcasting of the family, the parents' death, the buffalo, the meeting with Namdev and the manner of his death are from later saints' lives and songs."
+  },
+  {
+   "label": "debated",
+   "text": "Some scholars think the philosopher of the Jnaneshwari and the singer of the Varkari songs were two different men later joined into one."
+  }
+ ],
+ "related": [
+  "namdev",
+  "ramachandra-yadava",
+  "tukaram"
+ ],
+ "sources": [
+  {
+   "title": "Christian Lee Novetzke, The Quotidian Revolution: Vernacularization, Religion, and the Premodern Public Sphere in India (Columbia University Press, 2016)",
+   "url": "https://openlibrary.org/search?q=The+Quotidian+Revolution+Novetzke",
+   "unverified": true
+  },
+  {
+   "title": "V. G. Pradhan (translator), Jnaneshvari (Bhavarthadipika), ed. H. M. Lambert (Allen and Unwin, 1967–69)",
+   "url": "https://openlibrary.org/search?q=Jnaneshvari+Pradhan+Lambert",
+   "unverified": true
+  },
+  {
+   "title": "Dnyaneshwar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dnyaneshwar",
+   "unverified": true
+  }
+ ]
+}

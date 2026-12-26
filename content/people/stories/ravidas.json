@@ -1,0 +1,83 @@
+{
+ "id": "ravidas",
+ "name": "Ravidas",
+ "names": {
+  "hi": "रैदास",
+  "kn": "ರವಿದಾಸ",
+  "ta": "ரவிதாஸ்",
+  "te": "రవిదాస్",
+  "ml": "രവിദാസ്"
+ },
+ "tagline": "Leather worker of Varanasi whose songs of a God without form, and of a city without sorrow, are in the Sikh scripture",
+ "life": "c. 1450–1520",
+ "regions": [
+  "ganga"
+ ],
+ "places": [
+  "sarnath"
+ ],
+ "summary": "Ravidas (Raidas) was a leather worker of the Chamar caste in Varanasi, who sang that the pure heart, not birth, brings a person close to God. About forty of his hymns are in the Guru Granth Sahib, among them his song of Begampura, a city without sorrow, taxes or rank. Mirabai named him as her teacher. Today he is honoured above all by Dalit communities in north India and abroad, for whom he is a guru in his own right.",
+ "story": [
+  {
+   "heading": "A cobbler who sang",
+   "when": "15th–16th century",
+   "text": [
+    "Almost all we know of his life comes from his own songs and later legends. He lived in or near Varanasi, worked with leather like his family, and says so plainly in his poems: his people, he sings, still carried dead cattle around the city, yet he had found refuge in God's name. Tradition makes him, like [[person:kabir|Kabir]], a disciple of the teacher Ramananda, but this link was made later and historians doubt it.",
+    "Legends tell of Brahmins who objected to a Chamar teaching, and of tests in which the river Ganga or the gods took his side. A saying credited to him is still common in Hindi: if the mind is pure, the Ganga is in your washing bowl."
+   ]
+  },
+  {
+   "heading": "Begampura",
+   "text": [
+    "Like Kabir and Guru Nanak, he sang of a God without form, to be reached by love and by remembering the name rather than by ritual or pilgrimage. His best-known song imagines Begampura, 'the city without sorrow', where no one pays tax, no one is afraid, there is no second or third class, and all may go where they please. Many readers see in it a dream of a society without caste.",
+    "[[person:guru-arjan|Guru Arjan]] placed about forty of his hymns in the Adi Granth in 1604, beside those of Kabir and Namdev. [[person:mirabai|Mirabai]], the Rajput princess, names Ravidas as her guru in her songs. More of his poems survive in manuscripts of the Dadu Panth and other groups in Rajasthan."
+   ]
+  },
+  {
+   "heading": "Guru of a community",
+   "when": "20th century to today",
+   "text": [
+    "In the twentieth century, Dalit movements in Punjab and Uttar Pradesh took him up as a symbol of dignity. [[person:b-r-ambedkar|B. R. Ambedkar]] dedicated his book The Untouchables (1948) to the memory of Nandanar, Ravidas and Chokhamela. A temple marks his traditional birthplace at Seer Govardhanpur in Varanasi, and his birthday on the full moon of Magh draws large crowds. In 2010 the Dera Sachkhand Ballan in Punjab announced a separate Ravidassia faith with its own scripture."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is one of the few voices from the bottom of the caste order whose own words have come down to us across five centuries. Read [[dynasty:dalit-movement|the story of the Dalit movement]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His hymns in the Guru Granth Sahib (compiled in 1604) and in Rajasthani manuscripts of the seventeenth century, and Mirabai's songs that name him."
+  },
+  {
+   "label": "tradition",
+   "text": "His birthplace, his teacher and the miracles of his life come from later hagiographies such as Anantadas's, written in the late sixteenth or seventeenth century."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, whether Ramananda was his teacher, and which poems are really his."
+  }
+ ],
+ "related": [
+  "kabir",
+  "mirabai",
+  "guru-arjan"
+ ],
+ "sources": [
+  {
+   "title": "Ravidas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ravidas",
+   "unverified": true
+  },
+  {
+   "title": "Winand M. Callewaert and Peter G. Friedlander, The Life and Works of Raidas (Manohar, 1992)",
+   "url": "https://openlibrary.org/search?q=The+Life+and+Works+of+Raidas+Callewaert+Friedlander",
+   "unverified": true
+  },
+  {
+   "title": "John Stratton Hawley and Mark Juergensmeyer, Songs of the Saints of India (Oxford, 1988)",
+   "url": "https://openlibrary.org/search?q=Songs+of+the+Saints+of+India+Hawley+Juergensmeyer",
+   "unverified": true
+  }
+ ]
+}

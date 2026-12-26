@@ -1,0 +1,86 @@
+{
+ "id": "kapilendra",
+ "name": "Kapilendra",
+ "names": {
+  "hi": "कपिलेंद्र",
+  "kn": "ಕಪಿಲೇಂದ್ರ",
+  "ta": "கபிலேந்திரன்",
+  "te": "కపిలేంద్రుడు",
+  "ml": "കപിലേന്ദ്രൻ"
+ },
+ "tagline": "Officer who seized the throne of Odisha in 1434, founded the Gajapati line and fought Bengal, the Bahmanis and Vijayanagara",
+ "life": "died c. 1466",
+ "regions": [
+  "east",
+  "deccan"
+ ],
+ "places": [
+  "cuttack",
+  "puri",
+  "rajahmundry"
+ ],
+ "summary": "Kapilendra, or Kapilendradeva, was an officer of the last Ganga king of Odisha who took the throne for himself in 1434. He founded the Suryavamsha or Gajapati line, and in about thirty years of war carried Odisha's power far down the east coast. In his time Sarala Das wrote the Mahabharata in Odia. A quarrel over his succession undid part of his conquests soon after his death.",
+ "story": [
+  {
+   "heading": "The officer who became king",
+   "when": "1434",
+   "text": [
+    "The [[dynasty:eastern-gangas|Ganga]] kings had grown weak. Kapilendra, who served the last of them, Bhanudeva IV, seized power in 1434, while the king was away, and made himself king. (Some books give 1435.) Like the Gangas, he presented himself as the servant of Jagannath of Puri."
+   ]
+  },
+  {
+   "heading": "Lord of elephants",
+   "when": "1434–1466",
+   "text": [
+    "He took a long title: Gajapati, lord of elephants, and lord of Gauda (Bengal), of Karnata and of Kalabarga, the Bahmani capital. The title boasted, but it recorded real wars. He fought the sultan of Bengal in the north. Persian histories say that in the early 1460s, when the Bahmani sultan died and a child was on the throne, Kapilendra's army marched close to Bidar before it was turned back; the Bahmani minister [[person:mahmud-gawan|Mahmud Gawan]] was among those who led the defence. In the south he took the forts of Rajahmundry and Kondavidu, and his son Hamvira led armies down the coast against [[dynasty:vijayanagara|Vijayanagara]]; the family's records claim that they reached Kanchi and the Kaveri.",
+    "At his court Odia literature took a great step: Sarala Das, a farmer's son, wrote the Mahabharata in Odia, retelling it with many local stories."
+   ]
+  },
+  {
+   "heading": "A disputed succession",
+   "when": "1466–1470s",
+   "text": [
+    "Kapilendra died in 1466 or 1467. He chose as heir a younger son, [[person:purushottama-gajapati|Purushottama]], instead of the warlike Hamvira. Hamvira fought his brother and asked the Bahmanis for help, and in return they took Rajahmundry and Kondavidu. Purushottama later won back part of the south."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Gajapati line he founded ruled Odisha until 1541, and the title Gajapati that he took is still carried by the king of Puri, the first servant of Jagannath."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His inscriptions and those of his sons, and Persian histories of the Bahmani sultans, which tell the wars from the other side."
+  },
+  {
+   "label": "tradition",
+   "text": "The Madala Panji of Puri and later Odia accounts of how he came to the throne."
+  },
+  {
+   "label": "debated",
+   "text": "How far south his armies really ruled, as against raided, and the exact year he took the throne."
+  }
+ ],
+ "related": [
+  "purushottama-gajapati",
+  "mahmud-gawan",
+  "narasimha-i-of-odisha"
+ ],
+ "sources": [
+  {
+   "title": "Kapilendra Deva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kapilendra_Deva",
+   "unverified": true
+  },
+  {
+   "title": "Hermann Kulke, Kings and Cults: State Formation and Legitimation in India and Southeast Asia (Manohar, 1993)",
+   "url": "https://openlibrary.org/search?q=Kings+and+Cults+Kulke",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761: Eight Indian Lives (Cambridge, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+Eaton",
+   "unverified": true
+  }
+ ]
+}

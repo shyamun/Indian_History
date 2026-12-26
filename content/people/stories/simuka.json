@@ -1,0 +1,77 @@
+{
+ "id": "simuka",
+ "name": "Simuka",
+ "names": {
+  "hi": "सिमुक",
+  "kn": "ಸಿಮುಕ",
+  "ta": "சிமுகன்",
+  "te": "సిముకుడు",
+  "ml": "സിമുകൻ"
+ },
+ "tagline": "First king of the Satavahanas, named in their own inscription at Naneghat and in the Puranas",
+ "life": "c. 1st century BCE",
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "places": [
+  "paithan"
+ ],
+ "summary": "Simuka is the king with whom both the Satavahanas' own records and the Puranas begin the [[dynasty:satavahanas|Satavahana]] line. A label at the Naneghat pass calls him King Simuka Satavahana. The Puranas say he overthrew the last Kanva king and ruled for twenty-three years. Beyond that almost nothing is known, and even his century is debated.",
+ "story": [
+  {
+   "heading": "A name at Naneghat",
+   "when": "c. 1st century BCE",
+   "text": [
+    "In the cave at the Naneghat pass, on the old road from the Deccan plateau down to the Konkan coast, life-size figures once stood against the back wall. The figures are gone, but their labels remain. The first reads 'King Simuka Satavahana, the illustrious'. The others name Queen Naganika, King [[person:satakarni|Satakarni]], a great chief and princes. The cave was made in the time of Satakarni and his queen, so it shows that the family honoured Simuka as its founder.",
+    "Another early inscription, in a cave at Nashik, was made in the time of King Kanha of the Satavahana family, whom the Puranas call Simuka's brother and successor."
+   ]
+  },
+  {
+   "heading": "In the Puranas",
+   "text": [
+    "The Puranas call the Satavahanas the Andhras. They say that the Andhra Simuka, a servant of the Kanvas, killed Susharman, the last king of the Kanva line founded by [[person:vasudeva-kanva|Vasudeva Kanva]], and seized the throne, and that he ruled for twenty-three years. The names are spelled in many ways in different manuscripts.",
+    "Historians disagree on when he lived. Some, trusting the long Puranic lists, place him in the third century BCE, soon after the Mauryas. Others, going by the style of the Naneghat letters, place him in the first century BCE. Read [[event:end-of-the-satavahanas|the story of the Satavahanas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Every later Satavahana king traced his line to him, a dynasty that ruled the Deccan for some three centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "One label at Naneghat naming him, and the related inscriptions of his successors there and at Nashik."
+  },
+  {
+   "label": "tradition",
+   "text": "The Puranic king lists, which say he overthrew the last Kanva and ruled 23 years."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, which range from the third to the first century BCE, and how far the Puranic story can be trusted. Very little is known."
+  }
+ ],
+ "related": [
+  "satakarni",
+  "vasudeva-kanva",
+  "gautamiputra-satakarni"
+ ],
+ "sources": [
+  {
+   "title": "Himanshu Prabha Ray, Monastery and Guild: Commerce under the Sātavāhanas (Oxford University Press, 1986)",
+   "url": "https://openlibrary.org/search?q=Monastery+and+Guild+Commerce+under+the+Satavahanas",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Simuka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Simuka",
+   "unverified": true
+  }
+ ]
+}

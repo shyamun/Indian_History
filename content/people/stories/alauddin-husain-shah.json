@@ -1,0 +1,84 @@
+{
+ "id": "alauddin-husain-shah",
+ "name": "Alauddin Husain Shah",
+ "names": {
+  "hi": "अलाउद्दीन हुसैन शाह",
+  "kn": "ಅಲ್ಲಾವುದ್ದೀನ್ ಹುಸೇನ್ ಶಾ",
+  "ta": "அலாவுதீன் உசேன் ஷா",
+  "te": "అల్లావుద్దీన్ హుస్సేన్ షా",
+  "ml": "അലാവുദ്ദീൻ ഹുസൈൻ ഷാ"
+ },
+ "tagline": "Sultan of Bengal, 1494–1519, who widened the kingdom from Kamata to Chittagong and whose officers paid for some of the first great books in Bengali",
+ "life": "died 1519",
+ "regions": [
+  "east",
+  "northeast"
+ ],
+ "places": [
+  "gaur"
+ ],
+ "summary": "Alauddin Husain Shah was a minister who took the throne of Bengal in 1494, after years of murder and short reigns at the court of Gaur. He ended that disorder, pushed the kingdom's borders north into Kamata and Kamarupa and southeast to Chittagong, and kept peace on the west with the Lodi sultans of Delhi. Hindu officers served high in his government, and his governors paid poets to put the Mahabharata into Bengali. He is remembered as one of the best-loved rulers of medieval Bengal.",
+ "story": [
+  {
+   "heading": "Minister to sultan",
+   "when": "before 1494–1494",
+   "text": [
+    "The Bengal histories call him a Sayyid of Arab descent, and one late account says his father had come from Tirmiz on the Oxus. He served as wazir, chief minister, to Shamsuddin Muzaffar Shah, the last of a line of Abyssinian (Habshi) officers who had seized the throne one after another. In 1494 Muzaffar Shah was killed and the leading nobles chose Husain as sultan. One of his first acts was to restore order in the capital and send the unruly palace guards away."
+   ]
+  },
+  {
+   "heading": "Wars on every side",
+   "when": "1494–1519",
+   "text": [
+    "He led several campaigns into the north and overthrew the Khen kings of Kamata, in today's north Bengal and western Assam. To the southeast he fought [[person:dhanya-manikya|Dhanya Manikya]] of Tripura; Tripura's chronicle says its armies beat back the Bengalis, while Bengal's histories say Husain Shah took part of Tripura's land and the port of Chittagong. He also fought Odisha under Prataparudra, with only short-lived gains.",
+    "On the west he gave shelter to Husain Shah Sharqi, the last sultan of Jaunpur, whom the Lodis had driven out, and then made peace with [[person:sikandar-lodi|Sikandar Lodi]], so that the two kingdoms left each other alone."
+   ]
+  },
+  {
+   "heading": "A court of many faiths",
+   "when": "1494–1519",
+   "text": [
+    "Hindus held high office under him. Two brothers, known later as Rupa and Sanatana, were senior officials, Sanatana as his private secretary; after meeting [[person:chaitanya|Chaitanya]] they left his service and became leaders of the saint's movement at Vrindavan. Gopinath Vasu was a minister and Keshav Khan Chhatri commanded his bodyguard.",
+    "His governors in the Chittagong country, Paragal Khan and his son Chhuti Khan, asked the poets Kavindra Parameshvara and Shrikara Nandi to retell the Mahabharata in Bengali, and the poet Vijay Gupta praised the sultan in his Manasamangal. At Gaur the Chhoto Sona mosque, with its carved stone face, was built in his reign. He died in 1519 and his son Nusrat Shah succeeded him. Read more about [[dynasty:sultans-of-the-regions|the sultans of Bengal]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Bengali writers have long looked back on his reign as a golden age, when a Muslim court gave work and honour to Hindu officers and poets, and Bengali grew into a language of great literature."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His coins and building inscriptions, the Bengali poems that name him or his governors, and the Vaishnava lives of Chaitanya, which describe his court."
+  },
+  {
+   "label": "tradition",
+   "text": "His family origins come from Persian histories written much later, such as the Riyaz-us-Salatin."
+  },
+  {
+   "label": "debated",
+   "text": "Who won the wars with Tripura and Odisha: each side's chronicle claims victory."
+  }
+ ],
+ "related": [
+  "chaitanya",
+  "dhanya-manikya",
+  "sikandar-lodi"
+ ],
+ "sources": [
+  {
+   "title": "Husain Shah (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Husain_Shah"
+  },
+  {
+   "title": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204–1760 (University of California Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Rise+of+Islam+and+the+Bengal+Frontier",
+   "unverified": true
+  },
+  {
+   "title": "Alauddin Husain Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah",
+   "unverified": true
+  }
+ ]
+}

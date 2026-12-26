@@ -1,0 +1,86 @@
+{
+ "id": "udayin",
+ "name": "Udayin",
+ "names": {
+  "hi": "उदायिन",
+  "kn": "ಉದಯಿನ್",
+  "ta": "உதயின்",
+  "te": "ఉదయిన్",
+  "ml": "ഉദയിൻ"
+ },
+ "tagline": "King of Magadha, son of Ajatashatru, remembered for moving the capital from Rajagriha to Pataliputra on the Ganga",
+ "life": "5th century BCE",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "pataliputra",
+  "rajgir"
+ ],
+ "summary": "Udayin, also called Udayabhadra, was a king of Magadha of the Haryanka family and the son of Ajatashatru. Buddhist, Jain and Puranic traditions all remember him as the king who moved the capital from the hill fortress of Rajagriha to a new city on the Ganga, which became Pataliputra. No inscription or coin of his has been found, and the three traditions disagree about how he came to the throne, how long he ruled and how he died.",
+ "story": [
+  {
+   "heading": "Son of Ajatashatru",
+   "when": "5th century BCE",
+   "text": [
+    "He was the son of [[person:ajatashatru|Ajatashatru]], the king who broke the Vajji league and built a fort at Pataligrama, where the Son river meets the Ganga. The Sri Lankan Buddhist chronicles call him Udayabhadda and say that he killed his father to take the throne, and then ruled for sixteen years. Jain texts tell a gentler story: in them he is his father's son by Queen Padmavati, serves as governor at Champa in Anga, and becomes king when his father dies."
+   ]
+  },
+  {
+   "heading": "A capital on the river",
+   "when": "c. 460 BCE (traditional)",
+   "text": [
+    "The Puranas say that in the fourth year of his reign he founded the city of Kusumapura on the south bank of the Ganga. Jain texts say he founded Pataliputra and tell a story of how the site was chosen. Kusumapura and Pataliputra are two names for the same city, today's Patna.",
+    "The move made sense. Rajagriha was safe behind its hills, but the new city stood on the great river, close to his father's fort. From there boats could carry soldiers, grain and goods up and down the Ganga and its branches. Read [[event:mahajanapadas|about the sixteen states]] that Magadha was swallowing. Pataliputra stayed the chief city of the region for centuries, under the Nandas, the [[dynasty:mauryas|Mauryas]] and the Guptas."
+   ]
+  },
+  {
+   "heading": "Faith and a violent end",
+   "when": "5th century BCE",
+   "text": [
+    "Jain writers, especially the twelfth-century monk Hemachandra, claim him as a devoted follower of [[person:mahavira|Mahavira]]'s path who built a Jain shrine in his new city. They say he was murdered by an assassin sent by an enemy, who had come to the palace disguised as a monk. The Sri Lankan chronicles say instead that his own son Anuruddha killed him. In the Puranas he simply rules for thirty-three years."
+   ]
+  }
+ ],
+ "legacy": [
+  "He gave Magadha the capital from which it, and later the Maurya empire, ruled much of India. The traditions agree on little else about him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything we know comes from religious texts written down long after his time: the Sri Lankan chronicles Dipavamsa and Mahavamsa, Jain lives of the elders such as Hemachandra's, and the king lists of the Puranas. They disagree on his parentage story, the length of his reign and his death."
+  },
+  {
+   "label": "debated",
+   "text": "His dates depend on the disputed date of the Buddha's death, so they are only approximate. Archaeologists have found early remains at Patna, but nothing that names him."
+  }
+ ],
+ "related": [
+  "ajatashatru",
+  "bimbisara",
+  "shishunaga"
+ ],
+ "sources": [
+  {
+   "title": "Udayin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Udayin",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Hemacandra, The Lives of the Jain Elders, translated by R. C. C. Fynes (Oxford, 1998)",
+   "url": "https://openlibrary.org/search?q=Lives+of+the+Jain+Elders+Hemacandra+Fynes",
+   "unverified": true
+  },
+  {
+   "title": "The Mahavamsa, or the Great Chronicle of Ceylon, translated by Wilhelm Geiger (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  }
+ ]
+}

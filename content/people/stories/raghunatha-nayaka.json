@@ -1,0 +1,84 @@
+{
+ "id": "raghunatha-nayaka",
+ "name": "Raghunatha Nayaka",
+ "names": {
+  "hi": "रघुनाथ नायक",
+  "kn": "ರಘುನಾಥ ನಾಯಕ",
+  "ta": "ரகுநாத நாயக்கர்",
+  "te": "రఘునాథ నాయకుడు",
+  "ml": "രഘുനാഥ നായക്കർ"
+ },
+ "tagline": "Nayaka king of Thanjavur, poet and patron of music, who won the battle of Toppur and leased Tranquebar to the Danes",
+ "life": "died 1634",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur"
+ ],
+ "summary": "Raghunatha Nayaka ruled Thanjavur from about 1600 to 1634 and is remembered as the brightest figure of its [[dynasty:nayakas|Nayaka]] court. He fought for the failing Vijayanagara throne, wrote poetry in Telugu, and gathered poets, scholars and musicians, women among them. In 1620 he gave the Danes the fishing village of Tranquebar.",
+ "story": [
+  {
+   "heading": "A soldier for Vijayanagara",
+   "when": "c. 1600–1620",
+   "text": [
+    "He was the son of Achyutappa Nayaka, the second Nayaka of Thanjavur, and took over from his father around 1600. The Nayakas of Thanjavur had been sent south as governors by the kings of [[dynasty:vijayanagara|Vijayanagara]], and Raghunatha stayed loyal to them while his neighbours at Madurai and Gingee drifted away.",
+    "When a war of succession broke out after the emperor Venkata II died in 1614, Raghunatha backed the young heir's party. In 1616 his side won a large battle at Toppur, near the Kaveri, over the rebel Jagga Raya and his allies, among them the Nayaka of Madurai. Court poems written for him also claim victories over the Portuguese and a campaign across the sea to Jaffna."
+   ]
+  },
+  {
+   "heading": "Poets and musicians",
+   "when": "c. 1600–1634",
+   "text": [
+    "Raghunatha wrote Telugu poems, among them a life of the poet Valmiki, and a Sanskrit work on music, the Sangita Sudha, is ascribed to him, though some scholars give it to his minister Govinda Dikshita. He is credited with fixing the frets of the veena in the form still used in Carnatic music.",
+    "His court was full of writers. Ramabhadramba wrote a Sanskrit poem about his life and deeds, Madhuravani turned his Telugu Ramayana into Sanskrit, and Chemakura Venkata Kavi wrote Telugu poems that are still read. Plays about the king's own loves and feasts were staged before him."
+   ]
+  },
+  {
+   "heading": "The Danes at Tranquebar",
+   "when": "1620",
+   "text": [
+    "In 1620 a Danish fleet arrived, and Raghunatha agreed to let the Danish company have the village of Tranquebar (Tharangambadi) on the coast for a yearly rent. The Danes built a fort there and kept it for over two centuries. He died in 1634 and was followed by his son [[person:vijayaraghava-nayaka|Vijayaraghava]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His court made Thanjavur a centre of Telugu and Sanskrit learning and of the music that became Carnatic music."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, the Danish treaty of 1620, and Telugu and Sanskrit works written at his court, some by him."
+  },
+  {
+   "label": "tradition",
+   "text": "Much of what we know comes from poems written to praise him, such as Ramabhadramba's, so their stories of victories may be enlarged."
+  },
+  {
+   "label": "debated",
+   "text": "Which works on music he wrote himself and which his minister wrote; and the exact years of his reign, which some lists extend past 1634."
+  }
+ ],
+ "related": [
+  "vijayaraghava-nayaka",
+  "tirumala-nayaka",
+  "krishnadevaraya"
+ ],
+ "sources": [
+  {
+   "title": "Velcheru Narayana Rao, David Shulman and Sanjay Subrahmanyam, Symbols of Substance: Court and State in Nayaka Period Tamilnadu (Oxford University Press, 1992)",
+   "url": "https://openlibrary.org/search?q=Symbols+of+Substance+Nayaka+Period+Tamilnadu",
+   "unverified": true
+  },
+  {
+   "title": "V. Vriddhagirisan, The Nayaks of Tanjore (Annamalai University, 1942)",
+   "url": "https://openlibrary.org/search?q=The+Nayaks+of+Tanjore+Vriddhagirisan",
+   "unverified": true
+  },
+  {
+   "title": "Raghunatha Nayak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raghunatha_Nayak",
+   "unverified": true
+  }
+ ]
+}

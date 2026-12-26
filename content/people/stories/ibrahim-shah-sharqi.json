@@ -1,0 +1,87 @@
+{
+ "id": "ibrahim-shah-sharqi",
+ "name": "Ibrahim Shah Sharqi",
+ "names": {
+  "hi": "इब्राहिम शाह शर्क़ी",
+  "kn": "ಇಬ್ರಾಹಿಂ ಶಾ ಶರ್ಕಿ",
+  "ta": "இப்ராஹிம் ஷா ஷர்கி",
+  "te": "ఇబ్రహీం షా షర్ఖీ",
+  "ml": "ഇബ്രാഹിം ഷാ ശർഖി"
+ },
+ "tagline": "Sultan of Jaunpur, 1402–1440, whose court drew the scholars of a ruined Delhi and who built the Atala mosque",
+ "life": "died 1440",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "jaunpur"
+ ],
+ "summary": "Ibrahim Shah was the third ruler of the Sharqi sultanate of Jaunpur, the kingdom of the 'east' that broke away from Delhi in 1394. In his long reign Jaunpur was Delhi's strongest rival in the Ganga plain, and scholars and poets who fled Timur's sack of Delhi found a home at his court. He finished the Atala mosque in 1408, with its great gateway, and the chronicles say he marched into Bengal against Raja Ganesha. Jaunpur came to be called the Shiraz of India.",
+ "story": [
+  {
+   "heading": "A kingdom in the east",
+   "when": "1394–1402",
+   "text": [
+    "Jaunpur on the Gomti had been founded by [[person:firuz-shah-tughlaq|Firuz Shah Tughlaq]]. In 1394 Malik Sarwar, a Delhi noble sent to govern the east, made himself master of it, and his family took the name Sharqi, 'of the east'. After [[event:timur-sacks-delhi|Timur's sack of Delhi]] in 1398 they were fully independent. Malik Sarwar's adopted son Mubarak Shah ruled next, and when he died in 1402 his brother Ibrahim became sultan."
+   ]
+  },
+  {
+   "heading": "Delhi's rival",
+   "when": "1402–1440",
+   "text": [
+    "Ibrahim fought the last Tughlaq sultan for Kannauj and pressed towards Delhi more than once, and later fought the Sayyid sultans of Delhi without a clear result. He contested the fort of Kalpi with [[person:hoshang-shah|Hoshang Shah]] of Malwa. Around 1415, by the account of the Bengal chronicles, the Sufi Nur Qutb Alam of Pandua called on him to act against [[person:raja-ganesha|Raja Ganesha]], who had taken power in Bengal; Ibrahim marched in, and withdrew once Ganesha's son was made sultan as a Muslim."
+   ]
+  },
+  {
+   "heading": "The Shiraz of India",
+   "when": "1402–1440",
+   "text": [
+    "His court was a centre of learning. The scholar Qazi Shihabuddin Daulatabadi, who had come from Delhi, wrote books on law and grammar under his patronage. The Atala mosque, begun under Firuz Shah, was completed by Ibrahim in 1408. The huge arched screen in front of its prayer hall, rising over the courtyard like a temple gateway, became the model for later mosques in Jaunpur, and his nobles built others in the same style.",
+    "He died in 1440. Within forty years his grandson Husain Shah lost the kingdom to the Lodis. Read more about [[dynasty:sultans-of-the-regions|the sultans of Jaunpur]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "Jaunpur's mosques form a style of their own, and its schools kept their name for learning long after the Sharqi kings were gone."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The mosques of Jaunpur and their inscriptions, coins of the Sharqi sultans, and Persian histories written in Delhi and later under the Mughals."
+  },
+  {
+   "label": "tradition",
+   "text": "The name Shiraz of India, and the account of his march into Bengal, which comes from much later chronicles and the letters of Sufis."
+  },
+  {
+   "label": "debated",
+   "text": "How far Jaunpur's mosque style borrowed from the temple architecture of the region."
+  }
+ ],
+ "related": [
+  "raja-ganesha",
+  "hoshang-shah",
+  "nasir-ud-din-mahmud-shah-tughlaq"
+ ],
+ "sources": [
+  {
+   "title": "Atala Masjid (District Jaunpur, Government of Uttar Pradesh)",
+   "url": "https://jaunpur.nic.in/?p=21881"
+  },
+  {
+   "title": "Raja Ganesha (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Raja_Ganesha"
+  },
+  {
+   "title": "Mian Muhammad Saeed, The Sharqi Sultanate of Jaunpur: A Political and Cultural History (University of Karachi, 1972)",
+   "url": "https://openlibrary.org/search?q=Sharqi+Sultanate+of+Jaunpur",
+   "unverified": true
+  },
+  {
+   "title": "Jaunpur Sultanate (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jaunpur_Sultanate",
+   "unverified": true
+  }
+ ]
+}

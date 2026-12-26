@@ -1,0 +1,78 @@
+{
+ "id": "vijayaraghava-nayaka",
+ "name": "Vijayaraghava Nayaka",
+ "names": {
+  "hi": "विजयराघव नायक",
+  "kn": "ವಿಜಯರಾಘವ ನಾಯಕ",
+  "ta": "விஜயராகவ நாயக்கர்",
+  "te": "విజయరాఘవ నాయకుడు",
+  "ml": "വിജയരാഘവ നായക്കർ"
+ },
+ "tagline": "Last Nayaka king of Thanjavur, a devout poet-king who died fighting when Madurai stormed his capital in 1673",
+ "life": "c. 1590s–1673",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "thanjavur"
+ ],
+ "summary": "Vijayaraghava Nayaka, son of [[person:raghunatha-nayaka|Raghunatha]], ruled Thanjavur for almost forty years, from 1634 to 1673. He kept up his father's court of poets and musicians and wrote in Telugu himself, but his kingdom was squeezed by stronger neighbours. When he refused to give his daughter in marriage to the Nayaka of Madurai, Madurai's army took Thanjavur, and the old king died in the fighting. Within three years a [[dynasty:marathas|Maratha]] line ruled in his place.",
+ "story": [
+  {
+   "heading": "The devotee king",
+   "when": "1634–1673",
+   "text": [
+    "He was born in the 1590s, the eldest son of Raghunatha Nayaka, and succeeded him in 1634. He was a devoted follower of Vishnu as worshipped at Mannargudi and took the title Mannarudasa, 'servant of Mannar'. Like his father he wrote Telugu works, including dance-dramas and a poem in praise of his father, and his court supported poets such as the woman poet Rangajamma.",
+    "His long reign was a time of danger. The [[dynasty:vijayanagara|Vijayanagara]] empire, which had held the Nayakas together, collapsed in the 1640s and 1650s, and armies of the sultanates of Bijapur and Golconda came south. Thanjavur and Madurai were often at war with each other as well."
+   ]
+  },
+  {
+   "heading": "The fall of Thanjavur",
+   "when": "1673",
+   "text": [
+    "In 1673 Chokkanatha Nayaka of Madurai asked for Vijayaraghava's daughter in marriage. Vijayaraghava refused, and Madurai's army, led by the general Venkatakrishnappa, besieged Thanjavur. Accounts say that when the walls were breached, the palace women were killed with gunpowder rather than be taken, and the king, then well over seventy, came out with his son and his guards to fight. He was killed. The accounts differ on the details.",
+    "Madurai put its own governor in Thanjavur. A surviving son of Vijayaraghava asked Bijapur for help, and Bijapur sent Ekoji (Venkoji), a half-brother of [[person:shivaji|Shivaji]]. In about 1675 Ekoji took Thanjavur for himself, and his family ruled there until 1855."
+   ]
+  }
+ ],
+ "legacy": [
+  "With him the Nayaka line of Thanjavur ended, but the Maratha kings who followed kept up its court of music and learning."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, his own Telugu works and those of his court poets, and Dutch and Jesuit reports of the wars of the time."
+  },
+  {
+   "label": "tradition",
+   "text": "The story of the refused marriage and of the last stand in the palace comes from later Telugu and Tamil chronicles and ballads, which differ on how he died."
+  }
+ ],
+ "related": [
+  "raghunatha-nayaka",
+  "tirumala-nayaka",
+  "shivaji"
+ ],
+ "sources": [
+  {
+   "title": "V. Vriddhagirisan, The Nayaks of Tanjore (Annamalai University, 1942)",
+   "url": "https://openlibrary.org/search?q=The+Nayaks+of+Tanjore+Vriddhagirisan",
+   "unverified": true
+  },
+  {
+   "title": "Velcheru Narayana Rao, David Shulman and Sanjay Subrahmanyam, Symbols of Substance: Court and State in Nayaka Period Tamilnadu (Oxford University Press, 1992)",
+   "url": "https://openlibrary.org/search?q=Symbols+of+Substance+Nayaka+Period+Tamilnadu",
+   "unverified": true
+  },
+  {
+   "title": "Chronicles of the fall of Thanjavur, Madurai (DNA India)",
+   "url": "https://www.dnaindia.com/analysis/column-chronicles-of-the-fall-of-thanjavur-madurai-2602132",
+   "unverified": true
+  },
+  {
+   "title": "Vijaya Raghava Nayak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vijaya_Raghava_Nayak",
+   "unverified": true
+  }
+ ]
+}

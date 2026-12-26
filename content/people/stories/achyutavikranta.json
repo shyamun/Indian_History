@@ -1,0 +1,74 @@
+{
+ "id": "achyutavikranta",
+ "name": "Achyutavikranta",
+ "names": {
+  "hi": "अच्युतविक्रांत",
+  "kn": "ಅಚ್ಯುತವಿಕ್ರಾಂತ",
+  "ta": "அச்சுதவிக்கிராந்தன்",
+  "te": "అచ్యుతవిక్రాంతుడు",
+  "ml": "അച്യുതവിക്രാന്തൻ"
+ },
+ "tagline": "King of the Chola country in the fifth century, named by the Buddhist scholar Buddhadatta and perhaps a Kalabhra",
+ "life": "c. 5th century",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "puhar"
+ ],
+ "summary": "Achyutavikranta was a king in the Kaveri country of the Tamil south, probably in the fifth century. We know his name because the Buddhist scholar Buddhadatta, who wrote in Pali, said that he finished one of his books during this king's reign. Many historians take him to be one of the [[dynasty:kalabhras|Kalabhras]], the rulers who displaced the old Tamil kings. Later Tamil verses remember a king Achyuta who held the three crowned kings captive, but these are tradition.",
+ "story": [
+  {
+   "heading": "A name in a book's last lines",
+   "when": "c. 5th century",
+   "text": [
+    "Buddhadatta came from Uraiyur, the old Chola capital, and wrote handbooks of Buddhist teaching and monastic rules in Pali. At the end of one of them, the Vinaya-vinichchaya, he says he wrote it in a monastery at Bhutamangalam on the Kaveri, built by a man named Kanhadasa, while Achyutavikranta ruled the land. Many scholars read the same lines as calling the king the joy of the Kalabbha family, that is, a Kalabhra, though the word is read differently in some manuscripts.",
+    "Buddhadatta also speaks of the busy port of Kaveripattinam, where he wrote another book. Buddhist tradition makes him a younger contemporary of the great commentator Buddhaghosa, which is why the king is usually placed in the fifth century."
+   ]
+  },
+  {
+   "heading": "A captor of kings?",
+   "text": [
+    "Verses quoted in a medieval Tamil work on prosody praise a king Achyuta of the Kalabhra family who kept the Chera, Chola and Pandya kings in fetters. Some historians think this is the same king, and that the verses remember a time when the Kalabhras ruled over the old crowns. Others treat the verses as late praise poetry. The Kalabhras were finally driven out in the late sixth century by the Pandya [[person:kadungon|Kadungon]] and the [[dynasty:pallavas|Pallava]] [[person:simhavishnu|Simhavishnu]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His name is one of the very few firm links between the Kalabhra period and a dated author, and it shows Buddhist learning thriving in the Kaveri delta under his rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The closing lines of Buddhadatta's Pali work, which name the king, the monastery and its builder. No inscription or coin of his own is known."
+  },
+  {
+   "label": "tradition",
+   "text": "Later Tamil verses about a Kalabhra king Achyuta who captured the three Tamil kings, and the Buddhist tradition linking Buddhadatta with Buddhaghosa."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was a Kalabhra, how the family name in the manuscripts should be read, and whether the Achyuta of the Tamil verses is the same king. Very little is known."
+  }
+ ],
+ "related": [
+  "kadungon",
+  "simhavishnu"
+ ],
+ "sources": [
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (1955)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "A. P. Buddhadatta (ed.), Buddhadatta's Manuals (Pali Text Society, 1915–1928)",
+   "url": "https://openlibrary.org/search?q=Buddhadatta%27s+Manuals",
+   "unverified": true
+  },
+  {
+   "title": "Kalabhra dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalabhra_dynasty",
+   "unverified": true
+  }
+ ]
+}

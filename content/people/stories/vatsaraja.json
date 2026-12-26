@@ -1,0 +1,82 @@
+{
+ "id": "vatsaraja",
+ "name": "Vatsaraja",
+ "names": {
+  "hi": "वत्सराज",
+  "kn": "ವತ್ಸರಾಜ",
+  "ta": "வத்சராஜன்",
+  "te": "వత్సరాజు",
+  "ml": "വത്സരാജൻ"
+ },
+ "tagline": "Gurjara-Pratihara king of the late 700s who first fought for Kannauj, beat the Palas and was beaten by the Rashtrakutas",
+ "life": "r. c. 780–800",
+ "regions": [
+  "west",
+  "central",
+  "ganga"
+ ],
+ "places": [
+  "ujjain",
+  "kannauj"
+ ],
+ "summary": "Vatsaraja was the Gurjara-Pratihara king who first carried his family's ambitions from Rajasthan and Malwa towards the Ganga plain. Two Jain books written in his reign name him as king, which makes him the first of his line whose dates are fixed. He defeated the Pala king Dharmapala in the Ganga–Yamuna doab, but the Rashtrakuta king Dhruva then drove him back into the desert. His son Nagabhata II finished what he began.",
+ "story": [
+  {
+   "heading": "Heir of the doorkeepers",
+   "when": "c. 775–783",
+   "text": [
+    "He was the son of Devaraja and a great-nephew of [[person:nagabhata-i|Nagabhata I]]. The family's praise-poem at Gwalior, written in his great-grandson's time, says he took royal power by force from the famous Bhandi clan; who the Bhandis were is not known.",
+    "Two Jain writers of his own day mention him. The Kuvalayamala, a Prakrit romance by Udyotana Suri, was finished at Jabalipura, today's Jalor in Rajasthan, in 778, and names Vatsaraja as the king of that land. The Harivamsha Purana of the Digambara monk Jinasena, completed in 783, names him as a king ruling in the west, and many historians read it as placing him in Avanti, the country around Ujjain."
+   ]
+  },
+  {
+   "heading": "The first push for Kannauj",
+   "when": "c. 783–790",
+   "text": [
+    "Kannauj, Harsha's old capital, was the prize of the north. Vatsaraja marched into the Ganga–Yamuna doab and defeated the Pala king [[person:dharmapala|Dharmapala]] of Bengal. This began the long contest that historians call the tripartite struggle.",
+    "Then the Rashtrakuta king [[person:dhruva-rashtrakuta|Dhruva]] came north from the Deccan. Rashtrakuta copper plates say that Dhruva drove Vatsaraja into the desert and took from him two royal white umbrellas that the Pratihara had won from the king of Gauda, as Bengal was called. Dhruva beat Dharmapala too, and went home. Dharmapala then put his own man, Chakrayudha, on the throne of Kannauj."
+   ]
+  },
+  {
+   "heading": "What remained",
+   "when": "c. 790–800",
+   "text": [
+    "The defeat did not end the family. It kept its lands in Rajasthan and Malwa. Grants of land that Vatsaraja made in Gurjaratra, in Rajasthan, were renewed in 843 by his grandson [[person:mihira-bhoja|Mihira Bhoja]], who was rebuilding the family's old arrangements. His son [[person:nagabhata-ii|Nagabhata II]] defeated Chakrayudha and took Kannauj."
+   ]
+  }
+ ],
+ "legacy": [
+  "He opened the century-long contest for Kannauj. He lost his own round of it, but his son and grandson won the city and made it the Pratihara capital."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The dated Jain works of 778 and 783, the Gwalior praise-poem of Mihira Bhoja's reign, Bhoja's Daulatpura plate of 843, and the Rashtrakuta copper plates, which tell of his defeat from the winner's side."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his base was Jalor in Rajasthan or Ujjain in Malwa, how the Harivamsha's verse about him should be read, and the exact order of his wars with the Palas and Dhruva."
+  }
+ ],
+ "related": [
+  "nagabhata-ii",
+  "dhruva-rashtrakuta",
+  "dharmapala"
+ ],
+ "sources": [
+  {
+   "title": "Political History of Northern India from Jain Sources (pages on Vatsaraja, the Kuvalayamala and the Harivamsha)",
+   "url": "https://jainqq.org/pagetext/Political_History_of_Northern_India/001744/71"
+  },
+  {
+   "title": "B. N. Puri, The History of the Gurjara-Pratihāras (Hind Kitabs, 1957)",
+   "url": "https://openlibrary.org/search?q=The+History+of+the+Gurjara-Pratiharas+Puri",
+   "unverified": true
+  },
+  {
+   "title": "Vatsaraja (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vatsaraja",
+   "unverified": true
+  }
+ ]
+}

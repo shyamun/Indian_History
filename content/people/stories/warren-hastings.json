@@ -1,0 +1,82 @@
+{
+ "id": "warren-hastings",
+ "name": "Warren Hastings",
+ "names": {
+  "hi": "वॉरेन हेस्टिंग्स",
+  "kn": "ವಾರನ್ ಹೇಸ್ಟಿಂಗ್ಸ್",
+  "ta": "வாரன் ஹேஸ்டிங்ஸ்",
+  "te": "వారెన్ హేస్టింగ్స్",
+  "ml": "വാറൻ ഹേസ്റ്റിങ്സ്"
+ },
+ "tagline": "Company clerk who became the first governor-general of British India, studied and patronised Indian learning, and was impeached in London",
+ "life": "1732–1818",
+ "regions": [
+  "east",
+  "ganga"
+ ],
+ "places": [
+  "calcutta",
+  "murshidabad"
+ ],
+ "summary": "Warren Hastings came to Bengal as a young clerk of the East India Company in 1750 and rose to govern it from 1772 to 1785, from 1774 with the new title of governor-general. He ended the Nawab's share in running Bengal, fought the Marathas and Hyder Ali, and squeezed Indian rulers for money to pay for the wars. He also backed scholars who translated Sanskrit and Persian works. Back in England he was impeached by Parliament and, after a trial of seven years, acquitted.",
+ "story": [
+  {
+   "heading": "Clerk in Bengal",
+   "when": "1732–1769",
+   "text": [
+    "He was born in England in December 1732 and reached Calcutta in October 1750 as a writer, the lowest rank of the [[dynasty:east-india-company|English East India Company]]. He learned Persian and Bengali. In 1756 he was at the Company's factory at Kasimbazar when the Nawab Siraj-ud-daulah turned on the English.",
+    "After [[event:battle-of-plassey|Plassey]] [[person:robert-clive|Robert Clive]] made him the Company's resident at the Nawab's court in Murshidabad. On the Calcutta council in the early 1760s he and the governor Henry Vansittart admitted that Company servants were abusing their duty-free passes, but the council outvoted them. He went home in 1764 and came back in 1769 to the council at Madras."
+   ]
+  },
+  {
+   "heading": "Governor of Bengal",
+   "when": "1772–1785",
+   "text": [
+    "In 1772 he became governor of Bengal. The Company now took over the running of the province directly, moved the treasury from Murshidabad to Calcutta and set up courts in each district. In 1773 he agreed to sell Kora and Allahabad to [[person:shuja-ud-daula|Shuja-ud-daula]] of Awadh and lent him a Company brigade, which helped Shuja conquer Rohilkhand in 1774.",
+    "The Regulating Act of 1773 made him governor-general from 1774, but tied him to a council of four. Three of them, led by Philip Francis, opposed him for years; in 1780 he and Francis fought a duel and Francis was wounded. In 1775 Nandakumar, a Bengali official, accused Hastings of taking bribes. Weeks later Nandakumar was tried for forgery in the new Supreme Court and hanged. His critics said the trial was meant to silence an accuser; his defenders denied it.",
+    "He fought the Marathas from 1775 until [[person:mahadji-shinde|Mahadji Shinde]] helped bring the Treaty of Salbai in 1782, and [[person:hyder-ali|Hyder Ali]] of Mysore from 1780 until the peace of Mangalore in 1784. To pay for the wars he raised his demands on Chait Singh, raja of Benares, and when Chait Singh resisted, deposed him; and he made the ruler of Awadh take treasure from his mother and grandmother, the Begums. He founded the Calcutta Madrasa in 1781, supported William Jones's Asiatic Society, founded in 1784, and wrote a preface for Charles Wilkins's English translation of the Bhagavad Gita."
+   ]
+  },
+  {
+   "heading": "On trial",
+   "when": "1785–1818",
+   "text": [
+    "He left India in 1785. Led by Edmund Burke, the House of Commons impeached him for misrule, naming the Rohilla war, Benares and the Begums among other charges. The trial in Westminster Hall opened in February 1788 and ended with his acquittal in April 1795. The costs nearly ruined him. He spent his last years at Daylesford in Gloucestershire, where he died in August 1818."
+   ]
+  }
+ ],
+ "legacy": [
+  "He built much of the machinery by which the Company ruled Bengal, and his trial made the British public ask, for the first time, how their countrymen governed India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Company records, his own letters and minutes, the treaties of Benares and Salbai, and the printed speeches and evidence of the impeachment."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was a harsh but able ruler doing what the wars required, or a corrupt one; and whether Nandakumar's trial was justice or revenge."
+  }
+ ],
+ "related": [
+  "robert-clive",
+  "shuja-ud-daula",
+  "mahadji-shinde"
+ ],
+ "sources": [
+  {
+   "title": "Warren Hastings (Encyclopedia.com, from several reference works)",
+   "url": "https://www.encyclopedia.com/people/history/south-asian-history-biographies/warren-hastings"
+  },
+  {
+   "title": "P. J. Marshall, The Impeachment of Warren Hastings (Oxford University Press, 1965)",
+   "url": "https://openlibrary.org/search?q=The+Impeachment+of+Warren+Hastings+Marshall",
+   "unverified": true
+  },
+  {
+   "title": "Impeachment of Warren Hastings (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Impeachment_of_Warren_Hastings",
+   "unverified": true
+  }
+ ]
+}

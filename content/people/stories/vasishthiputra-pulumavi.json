@@ -1,0 +1,79 @@
+{
+ "id": "vasishthiputra-pulumavi",
+ "name": "Vasishthiputra Pulumavi",
+ "names": {
+  "hi": "वासिष्ठीपुत्र पुलुमावि",
+  "kn": "ವಾಸಿಷ್ಠೀಪುತ್ರ ಪುಳುಮಾವಿ",
+  "ta": "வாசிஷ்டிபுத்திர புலுமாவி",
+  "te": "వాశిష్ఠీపుత్ర పులుమావి",
+  "ml": "വാസിഷ്ഠീപുത്ര പുളുമാവി"
+ },
+ "tagline": "Satavahana king, son of Gautamiputra Satakarni, whose records reach from the caves of Maharashtra to Amaravati",
+ "life": "mid-2nd century CE",
+ "regions": [
+  "deccan",
+  "central"
+ ],
+ "places": [
+  "paithan",
+  "nashik",
+  "amaravati"
+ ],
+ "summary": "Vasishthiputra Pulumavi succeeded his father Gautamiputra Satakarni as king of the [[dynasty:satavahanas|Satavahanas]]. His grandmother's famous inscription at Nashik is dated in his nineteenth year. Records of his reign come from the western caves and from Amaravati in the east, and the Greek geographer Ptolemy seems to name him as king at Paithan. In his time the Shaka ruler Rudradaman won back much of the west.",
+ "story": [
+  {
+   "heading": "The son of a conqueror",
+   "when": "mid-2nd century CE",
+   "text": [
+    "His father [[person:gautamiputra-satakarni|Gautamiputra Satakarni]] had destroyed the Kshaharata Shakas and recovered the western Deccan. Like his father, Pulumavi was named after his mother: Vasishthiputra means son of Vasishthi.",
+    "In his nineteenth year his grandmother [[person:gautami-balashri|Gautami Balashri]] gave a cave to Buddhist monks at Nashik and had her long inscription carved in it, praising her late son. A grant by Pulumavi himself to the same monks is carved beside it. Other gifts of his reign are recorded at Karle, on the road from the coast to the plateau."
+   ]
+  },
+  {
+   "heading": "From coast to coast",
+   "text": [
+    "An inscription of his reign has been found at Amaravati, the great Buddhist centre on the Krishna river, which shows that his rule reached the eastern Deccan. Ptolemy, writing in Alexandria in the second century, names a ruler Siri Ptolemaios at Baithana, usually taken to mean Siri Pulumavi at Pratishthana, today's Paithan.",
+    "In the same period [[person:rudradaman-i|Rudradaman I]] of Ujjain took much of the Satavahanas' western land. His inscription at Girnar says he twice defeated Satakarni, lord of the Deccan, but spared him as a close relative. Most historians think this was Vasishthiputra Satakarni; some think it may have been Pulumavi. Read [[event:end-of-the-satavahanas|the end of the Satavahanas]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His reign is the first in which Satavahana records are found on both sides of the peninsula, a pattern that later kings continued."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions at Nashik, including his grandmother's, gifts at Karle, an inscription at Amaravati, and Ptolemy's Geography."
+  },
+  {
+   "label": "tradition",
+   "text": "The Puranic king lists, which name a Pulomavi among the Andhra kings."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, which run from the early to the middle of the second century in different books, and whether he was the Satakarni defeated by Rudradaman."
+  }
+ ],
+ "related": [
+  "gautamiputra-satakarni",
+  "gautami-balashri",
+  "rudradaman-i"
+ ],
+ "sources": [
+  {
+   "title": "V. V. Mirashi, The History and Inscriptions of the Sātavāhanas and the Western Kshatrapas (1981)",
+   "url": "https://openlibrary.org/search?q=History+and+Inscriptions+of+the+Satavahanas+Mirashi",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "Vasishthiputra Pulumavi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vasisthiputra_Sri_Pulamavi",
+   "unverified": true
+  }
+ ]
+}

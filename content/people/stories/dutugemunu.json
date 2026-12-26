@@ -1,0 +1,91 @@
+{
+ "id": "dutugemunu",
+ "name": "Dutugemunu",
+ "names": {
+  "hi": "दुट्ठगामणी",
+  "kn": "ದುಟುಗೆಮುನು",
+  "ta": "துட்டகைமுனு",
+  "te": "దుట్టగామణి",
+  "ml": "ദുട്ടുഗെമുനു"
+ },
+ "tagline": "Prince of Ruhuna who defeated the Chola king Elara at Anuradhapura and built the Great Stupa; the hero of the Mahavamsa",
+ "life": "c. 161–137 BCE (reign)",
+ "regions": [
+  "lanka",
+  "south"
+ ],
+ "places": [
+  "anuradhapura"
+ ],
+ "summary": "Dutugemunu (Dutthagamani) was a prince from Ruhuna, in the south of Sri Lanka, who in the second century BCE marched north and defeated Elara, a Chola from the mainland who ruled at Anuradhapura. The Mahavamsa, written by Buddhist monks some six hundred years later, makes him its greatest hero and the builder of the Great Stupa, the Ruwanwelisaya. The same chronicle praises Elara as a just king, and says Dutugemunu honoured him after his death. How his story should be read today is argued over.",
+ "story": [
+  {
+   "heading": "The prince who would not wait",
+   "when": "2nd century BCE",
+   "text": [
+    "The Mahavamsa says he was the son of Kakavanna Tissa, king of Ruhuna, and queen Viharamahadevi. Anuradhapura, the old capital of [[person:devanampiya-tissa|Devanampiya Tissa]], was then ruled by Elara, a Tamil prince of the [[dynasty:cholas|Chola]] line from the mainland. The chronicle says Elara ruled for forty-four years and was so just that he punished his own son.",
+    "The young prince wanted war; his father wanted peace. The chronicle tells that the prince sent his father a woman's ornament to mock his caution, and that he got the name Duttha, 'the disobedient', from this. After his father's death he fought his brother Saddhatissa for the throne, then made peace with him."
+   ]
+  },
+  {
+   "heading": "The war with Elara",
+   "when": "c. 161 BCE",
+   "text": [
+    "He marched north with his ten champions and his elephant Kandula. The chronicle says he took thirty-two strongholds and then met Elara near the walls of Anuradhapura, where he killed the old king in single combat. He had Elara cremated with honour, built a monument at the spot and ordered that everyone passing it should go quietly. Read [[event:third-buddhist-council|how Buddhism came to the island]] a century before.",
+    "The chronicle adds that he could not sleep for the many deaths in the war, and that monks consoled him with words that counted the dead as of little account because they were not Buddhists. Many modern scholars and monks have called that passage troubling."
+   ]
+  },
+  {
+   "heading": "Builder at Anuradhapura",
+   "when": "c. 161–137 BCE",
+   "text": [
+    "As king of the whole island he built the Lovamahapaya, a many-storeyed hall for the monks, the Mirisaveti stupa and above all the Mahathupa, now called the Ruwanwelisaya. He did not live to see it finished; the chronicle says he was carried on a litter to look at it before he died, and Saddhatissa completed it."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Ruwanwelisaya still stands at Anuradhapura and is one of the most visited Buddhist sites in Sri Lanka.",
+  "In the 20th century his war was often told as a war of Sinhalese against Tamils, and that reading became part of the island's ethnic conflict; most historians say the old sources, which honour Elara and show Tamils on both sides, do not support it."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "His life is told in the Dipavamsa and above all in the Mahavamsa, written by monks around the fifth century CE, centuries after him. The champions, the elephant and the dialogues are tradition."
+  },
+  {
+   "label": "evidence",
+   "text": "The great stupas he is said to have built stand at Anuradhapura, though they were rebuilt many times. His dates come from the chronicle's own reckoning and are approximate."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the war was a struggle between two peoples or, as many historians think, a war between rival princes for one throne."
+  }
+ ],
+ "related": [
+  "devanampiya-tissa",
+  "meghavarna",
+  "vijayabahu-i"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (tr.), The Mahavamsa, or the Great Chronicle of Ceylon (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "Sacred City of Anuradhapura (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/200/",
+   "unverified": true
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Hurst, 1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  },
+  {
+   "title": "Dutugamunu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dutugamunu",
+   "unverified": true
+  }
+ ]
+}

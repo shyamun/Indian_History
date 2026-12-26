@@ -1,0 +1,78 @@
+{
+ "id": "ibrahim-adil-shah-ii",
+ "name": "Ibrahim Adil Shah II",
+ "names": {
+  "hi": "इब्राहिम आदिल शाह द्वितीय",
+  "kn": "ಇಬ್ರಾಹಿಂ ಆದಿಲ್ ಶಾ II",
+  "ta": "இரண்டாம் இப்ராஹிம் ஆதில் ஷா",
+  "te": "రెండవ ఇబ్రహీం ఆదిల్ షా",
+  "ml": "രണ്ടാം ഇബ്രാഹിം ആദിൽ ഷാ"
+ },
+ "tagline": "Sultan of Bijapur for nearly fifty years, who wrote Dakhni songs that praise Sarasvati and Ganesh beside the Prophet",
+ "life": "c. 1570–1627",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "bijapur"
+ ],
+ "summary": "Ibrahim Adil Shah II became sultan of Bijapur as a boy of about nine and ruled for 47 years. He kept his kingdom whole between Ahmadnagar, Golconda and the advancing Mughals, and took Bidar in 1619. He is remembered most as a musician and patron: his book of songs, the Kitab-i-Nauras, calls on Sarasvati and Ganesh as well as the Prophet and Sufi saints. The historian Firishta wrote his great history at his court, and his tomb, the Ibrahim Rauza, is one of the finest buildings of the Deccan.",
+ "story": [
+  {
+   "heading": "A boy on the throne",
+   "when": "1580–1590",
+   "text": [
+    "He was the nephew of [[person:ali-adil-shah-i|Ali Adil Shah I]], who had no son. When Ali was killed in 1580, Ibrahim was placed on the throne of Bijapur, one of the five [[dynasty:deccan-sultans|Deccan sultanates]]. His aunt [[person:chand-bibi|Chand Bibi]] governed for him at first. Then ministers took power one after another; one of them shut Chand Bibi up in the fort of Satara before he was overthrown. Around 1590 the young sultan took the government into his own hands."
+   ]
+  },
+  {
+   "heading": "Between rivals and the Mughals",
+   "when": "1590–1627",
+   "text": [
+    "Bijapur fought its neighbour Ahmadnagar for years. As the Mughals pushed south under [[person:akbar|Akbar]], Ibrahim chose to bargain rather than fight. In 1604 his daughter was married to Akbar's son Prince Daniyal. In 1619 he annexed the small sultanate of Bidar. He dealt carefully with [[person:malik-ambar|Malik Ambar]], the regent of Ahmadnagar, sometimes as an ally and sometimes as an enemy; in 1624 Bijapur fought beside the Mughals against Ambar and lost at Bhatvadi. He died in September 1627, and his kingdom was still intact."
+   ]
+  },
+  {
+   "heading": "The book of nine tastes",
+   "text": [
+    "Ibrahim's fame rests on music and learning. In about 1600 he put together the Kitab-i-Nauras, the 'book of the nine rasas', a set of songs in Dakhni, the early Urdu of the Deccan, each set to a raga. The first song praises Sarasvati, the goddess of learning. Others praise Ganesh, the Prophet, the Sufi saint Gesu Daraz of Gulbarga, his own tambura, which he called Moti Khan, and his elephant. He was known by the title Jagadguru, 'teacher of the world'. He began a new city near Bijapur, Nauraspur, as a home for musicians and artists. It was never finished, and it was plundered when Malik Ambar's army reached Bijapur in 1624.",
+    "His court drew scholars from Iran and painters who made Bijapur's portraits famous; several show the sultan himself, with castanets or a rosary. The Persian poet Zuhuri wrote prefaces for his book. The historian Firishta named his history of India, the Gulshan-i Ibrahimi, after him. The Ibrahim Rauza, the tomb built for him and his queen and finished at about the time of his death, stands just outside Bijapur."
+   ]
+  }
+ ],
+ "legacy": [
+  "His songs and his court are the clearest picture we have of the mixed culture of the Deccan sultanates, where a Muslim king could open his book with a hymn to Sarasvati."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Kitab-i-Nauras itself, the history of Firishta written at his court, paintings, the Ibrahim Rauza and its inscriptions, and Mughal accounts such as that of Akbar's envoy Asad Beg."
+  },
+  {
+   "label": "debated",
+   "text": "How far his praise of Hindu gods was personal faith and how far the language of music and courtly culture; scholars read the Kitab-i-Nauras in different ways."
+  }
+ ],
+ "related": [
+  "ali-adil-shah-i",
+  "chand-bibi",
+  "malik-ambar"
+ ],
+ "sources": [
+  {
+   "title": "Ibrahim Adil Shah II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_Adil_Shah_II",
+   "unverified": true
+  },
+  {
+   "title": "Navina Najat Haidar and Marika Sardar (eds.), Sultans of Deccan India, 1500–1700: Opulence and Fantasy (Metropolitan Museum of Art, 2015)",
+   "url": "https://openlibrary.org/search?q=Sultans+of+Deccan+India+1500-1700+Opulence+and+Fantasy",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761 (Cambridge, 2005)",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+1300-1761+Eaton",
+   "unverified": true
+  }
+ ]
+}

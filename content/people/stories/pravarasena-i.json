@@ -1,0 +1,76 @@
+{
+ "id": "pravarasena-i",
+ "name": "Pravarasena I",
+ "names": {
+  "hi": "प्रवरसेन प्रथम",
+  "kn": "ಪ್ರವರಸೇನ I",
+  "ta": "முதலாம் பிரவரசேனன்",
+  "te": "మొదటి ప్రవరసేనుడు",
+  "ml": "ഒന്നാം പ്രവരസേനൻ"
+ },
+ "tagline": "Son of the founder of the Vakatakas, the only king of the family to take the title samrat, emperor",
+ "life": "r. c. 270–330",
+ "regions": [
+  "central",
+  "deccan"
+ ],
+ "places": [
+  "nagpur"
+ ],
+ "summary": "Pravarasena I was the son of Vindhyashakti, who founded Vakataka power in Vidarbha. Later Vakataka copper plates say he performed four horse sacrifices and many other Vedic rites, and call him samrat, emperor, the only member of his family given that title. He married his son to a daughter of a Naga king of central India. After his death his kingdom was divided, giving rise to two branches.",
+ "story": [
+  {
+   "heading": "Sacrifices and a title",
+   "when": "c. 270–330",
+   "text": [
+    "His father [[person:vindhyashakti|Vindhyashakti]] had made the family powerful in the northern Deccan after the [[event:end-of-the-satavahanas|end of the Satavahanas]]. The plates of his descendants list the great Vedic sacrifices Pravarasena performed, among them the vajapeya and four horse sacrifices. Such rites were a public claim to supreme kingship. The Puranas speak of a king Pravira who ruled for sixty years, and many historians take him to be Pravarasena.",
+    "How large his kingdom really was is not known. Some historians think it stretched across much of central India and the Deccan; others think the title shows ambition more than an empire. Read of his world in [[event:rise-of-the-guptas|the rise of the Guptas]]."
+   ]
+  },
+  {
+   "heading": "A Naga marriage and a divided kingdom",
+   "text": [
+    "He married his son Gautamiputra to a daughter of Bhavanaga, king of the Bharashiva Nagas, a family that, the plates say, had performed ten horse sacrifices. Gautamiputra seems to have died before his father, and the main line passed to his grandson Rudrasena I. Another son, Sarvasena, founded the western branch at Vatsagulma, today's Washim, from which [[person:harishena-vakataka|Harishena]] would later come."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned his father's kingdom into a power that the Guptas would later court by marriage; see [[dynasty:vakatakas|the Vakatakas]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper plates of his descendants, which list his sacrifices and his title. He is known almost only from these lines."
+  },
+  {
+   "label": "tradition",
+   "text": "The Puranas' brief mention of a king Pravira who ruled sixty years."
+  },
+  {
+   "label": "debated",
+   "text": "The size of his kingdom, the length of his reign, and whether Pravira of the Puranas is the same man."
+  }
+ ],
+ "related": [
+  "vindhyashakti",
+  "rudrasena-ii",
+  "harishena-vakataka"
+ ],
+ "sources": [
+  {
+   "title": "Hans T. Bakker, The Vākāṭakas: An Essay in Hindu Iconology (Egbert Forsten, 1997)",
+   "url": "https://openlibrary.org/search?q=The+Vakatakas+An+Essay+in+Hindu+Iconology+Bakker",
+   "unverified": true
+  },
+  {
+   "title": "Pravarasena I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pravarasena_I",
+   "unverified": true
+  },
+  {
+   "title": "R. C. Majumdar and A. S. Altekar (eds.), The Vakataka-Gupta Age (1946)",
+   "url": "https://openlibrary.org/search?q=The+Vakataka-Gupta+Age+Majumdar+Altekar",
+   "unverified": true
+  }
+ ]
+}

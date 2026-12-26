@@ -1,0 +1,81 @@
+{
+ "id": "ramachandra-yadava",
+ "name": "Ramachandra Yadava",
+ "names": {
+  "hi": "रामचंद्र यादव",
+  "kn": "ರಾಮಚಂದ್ರ ಯಾದವ",
+  "ta": "ராமச்சந்திர யாதவர்",
+  "te": "రామచంద్ర యాదవుడు",
+  "ml": "രാമചന്ദ്ര യാദവൻ"
+ },
+ "tagline": "Last strong Yadava king of Devagiri, who paid ransom to Alauddin Khalji, became a vassal of Delhi and kept his throne",
+ "life": "died c. 1311",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "devagiri",
+  "delhi"
+ ],
+ "summary": "Ramachandra ruled the Yadava kingdom from Devagiri for about forty years, from 1271. His reign saw Marathi literature come into its own, with Jnaneshwar's commentary on the Gita in 1290. In 1296 the Delhi prince Alauddin Khalji surprised Devagiri and forced a huge ransom from him. When tribute stopped, Malik Kafur came in 1307 and took him to Delhi, where he was treated with honour and sent back as a loyal vassal.",
+ "story": [
+  {
+   "heading": "A king of Devagiri",
+   "when": "1271–1296",
+   "text": [
+    "He was a son of King Krishna and took the throne in 1271 from his cousin Ammana; a Mahanubhava text says that his men got into the palace dressed as performers. Like the kings before him, he fought his neighbours, the Hoysalas in the south and the Kakatiyas in the east. The minister Hemadri, who served him and his uncle Mahadeva, compiled great books on duty and ritual.",
+    "In 1290, in Ramachandra's reign, as the poet himself says, [[person:jnaneshwar|Jnaneshwar]] explained the Bhagavad Gita in nine thousand Marathi verses. Read [[dynasty:yadavas-of-devagiri|the story of the Yadavas]]."
+   ]
+  },
+  {
+   "heading": "The rider from the north",
+   "when": "1296",
+   "text": [
+    "In 1296 [[person:alauddin-khalji|Alauddin Khalji]], then governor of Kara, rode south with a few thousand horsemen. Ramachandra's army was away with his son. The fort was not ready for a siege, and the king bought peace with a vast ransom in gold, silver and jewels and promised tribute. Alauddin used the treasure to seize the throne of Delhi."
+   ]
+  },
+  {
+   "heading": "A vassal of Delhi",
+   "when": "1307–1311",
+   "text": [
+    "After some years the tribute stopped. In 1307 Alauddin sent [[person:malik-kafur|Malik Kafur]], who defeated the Yadava forces and took Ramachandra to Delhi. Records say the sultan treated him with honour and sent him home as a tributary king. From then on he served Delhi loyally, supplying Kafur's armies as they marched against Warangal in 1309–1310 and Dwarasamudra in 1310–1311. See [[event:malik-kafur-in-the-south|Malik Kafur in the south]].",
+    "He died around 1311. His son, Singhana III, stopped the tribute, and in 1313 Kafur returned and killed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He kept the Yadava throne by bending to Delhi, but within a few years of his death his kingdom became a province of the sultanate."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Yadava inscriptions, the Jnaneshwari's own date, Marathi texts of the Mahanubhavs, and Persian histories such as those of Amir Khusrau and Barani, which tell the story from Delhi's side."
+  },
+  {
+   "label": "debated",
+   "text": "The year of his death, given as 1309, 1311 or 1312 in different books, and the details of the 1296 raid, which come mostly from later Persian writers."
+  }
+ ],
+ "related": [
+  "alauddin-khalji",
+  "malik-kafur",
+  "jnaneshwar"
+ ],
+ "sources": [
+  {
+   "title": "Ramachandra of Devagiri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ramachandra_of_Devagiri",
+   "unverified": true
+  },
+  {
+   "title": "The fortress of Daulatabad (Sahapedia)",
+   "url": "https://www.sahapedia.org/the-fortress-of-daulatabad",
+   "unverified": true
+  },
+  {
+   "title": "Manu S. Pillai, Rebel Sultans: The Deccan from Khilji to Shivaji (2018)",
+   "url": "https://openlibrary.org/search?q=Rebel+Sultans+Manu+Pillai",
+   "unverified": true
+  }
+ ]
+}

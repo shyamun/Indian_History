@@ -1,0 +1,73 @@
+{
+ "id": "hirde-shah",
+ "name": "Hirde Shah",
+ "names": {
+  "hi": "हिरदे शाह",
+  "kn": "ಹಿರ್ದೆ ಶಾ",
+  "ta": "ஹிர்தே ஷா",
+  "te": "హిర్దే షా",
+  "ml": "ഹിർദെ ഷാ"
+ },
+ "tagline": "Gond king of Garha-Mandla who won back his kingdom with Mughal help and built a new capital at Ramnagar",
+ "life": "ruled c. 1634–1668",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "mandla"
+ ],
+ "summary": "Hirde Shah (Hriday Shah) ruled the Gond kingdom of Garha-Mandla in the middle of the 17th century, as a vassal of the Mughals. His father Prem Narayan was killed by the Bundela raja of Orchha, and Hirde Shah got his kingdom back with Mughal help. To be safer from the Bundelas he moved his capital to Ramnagar near Mandla, where he built palaces and had the family's line of kings carved in stone. He is often called the last great king of the line.",
+ "story": [
+  {
+   "heading": "A kingdom won back",
+   "when": "1630s",
+   "text": [
+    "After [[person:rani-durgavati|Rani Durgavati]]'s defeat in 1564, the [[dynasty:mughals|Mughals]] gave the kingdom back to her husband's half-brother Chandra Shah, and his heirs ruled as Mughal vassals. Hirde Shah, son of Prem Narayan, spent time at the imperial court. In the 1630s Jujhar Singh, the Bundela raja of Orchha, attacked the Gond lands and killed Prem Narayan.",
+    "Histories of the period say that Prem Narayan's son appealed to the emperor [[person:shah-jahan|Shah Jahan]], who did not allow his vassals to make war on one another. When Jujhar Singh refused the emperor's terms, a Mughal army, under the nominal command of the young prince [[person:aurangzeb|Aurangzeb]], marched into Bundelkhand in 1635 and took Orchha. With Mughal support Hirde Shah regained his throne."
+   ]
+  },
+  {
+   "heading": "Ramnagar",
+   "when": "c. 1634–1668",
+   "text": [
+    "Hirde Shah moved his capital from Chauragarh to Ramnagar on the Narmada, near Mandla. There he built a palace, the Moti Mahal, and other buildings whose ruins still stand. On his orders a scholar named Jaya Govinda composed a genealogy of the Gond kings in Sanskrit, which was set on a stone tablet in the palace walls in 1667. It is one of the main sources for the history of the [[dynasty:gonds-of-garha|Gond kings of Garha]].",
+    "He kept friendly relations with the Mughal court. Two Sanskrit works on music, the Hridayakautuka and the Hridayaprakasha, are credited to him. After his reign, which ended around 1668, quarrels within the family weakened the kingdom, and its neighbours took more of its land."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Ramnagar inscription preserved the list of Garha's kings, and the ruins of his palaces near Mandla are among the main remains of Gond royal building."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Ramnagar inscription of 1667, the ruins at Ramnagar, and Mughal histories of Shah Jahan's war with Jujhar Singh."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign, and the date of the Ramnagar buildings, are given differently in different accounts. That he himself wrote the music treatises in his name is the usual view, but it rests on the books' own attribution."
+  }
+ ],
+ "related": [
+  "shah-jahan",
+  "rani-durgavati",
+  "shankar-shah-raghunath-shah"
+ ],
+ "sources": [
+  {
+   "title": "Hridayshah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hridayshah",
+   "unverified": true
+  },
+  {
+   "title": "Garha Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Garha_Kingdom",
+   "unverified": true
+  },
+  {
+   "title": "R. V. Russell and Hira Lal, The Tribes and Castes of the Central Provinces of India, vol. 3, 'Gond' (1916)",
+   "url": "https://openlibrary.org/search?q=Tribes+and+Castes+of+the+Central+Provinces+Russell",
+   "unverified": true
+  }
+ ]
+}

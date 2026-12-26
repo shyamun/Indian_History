@@ -1,0 +1,78 @@
+{
+ "id": "sengge-namgyal",
+ "name": "Sengge Namgyal",
+ "names": {
+  "hi": "सेंगे नामग्याल",
+  "kn": "ಸೆಂಗೆ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "செங்கே நம்கியால்",
+  "te": "సెంగే నామ్‌గ్యాల్",
+  "ml": "സെംഗെ നംഗ്യാൽ"
+ },
+ "tagline": "The 'lion king' of Ladakh, who built the palace of Leh, supported the founding of Hemis and conquered Guge in western Tibet",
+ "life": "ruled c. 1616–1642",
+ "regions": [
+  "himalaya",
+  "tibetchina"
+ ],
+ "places": [
+  "leh"
+ ],
+ "summary": "Sengge Namgyal, whose name means 'lion', is the best known of the kings of Ladakh. The son of [[person:jamyang-namgyal|Jamyang Namgyal]] and a Muslim princess from Baltistan, he came to the throne around 1616. He built the nine-storey palace that still stands above Leh, gave land and gifts to the Drukpa teacher Stagtsang Raspa, who founded Hemis and other monasteries, and in 1630 conquered the old kingdom of Guge in western Tibet. He died on campaign around 1642, and his kingdom was shared among his sons.",
+ "story": [
+  {
+   "heading": "A strong young king",
+   "when": "c. 1616–1630",
+   "text": [
+    "His mother was Gyal Khatun, the Balti princess whom his father had married to make peace after a lost war. The royal chronicle of Ladakh, written at his descendants' court, praises him as a young man skilled in wrestling, running, archery, shooting and riding. As a youth, it says, he raided the pastures of Guge to the east, driving off herds as far as the slopes of Mount Kailash.",
+    "He invited the Drukpa teacher Stagtsang Raspa to Ladakh and became his patron. The chronicle lists the gifts he gave: ponies, yaks, sheep, silver, gold and cloth, and estates for the monasteries. With his support Stagtsang Raspa founded Hemis, still the richest monastery in Ladakh, and others, among them one at Hanle. The king also had the nine-storey palace at Leh built; the chronicle says it took about three years. It still dominates the town."
+   ]
+  },
+  {
+   "heading": "Guge, Tibet and the Mughals",
+   "when": "1630–1642",
+   "text": [
+    "In 1630 his army overran Guge, the old kingdom of western Tibet at Tsaparang, deposed its king and took Rudok as well. Jesuit missionaries had been working at Tsaparang, and their mission soon came to an end. The chronicle says he then made war on the ruler of central Tibet and came home with mule-loads of gold, silver and tea.",
+    "To the west lay Baltistan, now allied with the [[dynasty:mughals|Mughals]], who held Kashmir. In the late 1630s the Balti ruler brought a Mughal army sent by [[person:shah-jahan|Shah Jahan]] against Ladakh, and there was fighting at Kharbu. The Ladakhi chronicle claims a complete victory; Mughal accounts say the king was defeated and agreed to pay tribute. On his way home from a later campaign in the east, the chronicle says, he died at Hanle. His son Deldan Namgyal became king of Ladakh, and two other sons were made rulers of Guge and of Zanskar and Spiti."
+   ]
+  }
+ ],
+ "legacy": [
+  "Leh palace and Hemis, both built in his time, are still the two most famous buildings of Ladakh. His conquest of Guge carried Ladakh to its greatest size, which it soon lost again."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The royal chronicle of Ladakh (La dvags rgyal rabs), the biography of Stagtsang Raspa, letters of the Jesuits at Tsaparang, Mughal histories, and the buildings themselves."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign and of his death, and the result of the war with the Mughals, on which the Ladakhi and Mughal sources disagree."
+  }
+ ],
+ "related": [
+  "jamyang-namgyal",
+  "delek-namgyal",
+  "shah-jahan"
+ ],
+ "sources": [
+  {
+   "title": "A. H. Francke, Antiquities of Indian Tibet, vol. 2: The Chronicles of Ladakh (1926), Digital Silk Road edition, Toyo Bunko",
+   "url": "https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page/0125.html.en"
+  },
+  {
+   "title": "Luciano Petech, The Kingdom of Ladakh, c. 950–1842 A.D. (1977)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Ladakh+Petech",
+   "unverified": true
+  },
+  {
+   "title": "Janet Rizvi, Ladakh: Crossroads of High Asia (1996)",
+   "url": "https://openlibrary.org/search?q=Ladakh+Crossroads+of+High+Asia+Rizvi",
+   "unverified": true
+  },
+  {
+   "title": "Sengge Namgyal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sengge_Namgyal",
+   "unverified": true
+  }
+ ]
+}

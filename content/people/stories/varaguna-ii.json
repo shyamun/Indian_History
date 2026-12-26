@@ -1,0 +1,74 @@
+{
+ "id": "varaguna-ii",
+ "name": "Varaguna II",
+ "names": {
+  "hi": "वरगुण द्वितीय",
+  "kn": "ವರಗುಣ II",
+  "ta": "இரண்டாம் வரகுணன்",
+  "te": "రెండవ వరగుణుడు",
+  "ml": "രണ്ടാം വരഗുണൻ"
+ },
+ "tagline": "Pandya king of the ninth century whose defeat at Tirupurambiyam opened the way for the Cholas",
+ "life": "r. c. 862–885",
+ "regions": [
+  "south",
+  "lanka"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Varaguna II ruled the Pandya kingdom of Madurai in the second half of the ninth century, when Pandyas and Pallavas were fighting over the Kaveri delta. His inscriptions are found deep in the delta, which shows how far north his power reached. In the 880s he was defeated at Tirupurambiyam near Kumbakonam by the Pallava king Aparajita and his allies. The Pandyas never fully recovered, and the Cholas, who had fought on the winning side, rose in their place.",
+ "story": [
+  {
+   "heading": "A king between wars",
+   "when": "c. 862–880",
+   "text": [
+    "He was the son of the Pandya king Srimara Srivallabha, who fought the Pallava [[person:nandivarman-iii|Nandivarman III]] and, according to the Sri Lankan chronicle, raided Sri Lanka. The same chronicle says that a later Sri Lankan army marched on Madurai, that the Pandya king died, and that the Sinhalese put a Pandya prince on the throne. Many historians think that prince was Varaguna II; others are not sure.",
+    "Records dated both in his reign-years and in the Shaka era place the start of his reign around 862. His inscriptions have been found around Tiruchirappalli and Thanjavur, and one says that he marched as far as Idavai in the Chola country. For a time he seems to have held much of the delta."
+   ]
+  },
+  {
+   "heading": "Tirupurambiyam",
+   "when": "c. 885",
+   "text": [
+    "In the 880s the Pallava king Aparajita, with the Western Ganga king Prithvipati I and the Chola chief [[person:aditya-i|Aditya I]], met Varaguna at Tirupurambiyam near Kumbakonam, and Varaguna was defeated. Prithvipati was killed in the battle. Ganga copper plates remember that he gave his life to keep his friend's title true: Aparajita means unconquered.",
+    "The Pandyas lost their hold on the delta. Varaguna was followed by his brother Parantaka Viranarayana. Aditya I soon turned on Aparajita himself and ended the Pallava kingdom, and his son took Madurai. Read [[event:vijayalaya-takes-thanjavur|Vijayalaya takes Thanjavur]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His defeat ended the long Pandya–Pallava contest for the Kaveri delta and left it to the Cholas, who would rule the south for the next three centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own inscriptions in the Tamil country, the larger Sinnamanur copper plates of a later Pandya king, the Udayendiram plates of the Western Gangas, and the Sri Lankan chronicle, the Culavamsa."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was the prince put on the throne by a Sri Lankan army, and the exact year of Tirupurambiyam. Some scholars identify him with the devout king Varaguna praised in the Shaiva hymns of Manikkavacakar; others think that was an earlier Varaguna."
+  }
+ ],
+ "related": [
+  "aditya-i",
+  "nandivarman-iii",
+  "vijayalaya-chola"
+ ],
+ "sources": [
+  {
+   "title": "Pandya dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Pāṇḍyan Kingdom (Luzac, 1929)",
+   "url": "https://openlibrary.org/search?q=The+Pandyan+Kingdom+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, The Cōḷas (University of Madras)",
+   "url": "https://openlibrary.org/search?q=The+Colas+Nilakanta+Sastri",
+   "unverified": true
+  }
+ ]
+}

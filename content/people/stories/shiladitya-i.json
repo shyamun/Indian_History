@@ -1,0 +1,73 @@
+{
+ "id": "shiladitya-i",
+ "name": "Shiladitya I",
+ "names": {
+  "hi": "शीलादित्य प्रथम",
+  "kn": "ಒಂದನೆಯ ಶೀಲಾದಿತ್ಯ",
+  "ta": "முதலாம் சீலாதித்தன்",
+  "te": "మొదటి శీలాదిత్యుడు",
+  "ml": "ശീലാദിത്യൻ ഒന്നാമൻ"
+ },
+ "tagline": "Maitraka king of Valabhi around 600, called Dharmaditya, perhaps the pious king Shiladitya whom Xuanzang heard of",
+ "life": "r. c. 590–615",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "valabhi",
+  "ujjain"
+ ],
+ "summary": "Shiladitya I ruled the Maitraka kingdom of Valabhi around the turn of the seventh century. His grants also call him Dharmaditya, the sun of dharma. Many historians identify him with the king Shiladitya of Malwa whom the Chinese pilgrim Xuanzang described as so gentle that his horses drank only strained water. That identification is likely but not certain.",
+ "story": [
+  {
+   "heading": "Dharmaditya",
+   "when": "c. 590–615",
+   "text": [
+    "He was a son of Dharasena II and ruled from Valabhi, the port capital of the [[dynasty:maitrakas-of-valabhi|Maitrakas]]. In his grants he bears the second name Dharmaditya. Like his family before him, he gave land both to Brahmins and to Buddhist monasteries.",
+    "He was followed by his younger brother Kharagraha I. In 616 Kharagraha issued a grant from a victory camp at Ujjain, which shows that the family's power had reached into Malwa by then."
+   ]
+  },
+  {
+   "heading": "Xuanzang's pious king",
+   "when": "written c. 646",
+   "text": [
+    "[[person:xuanzang|Xuanzang]], who travelled through western India around 640, wrote of a king Shiladitya of Mo-la-po, Malwa, who had lived about sixty years before. He says this king never harmed a living creature, that his elephants and horses drank only strained water so that no tiny creature in it would die, and that he built a monastery beside his palace with images of the seven Buddhas. Every year he held a great assembly at which he gave gifts to monks from every quarter, a custom that went on in Xuanzang's day. Read more in [[event:xuanzang-in-india|Xuanzang in India]].",
+    "Xuanzang also says that the king of Valabhi in his own time was this Shiladitya's nephew. Since [[person:dhruvasena-ii|Dhruvasena II]] was the son of Shiladitya I's brother, many historians think the pious king of Malwa was Shiladitya I. But Xuanzang gives the pious king a reign of more than fifty years, which does not fit the dates historians give Shiladitya I, and some think another king is meant."
+   ]
+  }
+ ],
+ "legacy": [
+  "If the identification is right, he is the Maitraka king whose gentleness was remembered as far away as China."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His copper-plate grants, his brother's grant from Ujjain, and Xuanzang's Record of the Western Regions."
+  },
+  {
+   "label": "debated",
+   "text": "Whether Xuanzang's Shiladitya of Malwa was Shiladitya I. The pilgrim wrote from what he heard, and his timing and the length of reign he gives do not fit neatly."
+  }
+ ],
+ "related": [
+  "dhruvasena-ii",
+  "xuanzang",
+  "dhruvasena-i"
+ ],
+ "sources": [
+  {
+   "title": "Samuel Beal (trans.), Buddhist Records of the Western World: Xuanzang on Malava",
+   "url": "https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220271.html"
+  },
+  {
+   "title": "H. G. Shastri, Chronology of Gujarat: Kharagraha I and his grant from Ujjain",
+   "url": "https://jainqq.org/pagetext/Chronology_of_Gujarat/006799/251"
+  },
+  {
+   "title": "Krishnakumari J. Virji, Ancient History of Saurashtra (1955)",
+   "url": "https://openlibrary.org/search?q=Ancient+History+of+Saurashtra+Virji",
+   "unverified": true
+  }
+ ]
+}

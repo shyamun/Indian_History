@@ -1,0 +1,87 @@
+{
+ "id": "shishunaga",
+ "name": "Shishunaga",
+ "names": {
+  "hi": "शिशुनाग",
+  "kn": "ಶಿಶುನಾಗ",
+  "ta": "சிசுநாகன்",
+  "te": "శిశునాగుడు",
+  "ml": "ശിശുനാഗൻ"
+ },
+ "tagline": "Minister who became king of Magadha, founded the Shishunaga line and broke the power of Avanti",
+ "life": "c. 4th century BCE",
+ "regions": [
+  "ganga",
+  "east",
+  "central"
+ ],
+ "places": [
+  "rajgir",
+  "vaishali",
+  "ujjain"
+ ],
+ "summary": "Shishunaga founded the second royal family of Magadha, after the Haryankas and before the Nandas. Buddhist chronicles say he was a minister whom the people made king after they removed a line of kings who had killed their fathers. The Puranas remember him for destroying the power of the Pradyota kings of Avanti, Magadha's great rival in the west. Little more is known, and even his place in the list of kings is disputed.",
+ "story": [
+  {
+   "heading": "A minister made king",
+   "when": "c. 4th century BCE",
+   "text": [
+    "The Sri Lankan Buddhist chronicle, the Mahavamsa, tells the story. After Ajatashatru, it says, son killed father for several generations: [[person:udayin|Udayin]], then Anuruddha, then Munda, then Nagadasaka. The people of the city grew angry at this line of parricides, sent Nagadasaka away and anointed a minister named Susunaga as king. The chronicle gives him a reign of eighteen years. Some later Buddhist texts connect him with Vaishali, the old Vajji city north of the Ganga."
+   ]
+  },
+  {
+   "heading": "The end of Avanti",
+   "when": "c. 400 BCE",
+   "text": [
+    "For more than a century Avanti, ruled from Ujjayini (Ujjain) in Malwa, had been Magadha's chief rival. Its most famous king was [[person:pradyota|Pradyota]]. The Puranas say that Shishunaga destroyed the glory of the Pradyota family, set his son over Varanasi and made his own seat at Girivraja, the old hill capital of Rajagriha. With Avanti beaten, Magadha had no equal left in the north. Read [[event:mahajanapadas|about the sixteen states]]."
+   ]
+  },
+  {
+   "heading": "His heirs",
+   "when": "4th century BCE",
+   "text": [
+    "The Mahavamsa says his son Kalashoka ruled after him, and that a second council of Buddhist monks met at Vaishali in Kalashoka's reign. The Puranas call the son Kakavarna. Within a few generations the family was overthrown by [[person:mahapadma-nanda|Mahapadma Nanda]], the first of the Nandas. See [[dynasty:magadha-kings|the first kings of Magadha]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "By ending Avanti's power he left Magadha the only great kingdom of the Ganga plain, the base on which the Nandas and the Mauryas built."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Only Buddhist chronicles from Sri Lanka and the king lists of the Puranas speak of him, and they were written down centuries later. No inscription or coin names him."
+  },
+  {
+   "label": "debated",
+   "text": "The Puranas place Shishunaga and his family before Bimbisara, while the Buddhist chronicles place him after the Haryankas. Most historians follow the Buddhist order, which fits the story of the Avanti war better, but the dates of his reign remain uncertain."
+  }
+ ],
+ "related": [
+  "udayin",
+  "pradyota",
+  "mahapadma-nanda"
+ ],
+ "sources": [
+  {
+   "title": "Shishunaga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shishunaga",
+   "unverified": true
+  },
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (Oxford, 1913)",
+   "url": "https://openlibrary.org/search?q=Purana+Text+of+the+Dynasties+of+the+Kali+Age+Pargiter",
+   "unverified": true
+  },
+  {
+   "title": "The Mahavamsa, or the Great Chronicle of Ceylon, translated by Wilhelm Geiger (1912)",
+   "url": "https://openlibrary.org/search?q=Mahavamsa+Great+Chronicle+of+Ceylon+Geiger",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "rani-durgavati",
+ "name": "Rani Durgavati",
+ "names": {
+  "hi": "रानी दुर्गावती",
+  "kn": "ರಾಣಿ ದುರ್ಗಾವತಿ",
+  "ta": "ராணி துர்காவதி",
+  "te": "రాణి దుర్గావతి",
+  "ml": "റാണി ദുർഗാവതി"
+ },
+ "tagline": "Chandela princess who ruled the Gond kingdom of Garha for her young son and died fighting a Mughal army in 1564",
+ "life": "c. 1524–1564",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur",
+  "mandla"
+ ],
+ "summary": "Durgavati was born into a Chandela family of Bundelkhand and married into the Gond royal house of Garha, near today's Jabalpur. When her husband died around 1550 she ruled for their small son for about fifteen years, kept a strong army and beat back the sultan of Malwa. In 1564 a Mughal army under Asaf Khan invaded; wounded in battle near Narai, she killed herself rather than be captured. Even Akbar's own historian wrote of her with admiration.",
+ "story": [
+  {
+   "heading": "A Chandela bride for the Gonds",
+   "when": "c. 1524–1550",
+   "text": [
+    "The university at Jabalpur that bears her name gives her birth as 5 October 1524, at the fort of Kalinjar. Her family were Chandelas, the old ruling clan of Bundelkhand; sources disagree on her father's name. In 1542 she married Dalpat Shah, eldest son of [[person:sangram-shah|Sangram Shah]], the strongest of the [[dynasty:gonds-of-garha|Gond kings of Garha]]. A marriage between a Rajput princess and a Gond prince was unusual, and it tied two neighbouring houses together.",
+    "Their son [[person:vir-narayan|Vir Narayan]] was born in 1545. Dalpat Shah died around 1550, when the boy was about five."
+   ]
+  },
+  {
+   "heading": "The regent",
+   "when": "c. 1550–1564",
+   "text": [
+    "Durgavati took charge of the kingdom for her son, helped, the same account says, by the ministers Adhar Kayastha and Man Thakur. She moved her seat from Singaurgarh to the hill fort of Chauragarh. Abul Fazl, writing for Akbar, describes her as a good shot with gun and bow who often went hunting,.",
+    "Around 1556 [[person:baz-bahadur|Baz Bahadur]], the sultan of Malwa, attacked her and was beaten back with heavy losses. But in 1561 the Mughals took Malwa, and Garha now bordered [[person:akbar|Akbar]]'s empire."
+   ]
+  },
+  {
+   "heading": "The battle at Narai",
+   "when": "1564",
+   "text": [
+    "In 1564 Asaf Khan, the Mughal governor of the neighbouring province, marched into Garha with Akbar's leave. Durgavati met him in a narrow valley near Narai, between Garha and Mandla, and won the first day's fighting. The Mughals came back with more men and guns. Vir Narayan led charges that pushed them back several times before he was wounded and carried off the field.",
+    "On 24 June 1564, struck by arrows and facing capture, Durgavati stabbed herself with her own dagger. Soon afterwards the Mughals took Chauragarh, and Vir Narayan died defending it. A painting of her last battle was made for the Akbarnama at Akbar's court about thirty years later."
+   ]
+  }
+ ],
+ "legacy": [
+  "She is the best-remembered ruler of Gondwana. The University of Jabalpur was renamed Rani Durgavati Vishwavidyalaya in 1983, India issued a stamp in her memory in 1988, and 24 June is kept in Madhya Pradesh as the day of her sacrifice."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Abul Fazl's Akbarnama, written at the court of the emperor whose army defeated her, is the main early account; an inscription of 1667 at Ramnagar near Mandla lists the Gond kings."
+  },
+  {
+   "label": "tradition",
+   "text": "Her exact birth date, her ministers' names, the name of her elephant and many details of the battle come from later local histories and memory in the Gond country."
+  },
+  {
+   "label": "debated",
+   "text": "Her father's name and her exact birthplace differ between accounts."
+  }
+ ],
+ "related": [
+  "vir-narayan",
+  "sangram-shah",
+  "shankar-shah-raghunath-shah"
+ ],
+ "sources": [
+  {
+   "title": "About Rani Durgavati (Rani Durgavati Vishwavidyalaya, Jabalpur)",
+   "url": "https://rdunijbpin.mponline.gov.in/1317/About-Rani-Durgavati"
+  },
+  {
+   "title": "Abu'l-Fazl, The Akbarnama, translated by H. Beveridge (1897–1921)",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Rani Durgavati (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rani_Durgavati",
+   "unverified": true
+  },
+  {
+   "title": "Rani Durgavati: The Warrior Queen of the Gonds (Live History India)",
+   "url": "https://livehistoryindia.com/story/people/rani-durgavati-the-warrior-queen-of-the-gonds"
+  }
+ ]
+}

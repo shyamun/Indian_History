@@ -1,0 +1,74 @@
+{
+ "id": "yashahkarna",
+ "name": "Yashahkarna",
+ "names": {
+  "hi": "यशःकर्ण",
+  "kn": "ಯಶಃಕರ್ಣ",
+  "ta": "யசகர்ணன்",
+  "te": "యశఃకర్ణుడు",
+  "ml": "യശഃകർണൻ"
+ },
+ "tagline": "Kalachuri king who lost the Ganga valley to the Gahadavalas but kept the old Chedi country around Tripuri",
+ "life": "ruled c. 1073–1123",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur"
+ ],
+ "summary": "Yashahkarna was crowned by his father Lakshmi-Karna around 1073, when the family's wide conquests were already slipping away. He led an expedition to the Godavari delta and a raid far to the north, but lost Varanasi and the Doab to the rising Gahadavalas, and Tripuri itself was stormed by the Paramaras of Malwa. He still handed on the core of the kingdom on the upper Narmada to his son.",
+ "story": [
+  {
+   "heading": "A crown from his father",
+   "when": "c. 1073–1080",
+   "text": [
+    "He was the son of [[person:lakshmi-karna|Lakshmi-Karna]] and his queen Avalladevi. Karna crowned him while still alive, perhaps after losing Malwa. Only two records of his reign are known, a grant from Khairha and copper plates from Jabalpur dated 1076, and both repeat the same verses of praise.",
+    "Their one historical event is an invasion of Andhra. He defeated the Andhra king, probably the Eastern Chalukya Vijayaditya VII, and worshipped the god Bhimeshvara with many ornaments. Mirashi placed this temple at Draksharama in the Godavari delta, and thought the Kalachuri king of Ratanpur, Jajalladeva I, went with him."
+   ]
+  },
+  {
+   "heading": "Losing the north",
+   "when": "c. 1080–1123",
+   "text": [
+    "In the north the [[dynasty:kalachuris-of-tripuri|Kalachuris]] could not hold what [[person:gangeyadeva|Gangeyadeva]] and Karna had won. Kanauj passed to the Gahadavalas soon after Karna's death, and Varanasi by about 1090, when the Gahadavala king Chandradeva issued grants there; one of them copies a verse from Karna's grants, with Chandra's name in place of Karna's. Later Yashahkarna struck back and raided as far as Champaranya, probably Champaran in north Bihar, but kept nothing.",
+    "The Paramara king Lakshmadeva of Malwa, whose Nagpur inscription boasts that he stormed Tripuri, and the Chandela king Sallakshanavarman both defeated him. By the end his kingdom had shrunk to Dahala, the old country around Tripuri. He seems to have ruled until about 1123, and his son Gayakarna followed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He kept the heart of the kingdom together, and the house of Tripuri lasted for almost another century after him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His Khairha and Jabalpur grants, and the records of his enemies: Gahadavala grants, the Nagpur inscription of the Paramaras and Chandela inscriptions. The record is thin, and the end of his reign is not dated."
+  },
+  {
+   "label": "debated",
+   "text": "Which Andhra king he defeated, and which temple of Bhimeshvara he visited."
+  }
+ ],
+ "related": [
+  "lakshmi-karna",
+  "gangeyadeva"
+ ],
+ "sources": [
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Karna's abdication (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri35.html"
+  },
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Yashahkarna and the Andhra expedition (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri37.html"
+  },
+  {
+   "title": "V. V. Mirashi, introduction to Inscriptions of the Kalachuri-Chedi Era: Yashahkarna's losses (The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/kalachurioftripuri38.html"
+  },
+  {
+   "title": "V. V. Mirashi, Inscriptions of the Kalachuri-Chedi Era (Corpus Inscriptionum Indicarum IV, 1955)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Kalachuri-Chedi+Era+Mirashi",
+   "unverified": true
+  }
+ ]
+}

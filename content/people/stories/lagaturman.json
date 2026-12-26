@@ -1,0 +1,82 @@
+{
+ "id": "lagaturman",
+ "name": "Lagaturman",
+ "names": {
+  "hi": "लगतुरमान",
+  "kn": "ಲಗತುರ್ಮಾನ್",
+  "ta": "லகதுர்மான்",
+  "te": "లగాతుర్మాన్",
+  "ml": "ലഗതുർമാൻ"
+ },
+ "tagline": "Last king of the Turk Shahis of Kabul, overthrown by his Brahmin minister Kallar around 822",
+ "life": "ruled to c. 822",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "kabul"
+ ],
+ "summary": "Lagaturman was the last of the Turk Shahi kings who ruled Kabul and Gandhara. He is known from one passage of [[person:al-biruni|al-Biruni]], written two centuries later, which says that his bad conduct turned his subjects against him. His minister, a Brahmin named [[person:kallar|Kallar]], put him in prison and took the throne, founding the line historians call the Hindu Shahis.",
+ "story": [
+  {
+   "heading": "An old dynasty under pressure",
+   "when": "c. 815",
+   "text": [
+    "By the early ninth century the Turk Shahis had ruled from Kabul for about 150 years, since the days of [[person:barha-tegin|Barha Tegin]]. They had long held off the Arab governors to the west. But Arab writers say that around 815 a king of Kabul had to submit to the caliph al-Ma'mun, accept Islam and send his throne and an idol to Mecca, where they were put on show. The sources do not say whether this king was Lagaturman or one of those before him."
+   ]
+  },
+  {
+   "heading": "The minister's coup",
+   "when": "c. 822",
+   "text": [
+    "Al-Biruni writes that the last king of the Turkish line was Lagaturman, and that his vizier was Kallar, a Brahmin. Kallar had been lucky: he had found hidden treasure, and the wealth gave him influence. The king, al-Biruni says, behaved badly, and the people complained of him to the minister. Kallar put him in chains and locked him up, to correct him. Then he found that he liked ruling, his riches let him carry out his plans, and he took the throne himself.",
+    "Nothing is said about what became of Lagaturman. His name is spelled in different ways in the manuscripts; Sachau's translation of al-Biruni reads it as Laktuzaman."
+   ]
+  },
+  {
+   "heading": "When it happened",
+   "text": [
+    "The year is not certain. Historians have used coins and later lists of kings to place the change anywhere from about 822 to the 840s; about 822 is a common estimate. Some have wondered whether the humiliation of 815 weakened the old dynasty and helped Kallar, but no source says so."
+   ]
+  }
+ ],
+ "legacy": [
+  "His fall ended Turkish rule at Kabul and began the Hindu Shahis, who held the passes for two more centuries until [[person:mahmud-of-ghazni|Mahmud of Ghazni]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Everything about Lagaturman himself comes from one short passage of al-Biruni, written around 1030 from what he was told."
+  },
+  {
+   "label": "evidence",
+   "text": "Arab histories of the caliphate and the coins of Kabul and Gandhara show the setting, but none of them names him."
+  },
+  {
+   "label": "debated",
+   "text": "The date of his fall, and whether he was the king of Kabul who submitted to the caliph around 815."
+  }
+ ],
+ "related": [
+  "kallar",
+  "barha-tegin",
+  "al-biruni"
+ ],
+ "sources": [
+  {
+   "title": "Alberuni's India, translated by Edward C. Sachau (Kegan Paul, 1888), chapter on the kings of Kabul",
+   "url": "https://openlibrary.org/search?q=Alberuni%27s+India+Sachau",
+   "unverified": true
+  },
+  {
+   "title": "Hindu Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindu_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Śāhis (Quaid-i-Azam University, 1979)",
+   "url": "https://openlibrary.org/search?q=The+Last+Two+Dynasties+of+the+Sahis+Abdur+Rehman",
+   "unverified": true
+  }
+ ]
+}

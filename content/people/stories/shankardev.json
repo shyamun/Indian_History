@@ -1,0 +1,76 @@
+{
+ "id": "shankardev",
+ "name": "Shankardev",
+ "names": {
+  "hi": "शंकरदेव",
+  "kn": "ಶಂಕರದೇವ",
+  "ta": "சங்கர்தேவ்",
+  "te": "శంకరదేవ్",
+  "ml": "ശങ്കർദേവ്"
+ },
+ "tagline": "Assamese saint, poet and playwright who taught devotion to Krishna alone and founded the prayer halls and sattras of Assam",
+ "life": "1449–1568, by tradition",
+ "regions": [
+  "northeast"
+ ],
+ "places": [
+  "nagaon"
+ ],
+ "summary": "Srimanta Shankardev (Sankardev) was born into a family of landholding chiefs near Nagaon in Assam. He taught a faith he called eka-sarana, 'shelter in one': devotion to Krishna alone, through hearing and singing his names, open to people of every caste and people. He wrote songs, plays and Assamese versions of the Bhagavata, and founded village prayer halls (namghars) and monasteries (sattras). Driven out of the Ahom kingdom, he spent his last years under the Koch king Naranarayan.",
+ "story": [
+  {
+   "heading": "The Bhuyan's son",
+   "when": "c. 1449–1540",
+   "text": [
+    "He was born at Bardowa, near Nagaon, into a family of Bhuyans, local chiefs of the Brahmaputra valley. His parents died early and his grandmother brought him up. He studied Sanskrit at a village school and, the story goes, wrote his first verse there. As a young man he went on a long pilgrimage to Puri, Vrindavan and other holy places of north and east India, and came home convinced that God was to be served by devotion, not sacrifice.",
+    "Back in Assam he gave his faith form. He wrote borgeets, 'great songs', and one-act plays, the Ankiya Naat, which were acted with music and dance in the prayer hall. The first, tradition says, used painted scenes of the seven heavens. The plays and their dance grew into the Sattriya tradition. He retold much of the Bhagavata in Assamese and wrote the Kirtan Ghosha, still sung in every namghar. His disciple Madhavdev, once a worshipper of the goddess, joined him after a long debate and carried on his work."
+   ]
+  },
+  {
+   "heading": "Out of one kingdom, into another",
+   "when": "c. 1540–1568",
+   "text": [
+    "Wars with the Kacharis pushed his family east into the land of the [[dynasty:ahoms|Ahoms]]. There Brahmins at court complained that a non-Brahmin was teaching scripture and turning people from the old rites. His son-in-law was put to death on the Ahom king's orders, and Shankardev went west to the kingdom of the Koch.",
+    "Again Brahmins complained, but the Koch king [[person:naranarayan|Naranarayan]] and his brother Chilarai, the general, protected him. The king had him make a woven cloth showing Krishna's life, the Vrindavani Vastra; a piece of such a cloth is now in the British Museum. He died at Bheladonga in Koch Bihar in 1568. Tradition gives him a life of 119 years. Read [[dynasty:kings-of-kamarupa|the story of the kings of Kamarupa and the Koch]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The namghar, the sattra, the borgeet and Sattriya dance, named a classical dance of India in 2000, are at the heart of Assamese life; tradition says his followers included Garo, Mising and Muslim disciples as well as Brahmins."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own works in Assamese and Brajavali, and the sattras that still keep his teaching."
+  },
+  {
+   "label": "tradition",
+   "text": "His life is known from carit puthis, saints' lives written by later followers, which mix history and miracle."
+  },
+  {
+   "label": "debated",
+   "text": "His very long life span, the exact dates of his journeys, and whether he met Chaitanya at Puri, which some later lives claim."
+  }
+ ],
+ "related": [
+  "naranarayan",
+  "chaitanya"
+ ],
+ "sources": [
+  {
+   "title": "Srimanta Sankardev (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardev",
+   "unverified": true
+  },
+  {
+   "title": "Maheswar Neog, Sankaradeva and His Times: Early History of the Vaisnava Faith and Movement in Assam (1965)",
+   "url": "https://openlibrary.org/search?q=Sankaradeva+and+His+Times+Neog",
+   "unverified": true
+  },
+  {
+   "title": "Vrindavani Vastra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vrindavani_Vastra",
+   "unverified": true
+  }
+ ]
+}

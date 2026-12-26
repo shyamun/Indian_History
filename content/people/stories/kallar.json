@@ -1,0 +1,70 @@
+{
+ "id": "kallar",
+ "name": "Kallar",
+ "names": {
+  "hi": "कल्लर",
+  "kn": "ಕಲ್ಲರ್",
+  "ta": "கல்லர்",
+  "te": "కల్లారుడు",
+  "ml": "കല്ലർ"
+ },
+ "tagline": "Brahmin minister who, al-Biruni tells, took the throne of Kabul from the last Turk Shahi king",
+ "life": "9th century",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "kabul"
+ ],
+ "summary": "Kallar was the minister of [[person:lagaturman|Lagaturman]], the last king of the Turk Shahis of Kabul, and, according to al-Biruni, he took his master's throne and began the line that historians call the Hindu Shahis. Almost everything we know of him comes from one short passage written two centuries later. The date usually given for his rise is about 822, though some historians place it a little later.",
+ "story": [
+  {
+   "heading": "The minister and the treasure",
+   "when": "9th century",
+   "text": [
+    "Writing at Ghazni around 1030, [[person:al-biruni|al-Biruni]] set down what he had heard of the kings of Kabul. The last Turk king, he says, behaved badly, and the people complained. His minister Kallar, a Brahmin, found treasures in the ground, and the wealth made him powerful. He then locked up the king, in the end took the throne himself, and was followed by Brahmin kings.",
+    "The story has the shape of a legend, and al-Biruni says he took it from what people told him. No other source tells it."
+   ]
+  },
+  {
+   "heading": "What is uncertain",
+   "text": [
+    "No inscription of Kallar is known, and nothing is recorded about his reign, its length or its borders. Some scholars have tried to give him a series of bull-and-horseman silver coins carrying the title Spalapati, 'lord of the army'; others think those coins belong to the last Turk kings. Some older writers thought he might be the same man as Lalliya, the powerful Shahi whom the Kashmiri chronicler Kalhana praises; most now treat them as two kings. Within a few decades of his rise, his successors lost Kabul and moved to Hund on the Indus. Read more on the page of [[dynasty:shahis|the Shahis of Kabul and the Indus]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The house he founded guarded the passes between Kabul and the Punjab for about two hundred years, until [[person:mahmud-of-ghazni|Mahmud of Ghazni]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "One passage of al-Biruni, written about two centuries after the events and based on what he was told."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, which coins he struck, and whether he is the Lalliya of Kalhana. The record is very thin."
+  }
+ ],
+ "related": [
+  "lagaturman",
+  "bhima-shahi",
+  "al-biruni"
+ ],
+ "sources": [
+  {
+   "title": "H. M. Elliot and J. Dowson, The History of India as Told by Its Own Historians, vol. II (1869), Note A: The Hindu kings of Kabul",
+   "url": "https://www.jatland.com/home/The_history_of_India_:_as_told_by_its_own_historians._Volume_II/Note_A.%E2%80%94_The_Hindu_kings_of_Kabul"
+  },
+  {
+   "title": "Hindu Shahis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindu_Shahis",
+   "unverified": true
+  },
+  {
+   "title": "Abdur Rehman, The Last Two Dynasties of the Sahis (PhD thesis, Australian National University, 1976)",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/11229/1/Rehman_A_1976.pdf",
+   "unverified": true
+  }
+ ]
+}

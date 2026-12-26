@@ -1,0 +1,80 @@
+{
+ "id": "domingo-paes",
+ "name": "Domingo Paes",
+ "names": {
+  "hi": "डोमिंगो पाएस",
+  "kn": "ಡೊಮಿಂಗೊ ಪೇಸ್",
+  "ta": "டொமிங்கோ பயஸ்",
+  "te": "డొమింగో పేస్",
+  "ml": "ഡൊമിംഗോ പയസ്"
+ },
+ "tagline": "Portuguese visitor from Goa whose account is our fullest picture of Vijayanagara and Krishnadevaraya around 1520",
+ "life": "fl. c. 1520",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "hampi",
+  "goa"
+ ],
+ "summary": "Domingo Paes was a Portuguese who came up from Goa to Vijayanagara around 1520, in the reign of Krishnadevaraya. Almost nothing is known about his life. But his description of the capital, its markets, its festival and its king is one of the most detailed accounts of any Indian city before 1600.",
+ "story": [
+  {
+   "heading": "A visitor from Goa",
+   "when": "c. 1520",
+   "text": [
+    "The Portuguese took Goa in 1510, and from then on the warhorses that [[dynasty:vijayanagara|Vijayanagara]] bought from Arabia and Iran came through their port. Paes seems to have travelled inland with a party of Portuguese traders. He is usually described as a horse dealer, though his own text says little about his business. He names the ports along the coast that were at peace with the king, among them Ankola, Honnavar, Bhatkal and Mangalore."
+   ]
+  },
+  {
+   "heading": "What he saw",
+   "when": "c. 1520",
+   "text": [
+    "He thought the city as large as Rome and very beautiful, with groves, water channels and artificial lakes. Its bazaars, he wrote, were full of rubies, diamonds, pearls, silk and flowers, and it was the best provided city in the world. He describes the nine days of the Mahanavami festival, when nobles brought their tribute and the king watched dancers, wrestlers and parades from a high platform.",
+    "He also watched [[person:krishnadevaraya|Krishnadevaraya]] himself: a man of medium height and fair skin, marked by smallpox, cheerful but given to sudden anger, who rose before dawn, drank sesame oil and wrestled and rode before his bath. These pages are why we can picture the king at all."
+   ]
+  },
+  {
+   "heading": "A lost manuscript",
+   "text": [
+    "His account, with that of Fernão Nuniz, who wrote some fifteen years later under [[person:achyutadevaraya|Achyutadevaraya]], was copied into a volume that ended up in the national library in Paris. The Portuguese scholar David Lopes published it in 1897, and Robert Sewell translated both in 1900 in A Forgotten Empire."
+   ]
+  }
+ ],
+ "legacy": [
+  "Archaeologists working at Hampi still use his description to put names to the ruins, and his picture of the king's day has shaped every life of Krishnadevaraya since."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own account, known from a single copy in Paris. We do not know when he was born or died, or exactly how long he stayed."
+  },
+  {
+   "label": "debated",
+   "text": "How much he saw himself and how much he was told, and the exact year of his visit, usually given as about 1520 to 1522."
+  }
+ ],
+ "related": [
+  "krishnadevaraya",
+  "abdur-razzaq",
+  "afonso-de-albuquerque"
+ ],
+ "sources": [
+  {
+   "title": "Domingo Paes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Domingo_Paes",
+   "unverified": true
+  },
+  {
+   "title": "Robert Sewell, A Forgotten Empire (Vijayanagar) (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/ebooks/3310",
+   "unverified": true
+  },
+  {
+   "title": "Burton Stein, Vijayanagara (The New Cambridge History of India, Cambridge University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=Vijayanagara+New+Cambridge+History+of+India+Stein",
+   "unverified": true
+  }
+ ]
+}

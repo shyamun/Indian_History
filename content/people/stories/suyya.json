@@ -1,0 +1,73 @@
+{
+ "id": "suyya",
+ "name": "Suyya",
+ "names": {
+  "hi": "सुय्य",
+  "kn": "ಸುಯ್ಯ",
+  "ta": "சுய்யர்",
+  "te": "సుయ్యుడు",
+  "ml": "സുയ്യൻ"
+ },
+ "tagline": "Foundling turned engineer who, Kalhana says, tamed the floods of the Jhelum for King Avantivarman of Kashmir",
+ "life": "9th century",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "srinagar"
+ ],
+ "summary": "Suyya is the man who, in Kalhana's chronicle, ended the floods that kept rice scarce in Kashmir in the reign of King Avantivarman (c. 855–883). Found as a baby in an earthen pot, he grew up poor and became a teacher of children. With the king's money he cleared the Vitasta, now the Jhelum, built embankments, moved the meeting point of two rivers and opened swamps to farming. A town he founded, Suyyapura, is identified by scholars with today's Sopore.",
+ "story": [
+  {
+   "heading": "The foundling",
+   "when": "9th century",
+   "text": [
+    "[[person:kalhana|Kalhana]] writes that a woman of the sweeper caste found a baby in a covered earthen pot by the road and had him nursed. The boy, Suyya, grew up to be a tutor of children. In those days, Kalhana says, floods often ruined the harvest, and even in good years a khari of rice cost about 200 dinnaras.",
+    "Suyya used to say that he had the brains to end this misery but not the money. The remark reached King [[person:avantivarman|Avantivarman]], who, to test him, handed him a treasure of coins."
+   ]
+  },
+  {
+   "heading": "Coins in the river",
+   "when": "c. 855–883",
+   "text": [
+    "Suyya threw the coins into the river at two places, one of them Yakshadara, where rocks blocked the Vitasta as it left the valley near Baramulla. Hungry villagers dived and dug for the money, and in doing so cleared the rocks away. The river ran freely again.",
+    "Then, Kalhana says, Suyya built stone embankments, cleaned the riverbed and cut new channels. He moved the meeting point of the Vitasta and the Sindh, and controlled the great lake Mahapadma, today's Wular, with a long embankment. He founded a town named after himself where the river leaves the lake, gave a village to Brahmins, and ordered that the fish and birds of the lake should never be killed. Land that had been swamp was farmed, and the price of rice fell to about 36 dinnaras.",
+    "Read about [[dynasty:kings-of-kashmir|the kings and sultans of Kashmir]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His works are one of the earliest flood-control schemes in South Asia described in such detail, and his name survives, scholars think, in the town of Sopore."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Kalhana's Rajatarangini, written about 1150, some 265 years later, is the only source. The foundling story and the coins in the river are told as he tells them."
+  },
+  {
+   "label": "evidence",
+   "text": "The place-names and the river's course, which Aurel Stein studied on the ground, fit Kalhana's account of the works, so historians take the works themselves as real."
+  }
+ ],
+ "related": [
+  "avantivarman",
+  "kalhana",
+  "lalitaditya-muktapida"
+ ],
+ "sources": [
+  {
+   "title": "Suyya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Suyya",
+   "unverified": true
+  },
+  {
+   "title": "M. A. Stein (translator), Kalhaṇa's Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr (Constable, 1900)",
+   "url": "https://openlibrary.org/search?q=Kalhana%27s+Rajatarangini+Stein",
+   "unverified": true
+  },
+  {
+   "title": "Rajatarangini of Kalhana, Book V (English translation, Jatland Wiki)",
+   "url": "https://static.jatland.com/home/Rajatarangini_of_Kalhana:Kings_of_Kashmira/Book_V"
+  }
+ ]
+}

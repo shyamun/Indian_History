@@ -1,0 +1,78 @@
+{
+ "id": "cankili-ii",
+ "name": "Cankili II",
+ "names": {
+  "hi": "संकिली द्वितीय",
+  "kn": "ಎರಡನೆಯ ಸಂಕಿಲಿ",
+  "ta": "இரண்டாம் சங்கிலி",
+  "te": "రెండో సంకిలి",
+  "ml": "ചങ്കിലി രണ്ടാമൻ"
+ },
+ "tagline": "Last king of Jaffna, who seized power in 1617, was overthrown by the Portuguese in 1619 and executed in Goa",
+ "life": "died 1621",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "jaffna",
+  "goa"
+ ],
+ "summary": "Cankili II, a nephew of King Ethirimanna Cinkam, seized the throne of Jaffna in 1617 by killing his rivals. He looked for help against the Portuguese from the Nayaka of Thanjavur, whose troops came across the Palk Strait. In 1619 a Portuguese army under Filipe de Oliveira defeated him and took him to Goa. There he was tried for treason, baptised and beheaded in 1621, and the kingdom of Jaffna came to an end.",
+ "story": [
+  {
+   "heading": "A violent succession",
+   "when": "1617–1618",
+   "text": [
+    "By the early 17th century the [[dynasty:jaffna-kingdom|kings of Jaffna]] ruled under Portuguese supervision. When King Ethirimanna Cinkam died in 1617, his young son was proclaimed king with the late king's brother, Arasakesari, as regent. Cankili, the dead king's nephew, had Arasakesari and other princes killed and took power himself. His standing with the Portuguese at Colombo was uneasy, and accounts differ on whether they ever recognised him.",
+    "In 1618 a local chief, Migapulle Arachchi, with Portuguese backing, drove him for a time to the island of Kayts. Cankili turned to [[person:raghunatha-nayaka|Raghunatha Nayaka]] of Thanjavur, who sent troops under a commander called Varunakulattan, or Khem Nayak."
+   ]
+  },
+  {
+   "heading": "The end of the kingdom",
+   "when": "1619–1621",
+   "text": [
+    "In 1619 the Thanjavur troops beat off a Portuguese fleet, but a land army of some 5,000 under Filipe de Oliveira then defeated Cankili's forces. Many of his soldiers were put to death, and Cankili was captured and shipped to Goa with members of the royal family.",
+    "In Goa a high court tried him for treason and sentenced him to death. In prison he asked to become a Christian and was baptised as Dom Filipe; his queen was baptised too. He was beheaded in Goa in 1621. Most of the surviving royal family became monks and nuns, which left no heir to claim the throne. The Portuguese ruled Jaffna until the Dutch took it in 1658."
+   ]
+  }
+ ],
+ "legacy": [
+  "As Sankiliyan, the last king, he became a figure of Tamil memory in Jaffna, often merged with his namesake [[person:cankili-i|Cankili I]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Portuguese records, above all the history of Fernão de Queyroz, written by a Jesuit for the side that defeated him."
+  },
+  {
+   "label": "tradition",
+   "text": "The Yalpana Vaipava Malai, written under the Dutch about a century later."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Portuguese ever recognised him as ruler in 1617, and how far he was a usurper or a defender of the kingdom."
+  }
+ ],
+ "related": [
+  "cankili-i",
+  "raghunatha-nayaka",
+  "vimaladharmasuriya-i"
+ ],
+ "sources": [
+  {
+   "title": "Fernão de Queyroz, The Temporal and Spiritual Conquest of Ceylon, translated by S. G. Perera (1930)",
+   "url": "https://openlibrary.org/search?q=Temporal+and+Spiritual+Conquest+of+Ceylon",
+   "unverified": true
+  },
+  {
+   "title": "S. Pathmanathan, The Kingdom of Jaffna (1978)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Jaffna+Pathmanathan",
+   "unverified": true
+  },
+  {
+   "title": "Cankili II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cankili_II",
+   "unverified": true
+  }
+ ]
+}

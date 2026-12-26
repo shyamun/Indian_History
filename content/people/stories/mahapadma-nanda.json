@@ -1,0 +1,89 @@
+{
+ "id": "mahapadma-nanda",
+ "name": "Mahapadma Nanda",
+ "names": {
+  "hi": "महापद्म नंद",
+  "kn": "ಮಹಾಪದ್ಮ ನಂದ",
+  "ta": "மகாபத்ம நந்தன்",
+  "te": "మహాపద్మ నందుడు",
+  "ml": "മഹാപദ്മ നന്ദൻ"
+ },
+ "tagline": "Founder of the Nanda dynasty of Magadha, remembered as a king of humble birth who uprooted the old warrior families",
+ "life": "came to power c. 345 BCE",
+ "regions": [
+  "ganga",
+  "east"
+ ],
+ "places": [
+  "pataliputra"
+ ],
+ "summary": "Mahapadma Nanda founded the Nanda dynasty, the last royal family of Magadha before the Mauryas. Indian and Greek accounts agree that he was of humble birth: the Puranas call him the son of a shudra woman, a Roman writer the son of a barber. He is remembered as the king who destroyed the old warrior houses of north India and made Magadha master of the Ganga plain. No inscription or coin of his own is known.",
+ "story": [
+  {
+   "heading": "Of humble birth",
+   "when": "c. 345 BCE",
+   "text": [
+    "The Puranas, Sanskrit texts with lists of kings, say that Mahapadma was the son of Mahanandin, the last king of [[person:shishunaga|Shishunaga]]'s line, by a shudra woman. Jain tradition calls him the son of a barber and a courtesan. The Roman writer Curtius, drawing on Greek reports from Alexander's time, tells of a barber who became the queen's lover, killed the old king, ruled as guardian of the princes and then had them killed; his son, Curtius says, was the king on the Ganga in 326 BCE. Buddhist texts from Sri Lanka call the first Nanda Ugrasena and say that nine brothers ruled in turn. The stories differ, but all say that the Nandas were not born to rule."
+   ]
+  },
+  {
+   "heading": "Destroyer of the kshatriyas",
+   "when": "c. 345–330 BCE",
+   "text": [
+    "The Puranas call him the destroyer of all kshatriyas, a second Parashurama and sole king of the earth. They list royal houses he swept away, among them the Ikshvakus, Panchalas, Kurus, Kalingas and Ashmakas, and say that after him kings would be of shudra birth. The list is a later summary, but it fits what other sources show: by Alexander's time one kingdom held the Ganga plain. Read [[event:mahajanapadas|about the sixteen states]].",
+    "The inscription of [[person:kharavela|Kharavela]] in Odisha, written two or three centuries later, remembers a Nanda king who dug a canal in Kalinga and carried off a Jina image from there, so Nanda power probably reached Kalinga. It does not say which Nanda."
+   ]
+  },
+  {
+   "heading": "Father of nine kings",
+   "when": "to c. 322 BCE",
+   "text": [
+    "The Puranas give him a reign of 88 years, which cannot be right, and say that his eight sons ruled after him for twelve years, nine Nandas in all. Buddhist tradition calls the last of them [[person:dhana-nanda|Dhana Nanda]]. The treasury and the huge army that Greek writers heard of in 326 BCE, and that Chandragupta Maurya took over around 322 BCE, were probably built up largely in Mahapadma's time. See [[dynasty:magadha-kings|the first kings of Magadha]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned Magadha into the first empire of the Ganga plain, with a treasury and a standing army that the Mauryas inherited. In the Puranas his rise marks the point after which kings were no longer of the old warrior class."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Puranic king lists and Jain and Buddhist stories, all written down long after him, which disagree on names, numbers and reigns."
+  },
+  {
+   "label": "evidence",
+   "text": "Greek and Roman accounts from Alexander's time onward describe the Nanda kingdom and its founder's origins, and Kharavela's inscription mentions a Nanda king in Kalinga. No record of his own survives."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, the length of his reign, and whether the Ugrasena of the Buddhist texts is the same man."
+  }
+ ],
+ "related": [
+  "dhana-nanda",
+  "shishunaga",
+  "chandragupta-maurya"
+ ],
+ "sources": [
+  {
+   "title": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson Longman, 2008)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Ancient+and+Early+Medieval+India+Upinder+Singh",
+   "unverified": true
+  },
+  {
+   "title": "H. C. Raychaudhuri, Political History of Ancient India (University of Calcutta, 1923; later editions)",
+   "url": "https://openlibrary.org/search?q=Political+History+of+Ancient+India+Raychaudhuri",
+   "unverified": true
+  },
+  {
+   "title": "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (Oxford University Press, 1913)",
+   "url": "https://openlibrary.org/search?q=The+Purana+Text+of+the+Dynasties+of+the+Kali+Age",
+   "unverified": true
+  },
+  {
+   "title": "Mahapadma Nanda (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahapadma_Nanda",
+   "unverified": true
+  }
+ ]
+}

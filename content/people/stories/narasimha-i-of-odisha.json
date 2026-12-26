@@ -1,0 +1,78 @@
+{
+ "id": "narasimha-i-of-odisha",
+ "name": "Narasimha I of Odisha",
+ "names": {
+  "hi": "ओडिशा के नरसिंह प्रथम",
+  "kn": "ಒಡಿಶಾದ ನರಸಿಂಹ I",
+  "ta": "ஒடிசாவின் முதலாம் நரசிம்மன்",
+  "te": "ఒడిశా మొదటి నరసింహుడు",
+  "ml": "ഒഡീഷയിലെ ഒന്നാം നരസിംഹൻ"
+ },
+ "tagline": "Ganga king of Odisha who beat the Turkish governors of Bengal and built the Sun temple at Konark",
+ "life": "1238–1264",
+ "regions": [
+  "east",
+  "deccan"
+ ],
+ "places": [
+  "konark",
+  "puri",
+  "cuttack"
+ ],
+ "summary": "Narasimha I, or Narasimhadeva, son of Anangabhima III, ruled Odisha from 1238 to 1264. He did not wait for the Turkish governors of Bengal to attack him: he struck first, beat their army and for a time besieged their capital. In his reign the Sun temple at Konark was built as a giant stone chariot, now a World Heritage site.",
+ "story": [
+  {
+   "heading": "War with Bengal",
+   "when": "1243–1255",
+   "text": [
+    "The Delhi Sultanate's governors in Bengal had raided Odisha for a generation. In 1243–44 the governor Tughan Khan marched south and met Narasimha's army at Katasin, on the border. [[person:minhaj-us-siraj|Minhaj-us-Siraj]], the Persian historian, was with Tughan Khan's army and describes what happened: the Odia army fell on the Turks while they rested, and they fled. The next year Narasimha's forces went north into Bengal and laid siege to its capital, Lakhnauti, until an army sent from Delhi came to help. Later governors fought him again in the 1250s, with mixed results, but Odisha stayed free of Delhi for another three centuries."
+   ]
+  },
+  {
+   "heading": "The chariot of the sun",
+   "when": "c. 1250",
+   "text": [
+    "On the coast at Konark, Narasimha built a temple to Surya, the sun god, shaped as his chariot: twenty-four carved stone wheels, each about three metres across, and a team of horses pulling it towards the sea. It is thought that he built it to celebrate his victories, though no inscription of his says so. Later copper plates of his family and the Puri temple chronicle give the temple to him, and UNESCO dates it to his reign.",
+    "Tradition names the master builder as Bisu Moharana and says that 1,200 craftsmen worked on it for twelve years. Its great tower fell long ago; why, nobody knows for certain. European sailors called what was left the Black Pagoda and used it as a landmark. In 1903 the British filled the surviving hall with sand and sealed it, to stop it falling too. In 1984 it became a World Heritage site."
+   ]
+  }
+ ],
+ "legacy": [
+  "Konark is one of the best known buildings in India, and its wheel has become a symbol of Odisha. See [[dynasty:eastern-gangas|the Gangas and Gajapatis of Odisha]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Minhaj-us-Siraj's Tabaqat-i Nasiri, written by an eyewitness of the war of 1244, later copper-plate grants of the Ganga kings, and the temple itself."
+  },
+  {
+   "label": "tradition",
+   "text": "The names of the builders, the twelve years of work and many stories about the temple come from the Madala Panji and local legend."
+  },
+  {
+   "label": "debated",
+   "text": "Why the Konark tower fell: whether it was never finished, collapsed on weak ground, or was damaged by men."
+  }
+ ],
+ "related": [
+  "anangabhima-iii",
+  "minhaj-us-siraj",
+  "kapilendra"
+ ],
+ "sources": [
+  {
+   "title": "Sun Temple, Konârak (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/246/"
+  },
+  {
+   "title": "Konark Sun Temple (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+   "unverified": true
+  },
+  {
+   "title": "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)",
+   "url": "https://openlibrary.org/search?q=The+Delhi+Sultanate+A+Political+and+Military+History+Jackson",
+   "unverified": true
+  }
+ ]
+}

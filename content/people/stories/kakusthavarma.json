@@ -1,0 +1,72 @@
+{
+ "id": "kakusthavarma",
+ "name": "Kakusthavarma",
+ "names": {
+  "hi": "काकुत्स्थवर्मा",
+  "kn": "ಕಾಕುತ್ಸ್ಥವರ್ಮ",
+  "ta": "காகுஸ்தவர்மன்",
+  "te": "కాకుస్థవర్మ",
+  "ml": "കാകുസ്ഥവർമൻ"
+ },
+ "tagline": "Kadamba king of Banavasi who, his family's inscription says, gave his daughters in marriage to the Guptas and other kings",
+ "life": "ruled c. 405–430",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "banavasi"
+ ],
+ "summary": "Kakusthavarma was the most powerful of the early Kadamba kings of Banavasi, a great-grandson of the founder [[person:mayurasharma|Mayurasharma]]. The Talagunda inscription, set up under his son, calls him the sun of his family and says he married his daughters to the Guptas and other kings. One of them very probably became a Vakataka queen. His own copper plate from Halasi is among the oldest Kadamba grants we have.",
+ "story": [
+  {
+   "heading": "Prince and king",
+   "when": "c. 405–430",
+   "text": [
+    "The Talagunda inscription traces the line from Mayurasharma through his son and grandson to Kakusthavarma, who followed his elder brother Raghu on the throne. While he was still crown prince he issued a copper-plate grant at Halasi, near Belagavi, giving a field to his general Shrutakirti. It is dated in the eightieth year of an era that historians have not been able to identify for certain, which is one reason his dates vary from book to book.",
+    "The same inscription says that he had a large tank made at the Shiva temple of Talagunda, where the pillar still stands."
+   ]
+  },
+  {
+   "heading": "Marriages with the great houses",
+   "text": [
+    "The inscription's proudest line is that he gave his daughters to the Gupta and other kings. It names no husbands. A record of the [[dynasty:vakatakas|Vakatakas]] says that their king Narendrasena married Ajjhitabhattarika, daughter of the lord of Kuntala, and most historians take that lord to be Kakusthavarma. Which Gupta prince married a Kadamba princess is not known. These marriages tied a hill kingdom of the western Deccan to the two great houses of the north and the centre, the [[dynasty:guptas|Guptas]] and the Vakatakas.",
+    "A lost work credited to [[person:kalidasa|Kalidasa]], known only from quotations, tells of a poet sent by a king Vikramaditya as envoy to the lord of Kuntala. Some historians have connected it with the Gupta–Kadamba ties, but that is a guess."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Kadambas were at their strongest in his time. Soon after, the kingdom was shared between branches of the family, and after about 540 it came under the Chalukyas."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Talagunda pillar inscription of his son Shantivarma, his own Halasi copper plate, and a Vakataka copper plate that names a princess of Kuntala."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, whether the Vakataka queen was his daughter, and whether the Halmidi inscription, the oldest long text in Kannada, which names a Kadamba lord Kakustha, belongs to his reign."
+  }
+ ],
+ "related": [
+  "mayurasharma",
+  "prabhavatigupta",
+  "kalidasa"
+ ],
+ "sources": [
+  {
+   "title": "George M. Moraes, The Kadamba Kula: A History of Ancient and Mediaeval Karnataka (B. X. Furtado, 1931)",
+   "url": "https://openlibrary.org/search?q=The+Kadamba+Kula+Moraes",
+   "unverified": true
+  },
+  {
+   "title": "Kadamba dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Kadamba-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Kakusthavarma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kakusthavarma",
+   "unverified": true
+  }
+ ]
+}

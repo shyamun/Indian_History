@@ -1,0 +1,86 @@
+{
+ "id": "balaji-baji-rao",
+ "name": "Balaji Baji Rao",
+ "names": {
+  "hi": "बालाजी बाजीराव",
+  "kn": "ಬಾಳಾಜಿ ಬಾಜಿರಾವ್",
+  "ta": "பாலாஜி பாஜிராவ்",
+  "te": "బాలాజీ బాజీరావు",
+  "ml": "ബാലാജി ബാജിറാവു"
+ },
+ "tagline": "Peshwa of the Marathas, known as Nanasaheb, under whom Maratha power reached the Indus, before the disaster of Panipat",
+ "life": "1720–1761",
+ "regions": [
+  "deccan",
+  "west",
+  "central",
+  "ganga",
+  "northwest"
+ ],
+ "places": [
+  "pune",
+  "panipat"
+ ],
+ "summary": "Balaji Baji Rao, known as Nanasaheb, became Peshwa in 1740 at about nineteen, after his father Baji Rao I. When the Maratha king Shahu died in 1749, real power passed from Satara to the Peshwa's government in Pune. Under him Maratha armies collected tribute from Bengal to the Tamil country, and in 1758 they reached Attock on the Indus. In 1761 the army he sent north was destroyed at Panipat, and he died a few months later.",
+ "story": [
+  {
+   "heading": "The Peshwa's son",
+   "when": "1720–1749",
+   "text": [
+    "He was born in 1720, the eldest son of the Peshwa [[person:baji-rao-i|Baji Rao I]]. When his father died in April 1740, the Maratha king Shahu gave him the office, which had by then become hereditary in the family. He is often called Nanasaheb Peshwa; he should not be confused with Nana Sahib of 1857, the adopted son of the last Peshwa.",
+    "In his first years the great Maratha chiefs, each with his own army, pushed into Malwa, Rajputana and the north. Raghuji Bhonsle of Nagpur raided Bengal for about a decade, until its nawab agreed in 1751 to give up revenue from Odisha and pay tribute; Bengal remembered these years in a lullaby about the raiders."
+   ]
+  },
+  {
+   "heading": "Power moves to Pune",
+   "when": "1749–1758",
+   "text": [
+    "Shahu died in 1749 without a son. The young Ramaraja was made king, and the Peshwa took charge of the state. Tarabai, who had first presented Ramaraja as her grandson, turned against the Peshwa and confined the king in Satara fort, but she could not undo the change. From now on the kings at Satara were figures of ceremony, and Pune, which the Peshwa enlarged and where he built the temple on Parvati hill, was the real capital.",
+    "In 1752 the Marathas agreed to protect the Mughal emperor against his enemies in return for a share of revenue. Maratha armies took tribute in Karnataka and from Mysore, and fought the Nizam of Hyderabad, whom his cousin [[person:sadashivrao-bhau|Sadashivrao Bhau]] beat at Udgir in 1760. In 1757–58 his brother Raghunathrao drove the Afghans' allies out of Delhi and Lahore and reached Attock and Peshawar."
+   ]
+  },
+  {
+   "heading": "Panipat",
+   "when": "1760–1761",
+   "text": [
+    "The advance to the Indus brought the Marathas against [[person:ahmad-shah-durrani|Ahmad Shah Durrani]], the Afghan king, who came back to India in 1759. The Peshwa sent a great army north under Sadashivrao Bhau, with his own son [[person:vishwasrao|Vishwasrao]] as nominal commander. On 14 January 1761 it was destroyed at Panipat; Bhau and Vishwasrao were killed with tens of thousands of others. Read [[event:third-battle-of-panipat|the story of the battle]].",
+    "The Peshwa was marching north with more troops when the news reached him. A well-known story says it came in code: two pearls dissolved, gold coins lost and silver and copper beyond counting; the words may be a later retelling. He returned to Pune and died on 23 June 1761. His young son Madhavrao became Peshwa."
+   ]
+  }
+ ],
+ "legacy": [
+  "His twenty years were the widest reach of Maratha power, and they ended in its worst defeat. Historians still argue whether he and his advisers overstretched the state, or were simply beaten by a stronger army far from home."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Peshwa daftar, the government records kept in Pune, letters of the Peshwa and his commanders, and Mughal, Afghan and English accounts."
+  },
+  {
+   "label": "tradition",
+   "text": "The coded message about pearls and coins, and other stories of his last months, come from later retellings."
+  }
+ ],
+ "related": [
+  "baji-rao-i",
+  "sadashivrao-bhau",
+  "vishwasrao"
+ ],
+ "sources": [
+  {
+   "title": "Balaji Baji Rao (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Balaji_Baji_Rao",
+   "unverified": true
+  },
+  {
+   "title": "G. S. Sardesai, New History of the Marathas, vol. 2 (1948), Internet Archive",
+   "url": "https://archive.org/download/in.ernet.dli.2015.32142/2015.32142.New-History-Of-The-Marathas-Vol2_text.pdf",
+   "unverified": true
+  },
+  {
+   "title": "Stewart Gordon, The Marathas 1600–1818 (Cambridge University Press, 1993)",
+   "url": "https://openlibrary.org/search?q=The+Marathas+1600-1818+Gordon",
+   "unverified": true
+  }
+ ]
+}

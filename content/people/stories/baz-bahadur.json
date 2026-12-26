@@ -1,0 +1,84 @@
+{
+ "id": "baz-bahadur",
+ "name": "Baz Bahadur",
+ "names": {
+  "hi": "बाज़ बहादुर",
+  "kn": "ಬಾಜ್ ಬಹಾದುರ್",
+  "ta": "பாஸ் பகதூர்",
+  "te": "బాజ్ బహదూర్",
+  "ml": "ബാസ് ബഹാദൂർ"
+ },
+ "tagline": "Last independent sultan of Malwa, a celebrated singer, remembered in legend for his love of Rupmati",
+ "life": "ruled Malwa 1555–1562",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "dhar",
+  "ujjain"
+ ],
+ "summary": "Baz Bahadur, born Malik Bayazid, was the son of Shujaat Khan, who governed Malwa for the Sur sultans. After his father's death he made himself sultan in 1555. He lost a war against Rani Durgavati of Garha and in 1561 lost Malwa to Akbar's army; after years as a fugitive he joined Akbar's service. Abul Fazl counted him among the finest singers of the age, and the story of his love for the singer Rupmati is still told at Mandu.",
+ "story": [
+  {
+   "heading": "Sultan of Malwa",
+   "when": "1554–1560",
+   "text": [
+    "His father, Shujaat Khan, an Afghan noble, governed Malwa under [[person:sher-shah-suri|Sher Shah Sur]] and his son. When Shujaat Khan died in 1554, Bayazid killed his brother Daulat Khan to take Ujjain, drove another brother out of Raisen, and took the title Baz Bahadur. He ruled from Mandu and Sarangpur as the last of [[dynasty:sultans-of-the-regions|the sultans of Malwa]].",
+    "Chasing his brother into the Gond country, he attacked Garha, and his army was routed by [[person:rani-durgavati|Rani Durgavati]], who was ruling there for her young son."
+   ]
+  },
+  {
+   "heading": "The Mughals at the gate",
+   "when": "1561–1562",
+   "text": [
+    "In 1561 [[person:akbar|Akbar]] sent Adham Khan and Pir Muhammad Khan into Malwa. Near Sarangpur Baz Bahadur's officers deserted, and he fled towards Khandesh. The Mughals took his treasure, his elephants and the women of his household. Rupmati, the story says, took poison rather than fall into Adham Khan's hands. Adham Khan kept most of the spoils for himself, and Akbar recalled him.",
+    "Pir Muhammad chased Baz Bahadur south but drowned crossing the Narmada. With help from Khandesh and Berar, Baz Bahadur won Malwa back in 1562, only to lose it the same year to Akbar's general Abdullah Khan."
+   ]
+  },
+  {
+   "heading": "A singer at Akbar's court",
+   "when": "1562–1570s",
+   "text": [
+    "For years he moved from refuge to refuge. Around 1570–71 he came to Akbar's court; the historian Badauni says he was held prisoner for a time, but he was later made a commander of two thousand. He had learned music from the Afghan ruler Adali, and Abul Fazl, listing the musicians of Akbar's court, called him a singer without rival.",
+    "The love story was first written down in a Persian poem by Ahmad-ul-Umri in 1599. In his version Rupmati was a Brahmin's daughter from Sarangpur; in a folk version she was a girl from the Narmada who would marry him only if the river flowed through Mandu. Buildings at Mandu now carry both their names, and tradition says that he was buried beside her at Sarangpur."
+   ]
+  }
+ ],
+ "legacy": [
+  "His fall in 1561 ended the last independent kingdom of Malwa before Mughal rule, and his story with Rupmati became one of the best-known love legends of central India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Mughal histories, above all Abul Fazl's Akbarnama and Ain-i Akbari and Badauni's history, which describe his wars, his surrender and his music."
+  },
+  {
+   "label": "tradition",
+   "text": "The love story of Baz Bahadur and Rupmati, first told in Ahmad-ul-Umri's poem of 1599 and in later songs; the poems in her name and the details of her origin cannot be checked."
+  }
+ ],
+ "related": [
+  "akbar",
+  "rani-durgavati",
+  "sher-shah-suri"
+ ],
+ "sources": [
+  {
+   "title": "Lady of the lotus (The Friday Times, 30 March 2018)",
+   "url": "https://thefridaytimes.com/30-Mar-2018/lady-of-the-lotus"
+  },
+  {
+   "title": "Baz Bahadur, last sultan of Malwa (Notes on Indian History)",
+   "url": "https://notesonindianhistory.com/2019/07/baz-bahadur-last-sultan-of-malwa.html"
+  },
+  {
+   "title": "Mughal conquest of Malwa (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Mughal_conquest_of_Malwa"
+  },
+  {
+   "title": "L. M. Crump (translator), The Lady of the Lotus: Rupmati, Queen of Mandu (Oxford University Press, 1926)",
+   "url": "https://openlibrary.org/search?q=The+Lady+of+the+Lotus+Rupmati",
+   "unverified": true
+  }
+ ]
+}

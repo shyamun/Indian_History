@@ -1,0 +1,82 @@
+{
+ "id": "dhruva-rashtrakuta",
+ "name": "Dhruva Rashtrakuta",
+ "names": {
+  "hi": "ध्रुव राष्ट्रकूट",
+  "kn": "ಧ್ರುವ ರಾಷ್ಟ್ರಕೂಟ",
+  "ta": "துருவ ராஷ்டிரகூடன்",
+  "te": "ధ్రువ రాష్ట్రకూటుడు",
+  "ml": "ധ്രുവ രാഷ്ട്രകൂടൻ"
+ },
+ "tagline": "Rashtrakuta king who took the throne from his brother and was the first Deccan ruler to lead an army to the Ganga plain",
+ "life": "ruled c. 780–793",
+ "regions": [
+  "deccan",
+  "ganga"
+ ],
+ "places": [
+  "ellora",
+  "kanchipuram"
+ ],
+ "summary": "Dhruva, also called Dharavarsha, was a younger son of [[person:krishna-i|Krishna I]] who took the Rashtrakuta throne from his elder brother Govinda II around 780. In a short reign he made the Gangas, the Pallavas of Kanchi and the Eastern Chalukyas of Vengi submit. Then he marched north and defeated both the Pratihara and the Pala kings between the Ganga and the Yamuna. He did not stay, but his raid drew the Rashtrakutas into the long contest for Kannauj.",
+ "story": [
+  {
+   "heading": "Brother against brother",
+   "when": "c. 774–780",
+   "text": [
+    "When Krishna I died around 774, his elder son Govinda II became king. Later records, written for Dhruva's descendants, say that Govinda gave himself up to pleasure and left the government to others, and that Dhruva took the throne to save the kingdom. Govinda had allies among the neighbouring kings, but Dhruva beat them all.",
+    "He then turned on those who had backed his brother. Records say he defeated the Ganga king Shivamara II, imprisoned him and set his own son Stambha over the Ganga country. The Pallava king of Kanchi bought peace with elephants, and the Eastern Chalukya king of Vengi gave Dhruva his daughter in marriage."
+   ]
+  },
+  {
+   "heading": "To the Ganga",
+   "when": "c. 786",
+   "text": [
+    "Around 786 he crossed the Vindhyas. The Pratihara king [[person:vatsaraja|Vatsaraja]] had just beaten the Pala king [[person:dharmapala|Dharmapala]] in the Ganga–Yamuna doab. Dhruva defeated Vatsaraja, who fled into the desert, and then beat Dharmapala too. His records say he took from Vatsaraja two royal white umbrellas that the Pratihara had won from the king of Gauda, as the Palas' Bengal was called. Rashtrakuta banners later carried the emblems of the Ganga and the Yamuna.",
+    "Then he went home with his spoils. In the gap he left, Dharmapala put his own man on the throne of Kannauj. Read [[event:rise-of-the-rashtrakutas|how the Rashtrakutas rose]]."
+   ]
+  },
+  {
+   "heading": "Choosing an heir",
+   "when": "c. 793",
+   "text": [
+    "Dhruva passed over his eldest son, Stambha, and chose a younger one, [[person:govinda-iii|Govinda III]], as heir. Records of Govinda's time say that Dhruva wanted to crown him while still alive; whether he actually stepped down before his death around 793 is debated. Soon after, Stambha rose against his brother and was beaten."
+   ]
+  }
+ ],
+ "legacy": [
+  "He showed that an army from the Deccan could reach the Ganga, something his son Govinda III and, more than a century later, Indra III did again."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Copper-plate grants of his own reign and of his successors, especially the Sanjan plates of Amoghavarsha I (871), and the records of the Palas and Pratiharas."
+  },
+  {
+   "label": "debated",
+   "text": "The exact years of his reign and of the northern campaign, whether he gave up the throne before he died, and how far the boasts of his family's records can be trusted."
+  }
+ ],
+ "related": [
+  "krishna-i",
+  "govinda-iii",
+  "vatsaraja"
+ ],
+ "sources": [
+  {
+   "title": "A. S. Altekar, The Rāshṭrakūṭas and Their Times (Oriental Book Agency, 1934)",
+   "url": "https://openlibrary.org/search?q=The+Rashtrakutas+and+Their+Times+Altekar",
+   "unverified": true
+  },
+  {
+   "title": "Rashtrakuta dynasty (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Rashtrakuta-dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Dhruva Dharavarsha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dhruva_Dharavarsha",
+   "unverified": true
+  }
+ ]
+}

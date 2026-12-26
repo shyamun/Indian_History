@@ -1,0 +1,73 @@
+{
+ "id": "pulakeshin-i",
+ "name": "Pulakeshin I",
+ "names": {
+  "hi": "पुलकेशिन प्रथम",
+  "kn": "ಪುಲಕೇಶಿ I",
+  "ta": "முதலாம் புலிகேசி",
+  "te": "మొదటి పులకేశి",
+  "ml": "ഒന്നാം പുലികേശി"
+ },
+ "tagline": "First great king of the Chalukyas of Badami, who made the hill of Vatapi his fortress in 543",
+ "life": "ruled c. 543–566",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "badami",
+  "aihole"
+ ],
+ "summary": "Pulakeshin I turned the Chalukyas of northern Karnataka from local chiefs into kings. An inscription carved on the cliff at Badami in 543 says that he made the hill of Vatapi a stronghold and performed the horse sacrifice, the rite of a sovereign king. His sons Kirtivarman I and Mangalesha, and his grandson Pulakeshin II, built a Deccan empire on what he began.",
+ "story": [
+  {
+   "heading": "The cliff at Badami",
+   "when": "543",
+   "text": [
+    "Almost all we know of him comes from one short record. It is carved high on the northern face of a sandstone cliff at Badami and dated in the [[event:shaka-era|Shaka era]], year 465, that is 543 CE. It names the Chalukya king Vallabheshvara, says that he performed the horse sacrifice by the Vedic rules, and calls him Hiranyagarbha, after another costly royal rite. It also says he made the hill of Vatapi a stronghold that could not be approached from above or below.",
+    "The horse sacrifice was an old way of declaring independent kingship. Historians think the family may earlier have served the Kadambas of Banavasi. The record's editor, R. S. Panchamukhi, noted that it is the earliest certain use of the Shaka era in an inscription, the era still used in India's national calendar."
+   ]
+  },
+  {
+   "heading": "Remembered by his grandson",
+   "when": "c. 566–634",
+   "text": [
+    "About ninety years later the court poet [[person:ravikirti|Ravikirti]] opened his family history in the [[event:aihole-inscription|Aihole inscription]] with Pulakeshin's forebears Jayasimha and Ranaraga, and then Pulakeshin I, who made Vatapi his capital and performed the horse sacrifice. His reign is usually said to have ended around 566, but the date is uncertain.",
+    "His son Kirtivarman I followed him and fought the Kadambas and other neighbours; then came another son, [[person:mangalesha|Mangalesha]]. Mangalesha's quarrel with his nephew over the throne ended around 610 with [[person:pulakeshin-ii|Pulakeshin II]] as king."
+   ]
+  }
+ ],
+ "legacy": [
+  "Badami, the fort he made, stayed the Chalukya capital for two centuries, and the cave temples and stone temples of Badami, Aihole and Pattadakal were made under his descendants."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Badami cliff inscription of 543, published in Epigraphia Indica in the 1940s, and the Aihole inscription of 634–35. The record of his own reign is very thin."
+  },
+  {
+   "label": "debated",
+   "text": "When his reign ended, and what the family's position was before him."
+  }
+ ],
+ "related": [
+  "mangalesha",
+  "pulakeshin-ii",
+  "ravikirti"
+ ],
+ "sources": [
+  {
+   "title": "R. S. Panchamukhi, Badami inscription of Chalikya Vallabhesvara, Saka 465 (Epigraphia Indica 27, via The Indian Analyst)",
+   "url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol27_1947-1948/panchamukhi2.html"
+  },
+  {
+   "title": "Durga Prasad Dikshit, Political History of the Chālukyas of Badami (Abhinav, 1980)",
+   "url": "https://openlibrary.org/search?q=Political+History+of+the+Chalukyas+of+Badami+Dikshit",
+   "unverified": true
+  },
+  {
+   "title": "Pulakeshin I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pulakeshin_I",
+   "unverified": true
+  }
+ ]
+}

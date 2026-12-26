@@ -1,0 +1,83 @@
+{
+ "id": "kulasekhara-varman",
+ "name": "Kulasekhara Varman",
+ "names": {
+  "hi": "कुलशेखर वर्मन",
+  "kn": "ಕುಲಶೇಖರ ವರ್ಮ",
+  "ta": "குலசேகர வர்மன்",
+  "te": "కులశేఖర వర్మ",
+  "ml": "കുലശേഖര വർമൻ"
+ },
+ "tagline": "Chera king of Mahodayapuram remembered as the poet-saint Kulasekhara Alvar and as a playwright in Sanskrit",
+ "life": "9th century",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "muziris"
+ ],
+ "summary": "Kulasekhara was a Chera king of Kerala in the 9th century, ruling from Mahodayapuram near today's Kodungallur. Vaishnava tradition remembers him as Kulasekhara Alvar, one of the twelve Tamil poet-saints of Vishnu, who gave up his throne to live as a devotee. A king of the same name wrote Sanskrit plays that are still part of Kerala's temple theatre. Which of the known Chera kings he was is not settled.",
+ "story": [
+  {
+   "heading": "The poet-saint",
+   "when": "9th century",
+   "text": [
+    "Two works of devotion are credited to Kulasekhara. The Perumal Tirumozhi, in Tamil, became part of the Nalayira Divya Prabandham, the great collection of the Alvars' hymns; the Mukundamala is a short Sanskrit poem to Vishnu. In his Tamil verses he speaks as Rama's father Dasaratha, as Krishna's mother Devaki and as a cowherd girl in love with Krishna. He is counted among the [[dynasty:bhakti-saints|bhakti saints]] with poets such as [[person:andal|Andal]].",
+    "Lives of the saint written in the 12th to 14th centuries tell more. They say he was born at Vanchi in the west country, became king when his father gave up the throne, and once proved the innocence of devotees accused by a jealous minister by putting his hand into a pot of snakes. In the end, they say, he left his kingdom, went to the temple at Srirangam, gave his daughter in marriage to the god there, and died at Brahmadesam at the age of 67. These are stories of faith, not records of his reign."
+   ]
+  },
+  {
+   "heading": "The king who wrote plays",
+   "when": "9th century",
+   "text": [
+    "A Chera king who called himself Kulasekhara Varma, lord of Mahodayapuram, wrote the Sanskrit plays Tapatisamvarana and Subhadradhananjaya. An inscription of 954/55 at Chembra records a performance of the first. Tradition links him and his courtier Tolan with Kudiyattam, the old Sanskrit theatre of Kerala's temples. Many scholars think the playwright and the saint were one man."
+   ]
+  },
+  {
+   "heading": "Which king?",
+   "when": "",
+   "text": [
+    "The app's list of the [[dynasty:cheras-and-zamorins|Perumals]] places Kulasekhara Varman at the head of the line, early in the 9th century, as older histories did. Many scholars today identify the poet-king with [[person:sthanu-ravi|Sthanu Ravi Kulasekhara]] (c. 844–870), the first Perumal known from dated records. Kulasekhara was a title used by several kings of the line, which makes the question hard to close."
+   ]
+  }
+ ],
+ "legacy": [
+  "His Tamil hymns are still sung in Vishnu temples across the south, and the plays credited to him are still staged in Kudiyattam."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His poems themselves, the plays signed by Kulasekhara of Mahodayapuram, and a few inscriptions, such as the record of a performance at Chembra in 954/55 and a Srirangam inscription of 1088 that mentions daily recitation of one of his hymns."
+  },
+  {
+   "label": "tradition",
+   "text": "His birth at Vanchi, the pot of snakes, his journey to Srirangam and his death at Brahmadesam come from Vaishnava lives written centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "When he ruled, whether he was the same man as Sthanu Ravi, and whether the saint and the playwright were one person."
+  }
+ ],
+ "related": [
+  "sthanu-ravi",
+  "andal",
+  "ramanuja"
+ ],
+ "sources": [
+  {
+   "title": "Kulasekhara Alvar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kulasekhara_Alvar",
+   "unverified": true
+  },
+  {
+   "title": "M. G. S. Narayanan, Perumals of Kerala (CosmoBooks, 2013)",
+   "url": "https://openlibrary.org/search?q=Perumals+of+Kerala+Narayanan",
+   "unverified": true
+  },
+  {
+   "title": "A. Sreedhara Menon, A Survey of Kerala History (Sahitya Pravarthaka, 1967)",
+   "url": "https://openlibrary.org/search?q=A+Survey+of+Kerala+History+Sreedhara+Menon",
+   "unverified": true
+  }
+ ]
+}

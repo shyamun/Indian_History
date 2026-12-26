@@ -1,0 +1,85 @@
+{
+ "id": "bahadur-shah-of-gujarat",
+ "name": "Bahadur Shah of Gujarat",
+ "names": {
+  "hi": "गुजरात के बहादुर शाह",
+  "kn": "ಗುಜರಾತಿನ ಬಹಾದುರ್ ಶಾ",
+  "ta": "குஜராத்தின் பகதூர் ஷா",
+  "te": "గుజరాత్ బహదూర్ షా",
+  "ml": "ഗുജറാത്തിലെ ബഹാദൂർ ഷാ"
+ },
+ "tagline": "Sultan of Gujarat, 1526–1537, who conquered Malwa and took Chittor, lost his kingdom to Humayun and won it back, and died in a struggle with the Portuguese off Diu",
+ "life": "died 1537",
+ "regions": [
+  "west",
+  "central"
+ ],
+ "places": [
+  "ahmedabad",
+  "chittorgarh"
+ ],
+ "summary": "Bahadur Shah came to the throne of Gujarat in 1526, the year Babur won at Panipat, and for a few years was the strongest ruler in western India. He conquered the sultanate of Malwa and in 1535 took the great fort of Chittor. That same year the Mughal emperor Humayun drove him out of Gujarat, and to get help he let the Portuguese build forts at Bassein and Diu. He won his kingdom back, but in February 1537 he was killed in the sea off Diu during a meeting with the Portuguese governor.",
+ "story": [
+  {
+   "heading": "Exile and return",
+   "when": "before 1526–1526",
+   "text": [
+    "He was a son of Sultan Muzaffar Shah II of Gujarat and a grandson of [[person:mahmud-begada|Mahmud Begada]]. As a prince he quarrelled with his father and brothers and left Gujarat, and spent some time in north India, where he is said to have been at the court of [[person:ibrahim-lodi|Ibrahim Lodi]]. After his father's death in 1526, two brothers reigned briefly in turn; Bahadur came home, won over the nobles and took the throne."
+   ]
+  },
+  {
+   "heading": "Malwa and Chittor",
+   "when": "1526–1535",
+   "text": [
+    "He built up a strong army with a large park of cannon, run by gunners from the Ottoman lands. In 1531 he took Mandu and ended the Khalji sultanate of Malwa, and the next year he took the fort of Raisen. He then turned on Mewar, weakened since Rana Sanga's defeat by Babur in 1527. In 1535, after a siege in which his guns broke the walls, he took Chittor. Mewar tradition remembers a jauhar by the women of the fort; it is usually linked with the queen mother, Rani Karnavati."
+   ]
+  },
+  {
+   "heading": "Humayun and the Portuguese",
+   "when": "1535–1537",
+   "text": [
+    "Bahadur had given refuge to Mughal princes who had rebelled against [[person:humayun|Humayun]], and Humayun now marched against him. At Mandsaur in 1535 the Mughals cut off his camp, and Bahadur fled, losing Mandu and then Champaner, his treasury fort. He escaped to the island of Diu. To win Portuguese help he had already given them Bassein (Vasai) in 1534; now he let them build a fortress at Diu.",
+    "When Humayun had to leave Gujarat in 1536, Bahadur's nobles won the province back. But he now wanted the Portuguese out of Diu. In February 1537 he went aboard the ship of the governor, Nuno da Cunha, and on his way back a fight broke out; he fell or jumped into the sea and was killed. The Portuguese kept Diu until 1961. Read more about [[dynasty:sultans-of-the-regions|the sultans of Gujarat]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "His wars opened Malwa and Mewar to the Mughals, and his deal with the Portuguese gave them Diu, which they held for more than four hundred years."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Persian histories of Gujarat such as the Mirat-i Sikandari, Mughal memoirs of Humayun's campaign, and Portuguese chronicles and letters on Diu."
+  },
+  {
+   "label": "tradition",
+   "text": "The jauhar at Chittor in 1535 and the part of Rani Karnavati are told in Mewar tradition and bardic histories."
+  },
+  {
+   "label": "debated",
+   "text": "Who planned treachery at the meeting off Diu: Portuguese writers say Bahadur meant to seize the governor, Gujarati writers that the Portuguese meant to seize the sultan."
+  }
+ ],
+ "related": [
+  "humayun",
+  "mahmud-begada",
+  "sher-shah-suri"
+ ],
+ "sources": [
+  {
+   "title": "Champaner-Pavagadh Archaeological Park (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1101/",
+   "unverified": true
+  },
+  {
+   "title": "M. S. Commissariat, A History of Gujarat, vol. 1 (Longmans, Green, 1938)",
+   "url": "https://openlibrary.org/search?q=Commissariat+History+of+Gujarat",
+   "unverified": true
+  },
+  {
+   "title": "Bahadur Shah of Gujarat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_of_Gujarat",
+   "unverified": true
+  }
+ ]
+}

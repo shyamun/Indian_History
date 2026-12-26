@@ -1,0 +1,84 @@
+{
+ "id": "kashyapa-i",
+ "name": "Kashyapa I",
+ "names": {
+  "hi": "कश्यप प्रथम",
+  "kn": "ಕಶ್ಯಪ I",
+  "ta": "முதலாம் காசியப்பன்",
+  "te": "మొదటి కాశ్యపుడు",
+  "ml": "ഒന്നാം കാശ്യപൻ"
+ },
+ "tagline": "King of Sri Lanka who, the chronicle says, killed his father for the throne and built a palace on top of the rock of Sigiriya",
+ "life": "c. 477–495 (reign)",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "anuradhapura"
+ ],
+ "summary": "Kashyapa I took the throne of Anuradhapura in the late fifth century by overthrowing his father, King Dhatusena. He moved his court to Sigiriya, a granite rock rising some 200 metres from the forest, and built a palace on its top, with a giant lion gateway, gardens and paintings of women. His half-brother Moggallana came back from south India with an army and defeated him, and Kashyapa died by his own hand. The rock city is now a World Heritage Site.",
+ "story": [
+  {
+   "heading": "A son against his father",
+   "when": "c. 477",
+   "text": [
+    "The Culavamsa, the later part of the island's chronicle, says Kashyapa was the son of King Dhatusena by a queen of lower rank, while his half-brother Moggallana was the rightful heir. With the help of the army commander Migara, Kashyapa seized his father. The chronicle tells that when he demanded the royal treasure, Dhatusena led him to the great reservoir of Kalawewa, which he had built, and said that this was all his wealth. Kashyapa had him walled up alive. Moggallana fled across the sea to south India.",
+    "The story is told by monks who saw Kashyapa as a parricide, and its details cannot be checked."
+   ]
+  },
+  {
+   "heading": "The palace on the rock",
+   "when": "c. 477–495",
+   "text": [
+    "Kashyapa left Anuradhapura, the capital of the [[dynasty:kings-of-lanka|kings of Lanka]] for seven centuries, and built a new seat at Sigiriya. A stair climbed the rock between the paws of an enormous lion made of brick; the paws still remain. On the summit stood the palace, with cisterns cut into the rock. Below lay walled water gardens with fountains, laid out on a careful plan.",
+    "Halfway up, in a hollow of the rock face, are paintings of richly dressed women holding flowers, among the finest old paintings in South Asia. Beside them runs a polished wall on which visitors, from about the sixth century onwards, scratched hundreds of short poems about the paintings, one of the oldest bodies of Sinhala writing."
+   ]
+  },
+  {
+   "heading": "The end",
+   "when": "c. 495",
+   "text": [
+    "Moggallana came back with soldiers raised in south India. The chronicle says that in the battle Kashyapa's elephant turned aside to avoid a marsh, his army thought he was fleeing and broke, and Kashyapa cut his own throat. Moggallana became king, returned the court to Anuradhapura and gave Sigiriya to the monks."
+   ]
+  }
+ ],
+ "legacy": [
+  "Sigiriya, with its lion paws, paintings and mirror wall, is one of Sri Lanka's best known sights and a UNESCO World Heritage Site since 1982."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The story of his crime and fall comes from the Culavamsa, compiled by Buddhist monks long after him and hostile to him."
+  },
+  {
+   "label": "evidence",
+   "text": "The ruins, gardens, paintings and graffiti of Sigiriya, excavated and studied since the 19th century. His dates are approximate; some lists put his reign a few years earlier."
+  },
+  {
+   "label": "debated",
+   "text": "Who the painted women are, and whether Sigiriya was meant as a fortress, a pleasure palace or, as the archaeologist Senarat Paranavitana argued, an image of the god Kubera's city."
+  }
+ ],
+ "related": [
+  "meghavarna",
+  "dutugemunu",
+  "parakramabahu-i"
+ ],
+ "sources": [
+  {
+   "title": "Ancient City of Sigiriya (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/202/",
+   "unverified": true
+  },
+  {
+   "title": "Wilhelm Geiger (tr.), Culavamsa, being the more recent part of the Mahavamsa (1929)",
+   "url": "https://openlibrary.org/search?q=Culavamsa+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Hurst, 1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  }
+ ]
+}

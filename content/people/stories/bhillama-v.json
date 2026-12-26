@@ -1,0 +1,80 @@
+{
+ "id": "bhillama-v",
+ "name": "Bhillama V",
+ "names": {
+  "hi": "भिल्लम पंचम",
+  "kn": "ಭಿಲ್ಲಮ V",
+  "ta": "ஐந்தாம் பில்லமன்",
+  "te": "ఐదవ భిల్లముడు",
+  "ml": "അഞ്ചാം ഭില്ലമൻ"
+ },
+ "tagline": "Yadava chief who broke away from the falling Chalukya empire and founded the fortress-capital of Devagiri",
+ "life": "died c. 1191",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "devagiri",
+  "kalyani",
+  "dwarasamudra"
+ ],
+ "summary": "Bhillama V was the Yadava, or Seuna, ruler who turned his family from vassals of the Chalukyas of Kalyani into kings in their own right. In the 1180s, as the Chalukya empire broke up, he seized its northern lands, took Kalyani itself for a time and made the hill fort of Devagiri, near Ellora, his capital. His push south was stopped by the Hoysala king Ballala II. He founded the kingdom that his grandson Simhana would make the largest in the Deccan.",
+ "story": [
+  {
+   "heading": "Vassals near Nashik",
+   "when": "before c. 1185",
+   "text": [
+    "The Yadavas had served the [[dynasty:chalukyas|Chalukyas of Kalyani]] as local governors in the northwest of the Deccan, around Nashik, for a long time. Four earlier members of the family had borne the name Bhillama, which is why he is counted as the fifth. Records name his father as Mallugi.",
+    "By the 1180s the Chalukya empire was falling apart. Its old vassals, the Yadavas in the north, the [[dynasty:hoysalas|Hoysalas]] in the south and the [[dynasty:kakatiyas|Kakatiyas]] in the east, were each trying to take a share."
+   ]
+  },
+  {
+   "heading": "King of Devagiri",
+   "when": "c. 1185–1191",
+   "text": [
+    "Inscriptions of his family say that Bhillama took the Chalukya capital Kalyani and the lands around it, and that his generals fought on every side. His records also claim raids into Malwa and Gujarat, as such records often do. Around 1187 he declared himself an independent king and made Devagiri, a cone of basalt near Ellora, his capital. Read [[dynasty:yadavas-of-devagiri|the story of the Yadavas]].",
+    "He then marched south into the Hoysala country. Records say he won a battle against [[person:veera-ballala-ii|Ballala II]] at Soratur around 1189, but about two years later the Hoysala king defeated the Yadava army decisively. Bhillama died soon after, around 1191, and his son Jaitugi succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "The fort he chose became one of the strongest in India. As Devagiri and later Daulatabad, it was the seat of kings and sultans for centuries."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions of the Yadavas and of their Hoysala rivals. They are few for his reign, and each side tells only of its own victories."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates. Different inscriptions and modern books put his independence between about 1185 and 1187 and his death in 1191 or 1192."
+  }
+ ],
+ "related": [
+  "simhana",
+  "veera-ballala-ii",
+  "ramachandra-yadava"
+ ],
+ "sources": [
+  {
+   "title": "Bhillama V (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhillama_V",
+   "unverified": true
+  },
+  {
+   "title": "The Yadavas of Devagiri, king list (The History Files)",
+   "url": "https://www.historyfiles.co.uk/KingListsFarEast/IndiaYadavas.htm",
+   "unverified": true
+  },
+  {
+   "title": "The fortress of Daulatabad (Sahapedia)",
+   "url": "https://www.sahapedia.org/the-fortress-of-daulatabad",
+   "unverified": true
+  },
+  {
+   "title": "A. V. Narasimha Murthy, The Sevunas of Devagiri (1971)",
+   "url": "https://openlibrary.org/search?q=Sevunas+of+Devagiri",
+   "unverified": true
+  }
+ ]
+}

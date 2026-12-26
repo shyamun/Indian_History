@@ -1,0 +1,94 @@
+{
+ "id": "lord-cornwallis",
+ "name": "Lord Cornwallis",
+ "names": {
+  "hi": "लॉर्ड कॉर्नवालिस",
+  "kn": "ಲಾರ್ಡ್ ಕಾರ್ನ್‌ವಾಲಿಸ್",
+  "ta": "காரன்வாலிஸ் பிரபு",
+  "te": "లార్డ్ కార్న్‌వాలిస్",
+  "ml": "കോൺവാലിസ് പ്രഭു"
+ },
+ "tagline": "British general and governor-general of the East India Company who fixed Bengal's land tax for ever, kept Indians out of high office and beat Tipu Sultan",
+ "life": "1738–1805",
+ "regions": [
+  "east",
+  "ganga",
+  "south"
+ ],
+ "places": [
+  "calcutta",
+  "srirangapatna"
+ ],
+ "summary": "Charles Cornwallis was a British general, famous for surrendering to the Americans at Yorktown in 1781, who governed the East India Company's lands in India from 1786 to 1793. He paid Company officials well and banned their private trading, built a system of courts and police, and in 1793 fixed Bengal's land tax for ever under the Permanent Settlement. He also reserved the higher posts for Europeans. In the third war with Mysore he led the army against Tipu Sultan and took half his kingdom in 1792.",
+ "story": [
+  {
+   "heading": "A general sent to clean up",
+   "when": "1738–1786",
+   "text": [
+    "Born in London in 1738 into a noble family, he was a soldier from his youth. In the American war of independence he commanded British forces in the south, and in 1781 he surrendered his army at Yorktown. The defeat did not end his career. In 1786 the British government sent him to Calcutta as governor-general of the [[dynasty:east-india-company|East India Company]], with more power than [[person:warren-hastings|Warren Hastings]] had had, to end the corruption that Parliament had been attacking."
+   ]
+  },
+  {
+   "heading": "Rules for Bengal",
+   "when": "1786–1793",
+   "text": [
+    "He gave Company servants high salaries and enforced the ban on their private trade. He took criminal justice from the Nawab's officials, set up district courts under British judges and police officers under them, and gathered his regulations in 1793 in what came to be called the Cornwallis Code. He dismissed the senior Indian officials and reserved posts paying more than £500 a year for Europeans, believing Indians could not be trusted with them. For more than half a century Indians were kept out of the higher ranks of their own government.",
+    "His best known measure was the Permanent Settlement of 1793. The land tax of Bengal and Bihar was fixed for ever, and the zamindars who paid it were made owners of the land. He hoped they would become improving landlords. Many old zamindari families, unable to pay on time, lost their estates at auction to new buyers from Calcutta, and the peasants who worked the land got little protection. Historians have argued about its effects ever since."
+   ]
+  },
+  {
+   "heading": "War with Tipu",
+   "when": "1790–1792",
+   "text": [
+    "In 1789 [[person:tipu-sultan|Tipu Sultan]] of Mysore attacked Travancore, an ally of the Company. Cornwallis allied with the Nizam of Hyderabad and the Marathas and in 1791 took command himself. He captured Bangalore, failed in his first march on Srirangapatna, and came back in 1792 to besiege it. Tipu made peace, giving up about half his kingdom, paying a large indemnity and handing over two young sons as hostages. Read [[event:fall-of-srirangapatna|how Mysore fell seven years later]]."
+   ]
+  },
+  {
+   "heading": "Ireland, and back to India",
+   "when": "1793–1805",
+   "text": [
+    "Made a marquess, he went home in 1793. He later governed Ireland during the rising of 1798. In 1805 he was sent to India again to end [[person:richard-wellesley|Richard Wellesley]]'s costly wars, but he fell ill on the way up the Ganga and died at Ghazipur on 5 October 1805, where his tomb stands."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Permanent Settlement shaped land and society in Bengal and Bihar until zamindari was abolished after independence.",
+  "His Europeans-only higher service set a pattern that Indian reformers spent the next century fighting."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "His own letters and minutes, published in the 19th century, the regulations of 1793, and the Company's records in London and Kolkata."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Permanent Settlement ruined old families and peasants or brought stable revenue and new investment; historians weigh it differently."
+  }
+ ],
+ "related": [
+  "tipu-sultan",
+  "warren-hastings",
+  "richard-wellesley"
+ ],
+ "sources": [
+  {
+   "title": "Lord Cornwallis, governor-general 1786–1793 (historyhome.co.uk)",
+   "url": "https://www.historyhome.co.uk/india/cornw.htm"
+  },
+  {
+   "title": "P. J. Marshall, Bengal: The British Bridgehead (The New Cambridge History of India, Cambridge University Press, 1987)",
+   "url": "https://openlibrary.org/search?q=Bengal+The+British+Bridgehead+Marshall",
+   "unverified": true
+  },
+  {
+   "title": "Ranajit Guha, A Rule of Property for Bengal (1963)",
+   "url": "https://openlibrary.org/search?q=A+Rule+of+Property+for+Bengal+Guha",
+   "unverified": true
+  },
+  {
+   "title": "Charles Cornwallis, 1st Marquess Cornwallis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Charles_Cornwallis,_1st_Marquess_Cornwallis",
+   "unverified": true
+  }
+ ]
+}

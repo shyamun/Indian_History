@@ -1,0 +1,71 @@
+{
+ "id": "dalpat-shah",
+ "name": "Dalpat Shah",
+ "names": {
+  "hi": "दलपत शाह",
+  "kn": "ದಳಪತ್ ಶಾ",
+  "ta": "தல்பத் ஷா",
+  "te": "దళపత్ షా",
+  "ml": "ദൽപത് ഷാ"
+ },
+ "tagline": "Gond king of Garha, son of Sangram Shah and husband of Rani Durgavati",
+ "life": "died c. 1550",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur"
+ ],
+ "summary": "Dalpat Shah was the son and successor of [[person:sangram-shah|Sangram Shah]], the Gond king of Garha in the upper Narmada valley. In 1542 he married Durgavati, a Chandela princess of Mahoba, and in 1545 their son Vir Narayan was born. He died young, around 1550, and Durgavati ruled for their son for the next fourteen years. Almost everything known about him comes from the story of his wife.",
+ "story": [
+  {
+   "heading": "King of Garha",
+   "when": "1540s",
+   "text": [
+    "His father had built the [[dynasty:gonds-of-garha|kingdom of Garha]], near today's Jabalpur, into a power of many hill forts, fifty-two by the family's tradition. The family's fort at Singorgarh served as a capital. Dalpat Shah is described as Sangram Shah's eldest son; his half-brother Chandra Shah would later be given the kingdom by the Mughals.",
+    "His marriage in 1542 joined a Gond royal house with the Chandelas, an old Rajput family of Bundelkhand. Later tellings dwell on this, some saying that Durgavati's family was unwilling and that the match was her own choice; these details come from tradition rather than records of the time."
+   ]
+  },
+  {
+   "heading": "An early death",
+   "when": "c. 1550",
+   "text": [
+    "Dalpat Shah died in about 1550, when Vir Narayan was a small child. [[person:rani-durgavati|Durgavati]] took charge as regent and moved the capital from Singorgarh to the stronger fort of Chauragarh. She defeated Baz Bahadur of Malwa and kept the kingdom free until 1564, when a Mughal army under Asaf Khan invaded. She died in battle near Narai, and [[person:vir-narayan|Vir Narayan]] fell defending Chauragarh."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered as the husband of Rani Durgavati and the father of Vir Narayan, whose stand against the Mughals made the Gond kingdom of Garha famous."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record is thin. Abul Fazl's Akbarnama names him as Durgavati's husband, and the genealogy inscribed at Ramnagar near Mandla in 1667 lists him among the kings. Little else of his reign is recorded."
+  },
+  {
+   "label": "tradition",
+   "text": "The circumstances of his marriage, and the exact years of his reign, come from later accounts."
+  }
+ ],
+ "related": [
+  "rani-durgavati",
+  "sangram-shah",
+  "vir-narayan"
+ ],
+ "sources": [
+  {
+   "title": "About Rani Durgavati (Rani Durgavati University, Jabalpur)",
+   "url": "https://rdunijbpin.mponline.gov.in/1317/About-Rani-Durgavati"
+  },
+  {
+   "title": "Abu'l-Fazl, The Akbarnama, translated by H. Beveridge (1897–1921)",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Dalpat Shah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dalpat_Shah",
+   "unverified": true
+  }
+ ]
+}

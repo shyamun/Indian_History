@@ -1,0 +1,82 @@
+{
+ "id": "udyotakeshari",
+ "name": "Udyotakeshari",
+ "names": {
+  "hi": "उद्योतकेशरी",
+  "kn": "ಉದ್ಯೋತಕೇಸರಿ",
+  "ta": "உத்யோதகேசரி",
+  "te": "ఉద్యోతకేసరి",
+  "ml": "ഉദ്യോതകേസരി"
+ },
+ "tagline": "Somavamshi king of Odisha in whose reign his mother Kolavati built the Brahmeshvara temple at Bhubaneswar",
+ "life": "ruled c. 1040–1065",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "udayagiri_odisha"
+ ],
+ "summary": "Udyotakeshari, son of [[person:yayati-ii|Yayati II]] (Chandihara), ruled the joined kingdom of Kosala and Utkala in the middle of the 11th century. His reign is remembered for buildings rather than battles. In his 18th year his mother Kolavati dedicated the Brahmeshvara temple at Bhubaneswar, and inscriptions of his time in the Khandagiri caves record the repair of Jain shrines and tanks.",
+ "story": [
+  {
+   "heading": "The king and his records",
+   "when": "c. 1040–1065",
+   "text": [
+    "His throne name was Mahabhavagupta, and his inscriptions call him great king of kings of the lunar line and lord of Trikalinga. Records of his reign survive from his 4th year to his 18th, among them a copper-plate grant issued from Yayatinagara. Historians usually describe his reign as fairly settled, after the troubles that came before his father."
+   ]
+  },
+  {
+   "heading": "The Brahmeshvara temple",
+   "when": "c. 1058",
+   "text": [
+    "The Brahmeshvara temple stands in the old temple quarter of Bhubaneswar, then called Ekamra. Its inscription, dated in the 18th year of Udyotakeshari, says that it was built by Kolavati, 'a daughter of the solar line' and chief queen of the king of the lunar line. It traces the family back to [[person:janamejaya-i|Janamejaya I]] and praises Udyotakeshari as a conqueror. The stone was first published in 1838, and its text is badly worn.",
+    "The temple, with its curved tower, carved walls and four small shrines at the corners, is one of the finest of the [[dynasty:somavamshis-of-odisha|Somavamshi]] age. The great Lingaraja temple nearby was also built in the 11th century, but which king built it is debated; some credit Udyotakeshari with finishing work his father began, others date it to the kings after him."
+   ]
+  },
+  {
+   "heading": "The Jain caves",
+   "when": "11th century",
+   "text": [
+    "On the Khandagiri hill outside Bhubaneswar, cut with caves by Jain monks more than a thousand years earlier, short inscriptions of his 5th and 18th years record that shrines and tanks were repaired, and images of the Jain teachers were carved there in this period. A king who worshipped Shiva thus left his name beside Jain holy places too."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Brahmeshvara temple, dated by its own inscription, is a fixed point for dating the other temples of Bhubaneswar."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Brahmeshvara temple inscription, his copper-plate grants, and the cave inscriptions at Khandagiri."
+  },
+  {
+   "label": "debated",
+   "text": "His wars, which his eulogists praise in general terms only, and his share, if any, in building the Lingaraja temple."
+  }
+ ],
+ "related": [
+  "yayati-ii",
+  "karnadeva",
+  "anantavarman-chodaganga"
+ ],
+ "sources": [
+  {
+   "title": "Brahmeśvara temple inscription of the time of Uddyotakeśarin, year 18, ed. Amandine Wattelier-Bricout (DHARMA project)",
+   "url": "https://erc-dharma.github.io/tfb-somavamsin-epigraphy/workflow-output/html/DHARMA_INSSomavamsin00030.html"
+  },
+  {
+   "title": "The Somavamsis (History of Odisha)",
+   "url": "https://historyofodisha.in/?p=3332"
+  },
+  {
+   "title": "Somavamshi dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Somavamshi_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "Ajay Mitra Shastri, Inscriptions of the Śarabhapurīyas, Pāṇḍuvaṁśins and Somavaṁśins (1995)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Sarabhapuriyas+Panduvamsins+and+Somavamsins",
+   "unverified": true
+  }
+ ]
+}

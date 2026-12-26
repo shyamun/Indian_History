@@ -1,0 +1,70 @@
+{
+ "id": "karnadeva",
+ "name": "Karnadeva",
+ "names": {
+  "hi": "कर्णदेव",
+  "kn": "ಕರ್ಣದೇವ",
+  "ta": "கர்ணதேவன்",
+  "te": "కర్ణదేవుడు",
+  "ml": "കർണദേവൻ"
+ },
+ "tagline": "Last king of the Somavamshis of Odisha, who lost the coast to the Eastern Gangas",
+ "life": "ruled c. 1100–1110",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "balasore"
+ ],
+ "summary": "Karnadeva, also called Karna, was the last king of the Somavamshi house, which had ruled from the upper Mahanadi to the coast of Odisha. He inherited a kingdom already breaking up, pressed by the Kalachuris, by kings from Bengal and by the Eastern Gangas to the south. His few inscriptions speak of him in grand terms, but early in the twelfth century the Ganga king Anantavarman Chodaganga took Utkala and the line came to an end.",
+ "story": [
+  {
+   "heading": "A shrinking kingdom",
+   "when": "c. 1065–1100",
+   "text": [
+    "He was a brother of King Puranjaya. A generation earlier, in the reign of Janamejaya II, the Kalachuris had taken western Kosala and a Ganga king had invaded from the south. An inscription found at Ratnagiri says that Puranjaya beat off invasions by the kings of Gauda, Dahala, Kalinga and Vanga."
+   ]
+  },
+  {
+   "heading": "Karna's records",
+   "when": "c. 1100–1110",
+   "text": [
+    "Copper plates of Karna, dated in the sixth year of his reign, have been found at Ratnagiri, the Buddhist monastery site in Odisha. They call him Mahashivagupta, a devotee of Shiva, emperor and lord of Trikalinga. They record the gift of a village in Uttara Toshali, northern Odisha, to a queen named Karpurashri, who came from a Buddhist monastery at Salonapura in Utkala, and they name his minister for war and peace, Krishnadeva. Another inscription of his reign, found at Gandibeda in Balasore district, shows that his rule still reached the north of the coastal plain.",
+    "Early in the twelfth century the [[dynasty:eastern-gangas|Eastern Ganga]] king [[person:anantavarman-chodaganga|Anantavarman Chodaganga]] attacked Utkala several times. Some historians read the Ratnagiri record and the Ramacharita, a court poem about the Pala king [[person:ramapala|Ramapala]] of Bengal, as showing that Krishnadeva held off the Gangas for a while with help from Bengal. In the end the coast fell to the Gangas."
+   ]
+  }
+ ],
+ "legacy": [
+  "After him the coast of Odisha and its temple towns passed to the Eastern Ganga kings, who kept the temple style that had grown up under the [[dynasty:somavamshis-of-odisha|Somavamshis]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Ratnagiri plates of his sixth year, the Gandibeda inscription and the records of the Eastern Gangas. Very little is known of him beyond these."
+  },
+  {
+   "label": "debated",
+   "text": "What the Ramacharita says about Utkala in these years, and how the end came. Scholars also disagree on how to read the title of the queen's mother in the Ratnagiri plates; an older reading made her a temple dancer, which a recent edition rejects."
+  }
+ ],
+ "related": [
+  "anantavarman-chodaganga",
+  "yayati-ii",
+  "ramapala"
+ ],
+ "sources": [
+  {
+   "title": "Ratnagiri plates of Mahāśivagupta Karṇa, year 6 (DHARMA project edition)",
+   "url": "https://erc-dharma.github.io/tfb-somavamsin-epigraphy/workflow-output/html/DHARMA_INSSomavamsin00031.html"
+  },
+  {
+   "title": "The Somavamsis (History of Odisha)",
+   "url": "https://historyofodisha.in/the-somavamsis/"
+  },
+  {
+   "title": "K. C. Panigrahi, History of Orissa: Hindu Period (1981)",
+   "url": "https://openlibrary.org/search?q=History+of+Orissa+Hindu+Period+Panigrahi",
+   "unverified": true
+  }
+ ]
+}

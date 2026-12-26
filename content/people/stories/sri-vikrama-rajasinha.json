@@ -1,0 +1,86 @@
+{
+ "id": "sri-vikrama-rajasinha",
+ "name": "Sri Vikrama Rajasinha",
+ "names": {
+  "hi": "श्री विक्रम राजसिंह",
+  "kn": "ಶ್ರೀ ವಿಕ್ರಮ ರಾಜಸಿಂಹ",
+  "ta": "ஸ்ரீ விக்கிரம ராஜசிங்கன்",
+  "te": "శ్రీ విక్రమ రాజసింహ",
+  "ml": "ശ്രീ വിക്രമ രാജസിംഹൻ"
+ },
+ "tagline": "Last king of Kandy, of a Telugu-speaking Nayakkar family from Madurai, who lost his kingdom to the British in 1815 and died a prisoner at Vellore",
+ "life": "c. 1780–1832",
+ "regions": [
+  "lanka",
+  "south"
+ ],
+ "places": [
+  "kandy",
+  "madras"
+ ],
+ "summary": "Sri Vikrama Rajasinha was the last king of Sri Lanka. A young man of the Nayakkar family, whose kinsmen had come from Madurai and sat on the throne of Kandy since 1739, he was made king in 1798 by the chief minister. He beat off a British invasion in 1803, but quarrels with his own nobles, ended by harsh executions, turned the leading chiefs against him. In 1815 they helped the British take Kandy, and he spent his last years as a prisoner in the fort of Vellore in south India.",
+ "story": [
+  {
+   "heading": "Chosen by a minister",
+   "when": "1798–1803",
+   "text": [
+    "When King Rajadhi Rajasinha died without a son in 1798, the chief minister, Pilima Talauve, chose a youth of about eighteen, a nephew of one of the queens, over a stronger claimant. The new king took the name Sri Vikrama Rajasinha. His family were [[dynasty:nayakas|Nayakkars]], related by marriage to the Nayaka rulers of Madurai, and spoke Tamil and Telugu, but the kings of Kandy had long been patrons of Buddhism and of the Temple of the Tooth.",
+    "The British had just taken the island's coasts from the Dutch. Pilima Talauve, the British believed, wanted the throne for himself and encouraged them. In 1803 a British army marched into Kandy to put a rival on the throne. The king withdrew to the hills; disease and Kandyan attacks wore the invaders down, and the garrison left behind was destroyed while trying to retreat."
+   ]
+  },
+  {
+   "heading": "King against nobles",
+   "when": "1803–1815",
+   "text": [
+    "In Kandy he built the lake that still lies in the centre of the town and the octagonal pavilion of the Temple of the Tooth. But his relations with the great chiefs went bad. In 1811 Pilima Talauve plotted against him and was executed. His nephew Ehelepola, the next chief minister, also rebelled in 1814 and fled to the British. The king then had Ehelepola's wife and children put to death, an act recorded by British and Sinhala writers alike that horrified many of his subjects.",
+    "In February 1815 a British force, joined by Kandyan chiefs, entered the kingdom almost unopposed. On 18 February the king was captured hiding in a village house. On 2 March the chiefs and the British governor signed the Kandyan Convention, which gave the kingdom to the British crown and promised to protect Buddhism."
+   ]
+  },
+  {
+   "heading": "Prisoner in India",
+   "when": "1816–1832",
+   "text": [
+    "In 1816 he was taken by ship to Madras and kept, with his queens and relatives, in the fort at Vellore, where the family of [[person:tipu-sultan|Tipu Sultan]] had also been held. He died there in January 1832. His descendants stayed in Tamil Nadu and drew a pension for more than a century."
+   ]
+  }
+ ],
+ "legacy": [
+  "His lion banner was taken to Britain; its lion is the one on Sri Lanka's flag today. His story is still argued over: some remember a tyrant, others a king betrayed by his nobles and by the British."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "British official records and memoirs of the wars of 1803 and 1815, the Kandyan Convention, and records of his exile at Vellore."
+  },
+  {
+   "label": "debated",
+   "text": "How cruel he was. Most accounts of his rule were written by the British, who had reason to paint him darkly; the anthropologist Gananath Obeyesekere, using British and Sinhala sources, describes a more complicated man."
+  }
+ ],
+ "related": [
+  "vimaladharmasuriya-i",
+  "tipu-sultan",
+  "richard-wellesley"
+ ],
+ "sources": [
+  {
+   "title": "Why the last king of Kandy had to spend his final years in an Indian fort (Scroll.in)",
+   "url": "https://scroll.in/magazine/1070522/why-the-last-king-of-kandy-had-to-spend-his-final-years-in-an-indian-fort"
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Hurst, 1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  },
+  {
+   "title": "Gananath Obeyesekere, The Doomed King: A Requiem for Sri Vikrama Rajasinha (2017)",
+   "url": "https://openlibrary.org/search?q=The+Doomed+King+Obeyesekere",
+   "unverified": true
+  },
+  {
+   "title": "Sri Vikrama Rajasinha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sri_Vikrama_Rajasinha",
+   "unverified": true
+  }
+ ]
+}

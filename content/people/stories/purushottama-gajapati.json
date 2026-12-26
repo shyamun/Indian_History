@@ -1,0 +1,85 @@
+{
+ "id": "purushottama-gajapati",
+ "name": "Purushottama Gajapati",
+ "names": {
+  "hi": "पुरुषोत्तम गजपति",
+  "kn": "ಪುರುಷೋತ್ತಮ ಗಜಪತಿ",
+  "ta": "புருஷோத்தம கஜபதி",
+  "te": "పురుషోత్తమ గజపతి",
+  "ml": "പുരുഷോത്തമ ഗജപതി"
+ },
+ "tagline": "Gajapati king of Odisha who won a disputed throne, fought Vijayanagara in the south, and is the hero of the legend of Kanchi",
+ "life": "died 1497",
+ "regions": [
+  "east",
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "puri",
+  "cuttack",
+  "kanchipuram"
+ ],
+ "summary": "Purushottama was the son and chosen heir of Kapilendra, the founder of the Gajapati line. His elder brother Hamvira fought him for the throne with Bahmani help, and Purushottama lost the southern lands before winning them back. He fought Vijayanagara in the south, and Odia tradition remembers him as the king whom Jagannath himself helped to conquer Kanchi and win a princess.",
+ "story": [
+  {
+   "heading": "A disputed throne",
+   "when": "1466–1476",
+   "text": [
+    "[[person:kapilendra|Kapilendra]] named Purushottama, one of his younger sons, as heir, and he took the throne in 1466 or 1467. His elder brother Hamvira did not accept it. He turned to the Bahmani sultan, Muhammad Shah III, handed him the forts of Rajahmundry and Kondapalli on the Godavari and Krishna, and for some years ruled the south of the kingdom as the sultan's ally. Around 1476, when the Bahmanis were weakened by famine and quarrels, Purushottama drove out their garrisons and won back the delta. Hamvira submitted."
+   ]
+  },
+  {
+   "heading": "Wars in the south",
+   "when": "1476–1497",
+   "text": [
+    "His father had sent armies far down the east coast, and Purushottama tried to hold what he could. He fought the Bahmanis again, and paid them tribute in elephants at least once. In the south his main enemy was [[person:saluva-narasimha|Saluva Narasimha]] of [[dynasty:vijayanagara|Vijayanagara]]. Accounts from Odisha say that around 1489 he took the fort of Udayagiri and held Narasimha prisoner until the fort and its lands were given up. He died in 1497 and was followed by his son [[person:prataparudra-gajapati|Prataparudra]]."
+   ]
+  },
+  {
+   "heading": "The legend of Kanchi",
+   "text": [
+    "The best-known story about him is told in the temple chronicle of Puri and in many Odia poems, plays and paintings. The king of Kanchi refused him his daughter Padmavati, mocking him as a sweeper, because at the car festival the Gajapati sweeps the road before Jagannath. Purushottama attacked and was beaten. He prayed at Puri and marched again, and two horsemen, one dark and one fair, rode ahead of his army. They stopped to drink curds from a milkmaid named Manika and left a ring in payment; when the king saw it he knew that they were Jagannath and his brother Balabhadra. Kanchi fell. In anger he ordered that the princess be married to a sweeper, and his minister married her to the king himself, at the next car festival, as he swept the road. Tradition says that images of Ganesha and of Gopala now in Odisha were brought back from Kanchi."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Kanchi-Kaveri story is one of the best-loved tales of Odisha, and it ties the king's humble service at the car festival to the god's protection of the kingdom."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions, the temple chronicle Madala Panji, and Bahmani and Vijayanagara records of the wars. Sanskrit works are credited to him."
+  },
+  {
+   "label": "tradition",
+   "text": "The Kanchi legend, the milkmaid Manika and the princess Padmavati come from the temple chronicle and later Odia literature."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his armies ever reached Kanchipuram, and the date and details of his war with Saluva Narasimha; Odia and other accounts do not agree."
+  }
+ ],
+ "related": [
+  "kapilendra",
+  "prataparudra-gajapati",
+  "saluva-narasimha"
+ ],
+ "sources": [
+  {
+   "title": "Purushottama Deva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Purushottama_Deva",
+   "unverified": true
+  },
+  {
+   "title": "Anncharlott Eschmann, Hermann Kulke and Gaya Charan Tripathi (editors), The Cult of Jagannath and the Regional Tradition of Orissa (Manohar, 1978)",
+   "url": "https://openlibrary.org/search?q=The+Cult+of+Jagannath+and+the+Regional+Tradition+of+Orissa",
+   "unverified": true
+  },
+  {
+   "title": "R. D. Banerji, History of Orissa, 2 volumes (R. Chatterjee, 1930–31)",
+   "url": "https://openlibrary.org/search?q=History+of+Orissa+Banerji",
+   "unverified": true
+  }
+ ]
+}

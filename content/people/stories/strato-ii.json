@@ -1,0 +1,72 @@
+{
+ "id": "strato-ii",
+ "name": "Strato II",
+ "names": {
+  "hi": "स्ट्रेटो द्वितीय",
+  "kn": "ಸ್ಟ್ರಾಟೋ II",
+  "ta": "இரண்டாம் ஸ்ட்ராட்டோ",
+  "te": "రెండవ స్ట్రాటో",
+  "ml": "രണ്ടാം സ്ട്രാറ്റോ"
+ },
+ "tagline": "One of the last Indo-Greek kings, who held a small kingdom in the eastern Punjab until about the start of the Common Era",
+ "life": "ruled until c. 10 CE",
+ "regions": [
+  "northwest"
+ ],
+ "places": [
+  "sagala"
+ ],
+ "summary": "Strato II was one of the last Greek kings in India. He ruled a small kingdom in the eastern Punjab, probably around Sagala, at the very end of two centuries of [[dynasty:indo-greeks|Indo-Greek]] rule. He is known only from his coins, some struck together with a younger king of the same name. Around the beginning of the Common Era his lands passed to the Shaka rulers who had already taken the rest of the northwest.",
+ "story": [
+  {
+   "heading": "The last coins",
+   "when": "late 1st century BCE–c. 10 CE",
+   "text": [
+    "By the late first century BCE the [[dynasty:shakas|Shakas]], nomads from Central Asia, held Gandhara and Taxila, and the Greek kings were left with lands further east. Strato II's coins show his portrait on one side and the goddess Athena on the other, with his name in Greek and in Prakrit, in Kharoshthi letters, as Indo-Greek coins had done for two centuries. Many are of poor silver or of lead. Some name him together with another Strato, called his son or grandson, whom scholars number Strato III.",
+    "The name had been borne about a century earlier by Strato I, the young king for whom Queen [[person:agathokleia|Agathokleia]] ruled. Whether the later Stratos descended from him is not known."
+   ]
+  },
+  {
+   "heading": "The end of Greek rule",
+   "when": "c. 10 CE",
+   "text": [
+    "Rajuvula, a Shaka governor who later ruled at Mathura, struck coins that closely copy Strato's, and many scholars think he took over Strato's lands. With that the line of Greek kings in India, begun by [[person:demetrius-i|Demetrius]] nearly two centuries before, came to an end. The years usually given for Strato come only from the study of coin types and hoards, and are estimates."
+   ]
+  }
+ ],
+ "legacy": [
+  "His coins close the long series of Indo-Greek coins, the main record of Greek rule in India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Coins only. No inscription or text is known to name him."
+  },
+  {
+   "label": "debated",
+   "text": "His dates, where his kingdom lay, how the kings called Strato were related, and who ended his rule."
+  }
+ ],
+ "related": [
+  "agathokleia",
+  "menander-i",
+  "azes-i"
+ ],
+ "sources": [
+  {
+   "title": "Osmund Bopearachchi, Monnaies gréco-bactriennes et indo-grecques: catalogue raisonné (Bibliothèque nationale, 1991)",
+   "url": "https://openlibrary.org/search?q=Monnaies+greco-bactriennes+et+indo-grecques",
+   "unverified": true
+  },
+  {
+   "title": "A. K. Narain, The Indo-Greeks (Clarendon Press, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Indo-Greeks+Narain",
+   "unverified": true
+  },
+  {
+   "title": "Strato II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Strato_II",
+   "unverified": true
+  }
+ ]
+}

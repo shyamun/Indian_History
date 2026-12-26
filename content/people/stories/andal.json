@@ -1,0 +1,77 @@
+{
+ "id": "andal",
+ "name": "Andal",
+ "names": {
+  "hi": "आंडाल",
+  "kn": "ಆಂಡಾಳ್",
+  "ta": "ஆண்டாள்",
+  "te": "ఆండాళ్",
+  "ml": "ആണ്ടാൾ"
+ },
+ "tagline": "The only woman among the twelve Alvars, a girl of Srivilliputhur who sang that she would marry no one but Vishnu",
+ "life": "8th or 9th century",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "madurai"
+ ],
+ "summary": "Andal, also called Kodai or Goda, is the only woman among the twelve Alvars, the Tamil poet-saints of Vishnu. She left two works: the Tiruppavai, thirty verses sung every winter in temples and homes across south India, and the Nachiyar Tirumozhi, bold songs of longing for the god as a lover. Tradition says she was a foundling raised by the Alvar Periyalvar and that she was united with the god at Srirangam. Nothing about her is known outside her poems and the traditions of her followers.",
+ "story": [
+  {
+   "heading": "The girl in the garden",
+   "when": "8th or 9th century",
+   "text": [
+    "The story told by Vaishnava tradition is that Vishnuchitta, a Brahmin who kept the flower garden of the temple at Srivilliputhur, south-west of Madurai, found a baby girl under a tulsi plant. He is himself one of the Alvars, known as Periyalvar, and tradition says he won a debate at the court of the [[dynasty:pandyas|Pandya]] king in Madurai. He named the child Kodai and raised her.",
+    "Each day he made a garland for the god. The tradition says the girl secretly put it on first, to see whether she was fit to be the god's bride. When her father found a hair in it and made a fresh one, the god told him in a dream that he wanted only the garland she had worn. So she is called 'she who gave the garland she had worn', and Andal, 'she who rules'."
+   ]
+  },
+  {
+   "heading": "Her songs",
+   "when": "8th or 9th century",
+   "text": [
+    "In the Tiruppavai a group of girls rise before dawn in the month of Margazhi, wake one another, bathe and go to Krishna's door to ask for his grace. In the Nachiyar Tirumozhi, about 140 verses, she speaks openly of her desire to marry the god and of her pain at his absence. The songs came down within the temple tradition and were gathered, with those of the other Alvars, into the Nalayira Divya Prabandham, the 'four thousand sacred verses', in about the tenth century.",
+    "The tradition ends her story at Srirangam, where she was brought as a bride and, it is said, vanished into the image of Ranganatha. See [[dynasty:bhakti-saints|the bhakti saints]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Tiruppavai is recited daily through Margazhi in Vaishnava temples, and [[person:ramanuja|Ramanuja]] is remembered as specially devoted to it. In the sixteenth century [[person:krishnadevaraya|Krishnadevaraya]] of Vijayanagara told her story in his Telugu poem Amuktamalyada."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Her two poems, kept in the Divya Prabandham. They tell us how she thought and felt, but not when or where she lived."
+  },
+  {
+   "label": "tradition",
+   "text": "Her finding in the garden, the worn garland, her father's debate in Madurai and her union with the god at Srirangam come from Vaishnava saints' lives written centuries later."
+  },
+  {
+   "label": "debated",
+   "text": "Her date: scholars place her anywhere from the early eighth to the ninth century, and some have tried to date her from the sky described in one of her verses."
+  }
+ ],
+ "related": [
+  "ramanuja",
+  "karaikkal-ammaiyar",
+  "krishnadevaraya"
+ ],
+ "sources": [
+  {
+   "title": "Archana Venkatesan, The Secret Garland: Āṇṭāḷ's Tiruppāvai and Nācciyār Tirumoḻi (Oxford University Press, 2010)",
+   "url": "https://openlibrary.org/search?q=The+Secret+Garland+Venkatesan",
+   "unverified": true
+  },
+  {
+   "title": "Vidya Dehejia, Āṇṭāḷ and Her Path of Love (State University of New York Press, 1990)",
+   "url": "https://openlibrary.org/search?q=Antal+and+Her+Path+of+Love+Dehejia",
+   "unverified": true
+  },
+  {
+   "title": "Andal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Andal",
+   "unverified": true
+  }
+ ]
+}

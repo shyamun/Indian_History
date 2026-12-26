@@ -1,0 +1,77 @@
+{
+ "id": "jamyang-namgyal",
+ "name": "Jamyang Namgyal",
+ "names": {
+  "hi": "जामयांग नामग्याल",
+  "kn": "ಜಾಮ್ಯಾಂಗ್ ನಾಮ್‌ಗ್ಯಾಲ್",
+  "ta": "ஜம்யாங் நம்கியால்",
+  "te": "జామ్యాంగ్ నామ్‌గ్యాల్",
+  "ml": "ജാമ്യാങ് നംഗ്യാൽ"
+ },
+ "tagline": "King of Ladakh who lost a war to Ali Mir of Skardu, was taken prisoner and came home married to a Balti princess, the mother of Sengge Namgyal",
+ "life": "died c. 1616",
+ "regions": [
+  "himalaya"
+ ],
+ "places": [
+  "leh"
+ ],
+ "summary": "Jamyang Namgyal ruled Ladakh from about 1595 to about 1616. He took his army into a quarrel between two chiefs of Purig and was trapped by Ali Mir, the ruler of Skardu in Baltistan, who then overran Ladakh. Peace came with a marriage: the Balti princess Gyal Khatun became his queen. Their son was [[person:sengge-namgyal|Sengge Namgyal]], the best known of all Ladakh's kings.",
+ "story": [
+  {
+   "heading": "A war in the snow",
+   "when": "c. 1595–1600",
+   "text": [
+    "The chronicle names him as one of the three sons of the elder brother whom [[person:tashi-namgyal|Tashi Namgyal]] had blinded; some modern lists call him a son of his predecessor Tsewang Namgyal instead. He came to the throne of the [[dynasty:namgyal-kings-of-ladakh|Namgyal]] kingdom around 1595, when the vassal princes were rebelling one after another.",
+    "Two Muslim chiefs of Purig, the country around today's Kargil, were quarrelling, and Jamyang marched to support one of them. Ali Mir of Skardu, known in later histories as Ali Sher Khan Anchan, came to meet him. The chronicle says Ali Mir held the Ladakhis with delaying talks until snow closed the passes and valleys, and the king and his army had to surrender. The Baltis then overran Ladakh. The chronicle says they burned religious books, threw some into the river and wrecked monasteries before going home."
+   ]
+  },
+  {
+   "heading": "A Balti queen",
+   "when": "c. 1600–1616",
+   "text": [
+    "Peace was made by marriage. The chronicle says Ali Mir gave Jamyang his daughter, Gyal Khatun, and let him go home; some later accounts make her a princess of Khaplu instead. She bore two sons, Sengge Namgyal and Norbu Namgyal. Jamyang already had a queen, Tsering Gyalmo, and two sons by her.",
+    "Back in Leh, the chronicle says, he regretted the war that had laid his country waste. He freed his people from taxes for a time, sent his two elder sons to central Tibet with rich gifts for the monasteries, invited a teacher of the Drukpa order and had sacred books copied in gold, silver and copper. He wanted to rebuild what the Baltis had destroyed, but died before he could. Gyal Khatun's son Sengge succeeded him."
+   ]
+  }
+ ],
+ "legacy": [
+  "Through his marriage, the greatest king of Ladakh had a Muslim mother from Baltistan, a reminder of how closely the Buddhist and Muslim courts of the upper Indus were tied."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "His story is known almost only from the royal chronicle of Ladakh, written at the court of his descendants, and from later histories of Baltistan. Neither side's account can be checked against records from the time."
+  },
+  {
+   "label": "debated",
+   "text": "Whether he was the brother or the son of Tsewang Namgyal, whose daughter Gyal Khatun was, and the exact years of the war, are uncertain."
+  }
+ ],
+ "related": [
+  "sengge-namgyal",
+  "tashi-namgyal",
+  "delek-namgyal"
+ ],
+ "sources": [
+  {
+   "title": "A. H. Francke, Antiquities of Indian Tibet, vol. 2: The Chronicles of Ladakh (1926), Digital Silk Road edition, Toyo Bunko",
+   "url": "https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page/0122.html.en"
+  },
+  {
+   "title": "Luciano Petech, The Kingdom of Ladakh, c. 950–1842 A.D. (1977)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Ladakh+Petech",
+   "unverified": true
+  },
+  {
+   "title": "Janet Rizvi, Ladakh: Crossroads of High Asia (1996)",
+   "url": "https://openlibrary.org/search?q=Ladakh+Crossroads+of+High+Asia+Rizvi",
+   "unverified": true
+  },
+  {
+   "title": "Jamyang Namgyal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jamyang_Namgyal",
+   "unverified": true
+  }
+ ]
+}

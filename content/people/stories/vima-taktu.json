@@ -1,0 +1,76 @@
+{
+ "id": "vima-taktu",
+ "name": "Vima Taktu",
+ "names": {
+  "hi": "विम तक्तु",
+  "kn": "ವಿಮ ತಕ್ತು",
+  "ta": "விம தக்து",
+  "te": "విమ తక్తు",
+  "ml": "വിമ തക്തു"
+ },
+ "tagline": "Second Kushan king, long hidden behind the nameless coins of the 'great saviour'",
+ "life": "c. late 1st century CE",
+ "regions": [
+  "northwest",
+  "centralasia",
+  "ganga"
+ ],
+ "places": [
+  "kabul",
+  "taxila",
+  "mathura"
+ ],
+ "summary": "Vima Taktu was the second king of the [[dynasty:kushans|Kushans]], the son and successor of Kujula Kadphises. Until 1993 historians did not know his name. That year the Rabatak inscription named him as Kanishka's grandfather, and scholars now give him a large, common coinage that shows a king but calls him only 'king of kings, great saviour'. Under him Kushan rule seems to have spread from the Kabul valley into the Punjab and beyond.",
+ "story": [
+  {
+   "heading": "A king found in 1993",
+   "when": "c. 80–95 CE",
+   "text": [
+    "The Rabatak inscription, a stone in the Bactrian language found in northern Afghanistan, lists the ancestors of [[person:kanishka|Kanishka]]: his great-grandfather [[person:kujula-kadphises|Kujula Kadphises]], his grandfather Vima Taktu and his father [[person:vima-kadphises|Vima Kadphises]]. Before it was found, many books made Vima Kadphises the son of Kujula. A rock inscription at Dasht-e Nawur in Afghanistan, in several scripts, also seems to name him.",
+    "The Chinese Hou Hanshu says that Kujula's son conquered India and set a general to govern it. It calls the son Yangaozhen. Historians once took him to be Vima Kadphises; since Rabatak, many think he was Vima Taktu."
+   ]
+  },
+  {
+   "heading": "The nameless coins",
+   "text": [
+    "For a long time scholars puzzled over a huge copper coinage that names no king. On one side is a king's head with rays around it; on the other a horseman. The Greek and Kharoshthi legends say only 'king of kings, great saviour', Soter Megas in Greek. These coins are found from Bactria across Gandhara and the Punjab and as far as the Ganga plain. Most numismatists now give them to Vima Taktu.",
+    "Their wide spread suggests that the Kushans reached deep into north India under him, perhaps through the local governors the Chinese record speaks of. Read [[event:kanishka|the story of Kanishka]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "The coins of the 'great saviour' carried Kushan money into India on a large scale, preparing the way for the gold of his son."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Rabatak inscription, which names him; the Dasht-e Nawur inscription; and the Soter Megas coins, now usually given to him."
+  },
+  {
+   "label": "debated",
+   "text": "Whether the Soter Megas coins are his, whether the Yangaozhen of the Chinese history is he or his son, and his dates. The record is thin."
+  }
+ ],
+ "related": [
+  "kujula-kadphises",
+  "vima-kadphises",
+  "kanishka"
+ ],
+ "sources": [
+  {
+   "title": "Nicholas Sims-Williams and Joe Cribb, 'A new Bactrian inscription of Kanishka the Great', Silk Road Art and Archaeology 4 (1995–96)",
+   "url": "https://openlibrary.org/search?q=Silk+Road+Art+and+Archaeology",
+   "unverified": true
+  },
+  {
+   "title": "Kushan dynasty i. Dynastic history (Encyclopaedia Iranica)",
+   "url": "https://www.iranicaonline.org/articles/kushan-dynasty-i-history",
+   "unverified": true
+  },
+  {
+   "title": "Vima Takto (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vima_Takto",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sthanu-ravi",
+ "name": "Sthanu Ravi",
+ "names": {
+  "hi": "स्थाणु रवि",
+  "kn": "ಸ್ಥಾಣು ರವಿ",
+  "ta": "ஸ்தாணு ரவி",
+  "te": "స్థాణు రవి",
+  "ml": "സ്ഥാണു രവി"
+ },
+ "tagline": "Chera king of Kerala in whose reign a charter of 849 gave land and rights to a Christian church at Kollam",
+ "life": "ruled c. 844–870",
+ "regions": [
+  "south"
+ ],
+ "places": [
+  "muziris"
+ ],
+ "summary": "Sthanu Ravi ruled the Chera kingdom of Kerala from Mahodayapuram, near today's Kodungallur, from about 844 to about 870. He is the earliest Perumal king known from dated records. In the fifth year of his reign, about 849, his governor at Kollam gave land and privileges to a church of Christian merchants, in copper plates that still survive. An astronomer at his court kept an observatory in the capital.",
+ "story": [
+  {
+   "heading": "The Kollam plates",
+   "when": "c. 849",
+   "text": [
+    "The best-known record of his reign is a set of copper plates issued about 849 by Ayyan Adikal, the chief of Venad around Kollam (Quilon), who ruled under him. They give land and serfs to a church at Kollam built by a Christian merchant, Mar Sapir Iso, with rights for the community, and place the grant in the care of two merchant guilds, the anjuvannam and the manigramam. A Chera prince, Vijayaraga, was present. The witnesses signed in Arabic, Middle Persian and Hebrew scripts, a sign of how many peoples traded on this coast. The plates, often called the Tharisapalli plates, are kept by Syrian Christian churches in Kerala.",
+    "The plates show how the [[dynasty:cheras-and-zamorins|Perumals]] worked: the king ruled through local chiefs, and the ports grew rich by protecting foreign merchants."
+   ]
+  },
+  {
+   "heading": "Stars and allies",
+   "when": "c. 844–870",
+   "text": [
+    "The astronomer Sankaranarayana wrote a commentary on the works of Bhaskara I at Mahodayapuram, and an observatory there was in his charge. He dated the work to the 25th year of King Ravi Kulasekhara, which is how historians fix the start of the reign at about 844.",
+    "An inscription at Tillaisthanam in the Kaveri delta names the Chera king together with a Chola king, both honouring a local chief. Many historians take the Chola to be [[person:aditya-i|Aditya I]] and think the two kings were allies; others place the record earlier."
+   ]
+  }
+ ],
+ "legacy": [
+  "His plates are among the oldest surviving documents of Christianity in India, and they show the open, many-faith trade on which Kerala's kings depended."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Kollam copper plates of about 849, the astronomer Sankaranarayana's commentary, and an inscription at Tillaisthanam."
+  },
+  {
+   "label": "debated",
+   "text": "Many scholars identify him with the poet-king [[person:kulasekhara-varman|Kulasekhara]], remembered as Kulasekhara Alvar; others keep them apart. Which Chola king was his ally is also argued."
+  }
+ ],
+ "related": [
+  "kulasekhara-varman",
+  "aditya-i",
+  "bhaskara-ravi"
+ ],
+ "sources": [
+  {
+   "title": "Quilon Syrian copper plates (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Quilon_Syrian_copper_plates",
+   "unverified": true
+  },
+  {
+   "title": "M. G. S. Narayanan, Perumals of Kerala (CosmoBooks, 2013)",
+   "url": "https://openlibrary.org/search?q=Perumals+of+Kerala+Narayanan",
+   "unverified": true
+  },
+  {
+   "title": "Sthanu Ravi Varma (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sthanu_Ravi_Varma",
+   "unverified": true
+  }
+ ]
+}

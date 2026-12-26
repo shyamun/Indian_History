@@ -1,0 +1,84 @@
+{
+ "id": "tukaram",
+ "name": "Tukaram",
+ "names": {
+  "hi": "तुकाराम",
+  "kn": "ತುಕಾರಾಮ",
+  "ta": "துக்காராம்",
+  "te": "తుకారాం",
+  "ml": "തുക്കാറാം"
+ },
+ "tagline": "Marathi poet-saint of Dehu, a ruined grocer whose abhangas to Vithoba are sung on the walk to Pandharpur",
+ "life": "c. 1608–1649",
+ "regions": [
+  "deccan",
+  "west"
+ ],
+ "places": [
+  "pune"
+ ],
+ "summary": "Tukaram was a shopkeeper's son from Dehu, near Pune, who lost his family and his business in a famine and turned to God. He sang to Vithoba of Pandharpur in short Marathi songs called abhangas, plain, angry, tender and funny by turns. Brahmins objected that a Kunbi had no right to speak of sacred things, but his songs spread from mouth to mouth. Every year his sandals are carried from Dehu to Pandharpur in the great pilgrimage, the wari.",
+ "story": [
+  {
+   "heading": "The ruined shopkeeper",
+   "when": "c. 1608–1630s",
+   "text": [
+    "Tukaram was born at Dehu, on the Indrayani river, into a Kunbi family of farmers who kept a shop and lent money. Like many families in the region, they worshipped Vithoba (Vitthal) of Pandharpur. His parents died while he was young and he took over the shop. Then came the great famine of 1630–1632 in the Deccan. His first wife and a son died, and his business failed. Tradition says he threw his account books, with the debts people owed him, into the river.",
+    "He spent days on a hill near Dehu, reading the poets who came before him, [[person:jnaneshwar|Jnaneshwar]], [[person:namdev|Namdev]] and Eknath, and singing. In his songs he says that Namdev came to him in a dream and told him to make poems."
+   ]
+  },
+  {
+   "heading": "Songs on the water",
+   "text": [
+    "His abhangas speak to God as a child speaks to a mother, sometimes with love and sometimes with complaint. They mock show and ritual, praise honest work and the company of devotees, and are frank about poverty and a hard home life. Some 4,000 to 4,500 songs carry his name, though not all of them may be his.",
+    "Tradition says a learned Brahmin, Rameshwar Bhatt, ruled that a Kunbi had no right to compose on sacred matters and made him sink his notebooks in the Indrayani. Tukaram sat fasting by the river; after thirteen days, followers say, the books rose to the surface unharmed, and Rameshwar Bhatt became his disciple. Among his followers was Bahinabai, a Brahmin woman who wrote songs of her own. Another story says [[person:shivaji|Shivaji]] came to hear him and offered gifts, which he refused; historians are not sure the two ever met."
+   ]
+  },
+  {
+   "heading": "Gone",
+   "when": "1649 or 1650",
+   "text": [
+    "He disappeared in 1649 or 1650. His followers believe he was carried up to heaven, and the day is kept as Tukaram Beej. Others think he simply died or drowned. Tradition says his youngest son began the custom of carrying his sandals in a palanquin to Pandharpur in 1685. Today hundreds of thousands walk with it each year, singing his songs."
+   ]
+  }
+ ],
+ "legacy": [
+  "He made Marathi devotional song the common property of farmers and labourers. Later readers from [[person:satyendranath-tagore|Satyendranath Tagore]], who translated him into Bengali, to [[person:mahatma-gandhi|Gandhi]], who translated some of his songs into English in prison, found in him a voice of plain faith."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The songs themselves, collected as the Gatha and copied from manuscripts kept by his followers, and the writings of his disciple Bahinabai."
+  },
+  {
+   "label": "tradition",
+   "text": "Most of the life story, including the floating notebooks, comes from the songs and from saints' lives such as Mahipati's, written about a century after him."
+  },
+  {
+   "label": "debated",
+   "text": "His exact dates, how he died, whether he met Shivaji, and which songs are really his."
+  }
+ ],
+ "related": [
+  "namdev",
+  "jnaneshwar",
+  "shivaji"
+ ],
+ "sources": [
+  {
+   "title": "Tukaram (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tukaram",
+   "unverified": true
+  },
+  {
+   "title": "Richard M. Eaton, A Social History of the Deccan, 1300–1761: Eight Indian Lives (Cambridge, 2005), chapter on Tukaram",
+   "url": "https://openlibrary.org/search?q=A+Social+History+of+the+Deccan+1300-1761+Eaton",
+   "unverified": true
+  },
+  {
+   "title": "Dilip Chitre (trans.), Says Tuka: Selected Poetry of Tukaram (Penguin, 1991)",
+   "url": "https://openlibrary.org/search?q=Says+Tuka+Chitre",
+   "unverified": true
+  }
+ ]
+}

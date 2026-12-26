@@ -1,0 +1,80 @@
+{
+ "id": "yayati-i",
+ "name": "Yayati I",
+ "names": {
+  "hi": "ययाति प्रथम",
+  "kn": "ಒಂದನೆಯ ಯಯಾತಿ",
+  "ta": "முதலாம் யயாதி",
+  "te": "మొదటి యయాతి",
+  "ml": "യയാതി ഒന്നാമൻ"
+ },
+ "tagline": "Somavamshi king who carried his family's rule down the Mahanadi and issued grants from Yayatinagara",
+ "life": "ruled c. 922–955",
+ "regions": [
+  "east"
+ ],
+ "places": [
+  "cuttack"
+ ],
+ "summary": "Yayati I, throne name Mahashivagupta, was the son of [[person:janamejaya-i|Janamejaya I]] and the second great king of the [[dynasty:somavamshis-of-odisha|Somavamshis]]. His grants were issued first from Vinitapura and later from Yayatinagara, a capital named after him. Some of the villages he gave away lay in lands that had belonged to the Bhauma-Kara kings of the coast and to the Bhanja chiefs, which shows his kingdom growing to the east.",
+ "story": [
+  {
+   "heading": "Grants from two capitals",
+   "when": "c. 922–955",
+   "text": [
+    "Yayati's copper-plate grants run from his 4th to his 28th regnal year. The earlier ones were issued from Vinitapura, usually identified with Binka on the Mahanadi; the later ones from Yayatinagara. Where Yayatinagara stood is debated: some place it on the river near Binka or Boudh, others at Jajpur near the coast, which his family later made a capital.",
+    "A grant of his 9th year, found at Cuttack, gives a village in southern Tosali, a district once ruled by the Bhauma-Kara kings. Another grant gives a village in country held by the Bhanja chiefs. Historians read these as signs that he took land from both, though the records do not say how."
+   ]
+  },
+  {
+   "heading": "Temples and memory",
+   "when": "10th century",
+   "text": [
+    "Like the rest of his family he worshipped Shiva and gave villages to Brahmins. Some historians credit him with the Mukteshvara temple at Bhubaneswar, a jewel of the 10th century; others date it a little later. Some writers also connect him with the Puri tradition of a king Yayati Keshari who restored the images of Jagannatha, though many historians link that tradition, with caution, to [[person:yayati-ii|Yayati II]]."
+   ]
+  }
+ ],
+ "legacy": [
+  "He turned a hill kingdom into a power on the middle Mahanadi, reaching towards the coast that his successors would rule."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "About six copper-plate grants of his reign, and the genealogy in the later Brahmeshvara temple inscription."
+  },
+  {
+   "label": "tradition",
+   "text": "The temple chronicle of Puri, the Madala Panji, written down much later, tells of a king Yayati Keshari; whether this was Yayati I or Yayati II is not clear."
+  },
+  {
+   "label": "debated",
+   "text": "Where Yayatinagara was, how he gained Bhauma and Bhanja lands, and which temples were built in his time."
+  }
+ ],
+ "related": [
+  "janamejaya-i",
+  "yayati-ii",
+  "udyotakeshari"
+ ],
+ "sources": [
+  {
+   "title": "Somavamshi dynasty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Somavamshi_dynasty",
+   "unverified": true
+  },
+  {
+   "title": "The Somavamsis (History of Odisha)",
+   "url": "https://historyofodisha.in/?p=3332"
+  },
+  {
+   "title": "K. C. Panigrahi, History of Orissa: Hindu Period (1981)",
+   "url": "https://openlibrary.org/search?q=History+of+Orissa+Hindu+Period+Panigrahi",
+   "unverified": true
+  },
+  {
+   "title": "Ajay Mitra Shastri, Inscriptions of the Śarabhapurīyas, Pāṇḍuvaṁśins and Somavaṁśins (1995)",
+   "url": "https://openlibrary.org/search?q=Inscriptions+of+the+Sarabhapuriyas+Panduvamsins+and+Somavamsins",
+   "unverified": true
+  }
+ ]
+}

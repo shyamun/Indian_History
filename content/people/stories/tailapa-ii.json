@@ -1,0 +1,86 @@
+{
+ "id": "tailapa-ii",
+ "name": "Tailapa II",
+ "names": {
+  "hi": "तैलप द्वितीय",
+  "kn": "ತೈಲಪ II",
+  "ta": "இரண்டாம் தைலபன்",
+  "te": "రెండవ తైలపుడు",
+  "ml": "രണ്ടാം തൈലപൻ"
+ },
+ "tagline": "Rashtrakuta vassal who overthrew his overlords in 973 and founded the Chalukya kingdom later called the Chalukyas of Kalyani",
+ "life": "died 997",
+ "regions": [
+  "deccan"
+ ],
+ "places": [
+  "manyakheta",
+  "kalyani"
+ ],
+ "summary": "Tailapa II was a chief in the service of the Rashtrakutas who, in 973, dethroned the last Rashtrakuta king and started a new Chalukya kingdom in the Deccan. He claimed descent from the old Chalukyas of Badami, crushed a rival who tried to keep Rashtrakuta rule alive, and fought the Paramara king Munja of Malwa, who died as his prisoner. Historians call his line the Chalukyas of Kalyani, although Kalyani became the capital only under his successors.",
+ "story": [
+  {
+   "heading": "A vassal's chance",
+   "when": "before 973",
+   "text": [
+    "Tailapa, also called Taila and Ahavamalla, governed a district called Tardavadi, in northern Karnataka, for the [[dynasty:rashtrakutas|Rashtrakuta]] kings of Manyakheta. He married Jakavve, a princess of the Rashtrakuta family. His records traced his own family back to the Chalukyas of Badami, who had ruled the Deccan two centuries earlier; whether that claim was true is still debated.",
+    "After [[person:krishna-iii|Krishna III]] died around 967, the empire weakened fast. In 972 the Paramara king Siyaka of Malwa sacked Manyakheta. In 973 Tailapa dethroned the last king, Karka II. What became of Karka is not clear: he may have died fighting, or lived on as a minor ruler. Read [[event:rise-of-the-rashtrakutas|how the Rashtrakutas rose, and fell]]. Tailapa kept his court at Manyakheta."
+   ]
+  },
+  {
+   "heading": "Holding the Deccan",
+   "when": "973–997",
+   "text": [
+    "Not everyone accepted the change. Around 975 he defeated Panchaladeva, a Ganga prince who claimed the Rashtrakuta inheritance; his inscriptions boast that he cut off Panchala's head, and he took the title 'lion who killed Panchala'. His general Barapa took Lata, in southern Gujarat, where a branch of the family then ruled. In the south his armies met the rising Cholas, and an inscription of 992 claims a victory over them and 150 captured war elephants.",
+    "His great enemy in the north was Munja, also called Vakpati, the Paramara king of Malwa and uncle of [[person:bhoja|Bhoja]]. The two fought more than once. In the mid-990s Munja was defeated and captured, and he was put to death in Tailapa's kingdom."
+   ]
+  },
+  {
+   "heading": "Legend and poetry",
+   "when": "c. 990s",
+   "text": [
+    "A Jain writer of the fourteenth century, Merutunga, tells a romantic story about the captive Munja: he fell in love with Tailapa's sister Mrinalavati, she betrayed his plan to escape, and Tailapa made him beg from door to door before killing him. Historians treat this as legend.",
+    "The Kannada poet Ranna worked at this court. His Gadayuddha, a retelling of the last day of the Mahabharata war, praises Tailapa's son Satyashraya; scholars differ on whether it was written in the father's reign or the son's. Tailapa died in 997 and Satyashraya followed him."
+   ]
+  }
+ ],
+ "legacy": [
+  "He founded the kingdom that held the western Deccan for nearly two centuries and fought the Cholas for most of that time; under [[person:vikramaditya-vi|Vikramaditya VI]] it reached its height."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Inscriptions of Tailapa and his successors, and the records of his Paramara and Chola enemies."
+  },
+  {
+   "label": "tradition",
+   "text": "Merutunga's Prabandhachintamani, written about three centuries later, for the story of Munja and Mrinalavati."
+  },
+  {
+   "label": "debated",
+   "text": "Whether his family really descended from the Chalukyas of Badami, and what happened to Karka II."
+  }
+ ],
+ "related": [
+  "krishna-iii",
+  "vikramaditya-vi",
+  "bhoja"
+ ],
+ "sources": [
+  {
+   "title": "Tailapa II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tailapa_II",
+   "unverified": true
+  },
+  {
+   "title": "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)",
+   "url": "https://openlibrary.org/search?q=A+History+of+South+India+Nilakanta+Sastri",
+   "unverified": true
+  },
+  {
+   "title": "G. Yazdani (ed.), The Early History of the Deccan (Oxford University Press, 1960)",
+   "url": "https://openlibrary.org/search?q=The+Early+History+of+the+Deccan+Yazdani",
+   "unverified": true
+  }
+ ]
+}

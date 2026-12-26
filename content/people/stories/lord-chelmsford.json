@@ -1,0 +1,90 @@
+{
+ "id": "lord-chelmsford",
+ "name": "Lord Chelmsford",
+ "names": {
+  "hi": "लॉर्ड चेम्सफ़ोर्ड",
+  "kn": "ಲಾರ್ಡ್ ಚೆಮ್ಸ್‌ಫೋರ್ಡ್",
+  "ta": "செம்ஸ்ஃபோர்டு பிரபு",
+  "te": "లార్డ్ చెమ్స్‌ఫోర్డ్",
+  "ml": "ചെംസ്ഫോർഡ് പ്രഭു"
+ },
+ "tagline": "Viceroy of India, 1916–1921, who drew up the Montagu–Chelmsford reforms but also passed the Rowlatt Act and ruled through the Amritsar massacre",
+ "life": "1868–1933",
+ "regions": [
+  "ganga",
+  "northwest",
+  "west",
+  "east",
+  "south"
+ ],
+ "places": [
+  "delhi",
+  "simla",
+  "amritsar"
+ ],
+ "summary": "Frederic Thesiger, Lord Chelmsford, a lawyer who had governed two Australian states, became viceroy of India in 1916, in the middle of the First World War. With the secretary of state Edwin Montagu he wrote the report that led to the Government of India Act of 1919, the first step towards Indian ministers in the provinces. In the same year his government passed the Rowlatt Act, and the crisis that followed in Punjab ended in the Jallianwala Bagh massacre. Gandhi's non-cooperation movement began before he left in 1921.",
+ "story": [
+  {
+   "heading": "From Australia to India",
+   "when": "1868–1916",
+   "text": [
+    "He was born in 1868, the son of a British general, and trained as a lawyer. From 1905 to 1913 he was governor of Queensland and then of New South Wales in Australia. In 1916 he was named viceroy of India, a surprise choice for a man little known in British politics. India was then sending soldiers and money to the war, and the Home Rule leagues were demanding self-government."
+   ]
+  },
+  {
+   "heading": "A promise and a report",
+   "when": "1917–1919",
+   "text": [
+    "On 20 August 1917 Edwin Montagu told the House of Commons that Britain's aim was 'the progressive realisation of responsible government in India'. Montagu then toured India and, with Chelmsford, wrote a report published in 1918. The Government of India Act of December 1919 put it into law. In the provinces it brought in 'dyarchy': subjects such as education, health and agriculture went to Indian ministers answerable to elected councils, while law and order and finance stayed with officials. The central government stayed under British control. The Congress called the reforms 'inadequate, unsatisfactory and disappointing'."
+   ]
+  },
+  {
+   "heading": "Rowlatt and Amritsar",
+   "when": "1919–1933",
+   "text": [
+    "In March 1919 his government passed the Rowlatt Act, which kept wartime powers to jail people without trial, although every Indian member of the imperial council voted against it. [[person:mahatma-gandhi|Gandhi]] called a nationwide hartal. In Punjab the protests turned violent, and on 13 April at [[event:jallianwala-bagh|Jallianwala Bagh]] in Amritsar General [[person:reginald-dyer|Reginald Dyer]] ordered troops to fire on an unarmed crowd. Martial law followed. On 30 May [[person:rabindranath-tagore|Rabindranath Tagore]] wrote to Chelmsford giving up his knighthood.",
+    "Later in 1919 the government set up the Hunter Committee to inquire into the Punjab disturbances, and Dyer was removed from his command. Critics in India said the viceroy had moved too slowly and let the abuses of martial law pass; his defenders said he faced war and unrest at once. The same year a short war with Afghanistan ended in a treaty that left the Afghans free to run their own foreign affairs. In 1920 the Khilafat and non-cooperation movements began. Chelmsford left India in 1921, was made a viscount, and in 1924 served as First Lord of the Admiralty in Britain's first Labour government. He died in 1933."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Act of 1919 set up the elected councils and Indian ministers that later reforms built on. But the Rowlatt Act and Amritsar, in his time, turned many Indians from cooperation to mass protest under Gandhi."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Montagu–Chelmsford Report of 1918, the Acts of 1919, the Hunter Committee's report and the Congress's own inquiry into the Punjab, Montagu's published diary of his Indian tour, and Tagore's letter."
+  },
+  {
+   "label": "debated",
+   "text": "How much responsibility the viceroy himself bears for the handling of Punjab in 1919, and whether the reforms were a real beginning or too little to matter."
+  }
+ ],
+ "related": [
+  "mahatma-gandhi",
+  "reginald-dyer",
+  "michael-o-dwyer"
+ ],
+ "sources": [
+  {
+   "title": "Chelmsford, Frederic John Napier Thesiger, 3d Baron and 1st Viscount (Columbia Encyclopedia, via Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/chelmsford-frederic-john-napier-thesiger-3d-baron-and-1st-viscount",
+   "unverified": true
+  },
+  {
+   "title": "Frederic John Napier Thesiger, 1st Viscount Chelmsford (Encyclopaedia Britannica summary)",
+   "url": "https://eb.com/summary/Frederic-John-Napier-Thesiger-1st-Viscount-Chelmsford",
+   "unverified": true
+  },
+  {
+   "title": "Report on Indian Constitutional Reforms (Montagu–Chelmsford Report, 1918)",
+   "url": "https://openlibrary.org/search?q=Report+on+Indian+Constitutional+Reforms+1918",
+   "unverified": true
+  },
+  {
+   "title": "Frederic Thesiger, 1st Viscount Chelmsford (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Frederic_Thesiger,_1st_Viscount_Chelmsford",
+   "unverified": true
+  }
+ ]
+}

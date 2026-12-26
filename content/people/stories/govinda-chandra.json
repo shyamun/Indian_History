@@ -1,0 +1,78 @@
+{
+ "id": "govinda-chandra",
+ "name": "Govinda Chandra",
+ "names": {
+  "hi": "गोविंद चंद्र",
+  "kn": "ಗೋವಿಂದಚಂದ್ರ",
+  "ta": "கோவிந்த சந்திரா",
+  "te": "గోవింద చంద్ర",
+  "ml": "ഗോവിന്ദ ചന്ദ്രൻ"
+ },
+ "tagline": "Last Dimasa king of Cachar, 1813–1830, who lost his land to Manipuri princes, got it back under British protection and was murdered",
+ "life": "died 1830",
+ "regions": [
+  "northeast",
+  "east"
+ ],
+ "places": [],
+ "summary": "Govinda Chandra (also written Gobinda Chandra) became king of the Dimasa kingdom of Cachar, in the Barak valley, in 1813. Within a few years princes from Manipur, themselves driven out by the Burmese, had taken most of his land, and he fled to Sylhet. The East India Company, going to war with Burma, restored him in 1824 as a protected ruler paying tribute. He was murdered on 24 April 1830, and since he left no heir the Company annexed his plains in 1832.",
+ "story": [
+  {
+   "heading": "A kingdom squeezed",
+   "when": "1813–1824",
+   "text": [
+    "The Dimasa kings of the [[dynasty:manipur-tripura-dimasa|Dimasa line]] had once ruled from Dimapur. Driven out by the [[dynasty:ahoms|Ahoms]] in 1536, they moved south and by the eighteenth century held the hills of North Cachar and the plains of Cachar, with their capital at Khaspur. Govinda Chandra succeeded his brother Krishna Chandra in 1813.",
+    "His reign was overtaken by the troubles of Manipur. Accounts differ in detail, but they agree that in 1818 King Marjit of Manipur invaded Cachar, that Govinda Chandra called in the exiled Manipuri prince Chourjit to drive him out, and that Chourjit then kept the country himself. Marjit and his brother [[person:gambhir-singh|Gambhir Singh]], driven from Manipur by the Burmese, came too, and Govinda Chandra fled to Sylhet in British Bengal while the Manipuri princes divided his plains among themselves."
+   ]
+  },
+  {
+   "heading": "Restored, and ruined",
+   "when": "1824–1830",
+   "text": [
+    "Govinda Chandra asked the British for help, at first in vain, and then turned to the Burmese, whose advance into Cachar in 1824 was one of the causes of the first Anglo-Burmese war. On 6 March 1824 he signed a treaty with the Company's agent [[person:david-scott|David Scott]]: the Company would restore him, and he would pay a yearly tribute of 10,000 rupees. The war ended with the [[event:treaty-of-yandabo|Treaty of Yandabo]] in 1826.",
+    "He moved his capital to Haritikar, near Badarpur, but the country had been ruined: many cultivators had been killed or carried off. He imposed heavy taxes, his treasury was almost empty and he fell behind with his payments to the Company. The hills of North Cachar were held by his former general, Tularam."
+   ]
+  },
+  {
+   "heading": "Murder and annexation",
+   "when": "1830–1832",
+   "text": [
+    "On 24 April 1830 he was killed at Haritikar. The district's official history says Manipuri assassins did it with help from some of his own attendants, and later historians record the suspicion that Gambhir Singh was behind it; this was never proved. He had no heir. The Company considered his widow, Rani Induprabha, but did not put her on the throne, and it set aside Tularam's claim. On 14 August 1832 a proclamation of the governor-general annexed the plains of Cachar; Tularam's hill country followed in 1854."
+   ]
+  }
+ ],
+ "legacy": [
+  "With his death the Dimasa kingdom, one of the oldest in the northeast, came to an end, and Cachar became a district of British India."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The Company's treaty of 1824, its frontier records and the proclamation of 1832, used in the official history of Cachar district and in Edward Gait's History of Assam. The record of his reign is thin and comes mostly from British and Manipuri sources."
+  },
+  {
+   "label": "debated",
+   "text": "Who was behind his murder, and the exact order of the Manipuri princes' moves into Cachar, on which accounts differ."
+  }
+ ],
+ "related": [
+  "gambhir-singh",
+  "david-scott"
+ ],
+ "sources": [
+  {
+   "title": "History of Cachar District (Cachar district administration, Government of Assam)",
+   "url": "https://cachar.assam.gov.in/history",
+   "unverified": true
+  },
+  {
+   "title": "The rise and fall of glorious Cachari kingdom (The Sangai Express, May 2019)",
+   "url": "https://www.thesangaiexpress.com/Encyc/2019/5/23/Contd-from-previous-issueThe-Cacharis-were-therefore-compelled-to-be-satisfied-with-North-Cachar-Hills-and-Cachar-plains-as-their-sole-possession-After-the-arrival-of-Cacharis-in-the-Barak-Valley-.html",
+   "unverified": true
+  },
+  {
+   "title": "Edward Gait, A History of Assam (Thacker, Spink, 1906)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Assam+Gait",
+   "unverified": true
+  }
+ ]
+}

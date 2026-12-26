@@ -1,0 +1,74 @@
+{
+ "id": "dhanya-manikya",
+ "name": "Dhanya Manikya",
+ "names": {
+  "hi": "धन्य माणिक्य",
+  "kn": "ಧನ್ಯ ಮಾಣಿಕ್ಯ",
+  "ta": "தன்ய மாணிக்யா",
+  "te": "ధన్య మాణిక్య",
+  "ml": "ധന്യ മാണിക്യൻ"
+ },
+ "tagline": "Manikya king of Tripura who fought the sultans of Bengal and founded the temple of Tripura Sundari at Udaipur",
+ "life": "ruled c. 1490–1515",
+ "regions": [
+  "northeast",
+  "east"
+ ],
+ "places": [
+  "chittagong"
+ ],
+ "summary": "Dhanya Manikya ruled the Tripuri kingdom from about 1490 to 1515, from his capital at Udaipur in the south of today's Tripura. With his generals Rai Kachag and Rai Kasam he pushed his frontier into the plains of eastern Bengal and fought the armies of Sultan Husain Shah. In 1501 he founded the temple of Tripura Sundari at Udaipur, one of the most important shrines of the goddess in eastern India.",
+ "story": [
+  {
+   "heading": "War on the plains",
+   "when": "c. 1490–1515",
+   "text": [
+    "He belonged to the Manikya line of the [[dynasty:manipur-tripura-dimasa|Twipra (Tripura) kingdom]], whose kings ruled hill country and, when they could, the rich rice plains below it in Bengal. The royal chronicle, the Rajmala, says that his armies, led by the generals Rai Kachag and Rai Kasam, took land in what are now the Comilla, Noakhali, Sylhet and Chittagong districts of Bangladesh.",
+    "This brought him into war with [[person:alauddin-husain-shah|Alauddin Husain Shah]], the sultan of Bengal. The Rajmala says Tripura beat back several Bengali invasions. Bengali histories tell it the other way: after early defeats, Husain Shah annexed part of Tripura's land and took Chittagong, in a three-sided struggle with Tripura and Arakan. Each side's chronicle remembers its own victories."
+   ]
+  },
+  {
+   "heading": "The goddess at Udaipur",
+   "when": "1501",
+   "text": [
+    "In 1501, the temple's own history says, Dhanya Manikya founded the temple of Tripura Sundari on a hillock at Udaipur. The story goes that he first built it for Vishnu, but after a dream he installed there an image of the goddess Tripura Sundari, carved in black stone and brought from Chittagong. The temple is counted among the 51 shakti pithas, the places where, in Hindu tradition, parts of the goddess Sati fell to earth. He is also said to have built other temples. He died in 1515, of smallpox according to tradition."
+   ]
+  }
+ ],
+ "legacy": [
+  "The temple of Tripura Sundari is still the best-known shrine in Tripura and draws large crowds at Diwali."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Most of what we know comes from the Rajmala, the court chronicle of Tripura, written in Bengali verse and revised over centuries, and from temple tradition; the temple's own old manuscripts have been lost."
+  },
+  {
+   "label": "evidence",
+   "text": "Bengali sources, such as the histories of the Husain Shahi sultans, confirm that Husain Shah fought Dhanya Manikya, but not the details."
+  },
+  {
+   "label": "debated",
+   "text": "Who won the wars with Bengal, and the exact years of his reign."
+  }
+ ],
+ "related": [
+  "alauddin-husain-shah",
+  "pamheiba"
+ ],
+ "sources": [
+  {
+   "title": "History of the temple (Mata Tripura Sundari, Government of Tripura)",
+   "url": "https://tripurasundari.tripura.gov.in/history"
+  },
+  {
+   "title": "Husain Shah (Banglapedia)",
+   "url": "https://en.banglapedia.org/index.php/Husain_Shah"
+  },
+  {
+   "title": "Dhanya Manikya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dhanya_Manikya",
+   "unverified": true
+  }
+ ]
+}

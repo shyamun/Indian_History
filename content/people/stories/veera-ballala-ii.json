@@ -1,0 +1,84 @@
+{
+ "id": "veera-ballala-ii",
+ "name": "Veera Ballala II",
+ "names": {
+  "hi": "वीर बल्लाल द्वितीय",
+  "kn": "ವೀರ ಬಲ್ಲಾಳ II",
+  "ta": "இரண்டாம் வீர வல்லாளன்",
+  "te": "రెండవ వీర బల్లాలుడు",
+  "ml": "വീര ബല്ലാളൻ രണ്ടാമൻ"
+ },
+ "tagline": "Hoysala king who threw off Chalukya rule, beat the Yadavas and made the Hoysalas the strongest power of the southern Deccan",
+ "life": "died c. 1220",
+ "regions": [
+  "deccan",
+  "south"
+ ],
+ "places": [
+  "dwarasamudra"
+ ],
+ "summary": "Ballala II, grandson of Vishnuvardhana, ruled the Hoysala kingdom from about 1173 to about 1220. When the Chalukyas of Kalyani collapsed, he fought the Yadavas of Devagiri for their lands, won, and around 1193 declared himself an independent king. Late in his reign his armies went south to rescue the Chola king from a Pandya invasion. Under him the kingdom reached its widest power, and poets such as Janna wrote at his court.",
+ "story": [
+  {
+   "heading": "From vassal to emperor",
+   "when": "c. 1173–1193",
+   "text": [
+    "He came to the throne around 1173, after his father Narasimha I. The Hoysalas were still vassals of the [[dynasty:chalukyas|Chalukyas of Kalyani]], but that empire was falling apart. By about 1189 its lands were being divided among its former vassals.",
+    "The main rival for the Chalukya heartland was [[person:bhillama-v|Bhillama V]], the Yadava king who built Devagiri. Records say Bhillama beat Ballala at Soratur around 1189, and that Ballala defeated him decisively about two years later. Ballala also fought the Kadambas and the Kalachuris. Around 1193 he stopped calling himself a vassal and took the titles of an emperor."
+   ]
+  },
+  {
+   "heading": "Help for the Cholas",
+   "when": "c. 1193–1220",
+   "text": [
+    "The Hoysalas were tied to the [[dynasty:cholas|Cholas]] by marriage. One of Ballala's queens was a Chola princess, and his daughter married the Chola king [[person:kulottunga-iii|Kulottunga III]]. Around 1217 the Pandyas of Madurai invaded the Chola country. Hoysala armies drove them back and helped to restore the Chola king, and Ballala took the title Dakshina Chakravarti, emperor of the south. From then on the Hoysalas were a force in Tamil politics.",
+    "While he was on campaign, records say his queen Umadevi looked after affairs at Dwarasamudra. He died around 1220 and Narasimha II succeeded him."
+   ]
+  },
+  {
+   "heading": "Temples and poets",
+   "text": [
+    "The Amruteshvara temple at Amruthapura and the Kedareshvara temple at Halebidu belong to his reign. The Jain poet Janna, who wrote the Yashodhara Charite, worked at his court, and Rudrabhatta wrote the Jagannatha Vijaya under the patronage of one of his ministers."
+   ]
+  }
+ ],
+ "legacy": [
+  "Historians such as Derrett have called him the most outstanding of the Hoysala kings: he ended more than a century of Hoysala service to the Chalukyas and left his son the strongest kingdom of the southern Deccan."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Hoysala and Yadava inscriptions in Kannada and Sanskrit, Chola records of the war of about 1217, and the temples and poems of his reign."
+  },
+  {
+   "label": "debated",
+   "text": "The exact dates and order of the battles with Bhillama, since each side's inscriptions claim victories; dates for his accession and death are approximate."
+  }
+ ],
+ "related": [
+  "vishnuvardhana-hoysala",
+  "bhillama-v",
+  "kulottunga-iii"
+ ],
+ "sources": [
+  {
+   "title": "Hoysala Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hoysala_Kingdom"
+  },
+  {
+   "title": "Veera Ballala II (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Veera_Ballala_II",
+   "unverified": true
+  },
+  {
+   "title": "Suryanath U. Kamath, A Concise History of Karnataka (1980)",
+   "url": "https://openlibrary.org/search?q=A+Concise+History+of+Karnataka+Kamath",
+   "unverified": true
+  },
+  {
+   "title": "J. Duncan M. Derrett, The Hoysaḷas: A Medieval Indian Royal Family (Oxford University Press, 1957)",
+   "url": "https://openlibrary.org/search?q=The+Hoysalas+A+Medieval+Indian+Royal+Family+Derrett",
+   "unverified": true
+  }
+ ]
+}

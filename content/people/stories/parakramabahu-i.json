@@ -1,0 +1,91 @@
+{
+ "id": "parakramabahu-i",
+ "name": "Parakramabahu I",
+ "names": {
+  "hi": "पराक्रमबाहु प्रथम",
+  "kn": "ಒಂದನೇ ಪರಾಕ್ರಮಬಾಹು",
+  "ta": "முதலாம் பராக்கிரமபாகு",
+  "te": "మొదటి పరాక్రమబాహు",
+  "ml": "പരാക്രമബാഹു ഒന്നാമൻ"
+ },
+ "tagline": "King of Polonnaruwa who reunited Sri Lanka, built its greatest reservoirs and sent armies to Burma and to Madurai",
+ "life": "c. 1123–1186",
+ "regions": [
+  "lanka",
+  "south"
+ ],
+ "places": [
+  "polonnaruwa"
+ ],
+ "summary": "Parakramabahu I was the grandson of Vijayabahu I's sister and of the Kalinga princess Tilokasundari, and grew up in a Sri Lanka split among rival princes. After years of war he became king at Polonnaruwa in 1153 and soon ruled the whole island. He built huge reservoirs, above all the Parakrama Samudra, the 'sea of Parakrama', brought the Buddhist orders together and filled his capital with monasteries and statues. He also sent armies overseas, to Burma and into a civil war among the Pandyas of Madurai, where he clashed with the Cholas.",
+ "story": [
+  {
+   "heading": "A prince among rivals",
+   "when": "c. 1123–1153",
+   "text": [
+    "After [[person:vijayabahu-i|Vijayabahu I]] died, the island broke up again among his relatives. The Culavamsa says Parakramabahu was the son of Manabharana and Ratanavali, a daughter of [[person:tilokasundari|Tilokasundari]], and was raised by his uncle, who ruled the south-west. As a young man he ran away to learn about the rest of the island, built up his own lands and his army, and then fought King Gajabahu II of Polonnaruwa and the princes of Ruhuna.",
+    "He took Polonnaruwa and was consecrated there in 1153. It took him a few more years, and a hard war against a revolt in Ruhuna, to rule the whole island."
+   ]
+  },
+  {
+   "heading": "Sea of Parakrama",
+   "when": "1153–1186",
+   "text": [
+    "The chronicle gives him the wish that not a drop of rain should flow to the sea without first serving people. Whatever he really said, his reign saw the building and repair of many reservoirs and canals. The Parakrama Samudra at Polonnaruwa joined older tanks into one great lake that still waters the rice fields.",
+    "Around 1165 he called a council that brought the island's quarrelling Buddhist orders together under the Mahavihara. At Polonnaruwa he built palaces, halls and the monastery whose great Buddhas, seated, standing and lying, were cut from one granite rock at the Gal Vihara. Read [[event:vijayabahu-ends-chola-rule-in-lanka|how Polonnaruwa became the capital]]."
+   ]
+  },
+  {
+   "heading": "Across the sea",
+   "when": "c. 1165–1170s",
+   "text": [
+    "The chronicle says that around 1165, after the king of Ramanna in Burma ill-treated his envoys and blocked trade, he sent a fleet that landed there and forced a settlement. Around 1169 he joined a war over the throne of Madurai, sending his general Lankapura to support one [[dynasty:pandyas|Pandya]] claimant. The Cholas backed the other. The Culavamsa tells of Lankan victories; [[dynasty:cholas|Chola]] inscriptions claim the Lankan army was destroyed. In the end neither side gained much. He died in 1186, and the island's unity did not long outlive him."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Parakrama Samudra and other works of his still supply water to farmers around Polonnaruwa, which is a UNESCO World Heritage Site.",
+  "He is remembered in Sri Lanka as one of its greatest kings, though our picture of him comes mostly from a chronicle written to praise him."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "The Culavamsa gives his life in great detail, in more chapters than any other king, and is openly a royal chronicle written in his praise."
+  },
+  {
+   "label": "evidence",
+   "text": "His own inscriptions, the Galpota and others at Polonnaruwa, the reservoirs and ruins, and Chola inscriptions about the Pandya war."
+  },
+  {
+   "label": "debated",
+   "text": "Who won the war in the Pandya country, since each side's records claim victory, and whether the famous stone statue at Polonnaruwa shows him or a sage."
+  }
+ ],
+ "related": [
+  "vijayabahu-i",
+  "tilokasundari",
+  "rajaraja-ii"
+ ],
+ "sources": [
+  {
+   "title": "Wilhelm Geiger (tr.), Culavamsa, being the more recent part of the Mahavamsa (1929)",
+   "url": "https://openlibrary.org/search?q=Culavamsa+Geiger",
+   "unverified": true
+  },
+  {
+   "title": "Ancient City of Polonnaruwa (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/201/",
+   "unverified": true
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Hurst, 1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  },
+  {
+   "title": "Parakramabahu I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Parakramabahu_I",
+   "unverified": true
+  }
+ ]
+}

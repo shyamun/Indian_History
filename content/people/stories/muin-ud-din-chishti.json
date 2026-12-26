@@ -1,0 +1,82 @@
+{
+ "id": "muin-ud-din-chishti",
+ "name": "Muin-ud-din Chishti",
+ "names": {
+  "hi": "मुईनुद्दीन चिश्ती",
+  "kn": "ಮುಈನುದ್ದೀನ್ ಚಿಶ್ತಿ",
+  "ta": "முயீனுத்தீன் சிஷ்தி",
+  "te": "మొయినుద్దీన్ చిష్తీ",
+  "ml": "മുഈനുദ്ദീൻ ചിശ്തി"
+ },
+ "tagline": "Sufi master from Sistan who settled at Ajmer and brought the Chishti order to India; Garib Nawaz, the friend of the poor",
+ "life": "died 1236",
+ "regions": [
+  "west",
+  "ganga"
+ ],
+ "places": [
+  "ajmer",
+  "delhi",
+  "lahore"
+ ],
+ "summary": "Muin-ud-din Chishti came from Sistan, in eastern Iran, and settled at Ajmer around the end of the twelfth century, about the time of the battles of Tarain. He brought to India the Chishti order of Sufis, which became the most popular in South Asia. People call him Garib Nawaz, the friend of the poor. Very little is known for certain about his life, but his shrine at Ajmer is one of the great places of pilgrimage in India.",
+ "story": [
+  {
+   "heading": "From Sistan to Ajmer",
+   "when": "c. 1140s–1236",
+   "text": [
+    "Lives of the saints say he was born in Sistan in the 1140s and lost his father young. He studied in the cities of Khurasan and became a disciple of Khwaja Usman Harwani, a master of the Chishti order, named after the small town of Chisht near Herat. Tradition then takes him through Lahore and Delhi to Ajmer, the Chauhan capital, around the time of the [[event:battles-of-tarain|battles of Tarain]] of 1191–92. Whether he came before or after the Ghurid conquest, and how he lived there, the early sources do not say clearly. Later legends of contests with [[person:prithviraj-chauhan|Prithviraj Chauhan]]'s court are stories, not records.",
+    "In Ajmer he lived simply, married late and taught a small circle. His disciple Qutbuddin Bakhtiyar Kaki carried the order to Delhi, and Kaki's disciple was [[person:baba-farid|Baba Farid]]. Tradition gives him the saying that a friend of God should have a generosity like the sea's, a kindness like the sun's and a humility like the earth's. He died at Ajmer in 1236, and his urs, the anniversary of his death, is kept each year in the month of Rajab."
+   ]
+  },
+  {
+   "heading": "The shrine",
+   "when": "1236–2026",
+   "text": [
+    "His fame grew after his death. [[person:akbar|Akbar]] visited the shrine again and again, once walking all the way from Agra, and later Mughals built mosques and gates there. Akbar's great-granddaughter Jahanara wrote a life of the saint. Today people of every faith come to tie threads, offer cloths and hear qawwali, and India's prime ministers send a cloth to be laid on the tomb at the urs.",
+    "Since November 2024 suits filed by Hindu groups in courts in Ajmer have claimed that a Shiva temple lies beneath the shrine; the shrine's custodians reject the claim. In December 2024 the Supreme Court told courts not to pass effective orders in such disputes over places of worship for the time being, and in May 2026 the case was still at a preliminary stage."
+   ]
+  }
+ ],
+ "legacy": [
+  "The Chishti order he founded in India became the largest Sufi order of South Asia, and his shrine is still a meeting place of faiths. See [[dynasty:sufis|the Sufis]]."
+ ],
+ "howWeKnow": [
+  {
+   "label": "tradition",
+   "text": "Nearly everything about his life comes from lives of the saints written a century or more after his death, and later Mughal-era works. None of his own writings survives for certain. The record is very thin."
+  },
+  {
+   "label": "evidence",
+   "text": "The shrine and its buildings, Mughal records of royal visits and grants, and the continuing pilgrimage."
+  },
+  {
+   "label": "debated",
+   "text": "When exactly he came to Ajmer and how his tradition grew; historians such as P. M. Currie have traced how much of the story was added later."
+  }
+ ],
+ "related": [
+  "nizamuddin-auliya",
+  "baba-farid",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "P. M. Currie, The Shrine and Cult of Mu'in al-din Chishti of Ajmer (Oxford University Press, 1989)",
+   "url": "https://openlibrary.org/search?q=The+Shrine+and+Cult+of+Muin+al-din+Chishti+of+Ajmer+Currie",
+   "unverified": true
+  },
+  {
+   "title": "Court admits plea claiming Ajmer dargah was built over Hindu temple, issues notice (Scroll, 28 November 2024)",
+   "url": "https://scroll.in/latest/1076155/rajasthan-court-issues-notice-on-plea-claiming-ajmer-sharif-dargah-was-built-over-hindu-temple"
+  },
+  {
+   "title": "SC bars new suits under Places of Worship Act, stops courts from passing orders in pending cases (Scroll, 12 December 2024)",
+   "url": "https://scroll.in/latest/1076761/sc-bars-new-suits-under-places-of-worship-act-stops-courts-from-passing-orders-in-pending-cases"
+  },
+  {
+   "title": "Ajmer court reserves order in Shiv temple claim at Dargah case (Telangana Today, 2 May 2026)",
+   "url": "https://telanganatoday.com/ajmer-court-reserves-order-in-shiv-temple-claim-at-dargah-case"
+  }
+ ]
+}

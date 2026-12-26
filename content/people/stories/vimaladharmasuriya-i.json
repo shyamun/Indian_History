@@ -1,0 +1,89 @@
+{
+ "id": "vimaladharmasuriya-i",
+ "name": "Vimaladharmasuriya I",
+ "names": {
+  "hi": "विमलधर्मसूर्य प्रथम",
+  "kn": "ವಿಮಲಧರ್ಮಸೂರ್ಯ I",
+  "ta": "முதலாம் விமலதர்மசூரியன்",
+  "te": "మొదటి విమలధర్మసూరియ",
+  "ml": "ഒന്നാം വിമലധർമസൂര്യൻ"
+ },
+ "tagline": "Kandyan nobleman, once baptised by the Portuguese, who turned on them, crushed their army at Danture and made Kandy the guardian of the Tooth",
+ "life": "died 1604",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "kandy",
+  "colombo"
+ ],
+ "summary": "Vimaladharmasuriya I, born Konappu Bandara, came from a noble family of the Kandyan hills. He served the Portuguese, took the name Dom João, and came back with them to put their own man on the throne of Kandy, then turned against them and took it himself in 1592. In 1594 he destroyed a Portuguese army at Danture and married the heiress of Kandy whom they had brought with them. He built up Kandy, housed the Buddha's Tooth there and made the first contacts with the Dutch.",
+ "story": [
+  {
+   "heading": "Dom João",
+   "when": "before 1592",
+   "text": [
+    "His father, Virasundara Bandara of Peradeniya, was put to death by Rajasinha I of Sitawaka, who was trying to master the hills. Konappu fled to Colombo, where the Portuguese held the coast in the name of their Christian client king. He was baptised and called Dom João of Austria, and after a quarrel spent some years in exile at Goa, the Portuguese capital in India.",
+    "In about 1590 the Portuguese sent an expedition to place a prince of the old Kandyan line, Yamasinghe Bandara, baptised Dom Philip, on the throne of Kandy. Konappu went with it as commander of the local soldiers. Dom Philip soon died, poisoned, some reports say. Konappu drove out the Portuguese, returned to Buddhism and was crowned as Vimaladharmasuriya. In 1592 he beat Rajasinha's forces at the Balana pass, and Rajasinha died soon after."
+   ]
+  },
+  {
+   "heading": "Danture",
+   "when": "1594",
+   "text": [
+    "In 1594 the Portuguese tried again. A large army under Pedro Lopes de Sousa marched up into the hills with a Kandyan princess, Kusumasana Devi, baptised Dona Catarina, whom they meant to crown. In the campaign of Danture Vimaladharmasuriya cut the invaders off in the forests and destroyed them. He captured the princess and married her, which gave his rule the blood of the old royal line."
+   ]
+  },
+  {
+   "heading": "A capital and a relic",
+   "when": "1594–1604",
+   "text": [
+    "He made Kandy a fortified capital. He brought there the Tooth relic, which every ruler of the island needed to show he had the right to rule, and built a temple for it; the Temple of the Tooth still stands in Kandy. He sent to Arakan in Burma for monks to restore the ordination of Buddhist monks, which had lapsed in the wars.",
+    "In 1602 he received the Dutch admiral Joris van Spilbergen with honour and offered help against the Portuguese. A second Dutch visit in 1603 ended with the Dutch commander Sebald de Weert and several companions killed. He died in 1604, and his cousin Senarat succeeded and married the widowed queen."
+   ]
+  }
+ ],
+ "legacy": [
+  "Kandy, with its Temple of the Tooth, remained an independent kingdom for two more centuries, the last part of the island to fall to a European power. Read about [[dynasty:european-companies|the European companies]] who fought over the coasts."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Portuguese chronicles such as those of Fernão de Queiroz and Diogo do Couto, and the journal of Spilbergen's voyage, written by Europeans, some of them his enemies."
+  },
+  {
+   "label": "tradition",
+   "text": "Sinhala chronicles and the later Culavamsa, written from the Kandyan side."
+  },
+  {
+   "label": "debated",
+   "text": "The cause of Dom Philip's death, and the exact year the Tooth relic came to Kandy."
+  }
+ ],
+ "related": [
+  "sri-vikrama-rajasinha",
+  "cankili-ii",
+  "parakramabahu-i"
+ ],
+ "sources": [
+  {
+   "title": "Sovereigns of Sri Lanka: King Vimaladharmasuriya I (Amazing Lanka)",
+   "url": "https://amazinglanka.com/wp/vimaladharmasuriya-i/"
+  },
+  {
+   "title": "K. M. de Silva, A History of Sri Lanka (Hurst, 1981)",
+   "url": "https://openlibrary.org/search?q=A+History+of+Sri+Lanka+de+Silva",
+   "unverified": true
+  },
+  {
+   "title": "Sacred City of Kandy (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/450/",
+   "unverified": true
+  },
+  {
+   "title": "Vimaladharmasuriya I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vimaladharmasuriya_I",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "vir-narayan",
+ "name": "Vir Narayan",
+ "names": {
+  "hi": "वीर नारायण",
+  "kn": "ವೀರ ನಾರಾಯಣ",
+  "ta": "வீர நாராயணன்",
+  "te": "వీర నారాయణుడు",
+  "ml": "വീർ നാരായണൻ"
+ },
+ "tagline": "Young Gond king of Garha, son of Rani Durgavati, who died defending Chauragarh against the Mughals in 1564",
+ "life": "c. 1545–1564",
+ "regions": [
+  "central"
+ ],
+ "places": [
+  "jabalpur",
+  "mandla"
+ ],
+ "summary": "Vir Narayan was the son of Dalpat Shah and Rani Durgavati of Garha. He became king as a small child when his father died around 1550, and his mother ruled in his name. At about nineteen he fought beside her against the Mughal army of Asaf Khan in 1564, was wounded, and died a few weeks later defending the fort of Chauragarh. Little else is known of him.",
+ "story": [
+  {
+   "heading": "A king in his mother's care",
+   "when": "c. 1545–1564",
+   "text": [
+    "He was born, the Jabalpur university's account says, in 1545, the son of Dalpat Shah and grandson of [[person:sangram-shah|Sangram Shah]] of the [[dynasty:gonds-of-garha|Gond kings of Garha]]. His father died around 1550, and his mother [[person:rani-durgavati|Durgavati]] governed for him for about fifteen years."
+   ]
+  },
+  {
+   "heading": "Narai and Chauragarh",
+   "when": "1564",
+   "text": [
+    "In 1564 Asaf Khan, [[person:akbar|Akbar]]'s governor in the region, invaded. In the fighting near Narai, accounts say, Vir Narayan led charges that drove the Mughals back several times before he was badly wounded and taken from the field. His mother died on 24 June.",
+    "Vir Narayan withdrew to Chauragarh, the kingdom's hill fort and treasury. Asaf Khan followed and besieged it, and the young king was killed in its defence. Abul Fazl's account says that the women of the fort burned themselves rather than be captured. The Mughals took a great treasure there, and Mughal histories say that Asaf Khan kept much of it for himself, which later brought him into conflict with Akbar."
+   ]
+  }
+ ],
+ "legacy": [
+  "He is remembered beside his mother as the last independent king of Garha; after him the Mughals gave the kingdom to his uncle Chandra Shah as a vassal."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "The record is very thin: a few lines in Abul Fazl's Akbarnama about the war of 1564 and the fall of Chauragarh."
+  },
+  {
+   "label": "tradition",
+   "text": "His birth year and the details of his charges at Narai come from later local accounts."
+  }
+ ],
+ "related": [
+  "rani-durgavati",
+  "sangram-shah",
+  "akbar"
+ ],
+ "sources": [
+  {
+   "title": "About Rani Durgavati (Rani Durgavati Vishwavidyalaya, Jabalpur)",
+   "url": "https://rdunijbpin.mponline.gov.in/1317/About-Rani-Durgavati"
+  },
+  {
+   "title": "Abu'l-Fazl, The Akbarnama, translated by H. Beveridge (1897–1921)",
+   "url": "https://openlibrary.org/search?q=Akbarnama+Beveridge",
+   "unverified": true
+  },
+  {
+   "title": "Garha Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Garha_Kingdom",
+   "unverified": true
+  }
+ ]
+}

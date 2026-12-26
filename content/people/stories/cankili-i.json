@@ -1,0 +1,83 @@
+{
+ "id": "cankili-i",
+ "name": "Cankili I",
+ "names": {
+  "hi": "संकिली प्रथम",
+  "kn": "ಒಂದನೆಯ ಸಂಕಿಲಿ",
+  "ta": "முதலாம் சங்கிலி",
+  "te": "మొదటి సంకిలి",
+  "ml": "ചങ്കിലി ഒന്നാമൻ"
+ },
+ "tagline": "King of Jaffna who resisted the Portuguese, had Catholic converts on Mannar killed, and survived a Portuguese invasion in 1560",
+ "life": "died c. 1565",
+ "regions": [
+  "lanka"
+ ],
+ "places": [
+  "jaffna"
+ ],
+ "summary": "Cankili I, also called Segarajasekaran, ruled the Tamil kingdom of Jaffna from 1519 to 1561. He kept the Portuguese at arm's length while they spread along the coasts of Sri Lanka and south India. In 1544 his forces killed hundreds of Catholic converts on Mannar island, and in 1560 a Portuguese army from Goa took his capital, Nallur, for a time. He is remembered in Jaffna as a king who stood up to the Europeans, and in Catholic memory for the killings on Mannar.",
+ "story": [
+  {
+   "heading": "Coming to the throne",
+   "when": "1519",
+   "text": [
+    "He was a son of the Jaffna king Pararajasekaran of the [[dynasty:jaffna-kingdom|Aryachakravarti line]]. He took the throne in 1519 after quarrels in the palace in which, the chronicles say, other heirs died in unclear ways."
+   ]
+  },
+  {
+   "heading": "Against the Portuguese",
+   "when": "1544–1561",
+   "text": [
+    "The Portuguese had settled at Colombo and on the pearl coast of south India, where many of the Parava fishing people became Catholics. Some of them settled on Mannar island, which belonged to Jaffna. In 1544 Cankili's forces killed about 600 to 700 of these converts. A Portuguese letter of that year also says that he had his own eldest son killed for becoming a Christian. Priests complained to Goa, and the king of Portugal ordered him punished, but nothing was done for years.",
+    "In September 1560 the viceroy Constantino de Bragança sailed from Goa with a fleet. His men landed in the peninsula and took Nallur; Cankili fled to the Vanni, the forest country to the south. He made peace on hard terms, giving up Mannar and promising tribute, and then, the accounts say, stirred a rising that forced the Portuguese out of Nallur. They kept Mannar."
+   ]
+  },
+  {
+   "heading": "Last years",
+   "when": "1561–c. 1565",
+   "text": [
+    "In 1561 he lost the throne: after a local rising his son Puviraja Pandaram became king. Some accounts say that Cankili kept real power behind his son until he died, about 1565."
+   ]
+  }
+ ],
+ "legacy": [
+  "Tamil memory in Jaffna made him, as Sankiliyan, a symbol of resistance to foreign rule, often mixing him up with [[person:cankili-ii|Cankili II]], the last king. Sri Lankan Catholics remember the people killed on Mannar as martyrs."
+ ],
+ "howWeKnow": [
+  {
+   "label": "evidence",
+   "text": "Portuguese letters and histories, written by his enemies, are the main record of his reign."
+  },
+  {
+   "label": "tradition",
+   "text": "The Yalpana Vaipava Malai, a Tamil chronicle written under the Dutch in the 18th century, tells of his rise and his family."
+  },
+  {
+   "label": "debated",
+   "text": "How he came to power, and whether he lost real power in 1561 or kept it until his death."
+  }
+ ],
+ "related": [
+  "cankili-ii",
+  "kanakasooriya-cinkaiariyan",
+  "sapumal-kumaraya"
+ ],
+ "sources": [
+  {
+   "title": "S. Pathmanathan, The Kingdom of Jaffna (1978)",
+   "url": "https://openlibrary.org/search?q=The+Kingdom+of+Jaffna+Pathmanathan",
+   "unverified": true
+  },
+  {
+   "title": "Portuguese invasion of the Jaffna kingdom (1560) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_invasion_of_the_Jaffna_kingdom_(1560)",
+   "unverified": true
+  },
+  {
+   "title": "Cankili I (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cankili_I",
+   "unverified": true
+  }
+ ]
+}
